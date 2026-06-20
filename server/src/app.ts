@@ -5,9 +5,10 @@ import swaggerUi from 'swagger-ui-express'
 import swaggerJsdoc from 'swagger-jsdoc'
 
 import authRoutes from './routes/auth.routes'
-import vocabularyRoutes from './routes/vocabulary.routes'
+import vocabRoutes from './routes/vocab.routes'
 import trainingRoutes from './routes/training.routes'
 import chatRoutes from './routes/chat.routes'
+
 import bookRoutes from './routes/book.routes'
 import statsRoutes from './routes/stats.routes'
 import adminRoutes from './routes/admin.routes'
@@ -46,7 +47,7 @@ app.use(cors())
 app.use(express.json({ limit: '10mb' }))
 
 app.use('/api/auth', authRoutes)
-app.use('/api/vocabulary', vocabularyRoutes)
+app.use('/api/vocab', vocabRoutes)
 app.use('/api/training', trainingRoutes)
 app.use('/api/chat', chatRoutes)
 app.use('/api/books', bookRoutes)
@@ -59,16 +60,17 @@ app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
 app.use(errorMiddleware)
 
 app.get('/', (req, res) => {
-  res.send('学习助手服务端 API')
+  res.send('学习助手服务�?API')
 })
 
 app.listen(Number(PORT), '0.0.0.0', () => {
   console.log(`Server running on http://0.0.0.0:${PORT}`)
   console.log(`API文档: http://localhost:${PORT}/api-docs`)
 
-  // 后台同步词库，避免阻塞 HTTP 请求
+  // 后台同步词库，避免阻�?HTTP 请求
   void initVocabulary()
     .then(() => initBooks())
     .then(() => ensureAdminUser())
     .catch(err => console.error('Background book sync failed:', err))
 })
+
