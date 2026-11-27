@@ -3,11 +3,18 @@ import { Prisma } from '@prisma/client'
 import prisma from '../prisma/client'
 import { isProduction } from '../config/env'
 import { seedEntitlementCatalogOnce } from '../entitlements/seed'
-import { activatePlanInTx, type PlanActivation } from '../entitlements/entitlement.service'
 import {
+  activatePlanInTx,
+  addCreditsInTx,
+  type PlanActivation
+} from '../entitlements/entitlement.service'
+import {
+  WechatPayError,
   getWechatPayClient,
   isWechatPayConfigured,
+  type WechatNotifyResult,
   type WechatPayChannel,
+  type WechatPayClient,
   type WechatPaymentResult
 } from './wechat-pay.service'
 
@@ -18,6 +25,27 @@ type PlanWithPermissions = Prisma.MembershipPlanGetPayload<{
 type OrderWithPlan = Prisma.PaymentOrderGetPayload<{
   include: { plan: { include: { permissions: true } } }
 }>
+
+type RefundWithOrder = Prisma.PaymentRefundGetPayload<{
+  include: { order: { include: { plan: true } } }
+}>
+
+/** 微信/本地 pending 订单复用窗口；微信预支付默认也是 2 小时。 */
+const PAY_TTL_MS = 2 * 60 * 60 * 1000
+
+/** 英语全科权限；退款撤销后用它判断是否需要回退兼容字段 User.plan。 */
+const FULL_BOOK_PERMISSION = 'english.books.all'
+
+/** 微信 out_trade_no / out_refund_no 上限分别为 32/64 位，UUID 去掉连字符刚好 32 位。 */
+function randomWechatNo(): string {
+  return randomUUID().replace(/-/g, '')
+}
+
+export interface RefundOrderInput {
+  /** 留空表示退剩余可退金额；支持部分退款 */
+  amountCents?: number
+  reason?: string
+}
 
 export async function ensureBillingPlans(): Promise<void> {
   await seedEntitlementCatalogOnce()
@@ -69,14 +97,39 @@ export async function createPaymentOrder(userId: string, planCode: string) {
     throw new Error('PLAN_NOT_PURCHASABLE')
   }
 
+  const now = new Date()
+  // 过期 pending 单不再复用，顺手落库为 closed；微信侧订单默认 2 小时后也会失效。
+  await prisma.paymentOrder.updateMany({
+    where: {
+      userId,
+      planCode: plan.code,
+      provider,
+      status: 'pending',
+      payExpiresAt: { not: null, lte: now }
+    },
+    data: { status: 'closed', closedAt: now }
+  })
+
+  const existing = await prisma.paymentOrder.findFirst({
+    where: {
+      userId,
+      planCode: plan.code,
+      provider,
+      status: 'pending',
+      OR: [{ payExpiresAt: null }, { payExpiresAt: { gt: now } }]
+    },
+    orderBy: { createdAt: 'desc' }
+  })
+  if (existing) return existing
+
   return prisma.paymentOrder.create({
     data: {
       userId,
       planCode: plan.code,
       amountCents: plan.priceCents,
       provider,
-      // 微信 out_trade_no 最多 32 位；UUID 去掉连字符刚好 32 位
-      outTradeNo: provider === 'wechat' ? randomUUID().replace(/-/g, '') : null,
+      outTradeNo: provider === 'wechat' ? randomWechatNo() : null,
+      payExpiresAt: new Date(now.getTime() + PAY_TTL_MS),
       planSnapshot: planToActivation(plan) as unknown as Prisma.InputJsonValue
     }
   })
@@ -97,10 +150,34 @@ export async function createWechatPayment(
   const order = await findOrderWithPlan(orderId, userId)
   if (!order) throw new Error('ORDER_NOT_FOUND')
   if (order.status === 'paid') throw new Error('ORDER_ALREADY_PAID')
+  if (order.status !== 'pending') throw new Error('ORDER_NOT_PAYABLE')
+  if (order.payExpiresAt && order.payExpiresAt <= new Date()) {
+    throw new Error('ORDER_EXPIRED')
+  }
   if (order.provider !== 'wechat') throw new Error('ORDER_NOT_WECHAT_PAY')
 
-  const outTradeNo = order.outTradeNo || order.id.replace(/-/g, '')
   const client = getWechatPayClient()
+  const appid = order.payAppId || client.appid
+  if (order.channel === channel) {
+    if (channel === 'native' && order.codeUrl) {
+      return {
+        channel: 'native',
+        appid,
+        prepayId: order.prepayId || '',
+        codeUrl: order.codeUrl
+      }
+    }
+    if (channel === 'h5' && order.h5Url) {
+      return {
+        channel: 'h5',
+        appid,
+        prepayId: order.prepayId || '',
+        h5Url: order.h5Url
+      }
+    }
+  }
+
+  const outTradeNo = order.outTradeNo || order.id.replace(/-/g, '')
   const result = await client.createPayment({
     outTradeNo,
     amountCents: order.amountCents,
@@ -115,7 +192,10 @@ export async function createWechatPayment(
       outTradeNo,
       channel: result.channel,
       payAppId: result.appid,
-      prepayId: result.prepayId || null
+      prepayId: result.prepayId || null,
+      codeUrl: result.channel === 'native' ? result.codeUrl : null,
+      h5Url: result.channel === 'h5' ? result.h5Url : null,
+      payExpiresAt: new Date(Date.now() + PAY_TTL_MS)
     }
   })
 
@@ -129,7 +209,11 @@ export async function getPaymentOrder(userId: string, orderId: string): Promise<
   let order = await findOrderWithPlan(orderId, userId)
   if (!order) throw new Error('ORDER_NOT_FOUND')
   if (order.status !== 'pending') return order
-  if (order.provider !== 'wechat' || !order.channel) return order
+
+  const expired = Boolean(order.payExpiresAt && order.payExpiresAt <= new Date())
+  if (order.provider !== 'wechat' || !order.channel) {
+    return expired ? markOrderClosed(orderId, userId, order) : order
+  }
 
   try {
     const client = getWechatPayClient()
@@ -156,6 +240,11 @@ export async function getPaymentOrder(userId: string, orderId: string): Promise<
         paidAt,
         userId
       })
+    } else if (
+      ['CLOSED', 'REVOKED', 'PAYERROR'].includes(result.tradeState) ||
+      (expired && result.tradeState === 'NOTPAY')
+    ) {
+      order = await markOrderClosed(orderId, userId, order)
     }
   } catch (error) {
     console.error('[billing] wechat order query failed:', (error as Error).message)
@@ -170,9 +259,14 @@ export async function getPaymentOrder(userId: string, orderId: string): Promise<
 export async function handleWechatNotification(
   headers: Record<string, string | string[] | undefined>,
   rawBody: string
-): Promise<{ handled: boolean; orderId?: string }> {
+): Promise<{ handled: boolean; orderId?: string; refundId?: string }> {
   const client = getWechatPayClient()
   const notification = client.verifyNotification(headers, rawBody)
+
+  if (notification.eventType.startsWith('REFUND.')) {
+    return handleWechatRefundNotification(notification, client)
+  }
+
   if (notification.eventType !== 'TRANSACTION.SUCCESS') {
     return { handled: false }
   }
@@ -213,6 +307,178 @@ export async function handleWechatNotification(
   return { handled: true, orderId: order.id }
 }
 
+async function handleWechatRefundNotification(
+  notification: WechatNotifyResult,
+  client: WechatPayClient
+): Promise<{ handled: boolean; orderId?: string; refundId?: string }> {
+  const resource = notification.resource
+  if (!resource.mchid || resource.mchid !== client.mchid) {
+    throw new Error('WECHAT_PAY_MCHID_MISMATCH')
+  }
+
+  const outRefundNo = String(resource.outRefundNo || '')
+  if (!outRefundNo) throw new Error('WECHAT_PAY_OUT_REFUND_NO_MISSING')
+  const refund = await prisma.paymentRefund.findUnique({
+    where: { outRefundNo },
+    include: { order: { include: { plan: true } } }
+  })
+  if (!refund) throw new Error('REFUND_NOT_FOUND')
+  if (
+    !Number.isFinite(resource.refundAmountCents) ||
+    resource.refundAmountCents !== refund.amountCents
+  ) {
+    throw new Error('WECHAT_PAY_REFUND_AMOUNT_MISMATCH')
+  }
+  if (
+    Number.isFinite(resource.totalAmountCents) &&
+    resource.totalAmountCents !== refund.order.amountCents
+  ) {
+    throw new Error('WECHAT_PAY_AMOUNT_MISMATCH')
+  }
+  if (
+    resource.outTradeNo &&
+    refund.order.outTradeNo &&
+    resource.outTradeNo !== refund.order.outTradeNo
+  ) {
+    throw new Error('WECHAT_PAY_OUT_TRADE_NO_MISMATCH')
+  }
+
+  if (resource.refundStatus === 'SUCCESS') {
+    await applyRefundSuccess(refund.id, resource.refundId)
+    return { handled: true, refundId: refund.id, orderId: refund.orderId }
+  }
+  if (resource.refundStatus === 'CLOSED' || resource.refundStatus === 'ABNORMAL') {
+    await markRefundFailed(refund.id, resource.refundStatus)
+    return { handled: true, refundId: refund.id, orderId: refund.orderId }
+  }
+  return { handled: false }
+}
+
+/**
+ * 幂等落库退款成功。整单退完时撤销订阅/授权/点数，并回退兼容字段 User.plan。
+ * refundedCents 在发起退款时已预占，这里不重复累加。
+ */
+async function applyRefundSuccess(refundId: string, providerRefundId?: string): Promise<void> {
+  await prisma.$transaction(async tx => {
+    const refund = await tx.paymentRefund.findUnique({ where: { id: refundId } })
+    if (!refund) throw new Error('REFUND_NOT_FOUND')
+    if (refund.status === 'succeeded') return
+    // ABNORMAL 退款可能经商户平台人工处理后补发 SUCCESS，允许从 failed 恢复并重新预占。
+    if (refund.status !== 'processing' && refund.status !== 'failed') return
+
+    const updated = await tx.paymentRefund.updateMany({
+      where: { id: refundId, status: refund.status },
+      data: {
+        status: 'succeeded',
+        providerRefundId: providerRefundId || refund.providerRefundId,
+        succeededAt: new Date(),
+        failureReason: ''
+      }
+    })
+    if (updated.count === 0) return
+    if (refund.status === 'failed') {
+      await tx.paymentOrder.updateMany({
+        where: { id: refund.orderId },
+        data: { refundedCents: { increment: refund.amountCents } }
+      })
+    }
+
+    const order = await tx.paymentOrder.findUnique({ where: { id: refund.orderId } })
+    if (!order) throw new Error('ORDER_NOT_FOUND')
+    if (order.refundedCents >= order.amountCents) {
+      await revokeOrderEntitlementsInTx(tx, order, refundId)
+    }
+  })
+}
+
+/** 退款失败/关闭：释放发起时预占的退款金额。 */
+async function markRefundFailed(refundId: string, reason: string): Promise<void> {
+  await prisma.$transaction(async tx => {
+    const refund = await tx.paymentRefund.findUnique({ where: { id: refundId } })
+    if (!refund || refund.status !== 'processing') return
+
+    const updated = await tx.paymentRefund.updateMany({
+      where: { id: refundId, status: 'processing' },
+      data: { status: 'failed', failureReason: reason.slice(0, 200) }
+    })
+    if (updated.count === 0) return
+
+    await tx.paymentOrder.updateMany({
+      where: { id: refund.orderId, refundedCents: { gte: refund.amountCents } },
+      data: { refundedCents: { decrement: refund.amountCents } }
+    })
+  })
+}
+
+/**
+ * 整单退款后撤销该订单带来的权益。
+ * 订阅按 orderId 关联，授权按 subscription.id 清理；点数套餐扣回已发放点数。
+ */
+async function revokeOrderEntitlementsInTx(
+  tx: Prisma.TransactionClient,
+  order: { id: string; userId: string },
+  refundId: string
+): Promise<void> {
+  const now = new Date()
+  const subscriptions = await tx.subscription.findMany({
+    where: { orderId: order.id, status: 'active' },
+    select: { id: true }
+  })
+  if (subscriptions.length > 0) {
+    const subscriptionIds = subscriptions.map(item => item.id)
+    await tx.entitlementGrant.deleteMany({
+      where: { accountId: order.userId, sourceId: { in: subscriptionIds } }
+    })
+    await tx.subscription.updateMany({
+      where: { id: { in: subscriptionIds }, status: 'active' },
+      data: { status: 'canceled' }
+    })
+  }
+
+  await tx.entitlementGrant.deleteMany({
+    where: { accountId: order.userId, sourceType: 'credit', sourceId: order.id }
+  })
+  const granted = await tx.creditLedger.aggregate({
+    where: { accountId: order.userId, refId: order.id, reason: 'grant' },
+    _sum: { delta: true }
+  })
+  const grantedTotal = granted._sum.delta || 0
+  if (grantedTotal > 0) {
+    const wallet = await tx.creditWallet.findUnique({ where: { accountId: order.userId } })
+    const clawback = Math.min(grantedTotal, Math.max(0, wallet?.balance || 0))
+    if (clawback > 0) {
+      await addCreditsInTx(tx, order.userId, -clawback, 'refund', order.id, { refundId })
+    }
+  }
+
+  // 旧字段 User.plan/planExpiresAt 只是兼容镜像，按剩余英语全科授权回写。
+  const remaining = await tx.entitlementGrant.findMany({
+    where: {
+      accountId: order.userId,
+      permissionKey: FULL_BOOK_PERMISSION,
+      OR: [{ endsAt: null }, { endsAt: { gt: now } }]
+    },
+    select: { endsAt: true }
+  })
+  if (remaining.length === 0) {
+    await tx.user.updateMany({
+      where: { id: order.userId, plan: 'premium' },
+      data: { plan: 'free', planExpiresAt: null }
+    })
+    return
+  }
+  const permanent = remaining.some(grant => grant.endsAt === null)
+  let latest: Date | null = null
+  for (const grant of remaining) {
+    if (!grant.endsAt) continue
+    if (!latest || grant.endsAt > latest) latest = grant.endsAt
+  }
+  await tx.user.updateMany({
+    where: { id: order.userId, plan: 'premium' },
+    data: { planExpiresAt: permanent ? null : latest }
+  })
+}
+
 /**
  * 幂等地把订单置为 paid 并激活套餐授权。
  * 可被 mock 支付、微信回调、微信订单查询共用。
@@ -241,8 +507,9 @@ export async function fulfillPaymentOrder(
 
   const now = options.paidAt || new Date()
   return prisma.$transaction(async tx => {
+    // 本地已过期的订单如果微信确认已付款，仍以资金为准补授权。
     const updated = await tx.paymentOrder.updateMany({
-      where: { id: orderId, status: 'pending' },
+      where: { id: orderId, status: { in: ['pending', 'closed'] } },
       data: {
         status: 'paid',
         paidAt: now,
@@ -277,6 +544,7 @@ export async function payPaymentOrder(userId: string, orderId: string) {
   if (!existing) throw new Error('ORDER_NOT_FOUND')
   // 已支付订单保持幂等，即使当前渠道已经切换
   if (existing.status === 'paid') return existing
+  if (existing.status !== 'pending') throw new Error('ORDER_NOT_PAYABLE')
   if (resolvePaymentProvider() !== 'mock') {
     throw new Error('MOCK_PAYMENT_DISABLED')
   }
@@ -293,6 +561,139 @@ export async function listPaymentOrders(userId: string) {
     orderBy: { createdAt: 'desc' },
     take: 50
   })
+}
+
+/** 用户取消未支付订单：微信单尽量同步关闭，本地幂等置 closed。 */
+export async function closePaymentOrder(
+  userId: string,
+  orderId: string
+): Promise<OrderWithPlan> {
+  const order = await findOrderWithPlan(orderId, userId)
+  if (!order) throw new Error('ORDER_NOT_FOUND')
+  if (order.status === 'paid') throw new Error('ORDER_ALREADY_PAID')
+  if (order.status !== 'pending') return order
+
+  if (order.provider === 'wechat' && order.outTradeNo) {
+    try {
+      await getWechatPayClient().closeOrder(order.outTradeNo)
+    } catch (error) {
+      if (error instanceof WechatPayError && error.code === 'ORDERPAID') {
+        // 已支付：交给查询/回调补授权，不能本地关单。
+        return getPaymentOrder(userId, orderId)
+      }
+      console.error('[billing] wechat close order failed:', (error as Error).message)
+    }
+  }
+
+  return markOrderClosed(orderId, userId, order)
+}
+
+/**
+ * 管理员发起退款（mock 立即可用，微信异步回调落账）。
+ * 发起时预占 refundedCents，失败时释放，避免并发超退。
+ */
+export async function refundPaymentOrder(
+  orderId: string,
+  input: RefundOrderInput = {}
+): Promise<RefundWithOrder> {
+  const order = await prisma.paymentOrder.findUnique({ where: { id: orderId } })
+  if (!order) throw new Error('ORDER_NOT_FOUND')
+  if (order.status !== 'paid') throw new Error('ORDER_NOT_REFUNDABLE')
+
+  const remaining = order.amountCents - order.refundedCents
+  const amountCents =
+    input.amountCents == null ? remaining : Math.floor(Number(input.amountCents))
+  if (!Number.isFinite(amountCents) || amountCents <= 0) {
+    throw new Error('INVALID_REFUND_AMOUNT')
+  }
+  if (amountCents > remaining) throw new Error('REFUND_AMOUNT_EXCEEDED')
+
+  const reason = String(input.reason || '').trim().slice(0, 200)
+  const outRefundNo = randomWechatNo()
+  const refund = await prisma.$transaction(async tx => {
+    const reserved = await tx.paymentOrder.updateMany({
+      where: {
+        id: order.id,
+        status: 'paid',
+        refundedCents: { lte: order.amountCents - amountCents }
+      },
+      data: { refundedCents: { increment: amountCents } }
+    })
+    if (reserved.count === 0) throw new Error('REFUND_AMOUNT_EXCEEDED')
+    return tx.paymentRefund.create({
+      data: {
+        orderId: order.id,
+        userId: order.userId,
+        outRefundNo,
+        amountCents,
+        status: 'processing',
+        provider: order.provider,
+        reason
+      }
+    })
+  })
+
+  if (order.provider === 'mock') {
+    await applyRefundSuccess(refund.id, `mock_refund_${refund.id}`)
+    return loadRefund(refund.id)
+  }
+  if (order.provider !== 'wechat') {
+    await markRefundFailed(refund.id, 'REFUND_PROVIDER_UNSUPPORTED')
+    throw new Error('REFUND_PROVIDER_UNSUPPORTED')
+  }
+
+  try {
+    const client = getWechatPayClient()
+    const result = await client.refund({
+      outTradeNo: order.outTradeNo || order.id.replace(/-/g, ''),
+      outRefundNo,
+      amountCents,
+      totalCents: order.amountCents,
+      reason: reason || undefined
+    })
+    if (result.status === 'SUCCESS') {
+      await applyRefundSuccess(refund.id, result.refundId)
+    } else if (result.status === 'CLOSED' || result.status === 'ABNORMAL') {
+      await markRefundFailed(refund.id, result.status)
+    } else {
+      await prisma.paymentRefund.update({
+        where: { id: refund.id },
+        data: { providerRefundId: result.refundId || null }
+      })
+    }
+  } catch (error) {
+    // 4xx/配置错误可确定微信未受理；5xx/网络错误保持 processing，等回调或人工核对。
+    const definitive = error instanceof WechatPayError && (!error.status || error.status < 500)
+    if (definitive) {
+      await markRefundFailed(refund.id, (error as Error).message || 'WECHAT_PAY_REFUND_FAILED')
+    } else {
+      console.error('[billing] wechat refund submit unknown:', (error as Error).message)
+    }
+    throw error
+  }
+
+  return loadRefund(refund.id)
+}
+
+async function markOrderClosed(
+  orderId: string,
+  userId: string,
+  fallback: OrderWithPlan
+): Promise<OrderWithPlan> {
+  await prisma.paymentOrder.updateMany({
+    where: { id: orderId, status: 'pending' },
+    data: { status: 'closed', closedAt: new Date() }
+  })
+  return (await findOrderWithPlan(orderId, userId)) || fallback
+}
+
+async function loadRefund(refundId: string): Promise<RefundWithOrder> {
+  const refund = await prisma.paymentRefund.findUnique({
+    where: { id: refundId },
+    include: { order: { include: { plan: true } } }
+  })
+  if (!refund) throw new Error('REFUND_NOT_FOUND')
+  return refund
 }
 
 async function findOrderWithPlan(orderId: string, userId: string): Promise<OrderWithPlan | null> {

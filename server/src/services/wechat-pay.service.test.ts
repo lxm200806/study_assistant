@@ -52,7 +52,12 @@ function fetchResponse(body: unknown, status = 200): typeof fetch {
 
 function signedNotify(
   plaintext: Record<string, unknown>,
-  options: { timestamp?: string; signatureKey?: string; associatedData?: string } = {}
+  options: {
+    timestamp?: string
+    signatureKey?: string
+    associatedData?: string
+    eventType?: string
+  } = {}
 ) {
   const nonce = 'notify-nonce-1'
   const associatedData = options.associatedData ?? 'transaction'
@@ -65,7 +70,7 @@ function signedNotify(
   const ciphertext = Buffer.concat([encrypted, cipher.getAuthTag()]).toString('base64')
   const payload = {
     id: 'notify-1',
-    event_type: 'TRANSACTION.SUCCESS',
+    event_type: options.eventType ?? 'TRANSACTION.SUCCESS',
     resource: {
       algorithm: 'AEAD_AES_256_GCM',
       ciphertext,
@@ -211,6 +216,85 @@ describe('WechatPayClient', () => {
       transactionId: 'wx-tx-1',
       tradeState: 'SUCCESS',
       amountCents: 2_990
+    })
+  })
+
+  it('closes a transaction by out_trade_no', async () => {
+    const fetchImpl = fetchResponse({}, 204)
+    const client = new WechatPayClient(config(), fetchImpl)
+
+    await client.closeOrder('order-1')
+
+    const [url, init] = (fetchImpl as unknown as ReturnType<typeof vi.fn>).mock.calls[0] as [
+      string,
+      { method: string; body: string }
+    ]
+    expect(url).toBe(
+      'https://api.mch.weixin.qq.com/v3/pay/transactions/out-trade-no/order-1/close'
+    )
+    expect(init.method).toBe('POST')
+    expect(JSON.parse(init.body)).toEqual({ mchid: 'mch-1' })
+  })
+
+  it('creates a refund with the configured refund notify url', async () => {
+    const fetchImpl = fetchResponse({ refund_id: 'wx-refund-1', status: 'PROCESSING' })
+    const client = new WechatPayClient(
+      config({ refundNotifyUrl: 'https://example.com/api/billing/wechat/refund-notify' }),
+      fetchImpl
+    )
+
+    const result = await client.refund({
+      outTradeNo: 'order-1',
+      outRefundNo: 'refund-1',
+      amountCents: 500,
+      totalCents: 2_990,
+      reason: '测试退款'
+    })
+
+    expect(result).toEqual({ refundId: 'wx-refund-1', status: 'PROCESSING' })
+    const [url, init] = (fetchImpl as unknown as ReturnType<typeof vi.fn>).mock.calls[0] as [
+      string,
+      { method: string; body: string }
+    ]
+    expect(url).toBe('https://api.mch.weixin.qq.com/v3/refund/domestic/refunds')
+    expect(init.method).toBe('POST')
+    expect(JSON.parse(init.body)).toEqual({
+      out_trade_no: 'order-1',
+      out_refund_no: 'refund-1',
+      reason: '测试退款',
+      notify_url: 'https://example.com/api/billing/wechat/refund-notify',
+      amount: { refund: 500, total: 2_990, currency: 'CNY' }
+    })
+  })
+
+  it('decrypts a refund notification', () => {
+    const client = new WechatPayClient(config())
+    const notify = signedNotify(
+      {
+        mchid: 'mch-1',
+        out_trade_no: 'order-1',
+        out_refund_no: 'refund-1',
+        refund_id: 'wx-refund-1',
+        refund_status: 'SUCCESS',
+        amount: { total: 2_990, refund: 500 }
+      },
+      { eventType: 'REFUND.SUCCESS' }
+    )
+
+    const result = client.verifyNotification(
+      notify.headers,
+      notify.rawBody,
+      Number(notify.timestamp)
+    )
+
+    expect(result.eventType).toBe('REFUND.SUCCESS')
+    expect(result.resource).toMatchObject({
+      outTradeNo: 'order-1',
+      outRefundNo: 'refund-1',
+      refundId: 'wx-refund-1',
+      refundStatus: 'SUCCESS',
+      totalAmountCents: 2_990,
+      refundAmountCents: 500
     })
   })
 

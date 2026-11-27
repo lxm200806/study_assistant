@@ -16,6 +16,7 @@ export interface WechatPayConfig {
   h5AppName: string
   h5AppUrl: string
   h5RedirectUrl?: string
+  refundNotifyUrl?: string
 }
 
 export interface WechatNativePayment {
@@ -54,6 +55,11 @@ export interface WechatNotifyResult {
     transactionId?: string
     tradeState?: string
     amountCents?: number
+    totalAmountCents?: number
+    refundAmountCents?: number
+    outRefundNo?: string
+    refundId?: string
+    refundStatus?: string
     successTime?: string
     [key: string]: unknown
   }
@@ -150,7 +156,8 @@ export function getWechatPayConfig(): WechatPayConfig | null {
     description: envValue('WECHAT_PAY_DESCRIPTION') || '学习助手会员',
     h5AppName: envValue('WECHAT_PAY_H5_APP_NAME') || '学习助手',
     h5AppUrl: envValue('WECHAT_PAY_H5_APP_URL') || 'https://study.example.com',
-    h5RedirectUrl: envValue('WECHAT_PAY_H5_REDIRECT_URL') || undefined
+    h5RedirectUrl: envValue('WECHAT_PAY_H5_REDIRECT_URL') || undefined,
+    refundNotifyUrl: envValue('WECHAT_PAY_REFUND_NOTIFY_URL') || undefined
   }
 }
 
@@ -248,6 +255,42 @@ export class WechatPayClient {
     }
   }
 
+  async closeOrder(outTradeNo: string): Promise<void> {
+    await this.request(
+      'POST',
+      `/v3/pay/transactions/out-trade-no/${encodeURIComponent(outTradeNo)}/close`,
+      { mchid: this.config.mchid }
+    )
+  }
+
+  async refund(input: {
+    outTradeNo: string
+    outRefundNo: string
+    amountCents: number
+    totalCents: number
+    reason?: string
+  }): Promise<{ refundId?: string; status: string }> {
+    const data = await this.request<{ refund_id?: string; status?: string }>(
+      'POST',
+      '/v3/refund/domestic/refunds',
+      {
+        out_trade_no: input.outTradeNo,
+        out_refund_no: input.outRefundNo,
+        reason: input.reason || '用户退款',
+        notify_url: this.config.refundNotifyUrl || this.config.notifyUrl,
+        amount: {
+          refund: input.amountCents,
+          total: input.totalCents,
+          currency: 'CNY'
+        }
+      }
+    )
+    return {
+      refundId: data.refund_id,
+      status: String(data.status || 'PROCESSING')
+    }
+  }
+
   async queryOrder(orderId: string): Promise<WechatQueryResult> {
     const data = await this.request<{
       trade_state: string
@@ -330,7 +373,18 @@ export class WechatPayClient {
         amountCents: Number(
           (decrypted.amount as { total?: number } | undefined)?.total ?? NaN
         ),
+        totalAmountCents: Number(
+          (decrypted.amount as { total?: number } | undefined)?.total ?? NaN
+        ),
+        refundAmountCents: Number(
+          (decrypted.amount as { refund?: number } | undefined)?.refund ?? NaN
+        ),
         outTradeNo: typeof decrypted.out_trade_no === 'string' ? decrypted.out_trade_no : undefined,
+        outRefundNo:
+          typeof decrypted.out_refund_no === 'string' ? decrypted.out_refund_no : undefined,
+        refundId: typeof decrypted.refund_id === 'string' ? decrypted.refund_id : undefined,
+        refundStatus:
+          typeof decrypted.refund_status === 'string' ? decrypted.refund_status : undefined,
         transactionId:
           typeof decrypted.transaction_id === 'string' ? decrypted.transaction_id : undefined,
         tradeState: typeof decrypted.trade_state === 'string' ? decrypted.trade_state : undefined,

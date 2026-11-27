@@ -9,6 +9,7 @@ import {
   wechatPayBodySchema
 } from '../validation/schemas'
 import {
+  closeOrderHandler,
   createOrderHandler,
   getOrderHandler,
   listOrdersHandler,
@@ -22,6 +23,8 @@ const router = Router()
 
 router.get('/plans', asyncHandler(listPlansHandler))
 router.post('/wechat/notify', asyncHandler(wechatNotifyHandler))
+// 退款回调可以复用同一个处理入口；微信商户平台可配置独立 URL。
+router.post('/wechat/refund-notify', asyncHandler(wechatNotifyHandler))
 router.use(authMiddleware)
 router.get('/orders', asyncHandler(listOrdersHandler))
 router.post('/orders', validateBody(createPaymentOrderBodySchema), asyncHandler(createOrderHandler))
@@ -35,6 +38,11 @@ router.post(
   validateParams(paymentOrderParamsSchema),
   validateBody(wechatPayBodySchema),
   asyncHandler(wechatPayHandler)
+)
+router.post(
+  '/orders/:id/close',
+  validateParams(paymentOrderParamsSchema),
+  asyncHandler(closeOrderHandler)
 )
 router.post('/orders/:id/pay', validateBody(payOrderBodySchema), asyncHandler(payOrderHandler))
 

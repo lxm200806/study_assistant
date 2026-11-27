@@ -4,6 +4,7 @@ import { auditAdminAction, listAdminAudit } from '../services/audit.service'
 import { addCredits, getEntitlements, grantPermissions, revokePermissions } from '../entitlements/entitlement.service'
 import { PERMISSIONS_CATALOG } from '../entitlements/permissions'
 import prisma from '../prisma/client'
+import { refundPaymentOrder } from '../services/billing.service'
 import { internalError } from '../utils/http-errors'
 import { validatedParams, validatedQuery } from '../validation/validate'
 import type {
@@ -13,7 +14,9 @@ import type {
   AdminGrantEntitlementBody,
   AdminMissingWordsQuery,
   AdminPlanPatchBody,
+  AdminRefundOrderBody,
   AdminRevokeEntitlementBody,
+  PaymentOrderParams,
   PlanCodeParams
 } from '../validation/schemas'
 
@@ -182,6 +185,44 @@ export async function grantCreditsHandler(req: Request, res: Response) {
 
     res.status(200).json({ success: true, data: { balance } })
   } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function refundOrderHandler(req: Request, res: Response) {
+  try {
+    const { id } = validatedParams<PaymentOrderParams>(res)
+    const body = req.body as AdminRefundOrderBody
+    const refund = await refundPaymentOrder(id, body)
+    await auditAdminAction({
+      actorId: req.userId,
+      action: 'admin.billing.order.refund',
+      target: refund.userId,
+      detail: {
+        orderId: id,
+        refundId: refund.id,
+        amountCents: refund.amountCents,
+        status: refund.status,
+        reason: refund.reason
+      },
+      ip: req.ip
+    })
+
+    res.status(200).json({ success: true, data: refund })
+  } catch (error) {
+    const message = (error as Error).message
+    if (message === 'ORDER_NOT_FOUND') {
+      return res.status(404).json({ success: false, error: message })
+    }
+    if (message === 'ORDER_NOT_REFUNDABLE' || message === 'REFUND_AMOUNT_EXCEEDED') {
+      return res.status(409).json({ success: false, error: message })
+    }
+    if (message === 'INVALID_REFUND_AMOUNT' || message === 'REFUND_PROVIDER_UNSUPPORTED') {
+      return res.status(400).json({ success: false, error: message })
+    }
+    if ((error as { status?: number }).status) {
+      return res.status(502).json({ success: false, error: message })
+    }
     internalError(res, error)
   }
 }

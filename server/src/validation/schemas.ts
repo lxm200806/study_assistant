@@ -123,6 +123,12 @@ export const planCodeParamsSchema = z.object({
   code: z.string().trim().min(1).max(64)
 })
 
+/** 管理员退款；amountCents 留空表示退订单剩余可退金额。 */
+export const adminRefundOrderBodySchema = z.object({
+  amountCents: z.number().int().min(1).max(100_000_000).optional(),
+  reason: z.string().trim().max(200).optional()
+})
+
 export const adminGrantCreditsBodySchema = z
   .object({
     accountId: z.string().trim().min(1).optional(),
@@ -487,6 +493,7 @@ export type AdminGrantEntitlementBody = z.infer<typeof adminGrantEntitlementBody
 export type AdminRevokeEntitlementBody = z.infer<typeof adminRevokeEntitlementBodySchema>
 export type AdminPlanPatchBody = z.infer<typeof adminPlanPatchBodySchema>
 export type AdminGrantCreditsBody = z.infer<typeof adminGrantCreditsBodySchema>
+export type AdminRefundOrderBody = z.infer<typeof adminRefundOrderBodySchema>
 export type PlanCodeParams = z.infer<typeof planCodeParamsSchema>
 export type RefreshBody = z.infer<typeof refreshBodySchema>
 export type SetActiveStudentBody = z.infer<typeof setActiveStudentBodySchema>

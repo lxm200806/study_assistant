@@ -1,6 +1,7 @@
 import type { Request, Response } from 'express'
 import QRCode from 'qrcode'
 import {
+  closePaymentOrder,
   createPaymentOrder,
   createWechatPayment,
   getPaymentOrder,
@@ -17,7 +18,13 @@ function errorStatus(message: string): number {
   if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' || message === 'WECHAT_PAY_NOT_CONFIGURED') {
     return 503
   }
-  if (message === 'ORDER_ALREADY_PAID') return 409
+  if (
+    message === 'ORDER_ALREADY_PAID' ||
+    message === 'ORDER_EXPIRED' ||
+    message === 'ORDER_NOT_PAYABLE'
+  ) {
+    return 409
+  }
   if (message === 'MOCK_PAYMENT_DISABLED' || message === 'WECHAT_PAY_NOT_ENABLED') return 400
   return 400
 }
@@ -56,6 +63,17 @@ export async function getOrderHandler(req: Request, res: Response) {
   try {
     const { id } = validatedParams<PaymentOrderParams>(res)
     const order = await getPaymentOrder(req.userId!, id)
+    res.json({ success: true, data: order })
+  } catch (error) {
+    const message = (error as Error).message
+    res.status(errorStatus(message)).json({ success: false, error: message })
+  }
+}
+
+export async function closeOrderHandler(req: Request, res: Response) {
+  try {
+    const { id } = validatedParams<PaymentOrderParams>(res)
+    const order = await closePaymentOrder(req.userId!, id)
     res.json({ success: true, data: order })
   } catch (error) {
     const message = (error as Error).message

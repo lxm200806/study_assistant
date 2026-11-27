@@ -10,6 +10,7 @@ import {
   grantEntitlementsHandler,
   listPlansAdminHandler,
   patchPlanHandler,
+  refundOrderHandler,
   revokeEntitlementsHandler
 } from '../controllers/admin.controller'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
@@ -20,7 +21,9 @@ import {
   adminGrantEntitlementBodySchema,
   adminMissingWordsQuerySchema,
   adminPlanPatchBodySchema,
+  adminRefundOrderBodySchema,
   adminRevokeEntitlementBodySchema,
+  paymentOrderParamsSchema,
   planCodeParamsSchema
 } from '../validation/schemas'
 
@@ -53,6 +56,12 @@ router.post(
   '/credits/grant',
   validateBody(adminGrantCreditsBodySchema),
   grantCreditsHandler
+)
+router.post(
+  '/billing/orders/:id/refund',
+  validateParams(paymentOrderParamsSchema),
+  validateBody(adminRefundOrderBodySchema),
+  refundOrderHandler
 )
 
 export default router

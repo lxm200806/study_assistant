@@ -4452,6 +4452,58 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/billing/orders/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 关闭未支付会员订单（微信单同步关单） */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BillingOrderResponse"];
+                    };
+                };
+                /** @description 订单不存在 */
+                404: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 订单已支付 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/billing/orders/{id}/pay": {
         parameters: {
             query?: never;
@@ -5120,13 +5172,18 @@ export interface components {
                 planCode: string;
                 amountCents: number;
                 /** @enum {string} */
-                status: "pending" | "paid";
+                status: "pending" | "paid" | "closed";
                 provider: string;
                 providerOrderId: string | null;
                 outTradeNo?: string | null;
                 channel?: string | null;
                 payAppId?: string | null;
                 prepayId?: string | null;
+                codeUrl?: string | null;
+                h5Url?: string | null;
+                payExpiresAt?: string | null;
+                closedAt?: string | null;
+                refundedCents?: number;
                 planSnapshot?: {
                     [key: string]: unknown;
                 } | null;
@@ -5143,13 +5200,18 @@ export interface components {
                 planCode: string;
                 amountCents: number;
                 /** @enum {string} */
-                status: "pending" | "paid";
+                status: "pending" | "paid" | "closed";
                 provider: string;
                 providerOrderId: string | null;
                 outTradeNo?: string | null;
                 channel?: string | null;
                 payAppId?: string | null;
                 prepayId?: string | null;
+                codeUrl?: string | null;
+                h5Url?: string | null;
+                payExpiresAt?: string | null;
+                closedAt?: string | null;
+                refundedCents?: number;
                 planSnapshot?: {
                     [key: string]: unknown;
                 } | null;
