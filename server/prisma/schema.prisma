@@ -16,6 +16,7 @@ model User {
   plan             String         @default("free")
   planExpiresAt    DateTime?
   paymentOrders    PaymentOrder[]
+  paymentRefunds   PaymentRefund[]
   pushTokens       PushToken[]
   wxOpenId         String?        @unique
   hasOnboarded     Boolean        @default(false)
@@ -820,16 +821,48 @@ model PaymentOrder {
   /// 拉起支付使用的 appid（区别于登录 appid）
   payAppId        String?
   prepayId        String?
+  codeUrl         String?
+  h5Url           String?
+  payExpiresAt    DateTime?
+  closedAt        DateTime?
+  /// 已退款/退款中金额（发起时预占，失败释放），达到 amountCents 视为全额退款
+  refundedCents   Int       @default(0)
   /// 下单时的套餐与权限快照，避免后续改价/改权限影响已支付订单
   planSnapshot    Json?
   createdAt       DateTime  @default(now())
   paidAt          DateTime?
 
-  user User           @relation(fields: [userId], references: [id], onDelete: Cascade)
-  plan MembershipPlan @relation(fields: [planCode], references: [code])
+  user    User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan    MembershipPlan  @relation(fields: [planCode], references: [code])
+  refunds PaymentRefund[]
 
   @@index([userId, createdAt])
+  @@index([status, createdAt])
   @@map("payment_orders")
+}
+
+/// 退款单。网页版微信支付先落 processing，回调成功后置 succeeded，失败/关闭置 failed。
+model PaymentRefund {
+  id               String    @id @default(uuid())
+  orderId          String
+  userId           String
+  outRefundNo      String    @unique
+  amountCents      Int
+  /// processing / succeeded / failed
+  status           String    @default("processing")
+  provider         String    @default("wechat")
+  providerRefundId String?
+  reason           String    @default("")
+  failureReason    String    @default("")
+  createdAt        DateTime  @default(now())
+  succeededAt      DateTime?
+
+  order PaymentOrder @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  user  User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([orderId])
+  @@index([userId, createdAt])
+  @@map("payment_refunds")
 }
 
 // App/小程序推送 token；真实下发由 APNs/FCM/厂商服务完成。

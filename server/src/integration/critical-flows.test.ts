@@ -843,6 +843,40 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(booksGrant).toBeTruthy()
   })
 
+  it('refunds a paid order through the admin API and revokes its entitlements', async () => {
+    const plans = await api.get('/api/billing/plans')
+    const planCode = plans.body.data.find(
+      (plan: { code: string }) => plan.code === 'english_core_month'
+    )?.code
+    expect(planCode).toBeTruthy()
+
+    const created = await authed(api.post('/api/billing/orders')).send({ planCode })
+    expect(created.status).toBe(201)
+    const orderId = created.body.data.id as string
+
+    const paid = await authed(api.post(`/api/billing/orders/${orderId}/pay`)).send({})
+    expect(paid.status).toBe(200)
+
+    const refunded = await authed(
+      api.post(`/api/admin/billing/orders/${orderId}/refund`)
+    ).send({ reason: '集成测试退款' })
+    expect(refunded.status).toBe(200)
+    expect(refunded.body.data.status).toBe('succeeded')
+    expect(refunded.body.data.amountCents).toBe(paid.body.data.amountCents)
+
+    const order = await prisma.paymentOrder.findUnique({ where: { id: orderId } })
+    expect(order?.refundedCents).toBe(order?.amountCents)
+
+    const subscription = await prisma.subscription.findFirst({
+      where: { orderId, accountId: accountUserId }
+    })
+    expect(subscription?.status).toBe('canceled')
+    const grants = await prisma.entitlementGrant.count({
+      where: { accountId: accountUserId, sourceId: subscription?.id || '' }
+    })
+    expect(grants).toBe(0)
+  })
+
   it('adds AI credits when purchasing a credit pack', async () => {
     await prisma.membershipPlan.update({
       where: { code: 'ai_voice_pack_small' },

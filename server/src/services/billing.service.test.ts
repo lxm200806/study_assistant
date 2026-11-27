@@ -5,11 +5,23 @@ const prismaMock = vi.hoisted(() => ({
   paymentOrder: {
     create: vi.fn(),
     findFirst: vi.fn(),
+    findMany: vi.fn(),
     findUnique: vi.fn(),
+    update: vi.fn(),
     updateMany: vi.fn(),
     findUniqueOrThrow: vi.fn()
   },
-  user: { findUniqueOrThrow: vi.fn(), update: vi.fn() },
+  paymentRefund: {
+    create: vi.fn(),
+    findUnique: vi.fn(),
+    update: vi.fn(),
+    updateMany: vi.fn()
+  },
+  subscription: { findMany: vi.fn(), updateMany: vi.fn() },
+  entitlementGrant: { findMany: vi.fn(), deleteMany: vi.fn() },
+  creditLedger: { aggregate: vi.fn() },
+  creditWallet: { findUnique: vi.fn() },
+  user: { findUniqueOrThrow: vi.fn(), update: vi.fn(), updateMany: vi.fn() },
   $transaction: vi.fn()
 }))
 
@@ -18,7 +30,8 @@ const seedMock = vi.hoisted(() => ({
 }))
 
 const activationMock = vi.hoisted(() => ({
-  activatePlanInTx: vi.fn()
+  activatePlanInTx: vi.fn(),
+  addCreditsInTx: vi.fn()
 }))
 
 vi.mock('../prisma/client', () => ({ default: prismaMock }))
@@ -26,11 +39,14 @@ vi.mock('../entitlements/seed', () => seedMock)
 vi.mock('../entitlements/entitlement.service', () => activationMock)
 
 import {
+  closePaymentOrder,
   createPaymentOrder,
   listBillingPlans,
   payPaymentOrder,
+  refundPaymentOrder,
   resolvePaymentProvider
 } from './billing.service'
+import { resetWechatPayClient } from './wechat-pay.service'
 
 function plan(overrides: Record<string, unknown> = {}) {
   return {
@@ -57,6 +73,7 @@ beforeEach(() => {
   vi.stubEnv('ALLOW_MOCK_PAYMENT', 'false')
   seedMock.seedEntitlementCatalogOnce.mockResolvedValue(undefined)
   activationMock.activatePlanInTx.mockResolvedValue('sub-1')
+  resetWechatPayClient()
 })
 
 afterEach(() => {
@@ -206,6 +223,228 @@ describe('payment orders', () => {
         kind: 'subscription'
       }),
       expect.objectContaining({ orderId: 'order-1', source: 'order' })
+    )
+  })
+})
+
+describe('payment order lifecycle', () => {
+  it('reuses a pending order that is still within the pay window', async () => {
+    prismaMock.membershipPlan.findFirst.mockResolvedValue(plan())
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 0 })
+    prismaMock.paymentOrder.findFirst.mockResolvedValue({ id: 'order-1', status: 'pending' })
+
+    const order = await createPaymentOrder('u1', 'english_core_month')
+
+    expect(order).toEqual({ id: 'order-1', status: 'pending' })
+    expect(prismaMock.paymentOrder.create).not.toHaveBeenCalled()
+  })
+
+  it('closes expired pending orders before creating a new one', async () => {
+    prismaMock.membershipPlan.findFirst.mockResolvedValue(plan())
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(null)
+    prismaMock.paymentOrder.create.mockResolvedValue({ id: 'order-2' })
+
+    await createPaymentOrder('u1', 'english_core_month')
+
+    expect(prismaMock.paymentOrder.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({
+          status: 'pending',
+          payExpiresAt: { not: null, lte: expect.any(Date) }
+        }),
+        data: expect.objectContaining({ status: 'closed' })
+      })
+    )
+    expect(prismaMock.paymentOrder.create).toHaveBeenCalledWith(
+      expect.objectContaining({
+        data: expect.objectContaining({ payExpiresAt: expect.any(Date) })
+      })
+    )
+  })
+
+  it('closes a pending order', async () => {
+    const pending = {
+      id: 'order-1',
+      status: 'pending',
+      provider: 'mock',
+      plan: plan(),
+      planSnapshot: null
+    }
+    prismaMock.paymentOrder.findFirst
+      .mockResolvedValueOnce(pending)
+      .mockResolvedValueOnce({ ...pending, status: 'closed' })
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 1 })
+
+    const order = await closePaymentOrder('u1', 'order-1')
+
+    expect(order.status).toBe('closed')
+    expect(prismaMock.paymentOrder.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: { id: 'order-1', status: 'pending' },
+        data: expect.objectContaining({ status: 'closed' })
+      })
+    )
+  })
+
+  it('refuses to close a paid order', async () => {
+    prismaMock.paymentOrder.findFirst.mockResolvedValue({ id: 'order-1', status: 'paid' })
+
+    await expect(closePaymentOrder('u1', 'order-1')).rejects.toThrow('ORDER_ALREADY_PAID')
+    expect(prismaMock.paymentOrder.updateMany).not.toHaveBeenCalled()
+  })
+})
+
+describe('refunds', () => {
+  function paidOrder(overrides: Record<string, unknown> = {}) {
+    return {
+      id: 'order-1',
+      userId: 'u1',
+      status: 'paid',
+      provider: 'mock',
+      amountCents: 2_990,
+      refundedCents: 0,
+      outTradeNo: null,
+      planCode: 'english_core_month',
+      plan: plan(),
+      planSnapshot: null,
+      ...overrides
+    }
+  }
+
+  function processingRefund(overrides: Record<string, unknown> = {}) {
+    return {
+      id: 'refund-1',
+      orderId: 'order-1',
+      userId: 'u1',
+      outRefundNo: 'refund-no-1',
+      amountCents: 2_990,
+      status: 'processing',
+      provider: 'mock',
+      providerRefundId: null,
+      reason: '',
+      ...overrides
+    }
+  }
+
+  it('completes a full mock refund and revokes the order entitlements', async () => {
+    const order = paidOrder()
+    const refund = processingRefund()
+    prismaMock.paymentOrder.findUnique
+      .mockResolvedValueOnce(order)
+      .mockResolvedValueOnce({ ...order, refundedCents: 2_990 })
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.paymentRefund.create.mockResolvedValue(refund)
+    prismaMock.paymentRefund.findUnique
+      .mockResolvedValueOnce(refund)
+      .mockResolvedValueOnce({ ...refund, status: 'succeeded', order })
+    prismaMock.paymentRefund.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.subscription.findMany.mockResolvedValue([{ id: 'sub-1' }])
+    prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.entitlementGrant.deleteMany.mockResolvedValue({ count: 1 })
+    prismaMock.entitlementGrant.findMany.mockResolvedValue([])
+    prismaMock.creditLedger.aggregate.mockResolvedValue({ _sum: { delta: null } })
+    prismaMock.user.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.$transaction.mockImplementation(async (callback: (tx: unknown) => unknown) =>
+      callback(prismaMock)
+    )
+
+    const result = await refundPaymentOrder('order-1', { reason: '测试退款' })
+
+    expect(result.status).toBe('succeeded')
+    expect(prismaMock.paymentOrder.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ data: { refundedCents: { increment: 2_990 } } })
+    )
+    expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ data: { status: 'canceled' } })
+    )
+    expect(prismaMock.entitlementGrant.deleteMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({ sourceId: { in: ['sub-1'] } })
+      })
+    )
+    expect(prismaMock.user.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ data: { plan: 'free', planExpiresAt: null } })
+    )
+    expect(activationMock.addCreditsInTx).not.toHaveBeenCalled()
+  })
+
+  it('does not revoke entitlements for a partial refund', async () => {
+    const order = paidOrder()
+    const refund = processingRefund({ amountCents: 1_000 })
+    prismaMock.paymentOrder.findUnique
+      .mockResolvedValueOnce(order)
+      .mockResolvedValueOnce({ ...order, refundedCents: 1_000 })
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.paymentRefund.create.mockResolvedValue(refund)
+    prismaMock.paymentRefund.findUnique
+      .mockResolvedValueOnce(refund)
+      .mockResolvedValueOnce({ ...refund, status: 'succeeded', order })
+    prismaMock.paymentRefund.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.$transaction.mockImplementation(async (callback: (tx: unknown) => unknown) =>
+      callback(prismaMock)
+    )
+
+    const result = await refundPaymentOrder('order-1', { amountCents: 1_000 })
+
+    expect(result.status).toBe('succeeded')
+    expect(prismaMock.subscription.findMany).not.toHaveBeenCalled()
+    expect(prismaMock.user.updateMany).not.toHaveBeenCalled()
+  })
+
+  it('rejects a refund larger than the remaining amount', async () => {
+    prismaMock.paymentOrder.findUnique.mockResolvedValue(paidOrder({ refundedCents: 2_000 }))
+
+    await expect(refundPaymentOrder('order-1', { amountCents: 1_000 })).rejects.toThrow(
+      'REFUND_AMOUNT_EXCEEDED'
+    )
+    expect(prismaMock.$transaction).not.toHaveBeenCalled()
+  })
+
+  it('refuses to refund an unpaid order', async () => {
+    prismaMock.paymentOrder.findUnique.mockResolvedValue(paidOrder({ status: 'pending' }))
+
+    await expect(refundPaymentOrder('order-1')).rejects.toThrow('ORDER_NOT_REFUNDABLE')
+    expect(prismaMock.$transaction).not.toHaveBeenCalled()
+  })
+
+  it('releases the reserved amount when WeChat rejects the refund request', async () => {
+    for (const key of [
+      'WECHAT_PAY_MCHID',
+      'WECHAT_PAY_APPID',
+      'WECHAT_PAY_API_V3_KEY',
+      'WECHAT_PAY_MCH_SERIAL_NO',
+      'WECHAT_PAY_PRIVATE_KEY',
+      'WECHAT_PAY_PRIVATE_KEY_PATH',
+      'WECHAT_PAY_NOTIFY_URL',
+      'WECHAT_PAY_PLATFORM_CERTS',
+      'WECHAT_PAY_PLATFORM_CERTS_PATH',
+      'WECHAT_PAY_PLATFORM_CERT',
+      'WECHAT_PAY_PLATFORM_SERIAL'
+    ]) {
+      vi.stubEnv(key, '')
+    }
+
+    const order = paidOrder({ provider: 'wechat', outTradeNo: 'trade-1' })
+    const refund = processingRefund({ provider: 'wechat', amountCents: 500 })
+    prismaMock.paymentOrder.findUnique.mockResolvedValue(order)
+    prismaMock.paymentOrder.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.paymentRefund.create.mockResolvedValue(refund)
+    prismaMock.paymentRefund.findUnique.mockResolvedValue(refund)
+    prismaMock.paymentRefund.updateMany.mockResolvedValue({ count: 1 })
+    prismaMock.$transaction.mockImplementation(async (callback: (tx: unknown) => unknown) =>
+      callback(prismaMock)
+    )
+
+    await expect(refundPaymentOrder('order-1', { amountCents: 500 })).rejects.toMatchObject({
+      code: 'WECHAT_PAY_NOT_CONFIGURED'
+    })
+
+    expect(prismaMock.paymentRefund.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ data: expect.objectContaining({ status: 'failed' }) })
+    )
+    expect(prismaMock.paymentOrder.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ data: { refundedCents: { decrement: 500 } } })
     )
   })
 })

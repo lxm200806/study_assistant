@@ -1451,6 +1451,20 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'post',
+  path: '/api/billing/orders/{id}/close',
+  tags: ['billing'],
+  summary: '关闭未支付会员订单（微信单同步关单）',
+  security: [{ bearerAuth: [] }],
+  request: { params: paymentOrderParams },
+  responses: {
+    200: success(billingOrderResponse),
+    404: { description: '订单不存在' },
+    409: { description: '订单已支付' }
+  }
+})
+
+registry.registerPath({
+  method: 'post',
   path: '/api/billing/orders/{id}/pay',
   tags: ['billing'],
   summary: '支付会员订单（仅 mock 渠道；微信走回调/查询）',

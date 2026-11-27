@@ -92,7 +92,7 @@ UsageCounter / CreditWallet（次数、AI 点数）
 
 - 同 `groupKey` 的套餐续费从当前到期时间继续延长。
 - 已支付订单幂等，不重复授权。
-- 退款/撤销：按 `sourceType/sourceId` 删除授权并调整订阅状态（真实支付接入后补全自动流程）。
+- 退款/撤销：全额退款成功后按 `sourceType/sourceId` 删除该订单的授权、取消对应订阅并扣回点数；操作入口为 `POST /api/admin/billing/orders/:id/refund`。只撤销该订单自身的订阅/授权；同一 `groupKey` 后续叠加购买的到期时间不做回拨，需要严格退款政策时人工调整。
 - AI 点数包：订单支付后写 `credit_wallets` + `credit_ledger`，并授予 `ai.chat.voice` 等权限。
 
 ## 如何启用语文/数学/SVIP/AI 包
@@ -104,7 +104,7 @@ UsageCounter / CreditWallet（次数、AI 点数）
 
 ## 当前未完成
 
-- 网页版微信支付已接入（Native/H5、回调验签、状态查询）；支付宝/IAP、小程序/App 微信支付、退款/对账尚未接入。
+- 网页版微信支付已接入（Native/H5、回调验签、状态查询、关单、管理员退款与权益撤销）；支付宝/IAP、小程序/App 微信支付、对账尚未接入。
 - AI 语音陪聊本身（权限、点数、界面已预留）。
 - 内容级免费/付费拆分（目前 `free` 套餐权限是账号级；词书用 `Book.isFree` 控制）。
 - 单本词书购买入口（`UserBookUnlock` 已有表，未接购买流程）。

@@ -38,6 +38,10 @@ WECHAT_PAY_PLATFORM_CERTS_PATH=./certs/platform-certs.json
 WECHAT_PAY_H5_APP_NAME=学习助手
 WECHAT_PAY_H5_APP_URL=https://your-domain
 WECHAT_PAY_H5_REDIRECT_URL=https://your-domain/#/pages/membership/membership
+
+# 可选：退款回调地址；留空时复用 WECHAT_PAY_NOTIFY_URL
+# 同一个回调入口按 event_type 区分支付与退款事件
+WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notify
 ```
 
 `platform-certs.json` 格式：
@@ -70,6 +74,31 @@ WECHAT_PAY_H5_REDIRECT_URL=https://your-domain/#/pages/membership/membership
 - 回调会校验时间戳（5 分钟内），防重放。
 - 回调和轮询都调用同一个幂等 `fulfillPaymentOrder`，重复通知不会重复授权。
 - `/api/billing/orders/:id/pay` 仅供 mock 渠道；微信支付下会拒绝。
+
+## 订单有效期与关单
+
+- 创建订单时写入 `payExpiresAt`（默认 2 小时）；同一账号、套餐、渠道的未过期 pending 订单会直接复用，避免重复下单。
+- 超过有效期后再次下单会把旧单落库为 `closed`；持有旧二维码的支付请求微信侧也会过期。
+- 用户可主动关单：`POST /api/billing/orders/:id/close`。微信订单会先调用关单接口；若微信返回已支付，则转为查询并补授权，不会误关已付款订单。
+- 查询 pending 微信订单时，微信返回 `CLOSED/REVOKED/PAYERROR` 或已过期仍 `NOTPAY` 都会本地置为 `closed`。
+- 如果本地已关单/过期但微信确认 `SUCCESS`，`fulfillPaymentOrder` 仍会补发权益（以资金到账为准）。
+
+## 退款
+
+退款由管理员发起（当前没有用户自助退款入口）：
+
+```text
+POST /api/admin/billing/orders/:id/refund
+  { "amountCents": 500, "reason": "用户申请退款" }
+```
+
+- `amountCents` 留空表示退剩余可退金额；支持多次部分退款，累计金额不能超过订单金额。
+- 发起时先在订单上预占 `refundedCents`，防止并发超退；退款失败/关闭时释放。
+- mock 订单立即成功，便于本地联调；微信订单调用 `/v3/refund/domestic/refunds` 后落 `processing`，由退款回调置 `succeeded`/`failed`。
+- 全额退款成功后自动撤销该订单带来的权益：取消对应 `Subscription`、删除其 `EntitlementGrant`、扣回点数套餐已发放的点数，并同步兼容字段 `User.plan`。
+- 部分退款不自动撤销权益，由运营按退款政策决定处理方式。
+- 退款回调 `REFUND.SUCCESS/CLOSED/ABNORMAL` 会校验商户号、退款单号、退款金额与原订单金额；回调幂等，重复通知不会重复扣减。
+- 若提交退款时遇到网络/微信 5xx，退款单保持 `processing`（微信按 `out_refund_no` 幂等，可人工核对后重试）；4xx/配置错误会置 `failed` 并释放额度。
 
 ## 前端
 
@@ -109,8 +138,9 @@ npx vitest run src/services/wechat-pay.service.test.ts
 
 - 商户请求签名
 - Native/H5 预支付参数
-- 微信订单查询
+- 微信订单查询与关单
+- 微信退款请求与退款回调字段解密
 - 回调解密与验签
 - 错误响应映射
 
-真实支付需要商户参数；建议先用最小金额测试退款/关闭订单（退款接口尚未接入）。
+真实支付需要商户参数；建议先用最小金额测试退款/关闭订单。管理员退款接口在 mock 渠道下可直接联调整套权益撤销流程。

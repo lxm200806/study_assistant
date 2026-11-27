@@ -30,6 +30,11 @@ export interface PaymentOrder {
   channel?: string | null
   payAppId?: string | null
   prepayId?: string | null
+  codeUrl?: string | null
+  h5Url?: string | null
+  payExpiresAt?: string | null
+  closedAt?: string | null
+  refundedCents?: number
   planSnapshot?: unknown
   createdAt: string
   paidAt?: string | null
@@ -52,6 +57,8 @@ export const billingAPI = {
   order: async (id: string) => request<PaymentOrder>(`/billing/orders/${id}`, 'GET'),
   wechatPay: async (id: string, channel: 'native' | 'h5') =>
     request<WechatPaymentData>(`/billing/orders/${id}/wechat-pay`, 'POST', { channel }),
+  closeOrder: async (id: string) =>
+    request<PaymentOrder>(`/billing/orders/${id}/close`, 'POST'),
   payOrder: async (id: string) =>
     request<PaymentOrder>(`/billing/orders/${id}/pay`, 'POST', { provider: 'mock' })
 }
