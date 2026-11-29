@@ -1,4 +1,5 @@
 import { computed, type Ref } from 'vue'
+import type { VocabularyExampleItem } from '@/types'
 import { liveMarks } from '@/utils/typing'
 import { EXAM_MODE_ORDER, LEARN_MODE_ORDER } from './exam-builder'
 import type {
@@ -41,6 +42,7 @@ interface Options {
   correctCount: Ref<number>
   fullTranslation: Ref<string>
   showFullTranslation: Ref<boolean>
+  isH5: boolean
 }
 
 /** 练习页的派生展示状态；只读输入 refs，不改变练习流程。 */
@@ -195,22 +197,41 @@ export function useTypingPresentation(options: Options) {
     return currentWord.value.meaning
   })
 
+  /** H5 单词练习中心区顶部固定显示的汉语释义（听写时不显示） */
+  const promptMeaning = computed(() => currentWord.value?.meaning || '')
+  const showPromptMeaning = computed(
+    () =>
+      options.lane.value === 'words' &&
+      options.wordMode.value !== 'dictation' &&
+      !!currentWord.value?.meaning
+  )
+
   const firstLetter = computed(() => {
     if (showSpelling.value || options.hintLevel.value < 2) return ''
     return expectedText.value.trim().charAt(0)
   })
 
-  const exampleList = computed(() => {
+  const exampleItems = computed<VocabularyExampleItem[]>(() => {
     const word = currentWord.value
-    if (!word || options.lane.value !== 'words') return [] as string[]
-    const list = [...(word.examples || []), ...(word.example ? [word.example] : [])]
-      .map(item => item.trim())
-      .filter(Boolean)
-    return [...new Set(list)]
+    if (!word || options.lane.value !== 'words') return []
+    const items: VocabularyExampleItem[] = []
+    const seen = new Set<string>()
+    const push = (en: string, zh?: string, role: VocabularyExampleItem['role'] = 'basic') => {
+      const text = en.trim()
+      if (!text || seen.has(text)) return
+      seen.add(text)
+      items.push({ en: text, role, ...(zh?.trim() ? { zh: zh.trim() } : {}) })
+    }
+    for (const item of word.exampleItems || []) push(item.en, item.zh, item.role)
+    for (const en of word.examples || []) push(en, undefined, items.length ? 'exam' : 'basic')
+    if (word.example) push(word.example, undefined, items.length ? 'exam' : 'basic')
+    return items
   })
 
+  const exampleList = computed(() => exampleItems.value.map(item => item.en))
+
   const showExamplesPanel = computed(() => {
-    if (!exampleList.value.length) return false
+    if (!exampleItems.value.length) return false
     if (options.showResult.value || options.typingShowResult.value) return true
     if (options.wordMode.value === 'follow') return true
     if (options.wordMode.value === 'self' && options.selfVisible.value) return true
@@ -226,7 +247,7 @@ export function useTypingPresentation(options: Options) {
 
   const showAside = computed(
     () =>
-      !!currentWord.value?.englishMeaning ||
+      (!options.isH5 && !!currentWord.value?.englishMeaning) ||
       !!sentenceTranslation.value ||
       !!(options.showFullTranslation.value && options.fullTranslation.value) ||
       !!(
@@ -283,7 +304,10 @@ export function useTypingPresentation(options: Options) {
     showPhonetic,
     showMeaningLine,
     meaningLine,
+    promptMeaning,
+    showPromptMeaning,
     firstLetter,
+    exampleItems,
     exampleList,
     showExamplesPanel,
     sentenceTranslation,

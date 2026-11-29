@@ -96,5 +96,23 @@ describe('collectBookWordEntries', () => {
     const rows = collectBookWordEntries([{ word: 'apple', tags: ['kew-unit:u1'] }])
     expect(rows[0].meaning).toBe('苹果')
     expect(rows[0].examples[0]).toBe('I eat an apple.')
+    expect(rows[0].exampleItems[0]).toMatchObject({
+      en: 'I eat an apple.',
+      zh: '我吃一个苹果。',
+      role: 'basic'
+    })
+  })
+
+  it('keeps Chinese translations from structured book examples', () => {
+    const rows = collectBookWordEntries([
+      {
+        word: 'zzpairx',
+        meaning: '一对',
+        phonetic: '/peə/',
+        englishMeaning: 'two things together',
+        examples: [{ en: 'A zzpairx of shoes.', zh: '一双鞋。', role: 'basic' }]
+      }
+    ])
+    expect(rows[0].exampleItems[0]).toMatchObject({ en: 'A zzpairx of shoes.', zh: '一双鞋。' })
   })
 })

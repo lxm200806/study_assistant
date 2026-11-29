@@ -28,7 +28,7 @@ export const PC_CHROMELESS_PAGES = new Set([
   '/pages/admin/admin'
 ])
 
-export const PC_RAIL_WIDE = '224px'
+export const PC_RAIL_WIDE = '160px'
 export const PC_RAIL_NARROW = '72px'
 export const PC_MIN_WIDTH = 768
 

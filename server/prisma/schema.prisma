@@ -151,6 +151,8 @@ model BookVocabulary {
   englishMeaning   String   @default("")
   /// 这本书里该词的例句；多条时练习按天轮换。
   exampleSentences String[] @default([])
+  /// 例句及其中文翻译（[{ en, zh, role }]）。
+  exampleItems     Json?
 
   book Book       @relation(fields: [bookId], references: [id])
   word Vocabulary @relation(fields: [wordId], references: [id])

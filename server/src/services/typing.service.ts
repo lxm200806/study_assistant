@@ -7,6 +7,7 @@ import { getBookByCode } from './book.service'
 import { recordDailyStudy } from './daily-study.service'
 import { todayKey } from '../utils/date-key'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
+import type { WordExample } from '../data/vocabulary/types'
 import {
   mergeLexical,
   aggregateLearnerHistory,
@@ -36,6 +37,7 @@ export interface TypingWord {
   englishMeaning?: string
   example?: string
   examples?: string[]
+  exampleItems?: WordExample[]
   topic?: string
   tags?: string[]
   favorite: boolean
@@ -170,6 +172,7 @@ function toTypingWord(
     englishMeaning: formatted.englishMeaning,
     example: formatted.example,
     examples: formatted.examples,
+    exampleItems: formatted.exampleItems,
     topic: formatted.topic,
     tags: formatted.tags,
     note: meaning.note,

@@ -56,6 +56,22 @@ export function bookWordExamples(bv: {
   return real.length ? real : unique
 }
 
+/** Validate the JSON column from BookVocabulary.exampleItems. */
+function asWordExampleItems(raw: unknown): WordExample[] {
+  if (!Array.isArray(raw)) return []
+  const out: WordExample[] = []
+  for (const item of raw) {
+    if (!item || typeof item !== 'object') continue
+    const row = item as Record<string, unknown>
+    const en = typeof row.en === 'string' ? row.en.trim() : ''
+    if (!en) continue
+    const role = row.role === 'exam' || row.role === 'sense' ? row.role : 'basic'
+    const zh = typeof row.zh === 'string' && row.zh.trim() ? row.zh.trim() : undefined
+    out.push({ en, role, ...(zh ? { zh } : {}) })
+  }
+  return out
+}
+
 function cefrFromTags(tags?: string[]): string | undefined {
   const hit = (tags || []).find(t => t.startsWith('cefr:'))
   return hit ? hit.slice(5) : undefined
@@ -117,6 +133,7 @@ export function formatBookWord(
     meaning?: string | null
     englishMeaning?: string | null
     exampleSentences?: string[] | null
+    exampleItems?: unknown
     word: {
       id: string
       word: string
@@ -138,13 +155,19 @@ export function formatBookWord(
   const example = options?.rotate && examples.length && options.seed
     ? pickRotatedItem(examples, options.seed)
     : examples[0]
+  const storedItems = asWordExampleItems(bv.exampleItems)
+  const storedByEn = new Map(storedItems.map(item => [item.en, item]))
   const exampleItems =
     options?.exampleItems ||
-    examples.map((en, index) => ({
-      en,
-      role: (index === 0 ? 'basic' : 'exam') as WordExample['role'],
-      source: index === 0 ? 'book' : 'book'
-    }))
+    examples.map((en, index) => {
+      const hit = storedByEn.get(en)
+      return {
+        en,
+        role: hit?.role || ((index === 0 ? 'basic' : 'exam') as WordExample['role']),
+        source: index === 0 ? 'book' : 'book',
+        ...(hit?.zh ? { zh: hit.zh } : {})
+      }
+    })
   return formatWordForClient({
     ...bv.word,
     meaning: bv.meaning?.trim() || bv.word.meaning,

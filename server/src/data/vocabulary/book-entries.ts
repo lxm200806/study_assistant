@@ -1,4 +1,4 @@
-import type { WordData } from './types'
+import type { WordData, WordExample } from './types'
 import { asFlatSense, lookupSense, resolveSense, type GlobalSense } from './senses'
 
 export interface BookWordEntry {
@@ -7,6 +7,8 @@ export interface BookWordEntry {
   phonetic: string
   englishMeaning: string
   examples: string[]
+  /** 与 examples 对齐的例句条目，含中文翻译 */
+  exampleItems: WordExample[]
   emoji?: string
   contentType?: WordData['contentType']
   topic?: WordData['topic']
@@ -39,6 +41,25 @@ function collectExampleStrings(item: WordData): string[] {
   pushUnique(examples, item.exampleSentence)
   for (const extra of item.exampleSentences || []) pushUnique(examples, extra)
   return examples
+}
+
+function collectExampleItems(item: WordData): WordExample[] {
+  const byEn = new Map<string, WordExample>()
+  for (const entry of item.examples || []) {
+    const en = entry.en?.trim()
+    if (!en) continue
+    const zh = entry.zh?.trim()
+    byEn.set(en, {
+      en,
+      role: entry.role || 'basic',
+      ...(zh ? { zh } : {}),
+      ...(entry.senseKey ? { senseKey: entry.senseKey } : {})
+    })
+  }
+  return collectExampleStrings(item).map((en, index) => {
+    const hit = byEn.get(en)
+    return hit || { en, role: index === 0 ? 'basic' : 'exam' }
+  })
 }
 
 function mergeTags(item: WordData, base: string[] = []): string[] {
@@ -159,6 +180,7 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
         phonetic: item.phonetic || '',
         englishMeaning: item.englishMeaning || '',
         examples: collectExampleStrings(item),
+        exampleItems: collectExampleItems(item),
         emoji: item.emoji,
         contentType: item.contentType,
         topic: item.topics?.[0] || item.topic,
@@ -171,6 +193,14 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     }
 
     for (const ex of collectExampleStrings(item)) pushUnique(existing.examples, ex)
+    for (const ex of collectExampleItems(item)) {
+      const hit = existing.exampleItems.find(row => row.en === ex.en)
+      if (hit) {
+        if (!hit.zh && ex.zh) hit.zh = ex.zh
+      } else {
+        existing.exampleItems.push(ex)
+      }
+    }
     existing.meaning = joinUnique(existing.meaning, item.meaning)
     existing.englishMeaning = joinUnique(existing.englishMeaning, item.englishMeaning, '; ')
     existing.tags = mergeTags(item, existing.tags)

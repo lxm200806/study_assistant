@@ -62,7 +62,8 @@ function setup(
     answered: ref(initial.answered ?? []),
     correctCount: ref(initial.correctCount ?? 0),
     fullTranslation: ref(''),
-    showFullTranslation: ref(false)
+    showFullTranslation: ref(false),
+    isH5: false
   }
 
   return useTypingPresentation(refs)
