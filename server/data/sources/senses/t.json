@@ -759,15 +759,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "照顾"
+          "zh": "照顾；照料",
+          "en": "to look after someone or something and keep them safe or healthy"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She takes care of her little brother after school.",
+            "role": "basic",
+            "zh": "她放学后照顾她的弟弟。"
+          },
+          {
+            "en": "The nurses took good care of the patients during the night.",
+            "role": "ext",
+            "zh": "护士们在夜间悉心照料病人。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/teɪk keə(r) əv/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g5a-2026"
   },
   "take off": {

@@ -8801,15 +8801,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "摆放餐具"
+          "zh": "摆放餐具（准备用餐）",
+          "en": "to put plates, cutlery, etc. on a table before a meal"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Could you set the table for dinner?",
+            "role": "basic",
+            "zh": "你能摆好餐具准备吃晚饭吗？"
+          },
+          {
+            "en": "She set the table with care before the guests arrived.",
+            "role": "ext",
+            "zh": "客人到来之前，她仔细地摆好了餐具。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/set ðə ˈteɪbl/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "set up": {
@@ -39826,15 +39841,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "悉尼"
+          "zh": "悉尼（澳大利亚城市）",
+          "en": "the capital city of New South Wales, Australia, and the country's largest city"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Sydney is famous for its harbour and opera house.",
+            "role": "basic",
+            "zh": "悉尼以其海港和歌剧院而闻名。"
+          },
+          {
+            "en": "She moved to Sydney to study at university.",
+            "role": "ext",
+            "zh": "她搬到悉尼去上大学。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ˈsɪdni/"
     },
+    "topic": "city",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "symbol": {

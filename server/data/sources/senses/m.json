@@ -1377,15 +1377,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "铺床"
+          "zh": "铺床；整理床铺",
+          "en": "to arrange the sheets and covers on a bed neatly"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "I make the bed every morning.",
+            "role": "basic",
+            "zh": "我每天早上铺床。"
+          },
+          {
+            "en": "Please make the bed before the guests arrive.",
+            "role": "ext",
+            "zh": "客人到之前请把床铺好。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/meɪk ðə bed/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "make-up": {

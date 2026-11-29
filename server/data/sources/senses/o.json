@@ -2463,15 +2463,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "公司职员"
+          "zh": "公司职员；办公室工作人员",
+          "en": "a person who works in an office, especially in a clerical or administrative job"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She is an office worker in a large company.",
+            "role": "basic",
+            "zh": "她是一家大公司的办公室职员。"
+          },
+          {
+            "en": "Many office workers commute by subway every morning.",
+            "role": "ext",
+            "zh": "许多办公室职员每天早上乘地铁通勤。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ˈɒfɪs ˈwɜːkə(r)/"
+      "uk": "/ˈɒfɪs ˈwɜːkə(r)/",
+      "us": "/ˈɔːfɪs ˈwɜːrkər/"
     },
+    "topic": "work",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "officer": {

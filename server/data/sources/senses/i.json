@@ -4279,15 +4279,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "在课堂上"
+          "zh": "在课堂上；上课时",
+          "en": "during a lesson or while attending a class"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Please don't use your phone in class.",
+            "role": "basic",
+            "zh": "请不要在课堂上使用手机。"
+          },
+          {
+            "en": "Students are expected to participate actively in class.",
+            "role": "ext",
+            "zh": "学生应在课堂上积极参与。"
+          }
+        ],
+        "pos": "adv."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ɪn klɑːs/"
     },
+    "topic": "education",
+    "level": "A2",
     "origin": "seed:pep-g3b-2025"
   },
   "in front of": {

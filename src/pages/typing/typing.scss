@@ -40,6 +40,48 @@
   gap: 8px;
 }
 
+/* 口音/音色是次要设置：收成轻量文字开关，不抢主流程的视觉 */
+.accent-switch {
+  gap: 2px;
+  align-items: center;
+}
+
+.accent-switch .mini {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 2px 8px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--pc-text-3);
+}
+
+.accent-switch .mini.on {
+  background: var(--pc-accent-soft);
+  color: var(--pc-accent);
+  border-color: transparent;
+  font-weight: 650;
+}
+
+.accent-switch .mini:nth-child(3) {
+  position: relative;
+  margin-left: 9px;
+}
+
+.accent-switch .mini:nth-child(3)::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 50%;
+  width: 1px;
+  height: 12px;
+  transform: translateY(-50%);
+  background: var(--pc-border-strong);
+}
+
 .scope-chips {
   margin-top: -4px;
 }
@@ -49,7 +91,7 @@
   flex-wrap: nowrap;
   align-items: stretch;
   gap: 2px;
-  margin: 8px 0 4px;
+  margin: 4px 0 2px;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
@@ -57,7 +99,7 @@
 .rail-tab {
   position: relative;
   flex: 0 0 auto;
-  padding: 8px 12px 10px;
+  padding: 6px 12px 8px;
   border: none;
   background: transparent;
   color: var(--pc-text-3);
@@ -167,8 +209,8 @@
 }
 
 .examples-panel {
-  margin-top: 18px;
-  padding-top: 14px;
+  margin-top: 12px;
+  padding-top: 10px;
   border-top: 1px solid #e4dccf;
   text-align: left;
   width: 100%;
@@ -276,7 +318,7 @@
   background: var(--pc-surface-1);
   border-radius: 999px;
   overflow: hidden;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .progress-fill {
@@ -287,6 +329,8 @@
 
 .practice-h5 {
   max-width: 960px;
+  padding-top: 18px;
+  padding-bottom: 40px;
 }
 
 .prompt {
@@ -295,13 +339,31 @@
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  margin: 28px 0 12px;
+  margin: 20px 0 10px;
 }
 
 .prompt-h5 {
-  min-height: 280px;
+  /* 随窗口高度收缩，避免中间留白把例句/图例挤到首屏之外 */
+  min-height: clamp(160px, 26vh, 210px);
+  margin: 10px 0 8px;
   align-items: center;
   text-align: center;
+  /* 顶部对齐：输入行的位置不再随下方内容多少而上下浮动 */
+  justify-content: flex-start;
+}
+
+/* 题头固定一行，长标题截断，避免把输入行顶下去 */
+.prompt-h5 .kicker {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* 听写/默写的提示现在位于输入行下方 */
+.prompt-h5 .listen-mark,
+.prompt-h5 .big-word.meaning {
+  margin-top: 8px;
 }
 
 .prompt-h5 .kicker,
@@ -404,7 +466,7 @@ button.slim {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 14px;
+  margin-top: 10px;
 }
 
 .result {
@@ -437,7 +499,7 @@ button.slim {
 
 .legend {
   display: block;
-  margin-top: 28px;
+  margin-top: 16px;
 }
 
 .done .score,

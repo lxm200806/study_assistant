@@ -2774,15 +2774,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "有（have的第三人称单数）"
+          "zh": "有（have 的第三人称单数现在式）",
+          "en": "third-person singular present of have; used with he, she, it, or a singular noun to mean possesses, owns, or contains"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She has a new bike.",
+            "role": "basic",
+            "zh": "她有一辆新自行车。"
+          },
+          {
+            "en": "The city has many parks, and each has its own character.",
+            "role": "ext",
+            "zh": "这座城市有很多公园，每个公园都有自己的特色。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/hæz/"
     },
+    "topic": "daily",
+    "level": "A1",
     "origin": "seed:pep-g3b-2025"
   },
   "hassle": {
@@ -11967,15 +11982,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "快点；赶快"
+          "zh": "快点；赶快",
+          "en": "used to tell someone to move or act faster"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Hurry up, or we'll be late for school.",
+            "role": "basic",
+            "zh": "快点，不然我们上学要迟到了。"
+          },
+          {
+            "en": "You'd better hurry up if you want to catch the last train.",
+            "role": "ext",
+            "zh": "如果你想赶上最后一班火车，最好快点。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ˈhʌri ʌp/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "hurt": {

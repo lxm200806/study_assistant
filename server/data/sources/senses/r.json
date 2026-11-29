@@ -5808,15 +5808,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "小熊猫"
+          "zh": "小熊猫（一种红褐色、尾长的小型哺乳动物，产于喜马拉雅东部至中国西南）",
+          "en": "a small reddish-brown mammal with a long tail, native to the eastern Himalayas and southwestern China"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "The red panda is often confused with the giant panda.",
+            "role": "basic",
+            "zh": "小熊猫常被误认为大熊猫。"
+          },
+          {
+            "en": "Red pandas are endangered because their bamboo forest habitat is disappearing.",
+            "role": "ext",
+            "zh": "由于竹林栖息地不断消失，小熊猫正濒临灭绝。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/red ˈpændə/"
     },
+    "topic": "nature",
+    "level": "B1",
     "origin": "seed:pep-g3a-2024"
   },
   "redeem": {

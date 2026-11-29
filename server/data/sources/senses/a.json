@@ -33,15 +33,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "一盒；一箱"
+          "zh": "一盒；一箱",
+          "en": "a container filled with a particular quantity of something"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She bought a box of chocolates for her friend.",
+            "role": "basic",
+            "zh": "她给朋友买了一盒巧克力。"
+          },
+          {
+            "en": "He carried a box of books up the stairs.",
+            "role": "ext",
+            "zh": "他搬着一箱书上楼。"
+          }
+        ],
+        "pos": "phrase"
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ə bɒks əv/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "a few": {
@@ -103,15 +118,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "大量；许多"
+          "zh": "大量；许多",
+          "en": "a large number or amount of something"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "There are a lot of books on the desk.",
+            "role": "basic",
+            "zh": "桌子上有很多书。"
+          },
+          {
+            "en": "She spends a lot of time helping others, which makes her very popular.",
+            "role": "ext",
+            "zh": "她花很多时间帮助别人，这让她很受欢迎。"
+          }
+        ],
+        "pos": "phrase"
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ə lɒt əv/"
+      "uk": "/ə lɒt əv/",
+      "us": "/ə lɑːt əv/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "a.m.": {

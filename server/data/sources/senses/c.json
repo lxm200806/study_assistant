@@ -9966,15 +9966,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "筷子（常用复数）"
+          "zh": "筷子（常用复数）",
+          "en": "one of a pair of thin sticks used for eating food, especially in East Asia"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She picked up the noodles with a pair of chopsticks.",
+            "role": "basic",
+            "zh": "她用一双筷子夹起面条。"
+          },
+          {
+            "en": "In many Asian restaurants, chopsticks are provided instead of forks and knives.",
+            "role": "ext",
+            "zh": "在许多亚洲餐馆里，提供的是筷子而不是刀叉。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ˈtʃɒpstɪk/"
+      "uk": "/ˈtʃɒpstɪk/",
+      "us": "/ˈtʃɑːpstɪk/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "chopsticks": {
@@ -12479,15 +12495,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "收拾餐桌"
+          "zh": "收拾餐桌（把餐具、剩菜等从桌上清理走）",
+          "en": "to remove dishes, food, etc. from a table after a meal"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Please clear the table after dinner.",
+            "role": "basic",
+            "zh": "晚饭后请收拾餐桌。"
+          },
+          {
+            "en": "The waiter cleared the table as soon as the guests left.",
+            "role": "ext",
+            "zh": "客人一走，服务员就收拾了餐桌。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/klɪə(r) ðə ˈteɪbl/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "clearance": {

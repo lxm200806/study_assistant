@@ -5229,15 +5229,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "快递员"
+          "zh": "快递员；送货员",
+          "en": "a person whose job is to take goods, packages, or letters to customers"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "The delivery worker brought the package to my door.",
+            "role": "basic",
+            "zh": "快递员把包裹送到了我家门口。"
+          },
+          {
+            "en": "Delivery workers often have to deal with bad weather and tight schedules.",
+            "role": "ext",
+            "zh": "快递员常常不得不应对恶劣天气和紧张的时间安排。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/dɪˈlɪvəri ˈwɜːkə(r)/"
+      "uk": "/dɪˈlɪvəri ˈwɜːkə(r)/",
+      "us": "/dɪˈlɪvəri ˈwɜːrkər/"
     },
+    "topic": "work",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "delta": {
@@ -18379,15 +18395,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "不"
+          "zh": "不（do not 的缩略形式）",
+          "en": "contraction of do not"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "I don't like coffee.",
+            "role": "basic",
+            "zh": "我不喜欢咖啡。"
+          },
+          {
+            "en": "Don't worry; we still have plenty of time.",
+            "role": "ext",
+            "zh": "别担心，我们还有很多时间。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/dəʊnt/"
+      "uk": "/dəʊnt/",
+      "us": "/doʊnt/"
     },
+    "topic": "daily",
+    "level": "A1",
     "origin": "seed:pep-g3a-2024"
   },
   "donate": {

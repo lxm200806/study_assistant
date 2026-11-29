@@ -9894,15 +9894,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "莲"
+          "zh": "莲；荷花",
+          "en": "a plant that grows in water, with large round leaves and pink or white flowers"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "The lotus opens in the morning and closes in the afternoon.",
+            "role": "basic",
+            "zh": "荷花早晨开放，下午闭合。"
+          },
+          {
+            "en": "In many Asian cultures, the lotus is a symbol of purity and rebirth.",
+            "role": "ext",
+            "zh": "在许多亚洲文化中，莲花是纯洁与重生的象征。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ˈləʊtəs/"
+      "uk": "/ˈləʊtəs/",
+      "us": "/ˈloʊtəs/"
     },
+    "topic": "nature",
+    "level": "A2",
     "origin": "seed:pep-g5a-2026"
   },
   "loud": {
