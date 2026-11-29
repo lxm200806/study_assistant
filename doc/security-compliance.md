@@ -12,6 +12,7 @@
 - 账号导出 `GET /api/auth/account/export` 与注销 `POST /api/auth/account/delete`。
 - CORS 白名单、安全响应头、生产 HSTS、登录/注册/聊天/TTS/ASR 限流。
 - `/api/tts` 需要 access token（支持 `?token=`，因为音频元素不能设置 Authorization 头）。
+- 可选本地 TTS sidecar（`tts-service/`）只加入 Docker `internal` 网络/绑定 127.0.0.1，不发布 host 端口；可设置 `TTS_TOKEN` 让 sidecar 校验 Bearer token，请求文本有长度上限。
 - 管理端写操作审计 `admin_audit_logs`，通过 `GET /api/admin/audit` 查询。
 - 生产环境默认禁用 mock 支付：未配置真实 `PAYMENT_PROVIDER` 时会员下单/支付返回 503；仅在生产演示时可显式设置 `ALLOW_MOCK_PAYMENT=true`。
 - 请求参数 zod 校验；5xx 不返回内部细节。

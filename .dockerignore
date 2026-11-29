@@ -28,6 +28,13 @@ logs
 # Large local data not needed for image build
 server/data/sources
 server/data/tts-cache
+server/data/tts-export
+
+# Python TTS sidecar is built from its own ./tts-service context
+tts-service
+**/__pycache__
+*.py[cod]
+
 server/data/vocabulary/books/*-missing.txt
 
 # Test & dev only

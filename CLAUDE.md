@@ -9,7 +9,7 @@ Study Assistant (学习助手) is a Chinese-market learning app with two subject
 - **English**: vocabulary books (词书) and training/review, scheduled with FSRS.
 - **Chinese (语文)**: courses of dictation/recitation point cards (题卡), scheduled with SM-2.
 
-Frontend is UniApp 3 + Vue 3 + TypeScript + Pinia (H5 and WeChat mini-program). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `src/` frontend, `server/` API, `server/data/` vocabulary and Chinese content, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
+Frontend is UniApp 3 + Vue 3 + TypeScript + Pinia (H5 and WeChat mini-program). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `src/` frontend, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
 
 ## Commands
 
@@ -84,6 +84,21 @@ curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5173/api/books
 - The Vite build needs `NODE_OPTIONS=--require scripts/patch-os-ni.cjs`; `dev.mjs` injects it with forward slashes (backslashes get eaten when Node re-parses `NODE_OPTIONS`).
 - Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches the H5 build at `http://<lan-ip>:5173/` (current Wi-Fi IP: `192.168.31.245`; run `npm run build:app:lan` to auto-detect and inject the LAN API/asset URLs for App testing).
 - `.sh` files must stay LF. `.gitattributes` enforces `*.sh text eol=lf`; with `core.autocrlf=true` a stale CRLF checkout makes bash fail with `$'\r': command not found`.
+
+### Local TTS sidecar (optional)
+
+```bash
+cd tts-service
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements-base.txt -r requirements-kokoro.txt   # Windows
+# .venv/bin/pip install ...                                                               # macOS/Linux
+.venv/Scripts/python -m spacy download en_core_web_sm
+.venv/Scripts/python -m uvicorn app.main:app --host 127.0.0.1 --port 8020
+.venv/Scripts/python -m pytest tests -q          # fake backend, no model download
+.venv/Scripts/python -m ruff check app tests
+```
+
+Then set `TTS_PROVIDER=local` and `TTS_SERVICE_URL=http://127.0.0.1:8020` in `server/.env`, restart the API, and request `/api/tts`. For Qwen3-TTS install `requirements-qwen3.txt`, set `TTS_BACKEND=qwen3`, and use a GPU. Docker: `docker compose -f docker-compose.prod.yml --env-file .env.prod --profile tts up -d --build` (GPU override in `docker-compose.tts-gpu.yml`). Batch: `cd server && npm run tts:pregenerate -- --source all`. Full guide: `doc/tts-local.md`.
 
 ### Database
 
@@ -195,7 +210,7 @@ This is the most important cross-cutting concept:
 ### AI, TTS, ASR
 
 - Chat: `/api/chat/send` and `/api/chat/stream` (SSE, not WebSocket). The LLM is OpenAI-compatible, configured by `OPENAI_API_KEY`/`DEEPSEEK_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`; without a key a deterministic fallback reply is used. Chat context injects learner/book vocabulary; challenge mode records matched words.
-- TTS: `edge-tts-universal`, cached under `server/data/tts-cache` (gitignored), voice via `TTS_VOICE`.
+- TTS: `GET /api/tts?word=...` returns MP3, cached under `server/data/tts-cache` (gitignored). `TTS_PROVIDER=edge` (default) uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`. See `doc/tts-local.md`.
 - ASR: streaming session API; uses iFlytek (讯飞) when `XFYUN_*` is configured, otherwise a Whisper-compatible endpoint. Speech assessment is gated by `SPEECH_PASS_THRESHOLD`.
 
 ## Repo-specific notes

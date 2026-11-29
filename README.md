@@ -16,7 +16,7 @@
 | 输入校验 | zod + zod-to-openapi |
 | 可观测性 | request id + JSON 结构化日志 |
 | 学习算法 | ts-fsrs（英语）+ 自研 SM-2（语文） |
-| AI/语音 | OpenAI 兼容 LLM、Edge TTS、讯飞/Whisper ASR |
+| AI/语音 | OpenAI 兼容 LLM、Edge TTS、本地 Kokoro/Qwen3-TTS sidecar、讯飞/Whisper ASR |
 | 部署 | Docker Compose, Nginx |
 
 ## 会员与权限
@@ -37,7 +37,8 @@ server/src/entitlements/ 权限目录、套餐映射、订阅/授权与 AI 点�
 server/src/validation/  zod 入参校验与 OpenAPI 注册表
 server/prisma/       Prisma schema 与数据库迁移
 server/data/         英语词库、语文题卡等源数据与构建产物
-server/scripts/      词库导入、成语题卡构建、教材抽取
+server/scripts/      词库导入、成语题卡构建、教材抽取、TTS 批量生成
+tts-service/         可选 Python TTS sidecar（Kokoro-82M / Qwen3-TTS）
 scripts/             跨平台开发编排（dev.mjs）与数据库脚本
 deploy/              生产 Nginx 与 Web 镜像配置
 doc/                 壳层、主题、数据库表说明
@@ -133,6 +134,24 @@ npm run test:db
 npm run prisma:migrate
 npm run prisma:generate
 ```
+
+### 本地 TTS（可选）
+
+```bash
+cd tts-service
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements-base.txt -r requirements-kokoro.txt
+.venv/Scripts/python -m spacy download en_core_web_sm
+.venv/Scripts/python -m uvicorn app.main:app --host 127.0.0.1 --port 8020
+
+cd ../server
+npm run tts:pregenerate -- --source words --book pep-g3a-2024 --dry-run
+```
+
+在 `server/.env` 设置 `TTS_PROVIDER=local`、`TTS_SERVICE_URL=http://127.0.0.1:8020` 后重启 API。
+Kokoro-82M 可 CPU 运行；Qwen3-TTS 需要 GPU。Docker 使用
+`docker compose -f docker-compose.prod.yml --env-file .env.prod --profile tts up -d --build`。
+详见 [doc/tts-local.md](doc/tts-local.md)。
 
 ### API 契约
 

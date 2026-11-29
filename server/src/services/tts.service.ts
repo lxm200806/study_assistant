@@ -9,21 +9,40 @@ import {
   type TtsAccent,
   type TtsGender
 } from './tts-accent'
+import {
+  fallbackToEdgeEnabled,
+  getTtsProvider,
+  localCacheSuffix,
+  localVoiceForAccent,
+  synthesizeLocalAudio
+} from './tts-local'
 
-const CACHE_DIR = path.join(__dirname, '../../data/tts-cache')
-const MAX_CACHE_FILES = 3000
+const DEFAULT_CACHE_DIR = path.join(__dirname, '../../data/tts-cache')
+const DEFAULT_MAX_CACHE_FILES = 3000
 const PRUNE_EVERY_WRITES = 25
 
 const pendingJobs = new Map<string, Promise<string>>()
 let writesSincePrune = 0
 
+function cacheDir(): string {
+  const configured = process.env.TTS_CACHE_DIR?.trim()
+  return configured ? path.resolve(configured) : DEFAULT_CACHE_DIR
+}
+
+function maxCacheFiles(): number {
+  const value = Number(process.env.TTS_CACHE_MAX_FILES)
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : DEFAULT_MAX_CACHE_FILES
+}
+
 async function pruneCache(): Promise<void> {
   try {
-    const names = await fs.promises.readdir(CACHE_DIR)
-    if (names.length <= MAX_CACHE_FILES) return
+    const dir = cacheDir()
+    const limit = maxCacheFiles()
+    const names = await fs.promises.readdir(dir)
+    if (names.length <= limit) return
     const files = await Promise.all(
       names.map(async name => {
-        const fullPath = path.join(CACHE_DIR, name)
+        const fullPath = path.join(dir, name)
         const stat = await fs.promises.stat(fullPath).catch(() => null)
         return stat?.isFile() ? { fullPath, mtime: stat.mtimeMs } : null
       })
@@ -31,7 +50,7 @@ async function pruneCache(): Promise<void> {
     const removable = files
       .filter((item): item is { fullPath: string; mtime: number } => !!item)
       .sort((a, b) => a.mtime - b.mtime)
-    const removeCount = names.length - MAX_CACHE_FILES
+    const removeCount = names.length - limit
     for (const item of removable.slice(0, removeCount)) {
       await fs.promises.unlink(item.fullPath).catch(() => undefined)
     }
@@ -41,21 +60,46 @@ async function pruneCache(): Promise<void> {
 }
 
 function ensureCacheDir(): void {
-  if (!fs.existsSync(CACHE_DIR)) {
-    fs.mkdirSync(CACHE_DIR, { recursive: true })
+  const dir = cacheDir()
+  if (!fs.existsSync(dir)) {
+    fs.mkdirSync(dir, { recursive: true })
   }
 }
 
-function cacheFilePath(text: string, accent: TtsAccent, gender: TtsGender): string {
+function cacheFilePath(
+  text: string,
+  accent: TtsAccent,
+  gender: TtsGender,
+  suffix = cacheSuffix(accent, gender)
+): string {
   const trimmed = text.trim()
-  const suffix = cacheSuffix(accent, gender)
   if (trimmed.length <= 64 && /^[\w\s'.-]+$/i.test(trimmed)) {
     const safe = trimmed.toLowerCase().replace(/[^a-z0-9'.-]/gi, '_')
-    return path.join(CACHE_DIR, `${safe}${suffix}`)
+    return path.join(cacheDir(), `${safe}${suffix}`)
   }
   const hashSource = `${gender}\n${accent}\n${trimmed.toLowerCase()}`
   const hash = crypto.createHash('sha256').update(hashSource).digest('hex').slice(0, 32)
-  return path.join(CACHE_DIR, `h_${hash}${suffix}`)
+  return path.join(cacheDir(), `h_${hash}${suffix}`)
+}
+
+function getOrStartJob(filePath: string, job: () => Promise<void>): Promise<string> {
+  const existing = pendingJobs.get(filePath)
+  if (existing) return existing
+
+  const pending = job()
+    .then(() => filePath)
+    .finally(() => pendingJobs.delete(filePath))
+  pendingJobs.set(filePath, pending)
+  return pending
+}
+
+async function writeAudio(filePath: string, buffer: Buffer): Promise<void> {
+  await fs.promises.writeFile(filePath, buffer)
+  writesSincePrune += 1
+  if (writesSincePrune >= PRUNE_EVERY_WRITES) {
+    writesSincePrune = 0
+    void pruneCache()
+  }
 }
 
 async function fetchYoudaoAudio(text: string, accent: TtsAccent): Promise<Buffer> {
@@ -168,10 +212,9 @@ async function synthesizeEdge(text: string, voice: string): Promise<Buffer> {
   return buffer
 }
 
-async function synthesizeToFile(
+async function synthesizeEdgeToFile(
   text: string,
   filePath: string,
-  voice: string,
   accent: TtsAccent,
   gender: TtsGender
 ): Promise<void> {
@@ -193,52 +236,88 @@ async function synthesizeToFile(
           buffer = await fetchYoudaoAudio(text, accent)
         }
       } catch {
-        buffer = await synthesizeEdge(text, voice)
+        buffer = await synthesizeEdge(text, voiceForAccent(accent, gender))
       }
     }
-    await fs.promises.writeFile(filePath, buffer)
-    writesSincePrune += 1
-    if (writesSincePrune >= PRUNE_EVERY_WRITES) {
-      writesSincePrune = 0
-      void pruneCache()
-    }
+    await writeAudio(filePath, buffer)
   } catch {
     throw new Error('TTS_SYNTHESIS_FAILED')
   }
 }
 
+async function synthesizeLocalToFile(
+  text: string,
+  filePath: string,
+  voice: string
+): Promise<void> {
+  try {
+    const buffer = await synthesizeLocalAudio(text, voice)
+    await writeAudio(filePath, buffer)
+  } catch (error) {
+    if ((error as Error).message !== 'TTS_SYNTHESIS_FAILED') {
+      console.error('[tts] local synthesis failed:', (error as Error).message)
+    }
+    throw new Error('TTS_SYNTHESIS_FAILED')
+  }
+}
+
+async function removeIfPresent(filePath: string): Promise<void> {
+  await fs.promises.unlink(filePath).catch(() => undefined)
+}
+
 export async function getWordAudioPath(
   word: string,
   accent: TtsAccent = 'us',
-  gender: TtsGender = 'female'
+  gender: TtsGender = 'female',
+  options: { force?: boolean } = {}
 ): Promise<string> {
   const normalized = sanitizeForTts(word)
   if (!isValidTtsText(normalized)) {
     throw new Error('INVALID_WORD')
   }
 
+  const provider = getTtsProvider()
   ensureCacheDir()
-  const filePath = cacheFilePath(normalized, accent, gender)
-  if (fs.existsSync(filePath)) {
-    return filePath
+
+  if (provider === 'local') {
+    const voice = localVoiceForAccent(accent, gender)
+    const localPath = cacheFilePath(
+      normalized,
+      accent,
+      gender,
+      localCacheSuffix(accent, gender, voice)
+    )
+    const localExists = fs.existsSync(localPath)
+    if (localExists && !options.force) return localPath
+    if (localExists) await removeIfPresent(localPath)
+
+    const edgeFallbackPath = cacheFilePath(normalized, accent, gender)
+    const canFallback = fallbackToEdgeEnabled()
+    if (canFallback && fs.existsSync(edgeFallbackPath) && !options.force) {
+      return edgeFallbackPath
+    }
+
+    try {
+      return await getOrStartJob(localPath, () =>
+        synthesizeLocalToFile(normalized, localPath, voice)
+      )
+    } catch {
+      if (!canFallback) throw new Error('TTS_SYNTHESIS_FAILED')
+      if (options.force) await removeIfPresent(edgeFallbackPath)
+      return getOrStartJob(edgeFallbackPath, () =>
+        synthesizeEdgeToFile(normalized, edgeFallbackPath, accent, gender)
+      )
+    }
   }
 
-  const key = filePath
-  const existing = pendingJobs.get(key)
-  if (existing) return existing
+  const filePath = cacheFilePath(normalized, accent, gender)
+  const exists = fs.existsSync(filePath)
+  if (exists && !options.force) return filePath
+  if (exists) await removeIfPresent(filePath)
 
-  const job = synthesizeToFile(
-    normalized,
-    filePath,
-    voiceForAccent(accent, gender),
-    accent,
-    gender
+  return getOrStartJob(filePath, () =>
+    synthesizeEdgeToFile(normalized, filePath, accent, gender)
   )
-    .then(() => filePath)
-    .finally(() => pendingJobs.delete(key))
-
-  pendingJobs.set(key, job)
-  return job
 }
 
 export function getTtsVoice(): string {

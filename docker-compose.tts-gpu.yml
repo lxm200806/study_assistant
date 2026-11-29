@@ -1,0 +1,22 @@
+# GPU override for the optional local TTS sidecar (Qwen3-TTS).
+#
+#   docker compose -f docker-compose.prod.yml -f docker-compose.tts-gpu.yml \
+#     --env-file .env.prod --profile tts up -d --build
+#
+# Requires NVIDIA driver + nvidia-container-toolkit on the host.
+services:
+  tts:
+    build:
+      context: ./tts-service
+      dockerfile: Dockerfile.qwen3
+    environment:
+      TTS_BACKEND: qwen3
+      TTS_DEVICE: cuda:0
+      TTS_PRELOAD: ${TTS_PRELOAD:-true}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

@@ -31,6 +31,7 @@ chmod +x deploy.sh
 | `study-assistant-web` | Nginx，托管 H5 静态页，反代 `/api` |
 | `study-assistant-api` | Express 后端，启动时自动 `prisma migrate deploy` |
 | `study-assistant-db` | PostgreSQL 16，数据持久化在 volume |
+| `study-assistant-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
 
 ## 常用命令
 
@@ -47,6 +48,23 @@ docker compose -f docker-compose.prod.yml down
 # 停止并删除数据库（慎用）
 docker compose -f docker-compose.prod.yml down -v
 ```
+
+### 可选：本地 TTS sidecar
+
+```bash
+# CPU / Kokoro
+docker compose -f docker-compose.prod.yml --env-file .env.prod \
+  --profile tts up -d --build
+
+# GPU / Qwen3（需要 NVIDIA 驱动 + nvidia-container-toolkit）
+docker compose -f docker-compose.prod.yml -f docker-compose.tts-gpu.yml \
+  --env-file .env.prod --profile tts up -d --build
+```
+
+启用时在 `.env.prod` 设置 `TTS_PROVIDER=local`、`TTS_SERVICE_URL=http://tts:8020`，
+并在 API 容器重启后生效。模型缓存使用 `tts_models` volume（容器内 `/models`）。
+CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建；不要给 tts 服务加
+`ports`，它只需要在 `internal` 网络内被 API 访问。详见 [doc/tts-local.md](../doc/tts-local.md)。
 
 ## HTTPS
 

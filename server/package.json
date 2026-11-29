@@ -62,6 +62,7 @@
     "prisma:generate": "node ./node_modules/prisma/build/index.js generate",
     "openapi:export": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/export-openapi.ts",
     "content:sync": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/sync-content.ts",
+    "tts:pregenerate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-pregenerate.ts",
     "migrate:fsrs": "node ./node_modules/ts-node/dist/bin.js scripts/migrate-fsrs.ts",
     "seed:admin": "node ./node_modules/ts-node/dist/bin.js scripts/seed-admin.ts",
     "fill:meanings": "node ./node_modules/ts-node/dist/bin.js scripts/fill-missing-meanings.ts",
