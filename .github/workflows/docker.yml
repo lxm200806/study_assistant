@@ -103,6 +103,28 @@ jobs:
         working-directory: server
         run: npm run audit:idioms
 
+  tts-service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tts-service/requirements-dev.txt
+
+      - name: Install sidecar test dependencies
+        run: pip install -r tts-service/requirements-dev.txt
+
+      - name: Lint sidecar
+        working-directory: tts-service
+        run: ruff check app tests
+
+      - name: Sidecar tests
+        working-directory: tts-service
+        run: python -m pytest tests -q
+
   e2e-real:
     needs: checks
     runs-on: ubuntu-latest

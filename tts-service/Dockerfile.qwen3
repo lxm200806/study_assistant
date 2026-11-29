@@ -1,0 +1,33 @@
+# GPU image: Qwen3-TTS (CustomVoice) loaded in-process.
+# The base tag may need to be adjusted to the CUDA/PyTorch version available
+# on the target host. Requires NVIDIA driver + nvidia-container-toolkit and
+# compose device reservations (see docker-compose.tts-gpu.yml).
+ARG PYTORCH_IMAGE=pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+FROM ${PYTORCH_IMAGE}
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    HF_HOME=/models \
+    TTS_BACKEND=qwen3 \
+    TTS_DEVICE=cuda:0
+
+WORKDIR /app
+
+COPY requirements-base.txt requirements-qwen3.txt ./
+RUN pip install -r requirements-base.txt -r requirements-qwen3.txt
+
+COPY app ./app
+
+RUN mkdir -p /models \
+    && useradd --create-home --uid 10001 tts \
+    && chown -R tts:tts /app /models
+
+USER tts
+
+EXPOSE 8020
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=180s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8020/health', timeout=4)"
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8020"]

@@ -46,6 +46,48 @@ services:
     networks:
       - internal
 
+  # 可选：本地 TTS sidecar（Kokoro/Qwen3-TTS）。默认不启动，使用 --profile tts。
+  # 启用后 API 侧设置 TTS_PROVIDER=local、TTS_SERVICE_URL=http://tts:8020。
+  tts:
+    profiles: ["tts"]
+    build:
+      context: ./tts-service
+      dockerfile: ${TTS_DOCKERFILE:-Dockerfile}
+      args:
+        # Kokoro 的 spaCy 模型在构建期预装；国内网络可改成镜像/代理 URL
+        SPACY_MODEL_URL: ${SPACY_MODEL_URL:-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl}
+    image: ${TTS_IMAGE:-study-assistant/tts:${IMAGE_TAG:-latest}}
+    container_name: study-assistant-tts
+    restart: unless-stopped
+    env_file:
+      - .env.prod
+    environment:
+      HF_HOME: /models
+      TTS_PRELOAD: ${TTS_PRELOAD:-false}
+    expose:
+      - "8020"
+    volumes:
+      - tts_models:/models
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8020/health', timeout=4)"
+        ]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
   api:
     build:
       context: .
@@ -62,6 +104,8 @@ services:
       NODE_ENV: production
       REDIS_URL: redis://redis:6379
       OBJECT_STORAGE_DIR: /app/data/object-store
+      # TTS_PROVIDER=local 时使用；docker compose 内 sidecar 的服务名是 tts
+      TTS_SERVICE_URL: ${TTS_SERVICE_URL:-http://tts:8020}
     depends_on:
       postgres:
         condition: service_healthy
@@ -111,6 +155,7 @@ services:
 volumes:
   postgres_data:
   tts_cache:
+  tts_models:
   object_store:
   redis_data:
 

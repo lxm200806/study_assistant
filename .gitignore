@@ -36,6 +36,11 @@ server/data/sources/ecdict.mini.csv
 server/data/sources/en-dict-cache.json
 server/data/sources/senses.json.bak
 server/data/tts-cache/
+server/data/tts-export/
+tts-service/.venv/
+tts-service/.pytest_cache/
+tts-service/.ruff_cache/
+tts-service/models/
 server/data/vocabulary/passages/*.local.json
 server/dist/
 server/materials/

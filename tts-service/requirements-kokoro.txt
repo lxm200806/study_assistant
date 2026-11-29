@@ -1,0 +1,6 @@
+kokoro>=0.9.4
+misaki[en]>=0.8.2
+espeakng-loader>=0.2.0
+# misaki 的英文 G2P 还需要 spaCy 模型（Docker 已预装）：
+#   python -m spacy download en_core_web_sm
+
