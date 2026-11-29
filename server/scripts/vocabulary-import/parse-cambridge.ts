@@ -4,8 +4,8 @@ const POS_TAG =
   /^(?:n(?:\s*&\s*v|\s+pl)?|v|adj(?:\s*&\s*n)?|adv(?:\s*&\s*(?:prep|adj))?|prep(?:\s+phr)?|conj|det(?:\s*&[^)]*)?|pron|mv|exclam|phr v|av(?:\s*&\s*v)?)(?:\s|,|&|$)/i
 
 const SKIP = new Set([
-  'a', 'an', 'the', 'br eng', 'am eng', 'page', 'ucles', 'cup', 'key', 'schools',
-  'contents', 'appendix', 'introduction', 'summary', 'organisation', 'background', 'not'
+  'a', 'an', 'the', 'br eng', 'am eng', 'ucles', 'schools',
+  'appendix', 'summary', 'not'
 ])
 
 /** 单独作为词尾时不构成 headword，需向前扩展（如 all sorts of） */
@@ -143,11 +143,11 @@ const SAMPLE_NATIONS = [
 
 const TOPIC_SKIP = new Set([
   ...SKIP,
-  'vocabulary', 'list', 'topic', 'lists', 'word', 'sets', 'additions', 'green',
-  'etc', 'example', 'others', 'for', 'and', 'of', 'the', 'to', 'or'
+  'lists', 'sets', 'additions',
+  'etc', 'others', 'for', 'and', 'of', 'the', 'to', 'or'
 ])
 
-function normalizeHeadword(raw: string): string | null {
+function normalizeHeadword(raw: string, opts: { fromPos?: boolean } = {}): string | null {
   let w = raw.trim().replace(/\s+/g, ' ').replace(/^[([{]+|[)\]},;:]+$/g, '')
   if (!w || w.length < 2) return null
   const lower = w.toLowerCase()
@@ -156,7 +156,9 @@ function normalizeHeadword(raw: string): string | null {
   if (/^(e\.g\.?|etc|n|v|adj|adv|prep|det|pron|mv|pl|phr|av|conj|sth|upon sth)$/i.test(w)) return null
   if (/^(caf cafe|doctor dr|dr doctor|maths mathematics|well made well-made|hobby paint|light stay|news read|note study|password text|seat underground|surf watch|magazine photograph)$/i.test(w)) return null
   if (SKIP.has(lower) || TOPIC_SKIP.has(lower)) return null
-  if (isParseArtifact(w)) return null
+  // 词性标记前的单个单词可信度高，避免 page/cup/contents 被 artifact 规则误杀
+  const trustedPosWord = opts.fromPos && !/\s/.test(w) && /^[a-z][a-z'’-]*$/i.test(w)
+  if (!trustedPosWord && isParseArtifact(w)) return null
 
   if (w.includes('/')) {
     const parts = w.split('/').map(p => p.trim())
@@ -167,12 +169,12 @@ function normalizeHeadword(raw: string): string | null {
   return w.toLowerCase()
 }
 
-function addHeadword(found: Set<string>, raw: string | null) {
+function addHeadword(found: Set<string>, raw: string | null, opts: { fromPos?: boolean } = {}) {
   if (!raw) return
   const pieces = raw.split('/').map(part => part.trim()).filter(Boolean)
   const targets = pieces.length > 1 ? pieces : [raw]
   for (const target of targets) {
-    const word = normalizeHeadword(target)
+    const word = normalizeHeadword(target, opts)
     if (word) found.add(word)
   }
 }
@@ -182,7 +184,7 @@ function collectPosHeadwords(section: string, found: Set<string>) {
   let m: RegExpExecArray | null
   while ((m = parenRe.exec(section)) !== null) {
     if (!isPosParen(m[1])) continue
-    addHeadword(found, extractHeadwordBeforeParen(section, m.index))
+    addHeadword(found, extractHeadwordBeforeParen(section, m.index), { fromPos: true })
   }
 }
 

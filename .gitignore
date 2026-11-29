@@ -35,6 +35,8 @@ server/data/sources/ecdict.csv
 server/data/sources/ecdict.mini.csv
 server/data/sources/en-dict-cache.json
 server/data/sources/senses.json.bak
+# 剑桥官方词表 PDF 提取文本，仅本地生成，勿提交
+server/data/sources/mse/*.txt
 server/data/tts-cache/
 server/data/tts-export/
 tts-service/.venv/
