@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { Prisma } from '@prisma/client'
 import { createHash } from 'crypto'
 import { VOCABULARY_BOOK_CODES, isFreeBookCode, loadBook } from '../data/vocabulary'
 import { collectBookWordEntries } from '../data/vocabulary/book-entries'
@@ -194,6 +195,13 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
       : senseExamples.length
         ? senseExamples
         : entry.examples.slice(0, 1)
+    const itemByEn = new Map(entry.exampleItems.map(item => [item.en, item]))
+    const exampleItemsForBook = examplesForBook.map((en, index) => {
+      const hit = itemByEn.get(en)
+      return hit
+        ? { en, role: hit.role, ...(hit.zh ? { zh: hit.zh } : {}) }
+        : { en, role: index === 0 ? 'basic' : 'exam' }
+    })
 
     let word = await prisma.vocabulary.findUnique({ where: { word: entry.word } })
 
@@ -232,13 +240,15 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
         sortOrder: i,
         meaning: sense.meaning || entry.meaning,
         englishMeaning: sense.englishMeaning || entry.englishMeaning,
-        exampleSentences: examplesForBook
+        exampleSentences: examplesForBook,
+        exampleItems: exampleItemsForBook as Prisma.InputJsonValue
       },
       update: {
         sortOrder: i,
         meaning: sense.meaning || entry.meaning,
         englishMeaning: sense.englishMeaning || entry.englishMeaning,
-        exampleSentences: examplesForBook
+        exampleSentences: examplesForBook,
+        exampleItems: exampleItemsForBook as Prisma.InputJsonValue
       }
     })
 

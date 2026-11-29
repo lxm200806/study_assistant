@@ -15,6 +15,8 @@ const SHORTCUT_KEY = 'typingShortcuts'
 const SOUND_KEY = 'typingKeySound'
 const AUTO_SPEAK_KEY = 'typingAutoSpeak'
 const AUTO_EXAMPLE_KEY = 'typingAutoExample'
+const SHOW_MEANING_ZH_KEY = 'typingShowMeaningZh'
+const SHOW_MEANING_EN_KEY = 'typingShowMeaningEn'
 const TTS_GENDER_KEY = 'typingTtsGender'
 const SOURCE_KEY = 'typingLastSource'
 
@@ -111,6 +113,28 @@ export function loadAutoExample(): boolean {
 
 export function saveAutoExample(enabled: boolean) {
   uni.setStorageSync(AUTO_EXAMPLE_KEY, enabled ? '1' : '0')
+}
+
+/** Show Chinese explanation in the typing prompt. Default on. */
+export function loadShowMeaningZh(): boolean {
+  const saved = uni.getStorageSync(SHOW_MEANING_ZH_KEY)
+  if (saved === '0' || saved === false) return false
+  return true
+}
+
+export function saveShowMeaningZh(enabled: boolean) {
+  uni.setStorageSync(SHOW_MEANING_ZH_KEY, enabled ? '1' : '0')
+}
+
+/** Show English definition under the Chinese explanation. Default on. */
+export function loadShowMeaningEn(): boolean {
+  const saved = uni.getStorageSync(SHOW_MEANING_EN_KEY)
+  if (saved === '0' || saved === false) return false
+  return true
+}
+
+export function saveShowMeaningEn(enabled: boolean) {
+  uni.setStorageSync(SHOW_MEANING_EN_KEY, enabled ? '1' : '0')
 }
 
 /** Browser TTS voice gender for examples / unified playback. Default female. */

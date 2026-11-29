@@ -39,6 +39,8 @@ server/data/sources/senses.json.bak
 server/data/sources/mse/*.txt
 server/data/tts-cache/
 server/data/tts-export/
+# release.sh 的数据库备份
+backups/
 tts-service/.venv/
 tts-service/.pytest_cache/
 tts-service/.ruff_cache/

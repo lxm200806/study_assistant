@@ -236,12 +236,24 @@
   color: var(--pc-accent);
 }
 
-.example-text {
+.example-main {
   flex: 1;
+  min-width: 0;
+}
+
+.example-text {
   font-size: 16px;
   line-height: 1.55;
   color: var(--pc-text);
   font-family: Palatino, 'Palatino Linotype', 'Iowan Old Style', Georgia, 'Songti SC', serif;
+}
+
+.example-zh {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--pc-text-2);
 }
 
 .ex-hit {
@@ -330,7 +342,7 @@
 .practice-h5 {
   max-width: 960px;
   padding-top: 18px;
-  padding-bottom: 40px;
+  padding-bottom: 32px;
 }
 
 .prompt {
@@ -360,9 +372,8 @@
   max-width: 100%;
 }
 
-/* 听写/默写的提示现在位于输入行下方 */
-.prompt-h5 .listen-mark,
-.prompt-h5 .big-word.meaning {
+/* 听写提示位于输入行下方 */
+.prompt-h5 .listen-mark {
   margin-top: 8px;
 }
 
@@ -374,37 +385,74 @@
   text-align: center;
 }
 
-.prompt-h5 .word-flags {
-  justify-content: center;
-}
-
-.word-flags {
+/* 单词练习中心区：释义 / 音标 / 单词三行固定高度，模式切换时不上下抖动 */
+.word-prompt {
+  width: 100%;
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 10px;
+  flex-direction: column;
+  align-items: center;
 }
 
-.flag {
-  padding: 2px 9px;
-  border: 1px solid var(--pc-border-strong);
-  border-radius: 999px;
-  color: var(--pc-text-3);
-  font-size: 12px;
+.prompt-slot {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
-.flag.due,
-.flag.favorite {
-  border-color: var(--pc-accent);
-  background: var(--pc-accent-soft);
-  color: var(--pc-accent);
+.prompt-meaning {
+  height: 46px;
+  padding: 0 8px;
 }
 
-.flag.lapse,
-.flag.wrong {
-  border-color: var(--pc-danger);
-  background: var(--pc-danger-soft);
-  color: var(--pc-danger);
+.prompt-meaning .meaning-line {
+  display: -webkit-box;
+  font-size: 16px;
+  line-height: 1.35;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.prompt-english {
+  height: 34px;
+  padding: 0 8px;
+}
+
+.prompt-english-text {
+  display: -webkit-box;
+  max-width: 100%;
+  font-size: 13px;
+  line-height: 1.3;
+  color: var(--pc-text-2);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.prompt-phonetic {
+  height: 30px;
+}
+
+.prompt-phonetic .phonetic {
+  font-size: 16px;
+}
+
+.prompt-word {
+  height: 96px;
+  align-items: flex-start;
+}
+
+.prompt-word :deep(.typing-core) {
+  width: 100%;
+}
+
+.prompt-word :deep(.tip-slot) {
+  height: 18px;
+  min-height: 18px;
+  overflow: hidden;
 }
 
 .big-word, .live-line {
@@ -446,15 +494,15 @@ button.slim {
 }
 
 .listen-icon {
-  width: 72px;
-  height: 72px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background: var(--pc-solid);
   color: var(--pc-on-solid);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  font-size: 12px;
 }
 
 .answer {

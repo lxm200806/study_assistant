@@ -24,6 +24,38 @@ chmod +x deploy.sh
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
 > 否则 Prisma 会把连接串解析错。
 
+## 一键发布（推荐）
+
+首次部署完成后，日常发布只需在服务器执行：
+
+```bash
+./release.sh
+```
+
+它会依次：备份数据库（`backups/`，默认保留最近 10 份）→ `git pull --ff-only` →
+构建并重启容器 → 等待 API `/ready` 和 Web 健康检查通过。失败时打印容器状态与日志。
+
+常用参数：
+
+| 变量 | 说明 |
+| --- | --- |
+| `SKIP_GIT=1` | 代码已手动更新 / 当前目录不是 git 仓库 |
+| `SKIP_BACKUP=1` | 跳过数据库备份 |
+| `RELEASE_MODE=pull` | 拉 CI 预构建镜像而不是本地构建（需先 `docker login ghcr.io`） |
+| `HEALTH_TIMEOUT=1800` | 等待 `/ready` 的秒数；首次部署词书初始化/重同步可能 20–30 分钟 |
+| `BACKUP_KEEP=10` | 保留的备份份数 |
+
+示例：
+
+```bash
+RELEASE_MODE=pull ./release.sh
+SKIP_BACKUP=1 ./release.sh
+# 服务器不能访问 GitHub 时：只用 CI 镜像发布
+SKIP_GIT=1 RELEASE_MODE=pull ./release.sh
+```
+
+> 首次部署也可以直接用 `./release.sh`，但 `/ready` 需要等词书初始化（约 10–30 分钟，视服务器性能）才会通过。
+
 ## 架构
 
 | 容器 | 说明 |
@@ -81,6 +113,14 @@ Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础�
 `/api/chat/stream` 单独关闭代理缓冲，其余 API 保持默认缓冲。
 
 ## 更新版本
+
+推荐：
+
+```bash
+./release.sh
+```
+
+手动方式（不使用 release 脚本）：
 
 ```bash
 git pull

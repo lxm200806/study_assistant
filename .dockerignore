@@ -26,7 +26,10 @@ logs
 *.pid
 
 # Large local data not needed for image build
-server/data/sources
+server/data/sources/*
+# 全局词典分片（运行时起始同步需要补齐释义/例句中文）
+!server/data/sources/senses/
+!server/data/sources/senses/**
 server/data/tts-cache
 server/data/tts-export
 

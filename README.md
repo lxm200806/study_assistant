@@ -175,6 +175,8 @@ cp .env.prod.example .env.prod
 bash deploy.sh
 ```
 
+日常发布用 `./release.sh`（备份 → 拉代码 → 构建/拉镜像 → 重启 → 健康检查）；详见 [deploy/README.md](deploy/README.md)。
+
 生产环境包含：
 
 | 容器 | 说明 |

@@ -135,7 +135,8 @@ const typing = usePracticeWordTyping({
   onWrong: () => emit('wrong'),
   onPlay: trigger => emit('play', trigger),
   onNotice: notice => {
-    emit('notice', notice.type === 'delete-reinput' ? '按删除键重新输入' : '按空格继续')
+    // 输入锁定时的修改方法由单词下方的内联 tip 提示，不再重复弹 toast
+    if (notice.type === 'space-continue') emit('notice', '按空格继续')
   },
   playBeep: playTypingBeep,
   playCorrect: playTypingCorrect,
@@ -169,7 +170,7 @@ const tip = computed(() => {
     return '直接敲键盘；完成后按空格核对'
   }
   if (wholeInputAttempt.value && inputLock.value && !isWordCorrect.value) {
-    return '有误：Backspace 修改，或空格记错并下一题'
+    return '有误：按退格键（Backspace）重输，或按空格跳过'
   }
   if (isWordCorrect.value && inputLock.value && props.practiceType === WordPracticeType.Dictation) {
     return '正确，空格进入下一题'

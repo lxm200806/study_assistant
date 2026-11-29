@@ -177,6 +177,20 @@
         >
           <text class="rail-label">播例句</text>
         </view>
+        <view
+          v-if="isH5"
+          :class="['rail-tab', 'rail-toggle', showMeaningZh ? 'is-picked' : '']"
+          @tap="toggleMeaningZh"
+        >
+          <text class="rail-label">汉语解释</text>
+        </view>
+        <view
+          v-if="isH5"
+          :class="['rail-tab', 'rail-toggle', showMeaningEn ? 'is-picked' : '']"
+          @tap="toggleMeaningEn"
+        >
+          <text class="rail-label">英文解释</text>
+        </view>
       </view>
       <view v-else class="practice-rail">
         <view :class="['rail-tab', articleMode === 'follow' ? 'is-on is-current' : 'is-on']" @tap="switchArticleMode('follow')">
@@ -188,47 +202,65 @@
       </view>
 
       <view :class="['prompt', isH5 ? 'prompt-h5' : '']">
-        <text v-if="promptKicker" class="kicker">{{ promptKicker }}</text>
+        <!-- 文章练习保留标题/指令；单词练习由顶部模式栏指示，不再重复 -->
+        <text v-if="promptKicker && lane === 'article'" class="kicker">{{ promptKicker }}</text>
 
         <template v-if="isH5 && expectedText">
-          <!-- 短文/句子：词间等空格（passage 逻辑） -->
-          <TypingPassageCore
-            v-if="usePassageTyping"
-            :key="'p' + cardKey"
-            :target="expectedText"
-            :font-size="32"
-            :active="stage === 'practice' && !committing"
-            :key-sound="keySound"
-            :is-dictation="dictationMode"
-            @complete="onTypingComplete"
-            @wrong="onTypingWrong"
-          />
-          <!-- 单词练习（含短语）：整段跟打，空格当字符，不等词间空格 -->
-          <TypingWordCore
-            v-else
-            :key="'w' + cardKey"
-            :target="expectedText"
-            :practice-type="enginePracticeType"
-            :is-word-masked="engineMasked"
-            :show-word-result="typingShowResult"
-            :show-full-word="typingShowFull"
-            :font-size="expectedText.includes(' ') ? 40 : 52"
-            :active="stage === 'practice' && !committing"
-            :key-sound="keySound"
-            @update:show-word-result="typingShowResult = $event"
-            @complete="onTypingComplete"
-            @wrong="onTypingWrong"
-            @notice="toast"
-          />
-          <!-- 提示放在输入行下方，保证各模式下输入行位置固定 -->
-          <view v-if="dictationMode && !typingShowResult" class="listen-mark" @tap="replay">
-            <text class="listen-icon">听</text>
-            <text class="listen-copy">{{ lane === 'article' ? '听这一句，再键盘输入' : '听发音，再键盘输入' }}</text>
+          <view v-if="lane === 'words'" class="word-prompt">
+            <view class="prompt-slot prompt-meaning">
+              <text v-if="showPromptMeaning && showMeaningZh" class="meaning-line">{{ promptMeaning }}</text>
+            </view>
+            <view class="prompt-slot prompt-english">
+              <text
+                v-if="showMeaningEn && !dictationMode && currentWord?.englishMeaning"
+                class="prompt-english-text"
+              >{{ currentWord.englishMeaning }}</text>
+            </view>
+            <view class="prompt-slot prompt-phonetic">
+              <text v-if="phoneticLine && !dictationMode" class="phonetic">{{ phoneticLine }}</text>
+            </view>
+            <view class="prompt-slot prompt-word">
+              <!-- 单词练习（含短语）：整段跟打，空格当字符 -->
+              <TypingWordCore
+                :key="'w' + cardKey"
+                :target="expectedText"
+                :practice-type="enginePracticeType"
+                :is-word-masked="engineMasked"
+                :show-word-result="typingShowResult"
+                :show-full-word="typingShowFull"
+                :font-size="expectedText.includes(' ') ? 40 : 52"
+                :active="stage === 'practice' && !committing"
+                :key-sound="keySound"
+                @update:show-word-result="typingShowResult = $event"
+                @complete="onTypingComplete"
+                @wrong="onTypingWrong"
+                @notice="toast"
+              />
+            </view>
+            <view v-if="dictationMode && !typingShowResult" class="listen-mark" @tap="replay">
+              <text class="listen-icon">听</text>
+              <text class="listen-copy">听发音，再键盘输入</text>
+            </view>
+            <text v-if="currentWord?.wrongSource === 'sentence'" class="hint">这个词来自一句没写对的短文。</text>
           </view>
-          <text
-            v-if="lane === 'words' && wordMode === 'recall' && !typingShowResult"
-            class="big-word meaning"
-          >{{ currentWord?.meaning }}</text>
+
+          <template v-else>
+            <!-- 短文/句子：词间等空格（passage 逻辑） -->
+            <TypingPassageCore
+              :key="'p' + cardKey"
+              :target="expectedText"
+              :font-size="32"
+              :active="stage === 'practice' && !committing"
+              :key-sound="keySound"
+              :is-dictation="dictationMode"
+              @complete="onTypingComplete"
+              @wrong="onTypingWrong"
+            />
+            <view v-if="dictationMode && !typingShowResult" class="listen-mark" @tap="replay">
+              <text class="listen-icon">听</text>
+              <text class="listen-copy">听这一句，再键盘输入</text>
+            </view>
+          </template>
         </template>
 
         <template v-else>
@@ -242,19 +274,11 @@
             <text class="listen-copy">{{ lane === 'article' ? '听这一句，再输入' : '听发音，再输入' }}</text>
           </view>
           <text v-else class="big-word mask">{{ maskedPrompt }}</text>
+          <text v-if="showPhonetic && phoneticLine" class="phonetic">{{ phoneticLine }}</text>
+          <text v-if="showMeaningLine" class="meaning-line">{{ meaningLine }}</text>
+          <text v-if="firstLetter" class="phonetic">首字母 {{ firstLetter }}</text>
+          <text v-if="currentWord?.wrongSource === 'sentence'" class="hint">这个词来自一句没写对的短文。</text>
         </template>
-
-        <text v-if="showPhonetic && phoneticLine" class="phonetic">{{ phoneticLine }}</text>
-        <text v-if="showMeaningLine && !(isH5 && wordMode === 'recall' && !typingShowResult)" class="meaning-line">{{ meaningLine }}</text>
-        <text v-if="firstLetter && !isH5" class="phonetic">首字母 {{ firstLetter }}</text>
-        <view v-if="lane === 'words' && currentWord" class="word-flags">
-          <text v-if="isDueWord(currentWord.due)" class="flag due">到期</text>
-          <text v-if="!currentWord.practiced" class="flag fresh">新词</text>
-          <text v-if="currentWord.recentLapse" class="flag lapse">最近答错</text>
-          <text v-if="currentWord.inWrongBook" class="flag wrong">错词本</text>
-          <text v-if="currentWord.favorite" class="flag favorite">收藏</text>
-        </view>
-        <text v-if="currentWord?.wrongSource === 'sentence'" class="hint">这个词来自一句没写对的短文。</text>
       </view>
 
       <input
@@ -292,18 +316,21 @@
       <view v-if="showExamplesPanel" class="examples-panel">
         <text class="examples-title">例句</text>
         <view
-          v-for="(ex, exIndex) in exampleList"
-          :key="'ex' + exIndex + ex"
+          v-for="(ex, exIndex) in exampleItems"
+          :key="'ex' + exIndex + ex.en"
           :class="['example-row', activeExampleIndex === exIndex ? 'is-active' : '']"
         >
-          <view class="example-text" @tap="playExample(ex, exIndex)">
-            <text
-              v-for="(part, partIndex) in highlightExampleParts(ex)"
-              :key="'p' + exIndex + partIndex"
-              :class="part.hit ? 'ex-hit' : ''"
-            >{{ part.text }}</text>
+          <view class="example-main" @tap="playExample(ex.en, exIndex)">
+            <view class="example-text">
+              <text
+                v-for="(part, partIndex) in highlightExampleParts(ex.en)"
+                :key="'p' + exIndex + partIndex"
+                :class="part.hit ? 'ex-hit' : ''"
+              >{{ part.text }}</text>
+            </view>
+            <text v-if="ex.zh" class="example-zh">{{ ex.zh }}</text>
           </view>
-          <text class="example-play" @tap="playExample(ex, exIndex)">听</text>
+          <text class="example-play" @tap="playExample(ex.en, exIndex)">听</text>
         </view>
       </view>
 
@@ -319,7 +346,7 @@
       </view>
 
       <view v-if="showAside" class="aside">
-        <text v-if="currentWord?.englishMeaning" class="aside-line">{{ currentWord.englishMeaning }}</text>
+        <text v-if="currentWord?.englishMeaning && !isH5" class="aside-line">{{ currentWord.englishMeaning }}</text>
         <text v-if="sentenceTranslation" class="aside-line">{{ sentenceTranslation }}</text>
         <text v-else-if="showFullTranslation && fullTranslation" class="aside-line">{{ fullTranslation }}</text>
         <text v-if="currentWord?.note" class="aside-line">注释 {{ currentWord.note }}</text>
@@ -425,12 +452,6 @@ const examModeOptions: Array<{ key: ExamMode; label: string }> = [
   { key: 'dictation', label: '听写' }
 ]
 
-function isDueWord(value?: string | null) {
-  if (!value) return false
-  const time = new Date(value).getTime()
-  return Number.isFinite(time) && time <= Date.now()
-}
-
 const {
   summary,
   articles,
@@ -509,6 +530,8 @@ const {
   keySound,
   autoSpeak,
   autoExample,
+  showMeaningZh,
+  showMeaningEn,
   ttsGender,
   capturing,
   shortcutRows,
@@ -516,6 +539,8 @@ const {
   toggleSound,
   toggleAutoSpeak,
   toggleAutoExample,
+  toggleMeaningZh,
+  toggleMeaningEn,
   setGender
 } = useTypingPreferences({
   stage,
@@ -547,7 +572,6 @@ const {
   progressLabel,
   progressPct,
   engineMasked,
-  usePassageTyping,
   dictationMode,
   maskedPrompt,
   followLive,
@@ -558,7 +582,10 @@ const {
   showPhonetic,
   showMeaningLine,
   meaningLine,
+  promptMeaning,
+  showPromptMeaning,
   firstLetter,
+  exampleItems,
   exampleList,
   showExamplesPanel,
   sentenceTranslation,
@@ -588,7 +615,8 @@ const {
   answered,
   correctCount,
   fullTranslation,
-  showFullTranslation
+  showFullTranslation,
+  isH5
 })
 
 function toast(title: string) {

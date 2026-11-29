@@ -6,11 +6,15 @@ import {
   loadAutoSpeak,
   loadKeySound,
   loadShortcuts,
+  loadShowMeaningEn,
+  loadShowMeaningZh,
   loadTtsGender,
   saveAutoExample,
   saveAutoSpeak,
   saveKeySound,
   saveShortcuts,
+  saveShowMeaningEn,
+  saveShowMeaningZh,
   saveTtsGender,
   type ShortcutAction,
   type TtsGender
@@ -45,6 +49,8 @@ export function useTypingPreferences(options: Options) {
   const keySound = ref(loadKeySound())
   const autoSpeak = ref(loadAutoSpeak())
   const autoExample = ref(loadAutoExample())
+  const showMeaningZh = ref(loadShowMeaningZh())
+  const showMeaningEn = ref(loadShowMeaningEn())
   const ttsGender = ref<TtsGender>(loadTtsGender())
   const capturing = ref<ShortcutAction | null>(null)
 
@@ -68,6 +74,16 @@ export function useTypingPreferences(options: Options) {
   function toggleAutoExample() {
     autoExample.value = !autoExample.value
     saveAutoExample(autoExample.value)
+  }
+
+  function toggleMeaningZh() {
+    showMeaningZh.value = !showMeaningZh.value
+    saveShowMeaningZh(showMeaningZh.value)
+  }
+
+  function toggleMeaningEn() {
+    showMeaningEn.value = !showMeaningEn.value
+    saveShowMeaningEn(showMeaningEn.value)
   }
 
   function setGender(gender: TtsGender) {
@@ -143,6 +159,8 @@ export function useTypingPreferences(options: Options) {
     keySound,
     autoSpeak,
     autoExample,
+    showMeaningZh,
+    showMeaningEn,
     ttsGender,
     capturing,
     shortcutRows,
@@ -150,6 +168,8 @@ export function useTypingPreferences(options: Options) {
     toggleSound,
     toggleAutoSpeak,
     toggleAutoExample,
+    toggleMeaningZh,
+    toggleMeaningEn,
     setGender
   }
 }

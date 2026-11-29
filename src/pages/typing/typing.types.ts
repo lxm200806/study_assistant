@@ -1,3 +1,4 @@
+import type { VocabularyExampleItem } from '@/types'
 import type { PersistedWordMode } from '@/utils/typing'
 
 export interface TypingWord {
@@ -8,6 +9,7 @@ export interface TypingWord {
   englishMeaning?: string
   example?: string
   examples?: string[]
+  exampleItems?: VocabularyExampleItem[]
   topic?: string
   tags?: string[]
   favorite: boolean
