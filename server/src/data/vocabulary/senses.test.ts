@@ -30,6 +30,25 @@ describe('senseWithExamples / nested senses', () => {
     expect(sense.meanings[0].sentences.map(s => s.role)).toEqual(['basic', 'ext'])
   })
 
+  it('lifts sentences nested inside meaning into the meaning block', () => {
+    const sense = normalizeSenseEntry({
+      meanings: [
+        {
+          pos: 'v.',
+          meaning: {
+            zh: '聚会',
+            en: 'to meet socially',
+            sentences: [{ en: "Let's get together.", zh: '聚一聚吧。', role: 'basic' }]
+          }
+        }
+      ],
+      status: 'llm'
+    })
+    expect(sense.meanings[0].sentences).toEqual([
+      { en: "Let's get together.", zh: '聚一聚吧。', role: 'basic' }
+    ])
+  })
+
   it('normalizes old flat entries into nested shape', () => {
     const sense = normalizeSenseEntry({
       meaning: '放弃',

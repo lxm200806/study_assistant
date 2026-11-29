@@ -289,8 +289,10 @@ defineExpose({
 .letter { color: #94a3b8; }
 
 .tip-slot {
-  margin-top: 16px;
+  margin-top: 10px;
   min-height: 1.4em;
+  /* em 基于 13px，而不是根节点的大字号；否则空提示槽会白占几十像素 */
+  font-size: 13px;
 }
 
 .tip {

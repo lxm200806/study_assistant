@@ -4925,15 +4925,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "体育（课）"
+          "zh": "体育（课）",
+          "en": "physical education; a school subject about sports and exercise"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "We have PE on Monday and Thursday.",
+            "role": "basic",
+            "zh": "我们周一和周四有体育课。"
+          },
+          {
+            "en": "The school encourages students to take part in PE activities to stay healthy.",
+            "role": "ext",
+            "zh": "学校鼓励学生参加体育活动以保持健康。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ˌpiː ˈiː/"
     },
+    "topic": "education",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "pea": {
@@ -10729,15 +10744,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "猪形储钱罐"
+          "zh": "猪形储钱罐；储蓄罐",
+          "en": "a small container, often shaped like a pig, used for saving coins"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She puts a coin in her piggy bank every day.",
+            "role": "basic",
+            "zh": "她每天往储蓄罐里放一枚硬币。"
+          },
+          {
+            "en": "He saved enough money in his piggy bank to buy a small gift.",
+            "role": "ext",
+            "zh": "他在储蓄罐里存够了钱，买了一份小礼物。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ˈpɪɡi bæŋk/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g3b-2025"
   },
   "piggyback": {

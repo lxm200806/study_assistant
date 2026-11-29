@@ -191,14 +191,6 @@
         <text v-if="promptKicker" class="kicker">{{ promptKicker }}</text>
 
         <template v-if="isH5 && expectedText">
-          <view v-if="dictationMode && !typingShowResult" class="listen-mark" @tap="replay">
-            <text class="listen-icon">听</text>
-            <text class="listen-copy">{{ lane === 'article' ? '听这一句，再键盘输入' : '听发音，再键盘输入' }}</text>
-          </view>
-          <text
-            v-if="lane === 'words' && wordMode === 'recall' && !typingShowResult"
-            class="big-word meaning"
-          >{{ currentWord?.meaning }}</text>
           <!-- 短文/句子：词间等空格（passage 逻辑） -->
           <TypingPassageCore
             v-if="usePassageTyping"
@@ -228,6 +220,15 @@
             @wrong="onTypingWrong"
             @notice="toast"
           />
+          <!-- 提示放在输入行下方，保证各模式下输入行位置固定 -->
+          <view v-if="dictationMode && !typingShowResult" class="listen-mark" @tap="replay">
+            <text class="listen-icon">听</text>
+            <text class="listen-copy">{{ lane === 'article' ? '听这一句，再键盘输入' : '听发音，再键盘输入' }}</text>
+          </view>
+          <text
+            v-if="lane === 'words' && wordMode === 'recall' && !typingShowResult"
+            class="big-word meaning"
+          >{{ currentWord?.meaning }}</text>
         </template>
 
         <template v-else>

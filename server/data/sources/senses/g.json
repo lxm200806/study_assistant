@@ -2749,15 +2749,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "聚会"
+          "zh": "聚会；相聚",
+          "en": "to meet socially with other people"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "We usually get together at a café on weekends.",
+            "role": "basic",
+            "zh": "我们通常在周末到咖啡馆聚会。"
+          },
+          {
+            "en": "The whole family got together to celebrate Grandma's birthday.",
+            "role": "ext",
+            "zh": "全家人聚在一起庆祝奶奶的生日。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ɡet təˈɡeðə(r)/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "get up": {
@@ -4903,15 +4918,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "回家"
+          "zh": "回家",
+          "en": "to return to one's home"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "I usually go home at six o'clock.",
+            "role": "basic",
+            "zh": "我通常六点回家。"
+          },
+          {
+            "en": "After the meeting, she decided to go home early because she didn't feel well.",
+            "role": "ext",
+            "zh": "会议结束后，她因为不舒服决定早点回家。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ɡəʊ həʊm/"
+      "g": "/ˌɡəʊ ˈhəʊm/"
     },
+    "topic": "daily",
+    "level": "A1",
     "origin": "seed:pep-g4b-2026"
   },
   "go on": {
@@ -5011,30 +5041,61 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "上床睡觉"
+          "zh": "上床睡觉",
+          "en": "to get into bed in order to sleep"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "I usually go to bed at ten o'clock.",
+            "role": "basic",
+            "zh": "我通常十点上床睡觉。"
+          },
+          {
+            "en": "After finishing his homework, he went to bed early because he had to get up at six.",
+            "role": "ext",
+            "zh": "完成作业后，他早早上床睡觉，因为他六点就得起床。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ɡəʊ tə bed/"
+      "uk": "/ɡəʊ tə bed/",
+      "us": "/ɡoʊ tə bed/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "go to school": {
     "meanings": [
       {
         "meaning": {
-          "zh": "上学"
+          "zh": "上学；去学校（接受教育）",
+          "en": "to attend school as a student"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "Children go to school from Monday to Friday.",
+            "role": "basic",
+            "zh": "孩子们周一到周五上学。"
+          },
+          {
+            "en": "In many countries, children go to school at the age of six.",
+            "role": "ext",
+            "zh": "在许多国家，孩子们六岁开始上学。"
+          }
+        ],
+        "pos": "v."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ɡəʊ tə skuːl/"
     },
+    "topic": "education",
+    "level": "A1",
     "origin": "seed:pep-g4b-2026"
   },
   "goad": {
@@ -8338,15 +8399,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "青刀豆；四季豆"
+          "zh": "青刀豆；四季豆",
+          "en": "a long, green pod of a bean plant, eaten as a vegetable"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She cooked green beans with garlic for dinner.",
+            "role": "basic",
+            "zh": "她晚餐做了蒜蓉四季豆。"
+          },
+          {
+            "en": "Fresh green beans are often steamed or stir-fried to keep their crisp texture.",
+            "role": "ext",
+            "zh": "新鲜的四季豆通常蒸或炒，以保持脆嫩的口感。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
       "g": "/ɡriːn biːn/"
     },
+    "topic": "daily",
+    "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
   "greengrocer": {

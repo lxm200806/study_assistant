@@ -5774,15 +5774,30 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "美国"
+          "zh": "美国（美利坚合众国的缩写）",
+          "en": "abbreviation for the United States of America"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "She was born in the USA.",
+            "role": "basic",
+            "zh": "她出生在美国。"
+          },
+          {
+            "en": "The USA has a population of over 330 million people.",
+            "role": "ext",
+            "zh": "美国人口超过3.3亿。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ˌjuːesˈeɪ/"
+      "g": "/ˌjuː es ˈeɪ/"
     },
+    "topic": "society",
+    "level": "A2",
     "origin": "seed:pep-g3b-2025"
   },
   "usage": {

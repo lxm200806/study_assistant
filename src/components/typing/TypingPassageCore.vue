@@ -213,8 +213,10 @@ onUnmounted(() => {
 }
 
 .tip-slot {
-  margin-top: 14px;
+  margin-top: 10px;
   min-height: 1.4em;
+  /* 固定 13px，避免 em 跟随正文大字号把空槽撑高 */
+  font-size: 13px;
   text-align: center;
 }
 

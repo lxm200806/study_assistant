@@ -205,11 +205,15 @@ function normalizeMeaningBlock(raw: any): LexiconMeaning | null {
   if (!meaningObj.zh && !meaningObj.en) return null
 
   const sentences: LexiconSentence[] = []
-  if (Array.isArray(raw.sentences)) {
-    for (const item of raw.sentences) {
-      const s = normalizeSentence(item)
-      if (s) sentences.push(s)
-    }
+  // LLM 偶尔把 sentences 嵌在 meaning 里；兼容这种写法
+  const sentenceSource = Array.isArray(raw.sentences)
+    ? raw.sentences
+    : Array.isArray(raw.meaning?.sentences)
+      ? raw.meaning.sentences
+      : []
+  for (const item of sentenceSource) {
+    const s = normalizeSentence(item)
+    if (s) sentences.push(s)
   }
   const block: LexiconMeaning = { meaning: meaningObj, sentences }
   if (trimStr(raw.pos)) block.pos = trimStr(raw.pos)

@@ -554,15 +554,31 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "工厂工人"
+          "zh": "工厂工人",
+          "en": "a person who works in a factory"
         },
-        "sentences": []
+        "sentences": [
+          {
+            "en": "My uncle is a factory worker.",
+            "role": "basic",
+            "zh": "我叔叔是一名工厂工人。"
+          },
+          {
+            "en": "The factory workers asked for safer working conditions.",
+            "role": "ext",
+            "zh": "工厂工人要求更安全的工作条件。"
+          }
+        ],
+        "pos": "n."
       }
     ],
-    "status": "pending",
+    "status": "llm",
     "phonetic": {
-      "g": "/ˈfæktri ˈwɜːkə(r)/"
+      "uk": "/ˈfæktri ˈwɜːkə(r)/",
+      "us": "/ˈfæktri ˈwɜːrkər/"
     },
+    "topic": "work",
+    "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
   "factual": {
