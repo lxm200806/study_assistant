@@ -177,13 +177,15 @@ bash deploy.sh
 
 日常发布用 `./release.sh`（备份 → 拉代码 → 构建/拉镜像 → 重启 → 健康检查）；没有 git 的快照部署用 `./release_skip_git.sh`，本地打包上传用 `./release_zip_scp.sh`。详见 [deploy/README.md](deploy/README.md)。
 
+测试/本地环境使用 `docker-compose.test.yml`（独立 project `study_assistant_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `study_assistant_prod`、Web 80），两套容器、volume 和端口互不共享。
+
 生产环境包含：
 
 | 容器 | 说明 |
 |------|------|
-| study-assistant-web | Nginx，托管 H5 静态页并反代 `/api` |
-| study-assistant-api | Express API，启动时执行 Prisma 迁移 |
-| study-assistant-db | PostgreSQL 16 |
+| prod-study-assistant-web | Nginx，托管 H5 静态页并反代 `/api` |
+| prod-study-assistant-api | Express API，启动时执行 Prisma 迁移 |
+| prod-study-assistant-db | PostgreSQL 16 |
 
 更多部署说明见 [deploy/README.md](deploy/README.md)。
 

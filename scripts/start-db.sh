@@ -7,7 +7,8 @@ cd "$(dirname "$0")/.."
 source ./scripts/postgres-common.sh
 load_pg_from_env "server/.env"
 
-CONTAINER="$PG_CONTAINER"
+CONTAINER="${CONTAINER_PREFIX:-test-}study-assistant-db"
+LEGACY_CONTAINER="study-assistant-db"
 
 # 已在运行
 if postgres_ready; then
@@ -27,10 +28,10 @@ if command -v docker >/dev/null 2>&1; then
     fi
   fi
 
-  # 2. 本项目 compose 容器 study-assistant-db
-  if docker ps -a --format '{{.Names}}' 2>/dev/null | grep -qx "study-assistant-db"; then
-    echo "→ 发现容器 study-assistant-db"
-    docker start study-assistant-db 2>/dev/null || docker compose up -d postgres
+  # 2. 旧的无前缀容器：只启动，不删除（避免误伤同机的旧线上容器）
+  if docker ps -a --format '{{.Names}}' 2>/dev/null | grep -qx "$LEGACY_CONTAINER"; then
+    echo "→ 发现旧容器 $LEGACY_CONTAINER（未迁移），尝试启动"
+    docker start "$LEGACY_CONTAINER" 2>/dev/null || true
     if wait_for_postgres; then
       exit 0
     fi
@@ -39,7 +40,7 @@ if command -v docker >/dev/null 2>&1; then
   # 3. 本地已有 postgres 镜像 → compose up，不 pull
   if docker images --format '{{.Repository}}:{{.Tag}}' 2>/dev/null | grep -qiE 'postgres(:|$)'; then
     echo "→ 使用本地已有 PostgreSQL 镜像"
-    docker compose up -d postgres 2>/dev/null || true
+    docker compose -f docker-compose.test.yml up -d postgres 2>/dev/null || true
     if wait_for_postgres; then
       exit 0
     fi
