@@ -49,6 +49,36 @@ describe('senseWithExamples / nested senses', () => {
     ])
   })
 
+  it('collapses identical UK/US phonetics into a generic g entry', () => {
+    const sense = normalizeSenseEntry({
+      meanings: [{ meaning: { zh: '绝对' }, sentences: [] }],
+      phonetic: { uk: '/ˈæbsəluːt/', us: '/ˈæbsəluːt/' },
+      status: 'llm'
+    })
+    expect(sense.phonetic).toEqual({ g: '/ˈæbsəluːt/' })
+  })
+
+  it('keeps differing UK/US phonetics separate', () => {
+    const sense = normalizeSenseEntry({
+      meanings: [{ meaning: { zh: '番茄' }, sentences: [] }],
+      phonetic: { uk: '/təˈmɑːtəʊ/', us: '/təˈmeɪtoʊ/' },
+      status: 'llm'
+    })
+    expect(sense.phonetic).toEqual({
+      uk: '/təˈmɑːtəʊ/',
+      us: '/təˈmeɪtoʊ/'
+    })
+  })
+
+  it('turns g + one accent into an explicit UK/US pair', () => {
+    const sense = normalizeSenseEntry({
+      meanings: [{ meaning: { zh: '歌曲' }, sentences: [] }],
+      phonetic: { g: '/sɒŋ/', us: '/sɔːŋ/' },
+      status: 'llm'
+    })
+    expect(sense.phonetic).toEqual({ uk: '/sɒŋ/', us: '/sɔːŋ/' })
+  })
+
   it('normalizes old flat entries into nested shape', () => {
     const sense = normalizeSenseEntry({
       meaning: '放弃',

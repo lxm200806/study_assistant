@@ -299,6 +299,20 @@ function normalizePhonetic(raw: unknown): PhoneticSet | undefined {
     if (trimStr(o.uk)) ph.uk = trimStr(o.uk)
     if (trimStr(o.us)) ph.us = trimStr(o.us)
     if (trimStr(o.g)) ph.g = trimStr(o.g)
+    // 英美音标完全相同时折叠成通用 g，避免无意义重复
+    if (ph.uk && ph.us && ph.uk === ph.us && (!ph.g || ph.g === ph.uk)) {
+      return { g: ph.uk }
+    }
+    // g + 单边口音：把 g 视为另一侧的默认音标，规范成 uk/us 对
+    if (ph.g && !ph.uk && ph.us) {
+      if (ph.g === ph.us) return { g: ph.g }
+      ph.uk = ph.g
+      delete ph.g
+    } else if (ph.g && !ph.us && ph.uk) {
+      if (ph.g === ph.uk) return { g: ph.g }
+      ph.us = ph.g
+      delete ph.g
+    }
     return ph.uk || ph.us || ph.g ? ph : undefined
   }
   return undefined
