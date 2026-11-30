@@ -2,10 +2,13 @@
 #   cp .env.prod.example .env.prod   # fill in secrets
 #   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 
+# 线上环境：独立 project / volume / 容器名；与测试环境互不共享
+name: ${COMPOSE_PROJECT_NAME:-study_assistant_prod}
+
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: study-assistant-db
+    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-study}
@@ -28,7 +31,7 @@ services:
 
   redis:
     image: redis:7-alpine
-    container_name: study-assistant-redis
+    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-redis
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
@@ -57,7 +60,7 @@ services:
         # Kokoro 的 spaCy 模型在构建期预装；国内网络可改成镜像/代理 URL
         SPACY_MODEL_URL: ${SPACY_MODEL_URL:-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl}
     image: ${TTS_IMAGE:-study-assistant/tts:${IMAGE_TAG:-latest}}
-    container_name: study-assistant-tts
+    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-tts
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -93,7 +96,7 @@ services:
       context: .
       dockerfile: server/Dockerfile
     image: ${API_IMAGE:-ghcr.io/lxm200806/study_assistant/api:${IMAGE_TAG:-latest}}
-    container_name: study-assistant-api
+    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-api
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -132,7 +135,7 @@ services:
       context: .
       dockerfile: deploy/web/Dockerfile
     image: ${WEB_IMAGE:-ghcr.io/lxm200806/study_assistant/web:${IMAGE_TAG:-latest}}
-    container_name: study-assistant-web
+    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-web
     restart: unless-stopped
     ports:
       - "${HTTP_PORT:-80}:80"
@@ -153,11 +156,17 @@ services:
       - internal
 
 volumes:
+  # 线上沿用现有数据卷名称，切换 project name 时不会创建空库
   postgres_data:
+    name: ${PROD_POSTGRES_VOLUME:-study_assistant_postgres_data}
   tts_cache:
+    name: ${PROD_TTS_CACHE_VOLUME:-study_assistant_tts_cache}
   tts_models:
+    name: ${PROD_TTS_MODELS_VOLUME:-study_assistant_tts_models}
   object_store:
+    name: ${PROD_OBJECT_STORE_VOLUME:-study_assistant_object_store}
   redis_data:
+    name: ${PROD_REDIS_VOLUME:-study_assistant_redis_data}
 
 networks:
   internal:

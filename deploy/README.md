@@ -90,15 +90,37 @@ REMOTE_TMP=/home/lixm
 
 | 容器 | 说明 |
 |------|------|
-| `study-assistant-web` | Nginx，托管 H5 静态页，反代 `/api` |
-| `study-assistant-api` | Express 后端，启动时自动 `prisma migrate deploy` |
-| `study-assistant-db` | PostgreSQL 16，数据持久化在 volume |
-| `study-assistant-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
+| `prod-study-assistant-web` | Nginx，托管 H5 静态页，反代 `/api` |
+| `prod-study-assistant-api` | Express 后端，启动时自动 `prisma migrate deploy` |
+| `prod-study-assistant-db` | PostgreSQL 16，数据持久化在 volume |
+| `prod-study-assistant-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
+
+### 测试 / 线上两套环境
+
+| | 测试/本地 | 线上 |
+|---|---|---|
+| Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
+| Compose project | `study_assistant_test` | `study_assistant_prod` |
+| 容器名 | `test-study-assistant-db` | `prod-study-assistant-{db,redis,api,web,tts}` |
+| 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
+| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | Web `80`（`HTTP_PORT`）；API `3004`、Redis `6379` 仅内网 |
+| 数据库 volume | 自动前缀 `study_assistant_test_postgres_data` | 显式固定沿用现有 `study_assistant_postgres_data` 等 |
+| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | `./release.sh` / `docker compose -f docker-compose.prod.yml ...` |
+
+- `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
+- 线上 volume 用 `name:` 固定为旧名称，切换 project 时不会创建空库；测试环境 volume 自动带 `study_assistant_test_` 前缀
+- 首次从旧版无前缀容器升级时，`release.sh` 会先备份，再移除旧容器（**保留数据卷**），然后启动 `prod-*` 新容器
+- 两套 YAML 现在使用不同的 project/network/volume，端口也不重叠，可以在同一台机器并存
+- 测试环境不需要 Docker API/Web，API/H5 仍由 `scripts/dev.mjs` 在宿主机启动
 
 ## 常用命令
 
 ```bash
-# 查看日志
+# 测试/本地
+node scripts/dev.mjs start all
+docker compose -f docker-compose.test.yml up -d postgres
+
+# 线上日志
 docker compose -f docker-compose.prod.yml logs -f
 
 # 仅重启 API（改了 .env.prod 后）
@@ -131,7 +153,7 @@ CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建�
 ## HTTPS
 
 生产环境语音功能（麦克风）需要 HTTPS。API 容器不再映射宿主机端口，外部只能经
-`study-assistant-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
+`prod-study-assistant-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
 可在宿主机 Nginx/Caddy 前再加一层，或使用 certbot：
 
 ```bash
@@ -181,14 +203,14 @@ compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构�
 发布前先备份数据库：
 
 ```bash
-docker exec study-assistant-db pg_dump -U study -d study_assistant -Fc > backup-$(date +%F).dump
+docker exec prod-study-assistant-db pg_dump -U study -d study_assistant -Fc > backup-$(date +%F).dump
 ```
 
 恢复（会覆盖现有数据，先停 API）：
 
 ```bash
 docker compose -f docker-compose.prod.yml stop api
-cat backup-YYYY-MM-DD.dump | docker exec -i study-assistant-db pg_restore -U study -d study_assistant --clean --if-exists
+cat backup-YYYY-MM-DD.dump | docker exec -i prod-study-assistant-db pg_restore -U study -d study_assistant --clean --if-exists
 docker compose -f docker-compose.prod.yml start api
 ```
 

@@ -1,14 +1,18 @@
+# 测试/本地环境：独立 project / volume / 端口，不占用线上的 80/内部端口
+name: ${COMPOSE_PROJECT_NAME:-study_assistant_test}
+
 services:
   postgres:
     image: ${POSTGRES_IMAGE:-docker.m.daocloud.io/library/postgres:16-alpine}
-    container_name: study-assistant-db
+    # 测试/本地版默认 test-；正式版使用 prod-，可在环境变量中覆盖
+    container_name: ${CONTAINER_PREFIX:-test-}study-assistant-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: study
       POSTGRES_PASSWORD: study123
       POSTGRES_DB: study_assistant
     ports:
-      - "5432:5432"
+      - "${TEST_POSTGRES_PORT:-5433}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:

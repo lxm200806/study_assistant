@@ -73,6 +73,21 @@ HTTP_PORT="$(read_env HTTP_PORT 80)"
 [ -n "$HTTP_PORT" ] || HTTP_PORT=80
 case "$BACKUP_KEEP" in ''|*[!0-9]*) BACKUP_KEEP=10 ;; esac
 
+# 线上容器默认 prod- 前缀；测试环境默认 test-（见 docker-compose.test.yml）
+if [ -z "${CONTAINER_PREFIX:-}" ]; then
+  CONTAINER_PREFIX="$(read_env CONTAINER_PREFIX prod-)"
+fi
+[ -n "$CONTAINER_PREFIX" ] || CONTAINER_PREFIX="prod-"
+export CONTAINER_PREFIX
+DB_CONTAINER="${CONTAINER_PREFIX}study-assistant-db"
+API_CONTAINER="${CONTAINER_PREFIX}study-assistant-api"
+WEB_CONTAINER="${CONTAINER_PREFIX}study-assistant-web"
+LEGACY_DB="study-assistant-db"
+
+container_running() {
+  docker inspect -f '{{.State.Running}}' "$1" 2>/dev/null | grep -q true
+}
+
 PREV_COMMIT=""
 if [ "$SKIP_GIT" != "1" ]; then
   if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
@@ -88,12 +103,19 @@ if [ "$SKIP_GIT" != "1" ]; then
 fi
 
 BACKUP_FILE=""
+BACKUP_DB=""
 if [ "$SKIP_BACKUP" != "1" ]; then
-  if docker inspect -f '{{.State.Running}}' study-assistant-db 2>/dev/null | grep -q true; then
+  if container_running "$DB_CONTAINER"; then
+    BACKUP_DB="$DB_CONTAINER"
+  elif container_running "$LEGACY_DB"; then
+    BACKUP_DB="$LEGACY_DB"
+    warn "使用旧版容器 $LEGACY_DB 备份，备份后会迁移到 ${CONTAINER_PREFIX} 前缀"
+  fi
+  if [ -n "$BACKUP_DB" ]; then
     mkdir -p "$BACKUP_DIR"
     BACKUP_FILE="$BACKUP_DIR/study-assistant-$(date +%Y%m%d-%H%M%S).dump"
     log "备份数据库 → $BACKUP_FILE"
-    if ! docker exec study-assistant-db pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Fc > "$BACKUP_FILE"; then
+    if ! docker exec "$BACKUP_DB" pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Fc > "$BACKUP_FILE"; then
       rm -f "$BACKUP_FILE"
       die "数据库备份失败；确认 POSTGRES_USER/POSTGRES_DB，或 SKIP_BACKUP=1 ./release.sh"
     fi
@@ -106,6 +128,26 @@ if [ "$SKIP_BACKUP" != "1" ]; then
   else
     warn "数据库容器未运行，跳过备份（首次部署）"
   fi
+fi
+
+# 旧版无前缀容器一次性迁移：先备份，再移除以释放名称/端口；数据卷不变
+LEGACY_CONTAINERS=(study-assistant-db study-assistant-redis study-assistant-api study-assistant-web study-assistant-tts)
+legacy_found=0
+for container in "${LEGACY_CONTAINERS[@]}"; do
+  if docker inspect "$container" >/dev/null 2>&1; then
+    legacy_found=1
+    break
+  fi
+done
+if [ "$legacy_found" = "1" ]; then
+  warn "检测到旧版无前缀容器，迁移到 ${CONTAINER_PREFIX} 前缀（不删除数据卷）"
+  for container in "${LEGACY_CONTAINERS[@]}"; do
+    if docker inspect "$container" >/dev/null 2>&1; then
+      log "停止并移除旧容器 $container"
+      docker stop "$container" >/dev/null 2>&1 || true
+      docker rm "$container" >/dev/null 2>&1 || true
+    fi
+  done
 fi
 
 if [ "$RELEASE_MODE" = "pull" ]; then
@@ -143,14 +185,14 @@ wait_healthy() {
 }
 
 log "等待 API 健康（最长 ${HEALTH_TIMEOUT}s；首次部署要初始化词书，可能较久）"
-if ! wait_healthy study-assistant-api "$HEALTH_TIMEOUT"; then
+if ! wait_healthy "$API_CONTAINER" "$HEALTH_TIMEOUT"; then
   $COMPOSE ps || true
   $COMPOSE logs --tail=80 api || true
   die "API 健康检查超时。备份：${BACKUP_FILE:-未创建}；上次提交：${PREV_COMMIT:-未知}"
 fi
 
 log "等待 Web 健康"
-if ! wait_healthy study-assistant-web 120; then
+if ! wait_healthy "$WEB_CONTAINER" 120; then
   $COMPOSE ps || true
   $COMPOSE logs --tail=80 web || true
   die "Web 健康检查超时。备份：${BACKUP_FILE:-未创建}"
