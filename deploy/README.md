@@ -32,6 +32,12 @@ chmod +x deploy.sh
 ./release.sh
 ```
 
+如果服务器上的项目是代码快照（没有 `.git`），用：
+
+```bash
+./release_skip_git.sh   # 等价于 SKIP_GIT=1 ./release.sh
+```
+
 它会依次：备份数据库（`backups/`，默认保留最近 10 份）→ `git pull --ff-only` →
 构建并重启容器 → 等待 API `/ready` 和 Web 健康检查通过。失败时打印容器状态与日志。
 
