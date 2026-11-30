@@ -62,6 +62,30 @@ SKIP_GIT=1 RELEASE_MODE=pull ./release.sh
 
 > 首次部署也可以直接用 `./release.sh`，但 `/ready` 需要等词书初始化（约 10–30 分钟，视服务器性能）才会通过。
 
+## 本地打包上传（无 git 快照）
+
+如果服务器上只有代码快照，没有 `.git`，可以在**本地仓库根目录**打包并上传：
+
+```bash
+./release_zip_scp.sh                     # 打包 + 上传 + 远程解压
+RUN_RELEASE=1 ./release_zip_scp.sh       # 解压后继续执行 release_skip_git.sh
+PACKAGE_ONLY=1 ./release_zip_scp.sh      # 只打包，不上传（包在 logs/）
+```
+
+脚本顶部/环境变量可配置：
+
+```bash
+REMOTE_HOST=192.168.31.42
+REMOTE_USER=lixm
+REMOTE_DIR=/home/lixm/study_assistant
+REMOTE_TMP=/home/lixm
+```
+
+- `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
+- 上传包不包含 `.env.prod`、`server/.env`、`logs`、`node_modules`、`backups`；远程解压不会覆盖服务器上的 `.env.prod` 和数据库 volume。
+- 解压会覆盖同名文件，但不会删除仓库中已删除的旧文件；需要严格同步时使用 git/rsync。
+- 默认上传后删除本地和远程临时包；`KEEP_LOCAL_ARCHIVE=1` / `KEEP_REMOTE_ARCHIVE=1` 可保留。
+
 ## 架构
 
 | 容器 | 说明 |
