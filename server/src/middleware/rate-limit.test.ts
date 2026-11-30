@@ -60,6 +60,10 @@ describe('rateLimit', () => {
     await middleware(createRequest(), third.res, next)
     expect(third.getStatus()).toBe(429)
     expect(third.headers['Retry-After']).toBeDefined()
+    expect(third.getBody()).toMatchObject({
+      code: 'RATE_LIMITED',
+      error: '请求过于频繁，请稍后再试'
+    })
     expect(next).toHaveBeenCalledTimes(2)
   })
 

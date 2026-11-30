@@ -153,8 +153,8 @@ export function getWechatPayConfig(): WechatPayConfig | null {
     notifyUrl,
     platformCerts,
     apiBase: envValue('WECHAT_PAY_API_BASE') || 'https://api.mch.weixin.qq.com',
-    description: envValue('WECHAT_PAY_DESCRIPTION') || '学习助手会员',
-    h5AppName: envValue('WECHAT_PAY_H5_APP_NAME') || '学习助手',
+    description: envValue('WECHAT_PAY_DESCRIPTION') || '知语会员',
+    h5AppName: envValue('WECHAT_PAY_H5_APP_NAME') || '知语',
     h5AppUrl: envValue('WECHAT_PAY_H5_APP_URL') || 'https://study.example.com',
     h5RedirectUrl: envValue('WECHAT_PAY_H5_REDIRECT_URL') || undefined,
     refundNotifyUrl: envValue('WECHAT_PAY_REFUND_NOTIFY_URL') || undefined

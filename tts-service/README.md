@@ -1,6 +1,6 @@
 # TTS Sidecar（Kokoro-82M / Qwen3-TTS）
 
-学习助手本地语音合成服务。Node API 通过 `TTS_PROVIDER=local` 调用它，替换或补充
+知语本地语音合成服务。Node API 通过 `TTS_PROVIDER=local` 调用它，替换或补充
 `edge-tts`；音频仍由 Node 侧缓存并通过 `GET /api/tts` 返回，前端接口不变。
 
 - **Kokoro-82M**（Apache 2.0）：CPU 可跑，默认后端，适合英语词书/例句批量生成。

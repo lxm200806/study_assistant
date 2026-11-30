@@ -83,7 +83,7 @@ def create_app(
         yield
 
     app = FastAPI(
-        title="Study Assistant TTS Sidecar",
+        title="知语 TTS Sidecar",
         version="0.1.0",
         lifespan=lifespan,
         docs_url="/docs",

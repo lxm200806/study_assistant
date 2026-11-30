@@ -71,7 +71,7 @@ export function verifyTotp(secret: string, token: string, timestamp = Date.now()
   return [-1, 0, 1].some(offset => hotp(secret, counter + offset) === expected)
 }
 
-export function buildTotpUri(secret: string, account: string, issuer = '学习助手'): string {
+export function buildTotpUri(secret: string, account: string, issuer = '知语'): string {
   const label = encodeURIComponent(`${issuer}:${account}`)
   return `otpauth://totp/${label}?secret=${secret}&issuer=${encodeURIComponent(issuer)}&period=30&digits=6`
 }

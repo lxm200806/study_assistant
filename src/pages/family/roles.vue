@@ -1,6 +1,6 @@
 <template>
   <view class="desk">
-    <text class="eyebrow">学习助手</text>
+    <text class="eyebrow">知语</text>
     <text class="title">切换</text>
     <text class="lede">选账号看全部角色，选角色开始学习。</text>
 

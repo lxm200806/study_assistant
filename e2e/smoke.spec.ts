@@ -144,7 +144,7 @@ test.beforeEach(async ({ page }) => {
 test('renders the login form', async ({ page }) => {
   await page.goto('/#/pages/login/login')
 
-  await expect(page.getByText('学习助手', { exact: true }).first()).toBeVisible()
+  await expect(page.getByText('知语', { exact: true }).first()).toBeVisible()
   await expect(page.locator('input.uni-input-input').first()).toBeVisible()
   await expect(page.locator('input[type="password"]')).toBeVisible()
   await expect(page.locator('uni-button.start')).toContainText('登录')
@@ -512,5 +512,7 @@ test('starts the typing practice flow for a student', async ({ page }) => {
   await expect(page.locator('uni-page-body uni-button.start')).toContainText('开始')
 
   await page.locator('uni-page-body uni-button.start').click()
-  await expect(page.locator('uni-page-body').getByText('跟着拼写', { exact: true })).toBeVisible()
+  await expect(page.locator('uni-page-body .word-prompt')).toBeVisible()
+  await expect(page.locator('uni-page-body .prompt-meaning')).toContainText('苹果')
+  await expect(page.locator('uni-page-body .prompt-phonetic')).toContainText('/ˈæpl/')
 })

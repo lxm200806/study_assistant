@@ -2,7 +2,7 @@
   <view :class="['rail', expanded ? '' : 'is-narrow']" @mouseenter="hovering = true" @mouseleave="hovering = false" @focusin="focusWithin = true" @focusout="onRailFocusOut">
     <view class="rail-top">
       <view v-if="expanded" class="brand">
-        <text class="brand-name" role="button" tabindex="0" @tap="userStore.goHome()" @keydown.enter.prevent="userStore.goHome()" @keydown.space.prevent="userStore.goHome()">学习助手</text>
+        <text class="brand-name" role="button" tabindex="0" @tap="userStore.goHome()" @keydown.enter.prevent="userStore.goHome()" @keydown.space.prevent="userStore.goHome()">知语</text>
         <view class="pin" role="button" tabindex="0" @keydown.enter.prevent="togglePin" @keydown.space.prevent="togglePin" :title="pinned ? '取消固定' : '固定侧栏'" @tap="togglePin">
           <PcRailIcon name="pin" />
         </view>
