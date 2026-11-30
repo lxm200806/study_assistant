@@ -354,7 +354,6 @@
         <text v-if="currentWord?.roots" class="aside-line">词根 {{ currentWord.roots }}</text>
         <text v-if="currentWord?.etymology" class="aside-line">词源 {{ currentWord.etymology }}</text>
         <text v-if="currentWord?.phrases" class="aside-line">搭配 {{ currentWord.phrases }}</text>
-        <text v-if="currentWord?.topic" class="aside-line">{{ currentWord.topic }}</text>
       </view>
 
       <text class="legend">

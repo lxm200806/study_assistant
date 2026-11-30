@@ -255,8 +255,7 @@ export function useTypingPresentation(options: Options) {
         currentWord.value?.synonyms ||
         currentWord.value?.roots ||
         currentWord.value?.etymology ||
-        currentWord.value?.phrases ||
-        currentWord.value?.topic
+        currentWord.value?.phrases
       )
   )
 
