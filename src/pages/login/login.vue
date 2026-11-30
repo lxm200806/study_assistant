@@ -1,7 +1,7 @@
 <template>
   <view class="desk">
     <view class="panel">
-      <text class="eyebrow">学习助手</text>
+      <text class="eyebrow">知语</text>
       <text class="title">登录</text>
       <text class="lede">一个账号，多个角色。登录后从左下角进入。</text>
 

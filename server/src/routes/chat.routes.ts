@@ -3,13 +3,14 @@ import { sendMessageHandler, getHistoryHandler, getChatQuotaHandler, streamMessa
 import { authMiddleware } from '../middleware/auth'
 import { requirePermission } from '../middleware/entitlement'
 import { rateLimit } from '../middleware/rate-limit'
+import { RATE_LIMITS } from '../config/rate-limits'
 import { PERMISSIONS } from '../entitlements/permissions'
 import { validateBody, validateQuery } from '../validation/validate'
 import { chatHistoryQuerySchema, chatSendBodySchema } from '../validation/schemas'
 
 const router = Router()
 
-const chatLimit = rateLimit({ windowMs: 60 * 1000, max: 20, keyPrefix: 'chat' })
+const chatLimit = rateLimit({ ...RATE_LIMITS.chat, keyPrefix: 'chat' })
 const chatGate = [authMiddleware, chatLimit, requirePermission(PERMISSIONS.AI_CHAT_TEXT)]
 
 router.post('/send', ...chatGate, validateBody(chatSendBodySchema), sendMessageHandler)

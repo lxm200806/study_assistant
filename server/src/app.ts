@@ -95,7 +95,7 @@ export function createApp() {
   }
 
   app.get('/', (_req, res) => {
-    res.json({ success: true, data: { name: '学习助手 API', version: '1.0.0' } })
+    res.json({ success: true, data: { name: '知语 API', version: '1.0.0' } })
   })
 
   app.get('/health', (_req, res) => {

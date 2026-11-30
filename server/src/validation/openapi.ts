@@ -1524,7 +1524,7 @@ const generator = new OpenApiGeneratorV3(registry.definitions)
 export const openApiDocument = generator.generateDocument({
   openapi: '3.0.0',
   info: {
-    title: '学习助手 API',
+    title: '知语 API',
     version: '1.0.0',
     description:
       '核心接口的 Zod schema 与 OpenAPI 文档。当前覆盖登录、词书会话、训练、拼读、语文、会员、推送和统计核心链路。'

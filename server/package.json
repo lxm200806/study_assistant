@@ -1,7 +1,7 @@
 {
   "name": "study-assistant-server",
   "version": "1.0.0",
-  "description": "学习助手服务端",
+  "description": "知语服务端",
   "main": "dist/server.js",
   "scripts": {
     "dev": "node ../scripts/dev.mjs start api --foreground --no-db --no-migrate",

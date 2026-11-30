@@ -183,7 +183,7 @@ export async function createWechatPayment(
     amountCents: order.amountCents,
     channel,
     clientIp,
-    description: `学习助手-${order.plan.name}`.slice(0, 100)
+    description: `知语-${order.plan.name}`.slice(0, 100)
   })
 
   await prisma.paymentOrder.update({

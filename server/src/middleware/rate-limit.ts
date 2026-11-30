@@ -36,7 +36,7 @@ export function rateLimit(options: RateLimitOptions): RequestHandler {
       res.setHeader('Retry-After', String(Math.max(1, Math.ceil((resetAt - Date.now()) / 1000))))
       res
         .status(429)
-        .json(apiErrorBody(options.message || 'Too many requests, please try again later', 'RATE_LIMITED'))
+        .json(apiErrorBody(options.message || '请求过于频繁，请稍后再试', 'RATE_LIMITED'))
       return
     }
     next()

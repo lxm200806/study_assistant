@@ -1,9 +1,9 @@
 ﻿# ==========================================
-# Study Assistant Mobile - 一键调试启动
+# 知语 Mobile - 一键调试启动
 # PowerShell 下运行，推荐 VS Code 终端或 pwsh
 # ==========================================
 $ErrorActionPreference = "Continue"
-Write-Host "`n=== Study Assistant Mobile 调试检查 ===" -ForegroundColor Cyan
+Write-Host "`n=== 知语 Mobile 调试检查 ===" -ForegroundColor Cyan
 
 # Node.js
 try { $nv = node -v; Write-Host "[OK] Node.js: $nv" -ForegroundColor Green } catch { Write-Host "[FAIL] 缺少 Node.js >=18" -ForegroundColor Red; exit 1 }

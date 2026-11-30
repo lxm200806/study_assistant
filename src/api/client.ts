@@ -24,6 +24,7 @@ export interface ResponseData<T = any> {
   data?: T
   error?: string
   code?: string
+  details?: Array<{ path?: string; message?: string }>
   accessToken?: string
   refreshToken?: string
   user?: {
@@ -212,7 +213,14 @@ export async function request<T>(
         }
 
         const body = res.data as ResponseData
-        const errMsg = body?.error || 'Request failed'
+        const detailMessage =
+          body?.code === 'INVALID_REQUEST' && Array.isArray(body.details)
+            ? body.details
+                .map(item => (item && typeof item === 'object' ? item.message : ''))
+                .filter(Boolean)
+                .join('；')
+            : ''
+        const errMsg = detailMessage || body?.error || 'Request failed'
 
         if (res.statusCode === 401) {
           const isCredentialCall = AUTH_CREDENTIAL_PATHS.has(url)

@@ -35,8 +35,8 @@ function config(overrides: Partial<WechatPayConfig> = {}): WechatPayConfig {
     notifyUrl: 'https://example.com/api/billing/wechat/notify',
     platformCerts: { [SERIAL]: platformKeys.publicKey },
     apiBase: 'https://api.mch.weixin.qq.com',
-    description: '学习助手会员',
-    h5AppName: '学习助手',
+    description: '知语会员',
+    h5AppName: '知语',
     h5AppUrl: 'https://example.com',
     ...overrides
   }

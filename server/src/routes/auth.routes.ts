@@ -43,18 +43,18 @@ import {
   twoFactorCodeBodySchema
 } from '../validation/schemas'
 import { isProduction } from '../config/env'
+import { RATE_LIMITS } from '../config/rate-limits'
 
 const router = Router()
 
-const registerLimit = rateLimit({ windowMs: 60 * 60 * 1000, max: 5, keyPrefix: 'auth-register' })
+const registerLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-register' })
 const loginLimit = rateLimit({
-  windowMs: 15 * 60 * 1000,
-  max: 10,
+  ...RATE_LIMITS.authLogin,
   keyPrefix: 'auth-login',
   key: req => `${req.ip || 'unknown'}:${String(req.body?.username || '').toLowerCase()}`
 })
-const refreshLimit = rateLimit({ windowMs: 15 * 60 * 1000, max: 60, keyPrefix: 'auth-refresh' })
-const passwordLimit = rateLimit({ windowMs: 60 * 60 * 1000, max: 10, keyPrefix: 'auth-password' })
+const refreshLimit = rateLimit({ ...RATE_LIMITS.authRefresh, keyPrefix: 'auth-refresh' })
+const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-password' })
 
 router.post('/register', registerLimit, validateBody(registerBodySchema), registerHandler)
 router.post('/login', loginLimit, validateBody(credentialsBodySchema), loginHandler)
@@ -81,7 +81,7 @@ router.delete('/students/:id', authMiddleware, validateParams(idParamsSchema), a
 if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {
   router.post(
     '/wechat',
-    rateLimit({ windowMs: 60 * 60 * 1000, max: 10, keyPrefix: 'auth-wechat' }),
+    rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
     wechatLoginHandler
   )
 }

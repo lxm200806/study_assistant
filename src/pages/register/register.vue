@@ -1,7 +1,7 @@
 <template>
   <view class="desk">
     <view class="panel">
-      <text class="eyebrow">学习助手</text>
+      <text class="eyebrow">知语</text>
       <text class="title">注册</text>
       <text class="lede">注册账号后添加角色，再进入账号或某个角色。</text>
 
@@ -22,7 +22,7 @@
           class="field"
           type="password"
           :value="password"
-          placeholder="至少 6 个字符"
+          placeholder="至少 8 个字符"
           placeholder-class="placeholder"
           @input="onPassword"
         />
@@ -77,12 +77,13 @@ function onConfirm(e: any) {
 const validateUsername = () => {
   if (!username.value) usernameError.value = '请输入用户名'
   else if (username.value.length < 3) usernameError.value = '用户名至少需要 3 个字符'
+  else if (username.value.length > 64) usernameError.value = '用户名不能超过 64 个字符'
   else usernameError.value = ''
 }
 
 const validatePassword = () => {
   if (!password.value) passwordError.value = '请输入密码'
-  else if (password.value.length < 6) passwordError.value = '密码至少需要 6 个字符'
+  else if (password.value.length < 8) passwordError.value = '密码至少需要 8 个字符'
   else passwordError.value = ''
   validateConfirmPassword()
 }

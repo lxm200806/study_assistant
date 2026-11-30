@@ -35,7 +35,7 @@ WECHAT_PAY_NOTIFY_URL=https://your-domain/api/billing/wechat/notify
 WECHAT_PAY_PLATFORM_CERTS_PATH=./certs/platform-certs.json
 # 或 WECHAT_PAY_PLATFORM_CERTS='{"序列号":"-----BEGIN CERTIFICATE-----\n..."}'
 
-WECHAT_PAY_H5_APP_NAME=学习助手
+WECHAT_PAY_H5_APP_NAME=知语
 WECHAT_PAY_H5_APP_URL=https://your-domain
 WECHAT_PAY_H5_REDIRECT_URL=https://your-domain/#/pages/membership/membership
 

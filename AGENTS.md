@@ -4,7 +4,7 @@ This file provides guidance to Codex (claude.ai) when working with code in this 
 
 ## What this is
 
-Study Assistant (学习助手) is a Chinese-market learning app with two subjects:
+Study Assistant (知语) is a Chinese-market learning app with two subjects:
 
 - **English**: vocabulary books (词书) and training/review, scheduled with FSRS.
 - **Chinese (语文)**: courses of dictation/recitation point cards (题卡), scheduled with SM-2.
