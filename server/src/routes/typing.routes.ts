@@ -29,6 +29,7 @@ import {
   typingDeleteArticleHandler,
   typingDeleteListHandler,
   typingDueArticlesHandler,
+  typingFlushReviewsHandler,
   typingHistoryHandler,
   typingListsHandler,
   typingMarkHandler,
@@ -50,6 +51,7 @@ router.put('/marks', ...typingGate, validateBody(typingMarkBodySchema), typingMa
 router.post('/activity', ...typingGate, validateBody(typingActivityBodySchema), typingActivityHandler)
 router.get('/history', ...typingGate, validateQuery(typingHistoryQuerySchema), typingHistoryHandler)
 router.post('/sessions', ...typingGate, validateBody(typingSessionBodySchema), typingSessionHandler)
+router.post('/reviews/flush', ...typingGate, typingFlushReviewsHandler)
 
 router.get('/lists', ...typingGate, typingListsHandler)
 router.post('/lists', ...typingGate, validateBody(typingListBodySchema), typingCreateListHandler)

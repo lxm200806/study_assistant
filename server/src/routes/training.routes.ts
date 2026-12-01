@@ -3,8 +3,7 @@ import {
   practiceHandler,
   getReviewHandler,
   getHistoryHandler,
-  completeSessionHandler,
-  recheckHandler
+  completeSessionHandler
 } from '../controllers/training.controller'
 import { getQuizWordsHandler, submitQuizHandler } from '../controllers/quiz.controller'
 import { authMiddleware } from '../middleware/auth'
@@ -31,7 +30,6 @@ router.post(
   idempotency(),
   practiceHandler
 )
-router.post('/recheck', authMiddleware, requireTrainingPermission, recheckHandler)
 router.post('/session/complete', authMiddleware, validateBody(completeSessionBodySchema), idempotency(), completeSessionHandler)
 router.get(
   '/review',

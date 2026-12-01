@@ -5,7 +5,7 @@ export const LEARN_MODE_ORDER: WordMode[] = ['follow', 'self']
 export const EXAM_MODE_ORDER: ExamMode[] = ['recall', 'dictation']
 
 /**
- * 新词：跟写 → 自测；复习词：只自测；已掌握（跨书核对）：不学习，直接检测。
+ * 新词：跟写 → 自测；复习词：只自测；已掌握：不学习，直接检测。
  */
 export function learnModesForWord(
   word: Pick<TypingWord, 'practiced' | 'skipMastered'>

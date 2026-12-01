@@ -7,6 +7,11 @@ const prismaMock = vi.hoisted(() => {
       update: vi.fn(),
       create: vi.fn()
     },
+    dailyWordReview: {
+      findUnique: vi.fn(),
+      update: vi.fn(),
+      create: vi.fn()
+    },
     trainingRecord: { create: vi.fn() }
   }
   return {
@@ -33,6 +38,16 @@ beforeEach(() => {
   prismaMock.tx.vocabularyStat.create.mockResolvedValue({ wordId: 'w1' })
   prismaMock.tx.vocabularyStat.update.mockResolvedValue({ wordId: 'w1' })
   prismaMock.tx.trainingRecord.create.mockResolvedValue({ id: 'r1' })
+  prismaMock.tx.dailyWordReview.findUnique.mockResolvedValue(null)
+  prismaMock.tx.dailyWordReview.create.mockImplementation(async ({ data }) => ({
+    id: 'd1',
+    settledAt: null,
+    ...data
+  }))
+  prismaMock.tx.dailyWordReview.update.mockImplementation(async ({ data }) => ({
+    id: 'd1',
+    ...data
+  }))
   runTransaction(async fn => fn(prismaMock.tx))
 })
 
@@ -92,7 +107,7 @@ describe('isRetryableTransactionError', () => {
 })
 
 describe('getDueCount', () => {
-  it('按词去重统计到期待复习，且包含待跨书核对的词', async () => {
+  it('按词去重统计到期待复习，且包含历史待核对标记的词', async () => {
     prismaMock.book.findUnique.mockResolvedValue({
       vocabulary: [{ wordId: 'w1' }, { wordId: 'w2' }]
     })

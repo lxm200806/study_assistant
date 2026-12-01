@@ -105,6 +105,7 @@ model Learner {
   sentenceCards       ArticleSentenceCard[]
   typingModeStats     TypingModeStat[]
   typingSessions      TypingSessionLog[]
+  dailyWordReviews    DailyWordReview[]
   ownedWords          Vocabulary[]          @relation("LearnerOwnedWords")
   bookWordChecks      BookWordCheck[]
 
@@ -192,6 +193,7 @@ model Vocabulary {
   wordMarks       LearnerWordMark[]
   listItems       PracticeListItem[]
   typingModeStats TypingModeStat[]
+  dailyWordReviews DailyWordReview[]
   wordChecks      BookWordCheck[]
   owner           Learner?           @relation("LearnerOwnedWords", fields: [ownerLearnerId], references: [id], onDelete: SetNull)
 
@@ -312,6 +314,39 @@ model DailyStudyLog {
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@unique([learnerId, date])
+}
+
+/// 每日词级作答聚合。
+/// 同一学习者、词、技能、日期只保留一行；Review 词的 FSRS 每天最多结算一次，
+/// 当天第一次没写对时保留为待补救，隔天按 Again 结算。
+model DailyWordReview {
+  id             String    @id @default(uuid())
+  learnerId      String
+  wordId         String
+  /// 认读类技能为 VocabularyStat.type（reading/listening/...），拼读固定 typing。
+  skill          String
+  /// 应用时区的 YYYY-MM-DD。
+  date           String
+  attempts       Int       @default(0)
+  correctCount   Int       @default(0)
+  firstTryCorrect Boolean  @default(false)
+  /// 当天最后一次作答是否正确：决定隔天是否还需要补救。
+  lastCorrect    Boolean   @default(false)
+  /// 当天第一次作答前已经有该技能的练习记录：只有 Review 词才延迟结算 FSRS。
+  wasReview      Boolean   @default(false)
+  /// 拼读当天用过的模式及次数：{ follow: { attempts, correct } }。
+  modeStats      Json      @default("{}")
+  settledAt      DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@unique([learnerId, wordId, skill, date])
+  @@index([learnerId, date, skill])
+  @@index([learnerId, settledAt])
+  @@map("daily_word_reviews")
 }
 
 model UserBookUnlock {

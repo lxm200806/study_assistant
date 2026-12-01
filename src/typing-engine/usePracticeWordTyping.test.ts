@@ -58,10 +58,12 @@ describe('practice word wrong character', () => {
 
     expect(typing.input.value).toBe('sixt')
     expect(typing.wrong.value).toBe('t')
+    expect(typing.typoCount.value).toBe(1)
 
     vi.advanceTimersByTime(2_000)
 
     expect(typing.wrong.value).toBe('t')
+    expect(typing.typoCount.value).toBe(1)
   })
 
   it('keeps wrong characters inside the input in follow mode', () => {
@@ -75,6 +77,7 @@ describe('practice word wrong character', () => {
       character: 't',
       isCorrect: false
     })
+    expect(typing.typoCount.value).toBe(1)
   })
 
   it('marks the extra t wrong after eighteen (self and follow)', () => {
@@ -82,6 +85,7 @@ describe('practice word wrong character', () => {
     type(self, 'eightt')
     expect(self.input.value).toBe('eight')
     expect(self.wrong.value).toBe('t')
+    expect(self.typoCount.value).toBe(1)
 
     const follow = createTyping({ masked: false, target: 'eighteen' })
     type(follow, 'eightt')
@@ -90,6 +94,7 @@ describe('practice word wrong character', () => {
       character: 't',
       isCorrect: false
     })
+    expect(follow.typoCount.value).toBe(1)
   })
 
   it('still auto-clears when inputWrongClear is enabled', () => {

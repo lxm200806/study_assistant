@@ -8,7 +8,7 @@
 | M2a | 接口契约：拼读标记/历史/会话、短文 CRUD + 对应测试 | DONE |
 | M2b | 接口契约：语文课程/资源/草稿、admin、speech/TTS | DONE |
 | M3 | 错误信封统一、`/api/v1` 别名、幂等键（单实例） | DONE |
-| M4 | 异常链路集成测试：401/403/404/409、recheck、admin/speech/tts 边界 | DONE |
+| M4 | 异常链路集成测试：401/403/404/409、screening、admin/speech/tts 边界 | DONE |
 | M5 | 前端 Vitest：stores、纯逻辑（7 个文件 / 17 个测试） | DONE |
 | M6a | Playwright：quiz + PC 侧栏、真实 API+DB E2E | DONE |
 | M6b | Playwright：recognition / 语文 drill 页面冒烟 | DONE |

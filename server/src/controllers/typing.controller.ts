@@ -31,6 +31,7 @@ import {
   submitTypingAnswer,
   updateTypingMark
 } from '../services/typing.service'
+import { settleDailyReviews } from '../services/daily-review.service'
 
 function studyOrReply(req: Request, res: Response) {
   try {
@@ -287,6 +288,21 @@ export async function typingSessionHandler(req: Request, res: Response) {
     if (!learnerId) return
     const data = await recordTypingSession(learnerId, req.body || {})
     res.status(201).json({ success: true, data })
+  } catch (error) {
+    sendTypingError(res, error)
+  }
+}
+
+export async function typingFlushReviewsHandler(req: Request, res: Response) {
+  try {
+    const learnerId = studyOrReply(req, res)
+    if (!learnerId) return
+    const settled = await settleDailyReviews(learnerId, {
+      skill: 'typing',
+      includeToday: true,
+      settleOnlyFinished: true
+    })
+    res.status(200).json({ success: true, data: { settled } })
   } catch (error) {
     sendTypingError(res, error)
   }

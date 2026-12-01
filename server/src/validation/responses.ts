@@ -255,6 +255,31 @@ export const bookSessionResponseSchema = z.object({
   data: bookSessionDataSchema
 })
 
+export const screeningQueueDataSchema = z.object({
+  bookCode: z.string(),
+  skill: z.enum(['reading', 'typing']),
+  total: z.number().int(),
+  remaining: z.number().int(),
+  words: z.array(bookWordSchema)
+})
+
+export const screeningQueueResponseSchema = z.object({
+  success: z.literal(true),
+  data: screeningQueueDataSchema
+})
+
+export const screeningAnswerDataSchema = z.object({
+  grade: z.enum(['good', 'hard', 'again']),
+  skipMastered: z.boolean(),
+  inWrongBook: z.boolean(),
+  due: z.string().nullable().optional()
+})
+
+export const screeningAnswerResponseSchema = z.object({
+  success: z.literal(true),
+  data: screeningAnswerDataSchema
+})
+
 export const bookMapDataSchema = z
   .object({
     book: anyObject.optional(),
@@ -361,6 +386,11 @@ export const typingAnswerDataSchema = z
 export const typingAnswerResponseSchema = z.object({
   success: z.literal(true),
   data: typingAnswerDataSchema
+})
+
+export const typingFlushReviewsResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({ settled: z.number().int() })
 })
 
 export const chineseTodayResponseSchema = z

@@ -2,7 +2,9 @@
   <view class="desk">
     <view v-if="phase === 'setup'" class="setup">
       <text class="eyebrow">认读练习</text>
-      <text class="lede">不用键盘。先学一遍认识单词，再检测一遍看会不会。检测可用汉语、英语、听音。</text>
+      <text class="lede">{{ vocabStore.studySettings.sessionMode === 'screen'
+        ? '快速筛选：看英文选中文、看中文选英文混合出题；只测不学。'
+        : '不用键盘。先学一遍认识单词，再检测一遍看会不会。检测可用汉语、英语、听音。' }}</text>
 
       <BookSwitcher training-type="reading" @change="onBookChange" />
 
@@ -22,11 +24,11 @@
           @tap="setSessionMode(item.key)"
         >{{ item.label }}</view>
       </view>
-      <text class="hint">{{ vocabStore.studySettings.sessionMode === 'recheck'
-        ? '跨书核对：只测不学。别的书学过、这本书还没确认的词，答对掌握度 +1，答错进入待复习。'
-        : '智能推荐：优先到期、薄弱词，新词约 30%；点开始后先学后测。' }}</text>
+      <text class="hint">{{ vocabStore.studySettings.sessionMode === 'screen'
+        ? '快速筛选：只测不学，看英文选中文和看中文选英文混合出题。一次选对记为已掌握；选错进入错词本，之后智能推荐继续练。'
+        : '智能推荐：优先到期、薄弱词，新词约 30%；不足时补新词，不再限制每日新词数量。当天写对的词不再重复出现，写错的词会优先补救。点开始后先学后测。' }}</text>
 
-      <text class="label">本组词数（含复习）</text>
+      <text class="label">本组词数{{ vocabStore.studySettings.sessionMode === 'screen' ? '' : '（含复习）' }}</text>
       <view class="chips">
         <view
           v-for="count in groupCounts"
@@ -35,9 +37,11 @@
           @tap="setWordsPerGroup(count)"
         >{{ count }}</view>
       </view>
-      <text class="hint">这是本组要练的单词总数，不是新学词数；智能推荐约 30% 新词，其余是到期/薄弱词。</text>
+      <text class="hint">{{ vocabStore.studySettings.sessionMode === 'screen'
+        ? '这一组要筛选的单词数，最多 100 个；筛过的词以后不会再出现在快速筛选里。'
+        : '这是本组要练的单词总数，不是新学词数；智能推荐约 30% 新词，其余是到期/薄弱词。' }}</text>
       <text
-        v-if="vocabStore.getCurrentBook"
+        v-if="vocabStore.getCurrentBook && vocabStore.studySettings.sessionMode !== 'screen'"
         class="hint link"
         @tap="setFullBookRound"
       >全书一轮 ({{ vocabStore.getCurrentBook.wordCount }} 词)</text>
@@ -87,15 +91,17 @@
       <!-- 检测：一题一词 -->
       <template v-else>
         <view class="practice-rail">
-          <view
-            v-for="item in recogModes"
-            :key="item.key"
-            :class="modeChipClass(item.key)"
-            @tap="onModeChip(item.key)"
-          >
-            <text class="rail-label">{{ item.label }}</text>
-          </view>
-          <view class="rail-gap" aria-hidden="true" />
+          <template v-if="!screenAtStart">
+            <view
+              v-for="item in recogModes"
+              :key="item.key"
+              :class="modeChipClass(item.key)"
+              @tap="onModeChip(item.key)"
+            >
+              <text class="rail-label">{{ item.label }}</text>
+            </view>
+            <view class="rail-gap" aria-hidden="true" />
+          </template>
           <view
             :class="['rail-tab', 'rail-toggle', autoSkip ? 'is-picked' : '']"
             title="答对约一秒后自动下一题；答错仍需点继续"
@@ -169,7 +175,9 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { screeningAPI } from '@/utils/api'
 import type { Vocabulary } from '@/types'
+import type { ScreeningQueueData } from '@/types/api-contract'
 import { getWordMeaning, buildWordChoices, getWordHeadword } from '@/utils/vocabulary'
 import { buildUniqueOptions } from '@/utils/quiz-options'
 import { speakWord, isTtsSupported, stopSpeak, preloadWordAudio, unlockTtsPlayback } from '@/utils/tts'
@@ -213,8 +221,8 @@ const { recordAnswer, getAnalysis, resetSession } = useSessionAnalysis('reading'
 const { newlyCovered, resetFlow, loadGroup, finishSession } = useTrainingFlow('reading')
 
 const phase = ref<Phase>('setup')
-/** 本组是否用「跨书核对」：只测不学，答案直接写 BookWordCheck。 */
-const recheckAtStart = ref(false)
+/** 本组是否用「快速筛选」：只测不学，直接写筛选结果。 */
+const screenAtStart = ref(false)
 const showResult = ref(false)
 const showFinish = ref(false)
 const selectedOption = ref(-1)
@@ -253,8 +261,11 @@ const autoStart = ref(false)
 const groupCounts = [5, 10, 15, 20, 30, 40, 50]
 const sessionModes: Array<{ key: SessionMode; label: string }> = [
   { key: 'smart', label: SESSION_MODE_LABELS.smart },
-  { key: 'recheck', label: SESSION_MODE_LABELS.recheck }
+  { key: 'screen', label: SESSION_MODE_LABELS.screen }
 ]
+
+/** 快速筛选固定混合「看英文选中文」和「看中文选英文」，不受偏好影响。 */
+const SCREEN_MODE_CHAIN: RecogMode[] = ['en', 'zh']
 
 const sessionAnalysis = computed(() => getAnalysis())
 const setupSummary = computed(() => {
@@ -295,6 +306,7 @@ const currentWordIndex = computed(() => {
 })
 const currentWord = computed(() => words.value[currentWordIndex.value])
 const activeModeChain = computed(() => {
+  if (screenAtStart.value) return SCREEN_MODE_CHAIN
   const selected = enabledModes.value
   return selected.length ? selected : (['zh'] as RecogMode[])
 })
@@ -321,7 +333,7 @@ const progressLabel = computed(() => {
   }
   if (phase.value === 'quiz') {
     const mode = recogModes.find((item) => item.key === quizMode.value)?.label || '检测'
-    return `检测 · ${mode} · ${Math.min(quizIndex.value + 1, n)}/${n}`
+    return `${screenAtStart.value ? '筛选' : '检测'} · ${mode} · ${Math.min(quizIndex.value + 1, n)}/${n}`
   }
   return ''
 })
@@ -334,7 +346,7 @@ const isLastQuiz = computed(() => {
 const progressPct = computed(() => {
   const n = words.value.length
   if (!n) return 0
-  const totalSteps = recheckAtStart.value ? n : n * 2
+  const totalSteps = screenAtStart.value ? n : n * 2
   if (phase.value === 'study') {
     return Math.min(100, Math.round(((studyIndex.value) / totalSteps) * 100))
   }
@@ -343,7 +355,7 @@ const progressPct = computed(() => {
   }
   if (phase.value === 'quiz') {
     const done = showResult.value ? 1 : 0
-    const base = recheckAtStart.value ? 0 : n
+    const base = screenAtStart.value ? 0 : n
     return Math.min(100, Math.round(((base + quizIndex.value + done) / totalSteps) * 100))
   }
   return 100
@@ -388,9 +400,17 @@ const selectOption = (index: number) => {
 
   const wordId = currentWord.value?.id || ''
   const wordText = currentWord.value?.word || ''
-  if (recheckAtStart.value) {
-    // 跨书核对只写 reading 的核对结果；听音答题也不额外累加 listening。
-    void vocabStore.recheckWord(wordId, wordText, 'reading', isCorrect.value)
+  if (screenAtStart.value) {
+    // 快速筛选只写筛选结果：一次选对才算掌握，选错进错词本。
+    void screeningAPI
+      .answer({
+        bookCode: vocabStore.currentBookCode,
+        wordId,
+        skill: 'reading',
+        firstTryCorrect: isCorrect.value,
+        eventuallyCorrect: isCorrect.value
+      })
+      .catch(() => uni.showToast({ title: '这题的筛选结果没保存', icon: 'none' }))
   } else {
     // 汉语、英语、听音都计入「认识」。听音另外留一条听力记录。
     vocabStore.updateWordStats(wordId, wordText, 'reading', isCorrect.value)
@@ -398,8 +418,8 @@ const selectOption = (index: number) => {
       vocabStore.updateWordStats(wordId, wordText, 'listening', isCorrect.value)
       vocabStore.addTrainingRecord('listening', wordText, isCorrect.value)
     }
+    vocabStore.addTrainingRecord('reading', wordText, isCorrect.value)
   }
-  vocabStore.addTrainingRecord('reading', wordText, isCorrect.value)
   recordAnswer(
     currentWord.value!,
     isCorrect.value,
@@ -583,25 +603,42 @@ function onKeyDown(event: KeyboardEvent) {
 }
 
 const startGroup = async (): Promise<boolean> => {
-  // 词汇练习：只保留智能推荐 / 跨书核对；清掉旧的 coverage/review/weak 设置。
+  // 词汇练习：只保留智能推荐 / 快速筛选；清掉旧的 coverage/review/weak 设置。
   let mode = vocabStore.studySettings.sessionMode
-  if (mode !== 'smart' && mode !== 'recheck') {
+  if (mode !== 'smart' && mode !== 'screen') {
     vocabStore.setSessionMode('smart')
     mode = 'smart'
   }
-  recheckAtStart.value = mode === 'recheck'
-  words.value = await loadGroup(vocabStore.studySettings.wordsPerGroup, { mode })
-  if (!words.value.length) {
-    if (recheckAtStart.value) {
-      const meta = vocabStore.lastRecheckMeta
-      uni.showToast({
-        title: meta?.complete ? '本书已全部核对完成' : '暂无可核对的词',
-        icon: 'none'
-      })
+  screenAtStart.value = mode === 'screen'
+
+  if (screenAtStart.value) {
+    try {
+      const result = await screeningAPI.queue(
+        vocabStore.currentBookCode,
+        'reading',
+        vocabStore.studySettings.wordsPerGroup
+      )
+      const data = result.data as ScreeningQueueData | undefined
+      words.value = (data?.words || []).map(word => ({
+        ...word,
+        phonetic: word.phonetic || ''
+      }))
+      if (!words.value.length) {
+        uni.showToast({
+          title: data?.total ? '这一本书已经筛完了' : '暂无可筛选的词',
+          icon: 'none'
+        })
+        return false
+      }
+      return true
+    } catch (error) {
+      uni.showToast({ title: (error as Error).message || '没能开始筛选', icon: 'none' })
+      return false
     }
-    return false
   }
-  return true
+
+  words.value = await loadGroup(vocabStore.studySettings.wordsPerGroup, { mode })
+  return words.value.length > 0
 }
 
 const { ensureAccessibleBook } = useDailySession()
@@ -617,7 +654,7 @@ function beginStudyPhase() {
   prepareStudyCard()
 }
 
-function beginRecheckQuiz() {
+function beginScreenQuiz() {
   studyIndex.value = 0
   quizIndex.value = 0
   quizOrder.value = shuffleIndices(words.value.length)
@@ -648,7 +685,7 @@ const startTraining = async () => {
 
   if (!(await ensureTrainingWords(words.value))) return
 
-  if (recheckAtStart.value) beginRecheckQuiz()
+  if (screenAtStart.value) beginScreenQuiz()
   else beginStudyPhase()
 }
 
@@ -667,13 +704,13 @@ const nextGroupTraining = async () => {
     phase.value = 'setup'
     return
   }
-  if (recheckAtStart.value) beginRecheckQuiz()
+  if (screenAtStart.value) beginScreenQuiz()
   else beginStudyPhase()
 }
 
-/** 跨书核对只测不学：不写本书覆盖进度，也不重复累计每日学习量。 */
+/** 快速筛选只测不学：不写本书覆盖进度，也不重复累计每日学习量。 */
 const finishSessionForMode = async () => {
-  if (recheckAtStart.value) return
+  if (screenAtStart.value) return
   await finishSession()
 }
 

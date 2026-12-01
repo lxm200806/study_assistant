@@ -20,7 +20,8 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | 英语 | `TrainingRecord` | 单次练习对错流水 |
 | 英语 | `UserBookUnlock` | 账号已解锁的词书 |
 | 英语 | `DailyStudyLog` | 每日英语学习量和连续天数 |
-| 英语 | `book_word_checks` | 跨书核对结果（每本书/单词/技能） |
+| 英语 | `daily_word_reviews` | 每日词级作答聚合；Review 词一天只结算一次 FSRS |
+| 英语 | `book_word_checks` | 历史跨书核对结果（功能已停用，表暂保留） |
 | 对话 | `ChatRecord` | AI 对话消息 |
 | 对话 | `SpeechUsageLog` | 语音识别/合成用量 |
 | 语文 | `chinese_resources` | 语文资料包及同步状态 |
@@ -212,16 +213,44 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `lastReview` | TIMESTAMP | 可空 | 最近一次复习时间 |
 | `retrievability` | DOUBLE | 默认 0 | 当前可提取概率 |
 | `recentLapse` | BOOLEAN | 默认 `false` | 最近是否刚遗忘 |
-| `needsReconfirm` | BOOLEAN | 默认 `false` | 跨书核对未通过：仍算练过，但掌握度按待复习处理 |
+| `needsReconfirm` | BOOLEAN | 默认 `false` | 历史待核对标记：仍算练过，但掌握度按待复习处理（当前不再写入） |
 | `learningSteps` | INTEGER | 默认 0 | FSRS 学习步进 |
 | `scheduledDays` | INTEGER | 默认 0 | FSRS 计划间隔天数 |
 
 唯一约束：`(learnerId, wordId, type)`。  
 索引：`(learnerId, type, due)`。
 
+### `daily_word_reviews`
+
+每日词级作答聚合。同一学习者、词、技能、日期只保留一行：
+
+- 认读类技能按 `VocabularyStat.type` 聚合，拼读固定为 `typing`；
+- 当天第一次作答前已经有练习记录的 Review 词，作答只写这张表，不逐次推进 FSRS；
+- 会话/一组结束时结算：当天最后一次没对且尚未补救的行留到当天补救，隔天按 Again 结算；
+- 结算评级：当天最后一次没对 → Again，一次全对 → Good，有错但最后改对 → Hard；
+- `settledAt` 非空后，当天不再结算第二次；智能队列据此排除当天已写对的词、优先补救当天没写对的词。
+
+| 字段 | 类型 | 约束 | 含义 |
+| --- | --- | --- | --- |
+| `id` | TEXT | 主键，UUID | 聚合行 ID |
+| `learnerId` | TEXT | 外键 → `Learner.id`，级联删除 | 学习者 |
+| `wordId` | TEXT | 外键 → `Vocabulary.id`，级联删除 | 单词 |
+| `skill` | TEXT | 必填 | 认读技能或 `typing` |
+| `date` | TEXT | 必填，YYYY-MM-DD | 应用时区日期 |
+| `attempts` | INTEGER | 默认 0 | 当天作答次数 |
+| `correctCount` | INTEGER | 默认 0 | 当天答对次数 |
+| `firstTryCorrect` | BOOLEAN | 默认 `false` | 当天第一次作答是否正确 |
+| `lastCorrect` | BOOLEAN | 默认 `false` | 当天最后一次作答是否正确 |
+| `wasReview` | BOOLEAN | 默认 `false` | 当天第一次作答前是否已有该技能练习 |
+| `modeStats` | JSONB | 默认 `{}` | 拼读各模式的当天次数与正确数 |
+| `settledAt` | TIMESTAMP | 可空 | FSRS 已结算时间；非空表示当天不再结算 |
+| `createdAt` / `updatedAt` | TIMESTAMP | 自动 | 创建/更新时间 |
+
+唯一约束：`(learnerId, wordId, skill, date)`。索引：`(learnerId, date, skill)`、`(learnerId, settledAt)`。
+
 ### `book_word_checks`
 
-每本书、每个词、每种技能的跨书核对结果。通过后这本书不再把该词当作待确认。
+历史跨书核对结果。功能已由快速筛选替代，表暂保留避免不可逆删除。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |

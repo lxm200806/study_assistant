@@ -1,5 +1,5 @@
 import prisma from '../prisma/client'
-import { startOfToday, todayKey } from '../utils/date-key'
+import { todayKey } from '../utils/date-key'
 import { formatBookWord } from '../utils/wordFormat'
 import {
   aggregateBookWordStats,
@@ -15,12 +15,17 @@ import {
 } from './review-engine.service'
 import { pickSmartQueue, stableUnit, type SmartQueueCandidate } from './smart-queue'
 import { getBookByCode } from './book.service'
-import { pickRecheckCandidates } from './recheck-queue'
 import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
+import {
+  getTodayDailyReviews,
+  settleDailyReviews,
+  settleDailyReviewsInTx,
+  type DailyReviewSkill
+} from './daily-review.service'
 import type { Prisma } from '@prisma/client'
 
-export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit' | 'recheck'
+export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit'
 
 export interface BookProgressInfo {
   bookCode: string
@@ -135,7 +140,6 @@ const SMART_FORGETTING_WEIGHT = 300
 const SMART_WEAK_BONUS = 200
 const SMART_LAPSE_WEIGHT = 30
 const SMART_LAPSE_CAP = 180
-const SMART_DAILY_NEW_CAP = 20
 const SMART_JITTER = 10
 
 function computeSmartScore(
@@ -174,21 +178,6 @@ function computeSmartScore(
 
   // 同一天同一用户的顺序稳定，跨天再变化，避免每次刷新都换一批词。
   return score + forgetting + weakBonus - lapsePenalty + stableUnit(`${dayKey}:${userId}:${bvWordId}`) * SMART_JITTER
-}
-
-/** 当天已练过的不同词数，用作新词额度的保守近似（复习词也会占用额度）。 */
-async function countPracticedWordsToday(userId: string, trainingType?: string): Promise<number> {
-  if (!trainingType) return 0
-  const rows = await prisma.trainingRecord.findMany({
-    where: {
-      learnerId: userId,
-      type: trainingType,
-      createdAt: { gte: startOfToday() }
-    },
-    select: { wordId: true },
-    distinct: ['wordId']
-  })
-  return rows.length
 }
 
 function normalizeUnitId(unitId: string): string {
@@ -296,10 +285,31 @@ export async function getSessionWords(
     }
   }
 
-  const bookWords = topic
+  const topicWords = topic
     ? bookWordsAll.filter(bv => bv.word.topic === topic)
     : bookWordsAll
+  // Screening marks known words as skipMastered; never schedule them again in
+  // smart/coverage/weak/review queues.
+  const skipMarks = topicWords.length
+    ? await prisma.learnerWordMark.findMany({
+        where: {
+          learnerId: userId,
+          wordId: { in: topicWords.map(bv => bv.wordId) },
+          skipMastered: true
+        },
+        select: { wordId: true }
+      })
+    : []
+  const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
+  const bookWords = topicWords.filter(bv => !skippedWordIds.has(bv.wordId))
   const wordIds = bookWords.map(bv => bv.wordId)
+  // 先把这些词已完成的每日聚合落成 FSRS，再用最新状态选词。
+  // 包含已跳过的词，避免它们的待结算行一直悬着。
+  await settleDailyReviews(userId, {
+    wordIds: topicWords.map(bv => bv.wordId),
+    includeToday: true,
+    settleOnlyFinished: true
+  })
   const statsMap = await loadUserWordStats(userId, wordIds)
   const aggregated = aggregateBookWordStats(wordIds, statsMap)
   const now = new Date()
@@ -323,67 +333,72 @@ export async function getSessionWords(
     if (practicedByType(wordId)) coveredSet.add(wordId)
   }
 
-  // 跨书核对：别的书学过、这本书还没通过确认的词。答对加分，答错降到待复习。
-  if (mode === 'recheck') {
-    const targetType = trainingType || 'reading'
-    const checks = await prisma.bookWordCheck.findMany({
-      where: { learnerId: userId, bookId: book.id, type: targetType },
-      select: { wordId: true, passed: true, failStreak: true }
-    })
-    const practicedWords = bookWords.filter(bv =>
-      practicedForType(statsMap.get(bv.wordId) ?? [], targetType)
-    )
-    const { selected, meta } = pickRecheckCandidates(
-      practicedWords,
-      checks,
-      wordId =>
-        computeScore(wordId, statsMap, aggregated.get(wordId)!, true, 'weak', targetType),
-      count
-    )
-    const progressInfo = await getBookProgress(userId, bookCode)
-    return {
-      words: selected.map(bv =>
-        formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })
-      ),
-      progress: progressInfo,
-      mode,
-      recheck: meta
-    }
-  }
-
   if (mode === 'smart') {
     const dayKey = todayKey(now)
-    const candidates: SmartQueueCandidate[] = bookWords.map(bv => {
-      const mastery = aggregated.get(bv.wordId)!
-      const inCycle = coveredSet.has(bv.wordId)
-      const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
-      const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
-      const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
-      return {
-        id: bv.wordId,
-        order: bv.sortOrder,
-        score: computeSmartScore(
-          userId,
-          bv.wordId,
-          statsMap,
-          mastery,
-          practicedByType(bv.wordId),
-          inCycle,
-          trainingType,
-          dayKey
-        ),
-        isNew: !practicedByType(bv.wordId),
-        due,
-        weak: due || (fsrs ? getWeakReason(fsrs, now) != null : false),
-        recentWrong: typeStat?.recentLapse === true,
-        lapses: typeStat?.lapses ?? 0
-      }
-    })
-    const practicedToday = await countPracticedWordsToday(userId, trainingType)
-    const dailyNewRemaining = Math.max(0, SMART_DAILY_NEW_CAP - practicedToday)
-    const selectedIds = pickSmartQueue(candidates, { count, dailyNewRemaining })
     const byId = new Map(bookWords.map(bv => [bv.wordId, bv]))
-    const selected = selectedIds.map(id => byId.get(id)).filter((bv): bv is (typeof bookWords)[number] => !!bv)
+    // 当天最后一次还没对的词优先补救；当天已写对的词不再重复出现。
+    const dailyRows = trainingType
+      ? await getTodayDailyReviews(
+          userId,
+          wordIds,
+          trainingType as DailyReviewSkill,
+          now
+        )
+      : []
+    const remedialWords = dailyRows
+      .filter(row => !row.lastCorrect)
+      .map(row => byId.get(row.wordId))
+      .filter((bv): bv is (typeof bookWords)[number] => !!bv)
+      .sort((a, b) => a.sortOrder - b.sortOrder)
+      .slice(0, count)
+    const remedialIds = new Set(remedialWords.map(bv => bv.wordId))
+    const finishedIds = new Set(
+      dailyRows.filter(row => row.lastCorrect).map(row => row.wordId)
+    )
+
+    const candidates: SmartQueueCandidate[] = bookWords
+      .filter(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId))
+      .map(bv => {
+        const mastery = aggregated.get(bv.wordId)!
+        const inCycle = coveredSet.has(bv.wordId)
+        const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
+        const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
+        const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
+        return {
+          id: bv.wordId,
+          order: bv.sortOrder,
+          score: computeSmartScore(
+            userId,
+            bv.wordId,
+            statsMap,
+            mastery,
+            practicedByType(bv.wordId),
+            inCycle,
+            trainingType,
+            dayKey
+          ),
+          isNew: !practicedByType(bv.wordId),
+          due,
+          weak: due || (fsrs ? getWeakReason(fsrs, now) != null : false),
+          recentWrong: typeStat?.recentLapse === true,
+          lapses: typeStat?.lapses ?? 0
+        }
+      })
+    // No hard daily new-word cap: 30% is the per-group target, and new words
+    // may fill the group when review/weak candidates are insufficient.
+    const remaining = Math.max(0, count - remedialWords.length)
+    const selectedIds = remaining
+      ? pickSmartQueue(candidates, {
+          count: remaining,
+          dailyNewRemaining: remaining
+        })
+      : []
+    const selected = [
+      ...remedialWords,
+      ...selectedIds
+        .map(id => byId.get(id))
+        .filter((bv): bv is (typeof bookWords)[number] => !!bv)
+    ].slice(0, count)
 
     const progressInfo = await getBookProgress(userId, bookCode)
     return {
@@ -598,6 +613,13 @@ export async function completeBookSession(userId: string, bookCode: string, word
   return runSerializable(async tx => {
     const book = await tx.book.findUnique({ where: { code: bookCode }, select: { id: true } })
     if (!book) throw new Error('Book not found')
+
+    // 会话结束是 Review 词当天最后一次结算机会：把已改对/已完成的词各落一次 FSRS。
+    await settleDailyReviewsInTx(tx, userId, {
+      wordIds,
+      includeToday: true,
+      settleOnlyFinished: true
+    })
 
     const { newlyCovered, cycleReset } = await applyPracticedWords(
       tx,

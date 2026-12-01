@@ -34,6 +34,34 @@ export function requirePermission(key: PermissionKey): RequestHandler {
   }
 }
 
+const SCREENING_PERMISSIONS: Record<string, PermissionKey> = {
+  reading: PERMISSIONS.ENGLISH_RECOGNITION,
+  typing: PERMISSIONS.ENGLISH_TYPING
+}
+
+/** 快速筛选按 skill（reading/typing）映射认读/拼读权限。 */
+export const requireScreeningPermission: RequestHandler = async (req, res, next) => {
+  try {
+    const validated = res.locals.validatedQuery as { skill?: string } | undefined
+    const skill = String(validated?.skill || req.body?.skill || '')
+    const key = SCREENING_PERMISSIONS[skill]
+    if (!key) {
+      next()
+      return
+    }
+    if (!req.userId) {
+      return res.status(401).json(apiErrorBody('Unauthorized', 'UNAUTHORIZED'))
+    }
+    if (await hasPermission(req.userId, key)) {
+      next()
+      return
+    }
+    return denied(res, key)
+  } catch (error) {
+    next(error)
+  }
+}
+
 /** 训练接口按 body/query 的 type（listening/speaking/reading/writing）映射权限。 */
 export const requireTrainingPermission: RequestHandler = async (req, res, next) => {
   try {

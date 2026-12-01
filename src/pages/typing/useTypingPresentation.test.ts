@@ -31,6 +31,7 @@ function setup(
     wordPhase?: WordPhase
     wordMode?: WordMode
     articleMode?: ArticleMode
+    screenMode?: boolean
     enabledExamModes?: ExamMode[]
     words?: TypingWord[]
     sentences?: SentenceItem[]
@@ -46,6 +47,7 @@ function setup(
     wordPhase: ref(initial.wordPhase ?? 'learn'),
     wordMode: ref(initial.wordMode ?? 'follow'),
     articleMode: ref(initial.articleMode ?? 'follow'),
+    screenMode: ref(initial.screenMode ?? false),
     enabledExamModes: ref(initial.enabledExamModes ?? (['recall', 'dictation'] as ExamMode[])),
     words: ref(initial.words ?? []),
     sentences: ref(initial.sentences ?? []),
@@ -149,5 +151,25 @@ describe('useTypingPresentation', () => {
 
     expect(presentation.examModes.value).toEqual(['dictation'])
     expect(presentation.activeModeChain.value).toEqual(['dictation'])
+  })
+
+  it('hides hints, meaning and examples while screening', () => {
+    const presentation = setup({
+      screenMode: true,
+      wordMode: 'recall',
+      words: [
+        word({
+          englishMeaning: 'a fruit',
+          examples: ['An apple.'],
+          example: 'A red apple.'
+        })
+      ]
+    })
+
+    expect(presentation.progressLabel.value).toContain('筛选')
+    expect(presentation.showMeaningLine.value).toBe(false)
+    expect(presentation.showPhonetic.value).toBe(false)
+    expect(presentation.showExamplesPanel.value).toBe(false)
+    expect(presentation.firstLetter.value).toBe('')
   })
 })

@@ -13,6 +13,7 @@ import adminRoutes from './routes/admin.routes'
 import ttsRoutes from './routes/tts.routes'
 import speechRoutes from './routes/speech.routes'
 import typingRoutes from './routes/typing.routes'
+import screeningRoutes from './routes/screening.routes'
 import chineseRoutes from './chinese/chinese.routes'
 import billingRoutes from './routes/billing.routes'
 import pushRoutes from './routes/push.routes'
@@ -82,6 +83,7 @@ export function createApp() {
     app.use(`${base}/tts`, ttsRoutes)
     app.use(`${base}/speech`, speechRoutes)
     app.use(`${base}/typing`, typingRoutes)
+    app.use(`${base}/screening`, screeningRoutes)
     app.use(`${base}/chinese`, chineseRoutes)
     app.use(`${base}/billing`, billingRoutes)
     app.use(`${base}/push`, pushRoutes)

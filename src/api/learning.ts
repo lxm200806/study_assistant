@@ -36,9 +36,6 @@ export const trainingAPI = {
     const body: PracticeBody = { wordId, type, isCorrect }
     return request<PracticeData>('/training/practice', 'POST', body)
   },
-  recheck: async (bookCode: string, wordId: string, type: string, isCorrect: boolean) => {
-    return request('/training/recheck', 'POST', { bookCode, wordId, type, isCorrect })
-  },
   review: async (type?: ReviewQuery['type'], bookCode?: string, limit?: number) => {
     const params = new URLSearchParams()
     if (type) params.set('type', type)

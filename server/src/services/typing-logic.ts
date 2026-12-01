@@ -1,6 +1,6 @@
 import { stableUnit } from './smart-queue'
 
-export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list' | 'recheck'
+export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
 
 export interface QueueCandidate {
   id: string
@@ -194,8 +194,7 @@ export function parseTypingSource(raw: unknown): TypingSource | null {
     raw === 'wrong' ||
     raw === 'favorite' ||
     raw === 'random' ||
-    raw === 'list' ||
-    raw === 'recheck'
+    raw === 'list'
   ) {
     return raw
   }

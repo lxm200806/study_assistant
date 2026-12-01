@@ -66,5 +66,6 @@ export const typingAPI = {
     itemCount: number
     correctCount: number
     kind: 'words' | 'article'
-  }) => request('/typing/sessions', 'POST', body)
+  }) => request('/typing/sessions', 'POST', body),
+  flushReviews: () => request('/typing/reviews/flush', 'POST')
 }

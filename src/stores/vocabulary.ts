@@ -7,8 +7,7 @@ import type {
   SessionMode,
   BookProgress,
   VocabularyMapData,
-  SessionResponse,
-  SessionRecheckMeta
+  SessionResponse
 } from '@/types/map'
 import { unwrapStorage } from '@/utils/storage'
 
@@ -65,7 +64,6 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   /** 文章单元练习临时用的书，不写入 currentBookCode / 本地存储 */
   const sessionBookCode = ref<string | undefined>(undefined)
   const lastSessionUnit = ref<import('@/types/map').SessionUnitMeta | null>(null)
-  const lastRecheckMeta = ref<SessionRecheckMeta | null>(null)
   /** 当前练习会话的词表凭证，完成会话时回传服务端校验。 */
   const sessionTokens = ref<string[]>([])
 
@@ -108,7 +106,9 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     try {
       const bookCode = resolveBookCode()
       if (bookCode) {
-        const mode = opts?.mode || studySettings.value.sessionMode
+        const requestedMode = opts?.mode || studySettings.value.sessionMode
+        // 快速筛选走 /screening，不向词书会话接口传 screen。
+        const mode = requestedMode === 'screen' ? 'smart' : requestedMode
         // 单元顺序学才带 unit；记忆曲线认读/拼读绝不混入单元参数
         const unit =
           mode === 'unit' ? opts?.unit || sessionUnitId.value || undefined : undefined
@@ -127,19 +127,16 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
         vocabularyList.value = data?.words || []
         bookProgress.value = data?.progress || null
         lastSessionUnit.value = data?.unit || null
-        lastRecheckMeta.value = data?.recheck || null
         if (data?.sessionToken) addSessionToken(data.sessionToken)
         return vocabularyList.value
       }
 
-      lastRecheckMeta.value = null
       const result = await vocabularyAPI.random(count)
       vocabularyList.value = (result.data as Vocabulary[]) || []
       return vocabularyList.value
     } catch (error) {
       console.error('Failed to load session vocabulary:', error)
       vocabularyList.value = []
-      lastRecheckMeta.value = null
       const message = (error as Error).message || '加载词汇失败'
       if (message.includes('会员') || message.includes('BOOK_LOCKED') || message.includes('403')) {
         throw new Error('BOOK_LOCKED')
@@ -206,6 +203,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const completeSession = async (wordIds: string[]) => {
     const bookCode = resolveBookCode()
     if (!bookCode || wordIds.length === 0) return 0
+    // 会话结算会在服务端结算每日聚合；必须等所有作答先落库。
+    await flushPracticeQueue()
     if (sessionTokens.value.length === 0) {
       console.warn('Skipped session completion: no session token')
       return 0
@@ -300,7 +299,11 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     }
     if (savedSettings) {
       const rawMode = savedSettings.sessionMode as string
-      const mode = rawMode === 'random' ? 'smart' : (savedSettings.sessionMode || 'smart')
+      // 旧的 random/recheck 设置统一回落到智能推荐。
+      const mode =
+        rawMode === 'random' || rawMode === 'recheck'
+          ? 'smart'
+          : (savedSettings.sessionMode || 'smart')
       studySettings.value = {
         wordsPerGroup: savedSettings.wordsPerGroup || studySettings.value.wordsPerGroup,
         groupCount: 1,
@@ -489,53 +492,6 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     return flushPracticeQueue()
   }
 
-  /**
-   * 跨书核对：答对掌握度 +1，答错进入待复习。返回服务端的核对结果。
-   */
-  const recheckWord = async (
-    wordId: string,
-    word: string,
-    type: 'listening' | 'speaking' | 'reading' | 'writing',
-    correct: boolean
-  ) => {
-    const bookCode = resolveBookCode()
-    if (!bookCode) return null
-
-    type RecheckApiResult = {
-      mastery?: number
-      practiceCount?: number
-      correctCount?: number
-      needsReconfirm?: boolean
-      passed?: boolean
-      failStreak?: number
-    }
-    let data: RecheckApiResult | null = null
-
-    try {
-      const result = await trainingAPI.recheck(bookCode, wordId, type, correct)
-      data = (result.data as RecheckApiResult | undefined) || null
-    } catch (error) {
-      console.error('Failed to recheck word:', error)
-      return null
-    }
-
-    if (!stats.value[type][word]) {
-      stats.value[type][word] = {
-        count: 0,
-        correctCount: 0,
-        lastPractice: Date.now(),
-        mastery: 0
-      }
-    }
-    const entry = stats.value[type][word]
-    entry.count = data?.practiceCount ?? entry.count + 1
-    entry.correctCount = data?.correctCount ?? entry.correctCount + (correct ? 1 : 0)
-    entry.mastery = data?.mastery ?? entry.mastery
-    entry.lastPractice = Date.now()
-    saveStats()
-    return data
-  }
-
   const getWordMastery = (word: string, type: 'listening' | 'speaking' | 'reading' | 'writing') => {
     return stats.value[type][word]?.mastery || 0
   }
@@ -633,7 +589,6 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     sessionUnitId.value = undefined
     sessionBookCode.value = undefined
     lastSessionUnit.value = null
-    lastRecheckMeta.value = null
     sessionTokens.value = []
     if (options?.clearStorage) {
       uni.removeStorageSync(scopedKey('vocabularyStats'))
@@ -689,7 +644,6 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     sessionUnitId,
     sessionBookCode,
     lastSessionUnit,
-    lastRecheckMeta,
     trainingRecords,
     books,
     currentBookCode,
@@ -721,7 +675,6 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     saveStats,
     flushPracticeQueue,
     updateWordStats,
-    recheckWord,
     getWordMastery,
     getWordStats,
     getTypeStats,
