@@ -41,7 +41,7 @@
           v-for="book in group.books"
           :key="book.id"
           :class="['book-card', isSelected(book.code) ? 'selected' : '', isLocked(book) ? 'locked' : '']"
-          @tap="openBook(book)"
+          @tap="selectBook(book)"
         >
           <view class="book-top">
             <text class="book-name">{{ book.name }}</text>
@@ -52,7 +52,7 @@
           <text class="book-count">{{ book.wordCount }} 词</text>
           <text class="book-desc">{{ book.description }}</text>
           <view class="book-actions" @tap.stop>
-            <text class="map-link" @tap="openBook(book)">单元</text>
+            <text class="map-link" @tap="openBookUnits(book)">单元</text>
             <text
               v-if="book.code.startsWith('pep-') || book.code.startsWith('jt-')"
               class="map-link"
@@ -239,7 +239,15 @@ const showLockedModal = (book: BookItem) => {
   })
 }
 
-const openBook = (book: BookItem) => {
+const openBookUnits = (book: BookItem) => {
+  if (isLocked(book)) {
+    showLockedModal(book)
+    return
+  }
+  openPage(`/pages/books/book-units?code=${encodeURIComponent(book.code)}`)
+}
+
+const selectBook = (book: BookItem) => {
   if (isLocked(book)) {
     showLockedModal(book)
     return
@@ -250,7 +258,20 @@ const openBook = (book: BookItem) => {
     returnToVocabulary(book.name)
     return
   }
-  openPage(`/pages/books/book-units?code=${encodeURIComponent(book.code)}`)
+  if (book.code === vocabStore.currentBookCode) return
+  const prev = vocabStore.getCurrentBook
+  const prevName = prev?.name || '当前词书'
+  uni.showModal({
+    title: '切换词汇练习词书？',
+    content: `从「${prevName}」改为「${book.name}」？`,
+    confirmText: '确认',
+    cancelText: '取消',
+    success: (modal) => {
+      if (!modal.confirm) return
+      vocabStore.setCurrentBook(book.code)
+      uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
+    }
+  })
 }
 
 const goToBookMap = (code: string) => {

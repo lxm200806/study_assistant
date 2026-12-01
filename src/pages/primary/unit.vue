@@ -3,7 +3,10 @@
     <view v-if="!unit" class="empty">未找到该单元</view>
     <template v-else>
       <view class="hero">
-        <text class="eyebrow">{{ book?.name }}</text>
+        <view class="hero-top">
+          <text class="eyebrow">{{ book?.name }}</text>
+          <text class="switch-book" @tap="openCatalog">换课本</text>
+        </view>
         <text class="title">{{ unit.title }}</text>
         <text class="lede">{{ unit.theme }} · {{ unit.words.length }} 词</text>
       </view>
@@ -128,6 +131,10 @@ function passageLines(passage: PepPassage) {
   return en.map((line, i) => ({ en: line, zh: zh[i] || '' }))
 }
 
+function openCatalog() {
+  openPage('/pages/primary/index')
+}
+
 function startPassage() {
   if (!articleId.value || !book.value) {
     uni.showToast({
@@ -157,13 +164,27 @@ function startPassage() {
   margin-bottom: 16px;
 }
 
+.hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
 .eyebrow {
   display: block;
   font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--pc-text-3, #8a8175);
-  margin-bottom: 8px;
+}
+
+.switch-book {
+  flex: 0 0 auto;
+  font-size: 13px;
+  color: var(--pc-accent, #0f6e6a);
+  cursor: pointer;
 }
 
 .title {
