@@ -21,6 +21,11 @@
         "build:app:lan": "node scripts/run-app-lan.mjs build",
         "build:h5": "node scripts/run-uni.mjs build",
         "fix:native": "bash scripts/fix-native-deps.sh",
+        "publish:audio": "node scripts/publish-audio-assets.mjs",
+        "tts:menu": "node scripts/tts-toolbox.mjs menu",
+        "tts:server": "node scripts/tts-toolbox.mjs start",
+        "tts:server:stop": "node scripts/tts-toolbox.mjs stop",
+        "tts:server:status": "node scripts/tts-toolbox.mjs status",
         "dev:mp-weixin": "node scripts/run-uni.mjs -p mp-weixin"
     },
     "dependencies": {

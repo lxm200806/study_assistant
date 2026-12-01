@@ -97,6 +97,30 @@ TTS_LOCAL_VOICE_UK_MALE=bm_george
 
 local 模式**跳过有道/HaiCi**，因此是完整离线链路。缓存命名带 `.local.<backend>-<voice>.mp3`，不会污染现有 edge/词典缓存。
 
+### 统一音色（推荐）
+
+要让 H5 / App / 小程序听到同一个音色，而不是有道/Kokoro 混用：
+
+```env
+TTS_PROVIDER=local
+TTS_SERVICE_URL=http://127.0.0.1:8020   # 容器内是 http://tts:8020
+TTS_LOCAL_BACKEND=kokoro
+TTS_LOCAL_VOICE_US_FEMALE=af_heart
+TTS_FALLBACK_TO_EDGE=false
+TTS_ASSET_LIBRARY=on
+```
+
+- `/api/tts` 先查资产库；没命中用**同一个 voice** 实时合成并写 `tts-cache`。
+- `server/src/data/audio-profiles.json` 里的 `voice` 对对应 accent/gender 是权威值：
+  即使 `TTS_LOCAL_VOICE_*` 改错，资产库和实时合成都用 profile 的 voice。
+- H5 的短词、≤200 字符例句和按 ≤120 字符切块的短文/段落都已改为后端优先；
+  有道/浏览器 `speechSynthesis` 只在后端不可用时降级兜底（音色可能不同）。
+- 长文首次未命中会实时合成，可能有段间延迟；等 asset/cache 覆盖后会更快。
+- H5 现在会频繁请求 `/api/tts`，默认限流已调到 120 次/分钟、3000 次/小时/用户；
+  可用 `RATE_LIMIT_TTS_MINUTE_MAX` / `RATE_LIMIT_TTS_HOUR_MAX` 覆盖。
+- 如果想让所有英/美/男声都用同一个 af_heart，需要把 profile 映射到同一 voice，
+  或去掉前端的英美/男女选项；目前是每个 accent/gender 各自一个 Kokoro 音色。
+
 ## 切换到 Qwen3-TTS（GPU）
 
 ```bash
@@ -148,6 +172,33 @@ TTS_LOCAL_BACKEND=kokoro
 模型缓存在 named volume `tts_models`（容器内 `/models`，`HF_HOME`）。离线部署可先预热
 volume，再设置 `HF_HUB_OFFLINE=1` / `TRANSFORMERS_OFFLINE=1`。
 
+## 一键工具箱（Windows 友好）
+
+不想记命令就双击仓库根目录的 **`tts.bat`**，或者：
+
+```bash
+npm run tts:menu
+```
+
+菜单包含：启动/停止/重启 sidecar、状态与资产统计、补全缺失单词/例句、重建 manifest、
+发布音频资产。生成前会自动检查并启动 sidecar。
+
+非交互命令：
+
+```bash
+npm run tts:server           # 后台启动 8020，日志 logs/tts-server.log
+npm run tts:server:stop
+npm run tts:server:status
+
+node scripts/tts-toolbox.mjs words --limit 200
+node scripts/tts-toolbox.mjs examples --limit 500
+node scripts/tts-toolbox.mjs manifest
+```
+
+- 默认端口 8020；换端口用 `--port 8021`（生成时会自动把 `TTS_SERVICE_URL` 指过去）。
+- sidecar 是后台进程，日志在 `logs/tts-server.log`，PID 在 `logs/tts-server.pid`。
+- 第一次合成仍会加载 Kokoro 模型；菜单/命令会等 `/health` 就绪，但不会等模型。
+
 ## 批量生成
 
 ```bash
@@ -169,6 +220,43 @@ npm run tts:pregenerate -- --source all --accent us --gender female
 - 需要 `TTS_PROVIDER=local` 且 sidecar 已启动；串行执行，`--limit` 可限制条数。
 - 大批量前请调大 `TTS_CACHE_MAX_FILES`（例如 20000），否则老文件会被 mtime 清理。
 
+### 全局词典全量预生成（senses）
+
+`senses`（`server/data/sources/senses/*.json`）里的全部词条可以用 `tts:dict-audio`
+预热到 `/api/tts` 的缓存目录。它直接调用 `tts-service` sidecar（与
+`D:/zhiyu/study_tools` 朗读页使用的是同一个引擎），不经过工具箱 Web 服务：
+
+```bash
+cd server
+
+npm run tts:dict-audio -- --dry-run          # 只扫描统计，不调用引擎
+npm run tts:dict-audio -- --limit 10         # 先生成 10 个词试听
+npm run tts:dict-audio                       # 补齐全部缺失（可反复运行）
+npm run tts:dict-audio -- --accent both --gender both   # 英美 × 男女 四个变体
+```
+
+- **是否已生成：直接扫目录**。按当前 backend/voice 拼出
+  `.local.<backend>-<voice>.mp3` 文件名，只生成目录里不存在的词。没有“配置清单先于
+  文件”的漂移问题：手工删音频、换音色、换 `TTS_LOCAL_CACHE_TAG` 都会自然生效。
+- 每次运行后重建 `server/data/tts-export/dictionary-audio/manifest.json`
+  （gitignored）：记录每个词已有的变体、缺失统计、跳过词和失败列表。它只是报告，
+  不是生成依据；目录才是权威来源。
+- 词典新增词条后再次运行即可增量补齐。`--force` 强制重生成；`--word a,b,c` 抽查指定词。
+- 串行调用 sidecar。Kokoro CPU 实测约 0.4–0.7 秒/词，单变体全量约 1–2 小时。
+- 三个词会被跳过并记录在 manifest：`a`、`i`（清洗后不足 2 个字母，`/api/tts` 本身也会
+  拒绝）、`café`（非 ASCII 字母清洗后会变成 “caf”，会产生错误发音）。
+- **全量后必须调大 `TTS_CACHE_MAX_FILES`**（默认 3000，建议 20000 或更高）。否则 API
+  进程后续写入 25 个新音频后就会按 mtime 清理最旧文件，把预生成音频删掉；脚本结束时会
+  打印建议值。
+- 生产 Docker 的 `tts_cache` 是 named volume，本地生成的目录不会自动同步；需要复制进
+  volume，或把 compose 的卷改成宿主目录。
+- 要真正被 `/api/tts` 使用，API 进程必须设置 `TTS_PROVIDER=local`，且
+  `TTS_LOCAL_BACKEND` / `TTS_LOCAL_VOICE_*` 与生成时一致。H5 女声短词仍直接走有道
+  （见“已知限制”），本地音频主要服务 App/小程序、男声和 native 路径。
+- 单词和例句的**长期资产库**请用 `npm run tts:assets`（按音色包存放在
+  `server/data/audio/`，`/api/tts` 优先读取），见 `doc/audio-assets.md`。
+  `tts:dict-audio` 保留为旧的 `tts-cache` 预热工具。
+
 ## API（sidecar）
 
 | 方法 | 路径 | 说明 |
@@ -184,9 +272,11 @@ npm run tts:pregenerate -- --source all --accent us --gender female
 
 ## 已知限制
 
-- **H5 播放路径**：H5 短词女声直接请求有道，H5 例句/短文使用浏览器 `speechSynthesis`，
-  不经过 `/api/tts`；本地 TTS 主要服务 App/小程序、男声和 native 例句/短文路径。
-  如需 H5 全量本地化，需要后续修改 `src/utils/tts.ts` 和 `/api/tts` 长文本契约。
+- **H5 播放路径**：H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/tts`
+  （资产库 → 缓存 → 本地 TTS）；有道/浏览器 `speechSynthesis` 只在后端不可用时降级
+  兜底，音色可能不同。
+- **例句长度**：`/api/tts` 现在接受最长 200 字符（与查询 schema 一致），字典例句最长
+  约 156 字符；资产库命中和未命中的实时合成都不会被截断到 120。
 - `/api/tts` 现有文本清洗上限为 120 字符，本次未改；长文本能力通过 sidecar API 和
   批量脚本提供。
 - sidecar 单进程单模型；切换 `kokoro`/`qwen3` 需要重启服务。

@@ -39,6 +39,10 @@ server/data/sources/senses.json.bak
 server/data/sources/mse/*.txt
 server/data/tts-cache/
 server/data/tts-export/
+# 词典/例句音频资产库（npm run tts:assets 生成，按音色包部署）
+server/data/audio/
+# npm run publish:audio 的输出（tar.gz / sha256 / release.json）
+server/data/audio-releases/
 # release.sh 的数据库备份
 backups/
 tts-service/.venv/

@@ -11,16 +11,26 @@ vi.mock('./tts-local', async importOriginal => {
   }
 })
 
-import { getWordAudioPath } from './tts.service'
+import { getWordAudioPath, resolveWordAudioTarget } from './tts.service'
+import {
+  buildExampleAssetRelativePath,
+  buildWordAssetRelativePath,
+  prepareAssetText
+} from './audio-assets'
 import { synthesizeLocalAudio } from './tts-local'
+import { sanitizeForTts } from '../utils/tts-text'
 
 let cacheDir = ''
+let assetDir = ''
 
 beforeEach(async () => {
   vi.unstubAllEnvs()
   vi.mocked(synthesizeLocalAudio).mockClear()
   cacheDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'sa-tts-'))
+  assetDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'sa-assets-'))
   vi.stubEnv('TTS_PROVIDER', 'local')
+  vi.stubEnv('TTS_ASSET_DIR', assetDir)
+  vi.stubEnv('TTS_ASSET_LIBRARY', 'on')
   vi.stubEnv('TTS_LOCAL_BACKEND', 'kokoro')
   vi.stubEnv('TTS_LOCAL_VOICE', '')
   vi.stubEnv('TTS_LOCAL_VOICE_US_FEMALE', '')
@@ -36,6 +46,7 @@ beforeEach(async () => {
 afterEach(async () => {
   vi.unstubAllEnvs()
   await fs.promises.rm(cacheDir, { recursive: true, force: true })
+  await fs.promises.rm(assetDir, { recursive: true, force: true })
 })
 
 describe('local word cache', () => {
@@ -57,6 +68,95 @@ describe('local word cache', () => {
       path.join(cacheDir, 'apple.uk.male.local.kokoro-bm_george.mp3')
     )
     expect(synthesizeLocalAudio).toHaveBeenCalledWith('apple', 'bm_george')
+  })
+
+  it('resolves the cache target without touching the disk', () => {
+    const target = resolveWordAudioTarget('Apple', 'us', 'female')
+
+    expect(target).not.toBeNull()
+    expect(target?.text).toBe('Apple')
+    expect(target?.filePath).toBe(
+      path.join(cacheDir, 'apple.local.kokoro-af_heart.mp3')
+    )
+    expect(fs.existsSync(target!.filePath)).toBe(false)
+    expect(synthesizeLocalAudio).not.toHaveBeenCalled()
+
+    expect(resolveWordAudioTarget('a')).toBeNull()
+  })
+
+  it('prefers a pre-rendered word asset over synthesis', async () => {
+    const filePath = path.join(
+      assetDir,
+      'kokoro-us-female-af_heart',
+      buildWordAssetRelativePath('apple')
+    )
+    await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
+    await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
+
+    const result = await getWordAudioPath('apple', 'us', 'female')
+
+    expect(result).toBe(filePath)
+    expect(synthesizeLocalAudio).not.toHaveBeenCalled()
+  })
+
+  it('serves long example assets beyond the cache 120-char limit', async () => {
+    const sentence =
+      'The quick brown fox jumps over the lazy dog while the children watch from the garden and laugh at the silly game they invented together after school.'
+    const prepared = prepareAssetText(sentence, 'example')
+    expect(prepared).not.toBeNull()
+
+    const filePath = path.join(
+      assetDir,
+      'kokoro-us-female-af_heart',
+      buildExampleAssetRelativePath(prepared!.key)
+    )
+    await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
+    await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
+
+    const result = await getWordAudioPath(prepared!.display, 'us', 'female')
+
+    expect(result).toBe(filePath)
+    expect(synthesizeLocalAudio).not.toHaveBeenCalled()
+  })
+
+  it('ignores assets when the library is disabled', async () => {
+    vi.stubEnv('TTS_ASSET_LIBRARY', 'off')
+    const filePath = path.join(
+      assetDir,
+      'kokoro-us-female-af_heart',
+      buildWordAssetRelativePath('apple')
+    )
+    await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
+    await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
+
+    const result = await getWordAudioPath('apple', 'us', 'female')
+
+    expect(result).toBe(path.join(cacheDir, 'apple.local.kokoro-af_heart.mp3'))
+    expect(synthesizeLocalAudio).toHaveBeenCalledTimes(1)
+  })
+
+  it('uses the profile voice for cache paths and synthesis', async () => {
+    vi.stubEnv('TTS_LOCAL_VOICE_US_FEMALE', 'af_bella')
+
+    const target = resolveWordAudioTarget('apple', 'us', 'female')
+    expect(target?.filePath).toBe(
+      path.join(cacheDir, 'apple.local.kokoro-af_heart.mp3')
+    )
+
+    await getWordAudioPath('apple', 'us', 'female')
+    expect(synthesizeLocalAudio).toHaveBeenCalledWith('apple', 'af_heart')
+  })
+
+  it('keeps full example sentences in the cache/synthesis path', async () => {
+    const sentence =
+      'The quick brown fox jumps over the lazy dog while the children watch from the garden and laugh at the silly game they invented after school.'
+    const expected = sanitizeForTts(sentence, 200)
+    expect(expected.length).toBeGreaterThan(120)
+    expect(expected.length).toBeLessThanOrEqual(200)
+
+    await getWordAudioPath(sentence, 'us', 'female')
+
+    expect(synthesizeLocalAudio).toHaveBeenCalledWith(expected, 'af_heart')
   })
 
   it('regenerates on force', async () => {

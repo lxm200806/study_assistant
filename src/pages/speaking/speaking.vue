@@ -84,7 +84,7 @@ import { onLoad, onUnload } from '@dcloudio/uni-app'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import type { Vocabulary } from '@/types'
 import { getWordMeaning, getWordHeadword } from '@/utils/vocabulary'
-import { speakWord, speakText } from '@/utils/tts'
+import { speakSentence, speakWord } from '@/utils/tts'
 import TrainingSetup from '@/components/TrainingSetup.vue'
 import TrainingStartStats from '@/components/TrainingStartStats.vue'
 import BookSwitcher from '@/components/BookSwitcher.vue'
@@ -139,7 +139,7 @@ const playReference = async () => {
   if (!currentWord.value) return
   try {
     if (practiceMode.value === 'example' && exampleText.value) {
-      await speakText(exampleText.value)
+      await speakSentence(exampleText.value)
     } else {
       await speakWord(currentWord.value.word)
     }

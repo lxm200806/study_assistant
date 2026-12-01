@@ -2,6 +2,13 @@ import { getApiBaseUrl, getAuthToken } from '@/utils/api'
 import { isBrowserH5 } from '@/platform/runtime'
 import { splitTextForTts, isValidTtsText, sanitizeForTts, MAX_TTS_LENGTH } from '@/utils/tts-text'
 
+/**
+ * Unified local voice: words and example sentences go through /api/tts first
+ * (asset library → cache → local Kokoro). This matches the server's query
+ * limit and the dictionary example maximum (~156 chars).
+ */
+const MAX_BACKEND_TTS_LENGTH = 200
+
 let speaking = false
 let activeAudio: UniApp.InnerAudioContext | null = null
 let activeH5Audio: HTMLAudioElement | null = null
@@ -56,8 +63,8 @@ function buildBackendTtsUrl(
 }
 
 function buildTtsUrl(word: string, accent: 'us' | 'uk' = 'us'): string {
-  // Female words: Youdao (best quality). Male: backend (HaiCi 男生版).
-  if (isBrowserH5() && preferredGender !== 'male') return buildYoudaoUrl(word, accent)
+  // Unified local voice: always prefer our own assets/cache/local TTS.
+  // Youdao remains available as a degraded fallback in playWithFallback.
   return buildBackendTtsUrl(word, accent, preferredGender)
 }
 
@@ -412,36 +419,30 @@ export function getWordAudioUrl(word: string): string {
   return buildTtsUrl(word)
 }
 
-async function playDictClip(text: string, accent: 'us' | 'uk', generation: number): Promise<void> {
-  // Female → Youdao (classic dictionary voice). Male → backend HaiCi 男生版.
-  if (isBrowserH5() && preferredGender !== 'male') {
-    await playUrl(buildYoudaoUrl(text, accent), generation)
-    return
-  }
-  try {
-    await playUrl(buildBackendTtsUrl(text, accent, preferredGender), generation)
-    return
-  } catch (err) {
-    if (isSuperseded(err) || generation !== playbackGeneration) throw new PlaybackSupersededError()
-  }
-  // Male backend miss → still prefer Youdao over robotic browser TTS
-  await playUrl(buildYoudaoUrl(text, accent), generation)
-}
-
 async function playWithFallback(text: string, accent: 'us' | 'uk', generation: number): Promise<void> {
   if (generation !== playbackGeneration) throw new PlaybackSupersededError()
 
   if (isBrowserH5()) {
-    // Words / short phrases: dictionary audio (Youdao / gendered clip)
-    if (isDictClipText(text)) {
+    // Unified voice: /api/tts first for dictionary clips and sentences up to
+    // the backend limit (asset library → cache → local Kokoro).
+    if (text.length <= MAX_BACKEND_TTS_LENGTH) {
       try {
-        await playDictClip(text, accent, generation)
+        await playUrl(buildBackendTtsUrl(text, accent, preferredGender), generation)
         return
       } catch (err) {
         if (isSuperseded(err) || generation !== playbackGeneration) throw new PlaybackSupersededError()
       }
     }
-    // Sentences / examples: browser TTS with selected gender
+    // Degraded fallback only (backend unavailable): dictionary clip for short
+    // words, browser TTS for sentences. These may use a different voice.
+    if (isDictClipText(text)) {
+      try {
+        await playUrl(buildYoudaoUrl(text, accent), generation)
+        return
+      } catch (err) {
+        if (isSuperseded(err) || generation !== playbackGeneration) throw new PlaybackSupersededError()
+      }
+    }
     try {
       await speakBrowserTts(text, accent, generation)
       return
@@ -485,9 +486,9 @@ export async function speakText(
   }
 }
 
-/** Explicit sentence/example playback — always browser TTS on H5 (TypeWords). */
+/** Explicit sentence/example playback: backend assets/local voice first. */
 export async function speakSentence(text: string, accent: 'us' | 'uk' = 'us'): Promise<void> {
-  const cleaned = sanitizeForTts(text || '', 400)
+  const cleaned = sanitizeForTts(text || '', MAX_BACKEND_TTS_LENGTH)
   if (!cleaned || !isSpeakableForTts(cleaned, 1)) return Promise.reject(new Error('empty text'))
 
   const generation = ++playbackGeneration
@@ -497,6 +498,13 @@ export async function speakSentence(text: string, accent: 'us' | 'uk' = 'us'): P
 
   try {
     if (isBrowserH5()) {
+      try {
+        await playUrl(buildBackendTtsUrl(cleaned, accent, preferredGender), generation)
+        return
+      } catch (err) {
+        if (isSuperseded(err) || generation !== playbackGeneration) throw new PlaybackSupersededError()
+      }
+      // Degraded fallback: browser TTS (different voice) when backend is unreachable.
       await speakBrowserTts(cleaned, accent, generation)
       return
     }
@@ -526,8 +534,9 @@ export async function speakPassage(text: string, accent: 'us' | 'uk' = 'us'): Pr
     const cleaned = sanitizeForTts(part, Math.max(MAX_TTS_LENGTH, 220))
     if (!cleaned || !isSpeakableForTts(cleaned)) continue
     try {
-      if (isBrowserH5()) await speakBrowserTts(cleaned, accent, generation)
-      else await playWithFallback(cleaned, accent, generation)
+      // Long-form audio is chunked to <=120 chars, so it can use the same
+      // unified backend path; browser TTS remains the degraded fallback.
+      await playWithFallback(cleaned, accent, generation)
     } catch (err) {
       if (isSuperseded(err)) return
       throw err

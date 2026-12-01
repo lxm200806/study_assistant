@@ -119,6 +119,7 @@ services:
       - "3004"
     volumes:
       - tts_cache:/app/data/tts-cache
+      - audio_assets:/app/data/audio
       - object_store:/app/data/object-store
       # 微信支付商户证书/平台证书（目录已 gitignore，不进入镜像）
       - ./server/certs:/app/certs:ro
@@ -161,6 +162,9 @@ volumes:
     name: ${PROD_POSTGRES_VOLUME:-study_assistant_postgres_data}
   tts_cache:
     name: ${PROD_TTS_CACHE_VOLUME:-study_assistant_tts_cache}
+  # 预渲染词典/例句资产；本地生成后用 docker cp 灌入这个卷
+  audio_assets:
+    name: ${PROD_AUDIO_ASSETS_VOLUME:-study_assistant_audio_assets}
   tts_models:
     name: ${PROD_TTS_MODELS_VOLUME:-study_assistant_tts_models}
   object_store:
