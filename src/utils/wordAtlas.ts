@@ -34,10 +34,10 @@ async function loadWordToId(): Promise<Record<string, string>> {
       const data = await loadJsonAsset<Record<string, string>>(ATLAS_INDEX_PATH)
       wordToId = data && typeof data === 'object' ? data : {}
     } catch (error) {
-      // 非 H5 未配置 VITE_ASSET_BASE，或 CDN 不可达：图鉴降级为占位符
+      // 非 H5 未配置 VITE_ASSET_BASE，或 CDN 不可达：词图缩略图降级为占位符
       if (!loadWarningShown) {
         loadWarningShown = true
-        console.warn('[atlas] 图鉴索引加载失败，已降级为占位符', error)
+        console.warn('[atlas] 词图索引加载失败，已降级为占位符', error)
       }
       wordToId = {}
     }
@@ -46,7 +46,7 @@ async function loadWordToId(): Promise<Record<string, string>> {
   return loading
 }
 
-/** Warm the id map early (e.g. when opening 图谱). */
+/** Warm the id map early (e.g. before recognition). */
 export function preloadWordAtlasIndex(): void {
   void loadWordToId()
 }

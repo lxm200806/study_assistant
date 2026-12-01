@@ -89,7 +89,7 @@ export const FREE_BOOK_CODES = [
   'jt-g6b',
   'mse-ket',
   'ket',
-  // 知语主体单词全系列免费
+  // 知语主题词汇全系列免费
   'zhiyu-a1',
   'zhiyu-a2',
   'zhiyu-b1',

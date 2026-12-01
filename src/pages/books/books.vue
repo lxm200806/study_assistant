@@ -58,7 +58,7 @@
               class="map-link"
               @tap="goPepBook(book.code)"
             >练习</text>
-            <text class="map-link" @tap="goToBookMap(book.code)">图谱</text>
+            <text class="map-link" @tap="goToBookMap(book.code)">词汇</text>
           </view>
         </view>
       </view>
@@ -114,7 +114,7 @@ type BookItem = {
 const GROUP_DEFS: { key: string; title: string; codes: string[] }[] = [
   {
     key: 'zhiyu',
-    title: '知语主体单词',
+    title: '知语主题词汇',
     codes: ['zhiyu-a1', 'zhiyu-a2', 'zhiyu-b1', 'zhiyu-b2', 'zhiyu-c1', 'zhiyu-c2']
   },
   {
@@ -228,7 +228,7 @@ function returnToVocabulary(name: string) {
 const showLockedModal = (book: BookItem) => {
   uni.showModal({
     title: '词书未解锁',
-    content: `「${book.name}」需开通会员，免费用户可使用知语主体单词、KET 与 PEP 词书。`,
+    content: `「${book.name}」需开通会员，免费用户可使用知语主题词汇、KET 与 PEP 词书。`,
     confirmText: '了解会员',
     cancelText: '取消',
     success: (modal) => {
