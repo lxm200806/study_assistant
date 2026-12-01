@@ -52,6 +52,7 @@ export type PracticeTypingInput = Partial<Omit<PracticeKeyboardInput, 'key'>> & 
 export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
   const input = ref('')
   const wrong = ref('')
+  const typoCount = ref(0)
   const wholeInputAttempt = ref<boolean | null>(null)
   const inputLock = ref(false)
   const wordRepeatCount = ref(0)
@@ -96,6 +97,7 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
   }
 
   function typo(needPlay = true) {
+    typoCount.value += 1
     options.onWrong()
     if (needPlay) options.onPlay?.(WordPlayTrigger.Typo)
   }
@@ -114,6 +116,7 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
       repeatTimer = null
       if (options.getTarget() !== wordKey) return
       wrong.value = input.value = ''
+      typoCount.value = 0
       wholeInputAttempt.value = null
       wordRepeatCount.value++
       inputLock.value = false
@@ -230,6 +233,9 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
     )
 
     if (wholeInputAttempt.value) {
+      if (!isPracticeCharacterCorrect(letter, targetCharacter, settings.ignoreCase)) {
+        typoCount.value += 1
+      }
       input.value += letter
       wrong.value = ''
       options.playKeyboardAudio()
@@ -299,6 +305,7 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
   function reset(trigger: WordPlayTrigger = WordPlayTrigger.NewWord) {
     clearDeferredTimers()
     wrong.value = input.value = ''
+    typoCount.value = 0
     wholeInputAttempt.value = null
     wordRepeatCount.value = 0
     inputLock.value = false
@@ -311,6 +318,7 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
   return {
     input,
     wrong,
+    typoCount,
     wholeInputAttempt,
     inputLock,
     wordCompletedTime,

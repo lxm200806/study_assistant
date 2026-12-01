@@ -1150,7 +1150,7 @@ export interface paths {
             parameters: {
                 query?: {
                     count?: number;
-                    mode?: "coverage" | "smart" | "weak" | "review" | "unit" | "recheck";
+                    mode?: "coverage" | "smart" | "weak" | "review" | "unit";
                     type?: "listening" | "speaking" | "reading" | "writing";
                     topic?: string;
                     unit?: string;
@@ -1734,6 +1734,100 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/screening/queue": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 快速筛选队列 */
+        get: {
+            parameters: {
+                query: {
+                    bookCode: string;
+                    skill?: "reading" | "typing";
+                    count?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["ScreeningQueueResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/screening/answer": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 提交一次快速筛选 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["ScreeningAnswerBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["ScreeningAnswerResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/typing/summary": {
         parameters: {
             query?: never;
@@ -1903,7 +1997,7 @@ export interface paths {
         get: {
             parameters: {
                 query?: {
-                    source?: "smart" | "wrong" | "favorite" | "random" | "list" | "recheck";
+                    source?: "smart" | "wrong" | "favorite" | "random" | "list";
                     mode?: "follow" | "dictation" | "self" | "recall";
                     count?: number;
                     bookCode?: string;
@@ -1981,6 +2075,42 @@ export interface paths {
                         [name: string]: unknown;
                     };
                     content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/typing/reviews/flush": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 结算当天拼读复习 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["TypingFlushReviewsResponse"];
+                    };
                 };
             };
         };
@@ -4775,7 +4905,7 @@ export interface components {
              * @default coverage
              * @enum {string}
              */
-            mode: "coverage" | "smart" | "weak" | "review" | "unit" | "recheck";
+            mode: "coverage" | "smart" | "weak" | "review" | "unit";
             /** @enum {string} */
             type?: "listening" | "speaking" | "reading" | "writing";
             topic?: string;
@@ -4791,7 +4921,7 @@ export interface components {
              * @default smart
              * @enum {string}
              */
-            source: "smart" | "wrong" | "favorite" | "random" | "list" | "recheck";
+            source: "smart" | "wrong" | "favorite" | "random" | "list";
             /**
              * @default follow
              * @enum {string}
@@ -4805,6 +4935,24 @@ export interface components {
             includeMastered?: "0" | "1" | "true" | "false";
             /** @enum {string} */
             allBooks?: "0" | "1" | "true" | "false";
+        };
+        ScreeningQueueQuery: {
+            bookCode: string;
+            /**
+             * @default reading
+             * @enum {string}
+             */
+            skill: "reading" | "typing";
+            /** @default 20 */
+            count: number;
+        };
+        ScreeningAnswerBody: {
+            bookCode: string;
+            wordId: string;
+            /** @enum {string} */
+            skill: "reading" | "typing";
+            firstTryCorrect: boolean;
+            eventuallyCorrect?: boolean;
         };
         ChineseTodayQuery: {
             mode?: string;
@@ -5662,6 +5810,46 @@ export interface components {
                 inWrongBook: boolean;
                 wrongSource?: string;
                 wrongStreak?: number;
+            };
+        };
+        TypingFlushReviewsResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                settled: number;
+            };
+        };
+        ScreeningQueueResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                bookCode: string;
+                /** @enum {string} */
+                skill: "reading" | "typing";
+                total: number;
+                remaining: number;
+                words: {
+                    id: string;
+                    word: string;
+                    meaning: string;
+                    phonetic?: string;
+                    englishMeaning?: string;
+                    example?: string;
+                    examples?: string[];
+                    topic?: string;
+                    tags?: string[];
+                }[];
+            };
+        };
+        ScreeningAnswerResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                /** @enum {string} */
+                grade: "good" | "hard" | "again";
+                skipMastered: boolean;
+                inWrongBook: boolean;
+                due?: string | null;
             };
         };
         ChineseTodayResponse: {

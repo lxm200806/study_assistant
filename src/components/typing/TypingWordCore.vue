@@ -98,7 +98,7 @@ const props = withDefaults(
 
 const emit = defineEmits<{
   'update:showWordResult': [value: boolean]
-  complete: [payload: { typed: string; correct: boolean }]
+  complete: [payload: { typed: string; correct: boolean; typos: number }]
   wrong: []
   play: [trigger: WordPlayTrigger]
   notice: [message: string]
@@ -129,7 +129,8 @@ const typing = usePracticeWordTyping({
   onComplete: () => {
     emit('complete', {
       typed: typing.input.value,
-      correct: typing.isWordCorrect.value
+      correct: typing.isWordCorrect.value,
+      typos: typing.typoCount.value
     })
   },
   onWrong: () => emit('wrong'),
@@ -219,6 +220,7 @@ onUnmounted(() => {
 defineExpose({
   isWordRight: () => isWordCorrect.value,
   getTyped: () => input.value,
+  getTypoCount: () => typing.typoCount.value,
   reset: () => reset(WordPlayTrigger.ResetSameWord)
 })
 </script>

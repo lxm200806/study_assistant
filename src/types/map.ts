@@ -1,4 +1,4 @@
-export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit' | 'recheck'
+export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit' | 'screen'
 
 export type MasteryStatus = 'mastered' | 'learning' | 'unfamiliar' | 'unpracticed'
 export type WeakReason = 'overdue' | 'low_retention' | 'recent_lapse'
@@ -25,17 +25,8 @@ export interface SessionResponse {
   progress: BookProgress
   mode: SessionMode
   unit?: SessionUnitMeta
-  recheck?: SessionRecheckMeta
   /** 服务端签发的本次词表凭证，完成会话时回传。 */
   sessionToken?: string
-}
-
-export interface SessionRecheckMeta {
-  total: number
-  remaining: number
-  passed: number
-  failed: number
-  complete?: boolean
 }
 
 export interface CategoryStats {
@@ -115,7 +106,7 @@ export const SESSION_MODE_LABELS: Record<SessionMode, string> = {
   weak: '薄弱优先',
   review: '到期优先',
   unit: '单元顺序',
-  recheck: '跨书核对'
+  screen: '快速筛选'
 }
 
 export const STATUS_LABELS: Record<MasteryStatus, string> = {

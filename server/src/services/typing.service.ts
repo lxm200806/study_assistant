@@ -28,7 +28,11 @@ import {
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { pickSmartQueue } from './smart-queue'
-import { pickRecheckCandidates } from './recheck-queue'
+import {
+  getTodayDailyReviews,
+  recordDailyReviewAttemptInTx,
+  settleDailyReviews
+} from './daily-review.service'
 
 
 export interface TypingWord {
@@ -265,75 +269,26 @@ export async function getTypingQueue(
 ) {
   const { source, count, mode } = options
   const bookCode = options.bookCode?.trim() || undefined
-  if ((source === 'smart' || source === 'random' || source === 'recheck') && !bookCode) {
+  if ((source === 'smart' || source === 'random') && !bookCode) {
     throw new Error('BOOK_REQUIRED')
   }
   if (bookCode) {
     await assertBookAccess(learnerId, bookCode)
   }
 
-  if (source === 'recheck') {
-    const book = await getBookByCode(bookCode!)
-    if (!book) throw new Error('Book not found')
-    const wordIds = book.vocabulary.map(link => link.wordId)
-    const [stats, marks, checks] = await Promise.all([
-      prisma.typingModeStat.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
-      prisma.learnerWordMark.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
-      prisma.bookWordCheck.findMany({
-        where: { learnerId, bookId: book.id, type: 'writing' },
-        select: { wordId: true, passed: true, failStreak: true }
-      })
-    ])
-    const practicedIds = new Set(
-      stats.filter(stat => stat.practiceCount > 0).map(stat => stat.wordId)
-    )
-    const statByModeId = new Map(
-      stats.filter(stat => stat.mode === mode).map(stat => [stat.wordId, stat])
-    )
-    const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
-    const now = Date.now()
-    // Cross-book check intentionally includes mastered (skipMastered) words:
-    // they still need one audit pass, but the UI skips follow/self for them.
-    const practiced = book.vocabulary.filter(link => practicedIds.has(link.wordId))
-    const scoreOf = (wordId: string) => {
-      const rows = stats.filter(stat => stat.wordId === wordId)
-      if (rows.some(stat => stat.recentLapse)) return 100
-      if (rows.some(stat => stat.due && stat.due.getTime() <= now)) return 50
-      return 0
-    }
-    // Cross-book check for the typing/writing skill: words practiced somewhere
-    // in typing but not yet confirmed for this book.
-    const { selected, meta } = pickRecheckCandidates(practiced, checks, scoreOf, count)
-    const words = selected.map(link => {
-      const stat = statByModeId.get(link.wordId)
-      return toTypingWord(
-        formatBookWord(link),
-        markById.get(link.wordId) || emptyFlags(),
-        link.word,
-        null,
-        {
-          due: stat?.due ?? null,
-          practiced: practicedIds.has(link.wordId),
-          recentLapse: !!stat?.recentLapse
-        }
-      )
-    })
-    return {
-      source,
-      mode,
-      scopedToBook: true,
-      bookCode,
-      words,
-      recheck: meta,
-      missing: [] as string[],
-      rejected: [] as RejectedToken[]
-    }
-  }
-
   if (source === 'smart' || source === 'random') {
     const book = await getBookByCode(bookCode!)
     if (!book) throw new Error('Book not found')
     const wordIds = book.vocabulary.map(link => link.wordId)
+    if (source === 'smart') {
+      // 先把这些词已完成的每日聚合落成 FSRS，再按最新状态选词。
+      await settleDailyReviews(learnerId, {
+        skill: 'typing',
+        wordIds,
+        includeToday: true,
+        settleOnlyFinished: true
+      })
+    }
     const [stats, marks] = await Promise.all([
       prisma.typingModeStat.findMany({
         where: { learnerId, mode, wordId: { in: wordIds } }
@@ -344,37 +299,67 @@ export async function getTypingQueue(
     ])
     const statById = new Map(stats.map(stat => [stat.wordId, stat]))
     const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
+    const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
     const now = Date.now()
     const candidates = book.vocabulary.map(link =>
       candidateFrom(link.wordId, link.sortOrder, statById.get(link.wordId), markById.get(link.wordId) || emptyFlags(), now)
     )
-    const ids =
-      source === 'smart'
+
+    let ids: string[]
+    if (source === 'smart') {
+      const dailyRows = await getTodayDailyReviews(learnerId, wordIds, 'typing', new Date(now))
+      const eligible = book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered)
+      const remedialLinks = dailyRows
+        .filter(row => !row.lastCorrect)
+        .map(row => linkById.get(row.wordId))
+        .filter((link): link is (typeof book.vocabulary)[number] => !!link)
+        .filter(link => !markById.get(link.wordId)?.skipMastered)
+        .sort((a, b) => a.sortOrder - b.sortOrder)
+        .slice(0, count)
+      const remedialIds = new Set(remedialLinks.map(link => link.wordId))
+      const finishedIds = new Set(
+        dailyRows.filter(row => row.lastCorrect).map(row => row.wordId)
+      )
+      const remaining = Math.max(0, count - remedialLinks.length)
+      const picked = remaining
         ? pickSmartQueue(
-            candidates
-              .filter(candidate => !candidate.skipMastered)
-              .map(candidate => ({
-              id: candidate.id,
-              order: candidate.sortOrder,
-              score: candidate.recentLapse
-                ? 100
-                : candidate.inWrongBook
-                  ? 80
-                  : candidate.dueMs != null
-                    ? 60
-                    : candidate.practiced
-                      ? 10
-                      : 0,
-              isNew: !candidate.practiced,
-              due: candidate.dueMs != null,
-              weak: candidate.recentLapse,
-              recentWrong: candidate.inWrongBook,
-              lapses: 0
-            })),
-            { count, dailyNewRemaining: count }
+            eligible
+              .filter(link => !remedialIds.has(link.wordId) && !finishedIds.has(link.wordId))
+              .map(link => {
+                const candidate = candidateFrom(
+                  link.wordId,
+                  link.sortOrder,
+                  statById.get(link.wordId),
+                  markById.get(link.wordId) || emptyFlags(),
+                  now
+                )
+                return {
+                  id: candidate.id,
+                  order: candidate.sortOrder,
+                  score: candidate.recentLapse
+                    ? 100
+                    : candidate.inWrongBook
+                      ? 80
+                      : candidate.dueMs != null
+                        ? 60
+                        : candidate.practiced
+                          ? 10
+                          : 0,
+                  isNew: !candidate.practiced,
+                  due: candidate.dueMs != null,
+                  weak: candidate.recentLapse,
+                  recentWrong: candidate.inWrongBook,
+                  lapses: 0
+                }
+              }),
+            { count: remaining, dailyNewRemaining: remaining }
           )
-        : pickQueueIds(candidates, source, count)
-    const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
+        : []
+      ids = [...remedialLinks.map(link => link.wordId), ...picked].slice(0, count)
+    } else {
+      ids = pickQueueIds(candidates, source, count)
+    }
+
     const words = ids.map(id => {
       const link = linkById.get(id)!
       const stat = statById.get(id)
@@ -482,6 +467,7 @@ export async function submitTypingAnswer(
 ) {
   await requireWord(wordId)
   return runSerializable(async tx => {
+    const now = new Date()
     const existingStat = await tx.typingModeStat.findUnique({
       where: { learnerId_wordId_mode: { learnerId, wordId, mode } }
     })
@@ -491,6 +477,45 @@ export async function submitTypingAnswer(
           where: { learnerId, wordId, mode: { not: mode }, practiceCount: { gt: 0 } },
           orderBy: { reps: 'desc' }
         })
+    const writingStat = await tx.vocabularyStat.findUnique({
+      where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } }
+    })
+    const daily = await recordDailyReviewAttemptInTx(tx, {
+      learnerId,
+      wordId,
+      skill: 'typing',
+      isCorrect,
+      mode,
+      hadPriorPractice:
+        (existingStat?.practiceCount ?? 0) > 0 ||
+        (priorStat?.practiceCount ?? 0) > 0 ||
+        (writingStat?.practiceCount ?? 0) > 0,
+      now
+    })
+
+    const existing = await tx.learnerWordMark.findUnique({
+      where: { learnerId_wordId: { learnerId, wordId } }
+    })
+    const wrongState = nextWrongBookState(
+      { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
+      isCorrect
+    )
+    const flags = await saveFlags(tx, learnerId, wordId, {
+      favorite: existing?.favorite ?? false,
+      skipMastered: existing?.skipMastered ?? false,
+      inWrongBook: wrongState.inWrongBook,
+      wrongSource: wrongState.inWrongBook
+        ? (!isCorrect ? 'word' : (existing?.wrongSource || 'word'))
+        : '',
+      wrongStreak: wrongState.wrongStreak
+    })
+
+    // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
+    // 当天已经结算过（例如快速筛选）也不再改 FSRS。
+    if (daily.wasReview || daily.settledAt) {
+      return { review: existingStat ?? {}, ...flags }
+    }
+
     const review = scheduleCard(
       existingStat
         ? cardInputFrom(existingStat)
@@ -523,22 +548,6 @@ export async function submitTypingAnswer(
         data: { learnerId, wordId, mode, ...review }
       })
     }
-    const existing = await tx.learnerWordMark.findUnique({
-      where: { learnerId_wordId: { learnerId, wordId } }
-    })
-    const wrongState = nextWrongBookState(
-      { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
-      isCorrect
-    )
-    const flags = await saveFlags(tx, learnerId, wordId, {
-      favorite: existing?.favorite ?? false,
-      skipMastered: existing?.skipMastered ?? false,
-      inWrongBook: wrongState.inWrongBook,
-      wrongSource: wrongState.inWrongBook
-        ? (!isCorrect ? 'word' : (existing?.wrongSource || 'word'))
-        : '',
-      wrongStreak: wrongState.wrongStreak
-    })
     // 跟写、自测只记在拼读方式里。默写和听写同时把同一份调度写入「会写」统计，
     // 只镜像拼读算出的下次复习时间，不再单独跑一次 FSRS，避免两套到期时间互相打架。
     if (mode === 'recall' || mode === 'dictation') {

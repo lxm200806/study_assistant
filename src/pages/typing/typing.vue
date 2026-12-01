@@ -2,7 +2,11 @@
   <view class="desk">
     <view v-if="stage === 'setup'" class="setup">
       <text class="eyebrow">{{ lane === 'article' ? '文章练习' : '拼读练习' }}</text>
-      <text class="lede">{{ lane === 'article' ? '按单元顺序逐句练习，不使用记忆曲线，也不计入词汇复习进度。' : '有键盘时先学后考：跟写→自测学一遍，再默写或听写检测。有空格时词间单独按空格；小程序仍用输入框。' }}</text>
+      <text class="lede">{{ lane === 'article'
+        ? '按单元顺序逐句练习，不使用记忆曲线，也不计入词汇复习进度。'
+        : source === 'screen'
+          ? '快速筛选：看中文、听发音，写出英文；只测不学，用来快速标出已经会的词。'
+          : '有键盘时先学后考：跟写→自测学一遍，再默写或听写检测。有空格时词间单独按空格；小程序仍用输入框。' }}</text>
 
       <BookSwitcher v-if="lane === 'words'" training-type="writing" @change="onBookChange" />
 
@@ -20,16 +24,16 @@
             @tap="pickSource('smart')"
           >智能推荐</view>
           <view
-            :class="['chip', source === 'recheck' ? 'on' : '']"
-            @tap="pickSource('recheck')"
-          >跨书核对</view>
+            :class="['chip', source === 'screen' ? 'on' : '']"
+            @tap="pickSource('screen')"
+          >快速筛选</view>
         </view>
-        <text class="hint">{{ source === 'recheck'
-          ? '跨书核对：只测不学。别的书学过、这本书还没确认的词；已掌握词只做默写/听写，复习词先自测。答对加分，答错进入待复习。'
-          : '智能推荐：优先到期、薄弱词，新词约 30%；不足时补新词。' }}</text>
-        <text class="hint" v-if="source !== 'recheck'">新词：跟写 → 自测 → 默写/听写；复习词：自测 → 默写/听写。检测默认默写+听写，可关掉一种；只有检测计入会写。</text>
+        <text class="hint">{{ source === 'screen'
+          ? '快速筛选：看中文、听发音，输入英文。一次全对记为已掌握；有错但改对记为待复习；最终没对会显示答案并进入错词本。'
+          : '智能推荐：优先到期、薄弱词，新词约 30%；不足时补新词，不再限制每日新词数量。当天写对的词不再重复出现，写错的词会优先补救。' }}</text>
+        <text class="hint" v-if="source === 'smart'">新词：跟写 → 自测 → 默写/听写；复习词：自测 → 默写/听写。检测默认默写+听写，可关掉一种；只有检测计入会写。</text>
 
-        <text class="label">本组词数（含复习）</text>
+        <text class="label">本组词数{{ source === 'screen' ? '' : '（含复习）' }}</text>
         <view class="chips">
           <view
             v-for="count in counts"
@@ -38,7 +42,9 @@
             @tap="groupSize = count"
           >{{ count }}</view>
         </view>
-        <text class="hint">这是本组要练的单词总数，会混合到期、薄弱和新词，不是新学词数。</text>
+        <text class="hint">{{ source === 'screen'
+          ? '这一组要筛选的单词数；筛过的词以后不会再出现在快速筛选里。'
+          : '这是本组要练的单词总数，会混合到期、薄弱和新词，不是新学词数。' }}</text>
 
         <button class="start" :disabled="busy" @tap="startWords">开始</button>
       </template>
@@ -142,8 +148,8 @@
         </view>
         <text class="top-link" @tap="finishEarly">结束</text>
       </view>
-      <!-- 学习固定跟写+自测；检测默写/听写可关 -->
-      <view v-if="lane === 'words'" class="practice-rail">
+      <!-- 学习固定跟写+自测；检测默写/听写可关；快速筛选不显示模式栏 -->
+      <view v-if="lane === 'words' && !screenMode" class="practice-rail">
         <view
           v-for="item in learnModes"
           :key="item.key"
@@ -198,20 +204,21 @@
         <template v-if="isH5 && expectedText">
           <view v-if="lane === 'words'" class="word-prompt">
             <view class="prompt-slot prompt-meaning">
-              <text v-if="showPromptMeaning && showMeaningZh" class="meaning-line">{{ promptMeaning }}</text>
+              <text v-if="showPromptMeaning && (showMeaningZh || screenMode)" class="meaning-line">{{ promptMeaning }}</text>
             </view>
-            <view class="prompt-slot prompt-english">
+            <view v-if="!screenMode" class="prompt-slot prompt-english">
               <text
                 v-if="showMeaningEn && !dictationMode && currentWord?.englishMeaning"
                 class="prompt-english-text"
               >{{ currentWord.englishMeaning }}</text>
             </view>
-            <view class="prompt-slot prompt-phonetic">
+            <view v-if="!screenMode" class="prompt-slot prompt-phonetic">
               <text v-if="phoneticLine && !dictationMode" class="phonetic">{{ phoneticLine }}</text>
             </view>
             <view class="prompt-slot prompt-word">
               <!-- 单词练习（含短语）：整段跟打，空格当字符 -->
               <TypingWordCore
+                ref="wordCoreRef"
                 :key="'w' + cardKey"
                 :target="expectedText"
                 :practice-type="enginePracticeType"
@@ -287,19 +294,26 @@
           <button v-if="!showResult" class="start slim" @tap="submit">提交</button>
           <button v-else class="start slim" @tap="nextItem">下一题</button>
         </template>
+        <button
+          v-if="screenMode && !showResult && !typingShowResult"
+          class="ghost slim"
+          @tap="giveUpScreen"
+        >不会</button>
         <button class="ghost slim" @tap="replay">发音 <text class="btn-hotkey">{{ hotkeyLabel('replay') }}</text></button>
-        <button v-if="exampleList.length" class="ghost slim" @tap="playExample()">
-          例句 <text class="btn-hotkey">{{ hotkeyLabel('example') }}</text>
-        </button>
-        <button class="ghost slim" @tap="bumpHint">提示 <text class="btn-hotkey">{{ hotkeyLabel('hint') }}</text></button>
-        <button v-if="currentWord" class="ghost slim" @tap="toggleFavorite">
-          {{ currentWord.favorite ? '已收藏' : '收藏' }}
-          <text class="btn-hotkey">{{ hotkeyLabel('favorite') }}</text>
-        </button>
-        <button v-if="currentWord" class="ghost slim" @tap="toggleMastered">
-          {{ currentWord.skipMastered ? '取消跳过' : '已掌握' }}
-          <text class="btn-hotkey">{{ hotkeyLabel('mastered') }}</text>
-        </button>
+        <template v-if="!screenMode">
+          <button v-if="exampleList.length" class="ghost slim" @tap="playExample()">
+            例句 <text class="btn-hotkey">{{ hotkeyLabel('example') }}</text>
+          </button>
+          <button class="ghost slim" @tap="bumpHint">提示 <text class="btn-hotkey">{{ hotkeyLabel('hint') }}</text></button>
+          <button v-if="currentWord" class="ghost slim" @tap="toggleFavorite">
+            {{ currentWord.favorite ? '已收藏' : '收藏' }}
+            <text class="btn-hotkey">{{ hotkeyLabel('favorite') }}</text>
+          </button>
+          <button v-if="currentWord" class="ghost slim" @tap="toggleMastered">
+            {{ currentWord.skipMastered ? '取消跳过' : '已掌握' }}
+            <text class="btn-hotkey">{{ hotkeyLabel('mastered') }}</text>
+          </button>
+        </template>
         <button v-if="fullTranslation" class="ghost slim" @tap="showFullTranslation = !showFullTranslation">译文</button>
       </view>
 
@@ -353,17 +367,21 @@
     </view>
 
     <view v-else class="setup done">
-      <text class="eyebrow">{{ lane === 'article' ? '这一篇完成' : '这一组完成' }}</text>
+      <text class="eyebrow">{{ lane === 'article' ? '这一篇完成' : screenMode ? '这一组筛选完成' : '这一组完成' }}</text>
       <text class="score">{{ lane === 'article' ? sentences.length : words.length }}</text>
       <text class="lede">
-        {{ lane === 'article' ? '句' : '个词' }} · 作答正确率 {{ accuracy }}%（{{ correctCount }}/{{ answered.length }} 次）
+        {{ lane === 'article' ? '句' : '个词' }} · 一次写对率 {{ accuracy }}%（{{ correctCount }}/{{ answered.length }} 次）
       </text>
-      <text class="hint">
-        跟写、自测、检测会多次作答，共 {{ answered.length }} 次；这里的{{ lane === 'article' ? '句数' : '词数' }}
-        仍是 {{ lane === 'article' ? sentences.length : words.length }}。
+      <text v-if="screenMode" class="hint">
+        一次全对记为已掌握，智能推荐以后会跳过；有错但改对记为待复习；最终没对已进入错词本。
+        共敲错 {{ typoTotal }} 次、作答 {{ answered.length }} 次。
+      </text>
+      <text v-else class="hint">
+        任何一次敲错都会计入该环节，改正后可继续；共敲错 {{ typoTotal }} 次、作答 {{ answered.length }} 次。
+        这里的{{ lane === 'article' ? '句数' : '词数' }}仍是 {{ lane === 'article' ? sentences.length : words.length }}。
       </text>
       <view v-if="missed.length" class="panel">
-        <text class="panel-title">写错的</text>
+        <text class="panel-title">{{ screenMode ? '需要继续练的' : '有敲错的' }}</text>
         <text v-for="item in missed" :key="item.id" class="missed">{{ item.label }}</text>
       </view>
       <button class="start" @tap="again">{{ lane === 'article' ? '再练一遍' : '下一组' }}</button>
@@ -373,7 +391,7 @@
 </template>
 
 <script setup lang="ts">
-import { onUnmounted, ref } from 'vue'
+import { computed, onUnmounted, ref } from 'vue'
 import { onLoad, onShow } from '@dcloudio/uni-app'
 import BookSwitcher from '@/components/BookSwitcher.vue'
 import StateHint from '@/components/StateHint.vue'
@@ -381,7 +399,7 @@ import TypingWordCore from '@/components/typing/TypingWordCore.vue'
 import TypingPassageCore from '@/components/typing/TypingPassageCore.vue'
 import { WordPracticeType } from '@/typing-engine/types'
 import { useVocabularyStore } from '@/stores/vocabulary'
-import { typingAPI } from '@/utils/api'
+import { screeningAPI, typingAPI } from '@/utils/api'
 import { isBrowserH5 } from '@/platform/runtime'
 import { requireSubject } from '@/utils/subject'
 import { speakPassage, speakSentence, speakText, unlockTtsPlayback } from '@/utils/tts'
@@ -392,6 +410,7 @@ import {
   type PersistedWordMode
 } from '@/utils/typing'
 import { unlockTypingAudio } from '@/typing-engine/sounds'
+import type { ScreeningQueueData } from '@/types/api-contract'
 import type {
   Answered,
   ArticleMode,
@@ -460,7 +479,7 @@ const {
 
 const sentenceWrongWords = ref<string[]>([])
 const roundStartedAt = ref(0)
-const recheckAtStart = ref(false)
+const screenMode = ref(false)
 const typedChars = ref(0)
 const correctChars = ref(0)
 const busy = ref(false)
@@ -486,12 +505,16 @@ const accent = ref<'us' | 'uk'>('us')
 const scopedToBook = ref(false)
 const answered = ref<Answered[]>([])
 const correctCount = ref(0)
+const typoTotal = computed(() =>
+  answered.value.reduce((sum, item) => sum + (item.typos ?? 0), 0)
+)
 const suspendKeys = ref(false)
 const activeExampleIndex = ref(-1)
 const typingShowResult = ref(false)
 const typingShowFull = ref(false)
 const committing = ref(false)
 const cardKey = ref(0)
+const wordCoreRef = ref<{ getTypoCount?: () => number } | null>(null)
 
 const {
   articleTitle,
@@ -535,6 +558,7 @@ const {
 })
 
 let selfTimer: ReturnType<typeof setTimeout> | null = null
+let screenRevealTimer: ReturnType<typeof setTimeout> | null = null
 let lastAction = 0
 
 const enginePracticeType = WordPracticeType.FollowWrite
@@ -578,6 +602,7 @@ const {
   wordPhase,
   wordMode,
   articleMode,
+  screenMode,
   enabledExamModes,
   words,
   sentences,
@@ -763,6 +788,16 @@ function advanceAfterCard() {
     return
   }
 
+  if (screenMode.value) {
+    if (index.value + 1 >= total.value) {
+      void finishRound()
+      return
+    }
+    index.value += 1
+    prepareCard()
+    return
+  }
+
   if (wordPhase.value === 'exam') {
     if (examCursor.value + 1 < examQueue.value.length) {
       examCursor.value += 1
@@ -806,7 +841,15 @@ function rejectionNote(items?: RejectedToken[]) {
   return items.slice(0, 6).map(item => `${item.token}（${REJECT_LABEL[item.reason] || item.reason}）`).join('、')
 }
 
+function clearScreenReveal() {
+  if (screenRevealTimer) {
+    clearTimeout(screenRevealTimer)
+    screenRevealTimer = null
+  }
+}
+
 function resetRound() {
+  clearScreenReveal()
   index.value = 0
   examQueue.value = []
   examCursor.value = 0
@@ -841,6 +884,7 @@ async function focusInput() {
 }
 
 function prepareCard() {
+  clearScreenReveal()
   userInput.value = ''
   showResult.value = false
   isCorrect.value = false
@@ -859,20 +903,60 @@ function prepareCard() {
   }
   if (!isH5) void focusInput()
   // Default: auto-speak every new card (TypeWords wordSound). Dictation always speaks.
-  if (autoSpeak.value || dictationMode.value) void replay()
+  // Screening is listened-first, so always play the word there.
+  if (screenMode.value || autoSpeak.value || dictationMode.value) void replay()
+}
+
+function toScreenTypingWord(word: ScreeningQueueData['words'][number]): TypingWord {
+  return {
+    ...word,
+    phonetic: word.phonetic || '',
+    favorite: false,
+    skipMastered: false,
+    inWrongBook: false
+  }
 }
 
 async function startWords() {
   busy.value = true
   try {
-    const isRecheck = source.value === 'recheck'
-    recheckAtStart.value = isRecheck
+    const isScreen = source.value === 'screen'
+    screenMode.value = isScreen
+    vocabStore.resetSessionTokens()
+
+    if (isScreen) {
+      const result = await screeningAPI.queue(
+        vocabStore.currentBookCode,
+        'typing',
+        groupSize.value
+      )
+      const data = result.data as ScreeningQueueData | undefined
+      words.value = (data?.words || []).map(toScreenTypingWord)
+      sentences.value = []
+      fullTranslation.value = ''
+      scopedToBook.value = false
+      if (!words.value.length) {
+        toast(data?.total ? '这一本书已经筛完了' : '暂无可筛选的词')
+        return
+      }
+      lane.value = 'words'
+      capturing.value = null
+      resetRound()
+      // 筛选只测不学：一次一词，看中文、听发音，写出英文。
+      wordPhase.value = 'exam'
+      wordMode.value = 'recall'
+      examQueue.value = []
+      stage.value = 'practice'
+      prepareCard()
+      return
+    }
+
     wordPhase.value = 'learn'
     wordMode.value = 'follow'
-    vocabStore.resetSessionTokens()
     const result = await typingAPI.queue({
       bookCode: vocabStore.currentBookCode,
-      source: source.value,
+      // 快速筛选已在上面的分支返回；这里只剩智能推荐。
+      source: 'smart',
       count: groupSize.value,
       mode: wordMode.value
     })
@@ -882,7 +966,6 @@ async function startWords() {
       sessionToken?: string
       missing?: string[]
       rejected?: RejectedToken[]
-      recheck?: { complete?: boolean; remaining?: number }
     }
     words.value = data?.words || []
     sentences.value = []
@@ -890,10 +973,6 @@ async function startWords() {
     scopedToBook.value = !!data?.scopedToBook
     if (data?.sessionToken) vocabStore.addSessionToken(data.sessionToken)
     if (!words.value.length) {
-      if (isRecheck) {
-        toast(data?.recheck?.complete ? '本书已全部核对完成' : '暂无可核对的词')
-        return
-      }
       const why = rejectionNote(data?.rejected)
       toast(why ? `没有可练的词：${why}` : '这一组没有可练的词')
       return
@@ -904,7 +983,7 @@ async function startWords() {
     capturing.value = null
     resetRound()
     stage.value = 'practice'
-    // 新词：跟写→自测；复习词：只自测；已掌握（跨书）：直接检测。
+    // 新词：跟写→自测；复习词：只自测；已掌握：直接检测。
     startLearnOrExam()
   } catch (error) {
     toast((error as Error).message || '没能开始')
@@ -916,6 +995,7 @@ async function startWords() {
 async function startArticle(id: string) {
   busy.value = true
   try {
+    screenMode.value = false
     const result = await typingAPI.article(id)
     const data = result.data as { title?: string; sentences: SentenceItem[]; translation?: string }
     sentences.value = (data?.sentences || []).map(item => ({ ...item, title: item.title || data?.title || '' }))
@@ -1005,23 +1085,28 @@ async function replay() {
 }
 
 function bumpHint() {
+  if (screenMode.value) return
   hintLevel.value = Math.min(2, hintLevel.value + 1)
   if (isH5 && hintLevel.value >= 2) typingShowFull.value = true
 }
 
-async function commitTyped(typed: string, ok: boolean) {
-  if (committing.value || stage.value !== 'practice' || !expectedText.value) return
+/** 返回 true 表示已安排延迟翻牌，调用方不要再立即推进。 */
+async function commitTyped(typed: string, ok: boolean, typos = 0): Promise<boolean> {
+  if (committing.value || stage.value !== 'practice' || !expectedText.value) return false
   committing.value = true
   isCorrect.value = ok
   if (!isH5) showResult.value = true
-  if (ok) correctCount.value += 1
+  // Count "one-shot correct" cards: any wrong key makes this card non-clean,
+  // even if the learner backspaces and fixes it before finishing.
+  if (ok && typos === 0) correctCount.value += 1
   typedChars.value += typed.length
   if (ok) correctChars.value += expectedText.value.length
   const word = currentWord.value
   answered.value.push({
     id: word?.id || `s${index.value}`,
     label: expectedText.value,
-    ok
+    ok,
+    typos
   })
   if (!word) {
     const sentence = currentSentence.value
@@ -1035,13 +1120,40 @@ async function commitTyped(typed: string, ok: boolean) {
       }
     }
     committing.value = false
-    return
+    return false
   }
-  if (recheckAtStart.value) {
-    // Cross-book check only writes BookWordCheck (writing), not typing schedule/daily stats.
-    void vocabStore.recheckWord(word.id, word.word, 'writing', ok)
+  if (screenMode.value) {
+    try {
+      const result = await screeningAPI.answer({
+        bookCode: vocabStore.currentBookCode,
+        wordId: word.id,
+        skill: 'typing',
+        firstTryCorrect: ok && typos === 0,
+        eventuallyCorrect: ok
+      })
+      const data = result.data as
+        | { skipMastered: boolean; inWrongBook: boolean }
+        | undefined
+      if (data) {
+        word.skipMastered = data.skipMastered
+        word.inWrongBook = data.inWrongBook
+      }
+    } catch {
+      toast('这题的筛选结果没保存')
+    }
+    if (!ok && isH5) {
+      // 没对：先把正确拼写露出来停一下，再进入下一个词。保持 committing
+      // 让这一题的其它操作在翻牌期间锁住，避免重复提交。
+      typingShowResult.value = true
+      clearScreenReveal()
+      screenRevealTimer = setTimeout(() => {
+        screenRevealTimer = null
+        advanceAfterCard()
+      }, 1500)
+      return true
+    }
     committing.value = false
-    return
+    return false
   }
   const wasWrong = word.inWrongBook
   try {
@@ -1057,11 +1169,34 @@ async function commitTyped(typed: string, ok: boolean) {
     toast('这题的进度没保存')
   }
   committing.value = false
+  return false
 }
 
-async function onTypingComplete(payload: { typed: string; correct: boolean }) {
-  await commitTyped(payload.typed || expectedText.value, payload.correct)
-  advanceAfterCard()
+async function onTypingComplete(payload: {
+  typed: string
+  correct: boolean
+  typos?: number
+}) {
+  const deferred = await commitTyped(
+    payload.typed || expectedText.value,
+    payload.correct,
+    payload.typos ?? 0
+  )
+  if (!deferred) advanceAfterCard()
+}
+
+async function giveUpScreen() {
+  if (!screenMode.value || stage.value !== 'practice' || committing.value || !expectedText.value) {
+    return
+  }
+  if (isH5) {
+    const typos = wordCoreRef.value?.getTypoCount?.() ?? 0
+    const deferred = await commitTyped('', false, typos)
+    if (!deferred) advanceAfterCard()
+    return
+  }
+  // 非 H5 用输入框作答：交给结果面板和「下一题」按钮。
+  await commitTyped(userInput.value, false)
 }
 
 function onTypingWrong() {
@@ -1069,6 +1204,7 @@ function onTypingWrong() {
 }
 
 async function toggleFavorite() {
+  if (screenMode.value) return
   const word = currentWord.value
   if (!word) return
   const next = !word.favorite
@@ -1082,6 +1218,7 @@ async function toggleFavorite() {
 }
 
 async function toggleMastered() {
+  if (screenMode.value) return
   const word = currentWord.value
   if (!word) return
   const next = !word.skipMastered
@@ -1121,11 +1258,25 @@ function onInputConfirm() {
 }
 
 async function finishRound() {
+  clearScreenReveal()
   if (roundSaved.value) {
     stage.value = 'done'
     return
   }
   roundSaved.value = true
+  // 快速筛选只做摸底，不计入每日学习量、覆盖率或速度记录。
+  if (screenMode.value) {
+    stage.value = 'done'
+    return
+  }
+  // 拼读 Review 词一天只落一次 FSRS：一组结束后按当天表现结算。
+  if (lane.value === 'words') {
+    try {
+      await typingAPI.flushReviews()
+    } catch {
+      toast('这组复习安排没结算')
+    }
+  }
   // Daily progress / heatmap count unique words (or sentences), not every mode's
   // answer attempt. The visible score above still uses attempt counts.
   const uniqueAnswers = new Map<string, boolean>()
@@ -1136,7 +1287,7 @@ async function finishRound() {
   const uniqueCount = uniqueIds.length
   const uniqueCorrect = [...uniqueAnswers.values()].filter(Boolean).length
   const ids = lane.value === 'words' ? uniqueIds : []
-  if (!recheckAtStart.value && answered.value.length && roundStartedAt.value) {
+  if (answered.value.length && roundStartedAt.value) {
     try {
       await typingAPI.session({
         date: localDate(),
@@ -1151,16 +1302,14 @@ async function finishRound() {
       toast('这组速度没记上')
     }
   }
-  if (!recheckAtStart.value) {
-    try {
-      if (scopedToBook.value && ids.length) {
-        await vocabStore.completeSession(ids)
-      } else if (lane.value === 'words' && uniqueCount) {
-        await typingAPI.activity(uniqueCount)
-      }
-    } catch {
-      toast('今日进度没记上')
+  try {
+    if (scopedToBook.value && ids.length) {
+      await vocabStore.completeSession(ids)
+    } else if (lane.value === 'words' && uniqueCount) {
+      await typingAPI.activity(uniqueCount)
     }
+  } catch {
+    toast('今日进度没记上')
   }
   stage.value = 'done'
 }
@@ -1171,6 +1320,7 @@ function nextItem() {
 }
 
 function finishEarly() {
+  clearScreenReveal()
   if (!answered.value.length) {
     stage.value = 'setup'
     return
@@ -1226,6 +1376,7 @@ onShow(async () => {
 
 onUnmounted(() => {
   if (selfTimer) clearTimeout(selfTimer)
+  clearScreenReveal()
 })
 </script>
 

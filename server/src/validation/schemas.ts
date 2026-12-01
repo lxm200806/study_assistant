@@ -1,9 +1,9 @@
 import { z } from 'zod'
 
 export const wordTypeSchema = z.enum(['listening', 'speaking', 'reading', 'writing'])
-export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit', 'recheck'])
+export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit'])
 export const typingModeSchema = z.enum(['follow', 'dictation', 'self', 'recall'])
-export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list', 'recheck'])
+export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list'])
 
 export const credentialsBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
@@ -162,6 +162,22 @@ export const bookSessionQuerySchema = z.object({
 
 export const bookMapQuerySchema = z.object({
   type: wordTypeSchema.optional()
+})
+
+export const screeningSkillSchema = z.enum(['reading', 'typing'])
+
+export const screeningQueueQuerySchema = z.object({
+  bookCode: z.string().trim().min(1).max(64),
+  skill: screeningSkillSchema.default('reading'),
+  count: z.coerce.number().int().min(1).max(100).default(20)
+})
+
+export const screeningAnswerBodySchema = z.object({
+  bookCode: z.string().trim().min(1).max(64),
+  wordId: z.string().min(1),
+  skill: screeningSkillSchema,
+  firstTryCorrect: z.boolean(),
+  eventuallyCorrect: z.boolean().optional()
 })
 
 export const typingQueueQuerySchema = z.object({
@@ -500,6 +516,8 @@ export type SetActiveStudentBody = z.infer<typeof setActiveStudentBodySchema>
 export type BookSessionQuery = z.infer<typeof bookSessionQuerySchema>
 export type BookMapQuery = z.infer<typeof bookMapQuerySchema>
 export type TypingQueueQuery = z.infer<typeof typingQueueQuerySchema>
+export type ScreeningQueueQuery = z.infer<typeof screeningQueueQuerySchema>
+export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>
 export type ChineseTodayQuery = z.infer<typeof chineseTodayQuerySchema>
 export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>

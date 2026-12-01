@@ -88,4 +88,39 @@ describe('TypingWordCore wrong characters', () => {
     expect(wrong.map(item => item.text())).toContain('t')
     wrapper.unmount()
   })
+
+  it('reports corrected typos in the complete payload', async () => {
+    vi.useFakeTimers()
+    try {
+      const wrapper = mount(TypingWordCore, {
+        props: {
+          target: 'cat',
+          practiceType: WordPracticeType.FollowWrite,
+          isWordMasked: false,
+          active: true,
+          keySound: false
+        }
+      })
+
+      typeKeys('cx')
+      window.dispatchEvent(
+        new KeyboardEvent('keydown', { key: 'Backspace', code: 'Backspace', bubbles: true })
+      )
+      typeKeys('at')
+      vi.advanceTimersByTime(500)
+      await nextTick()
+
+      const payloads = wrapper.emitted('complete') as Array<
+        [{ typed: string; correct: boolean; typos: number }]
+      >
+      expect(payloads?.at(-1)?.[0]).toMatchObject({
+        typed: 'cat',
+        correct: true,
+        typos: 1
+      })
+      wrapper.unmount()
+    } finally {
+      vi.useRealTimers()
+    }
+  })
 })

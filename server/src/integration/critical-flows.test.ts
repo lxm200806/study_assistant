@@ -7,6 +7,7 @@ import request from 'supertest'
 import { PrismaClient } from '@prisma/client'
 import { generateTotp } from '../utils/totp'
 import { hashPassword } from '../utils/password'
+import { todayKey } from '../utils/date-key'
 
 const TEST_BASE_URL = process.env.TEST_DATABASE_URL || process.env.DATABASE_URL || ''
 const DB_TESTS_ENABLED =
@@ -79,8 +80,9 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     process.env.JWT_REFRESH_SECRET =
       process.env.JWT_REFRESH_SECRET || 'integration_test_refresh_secret_at_least_32_chars'
     // 强制聊天走确定性 fallback，避免测试环境误连真实 LLM。
-    delete process.env.OPENAI_API_KEY
-    delete process.env.DEEPSEEK_API_KEY
+    // 置空而不是删除：app.ts 的 dotenv 会把 .env 里已删除的 key 重新加载回来。
+    process.env.OPENAI_API_KEY = ''
+    process.env.DEEPSEEK_API_KEY = ''
 
     const { createApp } = await import('../app')
     prisma = (await import('../prisma/client')).default
@@ -256,6 +258,335 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       where: { learnerId_bookId: { learnerId, bookId } }
     })
     expect(progress?.practicedWordIds).toEqual(expect.arrayContaining(sessionWordIds))
+  })
+
+  it('runs the fast screening queue and answer flow', async () => {
+    const queue = await authed(api.get('/api/screening/queue')).query({
+      bookCode,
+      skill: 'reading',
+      count: 5
+    })
+    expect(queue.status).toBe(200)
+    const words = queue.body.data.words as Array<{ id: string }>
+    expect(words.length).toBeGreaterThan(0)
+    // Already practiced in reading, so screening must skip it.
+    expect(words.every(word => word.id !== sessionWordIds[0])).toBe(true)
+
+    const answered = await authed(api.post('/api/screening/answer')).send({
+      bookCode,
+      wordId: words[0].id,
+      skill: 'reading',
+      firstTryCorrect: false,
+      eventuallyCorrect: true
+    })
+    expect(answered.status).toBe(200)
+    expect(answered.body.data.grade).toBe('hard')
+    expect(answered.body.data.skipMastered).toBe(false)
+
+    const mark = await prisma.learnerWordMark.findUnique({
+      where: { learnerId_wordId: { learnerId, wordId: words[0].id } }
+    })
+    expect(mark?.skipMastered).toBe(false)
+    expect(mark?.inWrongBook).toBe(false)
+
+    // 筛选已落过一次 FSRS：当天聚合行直接标记已结算；
+    // Hard/Again 仍留在智能队列里当天补救。
+    const screenDaily = await prisma.dailyWordReview.findUnique({
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId,
+          wordId: words[0].id,
+          skill: 'reading',
+          date: todayKey()
+        }
+      }
+    })
+    expect(screenDaily?.settledAt).not.toBeNull()
+    expect(screenDaily?.lastCorrect).toBe(false)
+
+    const smartAfterScreen = await authed(
+      api.get(`/api/books/${bookCode}/session`).query({
+        count: 5,
+        mode: 'smart',
+        type: 'reading'
+      })
+    )
+    expect(smartAfterScreen.status).toBe(200)
+    expect(
+      (smartAfterScreen.body.data.words as Array<{ id: string }>).map(word => word.id)
+    ).toContain(words[0].id)
+
+    const typingQueue = await authed(api.get('/api/screening/queue')).query({
+      bookCode,
+      skill: 'typing',
+      count: 5
+    })
+    expect(typingQueue.status).toBe(200)
+    expect((typingQueue.body.data.words as Array<{ id: string }>).length).toBeGreaterThan(0)
+  })
+
+  it('aggregates daily review FSRS once and remediates wrong words', async () => {
+    const stamp = Date.now()
+    const reviewBookCode = `it-daily-${stamp}`
+    const reviewBook = await prisma.book.create({
+      data: {
+        name: `每日聚合测试书 ${stamp}`,
+        code: reviewBookCode,
+        level: 'test',
+        wordCount: 4,
+        isFree: true
+      }
+    })
+    const reviewWords = await Promise.all(
+      ['alpha', 'bravo', 'charlie', 'delta'].map((word, index) =>
+        prisma.vocabulary.create({
+          data: {
+            word: `${word}-${stamp}`,
+            meaning: `${word} 的每日聚合释义 ${index + 1}`
+          }
+        })
+      )
+    )
+    await prisma.bookVocabulary.createMany({
+      data: reviewWords.map((word, index) => ({
+        bookId: reviewBook.id,
+        wordId: word.id,
+        sortOrder: index,
+        meaning: word.meaning,
+        exampleSentences: []
+      }))
+    })
+
+    const yesterday = new Date(Date.now() - 24 * 60 * 60 * 1000)
+    await prisma.vocabularyStat.create({
+      data: {
+        learnerId,
+        wordId: reviewWords[0].id,
+        type: 'reading',
+        practiceCount: 3,
+        correctCount: 3,
+        mastery: 3,
+        due: yesterday,
+        stability: 1,
+        difficulty: 5,
+        reps: 2,
+        lapses: 0,
+        fsrsState: 'Review',
+        lastReview: yesterday,
+        lastPractice: yesterday,
+        retrievability: 0.8,
+        recentLapse: false,
+        learningSteps: 0,
+        scheduledDays: 1
+      }
+    })
+
+    const session = await authed(
+      api.get(`/api/books/${reviewBookCode}/session`).query({
+        count: 4,
+        mode: 'coverage',
+        type: 'reading'
+      })
+    )
+    expect(session.status).toBe(200)
+    expect(session.body.data.sessionToken).toBeTruthy()
+
+    // 第一次作答：Review 词先记每日聚合，不立即推进 FSRS。
+    const first = await authed(api.post('/api/training/practice')).send({
+      wordId: reviewWords[0].id,
+      type: 'reading',
+      isCorrect: true
+    })
+    expect(first.status).toBe(200)
+    expect(first.body.data.practiceCount).toBe(4)
+
+    const statBefore = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: reviewWords[0].id,
+          type: 'reading'
+        }
+      }
+    })
+    expect(statBefore?.practiceCount).toBe(3)
+    expect(statBefore?.reps).toBe(2)
+
+    const dailyRow = await prisma.dailyWordReview.findUnique({
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId,
+          wordId: reviewWords[0].id,
+          skill: 'reading',
+          date: todayKey()
+        }
+      }
+    })
+    expect(dailyRow?.wasReview).toBe(true)
+    expect(dailyRow?.firstTryCorrect).toBe(true)
+    expect(dailyRow?.lastCorrect).toBe(true)
+    expect(dailyRow?.settledAt).toBeNull()
+
+    // 会话结束：一天只落一次 FSRS。
+    const completed = await authed(api.post('/api/training/session/complete')).send({
+      bookCode: reviewBookCode,
+      wordIds: [reviewWords[0].id],
+      sessionTokens: [session.body.data.sessionToken]
+    })
+    expect(completed.status).toBe(200)
+
+    const statAfter = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: reviewWords[0].id,
+          type: 'reading'
+        }
+      }
+    })
+    expect(statAfter?.practiceCount).toBe(4)
+    expect(statAfter?.reps).toBe(3)
+
+    const settledRow = await prisma.dailyWordReview.findUnique({
+      where: { id: dailyRow!.id }
+    })
+    expect(settledRow?.settledAt).not.toBeNull()
+
+    // 同一天再作答：只累计展示计数，FSRS 不再变化。
+    const second = await authed(api.post('/api/training/practice')).send({
+      wordId: reviewWords[0].id,
+      type: 'reading',
+      isCorrect: true
+    })
+    expect(second.status).toBe(200)
+    const statLater = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: reviewWords[0].id,
+          type: 'reading'
+        }
+      }
+    })
+    expect(statLater?.practiceCount).toBe(5)
+    expect(statLater?.reps).toBe(statAfter?.reps)
+
+    // 当天已写对的词不再出现；当天没写对的词优先补救。
+    await prisma.dailyWordReview.create({
+      data: {
+        learnerId,
+        wordId: reviewWords[1].id,
+        skill: 'reading',
+        date: todayKey(),
+        attempts: 1,
+        correctCount: 1,
+        firstTryCorrect: true,
+        lastCorrect: true,
+        wasReview: false
+      }
+    })
+    await prisma.dailyWordReview.create({
+      data: {
+        learnerId,
+        wordId: reviewWords[2].id,
+        skill: 'reading',
+        date: todayKey(),
+        attempts: 1,
+        correctCount: 0,
+        firstTryCorrect: false,
+        lastCorrect: false,
+        wasReview: false
+      }
+    })
+
+    const queue = await authed(
+      api.get(`/api/books/${reviewBookCode}/session`).query({
+        count: 1,
+        mode: 'smart',
+        type: 'reading'
+      })
+    )
+    expect(queue.status).toBe(200)
+    const queuedIds = (queue.body.data.words as Array<{ id: string }>).map(word => word.id)
+    expect(queuedIds).not.toContain(reviewWords[1].id)
+    expect(queuedIds[0]).toBe(reviewWords[2].id)
+
+    // 拼读 Review 词：作答只写每日聚合，flush 时按当天表现落一次 FSRS。
+    await prisma.typingModeStat.create({
+      data: {
+        learnerId,
+        wordId: reviewWords[3].id,
+        mode: 'follow',
+        practiceCount: 2,
+        correctCount: 2,
+        mastery: 2,
+        due: yesterday,
+        stability: 1,
+        difficulty: 5,
+        reps: 1,
+        lapses: 0,
+        fsrsState: 'Review',
+        lastReview: yesterday,
+        lastPractice: yesterday,
+        retrievability: 0.8,
+        recentLapse: false,
+        learningSteps: 0,
+        scheduledDays: 1
+      }
+    })
+
+    const typingFirst = await authed(api.post('/api/typing/answer')).send({
+      wordId: reviewWords[3].id,
+      isCorrect: true,
+      mode: 'follow'
+    })
+    expect(typingFirst.status).toBe(200)
+
+    const typingBefore = await prisma.typingModeStat.findUnique({
+      where: {
+        learnerId_wordId_mode: {
+          learnerId,
+          wordId: reviewWords[3].id,
+          mode: 'follow'
+        }
+      }
+    })
+    expect(typingBefore?.practiceCount).toBe(2)
+    expect(typingBefore?.reps).toBe(1)
+
+    const flushed = await authed(api.post('/api/typing/reviews/flush')).send({})
+    expect(flushed.status).toBe(200)
+    expect(flushed.body.data.settled).toBeGreaterThanOrEqual(1)
+
+    const typingAfter = await prisma.typingModeStat.findUnique({
+      where: {
+        learnerId_wordId_mode: {
+          learnerId,
+          wordId: reviewWords[3].id,
+          mode: 'follow'
+        }
+      }
+    })
+    expect(typingAfter?.practiceCount).toBe(3)
+    expect(typingAfter?.reps).toBe(2)
+
+    const typingSecond = await authed(api.post('/api/typing/answer')).send({
+      wordId: reviewWords[3].id,
+      isCorrect: true,
+      mode: 'follow'
+    })
+    expect(typingSecond.status).toBe(200)
+    const typingLater = await prisma.typingModeStat.findUnique({
+      where: {
+        learnerId_wordId_mode: {
+          learnerId,
+          wordId: reviewWords[3].id,
+          mode: 'follow'
+        }
+      }
+    })
+    expect(typingLater?.practiceCount).toBe(3)
+    expect(typingLater?.reps).toBe(2)
   })
 
   it('runs the quiz flow', async () => {
@@ -568,14 +899,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       .get(`/api/books/${bookCode}/session`)
       .set('Authorization', `Bearer ${registered.body.accessToken}`)
     expect(noLearner.status).toBe(409)
-
-    const recheck = await authed(api.post('/api/training/recheck')).send({
-      bookCode,
-      wordId: sessionWordIds[0],
-      type: 'reading',
-      isCorrect: true
-    })
-    expect(recheck.status).toBe(200)
 
     const draftImport = await authed(api.post('/api/chinese/drafts/import')).send({
       text: '测试导入'

@@ -2,10 +2,10 @@ import { ref } from 'vue'
 import { loadTypingSource, saveTypingSource } from '@/utils/typing'
 import type { Source } from './typing.types'
 
-const SOURCES: Source[] = ['smart', 'recheck']
+const SOURCES: Source[] = ['smart', 'screen']
 const COUNTS = [5, 10, 15, 20, 30, 40, 50]
 
-/** 拼读设置页的词源和组大小；词汇练习只保留智能推荐 / 跨书核对。 */
+/** 拼读设置页的词源和组大小；词汇练习只保留智能推荐 / 快速筛选。 */
 export function useTypingSetupOptions() {
   const savedSource = loadTypingSource()
   const source = ref<Source>(

@@ -25,6 +25,7 @@ interface Options {
   wordPhase: Ref<WordPhase>
   wordMode: Ref<WordMode>
   articleMode: Ref<ArticleMode>
+  screenMode: Ref<boolean>
   enabledExamModes: Ref<ExamMode[]>
   words: Ref<TypingWord[]>
   sentences: Ref<SentenceItem[]>
@@ -103,6 +104,9 @@ export function useTypingPresentation(options: Options) {
       const mode = options.articleMode.value === 'follow' ? '跟写' : '听写'
       return `${mode} · 句 ${Math.min(options.index.value + 1, total.value)}/${total.value}`
     }
+    if (options.screenMode.value) {
+      return `筛选 · 词 ${Math.min(options.index.value + 1, total.value)}/${total.value}`
+    }
     const phaseLabel = options.wordPhase.value === 'learn' ? '学习' : '检测'
     const mode = WORD_MODE_LABELS[options.wordMode.value] || '跟写'
     if (options.wordPhase.value === 'exam' && options.examQueue.value.length) {
@@ -114,6 +118,10 @@ export function useTypingPresentation(options: Options) {
 
   const progressPct = computed(() => {
     if (!total.value) return 0
+    if (options.screenMode.value) {
+      const done = options.showResult.value || options.committing.value ? 1 : 0
+      return Math.min(100, Math.round(((options.index.value + done) / total.value) * 100))
+    }
     if (options.lane.value !== 'words') {
       return Math.min(
         100,
@@ -194,11 +202,13 @@ export function useTypingPresentation(options: Options) {
 
   const showPhonetic = computed(() => {
     if (options.lane.value !== 'words' || !phoneticLine.value) return false
+    if (options.screenMode.value) return false
     if (options.showResult.value || options.wordMode.value === 'follow') return true
     return options.hintLevel.value >= 1
   })
 
   const showMeaningLine = computed(() => {
+    if (options.screenMode.value) return false
     if (options.lane.value !== 'words' || !currentWord.value) return false
     if (options.wordMode.value === 'recall' && !options.showResult.value) {
       return !!currentWord.value.englishMeaning
@@ -225,7 +235,7 @@ export function useTypingPresentation(options: Options) {
   )
 
   const firstLetter = computed(() => {
-    if (showSpelling.value || options.hintLevel.value < 2) return ''
+    if (options.screenMode.value || showSpelling.value || options.hintLevel.value < 2) return ''
     return expectedText.value.trim().charAt(0)
   })
 
@@ -249,7 +259,7 @@ export function useTypingPresentation(options: Options) {
   const exampleList = computed(() => exampleItems.value.map(item => item.en))
 
   const showExamplesPanel = computed(() => {
-    if (!exampleItems.value.length) return false
+    if (!exampleItems.value.length || options.screenMode.value) return false
     if (options.showResult.value || options.typingShowResult.value) return true
     if (options.wordMode.value === 'follow') return true
     if (options.wordMode.value === 'self' && options.selfVisible.value) return true
@@ -265,16 +275,17 @@ export function useTypingPresentation(options: Options) {
 
   const showAside = computed(
     () =>
-      (!options.isH5 && !!currentWord.value?.englishMeaning) ||
-      !!sentenceTranslation.value ||
-      !!(options.showFullTranslation.value && options.fullTranslation.value) ||
-      !!(
-        currentWord.value?.note ||
-        currentWord.value?.synonyms ||
-        currentWord.value?.roots ||
-        currentWord.value?.etymology ||
-        currentWord.value?.phrases
-      )
+      !options.screenMode.value &&
+      ((!options.isH5 && !!currentWord.value?.englishMeaning) ||
+        !!sentenceTranslation.value ||
+        !!(options.showFullTranslation.value && options.fullTranslation.value) ||
+        !!(
+          currentWord.value?.note ||
+          currentWord.value?.synonyms ||
+          currentWord.value?.roots ||
+          currentWord.value?.etymology ||
+          currentWord.value?.phrases
+        ))
   )
 
   const promptKicker = computed(() => {
@@ -282,6 +293,7 @@ export function useTypingPresentation(options: Options) {
       const title = currentSentence.value?.title ? `${currentSentence.value.title} · ` : ''
       return title + (options.articleMode.value === 'follow' ? '跟着这一句输入' : '听写这一句')
     }
+    if (options.screenMode.value) return '看中文，听发音，写出单词'
     if (options.wordMode.value === 'self' && options.selfVisible.value) return '看一眼，马上遮住'
     if (options.wordMode.value === 'self') return '凭刚才的印象输入'
     if (options.wordMode.value === 'recall') return '根据释义默写'
@@ -300,7 +312,7 @@ export function useTypingPresentation(options: Options) {
   const missed = computed(() => {
     const byId = new Map<string, (typeof options.answered.value)[number]>()
     for (const item of options.answered.value) {
-      if (!item.ok) byId.set(item.id, item)
+      if (!item.ok || (item.typos ?? 0) > 0) byId.set(item.id, item)
     }
     return [...byId.values()]
   })

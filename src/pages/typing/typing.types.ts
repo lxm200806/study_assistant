@@ -61,11 +61,13 @@ export interface Answered {
   id: string
   label: string
   ok: boolean
+  /** Wrong keystrokes during this card (corrected or not). */
+  typos?: number
 }
 
 export type WordMode = PersistedWordMode
 export type ArticleMode = 'follow' | 'dictation'
-export type Source = 'smart' | 'recheck'
+export type Source = 'smart' | 'screen'
 export type Stage = 'setup' | 'practice' | 'done'
 export type WordPhase = 'learn' | 'exam'
 export type ExamMode = 'recall' | 'dictation'

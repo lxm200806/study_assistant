@@ -9,6 +9,11 @@ import {
   getWeakReason,
   type FsrsStatFields
 } from './review-engine.service'
+import {
+  deferredPracticeFields,
+  recordDailyReviewAttemptInTx,
+  settledPracticeFields
+} from './daily-review.service'
 
 export interface PracticeResult extends FsrsStatFields {
   wordId: string
@@ -60,6 +65,48 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             }
           })
 
+          const daily = await recordDailyReviewAttemptInTx(tx, {
+            learnerId: userId,
+            wordId: dto.wordId,
+            skill: dto.type,
+            isCorrect: dto.isCorrect,
+            hadPriorPractice: (existingStat?.practiceCount ?? 0) > 0,
+            now
+          })
+
+          await tx.trainingRecord.create({
+            data: {
+              learnerId: userId,
+              wordId: dto.wordId,
+              type: dto.type,
+              isCorrect: dto.isCorrect
+            }
+          })
+
+          // needsReconfirm 是历史标记；答对时清除，不再由新流程写入。
+          const needsReconfirm = dto.isCorrect ? false : (existingStat?.needsReconfirm ?? false)
+
+          // 当天已经结算过（例如快速筛选已落过一次 FSRS）：只累计展示计数。
+          if (daily.settledAt && existingStat) {
+            const fields = settledPracticeFields(existingStat, dto.isCorrect, now)
+            await tx.vocabularyStat.update({
+              where: { id: existingStat.id },
+              data: {
+                practiceCount: fields.practiceCount,
+                correctCount: fields.correctCount,
+                lastPractice: fields.lastPractice,
+                ...(dto.isCorrect ? { needsReconfirm: false } : {})
+              }
+            })
+            return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
+          }
+
+          // Review 词：当天不逐次推进 FSRS，等会话/队列结算时按当天表现落一次。
+          if (daily.wasReview && existingStat) {
+            const fields = deferredPracticeFields(existingStat, daily, now)
+            return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
+          }
+
           const input = existingStat ?? {
             practiceCount: 0,
             correctCount: 0,
@@ -70,8 +117,6 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
           }
 
           const fields = processPractice(input, dto.isCorrect, now)
-          // 答对即视为完成跨书核对；答错保留现状，由 recheck 接口置为待核对。
-          const needsReconfirm = dto.isCorrect ? false : (existingStat?.needsReconfirm ?? false)
           const statData = {
             practiceCount: fields.practiceCount,
             correctCount: fields.correctCount,
@@ -106,15 +151,6 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
               }
             })
           }
-
-          await tx.trainingRecord.create({
-            data: {
-              learnerId: userId,
-              wordId: dto.wordId,
-              type: dto.type,
-              isCorrect: dto.isCorrect
-            }
-          })
 
           return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
         },

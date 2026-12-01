@@ -203,19 +203,23 @@ export function getWeakReason(
   return undefined
 }
 
-export function processPractice(
+/**
+ * Apply an explicit FSRS grade. Used by flows that know more than a boolean
+ * (e.g. screening: first-try Good, corrected Hard, failed Again).
+ */
+export function processPracticeWithRating(
   stat: VocabularyStatInput,
+  rating: Grade,
   isCorrect: boolean,
   now: Date = new Date()
 ): FsrsStatFields {
   const card = statToCard(stat, now)
-  const rating = mapAnswerToRating(isCorrect, stat)
   const { card: nextCard } = scheduler.next(card, now, rating)
 
   const practiceCount = (stat.practiceCount ?? 0) + 1
   const correctCount = (stat.correctCount ?? 0) + (isCorrect ? 1 : 0)
   const fsrsFields = cardToStatFields(nextCard, now)
-  const recentLapse = !isCorrect
+  const recentLapse = rating === Rating.Again
   const mastery = computeDisplayMastery(fsrsFields.reps, fsrsFields.retrievability)
 
   return {
@@ -226,6 +230,19 @@ export function processPractice(
     lastPractice: now,
     recentLapse
   }
+}
+
+export function processPractice(
+  stat: VocabularyStatInput,
+  isCorrect: boolean,
+  now: Date = new Date()
+): FsrsStatFields {
+  return processPracticeWithRating(
+    stat,
+    mapAnswerToRating(isCorrect, stat),
+    isCorrect,
+    now
+  )
 }
 
 export function buildFsrsFieldsFromStat(

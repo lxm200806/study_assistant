@@ -50,7 +50,7 @@ export interface WordStatEntry {
   lastReview?: Date | null
   retrievability?: number
   recentLapse?: boolean
-  /** 跨书核对未通过：算练过，但掌握度按待复习处理。 */
+  /** 历史待核对标记：算练过，但掌握度按待复习处理。 */
   needsReconfirm?: boolean
   weakReason?: WeakReason
 }

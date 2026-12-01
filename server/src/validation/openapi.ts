@@ -51,6 +51,8 @@ import {
   resourceIdParamsSchema,
   reviewQuerySchema,
   roleBodySchema,
+  screeningAnswerBodySchema,
+  screeningQueueQuerySchema,
   setActiveStudentBodySchema,
   studentNameBodySchema,
   subjectBodySchema,
@@ -106,6 +108,8 @@ import {
   refreshResponseSchema,
   reloginRequiredResponseSchema,
   reviewResponseSchema,
+  screeningAnswerResponseSchema,
+  screeningQueueResponseSchema,
   sessionsResponseSchema,
   setActiveStudentResponseSchema,
   simpleSuccessResponseSchema,
@@ -129,6 +133,7 @@ import {
   typingDeleteListResponseSchema,
   typingDeleteResponseSchema,
   typingDueArticlesResponseSchema,
+  typingFlushReviewsResponseSchema,
   typingHistoryResponseSchema,
   typingListsResponseSchema,
   typingMarkResponseSchema,
@@ -156,6 +161,11 @@ const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
 const bookSessionQuery = registry.register('BookSessionQuery', bookSessionQuerySchema)
 const bookMapQuery = registry.register('BookMapQuery', bookMapQuerySchema)
 const typingQueueQuery = registry.register('TypingQueueQuery', typingQueueQuerySchema)
+const screeningQueueQuery = registry.register('ScreeningQueueQuery', screeningQueueQuerySchema)
+const screeningAnswerBody = registry.register(
+  'ScreeningAnswerBody',
+  screeningAnswerBodySchema
+)
 const chineseTodayQuery = registry.register('ChineseTodayQuery', chineseTodayQuerySchema)
 const reviewQuery = registry.register('ReviewQuery', reviewQuerySchema)
 const historyQuery = registry.register('HistoryQuery', historyQuerySchema)
@@ -340,6 +350,18 @@ const completeSessionResponse = registry.register(
 )
 const typingQueueResponse = registry.register('TypingQueueResponse', typingQueueResponseSchema)
 const typingAnswerResponse = registry.register('TypingAnswerResponse', typingAnswerResponseSchema)
+const typingFlushReviewsResponse = registry.register(
+  'TypingFlushReviewsResponse',
+  typingFlushReviewsResponseSchema
+)
+const screeningQueueResponse = registry.register(
+  'ScreeningQueueResponse',
+  screeningQueueResponseSchema
+)
+const screeningAnswerResponse = registry.register(
+  'ScreeningAnswerResponse',
+  screeningAnswerResponseSchema
+)
 const chineseTodayResponse = registry.register('ChineseTodayResponse', chineseTodayResponseSchema)
 const chineseReviewResponse = registry.register('ChineseReviewResponse', chineseReviewResponseSchema)
 const bookListResponse = registry.register('BookListResponse', bookListResponseSchema)
@@ -787,6 +809,26 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
+  path: '/api/screening/queue',
+  tags: ['training'],
+  summary: '快速筛选队列',
+  security: [{ bearerAuth: [] }],
+  request: { query: screeningQueueQuery },
+  responses: { 200: success(screeningQueueResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/screening/answer',
+  tags: ['training'],
+  summary: '提交一次快速筛选',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: screeningAnswerBody } } } },
+  responses: { 200: success(screeningAnswerResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
   path: '/api/typing/summary',
   tags: ['typing'],
   summary: '拼读统计',
@@ -842,6 +884,15 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { body: { content: { 'application/json': { schema: typingAnswerBody } } } },
   responses: { 200: success(typingAnswerResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/typing/reviews/flush',
+  tags: ['typing'],
+  summary: '结算当天拼读复习',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(typingFlushReviewsResponse) }
 })
 
 registry.registerPath({

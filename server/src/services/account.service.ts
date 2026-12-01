@@ -34,7 +34,8 @@ export async function exportAccount(userId: string) {
     chatRecords,
     speechLogs,
     chineseCourses,
-    chineseReviews
+    chineseReviews,
+    dailyWordReviews
   ] = await Promise.all([
     prisma.userBookUnlock.findMany({
       where: { userId },
@@ -64,6 +65,10 @@ export async function exportAccount(userId: string) {
     prisma.chineseReviewLog.findMany({
       where: { learnerId: { in: learnerIds } },
       orderBy: { createdAt: 'asc' }
+    }),
+    prisma.dailyWordReview.findMany({
+      where: { learnerId: { in: learnerIds } },
+      orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
     })
   ])
 
@@ -79,7 +84,8 @@ export async function exportAccount(userId: string) {
     chatRecords,
     speechLogs,
     chineseCourses,
-    chineseReviews
+    chineseReviews,
+    dailyWordReviews
   }
 }
 
