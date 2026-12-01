@@ -4,7 +4,7 @@
     <template v-else>
       <view class="hero">
         <view class="hero-top">
-          <text class="eyebrow">{{ book.seriesLabel || '课本' }}</text>
+          <text class="eyebrow">{{ book.seriesLabel || '课本' }} · {{ book.editionLabel }}</text>
           <text class="switch-book" @tap="openCatalog">换课本</text>
         </view>
         <text class="title">{{ book.shortLabel || book.level }}</text>

@@ -1,19 +1,12 @@
 {
   "code": "zhiyu-a1",
   "name": "知语主题词汇 A1",
-  "description": "知语自研主题词书 · 入门（CEFR A1） · 19 个主题 · 36 个单元 · 689 词",
+  "description": "知语自研主题词书 · 入门（CEFR A1） · 19 个主题 · 36 个单元 · 698 词",
   "level": "A1",
-  "targetWordCount": 689,
-  "wordCount": 689,
+  "targetWordCount": 698,
+  "wordCount": 698,
   "source": "global-senses",
   "words": [
-    {
-      "word": "know",
-      "tags": [
-        "kew-unit:u1",
-        "src:list=zhiyu-words"
-      ]
-    },
     {
       "word": "healthy",
       "tags": [
@@ -29,6 +22,13 @@
       ]
     },
     {
+      "word": "know",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "exercise",
       "tags": [
         "kew-unit:u1",
@@ -36,21 +36,14 @@
       ]
     },
     {
+      "word": "idea",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "science",
-      "tags": [
-        "kew-unit:u1",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "sleep",
-      "tags": [
-        "kew-unit:u1",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "think",
       "tags": [
         "kew-unit:u1",
         "src:list=zhiyu-words"
@@ -78,7 +71,7 @@
       ]
     },
     {
-      "word": "idea",
+      "word": "think",
       "tags": [
         "kew-unit:u1",
         "src:list=zhiyu-words"
@@ -107,6 +100,13 @@
     },
     {
       "word": "remember",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sleep",
       "tags": [
         "kew-unit:u1",
         "src:list=zhiyu-words"
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "word": "animal",
+      "word": "grass",
       "tags": [
         "kew-unit:u2",
         "theme:nature",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "word": "grass",
+      "word": "animal",
       "tags": [
         "kew-unit:u2",
         "theme:nature",
@@ -189,6 +189,14 @@
       ]
     },
     {
+      "word": "flower",
+      "tags": [
+        "kew-unit:u2",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "spring",
       "tags": [
         "kew-unit:u2",
@@ -198,14 +206,6 @@
     },
     {
       "word": "tree",
-      "tags": [
-        "kew-unit:u2",
-        "theme:nature",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "flower",
       "tags": [
         "kew-unit:u2",
         "theme:nature",
@@ -237,6 +237,14 @@
       ]
     },
     {
+      "word": "river",
+      "tags": [
+        "kew-unit:u2",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "beach",
       "tags": [
         "kew-unit:u2",
@@ -254,14 +262,6 @@
     },
     {
       "word": "hill",
-      "tags": [
-        "kew-unit:u2",
-        "theme:nature",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "river",
       "tags": [
         "kew-unit:u2",
         "theme:nature",
@@ -432,6 +432,13 @@
       ]
     },
     {
+      "word": "street",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "company",
       "tags": [
         "kew-unit:u4",
@@ -440,13 +447,6 @@
     },
     {
       "word": "job",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "street",
       "tags": [
         "kew-unit:u4",
         "src:list=zhiyu-words"
@@ -523,13 +523,6 @@
       ]
     },
     {
-      "word": "swimming",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "meeting",
       "tags": [
         "kew-unit:u4",
@@ -537,7 +530,14 @@
       ]
     },
     {
-      "word": "eat",
+      "word": "swimming",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "breakfast",
       "tags": [
         "kew-unit:u5",
         "theme:daily",
@@ -561,30 +561,6 @@
       ]
     },
     {
-      "word": "play",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "breakfast",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "drink",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "horse",
       "tags": [
         "kew-unit:u5",
@@ -593,31 +569,23 @@
       ]
     },
     {
+      "word": "play",
+      "tags": [
+        "kew-unit:u5",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "baby",
+      "tags": [
+        "kew-unit:u5",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "bad",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "bread",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "buy",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "cake",
       "tags": [
         "kew-unit:u5",
         "theme:daily",
@@ -641,23 +609,7 @@
       ]
     },
     {
-      "word": "cold",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "cool",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "day",
       "tags": [
         "kew-unit:u5",
         "theme:daily",
@@ -673,15 +625,7 @@
       ]
     },
     {
-      "word": "face",
-      "tags": [
-        "kew-unit:u5",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "fall",
+      "word": "eat",
       "tags": [
         "kew-unit:u5",
         "theme:daily",
@@ -705,25 +649,9 @@
       ]
     },
     {
-      "word": "fruit",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "go",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "hot",
       "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -731,7 +659,7 @@
     {
       "word": "late",
       "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -739,7 +667,15 @@
     {
       "word": "like",
       "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lunch",
+      "tags": [
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -747,7 +683,7 @@
     {
       "word": "make",
       "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -755,15 +691,7 @@
     {
       "word": "milk",
       "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "name",
-      "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -771,21 +699,13 @@
     {
       "word": "nice",
       "tags": [
-        "kew-unit:u6",
+        "kew-unit:u5",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "old",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "take",
+      "word": "say",
       "tags": [
         "kew-unit:u6",
         "theme:daily",
@@ -794,22 +714,6 @@
     },
     {
       "word": "want",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "water",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "way",
       "tags": [
         "kew-unit:u6",
         "theme:daily",
@@ -833,23 +737,7 @@
       ]
     },
     {
-      "word": "baby",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "ball",
-      "tags": [
-        "kew-unit:u6",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "beautiful",
       "tags": [
         "kew-unit:u6",
         "theme:daily",
@@ -865,7 +753,7 @@
       ]
     },
     {
-      "word": "big",
+      "word": "bike",
       "tags": [
         "kew-unit:u6",
         "theme:daily",
@@ -873,9 +761,25 @@
       ]
     },
     {
-      "word": "bike",
+      "word": "bread",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "buy",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cake",
+      "tags": [
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -883,23 +787,23 @@
     {
       "word": "chair",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "clean",
+      "word": "cold",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "cook",
+      "word": "day",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -907,7 +811,47 @@
     {
       "word": "dress",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "drink",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "easy",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "evening",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "face",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fall",
+      "tags": [
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -915,13 +859,21 @@
     {
       "word": "family",
       "tags": [
-        "kew-unit:u7",
+        "kew-unit:u6",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
       "word": "follow",
+      "tags": [
+        "kew-unit:u6",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fruit",
       "tags": [
         "kew-unit:u7",
         "theme:daily",
@@ -938,6 +890,14 @@
     },
     {
       "word": "give",
+      "tags": [
+        "kew-unit:u7",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "go",
       "tags": [
         "kew-unit:u7",
         "theme:daily",
@@ -969,23 +929,15 @@
       ]
     },
     {
+      "word": "hungry",
+      "tags": [
+        "kew-unit:u7",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "juice",
-      "tags": [
-        "kew-unit:u7",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "long",
-      "tags": [
-        "kew-unit:u7",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "lunch",
       "tags": [
         "kew-unit:u7",
         "theme:daily",
@@ -1017,6 +969,14 @@
       ]
     },
     {
+      "word": "name",
+      "tags": [
+        "kew-unit:u7",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "need",
       "tags": [
         "kew-unit:u7",
@@ -1026,6 +986,14 @@
     },
     {
       "word": "often",
+      "tags": [
+        "kew-unit:u7",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "old",
       "tags": [
         "kew-unit:u7",
         "theme:daily",
@@ -1043,23 +1011,7 @@
     {
       "word": "right",
       "tags": [
-        "kew-unit:u8",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "say",
-      "tags": [
-        "kew-unit:u8",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "see",
-      "tags": [
-        "kew-unit:u8",
+        "kew-unit:u7",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1067,7 +1019,7 @@
     {
       "word": "sheep",
       "tags": [
-        "kew-unit:u8",
+        "kew-unit:u7",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1075,13 +1027,21 @@
     {
       "word": "sweater",
       "tags": [
-        "kew-unit:u8",
+        "kew-unit:u7",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "tall",
+      "word": "take",
+      "tags": [
+        "kew-unit:u7",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tea",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1089,7 +1049,7 @@
       ]
     },
     {
-      "word": "today",
+      "word": "time",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1113,7 +1073,7 @@
       ]
     },
     {
-      "word": "wash",
+      "word": "water",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1121,7 +1081,7 @@
       ]
     },
     {
-      "word": "watch",
+      "word": "way",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1129,7 +1089,7 @@
       ]
     },
     {
-      "word": "young",
+      "word": "after",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1185,6 +1145,14 @@
       ]
     },
     {
+      "word": "beautiful",
+      "tags": [
+        "kew-unit:u8",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "because",
       "tags": [
         "kew-unit:u8",
@@ -1201,7 +1169,23 @@
       ]
     },
     {
+      "word": "behind",
+      "tags": [
+        "kew-unit:u8",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "best",
+      "tags": [
+        "kew-unit:u8",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "big",
       "tags": [
         "kew-unit:u8",
         "theme:daily",
@@ -1211,7 +1195,7 @@
     {
       "word": "body",
       "tags": [
-        "kew-unit:u9",
+        "kew-unit:u8",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1219,7 +1203,7 @@
     {
       "word": "bring",
       "tags": [
-        "kew-unit:u9",
+        "kew-unit:u8",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1241,7 +1225,15 @@
       ]
     },
     {
-      "word": "cut",
+      "word": "clean",
+      "tags": [
+        "kew-unit:u9",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cook",
       "tags": [
         "kew-unit:u9",
         "theme:daily",
@@ -1289,31 +1281,7 @@
       ]
     },
     {
-      "word": "easy",
-      "tags": [
-        "kew-unit:u9",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "egg",
-      "tags": [
-        "kew-unit:u9",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "enjoy",
-      "tags": [
-        "kew-unit:u9",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "evening",
       "tags": [
         "kew-unit:u9",
         "theme:daily",
@@ -1369,7 +1337,7 @@
       ]
     },
     {
-      "word": "get",
+      "word": "half",
       "tags": [
         "kew-unit:u9",
         "theme:daily",
@@ -1377,17 +1345,9 @@
       ]
     },
     {
-      "word": "half",
-      "tags": [
-        "kew-unit:u10",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "hard",
       "tags": [
-        "kew-unit:u10",
+        "kew-unit:u9",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1395,7 +1355,7 @@
     {
       "word": "hour",
       "tags": [
-        "kew-unit:u10",
+        "kew-unit:u9",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1403,15 +1363,7 @@
     {
       "word": "house",
       "tags": [
-        "kew-unit:u10",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "hungry",
-      "tags": [
-        "kew-unit:u10",
+        "kew-unit:u9",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1419,7 +1371,7 @@
     {
       "word": "jacket",
       "tags": [
-        "kew-unit:u10",
+        "kew-unit:u9",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1434,6 +1386,14 @@
     },
     {
       "word": "kitchen",
+      "tags": [
+        "kew-unit:u10",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "light",
       "tags": [
         "kew-unit:u10",
         "theme:daily",
@@ -1465,7 +1425,7 @@
       ]
     },
     {
-      "word": "look",
+      "word": "long",
       "tags": [
         "kew-unit:u10",
         "theme:daily",
@@ -1481,7 +1441,23 @@
       ]
     },
     {
+      "word": "minute",
+      "tags": [
+        "kew-unit:u10",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "new",
+      "tags": [
+        "kew-unit:u10",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "open",
       "tags": [
         "kew-unit:u10",
         "theme:daily",
@@ -1539,7 +1515,7 @@
     {
       "word": "put",
       "tags": [
-        "kew-unit:u11",
+        "kew-unit:u10",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1547,7 +1523,7 @@
     {
       "word": "ready",
       "tags": [
-        "kew-unit:u11",
+        "kew-unit:u10",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1555,7 +1531,7 @@
     {
       "word": "rice",
       "tags": [
-        "kew-unit:u11",
+        "kew-unit:u10",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1563,7 +1539,7 @@
     {
       "word": "run",
       "tags": [
-        "kew-unit:u11",
+        "kew-unit:u10",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1585,23 +1561,7 @@
       ]
     },
     {
-      "word": "short",
-      "tags": [
-        "kew-unit:u11",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "slow",
-      "tags": [
-        "kew-unit:u11",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "small",
       "tags": [
         "kew-unit:u11",
         "theme:daily",
@@ -1641,23 +1601,7 @@
       ]
     },
     {
-      "word": "talk",
-      "tags": [
-        "kew-unit:u11",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "tea",
-      "tags": [
-        "kew-unit:u11",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "time",
+      "word": "today",
       "tags": [
         "kew-unit:u11",
         "theme:daily",
@@ -1666,14 +1610,6 @@
     },
     {
       "word": "toilet",
-      "tags": [
-        "kew-unit:u11",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "toy",
       "tags": [
         "kew-unit:u11",
         "theme:daily",
@@ -1697,9 +1633,17 @@
       ]
     },
     {
+      "word": "walk",
+      "tags": [
+        "kew-unit:u11",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "wall",
       "tags": [
-        "kew-unit:u12",
+        "kew-unit:u11",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1707,7 +1651,23 @@
     {
       "word": "warm",
       "tags": [
-        "kew-unit:u12",
+        "kew-unit:u11",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "wash",
+      "tags": [
+        "kew-unit:u11",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "watch",
+      "tags": [
+        "kew-unit:u11",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1715,7 +1675,7 @@
     {
       "word": "week",
       "tags": [
-        "kew-unit:u12",
+        "kew-unit:u11",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1723,7 +1683,7 @@
     {
       "word": "weekend",
       "tags": [
-        "kew-unit:u12",
+        "kew-unit:u11",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1731,13 +1691,21 @@
     {
       "word": "winter",
       "tags": [
-        "kew-unit:u12",
+        "kew-unit:u11",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
       "word": "year",
+      "tags": [
+        "kew-unit:u11",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "young",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1746,14 +1714,6 @@
     },
     {
       "word": "above",
-      "tags": [
-        "kew-unit:u12",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "after",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1785,7 +1745,7 @@
       ]
     },
     {
-      "word": "begin",
+      "word": "before",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1793,7 +1753,7 @@
       ]
     },
     {
-      "word": "behind",
+      "word": "begin",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1833,7 +1793,7 @@
       ]
     },
     {
-      "word": "climb",
+      "word": "come",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1841,7 +1801,7 @@
       ]
     },
     {
-      "word": "come",
+      "word": "cut",
       "tags": [
         "kew-unit:u12",
         "theme:daily",
@@ -1857,9 +1817,17 @@
       ]
     },
     {
+      "word": "enjoy",
+      "tags": [
+        "kew-unit:u12",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "enough",
       "tags": [
-        "kew-unit:u13",
+        "kew-unit:u12",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1867,7 +1835,7 @@
     {
       "word": "even",
       "tags": [
-        "kew-unit:u13",
+        "kew-unit:u12",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1875,7 +1843,7 @@
     {
       "word": "far",
       "tags": [
-        "kew-unit:u13",
+        "kew-unit:u12",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1883,7 +1851,7 @@
     {
       "word": "few",
       "tags": [
-        "kew-unit:u13",
+        "kew-unit:u12",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1891,7 +1859,7 @@
     {
       "word": "fill",
       "tags": [
-        "kew-unit:u13",
+        "kew-unit:u12",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -1921,6 +1889,14 @@
       ]
     },
     {
+      "word": "get",
+      "tags": [
+        "kew-unit:u13",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "great",
       "tags": [
         "kew-unit:u13",
@@ -1930,6 +1906,14 @@
     },
     {
       "word": "high",
+      "tags": [
+        "kew-unit:u13",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ice cream",
       "tags": [
         "kew-unit:u13",
         "theme:daily",
@@ -1953,22 +1937,6 @@
       ]
     },
     {
-      "word": "let",
-      "tags": [
-        "kew-unit:u13",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "light",
-      "tags": [
-        "kew-unit:u13",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "line",
       "tags": [
         "kew-unit:u13",
@@ -1985,7 +1953,7 @@
       ]
     },
     {
-      "word": "low",
+      "word": "look",
       "tags": [
         "kew-unit:u13",
         "theme:daily",
@@ -1994,14 +1962,6 @@
     },
     {
       "word": "menu",
-      "tags": [
-        "kew-unit:u13",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "minute",
       "tags": [
         "kew-unit:u13",
         "theme:daily",
@@ -2019,7 +1979,15 @@
     {
       "word": "morning",
       "tags": [
-        "kew-unit:u14",
+        "kew-unit:u13",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "near",
+      "tags": [
+        "kew-unit:u13",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2027,7 +1995,7 @@
     {
       "word": "next",
       "tags": [
-        "kew-unit:u14",
+        "kew-unit:u13",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2035,7 +2003,7 @@
     {
       "word": "night",
       "tags": [
-        "kew-unit:u14",
+        "kew-unit:u13",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2043,7 +2011,7 @@
     {
       "word": "nothing",
       "tags": [
-        "kew-unit:u14",
+        "kew-unit:u13",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2051,7 +2019,7 @@
     {
       "word": "now",
       "tags": [
-        "kew-unit:u14",
+        "kew-unit:u13",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2066,14 +2034,6 @@
     },
     {
       "word": "once",
-      "tags": [
-        "kew-unit:u14",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "open",
       "tags": [
         "kew-unit:u14",
         "theme:daily",
@@ -2097,14 +2057,6 @@
       ]
     },
     {
-      "word": "pool",
-      "tags": [
-        "kew-unit:u14",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "sandwich",
       "tags": [
         "kew-unit:u14",
@@ -2113,7 +2065,31 @@
       ]
     },
     {
+      "word": "see",
+      "tags": [
+        "kew-unit:u14",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "short",
+      "tags": [
+        "kew-unit:u14",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "sit",
+      "tags": [
+        "kew-unit:u14",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "small",
       "tags": [
         "kew-unit:u14",
         "theme:daily",
@@ -2137,7 +2113,7 @@
       ]
     },
     {
-      "word": "strong",
+      "word": "stop",
       "tags": [
         "kew-unit:u14",
         "theme:daily",
@@ -2153,6 +2129,22 @@
       ]
     },
     {
+      "word": "talk",
+      "tags": [
+        "kew-unit:u14",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tall",
+      "tags": [
+        "kew-unit:u14",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "together",
       "tags": [
         "kew-unit:u14",
@@ -2161,7 +2153,7 @@
       ]
     },
     {
-      "word": "too",
+      "word": "toy",
       "tags": [
         "kew-unit:u14",
         "theme:daily",
@@ -2177,17 +2169,9 @@
       ]
     },
     {
-      "word": "walk",
-      "tags": [
-        "kew-unit:u15",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "window",
       "tags": [
-        "kew-unit:u15",
+        "kew-unit:u14",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2195,7 +2179,7 @@
     {
       "word": "add",
       "tags": [
-        "kew-unit:u15",
+        "kew-unit:u14",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2218,14 +2202,6 @@
     },
     {
       "word": "away",
-      "tags": [
-        "kew-unit:u15",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "before",
       "tags": [
         "kew-unit:u15",
         "theme:daily",
@@ -2297,6 +2273,14 @@
       ]
     },
     {
+      "word": "climb",
+      "tags": [
+        "kew-unit:u15",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "dark",
       "tags": [
         "kew-unit:u15",
@@ -2339,7 +2323,7 @@
     {
       "word": "glass",
       "tags": [
-        "kew-unit:u16",
+        "kew-unit:u15",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2347,7 +2331,7 @@
     {
       "word": "happen",
       "tags": [
-        "kew-unit:u16",
+        "kew-unit:u15",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2355,15 +2339,7 @@
     {
       "word": "hundred",
       "tags": [
-        "kew-unit:u16",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "ice cream",
-      "tags": [
-        "kew-unit:u16",
+        "kew-unit:u15",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2409,6 +2385,14 @@
       ]
     },
     {
+      "word": "let",
+      "tags": [
+        "kew-unit:u16",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "life",
       "tags": [
         "kew-unit:u16",
@@ -2418,6 +2402,14 @@
     },
     {
       "word": "lose",
+      "tags": [
+        "kew-unit:u16",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "low",
       "tags": [
         "kew-unit:u16",
         "theme:daily",
@@ -2457,14 +2449,6 @@
       ]
     },
     {
-      "word": "near",
-      "tags": [
-        "kew-unit:u16",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "never",
       "tags": [
         "kew-unit:u16",
@@ -2474,6 +2458,14 @@
     },
     {
       "word": "piece",
+      "tags": [
+        "kew-unit:u16",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pool",
       "tags": [
         "kew-unit:u16",
         "theme:daily",
@@ -2499,7 +2491,7 @@
     {
       "word": "rest",
       "tags": [
-        "kew-unit:u17",
+        "kew-unit:u16",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2507,7 +2499,7 @@
     {
       "word": "road",
       "tags": [
-        "kew-unit:u17",
+        "kew-unit:u16",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2522,14 +2514,6 @@
     },
     {
       "word": "send",
-      "tags": [
-        "kew-unit:u17",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "some",
       "tags": [
         "kew-unit:u17",
         "theme:daily",
@@ -2553,7 +2537,7 @@
       ]
     },
     {
-      "word": "stop",
+      "word": "strong",
       "tags": [
         "kew-unit:u17",
         "theme:daily",
@@ -2594,6 +2578,14 @@
     },
     {
       "word": "tonight",
+      "tags": [
+        "kew-unit:u17",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "too",
       "tags": [
         "kew-unit:u17",
         "theme:daily",
@@ -2659,7 +2651,7 @@
     {
       "word": "salt",
       "tags": [
-        "kew-unit:u18",
+        "kew-unit:u17",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2667,7 +2659,7 @@
     {
       "word": "seat",
       "tags": [
-        "kew-unit:u18",
+        "kew-unit:u17",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2698,6 +2690,14 @@
     },
     {
       "word": "so",
+      "tags": [
+        "kew-unit:u18",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "some",
       "tags": [
         "kew-unit:u18",
         "theme:daily",
@@ -2819,23 +2819,7 @@
     {
       "word": "favorite",
       "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "have",
-      "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "all",
-      "tags": [
-        "kew-unit:u19",
+        "kew-unit:u18",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2865,14 +2849,6 @@
       ]
     },
     {
-      "word": "boy",
-      "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "ear",
       "tags": [
         "kew-unit:u19",
@@ -2881,23 +2857,7 @@
       ]
     },
     {
-      "word": "father",
-      "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "his",
-      "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "mother",
       "tags": [
         "kew-unit:u19",
         "theme:daily",
@@ -2921,6 +2881,14 @@
       ]
     },
     {
+      "word": "all",
+      "tags": [
+        "kew-unit:u19",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "blue",
       "tags": [
         "kew-unit:u19",
@@ -2929,7 +2897,7 @@
       ]
     },
     {
-      "word": "brother",
+      "word": "boy",
       "tags": [
         "kew-unit:u19",
         "theme:daily",
@@ -2961,14 +2929,6 @@
       ]
     },
     {
-      "word": "do",
-      "tags": [
-        "kew-unit:u19",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "dog",
       "tags": [
         "kew-unit:u19",
@@ -2979,7 +2939,15 @@
     {
       "word": "eye",
       "tags": [
-        "kew-unit:u20",
+        "kew-unit:u19",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "father",
+      "tags": [
+        "kew-unit:u19",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -2987,23 +2955,15 @@
     {
       "word": "hair",
       "tags": [
-        "kew-unit:u20",
+        "kew-unit:u19",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "he",
+      "word": "have",
       "tags": [
-        "kew-unit:u20",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "hello",
-      "tags": [
-        "kew-unit:u20",
+        "kew-unit:u19",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3011,13 +2971,21 @@
     {
       "word": "her",
       "tags": [
-        "kew-unit:u20",
+        "kew-unit:u19",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "one",
+      "word": "me",
+      "tags": [
+        "kew-unit:u19",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mother",
       "tags": [
         "kew-unit:u20",
         "theme:daily",
@@ -3049,23 +3017,7 @@
       ]
     },
     {
-      "word": "they",
-      "tags": [
-        "kew-unit:u20",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "white",
-      "tags": [
-        "kew-unit:u20",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "about",
       "tags": [
         "kew-unit:u20",
         "theme:daily",
@@ -3089,6 +3041,14 @@
       ]
     },
     {
+      "word": "brother",
+      "tags": [
+        "kew-unit:u20",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "car",
       "tags": [
         "kew-unit:u20",
@@ -3097,7 +3057,31 @@
       ]
     },
     {
+      "word": "dad",
+      "tags": [
+        "kew-unit:u20",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "eighteen",
+      "tags": [
+        "kew-unit:u20",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "he",
+      "tags": [
+        "kew-unit:u20",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hello",
       "tags": [
         "kew-unit:u20",
         "theme:daily",
@@ -3137,17 +3121,9 @@
       ]
     },
     {
-      "word": "me",
-      "tags": [
-        "kew-unit:u21",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "mouth",
       "tags": [
-        "kew-unit:u21",
+        "kew-unit:u20",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3155,7 +3131,15 @@
     {
       "word": "nine",
       "tags": [
-        "kew-unit:u21",
+        "kew-unit:u20",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "one",
+      "tags": [
+        "kew-unit:u20",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3170,6 +3154,14 @@
     },
     {
       "word": "red",
+      "tags": [
+        "kew-unit:u21",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "they",
       "tags": [
         "kew-unit:u21",
         "theme:daily",
@@ -3225,7 +3217,15 @@
       ]
     },
     {
-      "word": "dad",
+      "word": "about",
+      "tags": [
+        "kew-unit:u21",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bye",
       "tags": [
         "kew-unit:u21",
         "theme:daily",
@@ -3299,21 +3299,13 @@
     {
       "word": "purple",
       "tags": [
-        "kew-unit:u22",
+        "kew-unit:u21",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
       "word": "seventeen",
-      "tags": [
-        "kew-unit:u22",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "she",
       "tags": [
         "kew-unit:u22",
         "theme:daily",
@@ -3337,14 +3329,6 @@
       ]
     },
     {
-      "word": "us",
-      "tags": [
-        "kew-unit:u22",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "you",
       "tags": [
         "kew-unit:u22",
@@ -3361,14 +3345,6 @@
       ]
     },
     {
-      "word": "and",
-      "tags": [
-        "kew-unit:u22",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "four",
       "tags": [
         "kew-unit:u22",
@@ -3378,6 +3354,14 @@
     },
     {
       "word": "here",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mum",
       "tags": [
         "kew-unit:u22",
         "theme:daily",
@@ -3409,6 +3393,30 @@
       ]
     },
     {
+      "word": "she",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "us",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "and",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "grandma",
       "tags": [
         "kew-unit:u22",
@@ -3433,9 +3441,41 @@
       ]
     },
     {
-      "word": "mum",
+      "word": "t-shirt",
       "tags": [
         "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "good afternoon",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "good evening",
+      "tags": [
+        "kew-unit:u22",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "good morning",
+      "tags": [
+        "kew-unit:u23",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "good night",
+      "tags": [
+        "kew-unit:u23",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3443,7 +3483,15 @@
     {
       "word": "goodbye",
       "tags": [
-        "kew-unit:u22",
+        "kew-unit:u23",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "o'clock",
+      "tags": [
+        "kew-unit:u23",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3451,7 +3499,7 @@
     {
       "word": "very",
       "tags": [
-        "kew-unit:u22",
+        "kew-unit:u23",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3466,14 +3514,6 @@
     },
     {
       "word": "has",
-      "tags": [
-        "kew-unit:u23",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "o'clock",
       "tags": [
         "kew-unit:u23",
         "theme:daily",
@@ -3497,6 +3537,14 @@
       ]
     },
     {
+      "word": "happy birthday",
+      "tags": [
+        "kew-unit:u23",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "game",
       "tags": [
         "kew-unit:u23",
@@ -3505,7 +3553,7 @@
       ]
     },
     {
-      "word": "first",
+      "word": "fine",
       "tags": [
         "kew-unit:u23",
         "theme:daily",
@@ -3553,7 +3601,7 @@
       ]
     },
     {
-      "word": "sometimes",
+      "word": "do",
       "tags": [
         "kew-unit:u23",
         "theme:daily",
@@ -3561,7 +3609,7 @@
       ]
     },
     {
-      "word": "fine",
+      "word": "first",
       "tags": [
         "kew-unit:u23",
         "theme:daily",
@@ -3579,7 +3627,7 @@
     {
       "word": "hat",
       "tags": [
-        "kew-unit:u23",
+        "kew-unit:u24",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3587,7 +3635,15 @@
     {
       "word": "outside",
       "tags": [
-        "kew-unit:u23",
+        "kew-unit:u24",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "photo",
+      "tags": [
+        "kew-unit:u24",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3595,7 +3651,15 @@
     {
       "word": "saturday",
       "tags": [
-        "kew-unit:u23",
+        "kew-unit:u24",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sometimes",
+      "tags": [
+        "kew-unit:u24",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3603,7 +3667,15 @@
     {
       "word": "sunday",
       "tags": [
-        "kew-unit:u23",
+        "kew-unit:u24",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "their",
+      "tags": [
+        "kew-unit:u24",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3611,7 +3683,7 @@
     {
       "word": "thirty",
       "tags": [
-        "kew-unit:u23",
+        "kew-unit:u24",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3665,22 +3737,6 @@
       ]
     },
     {
-      "word": "photo",
-      "tags": [
-        "kew-unit:u24",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "their",
-      "tags": [
-        "kew-unit:u24",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "twice",
       "tags": [
         "kew-unit:u24",
@@ -3705,6 +3761,14 @@
       ]
     },
     {
+      "word": "go home",
+      "tags": [
+        "kew-unit:u24",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "there",
       "tags": [
         "kew-unit:u24",
@@ -3721,25 +3785,9 @@
       ]
     },
     {
-      "word": "go home",
-      "tags": [
-        "kew-unit:u24",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "t-shirt",
-      "tags": [
-        "kew-unit:u24",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "address",
       "tags": [
-        "kew-unit:u24",
+        "kew-unit:u25",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3747,7 +3795,7 @@
     {
       "word": "message",
       "tags": [
-        "kew-unit:u24",
+        "kew-unit:u25",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3755,7 +3803,7 @@
     {
       "word": "shower",
       "tags": [
-        "kew-unit:u24",
+        "kew-unit:u25",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3763,7 +3811,7 @@
     {
       "word": "downstairs",
       "tags": [
-        "kew-unit:u24",
+        "kew-unit:u25",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3771,7 +3819,7 @@
     {
       "word": "single",
       "tags": [
-        "kew-unit:u24",
+        "kew-unit:u25",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3899,7 +3947,7 @@
     {
       "word": "we",
       "tags": [
-        "kew-unit:u25",
+        "kew-unit:u26",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3907,7 +3955,7 @@
     {
       "word": "christmas",
       "tags": [
-        "kew-unit:u25",
+        "kew-unit:u26",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -3915,37 +3963,13 @@
     {
       "word": "off",
       "tags": [
-        "kew-unit:u25",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "third",
-      "tags": [
-        "kew-unit:u25",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "wake",
-      "tags": [
-        "kew-unit:u25",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "out",
-      "tags": [
         "kew-unit:u26",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "shopping",
+      "word": "third",
       "tags": [
         "kew-unit:u26",
         "theme:daily",
@@ -3961,6 +3985,14 @@
       ]
     },
     {
+      "word": "a.m.",
+      "tags": [
+        "kew-unit:u26",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "cooking",
       "tags": [
         "kew-unit:u26",
@@ -3969,23 +4001,15 @@
       ]
     },
     {
+      "word": "p.m.",
+      "tags": [
+        "kew-unit:u26",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "pizza",
-      "tags": [
-        "kew-unit:u26",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "friends",
-      "tags": [
-        "kew-unit:u26",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "mimi",
       "tags": [
         "kew-unit:u26",
         "theme:daily",
@@ -4057,7 +4081,7 @@
       ]
     },
     {
-      "word": "bye",
+      "word": "hey",
       "tags": [
         "kew-unit:u26",
         "theme:daily",
@@ -4065,7 +4089,7 @@
       ]
     },
     {
-      "word": "hey",
+      "word": "wake",
       "tags": [
         "kew-unit:u26",
         "theme:daily",
@@ -4083,7 +4107,7 @@
     {
       "word": "be",
       "tags": [
-        "kew-unit:u26",
+        "kew-unit:u27",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -4091,7 +4115,15 @@
     {
       "word": "mom",
       "tags": [
-        "kew-unit:u26",
+        "kew-unit:u27",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "out",
+      "tags": [
+        "kew-unit:u27",
         "theme:daily",
         "src:list=zhiyu-words"
       ]
@@ -4114,6 +4146,14 @@
     },
     {
       "word": "chips",
+      "tags": [
+        "kew-unit:u27",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "shopping",
       "tags": [
         "kew-unit:u27",
         "theme:daily",
@@ -4145,46 +4185,6 @@
       ]
     },
     {
-      "word": "a.m.",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "good afternoon",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "good evening",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "good morning",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "good night",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "hours",
       "tags": [
         "kew-unit:u27",
@@ -4194,14 +4194,6 @@
     },
     {
       "word": "o’clock",
-      "tags": [
-        "kew-unit:u27",
-        "theme:daily",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "p.m.",
       "tags": [
         "kew-unit:u27",
         "theme:daily",
@@ -4257,6 +4249,22 @@
       ]
     },
     {
+      "word": "friends",
+      "tags": [
+        "kew-unit:u27",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mimi",
+      "tags": [
+        "kew-unit:u27",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "read",
       "tags": [
         "kew-unit:u28",
@@ -4289,14 +4297,6 @@
       ]
     },
     {
-      "word": "school",
-      "tags": [
-        "kew-unit:u28",
-        "theme:education",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "second",
       "tags": [
         "kew-unit:u28",
@@ -4314,6 +4314,14 @@
     },
     {
       "word": "classroom",
+      "tags": [
+        "kew-unit:u28",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "school",
       "tags": [
         "kew-unit:u28",
         "theme:education",
@@ -4409,7 +4417,7 @@
       ]
     },
     {
-      "word": "english",
+      "word": "pencil",
       "tags": [
         "kew-unit:u29",
         "theme:education",
@@ -4417,7 +4425,7 @@
       ]
     },
     {
-      "word": "pencil",
+      "word": "english",
       "tags": [
         "kew-unit:u29",
         "theme:education",
@@ -4465,14 +4473,6 @@
       ]
     },
     {
-      "word": "that",
-      "tags": [
-        "kew-unit:u29",
-        "theme:education",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "who",
       "tags": [
         "kew-unit:u29",
@@ -4482,14 +4482,6 @@
     },
     {
       "word": "eraser",
-      "tags": [
-        "kew-unit:u29",
-        "theme:education",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "five",
       "tags": [
         "kew-unit:u29",
         "theme:education",
@@ -4529,7 +4521,23 @@
       ]
     },
     {
+      "word": "that",
+      "tags": [
+        "kew-unit:u29",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
       "word": "thirteen",
+      "tags": [
+        "kew-unit:u29",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eight",
       "tags": [
         "kew-unit:u30",
         "theme:education",
@@ -4537,7 +4545,7 @@
       ]
     },
     {
-      "word": "eight",
+      "word": "five",
       "tags": [
         "kew-unit:u30",
         "theme:education",
@@ -4562,6 +4570,14 @@
     },
     {
       "word": "eighty",
+      "tags": [
+        "kew-unit:u30",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "word",
       "tags": [
         "kew-unit:u30",
         "theme:education",
@@ -4625,14 +4641,6 @@
       ]
     },
     {
-      "word": "word",
-      "tags": [
-        "kew-unit:u30",
-        "theme:education",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "spanish",
       "tags": [
         "kew-unit:u30",
@@ -4657,569 +4665,9 @@
       ]
     },
     {
-      "word": "feel",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "love",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "afraid",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "dear",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "angry",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "cry",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "happy",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "laugh",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "sad",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "sorry",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "hate",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "smile",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "very much",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "excited",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "feeling",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "oh",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "interested",
-      "tags": [
-        "kew-unit:u31",
-        "theme:emotion",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "draw",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "dance",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "music",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "art",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "paint",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "museum",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "sing",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "song",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "actor",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "movie",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "guitar",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "band",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "piano",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "singer",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "color",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "grey",
-      "tags": [
-        "kew-unit:u32",
-        "theme:arts",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "child",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "everyone",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "man",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "police",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "country",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "daughter",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "woman",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "age",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "husband",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "person",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "son",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "welcome",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "lady",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "wife",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "girl",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "mr",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "people",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "children",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "policeman",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "africa",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "anyone",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "everybody",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "women",
-      "tags": [
-        "kew-unit:u33",
-        "theme:society",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "computer",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "bank",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "camera",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "price",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "machine",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "radio",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "sell",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "television",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "dollar",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "market",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "internet",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "website",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "phone",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "cent",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "money",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "news",
-      "tags": [
-        "kew-unit:u34",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
       "word": "world",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5227,7 +4675,7 @@
     {
       "word": "eleven",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5235,7 +4683,7 @@
     {
       "word": "these",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5243,7 +4691,7 @@
     {
       "word": "what",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5251,7 +4699,7 @@
     {
       "word": "this",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5259,7 +4707,7 @@
     {
       "word": "three",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5267,7 +4715,7 @@
     {
       "word": "two",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5275,7 +4723,7 @@
     {
       "word": "for",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5283,55 +4731,7 @@
     {
       "word": "are",
       "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "is",
-      "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "its",
-      "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "those",
-      "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "how",
-      "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "not",
-      "tags": [
-        "kew-unit:u35",
-        "theme:uncategorized",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "of",
-      "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
         "src:list=zhiyu-words"
       ]
@@ -5339,8 +4739,687 @@
     {
       "word": "a",
       "tags": [
-        "kew-unit:u35",
+        "kew-unit:u31",
         "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "is",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "i'm",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "what's",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "here you are",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "it's",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "let's",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "thank you",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "what about",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "you're welcome",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "its",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "those",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "how",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "not",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "of",
+      "tags": [
+        "kew-unit:u31",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feel",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "love",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "afraid",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dear",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "angry",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cry",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "happy",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sad",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sorry",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "laugh",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "smile",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "very much",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "excited",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feeling",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oh",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "interested",
+      "tags": [
+        "kew-unit:u32",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dance",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "draw",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "music",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "art",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "paint",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "museum",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sing",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "song",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "actor",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "movie",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "guitar",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "band",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "piano",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "singer",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "color",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "grey",
+      "tags": [
+        "kew-unit:u33",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "child",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "everyone",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "police",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "country",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "daughter",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "man",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "age",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "husband",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "person",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "son",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "welcome",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "woman",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lady",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "wife",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "girl",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mr",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "people",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "policeman",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "children",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "africa",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "anyone",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "everybody",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "women",
+      "tags": [
+        "kew-unit:u34",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "computer",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bank",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "camera",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "price",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "machine",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "radio",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sell",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "television",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dollar",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "market",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "internet",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "website",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "phone",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cent",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "money",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "news",
+      "tags": [
+        "kew-unit:u35",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hotel",
+      "tags": [
+        "kew-unit:u36",
         "src:list=zhiyu-words"
       ]
     },
@@ -5353,13 +5432,6 @@
     },
     {
       "word": "boat",
-      "tags": [
-        "kew-unit:u36",
-        "src:list=zhiyu-words"
-      ]
-    },
-    {
-      "word": "hotel",
       "tags": [
         "kew-unit:u36",
         "src:list=zhiyu-words"
@@ -5415,14 +5487,14 @@
       ]
     },
     {
-      "word": "spain",
+      "word": "france",
       "tags": [
         "kew-unit:u36",
         "src:list=zhiyu-words"
       ]
     },
     {
-      "word": "france",
+      "word": "spain",
       "tags": [
         "kew-unit:u36",
         "src:list=zhiyu-words"
