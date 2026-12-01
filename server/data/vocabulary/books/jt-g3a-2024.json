@@ -3,12 +3,19 @@
   "name": "人教精通 三上",
   "description": "人教精通 三上。词表/课文整理自个人课本 Markdown（kb/md）。",
   "level": "小学三上",
-  "targetWordCount": 120,
-  "wordCount": 118,
+  "targetWordCount": 136,
+  "wordCount": 135,
   "source": "jt-g3a-2024-kb-md",
   "words": [
     {
       "word": "hello",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "hi",
       "tags": [
         "kew-unit:u1",
         "src:list=kb-md"
@@ -29,7 +36,63 @@
       ]
     },
     {
+      "word": "i'm",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
       "word": "miss",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "good morning",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "good afternoon",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "good evening",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "dad",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "goodbye",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "good night",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "bye",
       "tags": [
         "kew-unit:u1",
         "src:list=kb-md"
@@ -44,6 +107,13 @@
     },
     {
       "word": "is",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "what's",
       "tags": [
         "kew-unit:u1",
         "src:list=kb-md"
@@ -106,13 +176,6 @@
       ]
     },
     {
-      "word": "dad",
-      "tags": [
-        "kew-unit:u1",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "pencil",
       "tags": [
         "kew-unit:u2",
@@ -141,34 +204,6 @@
       ]
     },
     {
-      "word": "eraser",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "crayon",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "pen",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "ruler",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "look",
       "tags": [
         "kew-unit:u2",
@@ -183,6 +218,13 @@
       ]
     },
     {
+      "word": "a",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
       "word": "new",
       "tags": [
         "kew-unit:u2",
@@ -191,6 +233,13 @@
     },
     {
       "word": "it",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "it's",
       "tags": [
         "kew-unit:u2",
         "src:list=kb-md"
@@ -253,6 +302,62 @@
       ]
     },
     {
+      "word": "don't",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "here you are",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "thank you",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "you're welcome",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "eraser",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "crayon",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "pen",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "ruler",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=kb-md"
+      ]
+    },
+    {
       "word": "ball",
       "tags": [
         "kew-unit:u3",
@@ -275,6 +380,41 @@
     },
     {
       "word": "jigsaw",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "this",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "mum",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "gift",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "for",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "happy birthday",
       "tags": [
         "kew-unit:u3",
         "src:list=kb-md"
@@ -310,34 +450,6 @@
     },
     {
       "word": "bus",
-      "tags": [
-        "kew-unit:u3",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "this",
-      "tags": [
-        "kew-unit:u3",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "mum",
-      "tags": [
-        "kew-unit:u3",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "gift",
-      "tags": [
-        "kew-unit:u3",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "for",
       "tags": [
         "kew-unit:u3",
         "src:list=kb-md"
@@ -484,7 +596,7 @@
       ]
     },
     {
-      "word": "let",
+      "word": "let's",
       "tags": [
         "kew-unit:u4",
         "src:list=kb-md"
@@ -529,6 +641,13 @@
       "word": "are",
       "tags": [
         "kew-unit:u4",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "bad",
+      "tags": [
+        "kew-unit:u5",
         "src:list=kb-md"
       ]
     },
@@ -708,13 +827,6 @@
       ]
     },
     {
-      "word": "bad",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "cake",
       "tags": [
         "kew-unit:u6",
@@ -792,13 +904,6 @@
       ]
     },
     {
-      "word": "but",
-      "tags": [
-        "kew-unit:u6",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "hungry",
       "tags": [
         "kew-unit:u6",
@@ -828,6 +933,20 @@
     },
     {
       "word": "tomatoes with eggs",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "what about",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=kb-md"
+      ]
+    },
+    {
+      "word": "but",
       "tags": [
         "kew-unit:u6",
         "src:list=kb-md"

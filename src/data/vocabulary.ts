@@ -16,27 +16,27 @@ const BOOKS: BookMeta[] = [
     id: 'zhiyu-a1',
     code: 'zhiyu-a1',
     name: '知语主题词汇 A1',
-    description: '知语自研主题词书 · 入门（CEFR A1） · 19 个主题 · 36 个单元 · 689 词',
+    description: '知语自研主题词书 · 入门（CEFR A1） · 19 个主题 · 36 个单元 · 698 词',
     level: 'A1',
-    wordCount: 689,
+    wordCount: 698,
     isFree: true
   },
   {
     id: 'zhiyu-a2',
     code: 'zhiyu-a2',
     name: '知语主题词汇 A2',
-    description: '知语自研主题词书 · 基础（CEFR A2） · 20 个主题 · 142 个单元 · 2802 词',
+    description: '知语自研主题词书 · 基础（CEFR A2） · 20 个主题 · 142 个单元 · 2809 词',
     level: 'A2',
-    wordCount: 2802,
+    wordCount: 2809,
     isFree: true
   },
   {
     id: 'zhiyu-b1',
     code: 'zhiyu-b1',
     name: '知语主题词汇 B1',
-    description: '知语自研主题词书 · 进阶（CEFR B1） · 20 个主题 · 151 个单元 · 2983 词',
+    description: '知语自研主题词书 · 进阶（CEFR B1） · 20 个主题 · 153 个单元 · 3038 词',
     level: 'B1',
-    wordCount: 2983,
+    wordCount: 3038,
     isFree: true
   },
   {
@@ -72,7 +72,7 @@ const BOOKS: BookMeta[] = [
     name: '人教 PEP 三上',
     description: '义务教育教科书《英语（PEP）》三年级上册单元词表；课文练习为自编口语短文',
     level: '小学三上',
-    wordCount: 120
+    wordCount: 107
   },
   {
     id: 'pep-g3b-2025',
@@ -96,7 +96,7 @@ const BOOKS: BookMeta[] = [
     name: '人教 PEP 四下',
     description: '义务教育教科书《英语（PEP）》四年级下册单元词表；课文练习为自编口语短文',
     level: '小学四下',
-    wordCount: 110
+    wordCount: 111
   },
   {
     id: 'pep-g5a-2026',
@@ -104,7 +104,7 @@ const BOOKS: BookMeta[] = [
     name: '人教 PEP 五上',
     description: '义务教育教科书《英语（PEP）》五年级上册单元词表；课文练习为自编口语短文',
     level: '小学五上',
-    wordCount: 111
+    wordCount: 119
   },
   {
     id: 'pep-g4b-legacy',
@@ -128,7 +128,7 @@ const BOOKS: BookMeta[] = [
     name: '人教 PEP 五下',
     description: '人教 PEP 旧版五下；词表/课文来自个人课本库',
     level: '小学五下',
-    wordCount: 0
+    wordCount: 156
   },
   {
     id: 'pep-g6a-legacy',
@@ -144,7 +144,7 @@ const BOOKS: BookMeta[] = [
     name: '人教 PEP 六下',
     description: '人教 PEP 旧版六下；词表/课文来自个人课本库',
     level: '小学六下',
-    wordCount: 0
+    wordCount: 90
   },
   {
     id: 'jt-g3a-2024',
@@ -152,7 +152,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 三上',
     description: '人教精通三年级上册；词表/课文来自个人课本库',
     level: '小学三上',
-    wordCount: 0
+    wordCount: 136
   },
   {
     id: 'jt-g3b-2025',
@@ -160,7 +160,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 三下',
     description: '人教精通三年级下册；词表/课文来自个人课本库',
     level: '小学三下',
-    wordCount: 0
+    wordCount: 112
   },
   {
     id: 'jt-g4a-2025',
@@ -168,7 +168,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 四上',
     description: '人教精通四年级上册；词表/课文来自个人课本库',
     level: '小学四上',
-    wordCount: 0
+    wordCount: 116
   },
   {
     id: 'jt-g4b',
@@ -184,7 +184,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 五上',
     description: '人教精通五年级上册；词表/课文来自个人课本库',
     level: '小学五上',
-    wordCount: 0
+    wordCount: 115
   },
   {
     id: 'jt-g5b',
@@ -192,7 +192,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 五下',
     description: '人教精通五年级下册；词表/课文来自个人课本库',
     level: '小学五下',
-    wordCount: 0
+    wordCount: 143
   },
   {
     id: 'jt-g6a',
@@ -200,7 +200,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 六上',
     description: '人教精通六年级上册；词表/课文来自个人课本库',
     level: '小学六上',
-    wordCount: 0
+    wordCount: 152
   },
   {
     id: 'jt-g6b',
@@ -208,7 +208,7 @@ const BOOKS: BookMeta[] = [
     name: '人教精通 六下',
     description: '人教精通六年级下册；词表/课文来自个人课本库',
     level: '小学六下',
-    wordCount: 0
+    wordCount: 85
   },
   {
     id: 'mse-ket',

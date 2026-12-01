@@ -49,6 +49,7 @@
             <text v-else-if="isLocked(book)" class="badge lock">锁</text>
           </view>
           <text class="book-level">{{ book.level }}</text>
+          <text v-if="editionLabel(book.code)" class="book-edition">{{ editionLabel(book.code) }}</text>
           <text class="book-count">{{ book.wordCount }} 词</text>
           <text class="book-desc">{{ book.description }}</text>
           <view class="book-actions" @tap.stop>
@@ -98,6 +99,7 @@ import { useVocabularyStore, type MeaningType } from '@/stores/vocabulary'
 import { openMapTab, openPage } from '@/utils/navigation'
 import { isBookAccessible } from '@/composables/useTrainingStart'
 import { rememberPrimaryBook } from '@/utils/primary-session'
+import { getBookEdition } from '@/utils/book-edition'
 
 const vocabStore = useVocabularyStore()
 
@@ -217,6 +219,8 @@ const currentBook = computed(() => vocabStore.getCurrentBook)
 
 const isSelected = (code: string) => vocabStore.currentBookCode === code
 const isLocked = (book: BookItem) => !isBookAccessible(book.code, book.isFree)
+
+const editionLabel = (code: string) => getBookEdition(code)?.label || ''
 
 function returnToVocabulary(name: string) {
   pickingBook.value = false
@@ -465,6 +469,7 @@ onShow(async () => {
   display: block;
   margin-bottom: 4rpx;
 }
+.book-edition { display:block; margin-top: 4rpx; font-size: 24rpx; color: var(--pc-text-3, #8a8175); }
 
 .book-count {
   font-size: 22rpx;

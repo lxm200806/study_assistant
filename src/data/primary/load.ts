@@ -1,4 +1,5 @@
 import catalog from './catalog.json'
+import { getBookEdition } from '@/utils/book-edition'
 
 export type PepPassage = {
   key: string
@@ -26,6 +27,8 @@ export type PepBook = {
   level: string
   shortLabel?: string
   year?: number
+  edition?: 'new' | 'old'
+  editionLabel?: string
   series?: string
   seriesLabel?: string
   grade?: string
@@ -43,6 +46,8 @@ export type PepCatalogBook = {
   grade: string
   term: string
   year: number
+  edition: 'new' | 'old'
+  editionLabel: string
   wordCount: number
   unitCount: number
 }
@@ -93,13 +98,18 @@ const bookCache = new Map<string, PepBook | null>()
 const pendingBooks = new Map<string, Promise<PepBook | null>>()
 
 export function listPepBooks(): PepCatalogBook[] {
-  return (catalog.books as PepCatalogBook[]).map(b => ({
-    ...b,
-    series: b.series || 'pep',
-    seriesLabel: b.seriesLabel || '人教 PEP',
-    grade: b.grade || '',
-    term: b.term || ''
-  }))
+  return (catalog.books as PepCatalogBook[]).map(b => {
+    const edition = getBookEdition(b.code)
+    return {
+      ...b,
+      series: b.series || 'pep',
+      seriesLabel: b.seriesLabel || '人教 PEP',
+      grade: b.grade || '',
+      term: b.term || '',
+      edition: edition?.edition || (b.year >= 2024 ? 'new' : 'old'),
+      editionLabel: edition?.label || `${b.year >= 2024 ? '新版' : '老版'} ${b.year}`
+    }
+  })
 }
 
 export function hasPepBook(code: string): boolean {
@@ -134,6 +144,8 @@ export async function loadPepBook(code: string): Promise<PepBook | null> {
         level: raw.level || meta.level,
         shortLabel: raw.shortLabel || meta.shortLabel,
         year: raw.year ?? meta.year,
+        edition: getBookEdition(raw.code || meta.code)?.edition || (meta.year >= 2024 ? 'new' : 'old'),
+        editionLabel: getBookEdition(raw.code || meta.code)?.label || `${meta.year >= 2024 ? '新版' : '老版'} ${meta.year}`,
         series: raw.series || meta.series,
         seriesLabel: raw.seriesLabel || meta.seriesLabel,
         grade: raw.grade || meta.grade,

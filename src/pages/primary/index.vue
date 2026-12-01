@@ -42,7 +42,7 @@
           <text class="book-name">{{ item.name }}</text>
           <text class="badge">{{ item.seriesLabel }}</text>
         </view>
-        <text class="book-level">{{ item.grade }}{{ item.term }}</text>
+        <text class="book-level">{{ item.grade }}{{ item.term }} · {{ item.editionLabel }}</text>
         <text class="book-count">{{ item.unitCount }} 单元 · {{ item.wordCount }} 词</text>
         <view class="book-actions">
           <text class="map-link">进入练习 ›</text>

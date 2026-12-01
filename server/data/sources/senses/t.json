@@ -840,6 +840,20 @@
     "level": "B1",
     "origin": "seed:pep-g6a-legacy"
   },
+  "take a walk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "散步"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "take away": {
     "meanings": [
       {
@@ -991,6 +1005,20 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "take photos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "照相"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "take place": {
     "meanings": [
@@ -1382,6 +1410,20 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "talk in english": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用英语交谈"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "talk quietly": {
     "meanings": [
@@ -2653,6 +2695,20 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "teach english": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教英语"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "teacher": {
     "meanings": [
       {
@@ -2714,6 +2770,20 @@
     },
     "topic": "education",
     "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "teachers' day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教师节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "daily",
+    "level": "B1",
     "origin": "seed:jt-g6a"
   },
   "teaching": {
@@ -5911,6 +5981,20 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "thank you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谢谢你！"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
+  },
   "thankful": {
     "meanings": [
       {
@@ -6116,6 +6200,20 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "the eighth month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第八个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "the eleventh month of the year": {
     "meanings": [
       {
@@ -6145,6 +6243,34 @@
     },
     "topic": "daily",
     "level": "A1",
+    "origin": "seed:jt-g6a"
+  },
+  "the fifth month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第五个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "the first month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第一个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
     "origin": "seed:jt-g6a"
   },
   "the forbidden city": {
@@ -6177,6 +6303,20 @@
     "topic": "history",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "the fourth month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第四个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "the great wall": {
     "meanings": [
@@ -6269,6 +6409,48 @@
     "level": "A1",
     "origin": "seed:jt-g6a"
   },
+  "the second month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第二个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "the seventh month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第七个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "the sixth month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第六个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "the summer palace": {
     "meanings": [
       {
@@ -6359,6 +6541,20 @@
     },
     "topic": "daily",
     "level": "A1",
+    "origin": "seed:jt-g6a"
+  },
+  "the third month of the year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年里的第三个月"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
     "origin": "seed:jt-g6a"
   },
   "the twelfth month of the year": {
@@ -7351,6 +7547,20 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "they're": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "他们是；她们是；它们是"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "thick": {
     "meanings": [
@@ -15865,6 +16075,20 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "tree planting day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植树节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "trees": {
     "meanings": [
       {
@@ -18472,6 +18696,20 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "turn left": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "右转/左转"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
   "turn off": {
     "meanings": [
       {
@@ -18520,6 +18758,34 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "turn right": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "右转/左转"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "turn right at the traffic lights": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "交通灯处右转"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "turn up": {
     "meanings": [

@@ -2025,6 +2025,20 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "happy birthday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐！"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
+  },
   "harangue": {
     "meanings": [
       {
@@ -3659,6 +3673,62 @@
     "level": "A2",
     "origin": "seed:jt-g6b"
   },
+  "have breakfast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃早餐"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "have class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上……课"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "have dinner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃晚饭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "have lunch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃午饭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "have summer holidays": {
     "meanings": [
       {
@@ -3777,6 +3847,20 @@
       "g": "/ˈhævɪŋ/"
     },
     "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "having class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（正在）上……课"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
   },
@@ -4673,6 +4757,20 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "heart-shaped cake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心形蛋糕"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "heartfelt": {
     "meanings": [
@@ -6257,6 +6355,20 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "here you are": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给你。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
   },
   "hereafter": {
     "meanings": [

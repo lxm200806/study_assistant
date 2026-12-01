@@ -4607,6 +4607,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "what about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于提出建议）……怎么样？"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
+  },
+  "what's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（=what is）……是什么"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
+  },
   "whatever": {
     "meanings": [
       {
@@ -8908,6 +8936,20 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "world book day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世界读书日"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "world-wide": {
     "meanings": [
       {
@@ -10112,6 +10154,20 @@
     "topic": "education",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "write english": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "写英语"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "writer": {
     "meanings": [
