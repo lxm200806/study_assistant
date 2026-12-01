@@ -1,6 +1,6 @@
 #!/usr/bin/env ts-node
 /**
- * 生成「知语单词」自研词书：把全局词典按 CEFR 分册、主题分单元（约 20 词/单元）。
+ * 生成「知语主体单词」自研词书：把全局词典按 CEFR 分册、主题分单元（约 20 词/单元）。
  *
  * 频率信号：以 KEW 1200/4500/7200 高频词表和小学 PEP/精通、中高考、四六级、
  * 剑桥 MSE 词表的收录情况做代理排序（级别越基础 / 高频表越靠前，词越靠前）。
@@ -149,17 +149,17 @@ function loadZhiyuWords(): ZhiyuWordInput[] {
     })
   }
 
-  if (duplicates) console.warn(`知语单词：忽略 ${duplicates} 个归一化后重复的词条`)
-  if (missingLevel) console.warn(`知语单词：跳过 ${missingLevel} 个缺少有效 CEFR 级别的词条`)
+  if (duplicates) console.warn(`知语主体单词：忽略 ${duplicates} 个归一化后重复的词条`)
+  if (missingLevel) console.warn(`知语主体单词：跳过 ${missingLevel} 个缺少有效 CEFR 级别的词条`)
 
   return [...byWord.values()]
 }
 
 function main() {
   const dryRun = process.argv.includes('--dry-run')
-  console.log('知语单词：读取全局词典与频率信号…')
+  console.log('知语主体单词：读取全局词典与频率信号…')
   const words = loadZhiyuWords()
-  if (!words.length) throw new Error('全局词典为空，无法生成知语单词')
+  if (!words.length) throw new Error('全局词典为空，无法生成知语主体单词')
 
   const volumes = buildZhiyuVolumes(words)
   const planned = volumes.reduce((sum, volume) => sum + volume.wordCount, 0)
@@ -169,7 +169,7 @@ function main() {
 
   for (const volume of volumes) {
     const code = `zhiyu-${volume.level.toLowerCase()}`
-    const name = `知语单词 ${volume.level}`
+    const name = `知语主体单词 ${volume.level}`
     const description =
       `知语自研主题词书 · ${ZHIYU_LEVEL_LABELS[volume.level]}（CEFR ${volume.level}）` +
       ` · ${volume.topicCount} 个主题 · ${volume.units.length} 个单元 · ${volume.wordCount} 词`
