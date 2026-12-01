@@ -1,5 +1,5 @@
 /**
- * 知语主体单词：把全局词典按 CEFR 分册、按主题分单元。
+ * 知语主题词汇：把全局词典按 CEFR 分册、按主题分单元。
  *
  * 纯函数，便于单测；build-zhiyu.ts 负责读取 senses/词书并落盘。
  *
@@ -267,11 +267,11 @@ function buildVolume(level: ZhiyuLevel, words: ZhiyuWordInput[]): ZhiyuVolumePla
 export function buildZhiyuVolumes(words: ZhiyuWordInput[]): ZhiyuVolumePlan[] {
   const seen = new Set<string>()
   for (const item of words) {
-    if (!item.word.trim()) throw new Error('知语主体单词：存在空词条')
+    if (!item.word.trim()) throw new Error('知语主题词汇：存在空词条')
     if (!ZHIYU_LEVELS.includes(item.level)) {
-      throw new Error(`知语主体单词：未知级别 ${item.level}（${item.word}）`)
+      throw new Error(`知语主题词汇：未知级别 ${item.level}（${item.word}）`)
     }
-    if (seen.has(item.word)) throw new Error(`知语主体单词：重复词条 ${item.word}`)
+    if (seen.has(item.word)) throw new Error(`知语主题词汇：重复词条 ${item.word}`)
     seen.add(item.word)
   }
 

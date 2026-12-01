@@ -15,17 +15,12 @@
     </view>
   </view>
 
-  <!-- English atlas — desktop web layout (词光图鉴) -->
+  <!-- English mastery — word-by-word learning status -->
   <view v-else class="atlas-page">
     <view class="atlas-shell">
       <header class="atlas-head">
         <view class="atlas-head-copy">
-          <text class="eyebrow">图鉴 · {{ wordCountLabel }}</text>
-          <text class="display">每个词，
-都有一幅画。</text>
-          <text class="lede">
-            {{ ledeText }}
-          </text>
+          <text class="eyebrow">词汇 · {{ wordCountLabel }}</text>
           <view class="head-tools">
             <view class="scope-seg">
               <text :class="['seg', scope === 'book' ? 'is-on' : '']" @tap="switchScope('book')">本书</text>
@@ -87,18 +82,10 @@
               >{{ s.label }}</text>
             </view>
             <text class="result-count">{{ resultLabel }}</text>
-            <view class="segmented segmented-icons">
-              <text :class="['ico', view === 'grid' ? 'is-on' : '']" @tap="view = 'grid'">▦</text>
-              <text :class="['ico', view === 'list' ? 'is-on' : '']" @tap="view = 'list'">☰</text>
-            </view>
           </view>
         </view>
 
-        <WordHeatmapGrid
-          :words="pagedWords"
-          :view="view"
-          @select="showWord"
-        />
+        <WordMasteryList :words="pagedWords" @select="showWord" />
 
         <view v-if="pageCount > 1" class="pager">
           <text
@@ -132,12 +119,11 @@ import { applyAppShell, requireReadySession } from '@/utils/subject'
 import type { MapWordEntry, MasteryStatus, VocabularyMapData } from '@/types/map'
 import { STATUS_LABELS, TOPIC_LABELS } from '@/types/map'
 import BookSwitcher from '@/components/BookSwitcher.vue'
-import WordHeatmapGrid from '@/components/map/WordHeatmapGrid.vue'
+import WordMasteryList from '@/components/map/WordMasteryList.vue'
 
 type StatusFilter = 'all' | 'new' | 'learning' | 'mastered'
-type ViewMode = 'grid' | 'list'
 
-const PAGE_SIZE = 120
+const PAGE_SIZE = 50
 
 const vocabStore = useVocabularyStore()
 const userStore = useUserStore()
@@ -149,7 +135,6 @@ const loadError = ref('')
 const query = ref('')
 const topic = ref('')
 const status = ref<StatusFilter>('all')
-const view = ref<ViewMode>('grid')
 const page = ref(1)
 
 const statusOptions: Array<{ key: StatusFilter; label: string }> = [
@@ -167,17 +152,6 @@ const mapData = computed<VocabularyMapData | null>(() => {
 const wordCountLabel = computed(() => {
   const n = mapData.value?.words?.length || mapData.value?.book?.wordCount || 0
   return `${n.toLocaleString()} 词`
-})
-
-const ledeText = computed(() => {
-  const book = mapData.value?.book?.name
-  const topics = topicOptions.value.length
-  const bits = [
-    book ? `当前词书「${book}」` : '全部词书',
-    topics ? `${topics} 个主题` : '',
-    '下面一行数字跟着当前词书或主题变'
-  ].filter(Boolean)
-  return bits.join(' · ')
 })
 
 const topicOptions = computed(() => {
@@ -287,9 +261,9 @@ const loadMap = async () => {
       await vocabStore.loadBookMap(selectedBook.value)
     }
     const data = scope.value === 'global' ? vocabStore.globalMapData : vocabStore.bookMapData
-    if (!data) loadError.value = '图谱加载失败，请确认已选择角色'
+    if (!data) loadError.value = '词汇数据加载失败，请确认已选择角色'
   } catch (err) {
-    loadError.value = err instanceof Error ? err.message : '图谱加载失败'
+    loadError.value = err instanceof Error ? err.message : '词汇数据加载失败'
   } finally {
     loading.value = false
   }
@@ -342,7 +316,7 @@ onLoad((queryParams) => {
 onShow(async () => {
   if (!(await requireReadySession())) return
   enterDesktopChrome()
-  uni.setNavigationBarTitle({ title: userStore.isChinese ? '覆盖' : '图鉴' })
+  uni.setNavigationBarTitle({ title: userStore.isChinese ? '覆盖' : '词汇' })
   if (userStore.isChinese) {
     try {
       chineseCoverage.value = await chineseAPI.coverage()
@@ -366,7 +340,7 @@ onHide(() => {
 onMounted(async () => {
   if (!(await requireReadySession())) return
   if (userStore.isChinese) return
-  // onShow 已负责拉取图鉴数据，这里只做一次性初始化，避免首屏重复请求
+  // onShow 已负责拉取词汇数据，这里只做一次性初始化，避免首屏重复请求
   await vocabStore.loadBooks()
   vocabStore.loadSettings()
 })
@@ -395,15 +369,15 @@ onMounted(async () => {
 .atlas-shell {
   width: min(1120px, 100%);
   margin: 0 auto;
-  padding: 28px var(--gutter) 64px;
+  padding: 18px var(--gutter) 56px;
   box-sizing: border-box;
 }
 
 .atlas-head {
   display: grid;
-  gap: 22px;
+  gap: 12px;
   align-items: end;
-  margin-bottom: 22px;
+  margin-bottom: 12px;
 }
 
 @media (min-width: 900px) {
@@ -418,7 +392,7 @@ onMounted(async () => {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--atlas-ink-3);
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .display {
@@ -451,57 +425,53 @@ onMounted(async () => {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
-  margin-top: 18px;
+  gap: 8px;
 }
 
 .scope-seg,
 .segmented {
   display: inline-flex;
+  height: 36px;
   padding: 3px;
   gap: 2px;
+  box-sizing: border-box;
   background: #eee7d9;
   border-radius: 999px;
   border: 1px solid var(--atlas-line);
 }
 
 .seg,
-.seg-btn,
-.ico {
-  height: 32px;
-  padding: 0 14px;
+.seg-btn {
+  height: 28px;
+  padding: 0 12px;
   border-radius: 999px;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 500;
   color: var(--atlas-ink-3);
-  line-height: 32px;
+  line-height: 28px;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .seg.is-on,
-.seg-btn.is-on,
-.ico.is-on {
+.seg-btn.is-on {
   background: var(--atlas-card);
   color: var(--atlas-ink);
   font-weight: 600;
   box-shadow: 0 1px 2px rgba(30, 38, 64, 0.06);
 }
 
-.segmented-icons .ico {
-  width: 36px;
-  padding: 0;
-  text-align: center;
-}
-
 .book-slot {
   flex: 1;
-  min-width: 220px;
-  max-width: 420px;
+  min-width: 200px;
+  max-width: 380px;
 }
 
 .book-slot :deep(.book-switcher) {
+  height: 36px;
   margin-bottom: 0;
-  padding: 8px 14px;
+  padding: 0 12px;
+  box-sizing: border-box;
   border-radius: 999px;
   background: var(--atlas-card);
   border: 1px solid var(--atlas-line-strong);
@@ -512,27 +482,40 @@ onMounted(async () => {
   display: none;
 }
 
+.book-slot :deep(.book-info) {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+}
+
 .book-slot :deep(.book-name) {
-  font-size: 14px;
+  display: inline-block;
+  min-width: 0;
+  font-size: 13px;
   color: var(--atlas-ink);
 }
 
 .book-slot :deep(.book-meta) {
-  font-size: 12px;
-  margin-top: 2px;
+  display: inline-block;
+  flex: 0 0 auto;
+  margin-top: 0;
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 .book-slot :deep(.switch-hint) {
-  font-size: 12px;
+  margin-left: 10px;
+  font-size: 11.5px;
   color: var(--atlas-ink-3);
 }
 
 .search {
   display: flex;
   align-items: center;
-  gap: 10px;
-  height: 52px;
-  padding: 0 8px 0 18px;
+  gap: 8px;
+  height: 36px;
+  padding: 0 6px 0 12px;
   background: var(--atlas-card);
   border: 1px solid var(--atlas-line-strong);
   border-radius: 999px;
@@ -542,7 +525,7 @@ onMounted(async () => {
 }
 
 .search-ico {
-  font-size: 18px;
+  font-size: 15px;
   opacity: 0.7;
 }
 
@@ -551,10 +534,10 @@ onMounted(async () => {
   border: 0;
   outline: 0;
   background: transparent;
-  font-size: 16px;
+  font-size: 13.5px;
   color: var(--atlas-ink);
   min-width: 0;
-  height: 48px;
+  height: 32px;
 }
 
 .search-clear {
@@ -569,27 +552,27 @@ onMounted(async () => {
 
 .filters {
   display: grid;
-  gap: 12px;
-  margin-bottom: 22px;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
 .chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 2px 0;
+  gap: 6px;
+  padding: 0;
 }
 
 .chip-btn {
   display: inline-block;
-  height: 34px;
-  line-height: 32px;
-  padding: 0 14px;
+  height: 28px;
+  line-height: 26px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1px solid var(--atlas-line-strong);
   background: var(--atlas-card);
   color: var(--atlas-ink-2);
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 500;
   white-space: nowrap;
 }
@@ -604,13 +587,13 @@ onMounted(async () => {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 8px 16px;
-  padding: 12px 14px;
-  border-radius: 14px;
+  gap: 6px 14px;
+  padding: 8px 12px;
+  border-radius: 12px;
   background: var(--atlas-card, #fffdf8);
   border: 1px solid var(--atlas-line, rgba(31, 26, 20, 0.08));
   color: var(--atlas-ink-2, #3d4f4d);
-  font-size: 14px;
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -622,14 +605,14 @@ onMounted(async () => {
 .filters-row {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .result-count {
   margin-left: auto;
   color: var(--atlas-ink-3);
-  font-size: 13px;
+  font-size: 12.5px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -660,9 +643,9 @@ onMounted(async () => {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 18px;
-  margin-top: 28px;
-  padding: 16px 0 8px;
+  gap: 14px;
+  margin-top: 16px;
+  padding: 8px 0 4px;
 }
 
 .pager-btn {

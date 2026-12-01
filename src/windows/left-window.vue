@@ -192,7 +192,7 @@ const moreItems = computed<RailItem[]>(() => {
       item('books', '词书', '/pages/books/books', 'library'),
       {
         key: 'atlas',
-        label: '图鉴',
+        label: '词汇',
         url: '/pages/vocabulary-map/vocabulary-map',
         icon: 'atlas',
         show: () => true,

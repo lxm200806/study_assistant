@@ -12,9 +12,9 @@ export function isChineseSubject(value?: string | null) {
 export function applySubjectTabBar(subject: Subject | string) {
   if (typeof uni.setTabBarItem !== 'function') return
   const chinese = isChineseSubject(subject)
-  // 0 首页 · 1 词书 · 2 统计/掌握 · 3 图谱/覆盖 · 4 账号
+  // 0 首页 · 1 词书 · 2 统计/掌握 · 3 词汇/覆盖 · 4 账号
   uni.setTabBarItem({ index: 2, text: chinese ? '掌握' : '统计' })
-  uni.setTabBarItem({ index: 3, text: chinese ? '覆盖' : '图谱' })
+  uni.setTabBarItem({ index: 3, text: chinese ? '覆盖' : '词汇' })
 }
 
 export function applyAppShell() {

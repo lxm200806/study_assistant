@@ -61,7 +61,7 @@ curl -s -o /dev/null -w "api=%{http_code}\n" http://127.0.0.1:3005/api/books
 ```text
 html.pc-shell
 └─ uni-app / uni-layout / uni-content
-   ├─ uni-left-window          ← 壳：侧栏（认读 / 拼读 / 词书 / 图鉴 / 主题 …）
+   ├─ uni-left-window          ← 壳：侧栏（认读 / 拼读 / 词书 / 词汇 / 主题 …）
    │  └─ windows/left-window.vue
    └─ uni-main                 ← 唯一纵向滚动；背景 --pc-main-bg
       └─ pages/**              ← 业务内容

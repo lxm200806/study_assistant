@@ -42,7 +42,7 @@ export async function ensureTrainingWords(
     promptSessionExpired('请先登录后再开始训练。')
     return false
   } else if (locked) {
-    content = `「${book?.name || '当前词书'}」需开通会员。免费用户可使用知语主体单词、KET 等免费词书。`
+    content = `「${book?.name || '当前词书'}」需开通会员。免费用户可使用知语主题词汇、KET 等免费词书。`
     confirmText = '去会员页'
   } else if (errorKind === 'network') {
     content = '网络异常，请检查连接后重试。'

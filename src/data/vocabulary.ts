@@ -15,7 +15,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-a1',
     code: 'zhiyu-a1',
-    name: '知语主体单词 A1',
+    name: '知语主题词汇 A1',
     description: '知语自研主题词书 · 入门（CEFR A1） · 19 个主题 · 36 个单元 · 689 词',
     level: 'A1',
     wordCount: 689,
@@ -24,7 +24,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-a2',
     code: 'zhiyu-a2',
-    name: '知语主体单词 A2',
+    name: '知语主题词汇 A2',
     description: '知语自研主题词书 · 基础（CEFR A2） · 20 个主题 · 142 个单元 · 2802 词',
     level: 'A2',
     wordCount: 2802,
@@ -33,7 +33,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-b1',
     code: 'zhiyu-b1',
-    name: '知语主体单词 B1',
+    name: '知语主题词汇 B1',
     description: '知语自研主题词书 · 进阶（CEFR B1） · 20 个主题 · 151 个单元 · 2983 词',
     level: 'B1',
     wordCount: 2983,
@@ -42,7 +42,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-b2',
     code: 'zhiyu-b2',
-    name: '知语主体单词 B2',
+    name: '知语主题词汇 B2',
     description: '知语自研主题词书 · 中高级（CEFR B2） · 20 个主题 · 186 个单元 · 3683 词',
     level: 'B2',
     wordCount: 3683,
@@ -51,7 +51,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-c1',
     code: 'zhiyu-c1',
-    name: '知语主体单词 C1',
+    name: '知语主题词汇 C1',
     description: '知语自研主题词书 · 高级（CEFR C1） · 20 个主题 · 60 个单元 · 1158 词',
     level: 'C1',
     wordCount: 1158,
@@ -60,7 +60,7 @@ const BOOKS: BookMeta[] = [
   {
     id: 'zhiyu-c2',
     code: 'zhiyu-c2',
-    name: '知语主体单词 C2',
+    name: '知语主题词汇 C2',
     description: '知语自研主题词书 · 精通（CEFR C2） · 18 个主题 · 9 个单元 · 162 词',
     level: 'C2',
     wordCount: 162,

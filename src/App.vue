@@ -183,7 +183,7 @@ page {
     background: var(--pc-main-bg, #f4f1ea);
   }
 
-  /* 统一内容区底：认读 .desk / 图鉴 .atlas-page / 各页 .container 都跟主题 */
+  /* 统一内容区底：认读 .desk / 词汇页 .atlas-page / 各页 .container 都跟主题 */
   html.pc-shell uni-page-body,
   html.pc-shell uni-main page {
     background: var(--pc-main-bg, #f4f1ea) !important;
