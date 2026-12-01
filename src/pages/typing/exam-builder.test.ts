@@ -10,6 +10,7 @@ import {
   EXAM_MODE_ORDER,
   LEARN_MODE_ORDER,
   buildExamQueue,
+  learnModesForWord,
   loadExamModes,
   shuffleInPlace
 } from './exam-builder'
@@ -22,6 +23,15 @@ describe('typing exam builder', () => {
   it('keeps learn modes before exam modes', () => {
     expect(LEARN_MODE_ORDER).toEqual(['follow', 'self'])
     expect(EXAM_MODE_ORDER).toEqual(['recall', 'dictation'])
+  })
+
+  it('gives new words follow+self, review words self only, mastered words no learn', () => {
+    expect(learnModesForWord({ practiced: false, skipMastered: false })).toEqual([
+      'follow',
+      'self'
+    ])
+    expect(learnModesForWord({ practiced: true, skipMastered: false })).toEqual(['self'])
+    expect(learnModesForWord({ practiced: true, skipMastered: true })).toEqual([])
   })
 
   it('defaults to both exam modes when nothing is saved', () => {

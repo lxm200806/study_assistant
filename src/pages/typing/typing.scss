@@ -40,7 +40,7 @@
   gap: 8px;
 }
 
-/* 口音/音色是次要设置：收成轻量文字开关，不抢主流程的视觉 */
+/* 口音是次要设置：收成轻量文字开关，不抢主流程的视觉 */
 .accent-switch {
   gap: 2px;
   align-items: center;
@@ -64,26 +64,6 @@
   color: var(--pc-accent);
   border-color: transparent;
   font-weight: 650;
-}
-
-.accent-switch .mini:nth-child(3) {
-  position: relative;
-  margin-left: 9px;
-}
-
-.accent-switch .mini:nth-child(3)::before {
-  content: '';
-  position: absolute;
-  left: -5px;
-  top: 50%;
-  width: 1px;
-  height: 12px;
-  transform: translateY(-50%);
-  background: var(--pc-border-strong);
-}
-
-.scope-chips {
-  margin-top: -4px;
 }
 
 .practice-rail {
@@ -560,10 +540,6 @@ button.slim {
 
 .score-soft {
   font-size: 64px;
-}
-
-.bridge .lede {
-  max-width: 28em;
 }
 
 .missed {

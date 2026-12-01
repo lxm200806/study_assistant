@@ -1903,7 +1903,7 @@ export interface paths {
         get: {
             parameters: {
                 query?: {
-                    source?: "smart" | "wrong" | "favorite" | "random" | "list";
+                    source?: "smart" | "wrong" | "favorite" | "random" | "list" | "recheck";
                     mode?: "follow" | "dictation" | "self" | "recall";
                     count?: number;
                     bookCode?: string;
@@ -4791,7 +4791,7 @@ export interface components {
              * @default smart
              * @enum {string}
              */
-            source: "smart" | "wrong" | "favorite" | "random" | "list";
+            source: "smart" | "wrong" | "favorite" | "random" | "list" | "recheck";
             /**
              * @default follow
              * @enum {string}

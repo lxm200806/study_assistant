@@ -9,7 +9,7 @@ alwaysApply: true
 
 ## 打不开 ≠ 布局写坏了
 
-1. 先：`curl` `http://127.0.0.1:5173/` → 不是 200 则 `./restart-client.sh`，再 curl  
+1. 先：`curl` `http://127.0.0.1:5173/` → 不是 200 则 `npm run dev:restart -- web`，再 curl
 2. API：`http://127.0.0.1:3005/api/books`（注意端口 **3005**）  
 3. **禁止**在「页面打不开」时去大改 `App.vue` / 侧栏 / 启动脚本「碰运气」
 
@@ -22,12 +22,12 @@ alwaysApply: true
 | 侧栏菜单项 | `windows/left-window.vue`（+ 新页时 `pages.json` 一条） |
 | 左右滚动隔离 | `App.vue` 的 `pc-shell`、`pc-route.ts` |
 
-壳层文件非任务点名 **不要动**：`App.vue` 壳层 CSS、`left-window`、`pc-route`、`pages.json` 的 tabBar/leftWindow 结构、`start-*.sh` / `restart-*.sh`。
+壳层文件非任务点名 **不要动**：`App.vue` 壳层 CSS、`left-window`、`pc-route`、`pages.json` 的 tabBar/leftWindow 结构、`scripts/dev.mjs` / `npm run dev:*`。
 
 业务页 **禁止** 写 `html`/`body`/`uni-main`/`uni-left-window` 全局样式。  
 整页底色用 `var(--pc-main-bg)`；官方主题 4 套只读，自定义只能增删选用。
 
 ## 重启
 
-- 改普通 `.vue`：刷新即可，**不要**无故 `restart-client`  
-- 仅 `pages.json` / vite / 依赖：才 `./restart-client.sh`，且必须确认 5173=200  
+- 改普通 `.vue`：刷新即可，**不要**无故重启前端
+- 仅 `pages.json` / vite / 依赖：才 `npm run dev:restart -- web`，且必须确认 5173=200  

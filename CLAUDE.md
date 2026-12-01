@@ -26,7 +26,8 @@ cp server/.env.example server/.env   # fill DATABASE_URL, JWT_SECRET, PORT
 ### Development
 
 ```bash
-bash start-dev.sh          # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev:api            # API only, foreground
 npm run dev:h5             # H5 dev server, proxies /api -> 127.0.0.1:3005
 npm run dev:mp-weixin
 npm run dev:app
@@ -37,7 +38,7 @@ npm run check:mp-size    # after build:mp-weixin; main 2MB / total 20MB gate
 npm run build:app        # 产物在 dist/build/app，交给 HBuilderX 打包
 npm run build:app:lan    # App build with http://<LAN_IP>:3005/api + :5173 assets
 npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
-node scripts/dev.mjs restart web   # restart H5 (after pages.json/vite.config/deps changes)
+npm run dev:restart -- web   # restart H5 (after pages.json/vite.config/deps changes)
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -45,7 +46,7 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (99 paths / 109 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `start-dev.sh` writes `logs/server.log` and `logs/client.log`.
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (99 paths / 109 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
@@ -56,13 +57,17 @@ Windows 10 + native Node 22, run from PowerShell or Git Bash. WSL is not require
 **Start / stop / restart** from the repo root:
 
 ```bash
-node scripts/dev.mjs start all      # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
-node scripts/dev.mjs status         # ports + real PIDs
-node scripts/dev.mjs restart api    # or web / all
-node scripts/dev.mjs stop all
-node scripts/dev.mjs migrate        # prisma generate + migrate deploy only
-bash start-dev.sh                   # same as start all (Git Bash)
+npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
+npm run dev:status          # ports + real PIDs
+npm run dev:restart -- api  # or web / all
+npm run dev:stop            # stop all; add -- api|web for one
+npm run dev:api             # API only, foreground
+npm run dev:h5              # H5 only, foreground
+node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 ```
+
+`scripts/dev.mjs` remains the underlying manager; it also accepts `--foreground`, `--no-db`,
+`--no-migrate`, `--no-generate` when invoked directly.
 
 `start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/client.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
 
@@ -132,7 +137,7 @@ The README's pre-commit verification is: backend `npm run test` + `npm run build
 
 ```bash
 cp .env.prod.example .env.prod
-bash deploy.sh
+SKIP_BACKUP=1 ./release.sh   # first deploy; subsequent releases: ./release.sh
 # equivalent:
 docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 docker compose -f docker-compose.prod.yml logs -f
@@ -210,7 +215,7 @@ This is the most important cross-cutting concept:
 ### AI, TTS, ASR
 
 - Chat: `/api/chat/send` and `/api/chat/stream` (SSE, not WebSocket). The LLM is OpenAI-compatible, configured by `OPENAI_API_KEY`/`DEEPSEEK_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`; without a key a deterministic fallback reply is used. Chat context injects learner/book vocabulary; challenge mode records matched words.
-- TTS: `GET /api/tts?word=...` returns MP3, preferring pre-rendered assets under `server/data/audio/<profile>/` (profile config `server/src/data/audio-profiles.json`; word path `words/<letter>/<slug>.mp3`, example hash path `examples/<xx>/<hash>.mp3`) and falling back to the on-demand `server/data/tts-cache` (gitignored). `TTS_PROVIDER=edge` uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. For a unified voice set `TTS_PROVIDER=local` and `TTS_FALLBACK_TO_EDGE=false`; the profile `voice` wins for both assets and on-demand synthesis, and H5 words/short examples now go through `/api/tts` first (Youdao/browser TTS are degraded fallbacks). `/api/tts` accepts up to 200 chars so example sentences are not truncated. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`; dictionary-wide cache prewarm: `npm run tts:dict-audio`; long-lived word+example asset library: `npm run tts:assets -- [--dry-run|--kind words|examples|all|--limit N|--profile <id>]`. See `doc/tts-local.md` and `doc/audio-assets.md`.
+- TTS: `GET /api/tts?word=...` returns MP3, preferring pre-rendered assets under `server/data/audio/<profile>/` (profile config `server/src/data/audio-profiles.json`; word path `words/<letter>/<slug>.mp3`, example hash path `examples/<xx>/<hash>.mp3`) and falling back to the on-demand `server/data/tts-cache` (gitignored). `TTS_PROVIDER=edge` uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. For a unified voice set `TTS_PROVIDER=local` and `TTS_FALLBACK_TO_EDGE=false`; the profile `voice` wins for both assets and on-demand synthesis, and H5 words/short examples now go through `/api/tts` first (Youdao/browser TTS are degraded fallbacks). `/api/tts` accepts up to 200 chars so example sentences are not truncated. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`; long-lived word+example asset library: `npm run tts:assets -- [--dry-run|--kind words|examples|all|--limit N|--profile <id>]`. See `doc/tts-local.md` and `doc/audio-assets.md`.
 - Audio asset publishing: `npm run publish:audio -- [--dry-run|--docker <container>|--rsync <dest>]` validates `server/data/audio/<profile>/manifest.json` against actual files, refuses stale manifests (orphan mp3s), then builds a tar.gz + sha256 + release manifest and optionally copies via `docker cp` / rsync. TTS one-click toolbox: `tts.bat` (Windows) or `npm run tts:menu` — start/stop/restart the sidecar, generate missing words/examples, rebuild manifests, publish; sidecar logs at `logs/tts-server.log`. See `doc/audio-assets.md`.
 - ASR: streaming session API; uses iFlytek (讯飞) when `XFYUN_*` is configured, otherwise a Whisper-compatible endpoint. Speech assessment is gated by `SPEECH_PASS_THRESHOLD`.
 

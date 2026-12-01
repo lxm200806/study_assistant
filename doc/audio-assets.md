@@ -126,8 +126,7 @@ H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/
   `audio_assets` 卷（`/app/data/audio`）；本地生成后可 `docker cp` 进卷，或把卷
   改成宿主目录挂载。
 - 资产库不在 `tts-cache` 里，**不受 `TTS_CACHE_MAX_FILES` 清理影响**。
-- 旧的 `npm run tts:dict-audio` 仍然保留，用于预热 `tts-cache`；长期资产请用
-  `tts:assets`。两者可以共存，资产库优先。
+- 长期资产统一用 `tts:assets`；未命中的请求在 `TTS_PROVIDER=local` 下实时合成并写缓存。
 
 ### 发布（打包 / docker cp / rsync）
 

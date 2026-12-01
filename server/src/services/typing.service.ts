@@ -5,7 +5,6 @@ import { assertBookAccess } from './book-access.service'
 import { ensureListItems } from './typing-list.service'
 import { getBookByCode } from './book.service'
 import { recordDailyStudy } from './daily-study.service'
-import { todayKey } from '../utils/date-key'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
 import {
@@ -28,6 +27,9 @@ import {
   type TypingSource
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
+import { pickSmartQueue } from './smart-queue'
+import { pickRecheckCandidates } from './recheck-queue'
+
 
 export interface TypingWord {
   id: string
@@ -263,11 +265,69 @@ export async function getTypingQueue(
 ) {
   const { source, count, mode } = options
   const bookCode = options.bookCode?.trim() || undefined
-  if ((source === 'smart' || source === 'random') && !bookCode) {
+  if ((source === 'smart' || source === 'random' || source === 'recheck') && !bookCode) {
     throw new Error('BOOK_REQUIRED')
   }
   if (bookCode) {
     await assertBookAccess(learnerId, bookCode)
+  }
+
+  if (source === 'recheck') {
+    const book = await getBookByCode(bookCode!)
+    if (!book) throw new Error('Book not found')
+    const wordIds = book.vocabulary.map(link => link.wordId)
+    const [stats, marks, checks] = await Promise.all([
+      prisma.typingModeStat.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
+      prisma.learnerWordMark.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
+      prisma.bookWordCheck.findMany({
+        where: { learnerId, bookId: book.id, type: 'writing' },
+        select: { wordId: true, passed: true, failStreak: true }
+      })
+    ])
+    const practicedIds = new Set(
+      stats.filter(stat => stat.practiceCount > 0).map(stat => stat.wordId)
+    )
+    const statByModeId = new Map(
+      stats.filter(stat => stat.mode === mode).map(stat => [stat.wordId, stat])
+    )
+    const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
+    const now = Date.now()
+    // Cross-book check intentionally includes mastered (skipMastered) words:
+    // they still need one audit pass, but the UI skips follow/self for them.
+    const practiced = book.vocabulary.filter(link => practicedIds.has(link.wordId))
+    const scoreOf = (wordId: string) => {
+      const rows = stats.filter(stat => stat.wordId === wordId)
+      if (rows.some(stat => stat.recentLapse)) return 100
+      if (rows.some(stat => stat.due && stat.due.getTime() <= now)) return 50
+      return 0
+    }
+    // Cross-book check for the typing/writing skill: words practiced somewhere
+    // in typing but not yet confirmed for this book.
+    const { selected, meta } = pickRecheckCandidates(practiced, checks, scoreOf, count)
+    const words = selected.map(link => {
+      const stat = statByModeId.get(link.wordId)
+      return toTypingWord(
+        formatBookWord(link),
+        markById.get(link.wordId) || emptyFlags(),
+        link.word,
+        null,
+        {
+          due: stat?.due ?? null,
+          practiced: practicedIds.has(link.wordId),
+          recentLapse: !!stat?.recentLapse
+        }
+      )
+    })
+    return {
+      source,
+      mode,
+      scopedToBook: true,
+      bookCode,
+      words,
+      recheck: meta,
+      missing: [] as string[],
+      rejected: [] as RejectedToken[]
+    }
   }
 
   if (source === 'smart' || source === 'random') {
@@ -288,9 +348,32 @@ export async function getTypingQueue(
     const candidates = book.vocabulary.map(link =>
       candidateFrom(link.wordId, link.sortOrder, statById.get(link.wordId), markById.get(link.wordId) || emptyFlags(), now)
     )
-    const ids = pickQueueIds(candidates, source, count, {
-      dailySeed: source === 'smart' ? `${learnerId}:${mode}:${todayKey()}` : undefined
-    })
+    const ids =
+      source === 'smart'
+        ? pickSmartQueue(
+            candidates
+              .filter(candidate => !candidate.skipMastered)
+              .map(candidate => ({
+              id: candidate.id,
+              order: candidate.sortOrder,
+              score: candidate.recentLapse
+                ? 100
+                : candidate.inWrongBook
+                  ? 80
+                  : candidate.dueMs != null
+                    ? 60
+                    : candidate.practiced
+                      ? 10
+                      : 0,
+              isNew: !candidate.practiced,
+              due: candidate.dueMs != null,
+              weak: candidate.recentLapse,
+              recentWrong: candidate.inWrongBook,
+              lapses: 0
+            })),
+            { count, dailyNewRemaining: count }
+          )
+        : pickQueueIds(candidates, source, count)
     const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
     const words = ids.map(id => {
       const link = linkById.get(id)!

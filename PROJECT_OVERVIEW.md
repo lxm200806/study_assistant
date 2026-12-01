@@ -150,16 +150,18 @@ server/
 ### 一键开发
 
 ```bash
-bash start-dev.sh
+npm run dev
 ```
 
-该脚本会启动 PostgreSQL、执行迁移、启动后端 API 和前端 H5。
+该命令会启动 PostgreSQL、执行迁移、启动后端 API 和前端 H5。只启动一端用
+`npm run dev:api` / `npm run dev:h5`；停止、重启、状态分别是 `npm run dev:stop`、
+`npm run dev:restart -- api|web`、`npm run dev:status`。
 
 ### 运行模式
 
 | 模式 | 入口 | 端口/数据源 |
 |------|------|-------------|
-| 本地测试 | `bash start-dev.sh` 或 `bash start-server.sh` | 后端 `3005`，本机 PostgreSQL |
+| 本地测试 | `npm run dev` 或 `npm run dev:api` | 后端 `3005`，本机 PostgreSQL |
 | Docker 发布 | `docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build` | 后端 `3004`，Docker PostgreSQL，Web `80` |
 
 ### 前端
@@ -222,7 +224,7 @@ npm run gen:api
 
 ```bash
 cp .env.prod.example .env.prod
-bash deploy.sh
+SKIP_BACKUP=1 ./release.sh
 ```
 
 容器包括 Nginx Web、Express API 和 PostgreSQL。详细说明见 `deploy/README.md`。

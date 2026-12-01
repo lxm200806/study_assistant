@@ -81,10 +81,11 @@ describe('findPreRenderedAudio', () => {
     return filePath
   }
 
-  it('resolves configured accent/gender profiles', () => {
+  it('only matches the configured accent/gender profile', () => {
     expect(profileForAccentGender('us', 'female')?.id).toBe(profileId)
     expect(profileForAccentGender('uk', 'female')).toBeUndefined()
     expect(profileForAccentGender('us', 'male')).toBeUndefined()
+    expect(profileForAccentGender('uk', 'male')).toBeUndefined()
   })
 
   it('finds word and example assets', () => {
@@ -99,7 +100,7 @@ describe('findPreRenderedAudio', () => {
     ).toBe(examplePath)
   })
 
-  it('falls through for other accents, disabled library and missing files', () => {
+  it('falls through for unconfigured accents, disabled library and missing files', () => {
     writeAsset(buildWordAssetRelativePath('apple'))
 
     expect(findPreRenderedAudio('apple', 'uk', 'male')).toBeNull()

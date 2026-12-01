@@ -3,7 +3,7 @@ import { z } from 'zod'
 export const wordTypeSchema = z.enum(['listening', 'speaking', 'reading', 'writing'])
 export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit', 'recheck'])
 export const typingModeSchema = z.enum(['follow', 'dictation', 'self', 'recall'])
-export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list'])
+export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list', 'recheck'])
 
 export const credentialsBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),

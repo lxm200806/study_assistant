@@ -1,12 +1,11 @@
 export type LiveKind = 'ok' | 'bad' | 'pending' | 'extra'
-export type ShortcutAction = 'replay' | 'favorite' | 'mastered' | 'hint' | 'accent' | 'sound' | 'example'
+export type ShortcutAction = 'replay' | 'favorite' | 'mastered' | 'hint' | 'sound' | 'example'
 
 export const DEFAULT_SHORTCUTS: Record<ShortcutAction, string> = {
   replay: 'r',
   favorite: 'f',
   mastered: 'm',
   hint: 'h',
-  accent: 'a',
   sound: 'k',
   example: 'e'
 }
@@ -17,10 +16,8 @@ const AUTO_SPEAK_KEY = 'typingAutoSpeak'
 const AUTO_EXAMPLE_KEY = 'typingAutoExample'
 const SHOW_MEANING_ZH_KEY = 'typingShowMeaningZh'
 const SHOW_MEANING_EN_KEY = 'typingShowMeaningEn'
-const TTS_GENDER_KEY = 'typingTtsGender'
 const SOURCE_KEY = 'typingLastSource'
 
-export type TtsGender = 'female' | 'male'
 const WORD_MODES_KEY = 'typingEnabledWordModes'
 const CASCADE_KEY = 'typingWordCascade'
 
@@ -135,16 +132,6 @@ export function loadShowMeaningEn(): boolean {
 
 export function saveShowMeaningEn(enabled: boolean) {
   uni.setStorageSync(SHOW_MEANING_EN_KEY, enabled ? '1' : '0')
-}
-
-/** Browser TTS voice gender for examples / unified playback. Default female. */
-export function loadTtsGender(): TtsGender {
-  const saved = uni.getStorageSync(TTS_GENDER_KEY)
-  return saved === 'male' ? 'male' : 'female'
-}
-
-export function saveTtsGender(gender: TtsGender) {
-  uni.setStorageSync(TTS_GENDER_KEY, gender)
 }
 
 export function loadTypingSource(): string {

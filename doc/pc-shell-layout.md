@@ -13,7 +13,7 @@
 
 | 现象 | 常见原因 | 正确处理 |
 |------|----------|----------|
-| 浏览器连不上 `localhost:5173` | 前端 **进程挂了**（与布局代码无关） | `./restart-client.sh`，再 `curl` 看是否 200 |
+| 浏览器连不上 `localhost:5173` | 前端 **进程挂了**（与布局代码无关） | `npm run dev:restart -- web`，再 `curl` 看是否 200 |
 | 页面白屏 / 报错，但 5173 能通 | 某页 JS/模板错误 | 看浏览器控制台 / `logs/client.log`，**回滚该页**，别乱改壳层 |
 | 左右一起滚、背景不统一 | 壳层被改坏 | 只查 `App.vue` 的 `pc-shell` 与 `pc-theme`，别改业务页 |
 
@@ -47,7 +47,7 @@ curl -s -o /dev/null -w "api=%{http_code}\n" http://127.0.0.1:3005/api/books
 - `src/windows/left-window.vue`
 - `src/utils/pc-route.ts`、`src/utils/pc-theme.ts`、`src/utils/subject.ts`（`applyAppShell`）
 - `src/pages.json` 的 `leftWindow` / `tabBar`（增页只加 path，别重排整份）
-- `start-client.sh` / `restart-client.sh` / `dev-h5.sh` / `vite.config.*`（布局 UI **无关**）
+- `npm run dev:h5` / `npm run dev:restart -- web` / `vite.config.*`（布局 UI **无关**）
 
 ### 页面层
 
@@ -93,13 +93,13 @@ html.pc-shell
 
 ## 何时重启前端
 
-| 改动 | 要不要 `./restart-client.sh` |
+| 改动 | 要不要 `npm run dev:restart -- web` |
 |------|------------------------------|
 | 普通 `.vue` / `.ts`（含主题页、词书页） | **否**，HMR / 刷新即可 |
-| `pages.json`、`vite.config.*`、依赖、`dev-h5.sh` | **是**，重启后必须 `curl` 5173=200 |
+| `pages.json`、`vite.config.*`、依赖 | **是**，重启后必须 `curl` 5173=200 |
 | 只改文档 / `.cursor/rules` | 否 |
 
-Agent：**不要**为 scoped 样式或主题色反复杀端口重启；重启后若进程又没了，用本仓库的 `./restart-client.sh`（独立进程组，避免会话结束带走前端），再验证，而不是继续改布局代码。
+Agent：**不要**为 scoped 样式或主题色反复杀端口重启；重启后若进程又没了，用本仓库的 `npm run dev:restart -- web`（独立进程组，避免会话结束带走前端），再验证，而不是继续改布局代码。
 
 ---
 

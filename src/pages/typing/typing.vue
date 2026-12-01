@@ -10,8 +10,6 @@
         <view class="summary" v-if="summary">
           <text>到期 {{ summary.due }}</text>
           <text>新词 {{ summary.unseen }}</text>
-          <text>错词 {{ summary.wrong }}</text>
-          <text>收藏 {{ summary.favorite }}</text>
           <text>已跳过 {{ summary.skipped }}</text>
         </view>
 
@@ -20,25 +18,18 @@
           <view
             :class="['chip', source === 'smart' ? 'on' : '']"
             @tap="pickSource('smart')"
-          >智能</view>
-          <template v-if="moreSources">
-            <view
-              v-for="item in extraSources"
-              :key="item.key"
-              :class="['chip', source === item.key ? 'on' : '']"
-              @tap="pickSource(item.key)"
-            >{{ sourceLabel(item) }}</view>
-            <view class="chip" @tap="moreSources = false">收起</view>
-          </template>
-          <view v-else class="chip" @tap="moreSources = true">更多来源</view>
+          >智能推荐</view>
+          <view
+            :class="['chip', source === 'recheck' ? 'on' : '']"
+            @tap="pickSource('recheck')"
+          >跨书核对</view>
         </view>
-        <view v-if="source === 'wrong' || source === 'favorite'" class="chips scope-chips">
-          <view :class="['chip', !allBooks ? 'on' : '']" @tap="allBooks = false">本书</view>
-          <view :class="['chip', allBooks ? 'on' : '']" @tap="allBooks = true">全部词书</view>
-        </view>
-        <text class="hint">点开始即可。先跟写再自测，把这一组学完；再默写或听写检测，可关掉其中一种。只有检测计入会写。智能以到期和薄弱词为主，新词不超过三成。</text>
+        <text class="hint">{{ source === 'recheck'
+          ? '跨书核对：只测不学。别的书学过、这本书还没确认的词；已掌握词只做默写/听写，复习词先自测。答对加分，答错进入待复习。'
+          : '智能推荐：优先到期、薄弱词，新词约 30%；不足时补新词。' }}</text>
+        <text class="hint" v-if="source !== 'recheck'">新词：跟写 → 自测 → 默写/听写；复习词：自测 → 默写/听写。检测默认默写+听写，可关掉一种；只有检测计入会写。</text>
 
-        <text class="label">这一组</text>
+        <text class="label">本组词数（含复习）</text>
         <view class="chips">
           <view
             v-for="count in counts"
@@ -47,6 +38,7 @@
             @tap="groupSize = count"
           >{{ count }}</view>
         </view>
+        <text class="hint">这是本组要练的单词总数，会混合到期、薄弱和新词，不是新学词数。</text>
 
         <button class="start" :disabled="busy" @tap="startWords">开始</button>
       </template>
@@ -147,8 +139,6 @@
         <view class="accent-switch">
           <view :class="['mini', accent === 'uk' ? 'on' : '']" @tap="accent = 'uk'">英音</view>
           <view :class="['mini', accent === 'us' ? 'on' : '']" @tap="accent = 'us'">美音</view>
-          <view :class="['mini', ttsGender === 'female' ? 'on' : '']" @tap="setGender('female')">女声</view>
-          <view :class="['mini', ttsGender === 'male' ? 'on' : '']" @tap="setGender('male')">男声</view>
         </view>
         <text class="top-link" @tap="finishEarly">结束</text>
       </view>
@@ -362,26 +352,21 @@
       </text>
     </view>
 
-    <view v-else-if="stage === 'bridge'" class="setup bridge">
-      <text class="eyebrow">拼读练习</text>
-      <text class="score-soft">{{ words.length }}</text>
-      <text class="lede">这一组已跟写、自测学过一遍。接下来先默写再听写（词序各自打乱；可只开一种），会计入会写。</text>
-      <text v-if="!examModes.length" class="hint">默写和听写都关了，直接结束这一组。</text>
-      <button v-if="examModes.length" class="start" @tap="startExam">开始检测</button>
-      <button v-else class="start" @tap="finishRound">完成</button>
-      <button class="ghost" @tap="backToSetup">返回选择</button>
-    </view>
-
     <view v-else class="setup done">
       <text class="eyebrow">{{ lane === 'article' ? '这一篇完成' : '这一组完成' }}</text>
-      <text class="score">{{ correctCount }}/{{ answered.length }}</text>
-      <text class="lede">正确率 {{ accuracy }}%</text>
+      <text class="score">{{ lane === 'article' ? sentences.length : words.length }}</text>
+      <text class="lede">
+        {{ lane === 'article' ? '句' : '个词' }} · 作答正确率 {{ accuracy }}%（{{ correctCount }}/{{ answered.length }} 次）
+      </text>
+      <text class="hint">
+        跟写、自测、检测会多次作答，共 {{ answered.length }} 次；这里的{{ lane === 'article' ? '句数' : '词数' }}
+        仍是 {{ lane === 'article' ? sentences.length : words.length }}。
+      </text>
       <view v-if="missed.length" class="panel">
         <text class="panel-title">写错的</text>
         <text v-for="item in missed" :key="item.id" class="missed">{{ item.label }}</text>
       </view>
-      <button class="start" @tap="again">{{ lane === 'article' ? '再练一遍' : '再来一组' }}</button>
-      <button v-if="lane === 'words'" class="ghost" @tap="againWrong">只练错词</button>
+      <button class="start" @tap="again">{{ lane === 'article' ? '再练一遍' : '下一组' }}</button>
       <button class="ghost" @tap="backToSetup">返回选择</button>
     </view>
   </view>
@@ -425,6 +410,7 @@ import {
   EXAM_MODE_ORDER,
   LEARN_MODE_ORDER,
   buildExamQueue,
+  learnModesForWord,
   loadExamModes,
   shuffleInPlace
 } from './exam-builder'
@@ -467,17 +453,14 @@ const {
 
 const {
   source,
-  moreSources,
-  allBooks,
   groupSize,
   counts,
-  extraSources,
-  pickSource,
-  sourceLabel
-} = useTypingSetupOptions(summary)
+  pickSource
+} = useTypingSetupOptions()
 
 const sentenceWrongWords = ref<string[]>([])
 const roundStartedAt = ref(0)
+const recheckAtStart = ref(false)
 const typedChars = ref(0)
 const correctChars = ref(0)
 const busy = ref(false)
@@ -498,6 +481,7 @@ const clearedWrong = ref(false)
 const hintLevel = ref(0)
 const selfVisible = ref(false)
 const inputArmed = ref(false)
+// US hits the af_heart asset library; UK intentionally exercises tts-cache/bf_emma.
 const accent = ref<'us' | 'uk'>('us')
 const scopedToBook = ref(false)
 const answered = ref<Answered[]>([])
@@ -531,7 +515,6 @@ const {
   autoExample,
   showMeaningZh,
   showMeaningEn,
-  ttsGender,
   capturing,
   shortcutRows,
   hotkeyLabel,
@@ -539,8 +522,7 @@ const {
   toggleAutoSpeak,
   toggleAutoExample,
   toggleMeaningZh,
-  toggleMeaningEn,
-  setGender
+  toggleMeaningEn
 } = useTypingPreferences({
   stage,
   suspendKeys,
@@ -549,9 +531,7 @@ const {
   onFavorite: () => void toggleFavorite(),
   onMastered: () => void toggleMastered(),
   onHint: () => bumpHint(),
-  onToggleAccent: () => {
-    accent.value = accent.value === 'us' ? 'uk' : 'us'
-  }
+  onNextGroup: () => again()
 })
 
 let selfTimer: ReturnType<typeof setTimeout> | null = null
@@ -604,11 +584,11 @@ const {
   index,
   examQueue,
   examCursor,
+  accent,
   userInput,
   showResult,
   selfVisible,
   hintLevel,
-  accent,
   typingShowResult,
   committing,
   answered,
@@ -700,10 +680,6 @@ function onWordModeChip(key: WordMode) {
   }
 }
 
-function firstEnabledMode(): WordMode {
-  return activeModeChain.value[0] || 'follow'
-}
-
 function nextEnabledMode(from: WordMode = wordMode.value): WordMode | null {
   const chain = activeModeChain.value
   const i = chain.indexOf(from)
@@ -711,9 +687,42 @@ function nextEnabledMode(from: WordMode = wordMode.value): WordMode | null {
   return chain[i + 1] || null
 }
 
-function enterBridgeOrFinish() {
+function currentLearnModes(): WordMode[] {
+  const word = words.value[index.value]
+  return word ? learnModesForWord(word) : []
+}
+
+function beginCurrentLearnCard(): boolean {
+  const modes = currentLearnModes()
+  if (!modes.length) return false
+  wordMode.value = modes[0]
+  prepareCard()
+  return true
+}
+
+function advanceToNextLearnWord(): boolean {
+  while (index.value + 1 < total.value) {
+    index.value += 1
+    const modes = currentLearnModes()
+    if (!modes.length) continue
+    wordMode.value = modes[0]
+    prepareCard()
+    return true
+  }
+  return false
+}
+
+function startLearnOrExam() {
+  index.value = 0
+  wordPhase.value = 'learn'
+  if (beginCurrentLearnCard()) return
+  if (advanceToNextLearnWord()) return
+  startExamOrFinish()
+}
+
+function startExamOrFinish() {
   if (examModes.value.length) {
-    stage.value = 'bridge'
+    startExam()
     return
   }
   void finishRound()
@@ -771,14 +780,8 @@ function advanceAfterCard() {
     return
   }
 
-  if (index.value + 1 < total.value) {
-    index.value += 1
-    wordMode.value = firstEnabledMode()
-    prepareCard()
-    return
-  }
-
-  enterBridgeOrFinish()
+  if (advanceToNextLearnWord()) return
+  startExamOrFinish()
 }
 
 function switchArticleMode(key: ArticleMode) {
@@ -862,6 +865,8 @@ function prepareCard() {
 async function startWords() {
   busy.value = true
   try {
+    const isRecheck = source.value === 'recheck'
+    recheckAtStart.value = isRecheck
     wordPhase.value = 'learn'
     wordMode.value = 'follow'
     vocabStore.resetSessionTokens()
@@ -869,8 +874,7 @@ async function startWords() {
       bookCode: vocabStore.currentBookCode,
       source: source.value,
       count: groupSize.value,
-      mode: wordMode.value,
-      allBooks: allBooks.value
+      mode: wordMode.value
     })
     const data = result.data as {
       words: TypingWord[]
@@ -878,6 +882,7 @@ async function startWords() {
       sessionToken?: string
       missing?: string[]
       rejected?: RejectedToken[]
+      recheck?: { complete?: boolean; remaining?: number }
     }
     words.value = data?.words || []
     sentences.value = []
@@ -885,8 +890,12 @@ async function startWords() {
     scopedToBook.value = !!data?.scopedToBook
     if (data?.sessionToken) vocabStore.addSessionToken(data.sessionToken)
     if (!words.value.length) {
+      if (isRecheck) {
+        toast(data?.recheck?.complete ? '本书已全部核对完成' : '暂无可核对的词')
+        return
+      }
       const why = rejectionNote(data?.rejected)
-      toast(why ? `没有可练的词：${why}` : (source.value === 'wrong' ? '错词本是空的' : '这一组没有可练的词'))
+      toast(why ? `没有可练的词：${why}` : '这一组没有可练的词')
       return
     }
     const why = rejectionNote(data?.rejected)
@@ -894,10 +903,9 @@ async function startWords() {
     lane.value = 'words'
     capturing.value = null
     resetRound()
-    wordPhase.value = 'learn'
-    wordMode.value = 'follow'
     stage.value = 'practice'
-    prepareCard()
+    // 新词：跟写→自测；复习词：只自测；已掌握（跨书）：直接检测。
+    startLearnOrExam()
   } catch (error) {
     toast((error as Error).message || '没能开始')
   } finally {
@@ -1029,6 +1037,12 @@ async function commitTyped(typed: string, ok: boolean) {
     committing.value = false
     return
   }
+  if (recheckAtStart.value) {
+    // Cross-book check only writes BookWordCheck (writing), not typing schedule/daily stats.
+    void vocabStore.recheckWord(word.id, word.word, 'writing', ok)
+    committing.value = false
+    return
+  }
   const wasWrong = word.inWrongBook
   try {
     const result = await typingAPI.answer(word.id, ok, wordMode.value)
@@ -1112,30 +1126,41 @@ async function finishRound() {
     return
   }
   roundSaved.value = true
-  const ids = lane.value === 'words' ? answered.value.map(item => item.id) : []
-  if (answered.value.length && roundStartedAt.value) {
+  // Daily progress / heatmap count unique words (or sentences), not every mode's
+  // answer attempt. The visible score above still uses attempt counts.
+  const uniqueAnswers = new Map<string, boolean>()
+  for (const item of answered.value) {
+    uniqueAnswers.set(item.id, (uniqueAnswers.get(item.id) || false) || item.ok)
+  }
+  const uniqueIds = [...uniqueAnswers.keys()]
+  const uniqueCount = uniqueIds.length
+  const uniqueCorrect = [...uniqueAnswers.values()].filter(Boolean).length
+  const ids = lane.value === 'words' ? uniqueIds : []
+  if (!recheckAtStart.value && answered.value.length && roundStartedAt.value) {
     try {
       await typingAPI.session({
         date: localDate(),
         durationMs: Math.max(0, Date.now() - roundStartedAt.value),
         typedChars: typedChars.value,
         correctChars: correctChars.value,
-        itemCount: answered.value.length,
-        correctCount: correctCount.value,
+        itemCount: uniqueCount,
+        correctCount: uniqueCorrect,
         kind: lane.value === 'article' ? 'article' : 'words'
       })
     } catch {
       toast('这组速度没记上')
     }
   }
-  try {
-    if (scopedToBook.value && ids.length) {
-      await vocabStore.completeSession(ids)
-    } else if (lane.value === 'words' && answered.value.length) {
-      await typingAPI.activity(answered.value.length)
+  if (!recheckAtStart.value) {
+    try {
+      if (scopedToBook.value && ids.length) {
+        await vocabStore.completeSession(ids)
+      } else if (lane.value === 'words' && uniqueCount) {
+        await typingAPI.activity(uniqueCount)
+      }
+    } catch {
+      toast('今日进度没记上')
     }
-  } catch {
-    toast('今日进度没记上')
   }
   stage.value = 'done'
 }
@@ -1158,11 +1183,6 @@ function again() {
     void startArticle(activeArticleId.value)
     return
   }
-  void startWords()
-}
-
-function againWrong() {
-  source.value = 'wrong'
   void startWords()
 }
 

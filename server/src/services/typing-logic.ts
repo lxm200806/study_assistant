@@ -1,6 +1,6 @@
 import { stableUnit } from './smart-queue'
 
-export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
+export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list' | 'recheck'
 
 export interface QueueCandidate {
   id: string
@@ -189,7 +189,14 @@ export function clampCount(raw: unknown, fallback = 20): number {
 }
 
 export function parseTypingSource(raw: unknown): TypingSource | null {
-  if (raw === 'smart' || raw === 'wrong' || raw === 'favorite' || raw === 'random' || raw === 'list') {
+  if (
+    raw === 'smart' ||
+    raw === 'wrong' ||
+    raw === 'favorite' ||
+    raw === 'random' ||
+    raw === 'list' ||
+    raw === 'recheck'
+  ) {
     return raw
   }
   return null
