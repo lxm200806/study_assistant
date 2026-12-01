@@ -57,7 +57,14 @@ export const VOCABULARY_BOOK_CODES = [
   'cet6',
   'kew1200',
   'kew4500',
-  'kew7200'
+  'kew7200',
+  // 知语自研主题词书（全局词典按 CEFR 分册、主题分单元）
+  'zhiyu-a1',
+  'zhiyu-a2',
+  'zhiyu-b1',
+  'zhiyu-b2',
+  'zhiyu-c1',
+  'zhiyu-c2'
 ] as const
 
 /** 免费开放的词书（无需会员） */
@@ -81,7 +88,14 @@ export const FREE_BOOK_CODES = [
   'jt-g6a',
   'jt-g6b',
   'mse-ket',
-  'ket'
+  'ket',
+  // 知语单词全系列免费
+  'zhiyu-a1',
+  'zhiyu-a2',
+  'zhiyu-b1',
+  'zhiyu-b2',
+  'zhiyu-c1',
+  'zhiyu-c2'
 ] as const
 
 export function isFreeBookCode(code: string): boolean {
