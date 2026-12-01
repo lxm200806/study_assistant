@@ -44,6 +44,8 @@ export const RATE_LIMITS = {
   asrEnd: setting('ASR_END', MINUTE, 30),
   speechTranscribe: setting('SPEECH_TRANSCRIBE', MINUTE, 20),
   speechAssess: setting('SPEECH_ASSESS', MINUTE, 20),
-  ttsMinute: setting('TTS_MINUTE', MINUTE, 30),
-  ttsHour: setting('TTS_HOUR', HOUR, 600)
+  // H5 now also routes words/examples through /api/tts for a unified voice;
+  // keep enough headroom for preload + playback without encouraging abuse.
+  ttsMinute: setting('TTS_MINUTE', MINUTE, 120),
+  ttsHour: setting('TTS_HOUR', HOUR, 3000)
 } as const

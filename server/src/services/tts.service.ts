@@ -2,7 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import crypto from 'crypto'
 import { EdgeTTS } from 'edge-tts-universal'
-import { isValidTtsText, sanitizeForTts, MAX_TTS_LENGTH } from '../utils/tts-text'
+import { isValidTtsText, sanitizeForTts } from '../utils/tts-text'
 import {
   cacheSuffix,
   voiceForAccent,
@@ -16,6 +16,11 @@ import {
   localVoiceForAccent,
   synthesizeLocalAudio
 } from './tts-local'
+import {
+  ASSET_EXAMPLE_MAX_CHARS,
+  findPreRenderedAudio,
+  profileVoiceFor
+} from './audio-assets'
 
 const DEFAULT_CACHE_DIR = path.join(__dirname, '../../data/tts-cache')
 const DEFAULT_MAX_CACHE_FILES = 3000
@@ -265,28 +270,70 @@ async function removeIfPresent(filePath: string): Promise<void> {
   await fs.promises.unlink(filePath).catch(() => undefined)
 }
 
+export interface WordAudioTarget {
+  /** Sanitized text that synthesis receives. */
+  text: string
+  /** Exact cache file for the active provider, accent, gender and voice. */
+  filePath: string
+}
+
+/**
+ * Resolve the cache target for a word without touching the disk. Batch tools
+ * use this to scan the cache and generate only missing files; keep it in sync
+ * with getWordAudioPath.
+ */
+export function resolveWordAudioTarget(
+  word: string,
+  accent: TtsAccent = 'us',
+  gender: TtsGender = 'female'
+): WordAudioTarget | null {
+  // /api/tts accepts up to 200 chars (schema max); examples top out ~156.
+  // Keeping the full sentence here avoids truncating cache/synthesis misses.
+  const text = sanitizeForTts(word, ASSET_EXAMPLE_MAX_CHARS)
+  if (!isValidTtsText(text, ASSET_EXAMPLE_MAX_CHARS)) return null
+
+  if (getTtsProvider() === 'local') {
+    // A profile voice is authoritative for both asset hits and synthesis.
+    const voice = profileVoiceFor(accent, gender) || localVoiceForAccent(accent, gender)
+    return {
+      text,
+      filePath: cacheFilePath(
+        text,
+        accent,
+        gender,
+        localCacheSuffix(accent, gender, voice)
+      )
+    }
+  }
+
+  return { text, filePath: cacheFilePath(text, accent, gender) }
+}
+
 export async function getWordAudioPath(
   word: string,
   accent: TtsAccent = 'us',
   gender: TtsGender = 'female',
   options: { force?: boolean } = {}
 ): Promise<string> {
-  const normalized = sanitizeForTts(word)
-  if (!isValidTtsText(normalized)) {
+  // Curated dictionary/example audio wins over the on-demand cache. force is
+  // a cache-preheat/test escape hatch; batch tools regenerate assets instead.
+  if (!options.force) {
+    const preRendered = findPreRenderedAudio(word, accent, gender)
+    if (preRendered) return preRendered
+  }
+
+  const target = resolveWordAudioTarget(word, accent, gender)
+  if (!target) {
     throw new Error('INVALID_WORD')
   }
+  const normalized = target.text
 
   const provider = getTtsProvider()
   ensureCacheDir()
 
   if (provider === 'local') {
-    const voice = localVoiceForAccent(accent, gender)
-    const localPath = cacheFilePath(
-      normalized,
-      accent,
-      gender,
-      localCacheSuffix(accent, gender, voice)
-    )
+    const voice = profileVoiceFor(accent, gender) || localVoiceForAccent(accent, gender)
+    const localPath = target.filePath
     const localExists = fs.existsSync(localPath)
     if (localExists && !options.force) return localPath
     if (localExists) await removeIfPresent(localPath)
@@ -325,5 +372,5 @@ export function getTtsVoice(): string {
 }
 
 export function getMaxTtsLength(): number {
-  return MAX_TTS_LENGTH
+  return ASSET_EXAMPLE_MAX_CHARS
 }
