@@ -9,7 +9,7 @@ alwaysApply: true
 
 ## 后端（端口 3005）
 
-改动 `server/**`、`server/.env`、Prisma、词库导入等 → `./restart-server.sh`（或 `./start-dev.sh`）。
+改动 `server/**`、`server/.env`、Prisma、词库导入等 → `npm run dev:restart -- api`（或 `npm run dev`）。
 
 验证：
 
@@ -20,8 +20,8 @@ curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3005/api/books   # 期�
 ## 前端（端口 5173）
 
 - 大部分 `src/**/*.vue` / `.ts`：**HMR，不要重启**；让用户刷新即可  
-- 仅这些才 `./restart-client.sh`：`pages.json`、`vite.config.*`、`manifest.json`、根 `package.json`/新依赖、`dev-h5.sh`  
-- 重启必须用仓库脚本（内部 `setsid`），重启后 **curl 5173**；失败看 `logs/client.log`  
+- 仅这些才 `npm run dev:restart -- web`：`pages.json`、`vite.config.*`、`manifest.json`、根 `package.json`/新依赖
+- 重启必须用仓库的 `scripts/dev.mjs` 入口（独立进程组），重启后 **curl 5173**；失败看 `logs/client.log`
 - **禁止**为改一点布局/主题色反复 stop 5173；进程挂了再重启，不要当成要改更多代码  
 
 验证：
@@ -34,5 +34,5 @@ curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:5173/   # 期望 200
 
 1. 只改 `server/` → 重启后端 + curl 3005  
 2. 只改普通页面 → 不重启，刷新  
-3. 改了 `pages.json` 等 → `./restart-client.sh` + curl 5173  
+3. 改了 `pages.json` 等 → `npm run dev:restart -- web` + curl 5173
 4. 用户说打不开 → **先 curl**，再重启，最后才查代码  

@@ -1,7 +1,7 @@
 import { computed, type Ref } from 'vue'
 import type { VocabularyExampleItem } from '@/types'
 import { liveMarks } from '@/utils/typing'
-import { EXAM_MODE_ORDER, LEARN_MODE_ORDER } from './exam-builder'
+import { EXAM_MODE_ORDER, learnModesForWord } from './exam-builder'
 import type {
   ArticleMode,
   Answered,
@@ -72,11 +72,26 @@ export function useTypingPresentation(options: Options) {
     EXAM_MODE_ORDER.filter(mode => options.enabledExamModes.value.includes(mode))
   )
 
+  const currentLearnModes = computed(() => {
+    if (options.lane.value !== 'words') return [] as WordMode[]
+    const word = options.words.value[options.index.value]
+    return word ? learnModesForWord(word) : []
+  })
+
   const activeModeChain = computed(() => {
     if (options.lane.value !== 'words') return [] as WordMode[]
-    if (options.wordPhase.value === 'learn') return [...LEARN_MODE_ORDER]
+    if (options.wordPhase.value === 'learn') return [...currentLearnModes.value]
     return examModes.value.length ? [...examModes.value] : ([] as WordMode[])
   })
+
+  const learnStepsCount = computed(() =>
+    options.lane.value === 'words'
+      ? options.words.value.reduce(
+          (sum, word) => sum + learnModesForWord(word).length,
+          0
+        )
+      : 0
+  )
 
   const modeStepIndex = computed(() => {
     const i = activeModeChain.value.indexOf(options.wordMode.value)
@@ -86,15 +101,15 @@ export function useTypingPresentation(options: Options) {
   const progressLabel = computed(() => {
     if (options.lane.value === 'article') {
       const mode = options.articleMode.value === 'follow' ? '跟写' : '听写'
-      return `${mode} · ${Math.min(options.index.value + 1, total.value)}/${total.value}`
+      return `${mode} · 句 ${Math.min(options.index.value + 1, total.value)}/${total.value}`
     }
     const phaseLabel = options.wordPhase.value === 'learn' ? '学习' : '检测'
     const mode = WORD_MODE_LABELS[options.wordMode.value] || '跟写'
     if (options.wordPhase.value === 'exam' && options.examQueue.value.length) {
       const n = Math.min(options.examCursor.value + 1, options.examQueue.value.length)
-      return `${phaseLabel} · ${mode} · ${n}/${options.examQueue.value.length}`
+      return `${phaseLabel} · ${mode} · 题 ${n}/${options.examQueue.value.length}`
     }
-    return `${phaseLabel} · ${mode} · ${Math.min(options.index.value + 1, total.value)}/${total.value}`
+    return `${phaseLabel} · ${mode} · 词 ${Math.min(options.index.value + 1, total.value)}/${total.value}`
   })
 
   const progressPct = computed(() => {
@@ -109,18 +124,21 @@ export function useTypingPresentation(options: Options) {
         )
       )
     }
-    const learnModesCount = LEARN_MODE_ORDER.length
     const examModesCount = examModes.value.length
     const totalSteps =
-      total.value * learnModesCount +
+      learnStepsCount.value +
       Math.max(options.examQueue.value.length, total.value * examModesCount)
     if (!totalSteps) return 0
     const doneCard = options.showResult.value || options.committing.value ? 1 : 0
     let stepsDone = 0
     if (options.wordPhase.value === 'learn') {
-      stepsDone = options.index.value * learnModesCount + modeStepIndex.value + doneCard
+      let learnBefore = 0
+      for (let i = 0; i < options.index.value; i += 1) {
+        learnBefore += learnModesForWord(options.words.value[i]).length
+      }
+      stepsDone = learnBefore + modeStepIndex.value + doneCard
     } else {
-      stepsDone = total.value * learnModesCount + options.examCursor.value + doneCard
+      stepsDone = learnStepsCount.value + options.examCursor.value + doneCard
     }
     return Math.min(100, Math.round((stepsDone / totalSteps) * 100))
   })
@@ -279,7 +297,13 @@ export function useTypingPresentation(options: Options) {
       : 0
   )
 
-  const missed = computed(() => options.answered.value.filter(item => !item.ok))
+  const missed = computed(() => {
+    const byId = new Map<string, (typeof options.answered.value)[number]>()
+    for (const item of options.answered.value) {
+      if (!item.ok) byId.set(item.id, item)
+    }
+    return [...byId.values()]
+  })
 
   return {
     currentWord,

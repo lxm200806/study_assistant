@@ -65,8 +65,8 @@ export interface Answered {
 
 export type WordMode = PersistedWordMode
 export type ArticleMode = 'follow' | 'dictation'
-export type Source = 'smart' | 'wrong' | 'favorite' | 'random'
-export type Stage = 'setup' | 'practice' | 'bridge' | 'done'
+export type Source = 'smart' | 'recheck'
+export type Stage = 'setup' | 'practice' | 'done'
 export type WordPhase = 'learn' | 'exam'
 export type ExamMode = 'recall' | 'dictation'
 export type ExamCard = { wordIndex: number; mode: ExamMode }

@@ -284,7 +284,14 @@ defineExpose({
 }
 
 .typed { color: rgb(22, 163, 74); }
-.wrong-char { color: rgba(220, 38, 38, 0.85); }
+.wrong-char {
+  color: rgba(220, 38, 38, 0.95);
+  background: rgba(220, 38, 38, 0.12);
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .rest { color: #1f1a14; }
 .mask { color: #94a3b8; }
 .letter { color: #94a3b8; }

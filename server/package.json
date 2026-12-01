@@ -63,7 +63,6 @@
     "openapi:export": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/export-openapi.ts",
     "content:sync": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/sync-content.ts",
     "tts:pregenerate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-pregenerate.ts",
-    "tts:dict-audio": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-dict-audio.ts",
     "tts:assets": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-assets.ts",
     "migrate:fsrs": "node ./node_modules/ts-node/dist/bin.js scripts/migrate-fsrs.ts",
     "seed:admin": "node ./node_modules/ts-node/dist/bin.js scripts/seed-admin.ts",

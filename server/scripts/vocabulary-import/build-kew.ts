@@ -255,7 +255,7 @@ async function main() {
   const reportPath = path.join(REPORT_DIR, 'kew-build-report.json')
   fs.writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`)
   console.log(`\n完成。报告: ${reportPath}`)
-  console.log('构建后请跑 polish-kew.ts，再重启后端: ./restart-server.sh')
+  console.log('构建后请跑 polish-kew.ts，再在仓库根目录重启后端: npm run dev:restart -- api')
 }
 
 main().catch(err => {

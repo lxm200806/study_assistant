@@ -61,13 +61,13 @@ describe('local word cache', () => {
     expect(synthesizeLocalAudio).toHaveBeenCalledWith('apple', 'af_heart')
   })
 
-  it('uses the accent/gender-specific voice in the cache name', async () => {
-    const filePath = await getWordAudioPath('apple', 'uk', 'male')
+  it('uses the UK local voice and cache when no UK asset profile exists', async () => {
+    const filePath = await getWordAudioPath('apple', 'uk', 'female')
 
     expect(filePath).toBe(
-      path.join(cacheDir, 'apple.uk.male.local.kokoro-bm_george.mp3')
+      path.join(cacheDir, 'apple.uk.local.kokoro-bf_emma.mp3')
     )
-    expect(synthesizeLocalAudio).toHaveBeenCalledWith('apple', 'bm_george')
+    expect(synthesizeLocalAudio).toHaveBeenCalledWith('apple', 'bf_emma')
   })
 
   it('resolves the cache target without touching the disk', () => {

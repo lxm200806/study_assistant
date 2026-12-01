@@ -47,13 +47,13 @@ doc/                 壳层、主题、数据库表说明
 ## 本地开发
 
 启停脚本已跨平台化：Linux/macOS 任意 shell、Windows 的 Git Bash 或 PowerShell 均可。
-Windows 下请直接运行 `node scripts/dev.mjs ...`（或 `bash start-dev.sh`），不要依赖 WSL。
+Windows 下请直接运行 `npm run dev`（或 `node scripts/dev.mjs ...`），不要依赖 WSL。
 
 ### 两种运行模式
 
 | 模式 | 入口 | 说明 |
 |------|------|------|
-| 本地测试 | `bash start-dev.sh` / `node scripts/dev.mjs start all` | 启动本地后端 `3005` + 前端 `5173`，连接本机数据库 |
+| 本地测试 | `npm run dev` / `node scripts/dev.mjs start all` | 启动本地后端 `3005` + 前端 `5173`，连接本机数据库 |
 | Docker 发布 | `docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build` | 启动 Docker 后端 `3004` + Web `80`，连接 Docker 内数据库 |
 
 1. 安装依赖：
@@ -82,7 +82,17 @@ JWT_SECRET="change_me_at_least_32_characters_long"
 3. 一键启动数据库、迁移、后端和前端：
 
 ```bash
-bash start-dev.sh
+npm run dev
+```
+
+其他常用命令：
+
+```bash
+npm run dev:api      # 只启动后端（前台）
+npm run dev:h5       # 只启动前端（前台）
+npm run dev:stop     # 停止 API + H5；加 -- api|web 只停一个
+npm run dev:restart  # 重启 API + H5；加 -- api|web 只重启一个
+npm run dev:status   # 查看端口和 PID
 ```
 
 默认访问地址：
@@ -169,13 +179,15 @@ npm run gen:api   # 根目录执行：导出 OpenAPI，生成 src/types/api-gene
 cp .env.prod.example .env.prod
 ```
 
-启动生产栈：
+启动生产栈（首次部署建议 `SKIP_BACKUP=1 ./release.sh`）：
 
 ```bash
-bash deploy.sh
+./release.sh
 ```
 
-日常发布用 `./release.sh`（备份 → 拉代码 → 构建/拉镜像 → 重启 → 健康检查）；没有 git 的快照部署用 `./release_skip_git.sh`，本地打包上传用 `./release_zip_scp.sh`。详见 [deploy/README.md](deploy/README.md)。
+日常发布用 `./release.sh`（备份 → 拉代码 → 构建/拉镜像 → 重启 → 健康检查）；
+没有 git 的快照部署用 `SKIP_GIT=1 ./release.sh`，本地打包上传用 `./release_zip_scp.sh`。
+详见 [deploy/README.md](deploy/README.md)。
 
 测试/本地环境使用 `docker-compose.test.yml`（独立 project `study_assistant_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `study_assistant_prod`、Web 80），两套容器、volume 和端口互不共享。
 

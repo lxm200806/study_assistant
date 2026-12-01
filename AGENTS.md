@@ -26,13 +26,14 @@ cp server/.env.example server/.env   # fill DATABASE_URL, JWT_SECRET, PORT
 ### Development
 
 ```bash
-bash start-dev.sh          # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev:api            # API only, foreground
 npm run dev:h5             # H5 dev server, proxies /api -> 127.0.0.1:3005
 npm run dev:mp-weixin
 npm run build:h5
 npm run build:mp-weixin
 npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
-node scripts/dev.mjs restart web   # restart H5 (after pages.json/vite.config/deps changes)
+npm run dev:restart -- web   # restart H5 (after pages.json/vite.config/deps changes)
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -40,7 +41,7 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `start-dev.sh` writes `logs/server.log` and `logs/client.log`.
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
@@ -51,13 +52,17 @@ Windows 10 + native Node 22, run from PowerShell or Git Bash. WSL is not require
 **Start / stop / restart** from the repo root:
 
 ```bash
-node scripts/dev.mjs start all      # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
-node scripts/dev.mjs status         # ports + real PIDs
-node scripts/dev.mjs restart api    # or web / all
-node scripts/dev.mjs stop all
-node scripts/dev.mjs migrate        # prisma generate + migrate deploy only
-bash start-dev.sh                   # same as start all (Git Bash)
+npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
+npm run dev:status          # ports + real PIDs
+npm run dev:restart -- api  # or web / all
+npm run dev:stop            # stop all; add -- api|web for one
+npm run dev:api             # API only, foreground
+npm run dev:h5              # H5 only, foreground
+node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 ```
+
+`scripts/dev.mjs` remains the underlying manager; it also accepts `--foreground`, `--no-db`,
+`--no-migrate`, `--no-generate` when invoked directly.
 
 `start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/client.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
 
@@ -126,7 +131,7 @@ The README's pre-commit verification is: backend `npm run test` + `npm run build
 
 ```bash
 cp .env.prod.example .env.prod
-bash deploy.sh
+SKIP_BACKUP=1 ./release.sh   # first deploy; subsequent releases: ./release.sh
 # equivalent:
 docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 docker compose -f docker-compose.prod.yml logs -f

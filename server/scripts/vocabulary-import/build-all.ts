@@ -145,7 +145,7 @@ async function main() {
   const reportPath = path.join(REPORT_DIR, 'build-report.json')
   fs.writeFileSync(reportPath, JSON.stringify(report, null, 2))
   console.log(`\n完成。报告: ${reportPath}`)
-  console.log('重启后端以同步数据库: ./restart-server.sh')
+  console.log('重启后端以同步数据库（仓库根目录）: npm run dev:restart -- api')
 }
 
 main().catch(err => {

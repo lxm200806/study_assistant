@@ -24,9 +24,9 @@
       </view>
       <text class="hint">{{ vocabStore.studySettings.sessionMode === 'recheck'
         ? '跨书核对：只测不学。别的书学过、这本书还没确认的词，答对掌握度 +1，答错进入待复习。'
-        : '点开始即可。先学后测；检测题型默认全开，测的时候可随时关掉某一种。智能先练错词和到期词。' }}</text>
+        : '智能推荐：优先到期、薄弱词，新词约 30%；点开始后先学后测。' }}</text>
 
-      <text class="label">这一组</text>
+      <text class="label">本组词数（含复习）</text>
       <view class="chips">
         <view
           v-for="count in groupCounts"
@@ -35,6 +35,7 @@
           @tap="setWordsPerGroup(count)"
         >{{ count }}</view>
       </view>
+      <text class="hint">这是本组要练的单词总数，不是新学词数；智能推荐约 30% 新词，其余是到期/薄弱词。</text>
       <text
         v-if="vocabStore.getCurrentBook"
         class="hint link"
@@ -252,9 +253,6 @@ const autoStart = ref(false)
 const groupCounts = [5, 10, 15, 20, 30, 40, 50]
 const sessionModes: Array<{ key: SessionMode; label: string }> = [
   { key: 'smart', label: SESSION_MODE_LABELS.smart },
-  { key: 'review', label: SESSION_MODE_LABELS.review },
-  { key: 'weak', label: SESSION_MODE_LABELS.weak },
-  { key: 'coverage', label: SESSION_MODE_LABELS.coverage },
   { key: 'recheck', label: SESSION_MODE_LABELS.recheck }
 ]
 
@@ -562,6 +560,15 @@ function onKeyDown(event: KeyboardEvent) {
   }
 
   if (phase.value === 'quiz') {
+    if (
+      event.key === 'Enter' &&
+      showResult.value &&
+      isLastQuiz.value
+    ) {
+      event.preventDefault()
+      void completeAndNextGroup()
+      return
+    }
     if ((event.key === 'Enter' || event.key === ' ') && showResult.value && !isLastQuiz.value) {
       event.preventDefault()
       advanceQuiz()
@@ -576,8 +583,12 @@ function onKeyDown(event: KeyboardEvent) {
 }
 
 const startGroup = async (): Promise<boolean> => {
-  // 词汇练习：按设置的一组数量走记忆曲线队列
-  const mode = vocabStore.studySettings.sessionMode
+  // 词汇练习：只保留智能推荐 / 跨书核对；清掉旧的 coverage/review/weak 设置。
+  let mode = vocabStore.studySettings.sessionMode
+  if (mode !== 'smart' && mode !== 'recheck') {
+    vocabStore.setSessionMode('smart')
+    mode = 'smart'
+  }
   recheckAtStart.value = mode === 'recheck'
   words.value = await loadGroup(vocabStore.studySettings.wordsPerGroup, { mode })
   if (!words.value.length) {

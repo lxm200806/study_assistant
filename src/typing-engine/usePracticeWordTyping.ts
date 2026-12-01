@@ -254,15 +254,22 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
       options.playBeep()
       typo()
       wrong.value = letter
-      if (wrongClearTimer) clearTimer(wrongClearTimer)
-      const wordKey = options.getTarget()
-      wrongClearTimer = setTimer(() => {
+      if (wrongClearTimer) {
+        clearTimer(wrongClearTimer)
         wrongClearTimer = null
-        if (options.getTarget() !== wordKey) return
-        if (options.getSettings().inputWrongClear) input.value = ''
-        wrong.value = ''
-        if (!input.value) wholeInputAttempt.value = null
-      }, 500)
+      }
+      // Keep the wrong character red until the next key/backspace. Only clear
+      // automatically when inputWrongClear is explicitly enabled.
+      if (options.getSettings().inputWrongClear) {
+        const wordKey = options.getTarget()
+        wrongClearTimer = setTimer(() => {
+          wrongClearTimer = null
+          if (options.getTarget() !== wordKey) return
+          input.value = ''
+          wrong.value = ''
+          wholeInputAttempt.value = null
+        }, 500)
+      }
     }
 
     if (isWordCorrect.value) completeCurrentInput()

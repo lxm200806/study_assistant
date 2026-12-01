@@ -13,9 +13,9 @@ cd study_assistant
 cp .env.prod.example .env.prod
 nano .env.prod   # 改密码、JWT、百炼 Key、讯飞 Key 等
 
-# 3. 一键启动（构建在 Docker 内完成）
-chmod +x deploy.sh
-./deploy.sh
+# 3. 首次部署（构建在 Docker 内完成；后续发布用 ./release.sh）
+chmod +x release.sh
+SKIP_BACKUP=1 ./release.sh
 ```
 
 浏览器访问：`http://服务器IP`（默认 80 端口）
@@ -35,7 +35,7 @@ chmod +x deploy.sh
 如果服务器上的项目是代码快照（没有 `.git`），用：
 
 ```bash
-./release_skip_git.sh   # 等价于 SKIP_GIT=1 ./release.sh
+SKIP_GIT=1 ./release.sh
 ```
 
 它会依次：备份数据库（`backups/`，默认保留最近 10 份）→ `git pull --ff-only` →
@@ -68,7 +68,7 @@ SKIP_GIT=1 RELEASE_MODE=pull ./release.sh
 
 ```bash
 ./release_zip_scp.sh                     # 打包 + 上传 + 远程解压
-RUN_RELEASE=1 ./release_zip_scp.sh       # 解压后继续执行 release_skip_git.sh
+RUN_RELEASE=1 ./release_zip_scp.sh       # 解压后继续执行 SKIP_GIT=1 ./release.sh
 PACKAGE_ONLY=1 ./release_zip_scp.sh      # 只打包，不上传（包在 logs/）
 ```
 
@@ -176,7 +176,7 @@ Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础�
 
 ```bash
 git pull
-./deploy.sh
+docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 ```
 
 ## GitHub Actions 自动构建镜像（可选）

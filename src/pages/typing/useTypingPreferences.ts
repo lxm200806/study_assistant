@@ -1,6 +1,5 @@
 import { onUnmounted, ref, type Ref } from 'vue'
 import { isBrowserH5 } from '@/platform/runtime'
-import { setTtsGender } from '@/utils/tts'
 import {
   loadAutoExample,
   loadAutoSpeak,
@@ -8,16 +7,13 @@ import {
   loadShortcuts,
   loadShowMeaningEn,
   loadShowMeaningZh,
-  loadTtsGender,
   saveAutoExample,
   saveAutoSpeak,
   saveKeySound,
   saveShortcuts,
   saveShowMeaningEn,
   saveShowMeaningZh,
-  saveTtsGender,
-  type ShortcutAction,
-  type TtsGender
+  type ShortcutAction
 } from '@/utils/typing'
 import type { Stage } from './typing.types'
 
@@ -29,7 +25,7 @@ interface Options {
   onFavorite: () => void
   onMastered: () => void
   onHint: () => void
-  onToggleAccent: () => void
+  onNextGroup?: () => void
 }
 
 const shortcutRows: Array<{ action: ShortcutAction; label: string }> = [
@@ -38,7 +34,6 @@ const shortcutRows: Array<{ action: ShortcutAction; label: string }> = [
   { action: 'favorite', label: '收藏' },
   { action: 'mastered', label: '已掌握' },
   { action: 'hint', label: '提示' },
-  { action: 'accent', label: '切换英美' },
   { action: 'sound', label: '按键轻响' }
 ]
 
@@ -51,10 +46,7 @@ export function useTypingPreferences(options: Options) {
   const autoExample = ref(loadAutoExample())
   const showMeaningZh = ref(loadShowMeaningZh())
   const showMeaningEn = ref(loadShowMeaningEn())
-  const ttsGender = ref<TtsGender>(loadTtsGender())
   const capturing = ref<ShortcutAction | null>(null)
-
-  setTtsGender(ttsGender.value)
 
   function hotkeyLabel(action: ShortcutAction) {
     const key = (shortcuts.value[action] || '').toUpperCase()
@@ -86,20 +78,12 @@ export function useTypingPreferences(options: Options) {
     saveShowMeaningEn(showMeaningEn.value)
   }
 
-  function setGender(gender: TtsGender) {
-    if (ttsGender.value === gender) return
-    ttsGender.value = gender
-    saveTtsGender(gender)
-    setTtsGender(gender)
-  }
-
   function runShortcut(action: ShortcutAction) {
     if (action === 'replay') options.onReplay()
     else if (action === 'example') options.onExample()
     else if (action === 'favorite') options.onFavorite()
     else if (action === 'mastered') options.onMastered()
     else if (action === 'hint') options.onHint()
-    else if (action === 'accent') options.onToggleAccent()
     else if (action === 'sound') toggleSound()
   }
 
@@ -117,6 +101,14 @@ export function useTypingPreferences(options: Options) {
 
   function onKeyDown(event: KeyboardEvent) {
     if (!isH5 || options.suspendKeys.value || event.isComposing) return
+    // 完成页：不拿鼠标时按 Enter/空格默认进入下一组。
+    if (options.stage.value === 'done') {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault()
+        options.onNextGroup?.()
+      }
+      return
+    }
     const letter = letterFromEvent(event)
     if (capturing.value && letter) {
       event.preventDefault()
@@ -161,7 +153,6 @@ export function useTypingPreferences(options: Options) {
     autoExample,
     showMeaningZh,
     showMeaningEn,
-    ttsGender,
     capturing,
     shortcutRows,
     hotkeyLabel,
@@ -169,7 +160,6 @@ export function useTypingPreferences(options: Options) {
     toggleAutoSpeak,
     toggleAutoExample,
     toggleMeaningZh,
-    toggleMeaningEn,
-    setGender
+    toggleMeaningEn
   }
 }

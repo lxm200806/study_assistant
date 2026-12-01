@@ -3,7 +3,7 @@
 # 默认目标就是当前部署服务器，可直接改下面 4 个变量，或运行时用环境变量覆盖。
 #
 #   ./release_zip_scp.sh                 # 打包 + 上传 + 解压（不自动发布）
-#   RUN_RELEASE=1 ./release_zip_scp.sh   # 解压后继续执行 release_skip_git.sh
+#   RUN_RELEASE=1 ./release_zip_scp.sh   # 解压后继续执行 SKIP_GIT=1 ./release.sh
 #   PACKAGE_ONLY=1 ./release_zip_scp.sh  # 只打包，不上传
 #
 # 密码不会写入脚本；scp/ssh 会提示输入服务器密码。
@@ -73,7 +73,7 @@ ssh "${SSH_OPTS[@]}" "$REMOTE_TARGET" "
   set -e
   mkdir -p '$REMOTE_DIR'
   tar -xzf '$REMOTE_TMP/$ARCHIVE_NAME' -C '$REMOTE_DIR'
-  chmod +x '$REMOTE_DIR/release.sh' '$REMOTE_DIR/release_skip_git.sh' 2>/dev/null || true
+  chmod +x '$REMOTE_DIR/release.sh' 2>/dev/null || true
   if [ '$KEEP_REMOTE_ARCHIVE' != '1' ]; then rm -f '$REMOTE_TMP/$ARCHIVE_NAME'; fi
   echo '解压完成: $REMOTE_DIR'
 "
@@ -84,9 +84,9 @@ fi
 
 if [ "$RUN_RELEASE" = "1" ]; then
   log "执行远程发布"
-  ssh "${SSH_OPTS[@]}" "$REMOTE_TARGET" "cd '$REMOTE_DIR' && ./release_skip_git.sh"
+  ssh "${SSH_OPTS[@]}" "$REMOTE_TARGET" "cd '$REMOTE_DIR' && SKIP_GIT=1 ./release.sh"
 else
   log "代码已更新，下一步在服务器执行："
-  printf "  ssh -p %s %s\n  cd %s && ./release_skip_git.sh\n" "$SSH_PORT" "$REMOTE_TARGET" "$REMOTE_DIR"
+  printf "  ssh -p %s %s\n  cd %s && SKIP_GIT=1 ./release.sh\n" "$SSH_PORT" "$REMOTE_TARGET" "$REMOTE_DIR"
   printf "或下次直接 RUN_RELEASE=1 ./release_zip_scp.sh\n"
 fi
