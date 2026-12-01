@@ -113,7 +113,7 @@ type BookItem = {
 const GROUP_DEFS: { key: string; title: string; codes: string[] }[] = [
   {
     key: 'zhiyu',
-    title: '知语单词',
+    title: '知语主体单词',
     codes: ['zhiyu-a1', 'zhiyu-a2', 'zhiyu-b1', 'zhiyu-b2', 'zhiyu-c1', 'zhiyu-c2']
   },
   {
@@ -228,7 +228,7 @@ const selectBook = (book: BookItem) => {
   if (isLocked(book)) {
     uni.showModal({
       title: '词书未解锁',
-      content: `「${book.name}」需开通会员，免费用户可使用知语单词、KET 与 PEP 词书。`,
+      content: `「${book.name}」需开通会员，免费用户可使用知语主体单词、KET 与 PEP 词书。`,
       confirmText: '了解会员',
       cancelText: '取消',
       success: (modal) => {
