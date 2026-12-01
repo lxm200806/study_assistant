@@ -28,6 +28,7 @@
     "build:kew7200": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-kew.ts kew7200 --api",
     "build:kew7200:fast": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-kew.ts kew7200",
     "cishu:bianpai": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/arrange-books.ts",
+    "zhiyu:build": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-zhiyu.ts",
     "paoguang:kew1200": "npm run cishu:bianpai -- kew1200",
     "paoguang:kew4500": "npm run cishu:bianpai -- kew4500",
     "paoguang:kew7200": "npm run cishu:bianpai -- kew7200",
