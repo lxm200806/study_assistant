@@ -554,6 +554,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "paint a picture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "画一幅画；用绘画表现",
+          "en": "to make a picture using paint"
+        },
+        "sentences": [
+          {
+            "en": "She likes to paint a picture of the sea.",
+            "role": "basic",
+            "zh": "她喜欢画一幅大海的画。"
+          },
+          {
+            "en": "The children were asked to paint a picture of their favorite animal.",
+            "role": "ext",
+            "zh": "孩子们被要求画一幅他们最喜欢的动物的画。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/peɪnt ə ˈpɪktʃə/",
+      "us": "/peɪnt ə ˈpɪktʃər/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "painter": {
     "meanings": [
       {
@@ -1406,6 +1437,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "papa westray": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帕帕韦斯特雷岛（苏格兰奥克尼群岛中的一个岛屿）",
+          "en": "Papa Westray, one of the Orkney Islands in Scotland"
+        },
+        "sentences": [
+          {
+            "en": "Papa Westray is one of the smaller islands in Orkney.",
+            "role": "basic",
+            "zh": "帕帕韦斯特雷岛是奥克尼群岛中较小的岛屿之一。"
+          },
+          {
+            "en": "Visitors often take a short flight from Westray to Papa Westray, said to be the world's shortest scheduled flight.",
+            "role": "ext",
+            "zh": "游客常从韦斯特雷岛飞往帕帕韦斯特雷岛，这段航程据称是世界上最短的定期航班。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpæpə ˈwestreɪ/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "seed:pep-g6a-legacy"
   },
   "papaya": {
     "meanings": [
@@ -4772,6 +4833,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pay attention to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注意；关注；留心",
+          "en": "to watch, listen to, or think about something carefully"
+        },
+        "sentences": [
+          {
+            "en": "Please pay attention to the teacher.",
+            "role": "basic",
+            "zh": "请注意听老师讲。"
+          },
+          {
+            "en": "Drivers should pay attention to road signs when driving in a new city.",
+            "role": "ext",
+            "zh": "在新城市开车时，司机应该注意道路标志。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peɪ əˈtenʃn tu/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "payable": {
     "meanings": [
       {
@@ -5872,6 +5963,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pen pal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笔友",
+          "en": "a person you exchange letters with, especially to practice a language or make friends"
+        },
+        "sentences": [
+          {
+            "en": "My pen pal lives in Canada and we write to each other every month.",
+            "role": "basic",
+            "zh": "我的笔友住在加拿大，我们每个月都互相写信。"
+          },
+          {
+            "en": "Having a pen pal can help language learners improve their writing and learn about another culture.",
+            "role": "ext",
+            "zh": "拥有笔友可以帮助语言学习者提高写作能力并了解另一种文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpen pæl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "penal": {
     "meanings": [
       {
@@ -6057,6 +6178,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "pencil box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铅笔盒；文具盒",
+          "en": "a small container for holding pens, pencils, and other stationery"
+        },
+        "sentences": [
+          {
+            "en": "I keep my pens and pencils in a pencil box.",
+            "role": "basic",
+            "zh": "我把钢笔和铅笔放在铅笔盒里。"
+          },
+          {
+            "en": "She opened her pencil box and took out a ruler.",
+            "role": "ext",
+            "zh": "她打开文具盒，拿出一把尺子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpensl bɒks/",
+      "us": "/ˈpensl bɑːks/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
   },
   "pencil case": {
     "meanings": [
@@ -9850,6 +10002,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "photos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "照片；相片（photo 的复数）",
+          "en": "plural of photo: pictures made with a camera"
+        },
+        "sentences": [
+          {
+            "en": "She showed me her holiday photos.",
+            "role": "basic",
+            "zh": "她给我看了她的度假照片。"
+          },
+          {
+            "en": "The photos from the event were uploaded to the website.",
+            "role": "ext",
+            "zh": "活动的照片被上传到了网站上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfəʊtəʊz/",
+      "us": "/ˈfoʊtoʊz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "photostatic": {
     "meanings": [
       {
@@ -10237,6 +10420,67 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "pick apples": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摘苹果",
+          "en": "to gather apples from trees"
+        },
+        "sentences": [
+          {
+            "en": "We went to the orchard to pick apples.",
+            "role": "basic",
+            "zh": "我们去果园摘苹果。"
+          },
+          {
+            "en": "Every autumn, the children look forward to picking apples in the backyard.",
+            "role": "ext",
+            "zh": "每年秋天，孩子们都期待在后院摘苹果。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɪk ˈæpəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "pick flowers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摘花；采花",
+          "en": "to pick or gather flowers"
+        },
+        "sentences": [
+          {
+            "en": "The children like to pick flowers in the garden.",
+            "role": "basic",
+            "zh": "孩子们喜欢在花园里摘花。"
+          },
+          {
+            "en": "In many parks, visitors are not allowed to pick flowers.",
+            "role": "ext",
+            "zh": "在许多公园里，游客不允许摘花。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɪk ˈflaʊəz/",
+      "us": "/pɪk ˈflaʊərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "pick up": {
     "meanings": [
@@ -12386,6 +12630,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "planting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "种植；栽种（的行为或活动）",
+          "en": "the act or activity of putting plants or seeds in the ground to grow"
+        },
+        "sentences": [
+          {
+            "en": "Planting trees can help improve the environment.",
+            "role": "basic",
+            "zh": "植树有助于改善环境。"
+          },
+          {
+            "en": "The planting of native flowers along the river has attracted more bees and butterflies.",
+            "role": "ext",
+            "zh": "沿河种植本地花卉吸引了更多蜜蜂和蝴蝶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈplɑːntɪŋ/",
+      "us": "/ˈplæntɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "plaque": {
     "meanings": [
       {
@@ -12714,6 +12989,538 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "play and act": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩；玩耍；参加（游戏或体育活动）",
+          "en": "to take part in a game or activity for enjoyment"
+        },
+        "sentences": [
+          {
+            "en": "The children play in the park after school.",
+            "role": "basic",
+            "zh": "孩子们放学后在公园里玩。"
+          },
+          {
+            "en": "She likes to play tennis with her friends on weekends.",
+            "role": "ext",
+            "zh": "她喜欢周末和朋友们打网球。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "扮演；表演",
+          "en": "to act the part of a character in a play or film"
+        },
+        "sentences": [
+          {
+            "en": "He will play the role of a doctor in the school play.",
+            "role": "basic",
+            "zh": "他将在学校戏剧中扮演医生的角色。"
+          },
+          {
+            "en": "She played the queen in the film and won an award.",
+            "role": "ext",
+            "zh": "她在电影中扮演女王并获奖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "play badminton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打羽毛球",
+          "en": "to take part in the game of badminton"
+        },
+        "sentences": [
+          {
+            "en": "We play badminton every Saturday morning.",
+            "role": "basic",
+            "zh": "我们每周六早上打羽毛球。"
+          },
+          {
+            "en": "She likes to play badminton with her classmates after school.",
+            "role": "ext",
+            "zh": "她喜欢放学后和同学一起打羽毛球。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈbædmɪntən/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play baseball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打棒球",
+          "en": "to take part in the sport of baseball"
+        },
+        "sentences": [
+          {
+            "en": "My brother likes to play baseball on weekends.",
+            "role": "basic",
+            "zh": "我哥哥喜欢在周末打棒球。"
+          },
+          {
+            "en": "The children play baseball in the park after school.",
+            "role": "ext",
+            "zh": "孩子们放学后在公园里打棒球。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈbeɪsbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play basketball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打篮球",
+          "en": "to take part in the game of basketball"
+        },
+        "sentences": [
+          {
+            "en": "We play basketball after school.",
+            "role": "basic",
+            "zh": "我们放学后打篮球。"
+          },
+          {
+            "en": "He plays basketball with his friends every weekend to stay active.",
+            "role": "ext",
+            "zh": "他每个周末都和朋友们打篮球来保持活力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈbæskɪtbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play computer games": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩电脑游戏",
+          "en": "to spend time playing games on a computer"
+        },
+        "sentences": [
+          {
+            "en": "I often play computer games after school.",
+            "role": "basic",
+            "zh": "我放学后经常玩电脑游戏。"
+          },
+          {
+            "en": "Some parents worry that children who play computer games for too long may have trouble focusing on their homework.",
+            "role": "ext",
+            "zh": "一些家长担心，玩电脑游戏时间过长的孩子可能难以集中精力做作业。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ kəmˈpjuːtə ɡeɪmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "play football": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "踢足球",
+          "en": "to take part in the game of football"
+        },
+        "sentences": [
+          {
+            "en": "We play football every Saturday.",
+            "role": "basic",
+            "zh": "我们每周六踢足球。"
+          },
+          {
+            "en": "He used to play football for his school team.",
+            "role": "ext",
+            "zh": "他过去常为校队踢足球。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈfʊtbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play on the street": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在街上玩耍",
+          "en": "to play outdoors on a street"
+        },
+        "sentences": [
+          {
+            "en": "Children should not play on the street because it is dangerous.",
+            "role": "basic",
+            "zh": "孩子们不应该在街上玩耍，因为很危险。"
+          },
+          {
+            "en": "In some neighborhoods, kids still play on the street after school.",
+            "role": "ext",
+            "zh": "在一些社区，孩子们放学后仍然会在街上玩耍。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ɒn ðə striːt/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play ping-pong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打乒乓球",
+          "en": "to play table tennis"
+        },
+        "sentences": [
+          {
+            "en": "We often play ping-pong after school.",
+            "role": "basic",
+            "zh": "我们放学后经常打乒乓球。"
+          },
+          {
+            "en": "Playing ping-pong regularly can improve your reaction speed and coordination.",
+            "role": "ext",
+            "zh": "经常打乒乓球可以提高你的反应速度和协调性。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pleɪ ˈpɪŋ pɒŋ/",
+      "us": "/pleɪ ˈpɪŋ pɔːŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play sports": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进行体育运动；参加运动",
+          "en": "to take part in sports or athletic activities"
+        },
+        "sentences": [
+          {
+            "en": "I play sports with my friends after school.",
+            "role": "basic",
+            "zh": "放学后我和朋友们一起做运动。"
+          },
+          {
+            "en": "Doctors encourage children to play sports regularly to stay healthy.",
+            "role": "ext",
+            "zh": "医生鼓励孩子们经常参加体育运动以保持健康。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pleɪ spɔːts/",
+      "us": "/pleɪ spɔːrts/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "play tennis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打网球",
+          "en": "to take part in the sport of tennis"
+        },
+        "sentences": [
+          {
+            "en": "We play tennis every Saturday morning.",
+            "role": "basic",
+            "zh": "我们每周六早上打网球。"
+          },
+          {
+            "en": "She learned to play tennis when she was a child and still plays competitively.",
+            "role": "ext",
+            "zh": "她小时候学会了打网球，现在仍然参加比赛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈtenɪs/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play the guitar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弹吉他",
+          "en": "to perform music on a guitar"
+        },
+        "sentences": [
+          {
+            "en": "She likes to play the guitar after school.",
+            "role": "basic",
+            "zh": "她喜欢放学后弹吉他。"
+          },
+          {
+            "en": "He learned to play the guitar by watching online videos.",
+            "role": "ext",
+            "zh": "他通过观看在线视频学会了弹吉他。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ðə ɡɪˈtɑːr/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play the piano": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弹钢琴",
+          "en": "to perform music on the piano"
+        },
+        "sentences": [
+          {
+            "en": "She can play the piano very well.",
+            "role": "basic",
+            "zh": "她钢琴弹得很好。"
+          },
+          {
+            "en": "He learned to play the piano when he was a child.",
+            "role": "ext",
+            "zh": "他小时候学过弹钢琴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pleɪ ðə piˈænəʊ/",
+      "us": "/pleɪ ðə piˈænoʊ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play the pipa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弹琵琶",
+          "en": "to play the pipa, a traditional Chinese stringed instrument"
+        },
+        "sentences": [
+          {
+            "en": "She can play the pipa very well.",
+            "role": "basic",
+            "zh": "她琵琶弹得很好。"
+          },
+          {
+            "en": "Learning to play the pipa takes patience and daily practice.",
+            "role": "ext",
+            "zh": "学习弹琵琶需要耐心和每天练习。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ðə ˈpiːpə/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "play the violin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉小提琴；演奏小提琴",
+          "en": "to perform music on the violin"
+        },
+        "sentences": [
+          {
+            "en": "She plays the violin every evening.",
+            "role": "basic",
+            "zh": "她每天晚上拉小提琴。"
+          },
+          {
+            "en": "He learned to play the violin when he was six years old.",
+            "role": "ext",
+            "zh": "他六岁时学会了拉小提琴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ðə ˌvaɪəˈlɪn/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play volleyball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打排球；进行排球运动",
+          "en": "to take part in the sport of volleyball"
+        },
+        "sentences": [
+          {
+            "en": "We play volleyball on the beach every summer.",
+            "role": "basic",
+            "zh": "我们每年夏天都在海滩上打排球。"
+          },
+          {
+            "en": "She used to play volleyball for her school team before she injured her knee.",
+            "role": "ext",
+            "zh": "在膝盖受伤之前，她曾代表校队打排球。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ ˈvɒlibɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "play with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩；摆弄；玩弄",
+          "en": "to touch, move, or use something for fun or without a serious purpose"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing with a ball in the garden.",
+            "role": "basic",
+            "zh": "孩子们正在花园里玩球。"
+          },
+          {
+            "en": "Stop playing with your food and eat your dinner.",
+            "role": "ext",
+            "zh": "别玩弄食物了，快吃晚饭吧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪ wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3a-2024"
+  },
+  "played": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩；玩耍；（play 的过去式和过去分词）",
+          "en": "past tense and past participle of play; took part in an activity for enjoyment"
+        },
+        "sentences": [
+          {
+            "en": "The children played in the park all afternoon.",
+            "role": "basic",
+            "zh": "孩子们整个下午都在公园里玩。"
+          },
+          {
+            "en": "She played a key role in organizing the event.",
+            "role": "ext",
+            "zh": "她在组织这次活动中发挥了关键作用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pleɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "player": {
     "meanings": [
       {
@@ -12776,6 +13583,55 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "playing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比赛；演奏；玩耍（play 的动名词形式）",
+          "en": "the activity of playing a game, sport, or musical instrument; play"
+        },
+        "sentences": [
+          {
+            "en": "Playing football is his favorite hobby.",
+            "role": "basic",
+            "zh": "踢足球是他最喜欢的爱好。"
+          },
+          {
+            "en": "The children spent the afternoon playing in the park.",
+            "role": "ext",
+            "zh": "孩子们在公园里玩了一下午。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "正在玩；正在比赛；正在演奏（play 的现在分词）",
+          "en": "present participle of play: taking part in a game or sport, or performing music"
+        },
+        "sentences": [
+          {
+            "en": "She is playing the piano now.",
+            "role": "basic",
+            "zh": "她现在正在弹钢琴。"
+          },
+          {
+            "en": "The team is playing against a strong opponent tonight.",
+            "role": "ext",
+            "zh": "这支队伍今晚正在与一个强劲的对手比赛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpleɪɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "playmate": {
     "meanings": [
@@ -17826,6 +18682,37 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "practice makes perfect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熟能生巧；多练习就会完美",
+          "en": "used to say that repeated practice leads to skill or perfection"
+        },
+        "sentences": [
+          {
+            "en": "Practice makes perfect, so keep practicing your English every day.",
+            "role": "basic",
+            "zh": "熟能生巧，所以每天坚持练习英语吧。"
+          },
+          {
+            "en": "She believes that practice makes perfect and spends hours refining her piano technique.",
+            "role": "ext",
+            "zh": "她相信熟能生巧，花很多时间精进钢琴技巧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpræktɪs meɪks ˈpɜːfɪkt/",
+      "us": "/ˌpræktɪs meɪks ˈpɜːrfɪkt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "practise": {
     "meanings": [

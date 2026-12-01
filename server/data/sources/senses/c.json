@@ -1352,6 +1352,36 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "canberra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堪培拉（澳大利亚首都）",
+          "en": "the capital city of Australia"
+        },
+        "sentences": [
+          {
+            "en": "Canberra is the capital of Australia.",
+            "role": "basic",
+            "zh": "堪培拉是澳大利亚的首都。"
+          },
+          {
+            "en": "Many important government buildings are located in Canberra.",
+            "role": "ext",
+            "zh": "许多重要的政府建筑位于堪培拉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkænbərə/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "cancel": {
     "meanings": [
       {
@@ -2746,6 +2776,51 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡片；纸牌（card 的复数）",
+          "en": "plural of card; pieces of thick paper or plastic used for games, messages, or identification"
+        },
+        "sentences": [
+          {
+            "en": "We played cards after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们打了牌。"
+          },
+          {
+            "en": "She sent birthday cards to all her friends.",
+            "role": "ext",
+            "zh": "她给所有朋友都寄了生日贺卡。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（card 的第三人称单数）检查证件；要求出示身份证",
+          "en": "third-person singular of card; checks someone's identification"
+        },
+        "sentences": [
+          {
+            "en": "The bouncer cards everyone who looks young.",
+            "role": "ext",
+            "zh": "保安会检查每个看起来年轻的人的身份证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɑːdz/",
+      "us": "/kɑːrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "care": {
     "meanings": [
@@ -5015,6 +5090,36 @@
     "level": "B1",
     "origin": "book:cet6"
   },
+  "cctv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闭路电视（closed-circuit television 的缩写）",
+          "en": "closed-circuit television; a system that sends television signals to monitors for security or monitoring"
+        },
+        "sentences": [
+          {
+            "en": "The building uses CCTV to monitor the entrance.",
+            "role": "basic",
+            "zh": "这栋大楼使用闭路电视监控入口。"
+          },
+          {
+            "en": "Police reviewed the CCTV footage to identify the suspect.",
+            "role": "ext",
+            "zh": "警方查看了闭路电视录像以确认嫌疑人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː siː tiː ˈviː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "seed:jt-g5a"
+  },
   "cd": {
     "meanings": [
       {
@@ -5169,6 +5274,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "celebrating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "庆祝；庆贺",
+          "en": "to do something enjoyable to mark a special occasion or event"
+        },
+        "sentences": [
+          {
+            "en": "They are celebrating her birthday at home.",
+            "role": "basic",
+            "zh": "他们正在家里庆祝她的生日。"
+          },
+          {
+            "en": "The whole town is celebrating after the team won the championship.",
+            "role": "ext",
+            "zh": "球队夺冠后，整个小镇都在庆祝。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈselɪbreɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "celebration": {
     "meanings": [
@@ -11252,6 +11387,37 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "city library": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市立图书馆；城市公共图书馆",
+          "en": "a public library provided by a city for its residents"
+        },
+        "sentences": [
+          {
+            "en": "I often study at the city library on weekends.",
+            "role": "basic",
+            "zh": "我周末经常在市立图书馆学习。"
+          },
+          {
+            "en": "The city library offers free internet access and reading programs for children.",
+            "role": "ext",
+            "zh": "市立图书馆提供免费上网服务和儿童阅读活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɪti ˈlaɪbrəri/",
+      "us": "/ˌsɪti ˈlaɪbreri/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
   "civic": {
     "meanings": [
       {
@@ -12302,6 +12468,187 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "clean my room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫我的房间",
+          "en": "to make my room clean and tidy"
+        },
+        "sentences": [
+          {
+            "en": "I clean my room every Saturday morning.",
+            "role": "basic",
+            "zh": "我每周六早上打扫我的房间。"
+          },
+          {
+            "en": "Before guests arrive, I need to clean my room and put away my clothes.",
+            "role": "ext",
+            "zh": "客人到来之前，我需要打扫我的房间并把衣服收好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kliːn maɪ ruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "clean the door": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清洁门；把门擦干净",
+          "en": "to clean a door; to remove dirt from a door"
+        },
+        "sentences": [
+          {
+            "en": "Please clean the door before the guests arrive.",
+            "role": "basic",
+            "zh": "客人到来之前请把门擦干净。"
+          },
+          {
+            "en": "She used a damp cloth to clean the door and then polished the handle.",
+            "role": "ext",
+            "zh": "她用湿布把门擦干净，然后擦了门把手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kliːn ðə dɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "clean the floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫地板；清洁地面",
+          "en": "to clean the floor, especially by sweeping or mopping"
+        },
+        "sentences": [
+          {
+            "en": "I clean the floor every Saturday morning.",
+            "role": "basic",
+            "zh": "我每周六早上打扫地板。"
+          },
+          {
+            "en": "After the party, we had to clean the floor because there were crumbs everywhere.",
+            "role": "ext",
+            "zh": "聚会结束后，我们不得不打扫地板，因为到处都是碎屑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kliːn ðə flɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "clean the room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫房间；整理房间",
+          "en": "to make a room clean and tidy"
+        },
+        "sentences": [
+          {
+            "en": "I clean the room every Saturday morning.",
+            "role": "basic",
+            "zh": "我每周六早上打扫房间。"
+          },
+          {
+            "en": "Before the guests arrived, we cleaned the room and put everything in order.",
+            "role": "ext",
+            "zh": "客人到达之前，我们打扫了房间，并把所有东西整理好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kliːn ðə ruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "clean the window": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擦窗户；清洁窗户",
+          "en": "to make a window clean by wiping or washing it"
+        },
+        "sentences": [
+          {
+            "en": "I clean the window every Saturday morning.",
+            "role": "basic",
+            "zh": "我每周六早上擦窗户。"
+          },
+          {
+            "en": "She cleaned the window with a wet cloth and some glass cleaner.",
+            "role": "ext",
+            "zh": "她用湿布和一些玻璃清洁剂擦了窗户。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kliːn ðə ˈwɪndəʊ/",
+      "us": "/kliːn ðə ˈwɪndoʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "cleaned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫；清洁（clean 的过去式和过去分词）",
+          "en": "past tense and past participle of clean; made clean or free from dirt"
+        },
+        "sentences": [
+          {
+            "en": "She cleaned the kitchen after dinner.",
+            "role": "basic",
+            "zh": "晚饭后她打扫了厨房。"
+          },
+          {
+            "en": "The windows were cleaned thoroughly before the guests arrived.",
+            "role": "ext",
+            "zh": "客人到来之前，窗户被彻底擦干净了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kliːnd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "cleaner": {
     "meanings": [
@@ -13755,6 +14102,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "clothes shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "服装店；卖衣服的商店",
+          "en": "a shop that sells clothes"
+        },
+        "sentences": [
+          {
+            "en": "She bought a new dress at the clothes shop.",
+            "role": "basic",
+            "zh": "她在服装店买了一条新连衣裙。"
+          },
+          {
+            "en": "The clothes shop on the corner is having a sale this weekend.",
+            "role": "ext",
+            "zh": "街角的服装店这个周末在打折促销。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkləʊðz ʃɒp/",
+      "us": "/ˈkloʊðz ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "clothing": {
     "meanings": [
       {
@@ -14270,6 +14648,37 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "cn tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加拿大国家电视塔（位于多伦多）",
+          "en": "a tall tower in Toronto, Canada, used for telecommunications and tourism"
+        },
+        "sentences": [
+          {
+            "en": "The CN Tower is one of the tallest buildings in the world.",
+            "role": "basic",
+            "zh": "加拿大国家电视塔是世界上最高的建筑之一。"
+          },
+          {
+            "en": "Visitors can enjoy a panoramic view of Toronto from the CN Tower.",
+            "role": "ext",
+            "zh": "游客可以从加拿大国家电视塔欣赏多伦多的全景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː ˈen ˈtaʊə/",
+      "us": "/ˌsiː ˈen ˈtaʊər/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "coach": {
     "meanings": [
@@ -15950,6 +16359,157 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "collect maps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收集地图",
+          "en": "to gather or collect maps, often as a hobby or for a purpose"
+        },
+        "sentences": [
+          {
+            "en": "He likes to collect maps from different countries.",
+            "role": "basic",
+            "zh": "他喜欢收集不同国家的地图。"
+          },
+          {
+            "en": "Before the trip, they collected maps of the region to plan their route.",
+            "role": "ext",
+            "zh": "旅行前，他们收集了该地区的地图来规划路线。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈlekt mæps/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "collect picture cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收集图片卡；收集图画卡片",
+          "en": "to gather or accumulate picture cards, often as a hobby or activity"
+        },
+        "sentences": [
+          {
+            "en": "Many children like to collect picture cards of animals.",
+            "role": "basic",
+            "zh": "许多孩子喜欢收集动物图片卡。"
+          },
+          {
+            "en": "She has been collecting picture cards since she was in primary school, and now she has hundreds of them.",
+            "role": "ext",
+            "zh": "她从小学起就开始收集图片卡，现在已经有几百张了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈlekt ˈpɪktʃər kɑːrdz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "collect stamps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "集邮；收集邮票",
+          "en": "to collect postage stamps as a hobby"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather likes to collect stamps from different countries.",
+            "role": "basic",
+            "zh": "我祖父喜欢收集来自不同国家的邮票。"
+          },
+          {
+            "en": "She started to collect stamps when she was a child, and now she has a large collection.",
+            "role": "ext",
+            "zh": "她小时候就开始集邮，现在已经有大量的收藏。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈlekt stæmps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "collect toy cars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收集玩具汽车",
+          "en": "to gather and keep toy cars as a hobby or collection"
+        },
+        "sentences": [
+          {
+            "en": "My brother likes to collect toy cars.",
+            "role": "basic",
+            "zh": "我弟弟喜欢收集玩具汽车。"
+          },
+          {
+            "en": "She has been collecting toy cars since she was a child, and now she owns over two hundred.",
+            "role": "ext",
+            "zh": "她从小就收集玩具汽车，现在拥有两百多辆。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈlekt tɔɪ kɑːz/",
+      "us": "/kəˈlekt tɔɪ kɑːrz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "collecting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收集；收藏",
+          "en": "the activity of collecting things, especially as a hobby"
+        },
+        "sentences": [
+          {
+            "en": "Collecting stamps is his favorite hobby.",
+            "role": "basic",
+            "zh": "收集邮票是他最喜欢的爱好。"
+          },
+          {
+            "en": "The museum focuses on collecting and preserving local art.",
+            "role": "ext",
+            "zh": "这家博物馆专注于收集和保护当地艺术品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈlektɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "collection": {
     "meanings": [
       {
@@ -17179,6 +17739,37 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "comic book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漫画书；连环画册",
+          "en": "a book or magazine that tells a story using comic strips or sequential art"
+        },
+        "sentences": [
+          {
+            "en": "He bought a comic book at the bookstore.",
+            "role": "basic",
+            "zh": "他在书店买了一本漫画书。"
+          },
+          {
+            "en": "The library has a large collection of comic books for young readers.",
+            "role": "ext",
+            "zh": "这家图书馆有大量适合年轻读者的漫画书。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒmɪk bʊk/",
+      "us": "/ˈkɑːmɪk bʊk/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
   },
   "comma": {
     "meanings": [
@@ -27254,6 +27845,66 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cook breakfast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做早餐；烹饪早餐",
+          "en": "to prepare the morning meal by cooking"
+        },
+        "sentences": [
+          {
+            "en": "I cook breakfast for my family every morning.",
+            "role": "basic",
+            "zh": "我每天早上为家人做早餐。"
+          },
+          {
+            "en": "She was too busy to cook breakfast, so she grabbed a coffee on the way to work.",
+            "role": "ext",
+            "zh": "她太忙了没时间做早餐，所以在上班路上买了杯咖啡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʊk ˈbrekfəst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "cook meals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做饭；烹饪饭菜",
+          "en": "to prepare meals by cooking"
+        },
+        "sentences": [
+          {
+            "en": "I cook meals for my family every day.",
+            "role": "basic",
+            "zh": "我每天为家人做饭。"
+          },
+          {
+            "en": "Learning to cook meals from scratch can save money and improve your health.",
+            "role": "ext",
+            "zh": "学习从头开始做饭可以省钱并改善健康。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʊk miːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "cooker": {
     "meanings": [
       {
@@ -29511,6 +30162,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "count to ten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数到十（常用于让自己冷静下来）",
+          "en": "to count numbers up to ten, often as a way to calm down"
+        },
+        "sentences": [
+          {
+            "en": "When you feel angry, count to ten before you speak.",
+            "role": "basic",
+            "zh": "当你感到生气时，说话前先数到十。"
+          },
+          {
+            "en": "She took a deep breath and counted to ten to control her temper.",
+            "role": "ext",
+            "zh": "她深吸一口气，数到十来控制自己的脾气。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaʊnt tə ten/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "countenance": {
     "meanings": [
       {
@@ -30617,6 +31298,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "cpc founding day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中国共产党成立纪念日（7月1日）",
+          "en": "the day commemorating the founding of the Communist Party of China, observed on July 1"
+        },
+        "sentences": [
+          {
+            "en": "CPC Founding Day is commemorated on July 1 every year.",
+            "role": "basic",
+            "zh": "中国共产党成立纪念日每年7月1日纪念。"
+          },
+          {
+            "en": "The school held a history exhibition to mark CPC Founding Day.",
+            "role": "ext",
+            "zh": "学校举办了一场历史展览来纪念中国共产党成立纪念日。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː piː ˈsiː ˈfaʊndɪŋ deɪ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "crab": {
     "meanings": [
@@ -32812,6 +33523,37 @@
     "topic": "education",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "cross the street": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过马路；横穿街道",
+          "en": "to go from one side of a street to the other"
+        },
+        "sentences": [
+          {
+            "en": "Look both ways before you cross the street.",
+            "role": "basic",
+            "zh": "过马路前要左右看。"
+          },
+          {
+            "en": "The children were taught how to cross the street safely.",
+            "role": "ext",
+            "zh": "孩子们被教导如何安全地过马路。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/krɒs ðə striːt/",
+      "us": "/krɔːs ðə striːt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "crossing": {
     "meanings": [
@@ -35395,6 +36137,66 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cut rice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "割稻；收割水稻",
+          "en": "to cut and gather rice, especially during harvest"
+        },
+        "sentences": [
+          {
+            "en": "Farmers cut rice in the fields in autumn.",
+            "role": "basic",
+            "zh": "秋天，农民们在田里割稻。"
+          },
+          {
+            "en": "In many rural areas, families still cut rice by hand during the harvest season.",
+            "role": "ext",
+            "zh": "在许多农村地区，收获季节里家庭仍然手工割稻。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʌt raɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "cut the cake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切蛋糕（尤指庆祝时）",
+          "en": "to cut a cake, especially to celebrate an occasion"
+        },
+        "sentences": [
+          {
+            "en": "At the birthday party, she cut the cake and shared it with everyone.",
+            "role": "basic",
+            "zh": "在生日聚会上，她切了蛋糕并分给大家。"
+          },
+          {
+            "en": "After the wedding ceremony, the couple cut the cake together as their guests applauded.",
+            "role": "ext",
+            "zh": "婚礼仪式后，这对新人在宾客的掌声中一起切蛋糕。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʌt ðə keɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "cut up": {
     "meanings": [

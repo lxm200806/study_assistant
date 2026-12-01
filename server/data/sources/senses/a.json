@@ -144,6 +144,66 @@
     "level": "A2",
     "origin": "seed:pep-g4a-2025"
   },
+  "a minute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一分钟；片刻",
+          "en": "a period of 60 seconds; a very short time"
+        },
+        "sentences": [
+          {
+            "en": "Please wait a minute.",
+            "role": "basic",
+            "zh": "请等一分钟。"
+          },
+          {
+            "en": "The meeting will start in a minute.",
+            "role": "ext",
+            "zh": "会议一分钟后开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈmɪnɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
+  "a sandwich": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三明治（两片面包中间夹有食物）",
+          "en": "a food consisting of two slices of bread with other food between them"
+        },
+        "sentences": [
+          {
+            "en": "I had a cheese sandwich for lunch.",
+            "role": "basic",
+            "zh": "我午餐吃了一个奶酪三明治。"
+          },
+          {
+            "en": "She packed a sandwich and an apple for the trip.",
+            "role": "ext",
+            "zh": "她为这次出行带了一个三明治和一个苹果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsænwɪtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
   "a.m.": {
     "meanings": [
       {
@@ -3343,6 +3403,37 @@
     "contentType": "function",
     "origin": "word-atlas"
   },
+  "across the road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在马路对面；在道路的另一边",
+          "en": "on the opposite side of the road"
+        },
+        "sentences": [
+          {
+            "en": "The bank is across the road from the school.",
+            "role": "basic",
+            "zh": "银行在学校马路对面。"
+          },
+          {
+            "en": "She waved to me from across the road.",
+            "role": "ext",
+            "zh": "她从马路对面朝我挥手。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkrɒs ðə rəʊd/",
+      "us": "/əˈkrɔːs ðə roʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "act": {
     "meanings": [
       {
@@ -3373,6 +3464,66 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "act in drama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在戏剧中表演；参演戏剧",
+          "en": "to perform in a play or drama"
+        },
+        "sentences": [
+          {
+            "en": "She likes to act in drama at school.",
+            "role": "basic",
+            "zh": "她喜欢在学校参演戏剧。"
+          },
+          {
+            "en": "He has acted in several dramas since he joined the theater club.",
+            "role": "ext",
+            "zh": "自从加入戏剧社以来，他已经参演了好几部戏剧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ækt ɪn ˈdrɑːmə/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "act out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表演出来；用动作表达（想法或情绪）",
+          "en": "to perform something through actions, often to express an idea or feeling"
+        },
+        "sentences": [
+          {
+            "en": "The children acted out the story in class.",
+            "role": "basic",
+            "zh": "孩子们在课堂上把故事表演了出来。"
+          },
+          {
+            "en": "He acted out his anger instead of talking about it.",
+            "role": "ext",
+            "zh": "他没有用语言表达愤怒，而是用动作发泄出来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌækt ˈaʊt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "action": {
     "meanings": [
@@ -3497,6 +3648,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "actively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "积极地；活跃地",
+          "en": "in a way that involves doing things or taking part with energy"
+        },
+        "sentences": [
+          {
+            "en": "She actively takes part in class discussions.",
+            "role": "basic",
+            "zh": "她积极参与课堂讨论。"
+          },
+          {
+            "en": "The company is actively looking for ways to reduce waste.",
+            "role": "ext",
+            "zh": "这家公司正在积极寻找减少浪费的方法。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæktɪvli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g5b"
+  },
   "activity": {
     "meanings": [
       {
@@ -3527,6 +3708,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "activity book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "活动手册；活动书（尤指供儿童做练习、游戏或活动的书）",
+          "en": "a book containing exercises, games, or activities, especially for children"
+        },
+        "sentences": [
+          {
+            "en": "The teacher gave each child an activity book for the summer holiday.",
+            "role": "basic",
+            "zh": "老师给每个孩子发了一本暑假活动手册。"
+          },
+          {
+            "en": "This activity book is designed to help young learners practise English through puzzles and games.",
+            "role": "ext",
+            "zh": "这本活动书旨在通过拼图和游戏帮助低龄学习者练习英语。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ækˈtɪvəti bʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "actor": {
     "meanings": [
@@ -8759,6 +8970,36 @@
     "level": "B2",
     "origin": "book:cet6"
   },
+  "alaska": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿拉斯加（美国的一个州，位于北美洲西北端）",
+          "en": "a state of the United States in northwestern North America"
+        },
+        "sentences": [
+          {
+            "en": "Alaska is the largest state in the United States.",
+            "role": "basic",
+            "zh": "阿拉斯加是美国面积最大的州。"
+          },
+          {
+            "en": "Many tourists visit Alaska to see its glaciers and wildlife.",
+            "role": "ext",
+            "zh": "许多游客去阿拉斯加观看冰川和野生动物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈlæskə/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "album": {
     "meanings": [
       {
@@ -11063,6 +11304,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是（be 动词第一人称单数现在时形式，用于 I 之后）",
+          "en": "first-person singular present of be, used with I"
+        },
+        "sentences": [
+          {
+            "en": "I am a student.",
+            "role": "basic",
+            "zh": "我是一名学生。"
+          },
+          {
+            "en": "I am not sure whether I am ready for the exam.",
+            "role": "ext",
+            "zh": "我不确定自己是否准备好考试了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
   },
   "amalgamate": {
     "meanings": [
@@ -18578,6 +18849,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "art club": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美术社团；艺术俱乐部",
+          "en": "a group or club where people meet to do art activities"
+        },
+        "sentences": [
+          {
+            "en": "She joined the art club at school.",
+            "role": "basic",
+            "zh": "她加入了学校的美术社团。"
+          },
+          {
+            "en": "The art club meets every Friday afternoon to draw and paint.",
+            "role": "ext",
+            "zh": "美术社团每周五下午聚会画画。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːt klʌb/",
+      "us": "/ˈɑːrt klʌb/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "artery": {
     "meanings": [
       {
@@ -19372,6 +19674,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "asks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；提问",
+          "en": "to say something in order to get information"
+        },
+        "sentences": [
+          {
+            "en": "She asks the teacher a question.",
+            "role": "basic",
+            "zh": "她向老师问了一个问题。"
+          },
+          {
+            "en": "He often asks his classmates for help when he doesn't understand the homework.",
+            "role": "ext",
+            "zh": "当他不懂作业时，他经常向同学求助。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑːsks/",
+      "us": "/æsks/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "asleep": {
     "meanings": [
@@ -21093,6 +21426,37 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "at home": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在家；在家里",
+          "en": "in or into one's own home"
+        },
+        "sentences": [
+          {
+            "en": "I usually stay at home on Sunday mornings.",
+            "role": "basic",
+            "zh": "星期天上午我通常待在家里。"
+          },
+          {
+            "en": "She felt more relaxed at home than in the office.",
+            "role": "ext",
+            "zh": "她觉得在家比在办公室更放松。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ət ˈhəʊm/",
+      "us": "/ət ˈhoʊm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "at last": {
     "meanings": [
       {
@@ -21140,6 +21504,36 @@
     "topic": "thinking",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "at night": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在夜间；在晚上",
+          "en": "during the night; at night"
+        },
+        "sentences": [
+          {
+            "en": "The stars are bright at night.",
+            "role": "basic",
+            "zh": "夜晚星星很亮。"
+          },
+          {
+            "en": "Some animals hunt at night to avoid the heat of the day.",
+            "role": "ext",
+            "zh": "有些动物在夜间捕猎以避开白天的炎热。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ət naɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "at once": {
     "meanings": [
@@ -21230,6 +21624,36 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "ate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃（eat 的过去式）",
+          "en": "past tense of eat; consumed food"
+        },
+        "sentences": [
+          {
+            "en": "She ate an apple for breakfast.",
+            "role": "basic",
+            "zh": "她早餐吃了一个苹果。"
+          },
+          {
+            "en": "By the time we arrived, they had already ate dinner and were watching TV.",
+            "role": "ext",
+            "zh": "我们到达时，他们已经吃过晚饭，正在看电视。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/et/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "athlete": {
     "meanings": [

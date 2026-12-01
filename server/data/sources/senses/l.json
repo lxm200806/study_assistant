@@ -220,6 +220,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "labour day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "劳动节（尤指五一国际劳动节；在美国也常指九月的劳工节）",
+          "en": "a holiday honoring workers, especially May Day in many countries or Labor Day in September in the US"
+        },
+        "sentences": [
+          {
+            "en": "Labour Day is a public holiday in many countries.",
+            "role": "basic",
+            "zh": "劳动节在许多国家是公共假日。"
+          },
+          {
+            "en": "The factory closed for Labour Day, and most workers spent the day with their families.",
+            "role": "ext",
+            "zh": "工厂在劳动节放假，大多数工人与家人一起度过了这一天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈleɪbə deɪ/",
+      "us": "/ˈleɪbər deɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "labourer": {
     "meanings": [
       {
@@ -1167,6 +1198,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "language lab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "语言实验室（配备录音、视听设备供语言学习的教室）",
+          "en": "a room equipped with audio and visual equipment for learning languages"
+        },
+        "sentences": [
+          {
+            "en": "We practice listening and speaking in the language lab.",
+            "role": "basic",
+            "zh": "我们在语言实验室里练习听力和口语。"
+          },
+          {
+            "en": "The university has upgraded its language lab with new headsets and interactive software.",
+            "role": "ext",
+            "zh": "这所大学用新的耳机和互动软件升级了语言实验室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlæŋɡwɪdʒ læb/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "languid": {
     "meanings": [
       {
@@ -2038,6 +2099,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "laughed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笑；发笑（laugh 的过去式和过去分词）",
+          "en": "past tense and past participle of laugh; to make sounds and movements that show you are happy or think something is funny"
+        },
+        "sentences": [
+          {
+            "en": "She laughed at the funny story.",
+            "role": "basic",
+            "zh": "她听了那个有趣的故事笑了。"
+          },
+          {
+            "en": "Everyone laughed when he told the joke, but I didn't understand why it was so funny.",
+            "role": "ext",
+            "zh": "他讲那个笑话时大家都笑了，但我不明白为什么那么好笑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɑːft/",
+      "us": "/læft/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "laughter": {
     "meanings": [
@@ -5338,6 +5430,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "licked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舔；舔舐（lick 的过去式和过去分词）",
+          "en": "past tense and past participle of lick; to move the tongue over something"
+        },
+        "sentences": [
+          {
+            "en": "The dog licked my hand.",
+            "role": "basic",
+            "zh": "那只狗舔了我的手。"
+          },
+          {
+            "en": "She licked the stamp and stuck it on the envelope.",
+            "role": "ext",
+            "zh": "她舔了舔邮票，把它贴在信封上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/lɪkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "lid": {
     "meanings": [
       {
@@ -6400,6 +6522,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lincoln": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "林肯（常指美国第16任总统亚伯拉罕·林肯；也指英国林肯市）",
+          "en": "Lincoln, especially Abraham Lincoln, the 16th US president, or the city of Lincoln in England"
+        },
+        "sentences": [
+          {
+            "en": "Abraham Lincoln was the 16th president of the United States.",
+            "role": "basic",
+            "zh": "亚伯拉罕·林肯是美国第16任总统。"
+          },
+          {
+            "en": "The Lincoln Memorial in Washington, D.C. honors Abraham Lincoln.",
+            "role": "ext",
+            "zh": "华盛顿特区的林肯纪念堂是为了纪念亚伯拉罕·林肯而建的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɪŋkən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "line": {
     "meanings": [
       {
@@ -6999,6 +7151,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "listen and do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听并做；听指令做动作（常用于课堂活动）",
+          "en": "to listen to instructions and then perform the corresponding actions, often used as a classroom activity"
+        },
+        "sentences": [
+          {
+            "en": "The teacher says, \"Listen and do,\" and the students follow her instructions.",
+            "role": "basic",
+            "zh": "老师说“听并做”，学生们按照她的指令做动作。"
+          },
+          {
+            "en": "In the warm-up activity, children listen and do: they touch their noses when they hear \"nose.\"",
+            "role": "ext",
+            "zh": "在热身活动中，孩子们听指令做动作：听到“nose”时就摸自己的鼻子。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɪsən ənd duː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
   "listen to": {
     "meanings": [
       {
@@ -7022,6 +7204,36 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "listened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听；倾听（listen 的过去式和过去分词）",
+          "en": "past tense and past participle of listen; to pay attention to sound or to someone speaking"
+        },
+        "sentences": [
+          {
+            "en": "She listened to music after dinner.",
+            "role": "basic",
+            "zh": "晚饭后她听了音乐。"
+          },
+          {
+            "en": "He listened carefully to the teacher's explanation and took notes.",
+            "role": "ext",
+            "zh": "他认真听了老师的讲解并做了笔记。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɪsənd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "listener": {
     "meanings": [
@@ -7054,6 +7266,36 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "listening to music": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听音乐",
+          "en": "the activity of listening to music"
+        },
+        "sentences": [
+          {
+            "en": "I enjoy listening to music after school.",
+            "role": "basic",
+            "zh": "放学后我喜欢听音乐。"
+          },
+          {
+            "en": "Listening to music can help reduce stress and improve concentration.",
+            "role": "ext",
+            "zh": "听音乐有助于减轻压力、提高注意力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɪsənɪŋ tə ˈmjuːzɪk/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "listless": {
     "meanings": [
@@ -8972,6 +9214,68 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "longan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "龙眼；桂圆",
+          "en": "a small round tropical fruit with a sweet, juicy white flesh and a hard brown shell"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bag of longans at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一袋龙眼。"
+          },
+          {
+            "en": "Longan is often eaten fresh or used in Chinese desserts and soups.",
+            "role": "ext",
+            "zh": "龙眼通常鲜食，也常用于中式甜点和汤品中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɒŋɡən/",
+      "us": "/ˈlɔːŋɡən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
+  },
+  "longer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更长的；较长的（long 的比较级）",
+          "en": "comparative of long: having greater length or duration"
+        },
+        "sentences": [
+          {
+            "en": "This bridge is longer than that one.",
+            "role": "basic",
+            "zh": "这座桥比那座桥更长。"
+          },
+          {
+            "en": "The meeting took longer than we expected because more people joined the discussion.",
+            "role": "ext",
+            "zh": "会议比我们预期的开得更久，因为更多人加入了讨论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɒŋɡə/",
+      "us": "/ˈlɔːŋɡər/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "longevity": {
     "meanings": [
       {
@@ -9171,6 +9475,37 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "look at the picture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看图片；观察图片",
+          "en": "to direct your eyes toward a picture in order to see or examine it"
+        },
+        "sentences": [
+          {
+            "en": "Look at the picture and tell me what you see.",
+            "role": "basic",
+            "zh": "看这张图片，告诉我你看到了什么。"
+          },
+          {
+            "en": "If you look at the picture carefully, you will notice a small boat in the background.",
+            "role": "ext",
+            "zh": "如果你仔细看这张图片，你会注意到背景里有一艘小船。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lʊk æt ðə ˈpɪktʃə/",
+      "us": "/lʊk æt ðə ˈpɪktʃər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "look for": {
     "meanings": [
@@ -9817,6 +10152,37 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "lots of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许多；大量",
+          "en": "a large amount or number of something"
+        },
+        "sentences": [
+          {
+            "en": "There are lots of books on the shelf.",
+            "role": "basic",
+            "zh": "书架上有许多书。"
+          },
+          {
+            "en": "She spends lots of time practicing the piano every day.",
+            "role": "ext",
+            "zh": "她每天花大量时间练习钢琴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɒts ɒv/",
+      "us": "/lɑːts əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "lottery": {
     "meanings": [
@@ -11172,6 +11538,37 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "lychee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "荔枝；荔枝树",
+          "en": "a small sweet fruit with a rough red skin and white flesh, or the tree that produces it"
+        },
+        "sentences": [
+          {
+            "en": "I bought a bag of fresh lychees at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一袋新鲜荔枝。"
+          },
+          {
+            "en": "Lychee is often eaten fresh, but it can also be used in desserts and drinks.",
+            "role": "ext",
+            "zh": "荔枝通常鲜食，但也可用于甜点和饮品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌlaɪˈtʃiː/",
+      "us": "/ˈlaɪtʃiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "lyric": {
     "meanings": [

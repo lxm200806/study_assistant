@@ -200,6 +200,11 @@ export const bookCodeParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64)
 })
 
+export const bookUnitParamsSchema = z.object({
+  code: z.string().trim().min(1, '缺少词书编码').max(64),
+  unitId: z.string().trim().min(1, '缺少单元 ID').max(120)
+})
+
 export const reviewQuerySchema = z.object({
   type: wordTypeSchema.optional(),
   bookCode: z.string().trim().min(1).max(64).optional(),
@@ -293,7 +298,7 @@ export const randomCountQuerySchema = z.object({
 })
 
 export const globalMapQuerySchema = z.object({
-  limit: z.coerce.number().int().min(1).max(12_000).default(8000)
+  limit: z.coerce.number().int().min(1).max(20_000).default(20_000)
 })
 
 export const dueCountQuerySchema = z.object({
@@ -520,6 +525,7 @@ export type ScreeningQueueQuery = z.infer<typeof screeningQueueQuerySchema>
 export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>
 export type ChineseTodayQuery = z.infer<typeof chineseTodayQuerySchema>
 export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
+export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>
 export type HistoryQuery = z.infer<typeof historyQuerySchema>
 export type QuizWordsQuery = z.infer<typeof quizWordsQuerySchema>

@@ -11726,6 +11726,36 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "dining hall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "餐厅；食堂",
+          "en": "a large room or building where meals are served and eaten, especially in a school, college, or other institution"
+        },
+        "sentences": [
+          {
+            "en": "Students usually have lunch in the dining hall.",
+            "role": "basic",
+            "zh": "学生们通常在食堂吃午饭。"
+          },
+          {
+            "en": "The dining hall was crowded with visitors during the conference.",
+            "role": "ext",
+            "zh": "会议期间，餐厅里挤满了来访者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnɪŋ hɔːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "dining room": {
     "meanings": [
       {
@@ -14776,6 +14806,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "disneyland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪士尼乐园（主题公园）",
+          "en": "a large theme park based on Disney characters and stories"
+        },
+        "sentences": [
+          {
+            "en": "We took our children to Disneyland last summer.",
+            "role": "basic",
+            "zh": "去年夏天我们带孩子们去了迪士尼乐园。"
+          },
+          {
+            "en": "Disneyland attracts millions of visitors from around the world every year.",
+            "role": "ext",
+            "zh": "迪士尼乐园每年吸引数百万来自世界各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪzniˌlænd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "disobey": {
     "meanings": [
       {
@@ -17584,6 +17644,221 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "do homework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做作业",
+          "en": "to complete schoolwork assigned to be done outside class"
+        },
+        "sentences": [
+          {
+            "en": "I do my homework after dinner every day.",
+            "role": "basic",
+            "zh": "我每天晚饭后做作业。"
+          },
+          {
+            "en": "She always does her homework carefully before watching TV.",
+            "role": "ext",
+            "zh": "她总是在看电视前认真做作业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/duː ˈhəʊmwɜːk/",
+      "us": "/duː ˈhoʊmwɜːrk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "do housework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做家务",
+          "en": "to do the regular work of cleaning and taking care of a home"
+        },
+        "sentences": [
+          {
+            "en": "I do housework every Saturday morning.",
+            "role": "basic",
+            "zh": "我每周六早上做家务。"
+          },
+          {
+            "en": "They share the housework so that neither of them has to do all the cleaning alone.",
+            "role": "ext",
+            "zh": "他们分担家务，这样谁都不用独自承担所有清洁工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌduː ˈhaʊswɜːk/",
+      "us": "/ˌduː ˈhaʊswɜːrk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "do kung fu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "练功夫；练习武术",
+          "en": "to practice kung fu; to do martial arts"
+        },
+        "sentences": [
+          {
+            "en": "He does kung fu every morning.",
+            "role": "basic",
+            "zh": "他每天早上练功夫。"
+          },
+          {
+            "en": "She has been doing kung fu since she was a child, and it has made her stronger and more confident.",
+            "role": "ext",
+            "zh": "她从小就练功夫，这让她更强壮也更自信。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/duː ˌkʌŋ ˈfuː/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "do morning exercises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做早操",
+          "en": "to do physical exercises in the morning"
+        },
+        "sentences": [
+          {
+            "en": "I do morning exercises every day.",
+            "role": "basic",
+            "zh": "我每天做早操。"
+          },
+          {
+            "en": "Doing morning exercises regularly can help you stay healthy.",
+            "role": "ext",
+            "zh": "经常做早操有助于保持健康。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/duː ˈmɔːnɪŋ ˈeksəsaɪzɪz/",
+      "us": "/duː ˈmɔːrnɪŋ ˈeksərsaɪzɪz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "do tasks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做任务；执行任务",
+          "en": "to perform or complete tasks"
+        },
+        "sentences": [
+          {
+            "en": "I need to do tasks before the meeting.",
+            "role": "basic",
+            "zh": "我需要在会议前完成任务。"
+          },
+          {
+            "en": "She does tasks efficiently and rarely misses a deadline.",
+            "role": "ext",
+            "zh": "她执行任务效率很高，很少错过截止日期。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/duː tɑːsks/",
+      "us": "/duː tæsks/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "do the high jump": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参加跳高（比赛或项目）",
+          "en": "to take part in the high jump event"
+        },
+        "sentences": [
+          {
+            "en": "She is going to do the high jump at the school sports meeting.",
+            "role": "basic",
+            "zh": "她将在学校运动会上参加跳高。"
+          },
+          {
+            "en": "He decided to do the high jump instead of the long jump this year.",
+            "role": "ext",
+            "zh": "今年他决定参加跳高而不是跳远。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/duː ðə haɪ dʒʌmp/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "do the long jump": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参加跳远（比赛或项目）",
+          "en": "to take part in the long jump event"
+        },
+        "sentences": [
+          {
+            "en": "She will do the long jump at the school sports meeting.",
+            "role": "basic",
+            "zh": "她将在学校运动会上参加跳远。"
+          },
+          {
+            "en": "He decided to do the long jump instead of the high jump this year.",
+            "role": "ext",
+            "zh": "今年他决定参加跳远而不是跳高。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/duː ðə ˈlɒŋ dʒʌmp/",
+      "us": "/duː ðə ˈlɔːŋ dʒʌmp/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "dock": {
     "meanings": [
       {
@@ -17870,6 +18145,36 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "doing morning exercises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做早操；进行晨间锻炼",
+          "en": "the activity of doing physical exercises in the morning"
+        },
+        "sentences": [
+          {
+            "en": "Doing morning exercises helps me stay healthy.",
+            "role": "basic",
+            "zh": "做早操有助于我保持健康。"
+          },
+          {
+            "en": "She makes a habit of doing morning exercises before breakfast.",
+            "role": "ext",
+            "zh": "她养成了早餐前做早操的习惯。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈduːɪŋ ˈmɔːrnɪŋ ˈeksərsaɪzɪz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "dole": {
     "meanings": [
       {
@@ -17964,6 +18269,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "dolls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩具娃娃；洋娃娃（doll 的复数）",
+          "en": "plural of doll: small models of human beings, especially children's toys"
+        },
+        "sentences": [
+          {
+            "en": "The little girl has three dolls on her bed.",
+            "role": "basic",
+            "zh": "这个小女孩的床上有三个洋娃娃。"
+          },
+          {
+            "en": "The museum displays dolls dressed in traditional costumes from different countries.",
+            "role": "ext",
+            "zh": "博物馆展出了穿着不同国家传统服饰的洋娃娃。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɒlz/",
+      "us": "/dɑːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "dolphin": {
     "meanings": [
@@ -19507,6 +19843,36 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "dragon fruit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火龙果；一种外皮呈粉红色或黄色、带绿色鳞片状突起的热带水果，果肉多为白色或红色，内含黑色小籽。",
+          "en": "a tropical fruit with pink or yellow skin and green scaly spikes, usually white or red flesh, and tiny black seeds."
+        },
+        "sentences": [
+          {
+            "en": "I bought a dragon fruit at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一个火龙果。"
+          },
+          {
+            "en": "Dragon fruit is often served chilled in fruit salads or smoothies.",
+            "role": "ext",
+            "zh": "火龙果常被冷藏后用于水果沙拉或冰沙中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdræɡən fruːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "dragonfly": {
     "meanings": [
       {
@@ -19739,6 +20105,36 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "drank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喝（drink 的过去式）",
+          "en": "past tense of drink; took liquid into the mouth and swallowed it"
+        },
+        "sentences": [
+          {
+            "en": "She drank a glass of water after running.",
+            "role": "basic",
+            "zh": "她跑步后喝了一杯水。"
+          },
+          {
+            "en": "He drank too much coffee and couldn't sleep.",
+            "role": "ext",
+            "zh": "他喝了太多咖啡，睡不着觉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dræŋk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "drape": {
     "meanings": [
       {
@@ -19892,6 +20288,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "draw cartoons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "画卡通画；画漫画",
+          "en": "to draw cartoons or comic pictures"
+        },
+        "sentences": [
+          {
+            "en": "She likes to draw cartoons in her free time.",
+            "role": "basic",
+            "zh": "她喜欢在空闲时间画卡通画。"
+          },
+          {
+            "en": "The students were asked to draw cartoons to illustrate the story.",
+            "role": "ext",
+            "zh": "学生们被要求画卡通画来说明这个故事。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/drɔː kɑːrˈtuːnz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "drawback": {
     "meanings": [
@@ -20427,6 +20853,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "drinking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "饮酒；喝水；饮用",
+          "en": "the act or habit of consuming alcohol or other drinks"
+        },
+        "sentences": [
+          {
+            "en": "Drinking enough water is important for your health.",
+            "role": "basic",
+            "zh": "喝足够的水对健康很重要。"
+          },
+          {
+            "en": "The doctor advised him to reduce his drinking.",
+            "role": "ext",
+            "zh": "医生建议他减少饮酒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdrɪŋkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "drip": {
     "meanings": [

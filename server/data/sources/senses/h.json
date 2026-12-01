@@ -185,6 +185,86 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "had": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有；拥有（have 的过去式和过去分词）",
+          "en": "past tense and past participle of have, meaning to possess or own"
+        },
+        "sentences": [
+          {
+            "en": "She had a new bike last year.",
+            "role": "basic",
+            "zh": "她去年有一辆新自行车。"
+          },
+          {
+            "en": "By the time we arrived, they had already finished dinner.",
+            "role": "ext",
+            "zh": "我们到达时，他们已经吃完晚饭了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "经历；进行；吃或喝（have 的过去式和过去分词）",
+          "en": "past tense and past participle of have, used for experiences, meals, or activities"
+        },
+        "sentences": [
+          {
+            "en": "We had a great time at the party.",
+            "role": "basic",
+            "zh": "我们在聚会上玩得很开心。"
+          },
+          {
+            "en": "He had a quick breakfast before the meeting.",
+            "role": "ext",
+            "zh": "开会前他匆匆吃了早饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "had a cold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感冒了；患感冒（have a cold 的过去式）",
+          "en": "had an illness affecting the nose and throat; past tense of have a cold"
+        },
+        "sentences": [
+          {
+            "en": "I had a cold last week, so I stayed home.",
+            "role": "basic",
+            "zh": "我上周感冒了，所以待在家里。"
+          },
+          {
+            "en": "She had a cold for several days and found it hard to concentrate at work.",
+            "role": "ext",
+            "zh": "她感冒了好几天，发现很难专心工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæd ə kəʊld/",
+      "us": "/hæd ə koʊld/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "hail": {
     "meanings": [
       {
@@ -481,6 +561,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "half an hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "半小时；三十分钟",
+          "en": "a period of thirty minutes"
+        },
+        "sentences": [
+          {
+            "en": "I waited for half an hour at the bus stop.",
+            "role": "basic",
+            "zh": "我在公交车站等了半个小时。"
+          },
+          {
+            "en": "The meeting was supposed to last half an hour, but it went on for two hours.",
+            "role": "ext",
+            "zh": "会议原本应该持续半小时，但却开了两个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhɑːf ən ˈaʊə/",
+      "us": "/ˌhæf ən ˈaʊər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "half-price": {
     "meanings": [
@@ -826,6 +937,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "hami melon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈密瓜",
+          "en": "a type of sweet melon with netted skin and orange flesh, originally from Hami, China"
+        },
+        "sentences": [
+          {
+            "en": "I bought a Hami melon at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一个哈密瓜。"
+          },
+          {
+            "en": "Hami melons are known for their sweet, juicy flesh and are often enjoyed in summer.",
+            "role": "ext",
+            "zh": "哈密瓜以其香甜多汁的果肉而闻名，常在夏天食用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhɑːmi ˈmelən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "hamlet": {
     "meanings": [
@@ -3216,6 +3357,369 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "have a bad cold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "患重感冒",
+          "en": "to be suffering from a severe cold"
+        },
+        "sentences": [
+          {
+            "en": "She has a bad cold and needs to rest at home.",
+            "role": "basic",
+            "zh": "她患了重感冒，需要在家休息。"
+          },
+          {
+            "en": "I had a bad cold last week, so I missed two days of work.",
+            "role": "ext",
+            "zh": "我上周患了重感冒，所以请了两天假。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə bæd koʊld/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a cough": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "咳嗽；患咳嗽",
+          "en": "to be coughing, especially as a symptom of illness"
+        },
+        "sentences": [
+          {
+            "en": "I have a cough and a sore throat.",
+            "role": "basic",
+            "zh": "我咳嗽，而且喉咙痛。"
+          },
+          {
+            "en": "She has had a cough for a week, so she is going to see a doctor.",
+            "role": "ext",
+            "zh": "她咳嗽已经一周了，所以打算去看医生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæv ə kɒf/",
+      "us": "/hæv ə kɔːf/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a fever": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发烧；发热",
+          "en": "to have a body temperature that is higher than normal because of illness"
+        },
+        "sentences": [
+          {
+            "en": "She has a fever and needs to rest at home.",
+            "role": "basic",
+            "zh": "她发烧了，需要在家休息。"
+          },
+          {
+            "en": "If you have a fever for more than three days, you should see a doctor.",
+            "role": "ext",
+            "zh": "如果你发烧超过三天，就应该去看医生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæv ə ˈfiːvə/",
+      "us": "/hæv ə ˈfiːvər/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a headache": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "头痛；患头痛",
+          "en": "to have a pain in the head"
+        },
+        "sentences": [
+          {
+            "en": "I have a headache today.",
+            "role": "basic",
+            "zh": "我今天头痛。"
+          },
+          {
+            "en": "She often has a headache after staring at the screen for too long.",
+            "role": "ext",
+            "zh": "她长时间盯着屏幕后经常头痛。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə ˈhedeɪk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a look": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看一看；查看",
+          "en": "to look at or examine something briefly"
+        },
+        "sentences": [
+          {
+            "en": "Can I have a look at your new phone?",
+            "role": "basic",
+            "zh": "我可以看一看你的新手机吗？"
+          },
+          {
+            "en": "The doctor had a quick look at the wound and said it was healing well.",
+            "role": "ext",
+            "zh": "医生快速查看了一下伤口，说愈合得很好。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə lʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "have a meeting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开会；举行会议",
+          "en": "to hold or attend a meeting"
+        },
+        "sentences": [
+          {
+            "en": "We have a meeting every Monday morning.",
+            "role": "basic",
+            "zh": "我们每周一上午开会。"
+          },
+          {
+            "en": "The manager is having a meeting with the new clients right now.",
+            "role": "ext",
+            "zh": "经理现在正在和新客户开会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə ˈmiːtɪŋ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a party": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举办聚会；开派对",
+          "en": "to organize or hold a party"
+        },
+        "sentences": [
+          {
+            "en": "We are going to have a party for her birthday.",
+            "role": "basic",
+            "zh": "我们要为她的生日举办一个聚会。"
+          },
+          {
+            "en": "They had a party in the garden to celebrate their anniversary.",
+            "role": "ext",
+            "zh": "他们在花园里举办聚会庆祝结婚纪念日。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə ˈpɑːrti/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "have a stomachache": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胃痛；肚子痛",
+          "en": "to experience pain in the stomach or abdomen"
+        },
+        "sentences": [
+          {
+            "en": "I have a stomachache after eating too much.",
+            "role": "basic",
+            "zh": "我吃太多后胃痛。"
+          },
+          {
+            "en": "If you have a stomachache that lasts for more than a day, you should see a doctor.",
+            "role": "ext",
+            "zh": "如果你的胃痛持续超过一天，你应该去看医生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə ˈstʌməkeɪk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have a toothache": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牙痛；患牙痛",
+          "en": "to have a pain in a tooth"
+        },
+        "sentences": [
+          {
+            "en": "I have a toothache, so I can't eat anything cold.",
+            "role": "basic",
+            "zh": "我牙痛，所以不能吃任何冷的东西。"
+          },
+          {
+            "en": "If you have a toothache for more than two days, you should see a dentist.",
+            "role": "ext",
+            "zh": "如果你牙痛超过两天，就应该去看牙医。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ə ˈtuːθeɪk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "have an english party": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举办英语聚会",
+          "en": "to hold or organize a party where English is used"
+        },
+        "sentences": [
+          {
+            "en": "We will have an English party this Friday.",
+            "role": "basic",
+            "zh": "这个星期五我们将举办一场英语聚会。"
+          },
+          {
+            "en": "The students had an English party to practice speaking and enjoy games.",
+            "role": "ext",
+            "zh": "学生们举办了一场英语聚会来练习口语和玩游戏。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ən ˈɪŋɡlɪʃ ˈpɑːrti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "have summer holidays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放暑假；过暑假",
+          "en": "to have a summer holiday; to spend the summer holidays"
+        },
+        "sentences": [
+          {
+            "en": "Children have summer holidays in July and August.",
+            "role": "basic",
+            "zh": "孩子们在七月和八月放暑假。"
+          },
+          {
+            "en": "Many families have summer holidays at the beach.",
+            "role": "ext",
+            "zh": "许多家庭在海滩过暑假。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæv ˈsʌmə ˈhɒlədeɪz/",
+      "us": "/hæv ˈsʌmər ˈhɑːlədeɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "have to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "必须；不得不",
+          "en": "used to say that something is necessary or must be done"
+        },
+        "sentences": [
+          {
+            "en": "I have to finish my homework before dinner.",
+            "role": "basic",
+            "zh": "我必须在晚饭前完成作业。"
+          },
+          {
+            "en": "You have to wear a seat belt when you drive.",
+            "role": "ext",
+            "zh": "开车时你必须系安全带。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæv tu/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4a-2025"
+  },
   "haven": {
     "meanings": [
       {
@@ -3245,6 +3749,36 @@
     "topic": "daily",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "having": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有；拥有（have 的 -ing 形式）",
+          "en": "the -ing form of 'have', meaning to possess or own something"
+        },
+        "sentences": [
+          {
+            "en": "She is having a good time at the party.",
+            "role": "basic",
+            "zh": "她在聚会上玩得很开心。"
+          },
+          {
+            "en": "Having a clear goal can help you stay motivated.",
+            "role": "ext",
+            "zh": "拥有明确的目标能帮助你保持动力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhævɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "havoc": {
     "meanings": [
@@ -3525,6 +4059,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "head teacher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校长；中小学的校长",
+          "en": "the teacher who is in charge of a school"
+        },
+        "sentences": [
+          {
+            "en": "The head teacher spoke to the students at the school gate.",
+            "role": "basic",
+            "zh": "校长在校门口对学生们讲话。"
+          },
+          {
+            "en": "She was promoted to head teacher after ten years of teaching.",
+            "role": "ext",
+            "zh": "她任教十年后被提升为校长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhed ˈtiːtʃə(r)/",
+      "us": "/ˌhed ˈtiːtʃər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
   },
   "headache": {
     "meanings": [
@@ -4441,6 +5006,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "heavier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更重的；较重的（heavy 的比较级）",
+          "en": "comparative of heavy: weighing more; having greater weight"
+        },
+        "sentences": [
+          {
+            "en": "This box is heavier than that one.",
+            "role": "basic",
+            "zh": "这个箱子比那个箱子更重。"
+          },
+          {
+            "en": "The suitcase felt much heavier after I packed all my books.",
+            "role": "ext",
+            "zh": "我把所有书都装进去后，手提箱感觉重多了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheviə(r)/",
+      "us": "/ˈheviər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "heavily": {
     "meanings": [
       {
@@ -5062,6 +5658,66 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "help old people": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助老人",
+          "en": "to give help or support to elderly people"
+        },
+        "sentences": [
+          {
+            "en": "We should help old people when they need it.",
+            "role": "basic",
+            "zh": "当老人需要帮助时，我们应该帮助他们。"
+          },
+          {
+            "en": "Volunteers help old people in the community by shopping and cleaning for them.",
+            "role": "ext",
+            "zh": "志愿者通过帮社区里的老人购物和打扫来帮助他们。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/help oʊld ˈpiːpəl/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "helped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助；协助",
+          "en": "to make it easier or possible for someone to do something by doing part of the work or giving advice, support, or resources"
+        },
+        "sentences": [
+          {
+            "en": "She helped me carry the boxes.",
+            "role": "basic",
+            "zh": "她帮我搬了那些箱子。"
+          },
+          {
+            "en": "The new software helped us finish the report much faster.",
+            "role": "ext",
+            "zh": "新软件帮助我们更快地完成了报告。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/help/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "helpful": {
     "meanings": [
@@ -10690,6 +11346,36 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "how about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……怎么样？（用于提出建议或询问意见）",
+          "en": "used to make a suggestion or ask for someone's opinion"
+        },
+        "sentences": [
+          {
+            "en": "How about going for a walk after dinner?",
+            "role": "basic",
+            "zh": "晚饭后去散步怎么样？"
+          },
+          {
+            "en": "How about we meet at the library at three?",
+            "role": "ext",
+            "zh": "我们三点在图书馆见面怎么样？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhaʊ əˈbaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
   "how much": {
     "meanings": [
       {
@@ -10719,6 +11405,36 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "how old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多大（年龄）；几岁",
+          "en": "used to ask about someone's or something's age"
+        },
+        "sentences": [
+          {
+            "en": "How old are you?",
+            "role": "basic",
+            "zh": "你多大了？"
+          },
+          {
+            "en": "She asked me how old my grandfather was.",
+            "role": "ext",
+            "zh": "她问我祖父多大年纪了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhaʊ ˈəʊld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "however": {
     "meanings": [

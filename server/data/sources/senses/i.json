@@ -196,6 +196,36 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "ice-skate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滑冰；溜冰",
+          "en": "to move on ice wearing ice skates"
+        },
+        "sentences": [
+          {
+            "en": "We ice-skate on the lake in winter.",
+            "role": "basic",
+            "zh": "冬天我们在湖上滑冰。"
+          },
+          {
+            "en": "She learned to ice-skate when she was only five years old.",
+            "role": "ext",
+            "zh": "她五岁时就学会了滑冰。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪs skeɪt/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "iced tea": {
     "meanings": [
       {

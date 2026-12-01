@@ -1,7 +1,7 @@
 ﻿import { Request, Response } from 'express'
 import { getBookMap, getGlobalMap, getBookWordStats } from '../services/graph.service'
 import { getBookMetaByCode } from '../services/book.service'
-import { assertBookAccess, getBookAccessScope } from '../services/book-access.service'
+import { assertBookAccess } from '../services/book-access.service'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
 import type { BookMapQuery, GlobalMapQuery } from '../validation/schemas'
@@ -38,10 +38,9 @@ export async function getGlobalMapHandler(req: Request, res: Response) {
   try {
     const userId = req.learnerId
     if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
-    // Global atlas = all books' unique words; allow a large page for desktop 图鉴
+    // Global atlas = the global lexicon (all senses); allow a large page for desktop 图鉴
     const { limit } = validatedQuery<GlobalMapQuery>(res)
-    const scope = await getBookAccessScope(userId)
-    const data = await getGlobalMap(userId, limit, scope.all ? undefined : scope.codes)
+    const data = await getGlobalMap(userId, limit)
     res.status(200).json({ success: true, data })
   } catch (error) {
     internalError(res, error)

@@ -207,6 +207,36 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "keep off the grass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请勿践踏草坪；勿踏草地",
+          "en": "used on signs to tell people not to walk on the grass"
+        },
+        "sentences": [
+          {
+            "en": "The sign says “Keep off the grass”.",
+            "role": "basic",
+            "zh": "牌子上写着“请勿践踏草坪”。"
+          },
+          {
+            "en": "Please keep off the grass while the new seeds are growing.",
+            "role": "ext",
+            "zh": "新草籽生长期间，请勿践踏草坪。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkiːp ɒf ðə ˈɡrɑːs/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "keep on": {
     "meanings": [
       {
@@ -238,6 +268,36 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "keep to the right": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "靠右行驶；靠右走",
+          "en": "to stay on the right-hand side, especially when walking or driving"
+        },
+        "sentences": [
+          {
+            "en": "In this country, drivers must keep to the right.",
+            "role": "basic",
+            "zh": "在这个国家，司机必须靠右行驶。"
+          },
+          {
+            "en": "The sign reminded pedestrians to keep to the right on the narrow bridge.",
+            "role": "ext",
+            "zh": "这个标志提醒行人在窄桥上靠右走。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkiːp tə ðə ˈraɪt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "keep up": {
     "meanings": [
       {
@@ -267,6 +327,66 @@
     "topic": "daily",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "keep your desk clean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持你的书桌整洁",
+          "en": "to keep your desk tidy and free from mess"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your desk clean before you leave the classroom.",
+            "role": "basic",
+            "zh": "离开教室前请保持你的书桌整洁。"
+          },
+          {
+            "en": "Teachers often remind students to keep their desks clean to create a better learning environment.",
+            "role": "ext",
+            "zh": "老师经常提醒学生保持书桌整洁，以营造更好的学习环境。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kiːp jɔːr desk kliːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "keep your room clean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持你的房间干净",
+          "en": "to keep your room clean"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your room clean.",
+            "role": "basic",
+            "zh": "请保持你的房间干净。"
+          },
+          {
+            "en": "If you want to keep your room clean, put your clothes away every day.",
+            "role": "ext",
+            "zh": "如果你想保持房间干净，就要每天把衣服收好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kiːp jɔːr ruːm kliːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "keep-fit": {
     "meanings": [
@@ -2080,5 +2200,35 @@
     "topic": "daily",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "kung fu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功夫（中国武术）",
+          "en": "a Chinese martial art, or the skill of practicing it"
+        },
+        "sentences": [
+          {
+            "en": "He practices kung fu every morning.",
+            "role": "basic",
+            "zh": "他每天早上练功夫。"
+          },
+          {
+            "en": "The film made kung fu popular around the world.",
+            "role": "ext",
+            "zh": "这部电影让功夫在全世界流行起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkʊŋ ˈfuː/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g4a-2025"
   }
 }

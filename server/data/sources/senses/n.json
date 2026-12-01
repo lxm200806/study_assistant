@@ -638,6 +638,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "national day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国庆日；国庆节",
+          "en": "a day celebrated as a national holiday, especially the anniversary of a country's founding or independence"
+        },
+        "sentences": [
+          {
+            "en": "National Day is a public holiday in many countries.",
+            "role": "basic",
+            "zh": "国庆节在许多国家是公共假日。"
+          },
+          {
+            "en": "People often travel or attend celebrations during National Day.",
+            "role": "ext",
+            "zh": "国庆节期间人们常常出行或参加庆祝活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈnæʃənəl deɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "nationality": {
     "meanings": [
       {
@@ -2856,6 +2886,68 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "new york": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纽约（美国城市）",
+          "en": "a major city in the United States, located in the state of New York"
+        },
+        "sentences": [
+          {
+            "en": "New York is a famous city in the United States.",
+            "role": "basic",
+            "zh": "纽约是美国一座著名的城市。"
+          },
+          {
+            "en": "Many tourists visit New York to see the Statue of Liberty and Times Square.",
+            "role": "ext",
+            "zh": "许多游客去纽约参观自由女神像和时代广场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌnjuː ˈjɔːk/",
+      "us": "/ˌnuː ˈjɔːrk/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "seed:pep-g4b-legacy"
+  },
+  "new zealand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新西兰（南太平洋岛国）",
+          "en": "a country in the South Pacific consisting of two main islands and several smaller islands"
+        },
+        "sentences": [
+          {
+            "en": "New Zealand is famous for its beautiful mountains and lakes.",
+            "role": "basic",
+            "zh": "新西兰以美丽的山脉和湖泊而闻名。"
+          },
+          {
+            "en": "She moved to New Zealand last year to study at a university in Auckland.",
+            "role": "ext",
+            "zh": "她去年搬到新西兰，在奥克兰的一所大学学习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌnjuː ˈziːlənd/",
+      "us": "/ˌnuː ˈziːlənd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
+  },
   "newly": {
     "meanings": [
       {
@@ -3067,6 +3159,66 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "next week": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下周；下个星期",
+          "en": "during the week after the present one"
+        },
+        "sentences": [
+          {
+            "en": "We will visit the museum next week.",
+            "role": "basic",
+            "zh": "我们下周将参观博物馆。"
+          },
+          {
+            "en": "The final results will be announced next week, so please check the website regularly.",
+            "role": "ext",
+            "zh": "最终结果将于下周公布，所以请定期查看网站。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌnekst ˈwiːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
+  "niagara falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尼亚加拉瀑布（位于美国和加拿大边境的著名瀑布群）",
+          "en": "a famous group of waterfalls on the border between the US and Canada"
+        },
+        "sentences": [
+          {
+            "en": "Niagara Falls is a popular place for tourists.",
+            "role": "basic",
+            "zh": "尼亚加拉瀑布是游客常去的地方。"
+          },
+          {
+            "en": "We took a boat tour near Niagara Falls and got completely wet.",
+            "role": "ext",
+            "zh": "我们在尼亚加拉瀑布附近乘船游览，全身都湿透了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/naɪˌæɡərə ˈfɔːlz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "nibble": {
     "meanings": [
@@ -3792,6 +3944,37 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "no problem": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没问题；不客气；没关系",
+          "en": "used to say that something is easy to do, that you are willing to do something, or as a polite reply after someone thanks you"
+        },
+        "sentences": [
+          {
+            "en": "— Can you help me carry this box? — No problem.",
+            "role": "basic",
+            "zh": "——你能帮我搬这个箱子吗？——没问题。"
+          },
+          {
+            "en": "Thanks for driving me to the airport. — No problem, it was on my way.",
+            "role": "ext",
+            "zh": "谢谢你开车送我去机场。——不客气，顺路而已。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌnəʊ ˈprɒbləm/",
+      "us": "/ˌnoʊ ˈprɑːbləm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
   "noble": {
     "meanings": [
       {
@@ -4420,6 +4603,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "noodles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面条（复数形式，通常指面条类食物）",
+          "en": "long thin strips of dough, usually made from flour and water, cooked and eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "I had noodles for lunch.",
+            "role": "basic",
+            "zh": "我午饭吃了面条。"
+          },
+          {
+            "en": "She cooked a bowl of noodles with vegetables and eggs.",
+            "role": "ext",
+            "zh": "她做了一碗加蔬菜和鸡蛋的面条。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈnuːdlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "noon": {
     "meanings": [

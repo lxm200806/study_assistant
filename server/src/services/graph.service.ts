@@ -7,7 +7,8 @@ import {
   buildTypeStatsFromEntry,
   type WordStatEntry
 } from './mastery-aggregate.service'
-import { getContentTypeLabel, TOPIC_CATEGORIES } from '../data/taxonomy'
+import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
+import { asFlatSense, loadGlobalSenses } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
 
 /* ═══════════════════════════════════════════
@@ -63,20 +64,6 @@ export interface TopicStats {
   weakCount: number
   wordCount: number
   mastered: number
-}
-
-/** Book-level stats for a single word within the global map context */
-export interface WordBookGroup {
-  bookCode: string
-  bookName: string
-  mastery: number
-  practiced: boolean
-  practiceCount: number
-}
-
-/** Extended word entry for global map (includes multi-book grouping) */
-export interface GroupedMapWordEntry extends MapWordEntry {
-  groups?: WordBookGroup[]
 }
 
 /* ─── Helpers ─── */
@@ -297,72 +284,41 @@ export async function getBookMap(userId: string, bookCode: string) {
 }
 
 /**
- * Global vocabulary map = union of all books' words (deduped by wordId).
- * Mastery comes from learner stats when present; otherwise unpracticed.
- * `groups` lists which books contain each word.
+ * Global vocabulary map = the global lexicon (senses), one entry per spelling.
+ * Mastery comes from learner stats when present; lexicon-only words are unpracticed.
  */
-export async function getGlobalMap(
-  userId: string,
-  limit = 8000,
-  allowedBookCodes?: ReadonlySet<string>
-) {
-  const bvRows = await prisma.bookVocabulary.findMany({
-    where: allowedBookCodes
-      ? { book: { code: { in: [...allowedBookCodes] } } }
-      : undefined,
-    include: {
-      word: true,
-      book: { select: { code: true, name: true } }
-    },
-    orderBy: [{ bookId: 'asc' }, { sortOrder: 'asc' }]
-  })
+export async function getGlobalMap(userId: string, limit = 20_000) {
+  const senses = loadGlobalSenses()
+  const lexiconWords = Object.keys(senses).sort()
+  const targetWords = lexiconWords.slice(0, Math.max(1, limit))
 
-  const wordDataMap = new Map<string, WordRow>()
-  const wordGroupMap = new Map<string, WordBookGroup[]>()
-
-  for (const bv of bvRows) {
-    if (!bv.word) continue
-    const wid = bv.wordId
-    if (!wordDataMap.has(wid)) {
-      wordDataMap.set(wid, toWordRow(bv.word))
-    }
-    const groups = wordGroupMap.get(wid) || []
-    if (!groups.find(g => g.bookCode === bv.book.code)) {
-      groups.push({
-        bookCode: bv.book.code,
-        bookName: bv.book.name,
-        mastery: 0,
-        practiced: false,
-        practiceCount: 0
+  const dbRows = targetWords.length
+    ? await prisma.vocabulary.findMany({
+        where: { word: { in: targetWords } },
+        select: { id: true, word: true }
       })
-      wordGroupMap.set(wid, groups)
+    : []
+  const idByWord = new Map(dbRows.map(row => [row.word.toLowerCase(), row.id]))
+  const dbIds = dbRows.map(row => row.id)
+  const statsMap = await loadStatsMap(userId, dbIds)
+  const aggregatedMap = aggregateBookWordStats(dbIds, statsMap)
+
+  const words: MapWordEntry[] = targetWords.map(word => {
+    const flat = asFlatSense(senses[word])
+    const id = idByWord.get(word) || `senses:${word}`
+    const row: WordRow = {
+      id,
+      word,
+      meaning: flat.meaning,
+      phonetic: flat.phonetic || null,
+      phoneticUk: flat.phoneticUk || null,
+      phoneticUs: flat.phoneticUs || null,
+      contentType: (flat.contentType as ContentType) || null,
+      topic: normalizeTopic(flat.topic),
+      tags: []
     }
-  }
-
-  const uniqueWordIds = [...wordDataMap.keys()]
-  const statsMap = await loadStatsMap(userId, uniqueWordIds)
-  const aggregatedMap = aggregateBookWordStats(uniqueWordIds, statsMap)
-
-  // Fill per-book group mastery from the learner's overall word mastery
-  // (stats are per word, not per book — same mastery shared across books)
-  for (const [wid, groups] of wordGroupMap) {
-    const agg = aggregatedMap.get(wid) || emptyAggregated(wid)
-    for (const g of groups) {
-      g.mastery = agg.mastery
-      g.practiced = agg.practiced
-      g.practiceCount = agg.practiceCount
-    }
-  }
-
-  const words: GroupedMapWordEntry[] = uniqueWordIds
-    .slice(0, Math.max(1, limit))
-    .map((wordId) => {
-      const wd = wordDataMap.get(wordId)!
-      const aggregated = aggregatedMap.get(wordId) || emptyAggregated(wordId)
-      const entry = toMapWord(wd, aggregated)
-      const groups = wordGroupMap.get(wordId)?.sort((a, b) => b.mastery - a.mastery)
-      return { ...entry, groups } as GroupedMapWordEntry
-    })
+    return toMapWord(row, aggregatedMap.get(id) || emptyAggregated(id))
+  })
 
   const byTopic = buildTopicStats(words)
   const weakestTopics = byTopic.filter(t => t.wordCount >= 2).slice(0, 3).map(t => t.topic)

@@ -13,6 +13,7 @@ import {
   assessBodySchema,
   bookMapQuerySchema,
   bookSessionQuerySchema,
+  bookUnitParamsSchema,
   chatHistoryQuerySchema,
   chatSendBodySchema,
   changePasswordBodySchema,
@@ -81,6 +82,8 @@ import {
   billingPlansResponseSchema,
   bookDetailResponseSchema,
   bookListResponseSchema,
+  bookUnitResponseSchema,
+  bookUnitsResponseSchema,
   chineseArrayResponseSchema,
   chineseObjectResponseSchema,
   bookMapResponseSchema,
@@ -264,6 +267,7 @@ const paymentOrderParams = registry.register(
 const typingAnswerBody = registry.register('TypingAnswerBody', typingAnswerBodySchema)
 const chineseReviewBody = registry.register('ChineseReviewBody', chineseReviewBodySchema)
 const bookParams = registry.register('BookCodeParams', z.object({ code: z.string().min(1) }))
+const bookUnitParams = registry.register('BookUnitParams', bookUnitParamsSchema)
 const courseParams = registry.register('CourseIdParams', z.object({ courseId: z.string().min(1) }))
 
 const tokenResponse = registry.register('TokenResponse', tokenResponseSchema)
@@ -366,6 +370,8 @@ const chineseTodayResponse = registry.register('ChineseTodayResponse', chineseTo
 const chineseReviewResponse = registry.register('ChineseReviewResponse', chineseReviewResponseSchema)
 const bookListResponse = registry.register('BookListResponse', bookListResponseSchema)
 const bookDetailResponse = registry.register('BookDetailResponse', bookDetailResponseSchema)
+const bookUnitsResponse = registry.register('BookUnitsResponse', bookUnitsResponseSchema)
+const bookUnitResponse = registry.register('BookUnitResponse', bookUnitResponseSchema)
 const reviewResponse = registry.register('ReviewResponse', reviewResponseSchema)
 const historyResponse = registry.register('HistoryResponse', historyResponseSchema)
 const quizWordsResponse = registry.register('QuizWordsResponse', quizWordsResponseSchema)
@@ -646,6 +652,26 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { params: bookParams },
   responses: { 200: success(bookDetailResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/books/{code}/units',
+  tags: ['books'],
+  summary: '词书单元列表',
+  security: [{ bearerAuth: [] }],
+  request: { params: bookParams },
+  responses: { 200: success(bookUnitsResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/books/{code}/units/{unitId}',
+  tags: ['books'],
+  summary: '词书单元单词',
+  security: [{ bearerAuth: [] }],
+  request: { params: bookUnitParams },
+  responses: { 200: success(bookUnitResponse), 400: badRequest }
 })
 
 registry.registerPath({

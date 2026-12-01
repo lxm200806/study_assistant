@@ -458,6 +458,41 @@ export const bookDetailResponseSchema = z.object({
   data: bookDetailDataSchema
 })
 
+export const bookUnitSummarySchema = z
+  .object({
+    id: z.string(),
+    title: z.string(),
+    theme: z.string().optional(),
+    wordCount: z.number()
+  })
+  .passthrough()
+
+export const bookUnitsDataSchema = z
+  .object({
+    book: bookSummarySchema,
+    unitCount: z.number(),
+    units: z.array(bookUnitSummarySchema)
+  })
+  .passthrough()
+
+export const bookUnitsResponseSchema = z.object({
+  success: z.literal(true),
+  data: bookUnitsDataSchema
+})
+
+export const bookUnitDataSchema = z
+  .object({
+    book: bookSummarySchema,
+    unit: bookUnitSummarySchema,
+    words: z.array(bookWordSchema)
+  })
+  .passthrough()
+
+export const bookUnitResponseSchema = z.object({
+  success: z.literal(true),
+  data: bookUnitDataSchema
+})
+
 export const reviewStatSchema = z
   .object({
     wordId: z.string(),

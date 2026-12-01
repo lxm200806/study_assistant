@@ -1334,6 +1334,96 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "make a call": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打电话",
+          "en": "to phone someone"
+        },
+        "sentences": [
+          {
+            "en": "I need to make a call to my mother.",
+            "role": "basic",
+            "zh": "我需要给我妈妈打个电话。"
+          },
+          {
+            "en": "Please make a call to the office and confirm the meeting time.",
+            "role": "ext",
+            "zh": "请打电话到办公室确认会议时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪk ə kɔːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "make a snowman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堆雪人",
+          "en": "to build a figure of a person out of snow"
+        },
+        "sentences": [
+          {
+            "en": "The children made a snowman in the garden.",
+            "role": "basic",
+            "zh": "孩子们在花园里堆了一个雪人。"
+          },
+          {
+            "en": "After the heavy snowfall, we decided to make a snowman together.",
+            "role": "ext",
+            "zh": "大雪过后，我们决定一起堆雪人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmeɪk ə ˈsnəʊmæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
+  "make noise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出噪音；吵闹",
+          "en": "to produce sound, especially unwanted or loud sound"
+        },
+        "sentences": [
+          {
+            "en": "Please don't make noise in the library.",
+            "role": "basic",
+            "zh": "请不要在图书馆里吵闹。"
+          },
+          {
+            "en": "The old machine makes a lot of noise when it starts.",
+            "role": "ext",
+            "zh": "那台旧机器启动时会发出很大的噪音。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪk nɔɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "make sure": {
     "meanings": [
       {
@@ -6693,6 +6783,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "meeting room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "会议室",
+          "en": "a room used for meetings"
+        },
+        "sentences": [
+          {
+            "en": "The meeting room is on the second floor.",
+            "role": "basic",
+            "zh": "会议室在二楼。"
+          },
+          {
+            "en": "Please book the meeting room for tomorrow's presentation.",
+            "role": "ext",
+            "zh": "请为明天的演示预订会议室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmiːtɪŋ ruːm/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "melancholy": {
     "meanings": [
       {
@@ -8698,6 +8818,36 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "micky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "米基（Mickey 的变体，常用于人名或短语 take the micky 中，意为取笑、嘲弄）",
+          "en": "variant of Mickey, used especially in the British informal phrase 'take the micky', meaning to tease or make fun of someone"
+        },
+        "sentences": [
+          {
+            "en": "Don't take the micky out of him; he's trying his best.",
+            "role": "basic",
+            "zh": "别取笑他，他已经尽力了。"
+          },
+          {
+            "en": "The older kids often took the micky out of the new student's accent.",
+            "role": "ext",
+            "zh": "大孩子们常常取笑那个新同学的口音。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪki/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "microbe": {
     "meanings": [
       {
@@ -8975,6 +9125,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mid-autumn festival": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中秋节，中国农历八月十五的传统节日",
+          "en": "a traditional Chinese festival celebrated on the 15th day of the 8th lunar month"
+        },
+        "sentences": [
+          {
+            "en": "We eat mooncakes during the Mid-Autumn Festival.",
+            "role": "basic",
+            "zh": "我们在中秋节吃月饼。"
+          },
+          {
+            "en": "The Mid-Autumn Festival is a time for family reunions and moon gazing.",
+            "role": "ext",
+            "zh": "中秋节是家人团聚和赏月的时刻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmɪd ˈɔːtəm ˈfestɪvl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
   },
   "mid-day": {
     "meanings": [
@@ -9995,6 +10175,36 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mimi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "咪咪（对猫的昵称或称呼）",
+          "en": "a pet name or call for a cat"
+        },
+        "sentences": [
+          {
+            "en": "Mimi, come here!",
+            "role": "basic",
+            "zh": "咪咪，过来！"
+          },
+          {
+            "en": "The little girl called her cat Mimi and fed it some fish.",
+            "role": "ext",
+            "zh": "小女孩叫她的猫咪咪，并喂了它一些鱼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmiːmi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g6a"
   },
   "mimic": {
     "meanings": [
@@ -14331,6 +14541,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mooncake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "月饼",
+          "en": "a round sweet cake traditionally eaten during the Mid-Autumn Festival in China"
+        },
+        "sentences": [
+          {
+            "en": "My mother bought a box of mooncakes for the Mid-Autumn Festival.",
+            "role": "basic",
+            "zh": "我妈妈为中秋节买了一盒月饼。"
+          },
+          {
+            "en": "Mooncakes are often filled with lotus seed paste and salted egg yolks.",
+            "role": "ext",
+            "zh": "月饼通常以莲蓉和咸蛋黄为馅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːnkeɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "moonlight": {
     "meanings": [
       {
@@ -16602,6 +16842,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mule": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骡；骡子",
+          "en": "an animal that is the offspring of a male donkey and a female horse, often used for carrying loads"
+        },
+        "sentences": [
+          {
+            "en": "The farmer loaded the mule with bags of grain.",
+            "role": "basic",
+            "zh": "农民把一袋袋谷物装到骡子背上。"
+          },
+          {
+            "en": "Mules are valued for their strength and endurance in mountainous areas.",
+            "role": "ext",
+            "zh": "骡子因在山区具有力量和耐力而受到重视。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mjuːl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "multicultural": {
     "meanings": [
       {
@@ -16971,6 +17241,36 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "munich": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "慕尼黑（德国南部城市，巴伐利亚州首府）",
+          "en": "a city in southern Germany, the capital of Bavaria"
+        },
+        "sentences": [
+          {
+            "en": "Munich is famous for its annual beer festival.",
+            "role": "basic",
+            "zh": "慕尼黑以其一年一度的啤酒节而闻名。"
+          },
+          {
+            "en": "We flew to Munich and then took a train to the Alps.",
+            "role": "ext",
+            "zh": "我们飞往慕尼黑，然后乘火车去了阿尔卑斯山。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmjuːnɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
   },
   "municipal": {
     "meanings": [
@@ -17346,6 +17646,67 @@
     "level": "A1",
     "contentType": "fiction",
     "origin": "word-atlas"
+  },
+  "music class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐课",
+          "en": "a class in which music is taught"
+        },
+        "sentences": [
+          {
+            "en": "We have a music class on Friday afternoon.",
+            "role": "basic",
+            "zh": "我们星期五下午有一节音乐课。"
+          },
+          {
+            "en": "In music class, the students learned to sing a traditional song.",
+            "role": "ext",
+            "zh": "在音乐课上，学生们学唱了一首传统歌曲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmjuːzɪk klɑːs/",
+      "us": "/ˈmjuːzɪk klæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
+  "music club": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐俱乐部；音乐社团",
+          "en": "a club or society for people who enjoy music, often with activities such as listening, playing, or discussing music"
+        },
+        "sentences": [
+          {
+            "en": "She joined the music club at school.",
+            "role": "basic",
+            "zh": "她加入了学校的音乐社团。"
+          },
+          {
+            "en": "The music club meets every Friday to practice and share new songs.",
+            "role": "ext",
+            "zh": "音乐俱乐部每周五聚会练习并分享新歌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmjuːzɪk klʌb/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "musical": {
     "meanings": [

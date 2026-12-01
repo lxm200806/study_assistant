@@ -46,7 +46,7 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/screening/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (102 paths / 112 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/screening/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (104 paths / 114 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
