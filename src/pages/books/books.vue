@@ -41,7 +41,7 @@
           v-for="book in group.books"
           :key="book.id"
           :class="['book-card', isSelected(book.code) ? 'selected' : '', isLocked(book) ? 'locked' : '']"
-          @tap="selectBook(book)"
+          @tap="openBook(book)"
         >
           <view class="book-top">
             <text class="book-name">{{ book.name }}</text>
@@ -52,6 +52,7 @@
           <text class="book-count">{{ book.wordCount }} 词</text>
           <text class="book-desc">{{ book.description }}</text>
           <view class="book-actions" @tap.stop>
+            <text class="map-link" @tap="openBook(book)">单元</text>
             <text
               v-if="book.code.startsWith('pep-') || book.code.startsWith('jt-')"
               class="map-link"
@@ -224,40 +225,32 @@ function returnToVocabulary(name: string) {
   setTimeout(() => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }), 400)
 }
 
-const selectBook = (book: BookItem) => {
-  if (isLocked(book)) {
-    uni.showModal({
-      title: '词书未解锁',
-      content: `「${book.name}」需开通会员，免费用户可使用知语主体单词、KET 与 PEP 词书。`,
-      confirmText: '了解会员',
-      cancelText: '取消',
-      success: (modal) => {
-        if (modal.confirm) {
-          uni.navigateTo({ url: '/pages/membership/membership' })
-        }
+const showLockedModal = (book: BookItem) => {
+  uni.showModal({
+    title: '词书未解锁',
+    content: `「${book.name}」需开通会员，免费用户可使用知语主体单词、KET 与 PEP 词书。`,
+    confirmText: '了解会员',
+    cancelText: '取消',
+    success: (modal) => {
+      if (modal.confirm) {
+        uni.navigateTo({ url: '/pages/membership/membership' })
       }
-    })
+    }
+  })
+}
+
+const openBook = (book: BookItem) => {
+  if (isLocked(book)) {
+    showLockedModal(book)
     return
   }
+  // 切换词书模式：保持“点一下就选用”的快捷流程。
   if (pickingBook.value) {
     vocabStore.setCurrentBook(book.code)
     returnToVocabulary(book.name)
     return
   }
-  if (book.code === vocabStore.currentBookCode) return
-  const prev = vocabStore.getCurrentBook
-  const prevName = prev?.name || '当前词书'
-  uni.showModal({
-    title: '切换词汇练习词书？',
-    content: `从「${prevName}」改为「${book.name}」？`,
-    confirmText: '确认',
-    cancelText: '取消',
-    success: (modal) => {
-      if (!modal.confirm) return
-      vocabStore.setCurrentBook(book.code)
-      uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
-    }
-  })
+  openPage(`/pages/books/book-units?code=${encodeURIComponent(book.code)}`)
 }
 
 const goToBookMap = (code: string) => {
@@ -400,6 +393,7 @@ onShow(async () => {
   padding: 22rpx 20rpx 18rpx;
   border: 2rpx solid transparent;
   position: relative;
+  cursor: pointer;
 
   &.selected {
     border-color: var(--pc-accent, #0f6e6a);

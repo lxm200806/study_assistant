@@ -360,6 +360,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "waiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待；等候",
+          "en": "the act of staying somewhere or delaying until something happens"
+        },
+        "sentences": [
+          {
+            "en": "The waiting was long, but we finally got on the train.",
+            "role": "basic",
+            "zh": "等待的时间很长，但我们最终上了火车。"
+          },
+          {
+            "en": "After hours of waiting at the airport, the flight was cancelled.",
+            "role": "ext",
+            "zh": "在机场等了几个小时后，航班被取消了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "waiting room": {
     "meanings": [
       {
@@ -978,6 +1008,37 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "wants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "需求；欲望（want 的复数形式）",
+          "en": "needs or desires; plural of want"
+        },
+        "sentences": [
+          {
+            "en": "Her wants are simple: food, shelter, and friendship.",
+            "role": "basic",
+            "zh": "她的需求很简单：食物、住所和友谊。"
+          },
+          {
+            "en": "The advertisement appeals to people's wants rather than their actual needs.",
+            "role": "ext",
+            "zh": "这则广告迎合的是人们的欲望，而不是他们真正的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒnts/",
+      "us": "/wɑːnts/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "war": {
     "meanings": [
@@ -1614,6 +1675,68 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "wash my clothes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗我的衣服",
+          "en": "to clean one's clothes with water and usually soap or detergent"
+        },
+        "sentences": [
+          {
+            "en": "I wash my clothes every Saturday.",
+            "role": "basic",
+            "zh": "我每周六洗我的衣服。"
+          },
+          {
+            "en": "She was too tired to wash my clothes after the trip, so she asked me to do it myself.",
+            "role": "ext",
+            "zh": "旅行回来后她太累了，没法帮我洗衣服，所以让我自己洗。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒʃ maɪ kləʊðz/",
+      "us": "/wɑːʃ maɪ kloʊðz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "wash the clothes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗衣服",
+          "en": "to clean clothes with water and usually soap or detergent"
+        },
+        "sentences": [
+          {
+            "en": "I need to wash the clothes this afternoon.",
+            "role": "basic",
+            "zh": "我今天下午需要洗衣服。"
+          },
+          {
+            "en": "She washes the clothes every Saturday morning before doing the shopping.",
+            "role": "ext",
+            "zh": "她每周六早上先洗衣服，然后再去买东西。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒʃ ðə kləʊðz/",
+      "us": "/wɑːʃ ðə kloʊðz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "wash up": {
     "meanings": [
       {
@@ -1643,6 +1766,37 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "washed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗过的；洗涤过的",
+          "en": "having been cleaned with water and usually soap"
+        },
+        "sentences": [
+          {
+            "en": "Put the washed clothes in the cupboard.",
+            "role": "basic",
+            "zh": "把洗过的衣服放进柜子里。"
+          },
+          {
+            "en": "The freshly washed car shone in the sunlight.",
+            "role": "ext",
+            "zh": "刚洗过的车在阳光下闪闪发亮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒʃt/",
+      "us": "/wɑːʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "washing": {
     "meanings": [
@@ -1913,6 +2067,99 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "watch the games": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观看比赛",
+          "en": "to watch sports games or matches"
+        },
+        "sentences": [
+          {
+            "en": "We will watch the games at the stadium tonight.",
+            "role": "basic",
+            "zh": "我们今晚将在体育场观看比赛。"
+          },
+          {
+            "en": "Many fans stay up late to watch the games broadcast live from another country.",
+            "role": "ext",
+            "zh": "许多球迷熬夜观看从另一个国家直播的比赛。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒtʃ ðə ɡeɪmz/",
+      "us": "/wɑːtʃ ðə ɡeɪmz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "watch tv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看电视",
+          "en": "to spend time watching television"
+        },
+        "sentences": [
+          {
+            "en": "I usually watch TV after dinner.",
+            "role": "basic",
+            "zh": "我通常晚饭后看电视。"
+          },
+          {
+            "en": "Many people watch TV to relax after a long day at work.",
+            "role": "ext",
+            "zh": "许多人在一天漫长的工作后看电视放松。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒtʃ ˌtiː ˈviː/",
+      "us": "/wɑːtʃ ˌtiː ˈviː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "watched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观看；注视（watch 的过去式和过去分词）",
+          "en": "past tense and past participle of watch; looked at someone or something for a period of time"
+        },
+        "sentences": [
+          {
+            "en": "She watched TV for an hour after dinner.",
+            "role": "basic",
+            "zh": "晚饭后她看了一个小时电视。"
+          },
+          {
+            "en": "The crowd watched in silence as the fireworks lit up the sky.",
+            "role": "ext",
+            "zh": "人群默默注视着烟花照亮夜空。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wɒtʃt/",
+      "us": "/wɑːtʃt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "watchful": {
     "meanings": [
       {
@@ -1974,6 +2221,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "water bottle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水瓶；水壶",
+          "en": "a bottle used for carrying drinking water"
+        },
+        "sentences": [
+          {
+            "en": "I always take a water bottle to the gym.",
+            "role": "basic",
+            "zh": "我去健身房时总是带一个水瓶。"
+          },
+          {
+            "en": "Please refill your water bottle instead of buying a new plastic one.",
+            "role": "ext",
+            "zh": "请把你的水瓶重新装满，而不是买一个新的塑料瓶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈwɔːtə ˌbɒtl/",
+      "us": "/ˈwɔːtər ˌbɑːtl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "waterfall": {
     "meanings": [
@@ -3443,6 +3721,36 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "weiqi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "围棋（一种起源于中国的策略棋类游戏）",
+          "en": "a traditional Chinese board game of strategy played with black and white stones"
+        },
+        "sentences": [
+          {
+            "en": "Weiqi is a popular board game in China.",
+            "role": "basic",
+            "zh": "围棋在中国是一种很受欢迎的棋类游戏。"
+          },
+          {
+            "en": "Learning weiqi can help improve strategic thinking and patience.",
+            "role": "ext",
+            "zh": "学习围棋有助于提高战略思维和耐心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌweɪˈtʃiː/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "seed:jt-g4a-2025"
+  },
   "weird": {
     "meanings": [
       {
@@ -3600,6 +3908,55 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "well done": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做得好；干得漂亮（用于称赞）",
+          "en": "used to praise someone for doing something well"
+        },
+        "sentences": [
+          {
+            "en": "Well done! You passed the exam.",
+            "role": "basic",
+            "zh": "干得好！你通过考试了。"
+          },
+          {
+            "en": "Well done on finishing the project ahead of schedule.",
+            "role": "ext",
+            "zh": "提前完成项目，干得漂亮。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（肉）全熟的",
+          "en": "(of meat) cooked thoroughly"
+        },
+        "sentences": [
+          {
+            "en": "I'd like my steak well done, please.",
+            "role": "basic",
+            "zh": "请把我的牛排做成全熟的。"
+          },
+          {
+            "en": "The chef recommended well done beef for those who prefer less pink meat.",
+            "role": "ext",
+            "zh": "厨师建议喜欢肉色不那么粉的人选择全熟牛肉。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌwel ˈdʌn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3b-2025"
+  },
   "well made": {
     "meanings": [
       {
@@ -3710,6 +4067,96 @@
     "topic": "arts",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "went": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去；走（go 的过去式）",
+          "en": "past tense of go; moved or traveled to a place"
+        },
+        "sentences": [
+          {
+            "en": "She went to school by bus yesterday.",
+            "role": "basic",
+            "zh": "她昨天坐公交车去上学了。"
+          },
+          {
+            "en": "After the meeting, he went straight home without saying goodbye.",
+            "role": "ext",
+            "zh": "会议结束后，他没说再见就直接回家了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/went/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "went camping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去露营（go camping 的过去式）",
+          "en": "past tense of go camping; to have gone on a camping trip"
+        },
+        "sentences": [
+          {
+            "en": "We went camping by the lake last weekend.",
+            "role": "basic",
+            "zh": "上周末我们去湖边露营了。"
+          },
+          {
+            "en": "They went camping in the mountains and cooked dinner over a fire.",
+            "role": "ext",
+            "zh": "他们去山里露营，还在篝火上做了晚饭。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/went ˈkæmpɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "went fishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去钓鱼",
+          "en": "went to catch fish, usually as a leisure activity"
+        },
+        "sentences": [
+          {
+            "en": "We went fishing by the river last weekend.",
+            "role": "basic",
+            "zh": "上周末我们去河边钓鱼了。"
+          },
+          {
+            "en": "He went fishing with his grandfather whenever he visited the countryside.",
+            "role": "ext",
+            "zh": "他每次去乡下都会和祖父一起去钓鱼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/went ˈfɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "west": {
     "meanings": [
@@ -7276,6 +7723,51 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "woke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（对社会不公，尤指种族歧视）有警觉的，觉醒的",
+          "en": "aware of and attentive to social injustices, especially racism"
+        },
+        "sentences": [
+          {
+            "en": "She is very woke about issues of racial equality.",
+            "role": "basic",
+            "zh": "她对种族平等问题非常警觉。"
+          },
+          {
+            "en": "The younger generation is often described as more woke than their parents.",
+            "role": "ext",
+            "zh": "年轻一代常被形容比父母更关注社会不公。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "醒着的",
+          "en": "awake"
+        },
+        "sentences": [
+          {
+            "en": "He was still woke when I checked on him at midnight.",
+            "role": "basic",
+            "zh": "我半夜去看他时，他还是醒着的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wəʊk/",
+      "us": "/woʊk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "wolf": {
     "meanings": [
       {
@@ -7755,6 +8247,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "word book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词汇书；单词书",
+          "en": "a book for learning and practicing words, especially a vocabulary book"
+        },
+        "sentences": [
+          {
+            "en": "She bought a word book to learn new English words.",
+            "role": "basic",
+            "zh": "她买了一本单词书来学习新的英语单词。"
+          },
+          {
+            "en": "This word book groups useful words by topic, which makes review easier.",
+            "role": "ext",
+            "zh": "这本词汇书按主题归类实用单词，使复习更容易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈwɜːd bʊk/",
+      "us": "/ˈwɜːrd bʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
   },
   "wording": {
     "meanings": [
@@ -9530,6 +10053,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "write an email": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "写电子邮件；撰写一封邮件",
+          "en": "to compose and send an email message"
+        },
+        "sentences": [
+          {
+            "en": "I need to write an email to my teacher.",
+            "role": "basic",
+            "zh": "我需要给老师写一封电子邮件。"
+          },
+          {
+            "en": "Please write an email to confirm the meeting time before Friday.",
+            "role": "ext",
+            "zh": "请在周五前写一封邮件确认会议时间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌraɪt ən ˈiːmeɪl/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "write down": {
     "meanings": [
       {
@@ -9766,5 +10319,36 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "wuhan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "武汉（中国湖北省省会城市）",
+          "en": "Wuhan, the capital city of Hubei Province in China"
+        },
+        "sentences": [
+          {
+            "en": "Wuhan is a major city in central China.",
+            "role": "basic",
+            "zh": "武汉是中国中部的一座重要城市。"
+          },
+          {
+            "en": "The Yangtze River flows through Wuhan, making it an important transportation hub.",
+            "role": "ext",
+            "zh": "长江流经武汉，使其成为重要的交通枢纽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wuːˈhæn/",
+      "us": "/wuːˈhɑːn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   }
 }

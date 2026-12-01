@@ -1,5 +1,6 @@
 import { Request, Response } from 'express'
 import { getBooks, getBookByCode, getBookMetaByCode, getRandomWordsFromBook } from '../services/book.service'
+import { getBookUnit, getBookUnits } from '../services/book-unit.service'
 import { getSessionWords, getBookProgress } from '../services/coverage.service'
 import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
@@ -55,6 +56,55 @@ export async function getBookDetailHandler(req: Request, res: Response) {
   } catch (error) {
     if ((error as Error).message === 'BOOK_LOCKED') {
       return res.status(403).json({ success: false, error: 'BOOK_LOCKED' })
+    }
+    internalError(res, error)
+  }
+}
+
+export async function getBookUnitsHandler(req: Request, res: Response) {
+  try {
+    const { code } = req.params
+    const accessUserId = req.learnerId || req.userId
+    if (!accessUserId) {
+      return res.status(401).json({ success: false, error: 'Unauthorized' })
+    }
+    await assertBookAccess(accessUserId, code)
+
+    const result = await getBookUnits(code)
+    res.status(200).json({ success: true, data: result })
+  } catch (error) {
+    const message = (error as Error).message
+    if (message === 'BOOK_LOCKED') {
+      return res.status(403).json({ success: false, error: 'BOOK_LOCKED' })
+    }
+    if (message === 'Book not found') {
+      return res.status(404).json({ success: false, error: message })
+    }
+    internalError(res, error)
+  }
+}
+
+export async function getBookUnitHandler(req: Request, res: Response) {
+  try {
+    const { code, unitId } = req.params
+    const accessUserId = req.learnerId || req.userId
+    if (!accessUserId) {
+      return res.status(401).json({ success: false, error: 'Unauthorized' })
+    }
+    await assertBookAccess(accessUserId, code)
+
+    const result = await getBookUnit(code, unitId)
+    res.status(200).json({ success: true, data: result })
+  } catch (error) {
+    const message = (error as Error).message
+    if (message === 'BOOK_LOCKED') {
+      return res.status(403).json({ success: false, error: 'BOOK_LOCKED' })
+    }
+    if (message === 'UNIT_NOT_FOUND') {
+      return res.status(404).json({ success: false, error: '单元不存在' })
+    }
+    if (message === 'Book not found') {
+      return res.status(404).json({ success: false, error: message })
     }
     internalError(res, error)
   }

@@ -450,6 +450,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "games": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游戏；比赛；运动会（game 的复数形式）",
+          "en": "plural of game; activities or contests played for fun or in sports"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing games in the park.",
+            "role": "basic",
+            "zh": "孩子们正在公园里玩游戏。"
+          },
+          {
+            "en": "The school held sports games last week, and many students took part.",
+            "role": "ext",
+            "zh": "学校上周举办了运动会，许多学生参加了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡeɪmz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "gang": {
     "meanings": [
       {
@@ -1279,6 +1309,36 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "gave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给；给予（give 的过去式）",
+          "en": "past tense of give: to hand or provide something to someone"
+        },
+        "sentences": [
+          {
+            "en": "She gave me a book for my birthday.",
+            "role": "basic",
+            "zh": "她在我生日时给了我一本书。"
+          },
+          {
+            "en": "The teacher gave the students clear instructions before the experiment.",
+            "role": "ext",
+            "zh": "老师在实验前给了学生们明确的指示。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡeɪv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
   },
   "gay": {
     "meanings": [
@@ -2730,6 +2790,55 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "get to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到达；抵达",
+          "en": "to arrive at a place"
+        },
+        "sentences": [
+          {
+            "en": "What time do you get to school?",
+            "role": "basic",
+            "zh": "你几点到学校？"
+          },
+          {
+            "en": "We got to the station just before the train left.",
+            "role": "ext",
+            "zh": "我们在火车开走前刚好到达车站。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "有机会做；得以做",
+          "en": "to have the opportunity to do something"
+        },
+        "sentences": [
+          {
+            "en": "I didn't get to see her yesterday.",
+            "role": "basic",
+            "zh": "我昨天没能见到她。"
+          },
+          {
+            "en": "If you get to travel abroad, you should try local food.",
+            "role": "ext",
+            "zh": "如果你有机会出国旅行，应该尝尝当地食物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡet tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4a-2025"
+  },
   "get together": {
     "meanings": [
       {
@@ -2814,6 +2923,67 @@
     "topic": "society",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "get-well card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "慰问卡；祝早日康复卡",
+          "en": "a card sent to someone who is ill to wish them a quick recovery"
+        },
+        "sentences": [
+          {
+            "en": "We made a get-well card for our teacher when she was in hospital.",
+            "role": "basic",
+            "zh": "老师住院时，我们为她做了一张慰问卡。"
+          },
+          {
+            "en": "He received a pile of get-well cards after his operation, which really cheered him up.",
+            "role": "ext",
+            "zh": "手术后他收到了一叠慰问卡，这让他振作了很多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɡetˈwel kɑːd/",
+      "us": "/ˌɡetˈwel kɑːrd/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "gets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得到；获得（get 的第三人称单数形式）",
+          "en": "third-person singular present of get: receives or obtains something"
+        },
+        "sentences": [
+          {
+            "en": "She gets a new book every month.",
+            "role": "basic",
+            "zh": "她每个月得到一本新书。"
+          },
+          {
+            "en": "He gets good grades because he studies hard.",
+            "role": "ext",
+            "zh": "他因为努力学习而取得好成绩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡets/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "ghastly": {
     "meanings": [
@@ -4887,6 +5057,128 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "go boating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去划船；去乘小船游玩",
+          "en": "to go out on a boat for pleasure, especially rowing or boating"
+        },
+        "sentences": [
+          {
+            "en": "We often go boating on the lake in summer.",
+            "role": "basic",
+            "zh": "夏天我们经常去湖上划船。"
+          },
+          {
+            "en": "They decided to go boating along the river instead of hiking in the hills.",
+            "role": "ext",
+            "zh": "他们决定沿河去划船，而不是去山里徒步。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɡəʊ ˈbəʊtɪŋ/",
+      "us": "/ˌɡoʊ ˈboʊtɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "go cycling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去骑自行车（尤指作为运动或休闲活动）",
+          "en": "to ride a bicycle, especially as a sport or leisure activity"
+        },
+        "sentences": [
+          {
+            "en": "We often go cycling in the park on weekends.",
+            "role": "basic",
+            "zh": "我们周末经常去公园骑自行车。"
+          },
+          {
+            "en": "She decided to go cycling along the coast to enjoy the fresh air and scenery.",
+            "role": "ext",
+            "zh": "她决定沿着海岸骑自行车，享受新鲜空气和风景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈsaɪklɪŋ/",
+      "us": "/ɡoʊ ˈsaɪklɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "go fishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去钓鱼",
+          "en": "to go to a place to catch fish as a leisure activity"
+        },
+        "sentences": [
+          {
+            "en": "We often go fishing by the river on weekends.",
+            "role": "basic",
+            "zh": "我们周末经常去河边钓鱼。"
+          },
+          {
+            "en": "He decided to go fishing early in the morning to avoid the crowds.",
+            "role": "ext",
+            "zh": "他决定一大早去钓鱼以避开人群。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɡəʊ ˈfɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "go for a walk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去散步",
+          "en": "to go outside and walk for pleasure or exercise"
+        },
+        "sentences": [
+          {
+            "en": "Let's go for a walk after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们去散步吧。"
+          },
+          {
+            "en": "She likes to go for a walk in the park before work.",
+            "role": "ext",
+            "zh": "她喜欢上班前去公园散步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɡəʊ fər ə ˈwɔːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "go home": {
     "meanings": [
       {
@@ -4916,6 +5208,37 @@
     "topic": "daily",
     "level": "A1",
     "origin": "seed:pep-g4b-2026"
+  },
+  "go home late": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晚回家；很晚才回家",
+          "en": "to return home late"
+        },
+        "sentences": [
+          {
+            "en": "I usually go home late on Fridays.",
+            "role": "basic",
+            "zh": "我通常周五很晚才回家。"
+          },
+          {
+            "en": "She had to go home late because the meeting ran overtime.",
+            "role": "ext",
+            "zh": "因为会议超时，她不得不很晚才回家。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ həʊm leɪt/",
+      "us": "/ɡoʊ hoʊm leɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "go on": {
     "meanings": [
@@ -4947,6 +5270,97 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "go on a picnic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去野餐",
+          "en": "to have a picnic; to go outdoors and eat a meal, usually in a park or countryside"
+        },
+        "sentences": [
+          {
+            "en": "We will go on a picnic this weekend.",
+            "role": "basic",
+            "zh": "这个周末我们要去野餐。"
+          },
+          {
+            "en": "If the weather is nice, let's go on a picnic by the lake.",
+            "role": "ext",
+            "zh": "如果天气好，我们去湖边野餐吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡoʊ ɑːn ə ˈpɪknɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "go on a trip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去旅行；出外旅游",
+          "en": "to travel to a place, especially for pleasure"
+        },
+        "sentences": [
+          {
+            "en": "We plan to go on a trip to the mountains next month.",
+            "role": "basic",
+            "zh": "我们计划下个月去山里旅行。"
+          },
+          {
+            "en": "She went on a trip to Japan to experience the cherry blossom season.",
+            "role": "ext",
+            "zh": "她去日本旅行，体验樱花季。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ɒn ə trɪp/",
+      "us": "/ɡoʊ ɑːn ə trɪp/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
+  "go on spring outings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去春游；进行春季郊游",
+          "en": "to go on an outing in spring; to take a spring trip or excursion"
+        },
+        "sentences": [
+          {
+            "en": "We often go on spring outings when the weather gets warm.",
+            "role": "basic",
+            "zh": "天气变暖时，我们经常去春游。"
+          },
+          {
+            "en": "The school encourages students to go on spring outings to enjoy nature and learn outside the classroom.",
+            "role": "ext",
+            "zh": "学校鼓励学生去春游，亲近自然并在课堂外学习。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡoʊ ɑːn sprɪŋ ˈaʊtɪŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "go out": {
     "meanings": [
@@ -5010,6 +5424,67 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "go swimming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去游泳",
+          "en": "to go to a pool, beach, etc. to swim"
+        },
+        "sentences": [
+          {
+            "en": "We go swimming every Saturday morning.",
+            "role": "basic",
+            "zh": "我们每周六上午去游泳。"
+          },
+          {
+            "en": "She likes to go swimming in the sea when the weather is warm.",
+            "role": "ext",
+            "zh": "天气暖和时，她喜欢去海里游泳。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɡəʊ ˈswɪmɪŋ/",
+      "us": "/ˌɡoʊ ˈswɪmɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "go to a summer camp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参加夏令营",
+          "en": "to attend a summer camp"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to a summer camp this July.",
+            "role": "basic",
+            "zh": "今年七月我想去参加夏令营。"
+          },
+          {
+            "en": "Many parents encourage their children to go to a summer camp to develop independence.",
+            "role": "ext",
+            "zh": "许多家长鼓励孩子参加夏令营以培养独立性。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡoʊ tə ə ˈsʌmər kæmp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "go to bed": {
     "meanings": [
       {
@@ -5070,6 +5545,36 @@
     "topic": "education",
     "level": "A1",
     "origin": "seed:pep-g4b-2026"
+  },
+  "go to the beach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去海滩；到海边去",
+          "en": "to go to the beach, especially for leisure or a trip"
+        },
+        "sentences": [
+          {
+            "en": "We often go to the beach on weekends.",
+            "role": "basic",
+            "zh": "我们周末经常去海滩。"
+          },
+          {
+            "en": "If the weather stays nice, we'll go to the beach tomorrow morning.",
+            "role": "ext",
+            "zh": "如果天气一直这么好，我们明天上午就去海边。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡoʊ tə ðə biːtʃ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "goad": {
     "meanings": [
@@ -5397,6 +5902,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "going": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离去；离开",
+          "en": "the act of leaving a place"
+        },
+        "sentences": [
+          {
+            "en": "Her going made everyone sad.",
+            "role": "basic",
+            "zh": "她的离去让大家都很难过。"
+          },
+          {
+            "en": "The going of the old manager marked the end of an era.",
+            "role": "ext",
+            "zh": "老经理的离去标志着一个时代的结束。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡəʊɪŋ/",
+      "us": "/ˈɡoʊɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "gold": {
     "meanings": [
       {
@@ -5615,6 +6151,36 @@
     "topic": "daily",
     "level": "A1",
     "origin": "book:mse-ket"
+  },
+  "good job": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干得好；做得好（用于称赞或鼓励）",
+          "en": "used to praise or encourage someone for doing something well"
+        },
+        "sentences": [
+          {
+            "en": "Good job! You finished your homework on time.",
+            "role": "basic",
+            "zh": "干得好！你按时完成了作业。"
+          },
+          {
+            "en": "She got a good job after graduating from college.",
+            "role": "ext",
+            "zh": "她大学毕业后找到了一份好工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɡʊd ˈdʒɒb/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "good morning": {
     "meanings": [
@@ -5957,6 +6523,37 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "got": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得到；获得；到达；变得（get 的过去式和过去分词）",
+          "en": "past tense and past participle of get: obtained, received, reached, or became"
+        },
+        "sentences": [
+          {
+            "en": "I got a new book yesterday.",
+            "role": "basic",
+            "zh": "我昨天得到了一本新书。"
+          },
+          {
+            "en": "By the time we got to the station, the train had already left.",
+            "role": "ext",
+            "zh": "我们到达车站时，火车已经开走了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡɒt/",
+      "us": "/ɡɑːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "gourmet": {
     "meanings": [
@@ -8379,6 +8976,36 @@
     "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
+  "green beans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青豆；四季豆；绿豆角（可作蔬菜食用的绿色豆荚）",
+          "en": "the long green pods of a bean plant, eaten as a vegetable"
+        },
+        "sentences": [
+          {
+            "en": "I bought some green beans at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一些青豆。"
+          },
+          {
+            "en": "She steamed the green beans and served them with garlic and olive oil.",
+            "role": "ext",
+            "zh": "她把四季豆蒸熟，配上大蒜和橄榄油端上桌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɡriːn ˈbiːnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
   "greengrocer": {
     "meanings": [
       {
@@ -9446,6 +10073,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "groups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组；群；团体（group 的复数形式）",
+          "en": "plural of group; sets of people or things that are together or connected"
+        },
+        "sentences": [
+          {
+            "en": "The students worked in small groups.",
+            "role": "basic",
+            "zh": "学生们分成小组学习。"
+          },
+          {
+            "en": "Different age groups have different needs.",
+            "role": "ext",
+            "zh": "不同年龄群体有不同的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡruːps/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "grove": {
     "meanings": [

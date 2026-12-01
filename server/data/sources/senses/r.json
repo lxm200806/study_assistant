@@ -2945,6 +2945,96 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "read a book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "读书；看书",
+          "en": "to spend time reading a book"
+        },
+        "sentences": [
+          {
+            "en": "I like to read a book before bed.",
+            "role": "basic",
+            "zh": "我喜欢睡前看会儿书。"
+          },
+          {
+            "en": "She read a book about ancient history during the summer holiday.",
+            "role": "ext",
+            "zh": "她在暑假读了一本关于古代历史的书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riːd ə bʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "read books": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "读书；阅读书籍",
+          "en": "to read books; to spend time reading books"
+        },
+        "sentences": [
+          {
+            "en": "I like to read books before bed.",
+            "role": "basic",
+            "zh": "我喜欢睡前读书。"
+          },
+          {
+            "en": "Reading books regularly can improve your vocabulary and concentration.",
+            "role": "ext",
+            "zh": "经常读书可以提高词汇量和注意力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riːd bʊks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "read in bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "躺在床上看书",
+          "en": "to read while lying in bed"
+        },
+        "sentences": [
+          {
+            "en": "She likes to read in bed before sleeping.",
+            "role": "basic",
+            "zh": "她喜欢睡前躺在床上看书。"
+          },
+          {
+            "en": "Reading in bed for too long can strain your eyes.",
+            "role": "ext",
+            "zh": "躺在床上看书太久会使眼睛疲劳。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riːd ɪn bed/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "reader": {
     "meanings": [
       {
@@ -3038,6 +3128,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "reading a book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "读书；看书",
+          "en": "the act of looking at and understanding the written words in a book"
+        },
+        "sentences": [
+          {
+            "en": "She is reading a book in the library.",
+            "role": "basic",
+            "zh": "她正在图书馆里看书。"
+          },
+          {
+            "en": "Reading a book before bed helps me relax after a busy day.",
+            "role": "ext",
+            "zh": "睡前读一本书能帮助我在忙碌一天后放松下来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈriːdɪŋ ə bʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "readjust": {
     "meanings": [
@@ -17592,6 +17712,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "rode": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑（ride 的过去式）",
+          "en": "past tense of ride"
+        },
+        "sentences": [
+          {
+            "en": "She rode her bike to school yesterday.",
+            "role": "basic",
+            "zh": "她昨天骑自行车去上学。"
+          },
+          {
+            "en": "We rode the bus through the mountains and enjoyed the view.",
+            "role": "ext",
+            "zh": "我们乘公交车穿过山区，欣赏了风景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rəʊd/",
+      "us": "/roʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "rodent": {
     "meanings": [
       {
@@ -18794,6 +18945,55 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "rsvp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敬请回复（请柬用语，表示请对方答复是否出席）",
+          "en": "please reply (used on invitations to ask someone to say whether they will attend)"
+        },
+        "sentences": [
+          {
+            "en": "Please RSVP by Friday if you can come to the party.",
+            "role": "basic",
+            "zh": "如果你能来参加聚会，请在周五前回复。"
+          },
+          {
+            "en": "The invitation says “RSVP,” so we should let them know whether we are attending.",
+            "role": "ext",
+            "zh": "请柬上写着“敬请回复”，所以我们应该告诉他们我们是否出席。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "回复（尤指对邀请是否出席的答复）",
+          "en": "a reply, especially one saying whether someone will attend an invitation"
+        },
+        "sentences": [
+          {
+            "en": "I sent my RSVP yesterday.",
+            "role": "basic",
+            "zh": "我昨天发出了回复。"
+          },
+          {
+            "en": "We need to check the RSVPs before we order food for the event.",
+            "role": "ext",
+            "zh": "我们需要在活动订餐前查看回复情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr es viː ˈpiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "rub": {
     "meanings": [
       {
@@ -19544,6 +19744,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "run fast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跑得快",
+          "en": "to run at a high speed"
+        },
+        "sentences": [
+          {
+            "en": "He can run fast.",
+            "role": "basic",
+            "zh": "他能跑得很快。"
+          },
+          {
+            "en": "She trained hard to run fast in the race.",
+            "role": "ext",
+            "zh": "她努力训练以便在比赛中跑得快。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rʌn fɑːst/",
+      "us": "/rʌn fæst/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "run out": {
     "meanings": [

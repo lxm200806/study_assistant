@@ -82,7 +82,15 @@ function isAbortError(err: unknown): boolean {
   return e.name === 'AbortError' || /aborted|timeout/i.test(String(e.message || ''))
 }
 
-async function chatJson(userContent: string, retries = LLM_RETRIES): Promise<any> {
+export async function chatJson(userContent: string, retries = LLM_RETRIES): Promise<any> {
+  return chatJsonWithSystem(userContent, buildSystemPrompt(), retries)
+}
+
+export async function chatJsonWithSystem(
+  userContent: string,
+  systemPrompt: string,
+  retries = LLM_RETRIES
+): Promise<any> {
   const apiKey = getLlmApiKey()
   if (!apiKey) throw new Error('缺少 OPENAI_API_KEY / DEEPSEEK_API_KEY（请写在 server/.env）')
 
@@ -106,7 +114,7 @@ async function chatJson(userContent: string, retries = LLM_RETRIES): Promise<any
           model,
           temperature: 0.2,
           messages: [
-            { role: 'system', content: buildSystemPrompt() },
+            { role: 'system', content: systemPrompt },
             { role: 'user', content: userContent }
           ]
         })

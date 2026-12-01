@@ -61,6 +61,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "baby brother": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "婴儿弟弟；年幼的弟弟",
+          "en": "a younger brother who is still a baby or very young"
+        },
+        "sentences": [
+          {
+            "en": "My baby brother is sleeping in the next room.",
+            "role": "basic",
+            "zh": "我的婴儿弟弟正在隔壁房间睡觉。"
+          },
+          {
+            "en": "She helps her mother take care of her baby brother after school.",
+            "role": "ext",
+            "zh": "她放学后帮妈妈照顾年幼的弟弟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbi ˈbrʌðə/",
+      "us": "/ˈbeɪbi ˈbrʌðər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g3b-2025"
+  },
   "baby-sit": {
     "meanings": [
       {
@@ -3823,6 +3854,67 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "be careful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小心；当心；注意",
+          "en": "used to tell someone to be cautious or to pay attention to possible danger"
+        },
+        "sentences": [
+          {
+            "en": "Be careful! The floor is wet.",
+            "role": "basic",
+            "zh": "小心！地板是湿的。"
+          },
+          {
+            "en": "Be careful with that knife—it's very sharp.",
+            "role": "ext",
+            "zh": "小心那把刀——它很锋利。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈkeəfl/",
+      "us": "/bi ˈkerfl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
+  "be good at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅长于；善于做某事",
+          "en": "to have a high level of skill or ability in doing something"
+        },
+        "sentences": [
+          {
+            "en": "She is good at playing the piano.",
+            "role": "basic",
+            "zh": "她擅长弹钢琴。"
+          },
+          {
+            "en": "He is good at solving difficult problems under pressure.",
+            "role": "ext",
+            "zh": "他擅长在压力下解决难题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ɡʊd æt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4a-2025"
+  },
   "beach": {
     "meanings": [
       {
@@ -5279,6 +5371,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "beihai park": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北海公园（北京著名皇家园林景点）",
+          "en": "Beihai Park, a famous imperial garden and scenic spot in Beijing"
+        },
+        "sentences": [
+          {
+            "en": "Beihai Park is a popular place for visitors in Beijing.",
+            "role": "basic",
+            "zh": "北海公园是北京游客常去的地方。"
+          },
+          {
+            "en": "We spent the afternoon walking around Beihai Park and enjoying the lake view.",
+            "role": "ext",
+            "zh": "我们下午在北海公园散步，欣赏湖景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbeɪˈhaɪ pɑːk/",
+      "us": "/ˌbeɪˈhaɪ pɑːrk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "being": {
     "meanings": [
@@ -6964,6 +7087,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "big ben": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大本钟（英国伦敦威斯敏斯特宫钟楼上的大钟，常代指钟楼）",
+          "en": "the large clock in the tower of the Houses of Parliament in London, often used to refer to the tower itself"
+        },
+        "sentences": [
+          {
+            "en": "Big Ben is one of the most famous landmarks in London.",
+            "role": "basic",
+            "zh": "大本钟是伦敦最著名的地标之一。"
+          },
+          {
+            "en": "Tourists often take photos of Big Ben when they visit Westminster.",
+            "role": "ext",
+            "zh": "游客参观威斯敏斯特时常常给大本钟拍照。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbɪɡ ˈben/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "bigot": {
     "meanings": [
@@ -9351,6 +9504,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "blow out the candles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹灭蜡烛",
+          "en": "to extinguish candles by blowing air from the mouth"
+        },
+        "sentences": [
+          {
+            "en": "She made a wish and blew out the candles on her birthday cake.",
+            "role": "basic",
+            "zh": "她许了个愿，吹灭了生日蛋糕上的蜡烛。"
+          },
+          {
+            "en": "The children took turns trying to blow out the candles, but the wind kept relighting them.",
+            "role": "ext",
+            "zh": "孩子们轮流试着吹灭蜡烛，但风总是把它们重新点燃。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bləʊ aʊt ðə ˈkændlz/",
+      "us": "/bloʊ aʊt ðə ˈkændlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "blue": {
     "meanings": [
       {
@@ -10820,6 +11004,55 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "books": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书；书籍（book 的复数）",
+          "en": "plural of book; written or printed works"
+        },
+        "sentences": [
+          {
+            "en": "There are many books on the shelf.",
+            "role": "basic",
+            "zh": "书架上有许多书。"
+          },
+          {
+            "en": "She borrowed several books from the library to prepare for her exam.",
+            "role": "ext",
+            "zh": "她从图书馆借了几本书来准备考试。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "预订；预约（book 的第三人称单数）",
+          "en": "third-person singular of book; reserves or arranges in advance"
+        },
+        "sentences": [
+          {
+            "en": "He books a hotel room every time he travels.",
+            "role": "basic",
+            "zh": "他每次旅行都会预订酒店房间。"
+          },
+          {
+            "en": "The company books its conference venues months in advance.",
+            "role": "ext",
+            "zh": "这家公司提前几个月预订会议场地。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bʊks/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "bookshelf": {
     "meanings": [
       {
@@ -11341,6 +11574,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "borrow books": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "借书",
+          "en": "to take books from a library or another person for temporary use"
+        },
+        "sentences": [
+          {
+            "en": "I often borrow books from the school library.",
+            "role": "basic",
+            "zh": "我经常从学校图书馆借书。"
+          },
+          {
+            "en": "You can borrow books for up to three weeks, but you must return them on time.",
+            "role": "ext",
+            "zh": "你可以借书长达三周，但必须按时归还。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒrəʊ bʊks/",
+      "us": "/ˈbɑːroʊ bʊks/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "bosom": {
     "meanings": [
       {
@@ -11749,6 +12013,36 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "buy 的过去式和过去分词；买，购买",
+          "en": "past tense and past participle of buy; to get something by paying money for it"
+        },
+        "sentences": [
+          {
+            "en": "She bought a new phone yesterday.",
+            "role": "basic",
+            "zh": "她昨天买了一部新手机。"
+          },
+          {
+            "en": "I bought this book because it was recommended by my teacher.",
+            "role": "ext",
+            "zh": "我买这本书是因为老师推荐了它。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "boulder": {
     "meanings": [
@@ -18019,6 +18313,126 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "by bike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑自行车（表示交通方式）",
+          "en": "using a bicycle as a means of transport"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bike every day.",
+            "role": "basic",
+            "zh": "我每天骑自行车上学。"
+          },
+          {
+            "en": "Traveling by bike is a green way to explore the city.",
+            "role": "ext",
+            "zh": "骑自行车旅行是探索这座城市的一种环保方式。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ baɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用手工；手工地",
+          "en": "done by a person using their hands rather than by a machine"
+        },
+        "sentences": [
+          {
+            "en": "This sweater was made by hand.",
+            "role": "basic",
+            "zh": "这件毛衣是手工制作的。"
+          },
+          {
+            "en": "The old letters were written by hand and are now kept in the museum.",
+            "role": "ext",
+            "zh": "这些旧信件是手写的，现在保存在博物馆里。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ hænd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3b-2025"
+  },
+  "by myself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自；靠自己",
+          "en": "alone; without help from anyone else"
+        },
+        "sentences": [
+          {
+            "en": "I made this cake by myself.",
+            "role": "basic",
+            "zh": "这个蛋糕是我自己做的。"
+          },
+          {
+            "en": "She learned to play the guitar by myself.",
+            "role": "ext",
+            "zh": "她自学了弹吉他。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ maɪˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3b-2025"
+  },
+  "by plane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘飞机；坐飞机",
+          "en": "traveling by airplane"
+        },
+        "sentences": [
+          {
+            "en": "We went to Beijing by plane.",
+            "role": "basic",
+            "zh": "我们乘飞机去了北京。"
+          },
+          {
+            "en": "Traveling by plane is much faster than traveling by train.",
+            "role": "ext",
+            "zh": "乘飞机旅行比乘火车旅行快得多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ pleɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "by post": {
     "meanings": [
       {
@@ -18050,6 +18464,66 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "by ship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘船；用船（运输）",
+          "en": "traveling or transporting something by ship"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by ship.",
+            "role": "basic",
+            "zh": "我们乘船去了那个岛。"
+          },
+          {
+            "en": "Most of the goods were transported by ship.",
+            "role": "ext",
+            "zh": "大部分货物是用船运输的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ʃɪp/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "by subway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘地铁",
+          "en": "by underground train"
+        },
+        "sentences": [
+          {
+            "en": "I go to work by subway every day.",
+            "role": "basic",
+            "zh": "我每天乘地铁上班。"
+          },
+          {
+            "en": "Traveling by subway is often faster than driving during rush hour.",
+            "role": "ext",
+            "zh": "在高峰时段，乘地铁通常比开车更快。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈsʌbweɪ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "by the way": {
     "meanings": [
       {
@@ -18073,6 +18547,36 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "by train": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘火车；坐火车",
+          "en": "traveling by train"
+        },
+        "sentences": [
+          {
+            "en": "I usually go to work by train.",
+            "role": "basic",
+            "zh": "我通常乘火车上班。"
+          },
+          {
+            "en": "Traveling by train is often more comfortable than driving during the holiday.",
+            "role": "ext",
+            "zh": "假期出行时，乘火车通常比开车更舒适。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ treɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "bye": {
     "meanings": [

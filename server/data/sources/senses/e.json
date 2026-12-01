@@ -968,6 +968,67 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "eat breakfast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃早餐",
+          "en": "to have breakfast; to eat a morning meal"
+        },
+        "sentences": [
+          {
+            "en": "I usually eat breakfast at seven.",
+            "role": "basic",
+            "zh": "我通常七点吃早餐。"
+          },
+          {
+            "en": "If you don't eat breakfast, you may feel hungry before lunch.",
+            "role": "ext",
+            "zh": "如果你不吃早餐，午饭前可能会觉得饿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːt ˈbrekfəst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "eat dinner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃晚饭",
+          "en": "to have the evening meal"
+        },
+        "sentences": [
+          {
+            "en": "We usually eat dinner at seven.",
+            "role": "basic",
+            "zh": "我们通常七点吃晚饭。"
+          },
+          {
+            "en": "She invited us to eat dinner with her family.",
+            "role": "ext",
+            "zh": "她邀请我们和她的家人一起吃晚饭。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/iːt ˈdɪnə/",
+      "us": "/iːt ˈdɪnər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "eating": {
     "meanings": [
       {
@@ -997,6 +1058,36 @@
     "topic": "daily",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "eating lunch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吃午饭",
+          "en": "the act of having lunch"
+        },
+        "sentences": [
+          {
+            "en": "She is eating lunch with her friends.",
+            "role": "basic",
+            "zh": "她正在和朋友们吃午饭。"
+          },
+          {
+            "en": "Eating lunch at your desk can make you less productive in the afternoon.",
+            "role": "ext",
+            "zh": "在办公桌前吃午饭可能会降低你下午的工作效率。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌiːtɪŋ ˈlʌntʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "eavesdrop": {
     "meanings": [
@@ -7054,6 +7145,97 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "english and music": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英语和音乐（作为学科或活动领域）",
+          "en": "English and music as school subjects or areas of study/activity"
+        },
+        "sentences": [
+          {
+            "en": "She studies English and music at school.",
+            "role": "basic",
+            "zh": "她在学校学习英语和音乐。"
+          },
+          {
+            "en": "The program combines English and music to help children learn language through songs.",
+            "role": "ext",
+            "zh": "该项目将英语和音乐结合起来，帮助孩子们通过歌曲学习语言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪŋɡlɪʃ ənd ˈmjuːzɪk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "english class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英语课",
+          "en": "a class in which English is taught"
+        },
+        "sentences": [
+          {
+            "en": "I have an English class every Monday morning.",
+            "role": "basic",
+            "zh": "我每周一上午有一节英语课。"
+          },
+          {
+            "en": "She was late for her English class because of the heavy rain.",
+            "role": "ext",
+            "zh": "她因为大雨上英语课迟到了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪŋɡlɪʃ klɑːs/",
+      "us": "/ˈɪŋɡlɪʃ klæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
+  "english lesson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英语课；英语课程",
+          "en": "a class or period of instruction in the English language"
+        },
+        "sentences": [
+          {
+            "en": "We have an English lesson every Monday morning.",
+            "role": "basic",
+            "zh": "我们每周一上午有一节英语课。"
+          },
+          {
+            "en": "The teacher made the English lesson lively and easy to follow.",
+            "role": "ext",
+            "zh": "老师把这堂英语课讲得生动易懂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪŋɡlɪʃ ˈlesn/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "englishman": {
     "meanings": [
       {
@@ -7277,6 +7459,66 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "enjoy sunbathing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享受日光浴",
+          "en": "to take pleasure in sunbathing"
+        },
+        "sentences": [
+          {
+            "en": "I enjoy sunbathing on the beach.",
+            "role": "basic",
+            "zh": "我喜欢在海滩上享受日光浴。"
+          },
+          {
+            "en": "Many tourists enjoy sunbathing by the pool during their holiday.",
+            "role": "ext",
+            "zh": "许多游客在度假时喜欢在泳池边享受日光浴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪ ˈsʌnbeɪðɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "enjoy the moon and stars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欣赏月亮和星星；观赏月色星空",
+          "en": "to look at and take pleasure in the moon and stars"
+        },
+        "sentences": [
+          {
+            "en": "We sat outside and enjoyed the moon and stars.",
+            "role": "basic",
+            "zh": "我们坐在外面欣赏月亮和星星。"
+          },
+          {
+            "en": "On clear nights, the campers enjoy the moon and stars before going to sleep.",
+            "role": "ext",
+            "zh": "在晴朗的夜晚，露营者会在睡觉前欣赏月色星空。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪ ðə muːn ənd stɑːrz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "enjoyable": {
     "meanings": [
       {
@@ -7307,6 +7549,36 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "enjoyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享受；喜爱（enjoy 的过去式和过去分词）",
+          "en": "past tense and past participle of enjoy: to get pleasure from something"
+        },
+        "sentences": [
+          {
+            "en": "She enjoyed the movie very much.",
+            "role": "basic",
+            "zh": "她非常喜欢那部电影。"
+          },
+          {
+            "en": "We enjoyed ourselves at the party last night.",
+            "role": "ext",
+            "zh": "我们昨晚在聚会上玩得很开心。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
   },
   "enjoyment": {
     "meanings": [

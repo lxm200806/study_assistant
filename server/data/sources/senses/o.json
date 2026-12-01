@@ -2168,6 +2168,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "of course": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当然；自然",
+          "en": "used to show that something is natural, expected, or obvious"
+        },
+        "sentences": [
+          {
+            "en": "Of course you can come with us.",
+            "role": "basic",
+            "zh": "你当然可以和我们一起去。"
+          },
+          {
+            "en": "She was tired, and of course she made a mistake.",
+            "role": "ext",
+            "zh": "她累了，自然就犯了个错误。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əv ˈkɔːs/",
+      "us": "/əv ˈkɔːrs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
   "off": {
     "meanings": [
       {
@@ -3035,6 +3066,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "older": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "较年长的；更老的（old 的比较级）",
+          "en": "comparative of old: having lived or existed longer; more aged"
+        },
+        "sentences": [
+          {
+            "en": "My older sister is a teacher.",
+            "role": "basic",
+            "zh": "我姐姐是一名老师。"
+          },
+          {
+            "en": "This building is older than the one across the street.",
+            "role": "ext",
+            "zh": "这栋楼比街对面的那栋更旧。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊldə(r)/",
+      "us": "/ˈoʊldər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "olive": {
     "meanings": [
       {
@@ -3318,6 +3380,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "on foot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步行；走路",
+          "en": "walking, rather than using a vehicle"
+        },
+        "sentences": [
+          {
+            "en": "I usually go to school on foot.",
+            "role": "basic",
+            "zh": "我通常步行去上学。"
+          },
+          {
+            "en": "The station is close enough to reach on foot.",
+            "role": "ext",
+            "zh": "车站很近，步行就能到。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒn fʊt/",
+      "us": "/ɑːn fʊt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
   "on time": {
     "meanings": [
       {
@@ -3409,6 +3502,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "one hundred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一百",
+          "en": "the number 100"
+        },
+        "sentences": [
+          {
+            "en": "There are one hundred students in the hall.",
+            "role": "basic",
+            "zh": "大厅里有一百名学生。"
+          },
+          {
+            "en": "The charity hopes to raise one hundred thousand dollars for the project.",
+            "role": "ext",
+            "zh": "该慈善机构希望为这个项目筹集十万美元。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wʌn ˈhʌndrəd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
   },
   "onerous": {
     "meanings": [

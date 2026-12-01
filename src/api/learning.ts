@@ -4,6 +4,8 @@ import type {
   BookListData,
   BookMapData,
   BookSessionData,
+  BookUnitData,
+  BookUnitsData,
   CompleteSessionBody,
   CompleteSessionResponse,
   HistoryData,
@@ -60,6 +62,15 @@ export const bookAPI = {
   detail: async (code: string) => {
     return request<BookDetailData>(`/books/${code}`, 'GET')
   },
+  units: async (code: string) => {
+    return request<BookUnitsData>(`/books/${encodeURIComponent(code)}/units`, 'GET')
+  },
+  unit: async (code: string, unitId: string) => {
+    return request<BookUnitData>(
+      `/books/${encodeURIComponent(code)}/units/${encodeURIComponent(unitId)}`,
+      'GET'
+    )
+  },
   random: async (code: string, count: number = 10) => {
     return request(`/books/${code}/random?count=${count}`, 'GET')
   },
@@ -94,7 +105,7 @@ export const statsAPI = {
     return request<BookMapData>(`/vocab/maps/book/${encodeURIComponent(code)}${typeQuery}`, 'GET')
   },
   globalMap: async () => {
-    return request('/vocab/maps/global?limit=8000', 'GET')
+    return request('/vocab/maps/global?limit=20000', 'GET')
   },
   daily: async () => {
     return request('/stats/daily', 'GET')

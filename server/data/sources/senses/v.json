@@ -2435,6 +2435,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "very much": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常；很；十分",
+          "en": "to a great degree; extremely or a lot"
+        },
+        "sentences": [
+          {
+            "en": "I like this book very much.",
+            "role": "basic",
+            "zh": "我非常喜欢这本书。"
+          },
+          {
+            "en": "She was very much aware of the risks involved.",
+            "role": "ext",
+            "zh": "她非常清楚其中涉及的风险。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌveri ˈmʌtʃ/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "seed:jt-g3b-2025"
+  },
   "vessel": {
     "meanings": [
       {

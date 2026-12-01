@@ -392,6 +392,36 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "jasmine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茉莉；茉莉花",
+          "en": "a plant with small white flowers that have a strong pleasant smell, or the flower itself"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of jasmine.",
+            "role": "basic",
+            "zh": "花园里开满了茉莉花。"
+          },
+          {
+            "en": "She drank a cup of jasmine tea after dinner.",
+            "role": "ext",
+            "zh": "晚饭后她喝了一杯茉莉花茶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdʒæzmɪn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "jaw": {
     "meanings": [
       {
@@ -1315,6 +1345,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "john": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厕所；洗手间（非正式，美式英语）",
+          "en": "a toilet or bathroom (informal, especially American English)"
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, where is the john?",
+            "role": "basic",
+            "zh": "打扰一下，洗手间在哪里？"
+          },
+          {
+            "en": "He excused himself to use the john before the meeting started.",
+            "role": "ext",
+            "zh": "会议开始前，他借故去了趟洗手间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dʒɒn/",
+      "us": "/dʒɑːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
   "join": {
     "meanings": [
       {
@@ -2145,6 +2206,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "jumping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跳跃；跳（jump 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of jump; the act of springing into the air"
+        },
+        "sentences": [
+          {
+            "en": "The children are jumping on the bed.",
+            "role": "basic",
+            "zh": "孩子们正在床上跳。"
+          },
+          {
+            "en": "Jumping rope is a simple way to improve coordination and stamina.",
+            "role": "ext",
+            "zh": "跳绳是提高协调性和耐力的一种简单方法。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdʒʌmpɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
   },
   "junction": {
     "meanings": [

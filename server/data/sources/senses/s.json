@@ -3813,6 +3813,66 @@
     "level": "B1",
     "origin": "book:mse-pet"
   },
+  "science lab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科学实验室（进行科学实验的场所）",
+          "en": "a room or building used for scientific experiments and practical science work"
+        },
+        "sentences": [
+          {
+            "en": "We did an experiment in the science lab today.",
+            "role": "basic",
+            "zh": "我们今天在科学实验室做了一个实验。"
+          },
+          {
+            "en": "Students must follow the safety rules carefully before entering the science lab.",
+            "role": "ext",
+            "zh": "学生在进入科学实验室前必须仔细遵守安全规则。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪəns læb/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "science lesson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科学课；理科课程",
+          "en": "a class or period of instruction in science"
+        },
+        "sentences": [
+          {
+            "en": "We have a science lesson every Tuesday.",
+            "role": "basic",
+            "zh": "我们每周二有一节科学课。"
+          },
+          {
+            "en": "In today's science lesson, the students did an experiment with water and salt.",
+            "role": "ext",
+            "zh": "在今天的科学课上，学生们用水和盐做了一个实验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪəns ˌlesn/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
   "scientific": {
     "meanings": [
       {
@@ -6413,6 +6473,67 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "see a doctor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去看医生；就诊",
+          "en": "to go to a doctor for medical advice or treatment"
+        },
+        "sentences": [
+          {
+            "en": "You should see a doctor if the pain continues.",
+            "role": "basic",
+            "zh": "如果疼痛持续，你应该去看医生。"
+          },
+          {
+            "en": "She decided to see a doctor about her persistent cough.",
+            "role": "ext",
+            "zh": "她决定因持续咳嗽去看医生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/siː ə ˈdɒktə/",
+      "us": "/siː ə ˈdɑːktər/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
+  },
+  "see a film": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看电影",
+          "en": "to watch a film at a cinema or on a screen"
+        },
+        "sentences": [
+          {
+            "en": "We are going to see a film this evening.",
+            "role": "basic",
+            "zh": "我们今晚要去看电影。"
+          },
+          {
+            "en": "She prefers to see a film at the cinema rather than stream it at home.",
+            "role": "ext",
+            "zh": "她更喜欢去电影院看电影，而不是在家里在线观看。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siː ə fɪlm/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:pep-g6a-legacy"
   },
   "seed": {
     "meanings": [
@@ -11806,6 +11927,37 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "shopping mall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物中心；大型商场",
+          "en": "a large building or group of buildings containing many shops, often with restaurants and entertainment facilities"
+        },
+        "sentences": [
+          {
+            "en": "We spent the afternoon at the shopping mall.",
+            "role": "basic",
+            "zh": "我们下午在购物中心度过。"
+          },
+          {
+            "en": "The new shopping mall has a cinema, a food court, and over a hundred stores.",
+            "role": "ext",
+            "zh": "新购物中心有电影院、美食广场和一百多家商店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpɪŋ mɔːl/",
+      "us": "/ˈʃɑːpɪŋ mɔːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
+  },
   "shore": {
     "meanings": [
       {
@@ -11868,6 +12020,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "short pants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短裤",
+          "en": "short trousers that end above or at the knee"
+        },
+        "sentences": [
+          {
+            "en": "He wore short pants and a T-shirt to the beach.",
+            "role": "basic",
+            "zh": "他穿着短裤和T恤去了海滩。"
+          },
+          {
+            "en": "In many schools, students are not allowed to wear short pants in class.",
+            "role": "ext",
+            "zh": "在许多学校，学生不允许穿短裤上课。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "us": "/ʃɔːrt pænts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
   },
   "short-term": {
     "meanings": [
@@ -12056,6 +12238,37 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "shorter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更短的；较矮的（short 的比较级）",
+          "en": "comparative of short: having less length or height than another"
+        },
+        "sentences": [
+          {
+            "en": "This pencil is shorter than that one.",
+            "role": "basic",
+            "zh": "这支铅笔比那支短。"
+          },
+          {
+            "en": "The shorter route saves us about twenty minutes.",
+            "role": "ext",
+            "zh": "较短的路线为我们节省了大约二十分钟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtə/",
+      "us": "/ˈʃɔːrtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "shorthand": {
     "meanings": [
@@ -14625,6 +14838,98 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "sing a song": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱一首歌",
+          "en": "to perform a song with the voice"
+        },
+        "sentences": [
+          {
+            "en": "She likes to sing a song before bed.",
+            "role": "basic",
+            "zh": "她喜欢睡前唱一首歌。"
+          },
+          {
+            "en": "At the party, everyone was asked to sing a song.",
+            "role": "ext",
+            "zh": "在聚会上，每个人都被要求唱一首歌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪŋ ə sɒŋ/",
+      "us": "/sɪŋ ə sɔːŋ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:jt-g5b"
+  },
+  "sing english songs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱英文歌",
+          "en": "to sing songs in English"
+        },
+        "sentences": [
+          {
+            "en": "We often sing English songs in class.",
+            "role": "basic",
+            "zh": "我们经常在课堂上唱英文歌。"
+          },
+          {
+            "en": "Singing English songs can help learners improve their pronunciation and vocabulary.",
+            "role": "ext",
+            "zh": "唱英文歌可以帮助学习者提高发音和词汇量。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪŋ ˈɪŋɡlɪʃ sɒŋz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "singapore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新加坡（东南亚国家及城市国家）",
+          "en": "a country and city-state in Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "Singapore is a small but wealthy country in Southeast Asia.",
+            "role": "basic",
+            "zh": "新加坡是东南亚一个面积小但富裕的国家。"
+          },
+          {
+            "en": "Many international companies have their regional headquarters in Singapore.",
+            "role": "ext",
+            "zh": "许多国际公司把区域总部设在新加坡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɪŋəˈpɔː/",
+      "us": "/ˈsɪŋəpɔːr/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
+  },
   "singer": {
     "meanings": [
       {
@@ -16874,6 +17179,55 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "sleeping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睡着的；睡眠中的",
+          "en": "asleep or in a state of sleep"
+        },
+        "sentences": [
+          {
+            "en": "Be quiet; the baby is sleeping.",
+            "role": "basic",
+            "zh": "安静点，宝宝正在睡觉。"
+          },
+          {
+            "en": "She tiptoed past the sleeping dog.",
+            "role": "ext",
+            "zh": "她踮着脚走过那只睡着的狗。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "睡觉；睡眠",
+          "en": "the act or state of sleeping"
+        },
+        "sentences": [
+          {
+            "en": "Sleeping is important for your health.",
+            "role": "basic",
+            "zh": "睡眠对健康很重要。"
+          },
+          {
+            "en": "Good sleeping habits can improve your mood.",
+            "role": "ext",
+            "zh": "良好的睡眠习惯可以改善你的情绪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsliːpɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "sleepy": {
     "meanings": [
       {
@@ -16997,6 +17351,36 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "slept": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "sleep 的过去式和过去分词；睡，睡觉",
+          "en": "past tense and past participle of sleep; to have slept"
+        },
+        "sentences": [
+          {
+            "en": "I slept for eight hours last night.",
+            "role": "basic",
+            "zh": "我昨晚睡了八个小时。"
+          },
+          {
+            "en": "She had slept badly before the exam, so she found it hard to concentrate.",
+            "role": "ext",
+            "zh": "考试前她没睡好，所以很难集中注意力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/slept/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "slice": {
     "meanings": [
@@ -17613,6 +17997,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "slow down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放慢速度；减速",
+          "en": "to move or happen more slowly than before"
+        },
+        "sentences": [
+          {
+            "en": "The car slowed down before the turn.",
+            "role": "basic",
+            "zh": "汽车在转弯前减速了。"
+          },
+          {
+            "en": "You should slow down when you feel tired.",
+            "role": "ext",
+            "zh": "你感到疲倦时应该放慢节奏。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sləʊ daʊn/",
+      "us": "/sloʊ daʊn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "slowdown": {
     "meanings": [
       {
@@ -17964,6 +18379,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "smaller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更小的；较小的（small 的比较级）",
+          "en": "comparative of small: less large in size, amount, or degree"
+        },
+        "sentences": [
+          {
+            "en": "This shirt is smaller than that one.",
+            "role": "basic",
+            "zh": "这件衬衫比那件小。"
+          },
+          {
+            "en": "The smaller of the two rooms gets more sunlight in the morning.",
+            "role": "ext",
+            "zh": "两个房间中较小的那个早上阳光更充足。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlə(r)/",
+      "us": "/ˈsmɔːlər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "smart": {
     "meanings": [
       {
@@ -17995,6 +18441,37 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "smarter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更聪明的；更机敏的（smart 的比较级）",
+          "en": "more intelligent or quicker to understand than someone or something else; comparative of smart"
+        },
+        "sentences": [
+          {
+            "en": "She is smarter than her brother.",
+            "role": "basic",
+            "zh": "她比她弟弟更聪明。"
+          },
+          {
+            "en": "Using a dictionary can make you a smarter language learner.",
+            "role": "ext",
+            "zh": "使用词典能让你成为更聪明的语言学习者。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtə(r)/",
+      "us": "/ˈsmɑːrtər/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "smartphone": {
     "meanings": [
@@ -21595,8 +22072,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "us": "/sɔːŋ/",
-      "uk": "/sɒŋ/"
+      "uk": "/sɒŋ/",
+      "us": "/sɔːŋ/"
     },
     "topic": "arts",
     "level": "A1",
@@ -23288,6 +23765,66 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "speak and sing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说话和唱歌；发言与演唱",
+          "en": "to speak and to sing; used when referring to both speaking and singing activities"
+        },
+        "sentences": [
+          {
+            "en": "She likes to speak and sing in English class.",
+            "role": "basic",
+            "zh": "她喜欢在英语课上发言和唱歌。"
+          },
+          {
+            "en": "The children were asked to speak and sing during the school show.",
+            "role": "ext",
+            "zh": "孩子们被要求在学校的演出中发言和唱歌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spiːk ənd sɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "speak english": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说英语；用英语讲话",
+          "en": "to talk or communicate in English"
+        },
+        "sentences": [
+          {
+            "en": "Can you speak English?",
+            "role": "basic",
+            "zh": "你会说英语吗？"
+          },
+          {
+            "en": "She learned to speak English fluently after living in London for two years.",
+            "role": "ext",
+            "zh": "她在伦敦住了两年后学会了流利地说英语。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spiːk ˈɪŋɡlɪʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
   },
   "speaker": {
     "meanings": [
@@ -25354,6 +25891,37 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sports meet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运动会（尤指学校等组织的体育比赛活动）",
+          "en": "a sports event, especially one organized by a school, with various athletic competitions"
+        },
+        "sentences": [
+          {
+            "en": "Our school sports meet will be held next Friday.",
+            "role": "basic",
+            "zh": "我们学校的运动会将在下周五举行。"
+          },
+          {
+            "en": "She broke the school record at the annual sports meet.",
+            "role": "ext",
+            "zh": "她在年度运动会上打破了校纪录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɔːts miːt/",
+      "us": "/ˈspɔːrts miːt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "sportsman": {
     "meanings": [
       {
@@ -27316,6 +27884,55 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stamps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮票（stamp 的复数）",
+          "en": "small pieces of paper attached to mail to show that postage has been paid"
+        },
+        "sentences": [
+          {
+            "en": "She collects stamps from different countries.",
+            "role": "basic",
+            "zh": "她收集来自不同国家的邮票。"
+          },
+          {
+            "en": "The old letters were still sealed with wax and covered with foreign stamps.",
+            "role": "ext",
+            "zh": "那些旧信件仍用蜡封着，上面贴满了外国邮票。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "跺（脚）；重踩（stamp 的第三人称单数）",
+          "en": "brings the foot down heavily and noisily"
+        },
+        "sentences": [
+          {
+            "en": "He stamps his feet to keep warm.",
+            "role": "basic",
+            "zh": "他跺脚取暖。"
+          },
+          {
+            "en": "The child stamps on the puddle, splashing water everywhere.",
+            "role": "ext",
+            "zh": "那孩子踩在水坑上，把水溅得到处都是。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/stæmps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "stance": {
     "meanings": [
       {
@@ -27377,6 +27994,36 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "stand up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "站起来；起立",
+          "en": "to rise to a standing position from sitting or lying down"
+        },
+        "sentences": [
+          {
+            "en": "Please stand up when the teacher enters the room.",
+            "role": "basic",
+            "zh": "老师进教室时请起立。"
+          },
+          {
+            "en": "She stood up to greet the guests as they arrived.",
+            "role": "ext",
+            "zh": "客人到达时，她站起来迎接他们。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/stænd ʌp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3a-2024"
   },
   "standard": {
     "meanings": [
@@ -27625,6 +28272,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "star fruit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杨桃；五敛子（一种热带水果，横切面呈星形）",
+          "en": "a tropical fruit with a star-shaped cross section"
+        },
+        "sentences": [
+          {
+            "en": "She sliced a star fruit and put it on the plate.",
+            "role": "basic",
+            "zh": "她把一个杨桃切片放在盘子里。"
+          },
+          {
+            "en": "Star fruit is often eaten fresh, but it can also be used in salads and drinks.",
+            "role": "ext",
+            "zh": "杨桃通常鲜食，但也可以用于沙拉和饮品中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈstɑː fruːt/",
+      "us": "/ˈstɑːr fruːt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
   },
   "starch": {
     "meanings": [
@@ -28431,6 +29109,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "stayed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "停留；待（stay 的过去式和过去分词）",
+          "en": "past tense and past participle of stay; remained in a place"
+        },
+        "sentences": [
+          {
+            "en": "We stayed at home because it was raining.",
+            "role": "basic",
+            "zh": "因为下雨，我们待在家里。"
+          },
+          {
+            "en": "She stayed calm even though everyone around her was panicking.",
+            "role": "ext",
+            "zh": "尽管周围的人都慌了，她仍然保持镇定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/steɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "steadfast": {
     "meanings": [
@@ -32114,6 +32822,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stronger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更强的；更坚固的；更强烈的（strong 的比较级）",
+          "en": "comparative of strong: having more strength, power, or intensity"
+        },
+        "sentences": [
+          {
+            "en": "He is stronger than his brother.",
+            "role": "basic",
+            "zh": "他比他哥哥更强壮。"
+          },
+          {
+            "en": "The wind grew stronger as the storm approached.",
+            "role": "ext",
+            "zh": "随着暴风雨临近，风变得更大了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈstrɒŋɡə/",
+      "us": "/ˈstrɔːŋɡər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "strongly": {
     "meanings": [
       {
@@ -32333,6 +33072,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stuck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡住的；陷入困境的；无法摆脱的",
+          "en": "unable to move or escape from a place or situation; fixed in one position"
+        },
+        "sentences": [
+          {
+            "en": "The door is stuck and won't open.",
+            "role": "basic",
+            "zh": "门卡住了，打不开。"
+          },
+          {
+            "en": "She felt stuck in her job and wanted a change.",
+            "role": "ext",
+            "zh": "她觉得工作陷入困境，想要改变。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/stʌk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:pep-g6a-legacy"
+  },
   "stud": {
     "meanings": [
       {
@@ -32395,6 +33164,37 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "students": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学生（student 的复数形式）",
+          "en": "people who are studying at a school, college, or university; plural of student"
+        },
+        "sentences": [
+          {
+            "en": "The students are reading in the library.",
+            "role": "basic",
+            "zh": "学生们正在图书馆里读书。"
+          },
+          {
+            "en": "Many students take part-time jobs to gain work experience.",
+            "role": "ext",
+            "zh": "许多学生做兼职以获得工作经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈstjuːdənts/",
+      "us": "/ˈstuːdənts/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "studies": {
     "meanings": [
@@ -38224,6 +39024,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "sushi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寿司（一种日本料理，通常由醋饭搭配鱼、海鲜或蔬菜制成）",
+          "en": "a Japanese food made of vinegar-flavored rice, often served with fish, seafood, or vegetables"
+        },
+        "sentences": [
+          {
+            "en": "I ordered sushi for lunch.",
+            "role": "basic",
+            "zh": "我午餐点了寿司。"
+          },
+          {
+            "en": "This restaurant is famous for its fresh sushi and friendly service.",
+            "role": "ext",
+            "zh": "这家餐厅以新鲜的寿司和友好的服务而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːʃi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
   "suspect": {
     "meanings": [
       {
@@ -38931,6 +39761,36 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sweep the snow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扫雪；把雪扫掉",
+          "en": "to remove snow from a surface by sweeping it with a broom or similar tool"
+        },
+        "sentences": [
+          {
+            "en": "He had to sweep the snow off the steps before anyone could come in.",
+            "role": "basic",
+            "zh": "他得先把台阶上的雪扫掉，别人才进得来。"
+          },
+          {
+            "en": "After the storm, the shop owner spent an hour sweeping the snow from the sidewalk.",
+            "role": "ext",
+            "zh": "暴风雪过后，店主花了一个小时把人行道上的雪扫掉。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/swiːp ðə snəʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
   },
   "sweet": {
     "meanings": [
@@ -39684,6 +40544,37 @@
     "topic": "city",
     "level": "A2",
     "origin": "seed:pep-g4a-2025"
+  },
+  "sydney opera house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "悉尼歌剧院（澳大利亚悉尼的著名表演艺术中心）",
+          "en": "a famous performing arts center in Sydney, Australia"
+        },
+        "sentences": [
+          {
+            "en": "The Sydney Opera House is one of the most famous buildings in the world.",
+            "role": "basic",
+            "zh": "悉尼歌剧院是世界上最著名的建筑之一。"
+          },
+          {
+            "en": "We took a ferry across the harbour to see the Sydney Opera House at sunset.",
+            "role": "ext",
+            "zh": "我们乘渡轮穿过海港，在日落时分去看悉尼歌剧院。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɪdni ˈɒprə haʊs/",
+      "us": "/ˌsɪdni ˈɑːprə haʊs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
   },
   "symbol": {
     "meanings": [

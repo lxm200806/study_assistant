@@ -34,6 +34,7 @@
     "paoguang:kew7200": "npm run cishu:bianpai -- kew7200",
     "cidian:daoru-ciguang": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/import-atlas-to-lexicon.ts",
     "cidian:quezi": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/seed-lexicon-missing.ts",
+    "cidian:bique": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/import-missing-book-words.ts",
     "cidian:jiaoyan": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/verify-lexicon.ts",
     "cidian:tianchong": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/enrich-from-atlas.ts",
     "cidian:yasuo": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/migrate-senses-nested.ts",

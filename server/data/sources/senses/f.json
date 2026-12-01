@@ -1916,6 +1916,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "farm the land": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耕种土地；务农",
+          "en": "to cultivate land and grow crops; to work as a farmer on the land"
+        },
+        "sentences": [
+          {
+            "en": "My grandparents farm the land in the countryside.",
+            "role": "basic",
+            "zh": "我的祖父母在乡下耕种土地。"
+          },
+          {
+            "en": "Many families in this region farm the land using traditional methods.",
+            "role": "ext",
+            "zh": "这个地区的许多家庭用传统方法耕种土地。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɑːm ðə ˈlænd/",
+      "us": "/ˌfɑːrm ðə ˈlænd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
+  },
   "farmer": {
     "meanings": [
       {
@@ -2368,6 +2399,56 @@
     "topic": "daily",
     "level": "B1",
     "origin": "book:cet6"
+  },
+  "faster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更快地（fast 的比较级）",
+          "en": "at a higher speed; comparative of fast"
+        },
+        "sentences": [
+          {
+            "en": "He runs faster than his brother.",
+            "role": "basic",
+            "zh": "他跑得比他哥哥快。"
+          },
+          {
+            "en": "If we work faster, we can finish before noon.",
+            "role": "ext",
+            "zh": "如果我们干得更快，就能在中午前完成。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "更快的（fast 的比较级）",
+          "en": "moving or able to move at a higher speed; comparative of fast"
+        },
+        "sentences": [
+          {
+            "en": "This car is faster than that one.",
+            "role": "basic",
+            "zh": "这辆车比那辆快。"
+          },
+          {
+            "en": "A faster train will reduce travel time between the two cities.",
+            "role": "ext",
+            "zh": "更快的列车将缩短两座城市之间的旅行时间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɑːstə(r)/",
+      "us": "/ˈfæstər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
   },
   "fastidious": {
     "meanings": [
@@ -3938,6 +4019,55 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "felt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛毡；毡制品",
+          "en": "a thick soft cloth made from wool or other fibers pressed together"
+        },
+        "sentences": [
+          {
+            "en": "She made a small hat out of red felt.",
+            "role": "basic",
+            "zh": "她用红色毛毡做了一顶小帽子。"
+          },
+          {
+            "en": "The craft workshop teaches children how to cut and sew felt.",
+            "role": "ext",
+            "zh": "这个手工坊教孩子们如何裁剪和缝制毛毡。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "feel 的过去式和过去分词；感到，觉得",
+          "en": "past tense and past participle of feel; to experience a feeling or emotion"
+        },
+        "sentences": [
+          {
+            "en": "I felt tired after the long walk.",
+            "role": "basic",
+            "zh": "走了很长的路后，我感到累了。"
+          },
+          {
+            "en": "She felt that something was wrong as soon as she entered the room.",
+            "role": "ext",
+            "zh": "她一进房间就觉得有些不对劲。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/felt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "female": {
     "meanings": [
       {
@@ -4604,6 +4734,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "festivals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节日；节庆活动（festival 的复数）",
+          "en": "plural of festival: special days or periods of celebration"
+        },
+        "sentences": [
+          {
+            "en": "Many people travel during the spring festivals.",
+            "role": "basic",
+            "zh": "许多人在春节等节日期间出行。"
+          },
+          {
+            "en": "The city hosts several cultural festivals every year, attracting visitors from around the world.",
+            "role": "ext",
+            "zh": "这座城市每年举办多个文化节庆活动，吸引来自世界各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfestɪvlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "seed:jt-g6a"
   },
   "festive": {
     "meanings": [
@@ -9669,6 +9829,36 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fly kites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放风筝",
+          "en": "to fly a kite or kites as an activity"
+        },
+        "sentences": [
+          {
+            "en": "We like to fly kites in the park on windy days.",
+            "role": "basic",
+            "zh": "我们喜欢在有风的日子去公园放风筝。"
+          },
+          {
+            "en": "The children spent the afternoon flying kites by the river.",
+            "role": "ext",
+            "zh": "孩子们在河边放了一下午风筝。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/flaɪ kaɪts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6a"
+  },
   "flyer": {
     "meanings": [
       {
@@ -14649,6 +14839,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "friends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朋友（friend 的复数形式）",
+          "en": "people you know well and like, but who are not usually part of your family"
+        },
+        "sentences": [
+          {
+            "en": "I often meet my friends after school.",
+            "role": "basic",
+            "zh": "放学后我经常和朋友们见面。"
+          },
+          {
+            "en": "She has made many friends since she moved to the city.",
+            "role": "ext",
+            "zh": "自从搬到这座城市以来，她交了很多朋友。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/frendz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g6a"
   },
   "friendship": {
     "meanings": [

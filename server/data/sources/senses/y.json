@@ -766,6 +766,37 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "younger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "较年轻的；年纪更小的",
+          "en": "comparative of young; having a lower age than someone else"
+        },
+        "sentences": [
+          {
+            "en": "My younger sister is still in primary school.",
+            "role": "basic",
+            "zh": "我妹妹还在上小学。"
+          },
+          {
+            "en": "He looks younger than his brother, although he is actually older.",
+            "role": "ext",
+            "zh": "他看起来比他哥哥年轻，尽管他实际上年纪更大。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈjʌŋɡə/",
+      "us": "/ˈjʌŋɡər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
   "youngster": {
     "meanings": [
       {
@@ -1011,6 +1042,36 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示食物美味）好吃，真香",
+          "en": "used to express pleasure at how good food tastes"
+        },
+        "sentences": [
+          {
+            "en": "Yum! This cake is delicious.",
+            "role": "basic",
+            "zh": "真好吃！这个蛋糕很美味。"
+          },
+          {
+            "en": "Yum, the soup smells amazing—I can't wait to try it.",
+            "role": "ext",
+            "zh": "真香，这汤闻起来太棒了——我迫不及待想尝尝。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/jʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-legacy"
   },
   "yummy": {
     "meanings": [

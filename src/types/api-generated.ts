@@ -999,6 +999,97 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/books/{code}/units": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 词书单元列表 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    code: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BookUnitsResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/books/{code}/units/{unitId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 词书单元单词 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    code: string;
+                    unitId: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BookUnitResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/books/{code}/due-count": {
         parameters: {
             query?: never;
@@ -4891,7 +4982,7 @@ export interface components {
             count: number;
         };
         GlobalMapQuery: {
-            /** @default 8000 */
+            /** @default 20000 */
             limit: number;
         };
         DueCountQuery: {
@@ -5244,6 +5335,10 @@ export interface components {
         };
         BookCodeParams: {
             code: string;
+        };
+        BookUnitParams: {
+            code: string;
+            unitId: string;
         };
         TokenResponse: {
             accessToken: string;
@@ -5908,6 +6003,62 @@ export interface components {
                 description?: string | null;
                 level: string;
                 wordCount: number;
+                words: {
+                    id: string;
+                    word: string;
+                    meaning: string;
+                    phonetic?: string;
+                    englishMeaning?: string;
+                    example?: string;
+                    examples?: string[];
+                    topic?: string;
+                    tags?: string[];
+                }[];
+            };
+        };
+        BookUnitsResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                book: {
+                    id: string;
+                    name: string;
+                    code: string;
+                    description?: string | null;
+                    level: string;
+                    wordCount: number;
+                    isFree: boolean;
+                    createdAt?: string;
+                };
+                unitCount: number;
+                units: {
+                    id: string;
+                    title: string;
+                    theme?: string;
+                    wordCount: number;
+                }[];
+            };
+        };
+        BookUnitResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                book: {
+                    id: string;
+                    name: string;
+                    code: string;
+                    description?: string | null;
+                    level: string;
+                    wordCount: number;
+                    isFree: boolean;
+                    createdAt?: string;
+                };
+                unit: {
+                    id: string;
+                    title: string;
+                    theme?: string;
+                    wordCount: number;
+                };
                 words: {
                     id: string;
                     word: string;
