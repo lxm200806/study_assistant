@@ -244,6 +244,116 @@ test('renders the authenticated book list', async ({ page }) => {
   await expect(page.getByText('人教 PEP 三上', { exact: true })).toBeVisible()
 })
 
+test('opens the switch confirmation when a book is tapped', async ({ page }) => {
+  await seedStudentStorage(page, DEMO_STUDENT)
+  await page.route(isApiRequest, route =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true, data: null })
+    })
+  )
+  await page.route(
+    (url: URL) => url.pathname === '/api/books',
+    route =>
+      route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          success: true,
+          data: [
+            {
+              id: 'b-e2e-zhiyu',
+              code: 'zhiyu-a1',
+              name: '知语主题词汇 A1',
+              description: 'E2E 测试词书',
+              level: 'A1',
+              wordCount: 689,
+              isFree: true
+            }
+          ]
+        })
+      })
+  )
+
+  await page.goto('/#/pages/books/books')
+  await expect(page.getByText('知语主题词汇 A1', { exact: true })).toBeVisible()
+  await page.getByText('知语主题词汇 A1', { exact: true }).click()
+  await expect(page.getByText('切换词汇练习词书？')).toBeVisible()
+})
+
+test('switches the article textbook from the article catalog', async ({ page }) => {
+  await seedStudentStorage(page, DEMO_STUDENT)
+  await page.route(isApiRequest, route =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true, data: null })
+    })
+  )
+
+  await page.goto('/#/pages/primary/index')
+  await expect(page.getByText('选择文章课本')).toBeVisible()
+  await page.locator('.book-card').first().click()
+  await expect(page).toHaveURL(/pages\/primary\/book\?code=/)
+  await page.getByText('换课本').click()
+  await expect(page.getByText('选择文章课本')).toBeVisible({ timeout: 15_000 })
+})
+
+test('switches the article textbook from a unit page', async ({ page }) => {
+  await seedStudentStorage(page, DEMO_STUDENT)
+  await page.route(isApiRequest, route =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true, data: null })
+    })
+  )
+
+  await page.goto('/#/pages/primary/index')
+  await expect(page.getByText('选择文章课本')).toBeVisible()
+  await page.locator('.book-card').first().click()
+  await expect(page).toHaveURL(/pages\/primary\/book\?code=/)
+  await page.locator('.unit').first().click()
+  await expect(page).toHaveURL(/pages\/primary\/unit\?code=/)
+  await page.getByText('换课本').click()
+  await expect(page.getByText('选择文章课本')).toBeVisible({ timeout: 15_000 })
+})
+
+test('returns to the article catalog from a unit via the rail entry', async ({ page }) => {
+  await seedStudentStorage(page, DEMO_STUDENT)
+  await page.route(isApiRequest, route =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true, data: null })
+    })
+  )
+
+  await page.goto('/#/pages/primary/unit?code=pep-g3a-2024&id=u1')
+  await expect(page.getByText('Unit 1 Making friends', { exact: true })).toBeVisible({
+    timeout: 15_000
+  })
+  await page.locator('uni-left-window').getByText('文章练习', { exact: true }).click()
+  await expect(page.getByText('选择文章课本')).toBeVisible({ timeout: 15_000 })
+})
+
+test('opens the article catalog from typing article setup', async ({ page }) => {
+  await seedStudentStorage(page, DEMO_STUDENT)
+  await page.route(isApiRequest, route =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true, data: null })
+    })
+  )
+
+  await page.goto('/#/pages/typing/typing?lane=article')
+  await expect(page.getByText('换文章课本 ›')).toBeVisible({ timeout: 15_000 })
+  await page.getByText('换文章课本 ›').click()
+  await expect(page.getByText('选择文章课本')).toBeVisible({ timeout: 15_000 })
+})
+
 test('renders subject membership plans from entitlements and billing', async ({ page }) => {
   await loginAsDemo(page)
   await page.route(isApiRequest, route =>

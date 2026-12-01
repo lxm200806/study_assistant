@@ -259,6 +259,11 @@ function openMain(entry: RailItem) {
 }
 
 function openArticlePractice() {
+  // 已经在文章练习里时，再点一次侧栏入口回到课本目录，方便换书。
+  if (pcPath.value.startsWith('/pages/primary/')) {
+    open('/pages/primary/index')
+    return
+  }
   const code = lastPrimaryBookCode()
   if (!code) {
     open('/pages/primary/index')

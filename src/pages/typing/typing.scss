@@ -27,6 +27,14 @@
   margin: 8px 0 18px;
 }
 
+.article-book-link {
+  display: inline-block;
+  margin: -8px 0 16px;
+  color: var(--pc-accent, #0f6e6a);
+  font-size: 14px;
+  cursor: pointer;
+}
+
 .label, .panel-title {
   display: block;
   margin: 16px 0 8px;

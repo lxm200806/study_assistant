@@ -7,6 +7,7 @@
         : source === 'screen'
           ? '快速筛选：看中文、听发音，写出英文；只测不学，用来快速标出已经会的词。'
           : '有键盘时先学后考：跟写→自测学一遍，再默写或听写检测。有空格时词间单独按空格；小程序仍用输入框。' }}</text>
+      <text v-if="lane === 'article'" class="article-book-link" @tap="openArticleBooks">换文章课本 ›</text>
 
       <BookSwitcher v-if="lane === 'words'" training-type="writing" @change="onBookChange" />
 
@@ -401,6 +402,7 @@ import { WordPracticeType } from '@/typing-engine/types'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { screeningAPI, typingAPI } from '@/utils/api'
 import { isBrowserH5 } from '@/platform/runtime'
+import { openPage } from '@/utils/navigation'
 import { requireSubject } from '@/utils/subject'
 import { speakPassage, speakSentence, speakText, unlockTtsPlayback } from '@/utils/tts'
 import { splitTextForTts } from '@/utils/tts-text'
@@ -625,6 +627,10 @@ const {
 
 function toast(title: string) {
   uni.showToast({ title, icon: 'none' })
+}
+
+function openArticleBooks() {
+  openPage('/pages/primary/index')
 }
 
 async function loadSetup() {
