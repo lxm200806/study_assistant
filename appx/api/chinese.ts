@@ -93,5 +93,31 @@ export const chineseAPI = {
 
   review(courseId: string, body: ChineseReviewBody): Promise<ChineseReviewResult> {
     return requestDirect<ChineseReviewResult>(`/chinese/courses/${courseId}/review`, 'POST', body)
+  },
+
+  library(query = ''): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(
+      `/chinese/library${query.length > 0 ? `?${query}` : ''}`
+    )
+  },
+
+  previewCourse(body: Record<string, unknown>): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/courses/preview', 'POST', body)
+  },
+
+  createCourse(body: Record<string, unknown>): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/courses', 'POST', body)
+  },
+
+  stats(courseId: string): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(`/chinese/courses/${courseId}/stats`)
+  },
+
+  plan(courseId: string): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(`/chinese/courses/${courseId}/plan`)
+  },
+
+  coverage(): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/library/coverage')
   }
 }

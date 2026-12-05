@@ -1,14 +1,34 @@
 <template>
   <view class="page">
     <view class="head">
-      <text class="eyebrow">统计</text>
-      <text class="title">词汇掌握</text>
-      <text class="desc">四类练习的累计掌握情况。数据来自服务端 FSRS 统计。</text>
+      <text class="eyebrow">{{ userStore.isChinese ? '语文' : '统计' }}</text>
+      <text class="title">{{ userStore.isChinese ? '语文掌握' : '词汇掌握' }}</text>
+      <text class="desc">{{ userStore.isChinese
+        ? '词条、卡片、学过与已掌握。详细内容在课程的「掌握」页。'
+        : '四类练习的累计掌握情况。数据来自服务端 FSRS 统计。' }}</text>
     </view>
 
-    <view v-if="userStore.isChinese" class="card">
-      <text class="card-title">语文掌握迁移中</text>
-      <text class="card-desc">M9 会随语文课程、今日默写与 SM-2 掌握页一起迁入。</text>
+    <view v-if="userStore.isChinese">
+      <view class="card">
+        <text class="card-title">全库覆盖</text>
+        <text class="card-desc">
+          词条 {{ number(chineseCoverage.entryCount || chineseCoverage.total) }} ·
+          卡片 {{ number(chineseCoverage.total) }} ·
+          已组课 {{ number(chineseCoverage.inCourse) }}
+        </text>
+        <text class="card-desc">
+          学过词条 {{ number(chineseCoverage.studiedEntries || chineseCoverage.studied) }} ·
+          已掌握 {{ number(chineseCoverage.mastered) }}
+        </text>
+      </view>
+      <view class="card">
+        <text class="card-title">按类型</text>
+        <view v-for="(item, index) in chineseKindRows" :key="index" class="course-row">
+          <text class="card-desc">{{ item.kind }} · 词条 {{ number(item.entries || item.total) }} · 已组课 {{ number(item.in_course || item.inCourse) }}</text>
+        </view>
+      </view>
+      <button class="primary" @tap="goChineseCourses">去语文课程</button>
+      <button class="ghost" @tap="goHome">返回首页</button>
     </view>
 
     <template v-else>
@@ -52,19 +72,29 @@
       <button class="ghost" @tap="goHome">返回首页</button>
     </template>
 
-    <StudentNav active="home" />
+    <StudentNav :active="userStore.isChinese ? 'mastery' : 'home'" />
   </view>
 </template>
 
 <script setup lang="ts">
+import { computed, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { chineseAPI } from '@/api/chinese'
 import { requireEnglishStudent } from '@/utils/subject'
 import type { SkillStat, SkillType } from '@/types/learning'
 
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
+const chineseCoverage = ref<Record<string, any>>({})
+const chineseKindRows = computed(() =>
+  Array.isArray(chineseCoverage.value.byKind) ? chineseCoverage.value.byKind : []
+)
+
+function number(value: unknown): number {
+  return Number(value) || 0
+}
 
 const skills: Array<{ key: SkillType; label: string; icon: string }> = [
   { key: 'listening', label: '听力词汇', icon: '🎧' },
@@ -78,7 +108,19 @@ function statsOf(type: SkillType): SkillStat {
 }
 
 onShow(async () => {
-  if (userStore.isChinese) return
+  if (userStore.isChinese) {
+    const loggedIn = await userStore.checkLogin()
+    if (!loggedIn) {
+      uni.reLaunch({ url: '/pages/login/login' })
+      return
+    }
+    try {
+      chineseCoverage.value = await chineseAPI.coverage()
+    } catch (_) {
+      chineseCoverage.value = {}
+    }
+    return
+  }
   if (!(await requireEnglishStudent())) return
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
@@ -92,6 +134,10 @@ onShow(async () => {
 
 function goPractice(): void {
   uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+}
+
+function goChineseCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
 }
 
 function goHome(): void {

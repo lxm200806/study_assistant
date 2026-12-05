@@ -95,6 +95,30 @@
       "style": {
         "navigationBarTitleText": "语文课程"
       }
+    },
+    {
+      "path": "pages/chinese/library",
+      "style": {
+        "navigationBarTitleText": "语文组课"
+      }
+    },
+    {
+      "path": "pages/chinese/plan",
+      "style": {
+        "navigationBarTitleText": "学习计划"
+      }
+    },
+    {
+      "path": "pages/chinese/stats",
+      "style": {
+        "navigationBarTitleText": "课程掌握"
+      }
+    },
+    {
+      "path": "pages/chinese/coverage",
+      "style": {
+        "navigationBarTitleText": "全库覆盖"
+      }
     }
   ],
   "globalStyle": {

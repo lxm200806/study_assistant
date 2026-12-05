@@ -1,0 +1,175 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">语文 · 全库</text>
+      <text class="title">全库覆盖</text>
+      <text class="desc">成语按分层，古诗文等按教材年级统计。</text>
+    </view>
+
+    <view class="card stats">
+      <view class="stat"><text class="num">{{ number(data.entryCount || data.total) }}</text><text class="label">词条</text></view>
+      <view class="stat"><text class="num">{{ number(data.total) }}</text><text class="label">卡片</text></view>
+      <view class="stat"><text class="num">{{ number(data.inCourse) }}</text><text class="label">已组课</text></view>
+      <view class="stat"><text class="num">{{ number(data.studiedEntries || data.studied) }}</text><text class="label">学过</text></view>
+      <view class="stat"><text class="num">{{ number(data.mastered) }}</text><text class="label">已掌握</text></view>
+    </view>
+
+    <view class="card">
+      <text class="section-title">按类型</text>
+      <view v-for="(item, index) in kindRows" :key="index" class="row">
+        <text>{{ item.kind }} · 词条 {{ number(item.entries || item.total) }} · 卡片 {{ number(item.total) }} · 已组课 {{ number(item.in_course || item.inCourse) }}</text>
+      </view>
+      <text v-if="kindRows.length === 0" class="muted">还没有类型统计。</text>
+    </view>
+
+    <view class="card">
+      <text class="section-title">按年级</text>
+      <view v-for="(item, index) in gradeRows" :key="index" class="row">
+        <text>{{ item.grade }} · 词条 {{ number(item.entries || item.total) }} · 卡片 {{ number(item.total) }} · 已组课 {{ number(item.in_course || item.inCourse) }}</text>
+      </view>
+      <text v-if="gradeRows.length === 0" class="muted">还没有按年级的统计。</text>
+    </view>
+
+    <button class="ghost" @tap="goCourses">返回课程</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const data = ref<Record<string, any>>({})
+const kindRows = computed(() => (Array.isArray(data.value.byKind) ? data.value.byKind : []))
+const gradeRows = computed(() =>
+  Array.isArray(data.value.byEntryGrade)
+    ? data.value.byEntryGrade
+    : Array.isArray(data.value.byGrade)
+      ? data.value.byGrade
+      : []
+)
+
+function number(value: unknown): number {
+  return Number(value) || 0
+}
+
+function goCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isChinese || !userStore.isParent) {
+    uni.showToast({ title: '请到账号里查看覆盖', icon: 'none' })
+    uni.reLaunch({ url: '/pages/home/home' })
+    return
+  }
+  try {
+    data.value = await chineseAPI.coverage()
+  } catch (error) {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '加载失败'
+    uni.showToast({ title: message, icon: 'none' })
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted,
+.label {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.stats {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.stat {
+  width: 33%;
+  box-sizing: border-box;
+  padding: 8px 4px;
+}
+
+.num {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #0f6e6a;
+}
+
+.section-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.row {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #434b65;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  font-size: 15px;
+}
+</style>

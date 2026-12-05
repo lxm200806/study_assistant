@@ -1,0 +1,180 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">家长 · 语文</text>
+      <text class="title">学习计划</text>
+      <text class="desc">
+        {{ courseName }} · 每天约 {{ dailyMinutes }} 分钟 · 预计 {{ estimatedDays }} 天
+      </text>
+    </view>
+
+    <text v-if="loading" class="state">正在生成计划…</text>
+    <template v-else>
+      <view v-for="day in visibleDays" :key="day.day" class="card">
+        <text class="day-title">第 {{ day.day }} 天</text>
+        <text class="muted">新学 {{ newCount(day) }} 张 · 复习 {{ reviewCount(day) }} 张</text>
+        <view v-for="(card, index) in day.cards.slice(0, 8)" :key="index" class="row">
+          <text>{{ card.title || card.knowledgePoint || card.lemma || '学习内容' }}</text>
+        </view>
+        <text v-if="day.cards.length > 8" class="muted">还有 {{ day.cards.length - 8 }} 张…</text>
+      </view>
+      <view v-if="days.length === 0" class="card">
+        <text class="card-title">暂无计划</text>
+        <text class="muted">请先确认课程已组好知识点。</text>
+      </view>
+    </template>
+
+    <button class="ghost" @tap="goCourses">返回课程</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const data = ref<Record<string, any>>({})
+const loading = ref(false)
+const courseName = computed(() => String(data.value.course?.name || data.value.courseName || '课程'))
+const dailyMinutes = computed(() => Number(data.value.dailyMinutes || data.value.course?.dailyMinutes || 15))
+const days = computed(() => (Array.isArray(data.value.days) ? data.value.days : []) as Array<Record<string, any>>)
+const visibleDays = computed(() => days.value.slice(0, 50))
+const estimatedDays = computed(() =>
+  Number(data.value.estimatedDays || data.value.rawDayCount || data.value.dayCount || days.value.length || 0)
+)
+
+function newCount(day: Record<string, any>): number {
+  const cards = Array.isArray(day.cards) ? day.cards : []
+  let count = 0
+  for (let i = 0; i < cards.length; i++) {
+    if (cards[i].role !== 'review') count += 1
+  }
+  return count
+}
+
+function reviewCount(day: Record<string, any>): number {
+  const cards = Array.isArray(day.cards) ? day.cards : []
+  let count = 0
+  for (let i = 0; i < cards.length; i++) {
+    if (cards[i].role === 'review') count += 1
+  }
+  return count
+}
+
+function goCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
+}
+
+onLoad((query: any) => {
+  void (async () => {
+    const loggedIn = await userStore.checkLogin()
+    if (!loggedIn) {
+      uni.reLaunch({ url: '/pages/login/login' })
+      return
+    }
+    if (!userStore.isChinese || !userStore.isParent) {
+      uni.showToast({ title: '请到账号里查看计划', icon: 'none' })
+      uni.reLaunch({ url: '/pages/home/home' })
+      return
+    }
+    loading.value = true
+    try {
+      data.value = await chineseAPI.plan(String(query?.id || ''))
+    } catch (error) {
+      const message = error != null && typeof error === 'object' && 'message' in error
+        ? String((error as { message: unknown }).message)
+        : '加载失败'
+      uni.showToast({ title: message, icon: 'none' })
+    } finally {
+      loading.value = false
+    }
+  })()
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.state {
+  display: block;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.day-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.row {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #434b65;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  font-size: 15px;
+}
+</style>

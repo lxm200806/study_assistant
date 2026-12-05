@@ -1,0 +1,215 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">语文 · 掌握</text>
+      <text class="title">{{ courseName }}</text>
+      <text class="desc">{{ summary }}</text>
+    </view>
+
+    <text v-if="loading" class="state">加载中…</text>
+    <template v-else>
+      <view class="card">
+        <text class="card-title">{{ todayTitle }}</text>
+        <view class="stats">
+          <view class="stat"><text class="num">{{ today.todayPracticed || 0 }}</text><text class="label">今日已练</text></view>
+          <view class="stat"><text class="num">{{ accuracyText }}</text><text class="label">正确率</text></view>
+          <view class="stat"><text class="num">{{ remainingText }}</text><text class="label">还差</text></view>
+          <view class="stat"><text class="num">{{ mastery.mastered || 0 }}/{{ mastery.total || 0 }}</text><text class="label">已掌握</text></view>
+          <view class="stat"><text class="num">{{ mastery.average || 0 }}</text><text class="label">平均掌握</text></view>
+        </view>
+      </view>
+
+      <view class="card stats">
+        <view class="stat"><text class="num">{{ mastery.learning || 0 }}</text><text class="label">学习中</text></view>
+        <view class="stat"><text class="num">{{ mastery.unseen || 0 }}</text><text class="label">还没学</text></view>
+      </view>
+
+      <view v-for="item in items" :key="item.id" class="card">
+        <text class="item-title">{{ item.lemma || item.prompt }}</text>
+        <text class="muted">{{ item.grade || '未分年级' }} · {{ item.kind }} · {{ item.masteryLabel || '未学' }} · {{ item.masteryScore || 0 }}/100</text>
+        <view class="bar"><view class="fill" :style="{ width: masteryWidth(item) }" /></view>
+        <text class="muted">学 {{ item.study_count || 0 }} / 复习 {{ item.review_count || 0 }} / 错 {{ item.error_count || 0 }} · 题卡 {{ item.cardCount || 1 }}</text>
+      </view>
+    </template>
+
+    <button class="ghost" @tap="goCourses">返回课程</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const courseId = ref('')
+const data = ref<Record<string, any>>({})
+const loading = ref(false)
+
+const courseName = computed(() => String(data.value.courseName || '课程掌握'))
+const summary = computed(() => String(data.value.summary || '掌握度 0–100：做对会升高，隔天不练会慢慢降。'))
+const today = computed(() => (data.value.today || {}) as Record<string, any>)
+const mastery = computed(() => (data.value.mastery || {}) as Record<string, any>)
+const items = computed(() => (Array.isArray(data.value.items) ? data.value.items : []) as Array<Record<string, any>>)
+const todayTitle = computed(() => String(today.value.title || '今天还没开始练'))
+const accuracyText = computed(() =>
+  today.value.todayAccuracy == null ? '—' : `${today.value.todayAccuracy}%`
+)
+const remainingText = computed(() => {
+  if (today.value.status === 'done') return '练完了'
+  return today.value.remainingMinutes ? `约${today.value.remainingMinutes}分钟` : '0分钟'
+})
+
+function masteryWidth(item: Record<string, any>): string {
+  return `${Math.min(100, Math.max(0, Number(item.masteryScore || 0)))}%`
+}
+
+function goCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
+}
+
+onLoad((query: any) => {
+  courseId.value = String(query?.id || '')
+  void (async () => {
+    const loggedIn = await userStore.checkLogin()
+    if (!loggedIn) {
+      uni.reLaunch({ url: '/pages/login/login' })
+      return
+    }
+    if (!userStore.isChinese || !userStore.isParent) {
+      uni.showToast({ title: '请到账号里查看课程掌握', icon: 'none' })
+      uni.reLaunch({ url: '/pages/home/home' })
+      return
+    }
+    loading.value = true
+    try {
+      data.value = await chineseAPI.stats(courseId.value)
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      loading.value = false
+    }
+  })()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted,
+.label {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.state {
+  display: block;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.card-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stats {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.stat {
+  width: 33%;
+  box-sizing: border-box;
+  padding: 8px 4px;
+}
+
+.num {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #0f6e6a;
+}
+
+.item-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.bar {
+  height: 6px;
+  background-color: #efe7da;
+  border-radius: 3px;
+  margin-top: 8px;
+}
+
+.fill {
+  height: 6px;
+  background-color: #0f6e6a;
+  border-radius: 3px;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  font-size: 15px;
+}
+</style>
