@@ -38,7 +38,7 @@
           <view class="progress-bar">
             <view class="progress-fill" :style="{ width: dailyProgress + '%' }"></view>
           </view>
-          <text class="rail-hint">从左侧「词汇练习」进入认读或拼读</text>
+          <text class="rail-hint">从「词汇练习」进入认读或拼读</text>
         </view>
       </template>
     </template>
@@ -183,10 +183,12 @@
         </view>
       </template>
     </template>
+    <StudentNav active="home" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { ref, computed } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { useUserStore } from '@/stores/user'

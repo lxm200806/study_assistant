@@ -9,12 +9,32 @@ export function isChineseSubject(value?: string | null) {
   return value === 'chinese'
 }
 
+const TAB_BAR_PAGES = new Set([
+  'pages/home/home',
+  'pages/books/books',
+  'pages/vocabulary/vocabulary',
+  'pages/vocabulary-map/vocabulary-map',
+  'pages/mine/mine'
+])
+
+function onTabBarPage(): boolean {
+  try {
+    const pages = getCurrentPages()
+    const current = pages[pages.length - 1] as { route?: string } | undefined
+    return !!current?.route && TAB_BAR_PAGES.has(current.route)
+  } catch {
+    return false
+  }
+}
+
 export function applySubjectTabBar(subject: Subject | string) {
   if (typeof uni.setTabBarItem !== 'function') return
+  // 微信小程序只允许在 tabBar 页面调用 setTabBarItem，否则报 not TabBar page
+  if (!onTabBarPage()) return
   const chinese = isChineseSubject(subject)
   // 0 首页 · 1 词书 · 2 统计/掌握 · 3 词汇/覆盖 · 4 账号
-  uni.setTabBarItem({ index: 2, text: chinese ? '掌握' : '统计' })
-  uni.setTabBarItem({ index: 3, text: chinese ? '覆盖' : '词汇' })
+  uni.setTabBarItem({ index: 2, text: chinese ? '掌握' : '统计', fail() {} })
+  uni.setTabBarItem({ index: 3, text: chinese ? '覆盖' : '词汇', fail() {} })
 }
 
 export function applyAppShell() {
@@ -22,7 +42,9 @@ export function applyAppShell() {
   const widePc = isBrowserH5() && isWidePc()
   if ((widePc || userStore.isStudentRole) && typeof uni.hideTabBar === 'function') {
     uni.hideTabBar({ animation: false, fail() {} })
-  } else if (typeof uni.showTabBar === 'function') {
+    return
+  }
+  if (typeof uni.showTabBar === 'function') {
     uni.showTabBar({ animation: false, fail() {} })
   }
   applySubjectTabBar(userStore.activeSubject)

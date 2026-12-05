@@ -1,4 +1,5 @@
 import { request, requestDirect } from './client'
+import { buildQuery } from '@/utils/query'
 import type {
   BookDetailData,
   BookListData,
@@ -39,11 +40,7 @@ export const trainingAPI = {
     return request<PracticeData>('/training/practice', 'POST', body)
   },
   review: async (type?: ReviewQuery['type'], bookCode?: string, limit?: number) => {
-    const params = new URLSearchParams()
-    if (type) params.set('type', type)
-    if (bookCode) params.set('bookCode', bookCode)
-    if (limit) params.set('limit', String(limit))
-    const query = params.toString()
+    const query = buildQuery({ type, bookCode, limit })
     return request<ReviewData>(`/training/review${query ? `?${query}` : ''}`, 'GET')
   },
   completeSession: async (bookCode: string, wordIds: string[], sessionTokens: string[] = []) => {
@@ -82,12 +79,15 @@ export const bookAPI = {
     topic?: string,
     opts?: { unit?: string; excludeIds?: string[] }
   ) => {
-    const params = new URLSearchParams({ count: String(count), mode })
-    if (type) params.set('type', type)
-    if (topic) params.set('topic', topic)
-    if (opts?.unit) params.set('unit', opts.unit)
-    if (opts?.excludeIds?.length) params.set('exclude', opts.excludeIds.join(','))
-    return request<BookSessionData>(`/books/${code}/session?${params.toString()}`, 'GET')
+    const query = buildQuery({
+      count,
+      mode,
+      type,
+      topic,
+      unit: opts?.unit,
+      exclude: opts?.excludeIds?.length ? opts.excludeIds.join(',') : undefined
+    })
+    return request<BookSessionData>(`/books/${code}/session?${query}`, 'GET')
   },
   progress: async (code: string) => {
     return request(`/books/${code}/progress`, 'GET')

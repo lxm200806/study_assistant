@@ -75,6 +75,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { chineseAPI } from '@/utils/api'
 import { DIFFICULTY_OPTIONS, GRADE_OPTIONS, KIND_OPTIONS, LEVEL_OPTIONS } from '@/utils/chinese'
 import { openPage } from '@/utils/navigation'
+import { buildQuery } from '@/utils/query'
 import { requireSubject } from '@/utils/subject'
 
 const kinds = ref(KIND_OPTIONS.map(item => item.id))
@@ -142,13 +143,14 @@ async function loadLibrary() {
   const current = ++ticket
   loading.value = true
   try {
-    const params = new URLSearchParams()
-    params.set('kinds', kinds.value.join(','))
-    params.set('levels', LEVEL_OPTIONS.join(','))
-    params.set('difficulties', difficulties.value.join(','))
-    if (grades.value.length) params.set('grades', grades.value.join(','))
-    params.set('limit', '20')
-    const data = (await chineseAPI.library(params.toString())) as any
+    const query = buildQuery({
+      kinds: kinds.value.join(','),
+      levels: LEVEL_OPTIONS.join(','),
+      difficulties: difficulties.value.join(','),
+      grades: grades.value.length ? grades.value.join(',') : undefined,
+      limit: 20
+    })
+    const data = (await chineseAPI.library(query)) as any
     if (current !== ticket) return
     total.value = data.total || 0
     entryCount.value = data.entryCount || data.total || 0

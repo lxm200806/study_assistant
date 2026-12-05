@@ -105,10 +105,12 @@
         <text class="retry" @tap="loadMap">重试</text>
       </view>
     </view>
+    <StudentNav active="vocab-map" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { ref, computed, onMounted, watch } from 'vue'
 import { onLoad, onShow, onHide } from '@dcloudio/uni-app'
 import { consumeMapTabBook } from '@/utils/navigation'

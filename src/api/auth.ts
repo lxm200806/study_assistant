@@ -1,4 +1,5 @@
 import { request, requestDirect } from './client'
+import { buildQuery } from '@/utils/query'
 import type {
   CredentialsBody,
   RefreshBody,
@@ -96,9 +97,7 @@ export const adminAPI = {
     limit: number = 50,
     issueType?: 'missing_cn' | 'parse_error'
   ) => {
-    const params = new URLSearchParams({ page: String(page), limit: String(limit) })
-    if (bookCode) params.set('bookCode', bookCode)
-    if (issueType) params.set('issueType', issueType)
-    return request(`/admin/vocabulary/missing?${params.toString()}`, 'GET')
+    const query = buildQuery({ page, limit, bookCode, issueType })
+    return request(`/admin/vocabulary/missing?${query}`, 'GET')
   }
 }
