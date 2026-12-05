@@ -1,0 +1,220 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">账号</text>
+      <text class="title">会员</text>
+      <text class="desc">按学科购买会员；开通后，这个账号下的角色都可以用。</text>
+    </view>
+
+    <view class="card">
+      <text class="card-title">{{ currentPlanTitle }}</text>
+      <text v-for="item in entitlements.subscriptions" :key="item.id" class="muted">
+        {{ item.planName }} · 到期 {{ formatDate(item.endsAt) }}
+      </text>
+      <text v-if="entitlements.subscriptions.length === 0" class="muted">免费词书 + 基础练习</text>
+      <text class="muted">AI 点数：{{ entitlements.credits }}</text>
+    </view>
+
+    <text v-if="loading" class="state">正在加载套餐…</text>
+    <view v-for="plan in plans" :key="plan.code" class="card plan">
+      <text class="card-title">{{ plan.name }} · {{ priceLabel(plan) }}</text>
+      <text class="muted">{{ plan.description || '开通后解锁对应权限' }}</text>
+      <text class="muted">{{ plan.days }} 天 · {{ subjectLabel(plan.subject) }}</text>
+      <button class="primary" :disabled="paying" @tap="subscribe(plan)">
+        {{ paying ? '处理中…' : entitlements.has('english.books.all') ? '续费' : '购买' }}
+      </button>
+    </view>
+
+    <view class="card">
+      <text class="card-title">免费版</text>
+      <text class="muted">PEP/JT 小学及 KET 免费词书 · 认读/拼读/文章/测验 · 文本 AI 5 条/天</text>
+    </view>
+
+    <button class="ghost" @tap="goHome">返回首页</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+import { useEntitlementsStore } from '@/stores/entitlements'
+import { billingAPI, type BillingPlan } from '@/api/billing'
+
+const userStore = useUserStore()
+const entitlements = useEntitlementsStore()
+const plans = ref<BillingPlan[]>([])
+const loading = ref(false)
+const paying = ref(false)
+
+const currentPlanTitle = computed(() => {
+  if (entitlements.has('english.books.all')) return '英语会员已开通'
+  if (entitlements.subscriptions.length > 0) return '会员已开通'
+  return '免费版'
+})
+
+function priceLabel(plan: BillingPlan): string {
+  return `¥${(plan.priceCents / 100).toFixed(0)}`
+}
+
+function subjectLabel(subject?: string): string {
+  if (subject === 'chinese') return '语文'
+  if (subject === 'math') return '数学'
+  if (subject === 'ai') return 'AI 加购'
+  return '英语'
+}
+
+function formatDate(value: string): string {
+  return value.slice(0, 10)
+}
+
+async function loadPlans(): Promise<void> {
+  loading.value = true
+  try {
+    const result = await billingAPI.plans()
+    plans.value = result.data ?? []
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+  } finally {
+    loading.value = false
+  }
+}
+
+function subscribe(plan: BillingPlan): void {
+  uni.showModal({
+    title: '购买会员',
+    content: `${plan.name} · ${priceLabel(plan)}（开发环境将使用模拟支付）`,
+    confirmText: '购买',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      void (async () => {
+        paying.value = true
+        try {
+          const order = await billingAPI.createOrder(plan.code)
+          const data = order.data
+          if (data == null) throw new Error('订单创建失败')
+          if (data.provider === 'mock') {
+            await billingAPI.payOrder(data.id)
+            await entitlements.load(true)
+            uni.showToast({ title: '已开通', icon: 'success' })
+          } else {
+            uni.showToast({ title: 'APPX 微信支付将在 M10b 接入', icon: 'none' })
+          }
+        } catch (error) {
+          uni.showToast({ title: errorMessage(error, '支付失败'), icon: 'none' })
+        } finally {
+          paying.value = false
+        }
+      })()
+    }
+  })
+}
+
+function goHome(): void {
+  uni.reLaunch({ url: '/pages/home/home' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await entitlements.load()
+  await loadPlans()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.desc,
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.state {
+  display: block;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.plan {
+  border-color: #0f6e6a;
+}
+
+.card-title {
+  display: block;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+</style>

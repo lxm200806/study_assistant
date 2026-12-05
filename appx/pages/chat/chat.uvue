@@ -1,0 +1,263 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">AI · 文字版</text>
+      <text class="title">AI 陪聊</text>
+      <text class="desc">当前迁入文字聊天；语音对话、情景角色与朗读会在 M11 接入。</text>
+    </view>
+
+    <view class="mode-tabs">
+      <text :class="['mode-tab', mode === 'free' ? 'on' : '']" @tap="mode = 'free'">自由聊天</text>
+      <text :class="['mode-tab', mode === 'challenge' ? 'on' : '']" @tap="mode = 'challenge'">用词挑战</text>
+    </view>
+
+    <text v-if="quota != null" class="quota">今日剩余免费消息 {{ quota }}</text>
+
+    <scroll-view class="messages" scroll-y :scroll-into-view="scrollTo">
+      <view v-for="msg in messages" :key="msg.id" :id="'msg-' + msg.id" :class="['message', msg.user ? 'user' : 'ai']">
+        <text class="bubble">{{ msg.text }}</text>
+      </view>
+      <view v-if="sending" id="msg-loading" class="message ai">
+        <text class="bubble">…</text>
+      </view>
+    </scroll-view>
+
+    <view class="composer">
+      <input
+        class="chat-input"
+        v-model="inputText"
+        placeholder="输入消息…"
+        confirm-type="send"
+        :adjust-position="true"
+        @confirm="send"
+      />
+      <button class="send" :disabled="sending || inputText.trim().length === 0" @tap="send">发送</button>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { chatAPI } from '@/api/chat'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+
+interface Message {
+  id: string
+  text: string
+  user: boolean
+}
+
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const mode = ref<'free' | 'challenge'>('free')
+const messages = ref<Message[]>([
+  { id: 'welcome', text: 'Hi! 今天想聊点什么？', user: false }
+])
+const inputText = ref('')
+const sending = ref(false)
+const scrollTo = ref('')
+const quota = ref<number | null>(null)
+let seq = 0
+
+function nextId(): string {
+  seq += 1
+  return `m${seq}`
+}
+
+function append(text: string, user: boolean): void {
+  const id = nextId()
+  messages.value.push({ id, text, user })
+  scrollTo.value = `msg-${id}`
+}
+
+function send(): void {
+  void (async () => {
+    const content = inputText.value.trim()
+    if (content.length === 0 || sending.value) return
+    inputText.value = ''
+    append(content, true)
+    sending.value = true
+    try {
+      const result = await chatAPI.send(
+        content,
+        vocabStore.currentBookCode,
+        mode.value
+      )
+      const data = result.data
+      if (data != null) {
+        append(data.aiResponse, false)
+        if (data.remainingFree != null) quota.value = data.remainingFree
+      }
+    } catch (error) {
+      append(errorMessage(error, '消息发送失败'), false)
+    } finally {
+      sending.value = false
+      scrollTo.value = 'msg-loading'
+    }
+  })()
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  try {
+    const result = await chatAPI.quota()
+    const data = result.data
+    if (data != null) {
+      quota.value = data.remaining != null ? data.remaining : null
+    }
+  } catch (_) {
+    quota.value = null
+  }
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.mode-tabs {
+  display: flex;
+  flex-direction: row;
+  margin: 8px 0;
+}
+
+.mode-tab {
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #6d645b;
+  background-color: #ffffff;
+  margin-right: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.mode-tab.on {
+  background-color: #0f6e6a;
+  color: #ffffff;
+  border-color: #0f6e6a;
+}
+
+.quota {
+  display: block;
+  font-size: 12px;
+  color: #8a8175;
+  margin-bottom: 6px;
+}
+
+.messages {
+  flex: 1;
+  min-height: 320px;
+  height: 55vh;
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  box-sizing: border-box;
+}
+
+.message {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 8px;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: 78%;
+  padding: 9px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: #f1ece3;
+  color: #1f1a14;
+}
+
+.message.user .bubble {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.composer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.chat-input {
+  flex: 1;
+  height: 42px;
+  background-color: #ffffff;
+  border-radius: 999px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  padding-left: 14px;
+  padding-right: 14px;
+  font-size: 14px;
+}
+
+.send {
+  width: 76px;
+  height: 42px;
+  line-height: 42px;
+  margin-left: 8px;
+  border-radius: 999px;
+  background-color: #0f6e6a;
+  color: #ffffff;
+  font-size: 14px;
+}
+</style>

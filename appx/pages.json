@@ -119,6 +119,18 @@
       "style": {
         "navigationBarTitleText": "全库覆盖"
       }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationBarTitleText": "AI陪聊"
+      }
+    },
+    {
+      "path": "pages/membership/membership",
+      "style": {
+        "navigationBarTitleText": "会员"
+      }
     }
   ],
   "globalStyle": {
