@@ -189,5 +189,10 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.getByText('切换到英语', { exact: true }).click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 
+  await page.setViewportSize({ width: 1280, height: 800 })
+  await page.waitForTimeout(800)
+  await expect(page.locator('.student-nav.is-wide')).toBeVisible()
+  await expect(navItem(page, '词书')).toBeVisible()
+
   expect(consoleErrors).toEqual([])
 })
