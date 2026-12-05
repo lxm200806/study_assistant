@@ -1,0 +1,264 @@
+<template>
+  <view class="desk">
+    <view v-if="book == null" class="empty">未找到该册</view>
+    <template v-else>
+      <view class="hero">
+        <view class="hero-top">
+          <text class="eyebrow">{{ book.seriesLabel || '课本' }} · {{ book.editionLabel }}</text>
+          <text class="switch-book" @tap="openCatalog">换课本</text>
+        </view>
+        <text class="title">{{ book.shortLabel || book.level }}</text>
+        <text class="lede">{{ book.name }}。点进单元可看课文与单词。</text>
+      </view>
+
+      <view class="mode-bar">
+        <text class="mode-label">课文来源</text>
+        <view class="seg">
+          <view :class="['seg-item', mode === 'authored' ? 'on' : '']" @tap="setMode('authored')">自编</view>
+          <view :class="['seg-item', mode === 'textbook' ? 'on' : '']" @tap="setMode('textbook')">原文</view>
+        </view>
+      </view>
+      <text v-if="mode === 'textbook'" class="mode-hint">APPX 暂不读取本机教材原文覆盖；原文训练会在后续迁移中处理。</text>
+
+      <view v-for="unit in book.units" :key="unit.id" class="unit" @tap="openUnit(unit.id)">
+        <view class="unit-head">
+          <text class="unit-no">{{ unit.id.toUpperCase() }}</text>
+          <view class="unit-copy">
+            <text class="unit-title">{{ unit.title }}</text>
+            <text class="unit-theme">
+              {{ unit.theme }} · {{ unit.words.length }} 词 · {{ passageCount(unit) }} 篇{{ mode === 'textbook' ? '原文' : '自编' }}
+            </text>
+          </view>
+          <text class="chevron">›</text>
+        </view>
+        <view class="actions" @tap.stop>
+          <button class="btn ghost" @tap="openUnit(unit.id)">查看内容</button>
+          <button class="btn ghost" @tap="startPassage(unit)">课文练习</button>
+        </view>
+      </view>
+    </template>
+
+    <StudentNav active="article" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { requireEnglishStudent } from '@/utils/subject'
+import { loadPepBook, type PepBook, type PepUnit } from '@/data/primary/load'
+import {
+  readPrimaryTextMode,
+  rememberPrimaryBook,
+  rememberPrimaryUnit,
+  writePrimaryTextMode,
+  type PepTextMode
+} from '@/utils/primary'
+
+const code = ref('pep-g3a-2024')
+const book = ref<PepBook | null>(null)
+const mode = ref<PepTextMode>(readPrimaryTextMode())
+
+onLoad((query: any) => {
+  const nextCode = String(query?.code || 'pep-g3a-2024')
+  code.value = nextCode
+  rememberPrimaryBook(nextCode)
+  book.value = loadPepBook(nextCode)
+})
+
+onShow(async () => {
+  await requireEnglishStudent()
+})
+
+function setMode(next: PepTextMode): void {
+  mode.value = next
+  writePrimaryTextMode(next)
+}
+
+function activePassages(unit: PepUnit) {
+  return mode.value === 'textbook' ? unit.textbookPassages || [] : unit.authoredPassages || unit.passages || []
+}
+
+function passageCount(unit: PepUnit): number {
+  return activePassages(unit).length
+}
+
+function openCatalog(): void {
+  uni.navigateBack({
+    fail: () => uni.reLaunch({ url: '/pages/primary/index' })
+  })
+}
+
+function openUnit(unitId: string): void {
+  rememberPrimaryUnit(code.value, unitId)
+  uni.navigateTo({
+    url: `/pages/primary/unit?code=${encodeURIComponent(code.value)}&id=${encodeURIComponent(unitId)}`
+  })
+}
+
+function startPassage(unit: PepUnit): void {
+  const list = activePassages(unit)
+  let ready = 0
+  for (let i = 0; i < list.length; i++) {
+    if (list[i].ready === true || (list[i].body || '').trim().length > 0) ready += 1
+  }
+  if (ready === 0) {
+    uni.showToast({ title: mode.value === 'textbook' ? '原文尚未填入' : '暂无课文', icon: 'none' })
+    return
+  }
+  uni.showToast({ title: '文章拼读训练会在 M7 接入', icon: 'none' })
+}
+</script>
+
+<style>
+.desk {
+  min-height: 100vh;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+  padding: 22px 18px 90px;
+}
+
+.empty {
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.hero {
+  margin-bottom: 18px;
+}
+
+.hero-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #8a8175;
+}
+
+.switch-book {
+  font-size: 13px;
+  color: #0f6e6a;
+}
+
+.title {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.lede,
+.mode-hint {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5c5348;
+}
+
+.mode-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.mode-label {
+  font-size: 14px;
+  color: #5c5348;
+}
+
+.seg {
+  display: flex;
+  flex-direction: row;
+  background-color: rgba(31, 26, 20, 0.06);
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.seg-item {
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  color: #5c5348;
+}
+
+.seg-item.on {
+  background-color: #1f1a14;
+  color: #f4f1ea;
+}
+
+.mode-hint {
+  margin-bottom: 14px;
+  font-size: 12px;
+}
+
+.unit {
+  padding: 16px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(31, 26, 20, 0.1);
+}
+
+.unit-head {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.unit-no {
+  width: 30px;
+  padding-top: 4px;
+  font-size: 11px;
+  color: #8a8175;
+}
+
+.unit-copy {
+  flex: 1;
+}
+
+.unit-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.unit-theme {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #5c5348;
+}
+
+.chevron {
+  font-size: 22px;
+  color: #8a8175;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.btn {
+  margin: 0 10px 0 0;
+  padding: 0 16px;
+  height: 34px;
+  line-height: 34px;
+  font-size: 13px;
+  border-radius: 8px;
+  background-color: rgba(31, 26, 20, 0.06);
+  color: #1f1a14;
+}
+</style>

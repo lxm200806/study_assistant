@@ -1,0 +1,967 @@
+{
+  "code": "pep-g5b-legacy",
+  "name": "人教 PEP 五下",
+  "level": "小学五下",
+  "shortLabel": "五下",
+  "year": 2013,
+  "series": "pep",
+  "seriesLabel": "人教 PEP",
+  "grade": "五年级",
+  "term": "下",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 My day",
+      "theme": "",
+      "words": [
+        {
+          "word": "eat breakfast",
+          "phonetic": "",
+          "meaning": "吃早饭"
+        },
+        {
+          "word": "have class",
+          "phonetic": "",
+          "meaning": "上……课"
+        },
+        {
+          "word": "play sports",
+          "phonetic": "",
+          "meaning": "进行体育运动"
+        },
+        {
+          "word": "exercise",
+          "phonetic": "/ˈeksəsaɪz/",
+          "meaning": "活动；运动"
+        },
+        {
+          "word": "do morning exercises",
+          "phonetic": "",
+          "meaning": "做早操"
+        },
+        {
+          "word": "eat dinner",
+          "phonetic": "",
+          "meaning": "吃晚饭"
+        },
+        {
+          "word": "clean my room",
+          "phonetic": "",
+          "meaning": "打扫我的房间"
+        },
+        {
+          "word": "go for a walk",
+          "phonetic": "",
+          "meaning": "散步"
+        },
+        {
+          "word": "go shopping",
+          "phonetic": "",
+          "meaning": "去买东西；购物"
+        },
+        {
+          "word": "need",
+          "phonetic": "/niːd/",
+          "meaning": "需要"
+        },
+        {
+          "word": "play",
+          "phonetic": "/pleɪ/",
+          "meaning": "戏剧；剧本"
+        },
+        {
+          "word": "letter",
+          "phonetic": "/ˈletə(r)/",
+          "meaning": "信"
+        },
+        {
+          "word": "live",
+          "phonetic": "/lɪv/",
+          "meaning": "居住"
+        },
+        {
+          "word": "island",
+          "phonetic": "/ˈaɪlənd/",
+          "meaning": "岛"
+        },
+        {
+          "word": "always",
+          "phonetic": "/ˈɔːlweɪz/",
+          "meaning": "总是；一直"
+        },
+        {
+          "word": "cave",
+          "phonetic": "/keɪv/",
+          "meaning": "山洞；洞穴"
+        },
+        {
+          "word": "go swimming",
+          "phonetic": "",
+          "meaning": "去游泳"
+        },
+        {
+          "word": "win",
+          "phonetic": "/wɪn/",
+          "meaning": "获胜"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u1-textbook-a",
+          "title": "Unit 1 My day · Let's talk",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u1-textbook-b",
+          "title": "Unit 1 My day · Let's talk / Let's talk",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My favourite season",
+      "theme": "",
+      "words": [
+        {
+          "word": "spring",
+          "phonetic": "/sprɪŋ/",
+          "meaning": "春天"
+        },
+        {
+          "word": "summer",
+          "phonetic": "/ˈsʌmə(r)/",
+          "meaning": "夏天"
+        },
+        {
+          "word": "autumn",
+          "phonetic": "/ˈɔːtəm/",
+          "meaning": "秋天"
+        },
+        {
+          "word": "winter",
+          "phonetic": "/ˈwɪntə(r)/",
+          "meaning": "冬天"
+        },
+        {
+          "word": "season",
+          "phonetic": "/ˈsiːzn/",
+          "meaning": "季节"
+        },
+        {
+          "word": "picnic",
+          "phonetic": "/ˈpɪknɪk/",
+          "meaning": "野餐"
+        },
+        {
+          "word": "go on a picnic",
+          "phonetic": "",
+          "meaning": "去野餐"
+        },
+        {
+          "word": "pick",
+          "phonetic": "/pɪk/",
+          "meaning": "摘；采集"
+        },
+        {
+          "word": "pick apples",
+          "phonetic": "",
+          "meaning": "摘苹果"
+        },
+        {
+          "word": "snowman",
+          "phonetic": "/ˈsnəʊmæn/",
+          "meaning": "雪人"
+        },
+        {
+          "word": "make a snowman",
+          "phonetic": "",
+          "meaning": "堆雪人"
+        },
+        {
+          "word": "go swimming",
+          "phonetic": "",
+          "meaning": "去游泳"
+        },
+        {
+          "word": "which",
+          "phonetic": "/wɪtʃ/",
+          "meaning": "哪一个"
+        },
+        {
+          "word": "best",
+          "phonetic": "/best/",
+          "meaning": "最；最高程度地"
+        },
+        {
+          "word": "snow",
+          "phonetic": "/snəʊ/",
+          "meaning": "雪"
+        },
+        {
+          "word": "good job",
+          "phonetic": "",
+          "meaning": "做得好"
+        },
+        {
+          "word": "because",
+          "phonetic": "/bɪˈkɒz/",
+          "meaning": "因为"
+        },
+        {
+          "word": "vacation",
+          "phonetic": "/vəˈkeɪʃn/",
+          "meaning": "假期"
+        },
+        {
+          "word": "all",
+          "phonetic": "/ɔːl/",
+          "meaning": "全；完全"
+        },
+        {
+          "word": "pink",
+          "phonetic": "/pɪŋk/",
+          "meaning": "粉色；粉色的"
+        },
+        {
+          "word": "lovely",
+          "phonetic": "/ˈlʌvli/",
+          "meaning": "可爱的；美丽的"
+        },
+        {
+          "word": "leaf",
+          "phonetic": "/liːf/",
+          "meaning": "叶子（复数 leaves /liːvz/）"
+        },
+        {
+          "word": "fall",
+          "phonetic": "/fɔːl/",
+          "meaning": "落下；【美】秋天"
+        },
+        {
+          "word": "paint",
+          "phonetic": "/peɪnt/",
+          "meaning": "用颜料绘画"
+        },
+        {
+          "word": "take",
+          "phonetic": "/teɪk/",
+          "meaning": "学习；上（课）"
+        },
+        {
+          "word": "dancing",
+          "phonetic": "/ˈdɑːnsɪŋ/",
+          "meaning": "跳舞；舞蹈"
+        },
+        {
+          "word": "take a dancing class",
+          "phonetic": "",
+          "meaning": "上舞蹈课"
+        },
+        {
+          "word": "when",
+          "phonetic": "/wen/",
+          "meaning": "什么时候；何时"
+        },
+        {
+          "word": "start",
+          "phonetic": "/stɑːt/",
+          "meaning": "开始"
+        },
+        {
+          "word": "after",
+          "phonetic": "/ˈɑːftə(r)/",
+          "meaning": "在（时间）后"
+        },
+        {
+          "word": "usually",
+          "phonetic": "/ˈjuːʒuəli/",
+          "meaning": "通常地；惯常地"
+        },
+        {
+          "word": "Spain",
+          "phonetic": "/speɪn/",
+          "meaning": "西班牙"
+        },
+        {
+          "word": "late",
+          "phonetic": "/leɪt/",
+          "meaning": "晚；迟"
+        },
+        {
+          "word": "a.m.",
+          "phonetic": "/ˌeɪˈem/",
+          "meaning": "午前；上午"
+        },
+        {
+          "word": "p.m.",
+          "phonetic": "/ˌpiːˈem/",
+          "meaning": "午后；下午"
+        },
+        {
+          "word": "why",
+          "phonetic": "/waɪ/",
+          "meaning": "为什么"
+        },
+        {
+          "word": "shop",
+          "phonetic": "",
+          "meaning": "去买东西；购物"
+        },
+        {
+          "word": "work",
+          "phonetic": "/wɜːk/",
+          "meaning": "工作"
+        },
+        {
+          "word": "last",
+          "phonetic": "/lɑːst/",
+          "meaning": "上一个的；刚过去的"
+        },
+        {
+          "word": "sound",
+          "phonetic": "/saʊnd/",
+          "meaning": "听起来好像"
+        },
+        {
+          "word": "also",
+          "phonetic": "/ˈɔːlsəʊ/",
+          "meaning": "还；也"
+        },
+        {
+          "word": "busy",
+          "phonetic": "/ˈbɪzi/",
+          "meaning": "忙的"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u2-textbook-a",
+          "title": "Unit 2 My favourite season · Part A",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u2-textbook-b",
+          "title": "Unit 2 My favourite season · Part B",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 My school calendar",
+      "theme": "",
+      "words": [
+        {
+          "word": "January",
+          "phonetic": "/ˈdʒænjuəri/",
+          "meaning": "一月"
+        },
+        {
+          "word": "February",
+          "phonetic": "/ˈfebruəri/",
+          "meaning": "二月"
+        },
+        {
+          "word": "March",
+          "phonetic": "/mɑːtʃ/",
+          "meaning": "三月"
+        },
+        {
+          "word": "April",
+          "phonetic": "/ˈeɪprəl/",
+          "meaning": "四月"
+        },
+        {
+          "word": "May",
+          "phonetic": "/meɪ/",
+          "meaning": "五月"
+        },
+        {
+          "word": "June",
+          "phonetic": "/dʒuːn/",
+          "meaning": "六月"
+        },
+        {
+          "word": "July",
+          "phonetic": "/dʒuˈlaɪ/",
+          "meaning": "七月"
+        },
+        {
+          "word": "August",
+          "phonetic": "/ˈɔːɡəst/",
+          "meaning": "八月"
+        },
+        {
+          "word": "September",
+          "phonetic": "/sepˈtembə(r)/",
+          "meaning": "九月"
+        },
+        {
+          "word": "October",
+          "phonetic": "/ɒkˈtəʊbə(r)/",
+          "meaning": "十月"
+        },
+        {
+          "word": "November",
+          "phonetic": "/nəʊˈvembə(r)/",
+          "meaning": "十一月"
+        },
+        {
+          "word": "December",
+          "phonetic": "/dɪˈsembə(r)/",
+          "meaning": "十二月"
+        },
+        {
+          "word": "few",
+          "phonetic": "/fjuː/",
+          "meaning": "不多；很少"
+        },
+        {
+          "word": "a few",
+          "phonetic": "",
+          "meaning": "一些"
+        },
+        {
+          "word": "thing",
+          "phonetic": "/θɪŋ/",
+          "meaning": "事情"
+        },
+        {
+          "word": "meet",
+          "phonetic": "/miːt/",
+          "meaning": "集会；开会"
+        },
+        {
+          "word": "sports meet",
+          "phonetic": "",
+          "meaning": "运动会"
+        },
+        {
+          "word": "trip",
+          "phonetic": "/trɪp/",
+          "meaning": "旅行"
+        },
+        {
+          "word": "year",
+          "phonetic": "/jɪə(r)/",
+          "meaning": "年"
+        },
+        {
+          "word": "plant",
+          "phonetic": "/plɑːnt/",
+          "meaning": "种植"
+        },
+        {
+          "word": "contest",
+          "phonetic": "/ˈkɒntest/",
+          "meaning": "比赛；竞赛"
+        },
+        {
+          "word": "labour",
+          "phonetic": "/ˈleɪbə(r)/",
+          "meaning": "劳动"
+        },
+        {
+          "word": "Labour Day",
+          "phonetic": "",
+          "meaning": "劳动节"
+        },
+        {
+          "word": "the Great Wall",
+          "phonetic": "",
+          "meaning": "长城"
+        },
+        {
+          "word": "national",
+          "phonetic": "/ˈnæʃnəl/",
+          "meaning": "国家的"
+        },
+        {
+          "word": "National Day",
+          "phonetic": "",
+          "meaning": "国庆日"
+        },
+        {
+          "word": "American",
+          "phonetic": "/əˈmerɪkən/",
+          "meaning": "美国的"
+        },
+        {
+          "word": "Thanksgiving",
+          "phonetic": "/ˌθæŋksˈɡɪvɪŋ/",
+          "meaning": "感恩节"
+        },
+        {
+          "word": "Christmas",
+          "phonetic": "/ˈkrɪsməs/",
+          "meaning": "圣诞节"
+        },
+        {
+          "word": "game",
+          "phonetic": "/ɡeɪm/",
+          "meaning": "游戏"
+        },
+        {
+          "word": "riddle",
+          "phonetic": "/ˈrɪdl/",
+          "meaning": "谜；谜语"
+        },
+        {
+          "word": "act",
+          "phonetic": "/ækt/",
+          "meaning": "扮演"
+        },
+        {
+          "word": "act out",
+          "phonetic": "",
+          "meaning": "把……表演出来"
+        },
+        {
+          "word": "RSVP",
+          "phonetic": "",
+          "meaning": "（尤用于请柬）请赐复"
+        },
+        {
+          "word": "by",
+          "phonetic": "/baɪ/",
+          "meaning": "在……之前"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u3-textbook-a",
+          "title": "Unit 3 My school calendar Recycle · Part A",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u3-textbook-b",
+          "title": "Unit 3 My school calendar Recycle · Part B",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 When is the art show?",
+      "theme": "",
+      "words": [
+        {
+          "word": "first",
+          "phonetic": "/fɜːst/",
+          "meaning": "第一（的）"
+        },
+        {
+          "word": "second",
+          "phonetic": "/ˈsekənd/",
+          "meaning": "第二（的）"
+        },
+        {
+          "word": "third",
+          "phonetic": "/θɜːd/",
+          "meaning": "第三（的）"
+        },
+        {
+          "word": "fourth",
+          "phonetic": "/fɔːθ/",
+          "meaning": "第四（的）"
+        },
+        {
+          "word": "fifth",
+          "phonetic": "/fɪfθ/",
+          "meaning": "第五（的）"
+        },
+        {
+          "word": "twelfth",
+          "phonetic": "/twelfθ/",
+          "meaning": "第十二（的）"
+        },
+        {
+          "word": "twentieth",
+          "phonetic": "/ˈtwentiəθ/",
+          "meaning": "第二十（的）"
+        },
+        {
+          "word": "twenty-first",
+          "phonetic": "/ˌtwentiˈfɜːst/",
+          "meaning": "第二十一（的）"
+        },
+        {
+          "word": "twenty-third",
+          "phonetic": "/ˌtwentiˈθɜːd/",
+          "meaning": "第二十三（的）"
+        },
+        {
+          "word": "thirtieth",
+          "phonetic": "/ˈθɜːtiəθ/",
+          "meaning": "第三十（的）"
+        },
+        {
+          "word": "other",
+          "phonetic": "/ˈʌðə(r)/",
+          "meaning": "其他"
+        },
+        {
+          "word": "special",
+          "phonetic": "/ˈspeʃl/",
+          "meaning": "特殊的；特别的"
+        },
+        {
+          "word": "show",
+          "phonetic": "/ʃəʊ/",
+          "meaning": "展览"
+        },
+        {
+          "word": "festival",
+          "phonetic": "/ˈfestɪvl/",
+          "meaning": "节日"
+        },
+        {
+          "word": "kitten",
+          "phonetic": "/ˈkɪtn/",
+          "meaning": "小猫"
+        },
+        {
+          "word": "diary",
+          "phonetic": "/ˈdaɪəri/",
+          "meaning": "日记"
+        },
+        {
+          "word": "still",
+          "phonetic": "/stɪl/",
+          "meaning": "仍然；依旧；还是"
+        },
+        {
+          "word": "noise",
+          "phonetic": "/nɔɪz/",
+          "meaning": "声音；响声；噪音"
+        },
+        {
+          "word": "fur",
+          "phonetic": "/fɜː(r)/",
+          "meaning": "（某些动物的）浓密的软毛"
+        },
+        {
+          "word": "open",
+          "phonetic": "/ˈəʊpən/",
+          "meaning": "开着的"
+        },
+        {
+          "word": "walk",
+          "phonetic": "/wɔːk/",
+          "meaning": "行走"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u4-textbook-a",
+          "title": "Unit 4 When is the art show? · Part A",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u4-textbook-b",
+          "title": "Unit 4 When is the art show? · Part B",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Whose dog is it?",
+      "theme": "",
+      "words": [
+        {
+          "word": "mine",
+          "phonetic": "/maɪn/",
+          "meaning": "我的"
+        },
+        {
+          "word": "yours",
+          "phonetic": "/jɔːz/",
+          "meaning": "你（们）的"
+        },
+        {
+          "word": "his",
+          "phonetic": "/hɪz/",
+          "meaning": "他的"
+        },
+        {
+          "word": "hers",
+          "phonetic": "/hɜːz/",
+          "meaning": "她的"
+        },
+        {
+          "word": "theirs",
+          "phonetic": "/ðeəz/",
+          "meaning": "他们的；她们的；它们的"
+        },
+        {
+          "word": "ours",
+          "phonetic": "/ˈaʊəz/",
+          "meaning": "我们的"
+        },
+        {
+          "word": "climbing",
+          "phonetic": "/ˈklaɪmɪŋ/",
+          "meaning": "（climb /klaɪm/的-ing形式）（正在）攀登；攀爬"
+        },
+        {
+          "word": "eating",
+          "phonetic": "/ˈiːtɪŋ/",
+          "meaning": "（eat的-ing形式）（正在）吃"
+        },
+        {
+          "word": "playing",
+          "phonetic": "/ˈpleɪɪŋ/",
+          "meaning": "（play的-ing形式）（正在）玩耍"
+        },
+        {
+          "word": "jumping",
+          "phonetic": "/ˈdʒʌmpɪŋ/",
+          "meaning": "（jump /dʒʌmp/的-ing形式）（正在）跳"
+        },
+        {
+          "word": "drinking",
+          "phonetic": "/ˈdrɪŋkɪŋ/",
+          "meaning": "（drink的-ing形式）（正在）喝（水）"
+        },
+        {
+          "word": "sleeping",
+          "phonetic": "/ˈsliːpɪŋ/",
+          "meaning": "（sleep /sliːp/的-ing形式）（正在）睡觉"
+        },
+        {
+          "word": "each",
+          "phonetic": "/iːtʃ/",
+          "meaning": "每一；各个"
+        },
+        {
+          "word": "each other",
+          "phonetic": "",
+          "meaning": "相互"
+        },
+        {
+          "word": "excited",
+          "phonetic": "/ɪkˈsaɪtɪd/",
+          "meaning": "兴奋的；激动的"
+        },
+        {
+          "word": "like",
+          "phonetic": "/laɪk/",
+          "meaning": "像……那样"
+        },
+        {
+          "word": "bamboo",
+          "phonetic": "/ˌbæmˈbuː/",
+          "meaning": "竹子"
+        },
+        {
+          "word": "its",
+          "phonetic": "/ɪts/",
+          "meaning": "（指事物、动物或幼儿）它的；他的；她的"
+        },
+        {
+          "word": "show",
+          "phonetic": "/ʃəʊ/",
+          "meaning": "给人看"
+        },
+        {
+          "word": "anything",
+          "phonetic": "/ˈeniθɪŋ/",
+          "meaning": "任何事物"
+        },
+        {
+          "word": "else",
+          "phonetic": "/els/",
+          "meaning": "另外；其他"
+        },
+        {
+          "word": "exhibition",
+          "phonetic": "/ˌeksɪˈbɪʃn/",
+          "meaning": "展览"
+        },
+        {
+          "word": "say",
+          "phonetic": "/seɪ/",
+          "meaning": "说；讲"
+        },
+        {
+          "word": "have a look",
+          "phonetic": "",
+          "meaning": "看一看"
+        },
+        {
+          "word": "sushi",
+          "phonetic": "/ˈsuːʃi/",
+          "meaning": "寿司"
+        },
+        {
+          "word": "teach",
+          "phonetic": "/tiːtʃ/",
+          "meaning": "教"
+        },
+        {
+          "word": "sure",
+          "phonetic": "/ʃʊə(r)/",
+          "meaning": "（表示同意）当然"
+        },
+        {
+          "word": "Canadian",
+          "phonetic": "/kəˈneɪdiən/",
+          "meaning": "加拿大的"
+        },
+        {
+          "word": "Spanish",
+          "phonetic": "/ˈspænɪʃ/",
+          "meaning": "西班牙的"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u5-textbook-a",
+          "title": "Unit 5 Whose dog is it? · Part A",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u5-textbook-b",
+          "title": "Unit 5 Whose dog is it? · Part B",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Work quietly!",
+      "theme": "",
+      "words": [
+        {
+          "word": "doing morning exercises",
+          "phonetic": "",
+          "meaning": "（正在）做早操"
+        },
+        {
+          "word": "having class",
+          "phonetic": "",
+          "meaning": "（正在）上……课"
+        },
+        {
+          "word": "eating lunch",
+          "phonetic": "",
+          "meaning": "（正在）吃午饭"
+        },
+        {
+          "word": "reading a book",
+          "phonetic": "",
+          "meaning": "（正在）看书"
+        },
+        {
+          "word": "listening to music",
+          "phonetic": "",
+          "meaning": "（正在）听音乐"
+        },
+        {
+          "word": "keep",
+          "phonetic": "/kiːp/",
+          "meaning": "保持某种状态"
+        },
+        {
+          "word": "keep to the right",
+          "phonetic": "",
+          "meaning": "靠右"
+        },
+        {
+          "word": "keep your desk clean",
+          "phonetic": "",
+          "meaning": "保持你的课桌干净"
+        },
+        {
+          "word": "talk quietly",
+          "phonetic": "",
+          "meaning": "小声讲话"
+        },
+        {
+          "word": "turn",
+          "phonetic": "/tɜːn/",
+          "meaning": "顺序"
+        },
+        {
+          "word": "take turns",
+          "phonetic": "",
+          "meaning": "按顺序来"
+        }
+      ],
+      "authoredPassages": [],
+      "textbookPassages": [
+        {
+          "key": "pep-g5b-legacy-u6-textbook-a",
+          "title": "Unit 6 Work quietly! · Let's talk",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        },
+        {
+          "key": "pep-g5b-legacy-u6-textbook-b",
+          "title": "Unit 6 Work quietly! · Let's talk",
+          "source": "教材原文（待授权填入）",
+          "body": "",
+          "translation": "",
+          "kind": "textbook",
+          "ready": false
+        }
+      ],
+      "passages": []
+    }
+  ]
+}

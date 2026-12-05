@@ -1,0 +1,365 @@
+<template>
+  <view class="desk">
+    <view v-if="book == null || unit == null" class="empty">未找到该单元</view>
+    <template v-else>
+      <view class="hero">
+        <view class="hero-top">
+          <text class="eyebrow">{{ book.name }} · {{ book.editionLabel }}</text>
+          <text class="switch-book" @tap="openCatalog">换课本</text>
+        </view>
+        <text class="title">{{ unit.title }}</text>
+        <text class="lede">{{ unit.theme }} · {{ unit.words.length }} 词</text>
+      </view>
+
+      <view class="mode-bar">
+        <text class="mode-label">课文来源</text>
+        <view class="seg">
+          <view :class="['seg-item', mode === 'authored' ? 'on' : '']" @tap="setMode('authored')">自编</view>
+          <view :class="['seg-item', mode === 'textbook' ? 'on' : '']" @tap="setMode('textbook')">原文</view>
+        </view>
+      </view>
+
+      <button class="primary-btn" @tap="startPassage">课文练习</button>
+
+      <view class="section">
+        <text class="section-title">{{ mode === 'textbook' ? '教材原文' : '自编课文' }}</text>
+        <text class="section-note">
+          {{ mode === 'textbook'
+            ? 'APPX 暂不读取本机教材原文覆盖；有正文的槽位会在这里显示。'
+            : '自编口语短文，非教材原文' }}
+        </text>
+
+        <view v-if="activePassages.length === 0" class="empty-block">本单元暂无课文</view>
+        <view v-for="passage in activePassages" :key="passage.key" class="passage">
+          <view class="passage-head">
+            <text class="passage-title">{{ passage.title }}</text>
+            <text v-if="!isReady(passage)" class="badge">未填入</text>
+          </view>
+          <text class="passage-source">{{ passage.source }}</text>
+          <view v-if="isReady(passage)" class="lines">
+            <view v-for="(line, i) in passageLines(passage)" :key="i" class="line">
+              <text class="en">{{ line.en }}</text>
+              <text v-if="line.zh" class="zh">{{ line.zh }}</text>
+            </view>
+          </view>
+          <text v-else class="empty-block">尚无正文。取得授权后填入本地原文文件即可在此显示并练习。</text>
+        </view>
+      </view>
+
+      <view class="section">
+        <text class="section-title">单词</text>
+        <text class="section-note">本单元词表 {{ unit.words.length }} 个</text>
+        <view class="word-list">
+          <view v-for="item in unit.words" :key="item.word" class="word-row">
+            <view class="word-main">
+              <text class="word">{{ item.word }}</text>
+              <text v-if="item.phonetic" class="phonetic">{{ item.phonetic }}</text>
+            </view>
+            <text class="meaning">{{ item.meaning || '—' }}</text>
+          </view>
+        </view>
+      </view>
+    </template>
+
+    <StudentNav active="article" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { requireEnglishStudent } from '@/utils/subject'
+import { loadPepBook, type PepBook, type PepPassage } from '@/data/primary/load'
+import {
+  readPrimaryTextMode,
+  rememberPrimaryBook,
+  rememberPrimaryUnit,
+  writePrimaryTextMode,
+  type PepTextMode
+} from '@/utils/primary'
+
+interface PassageLine {
+  en: string
+  zh: string
+}
+
+const code = ref('pep-g3a-2024')
+const unitId = ref('')
+const book = ref<PepBook | null>(null)
+const mode = ref<PepTextMode>(readPrimaryTextMode())
+
+const unit = computed(() => {
+  const current = book.value
+  if (current == null) return null
+  return current.units.find(unitItem => unitItem.id === unitId.value) ?? null
+})
+
+const activePassages = computed<PepPassage[]>(() => {
+  const current = unit.value
+  if (current == null) return []
+  return mode.value === 'textbook'
+    ? current.textbookPassages || []
+    : current.authoredPassages || current.passages || []
+})
+
+onLoad((query: any) => {
+  const nextCode = String(query?.code || 'pep-g3a-2024')
+  const nextUnit = String(query?.id || query?.unit || '')
+  code.value = nextCode
+  unitId.value = nextUnit
+  rememberPrimaryBook(nextCode)
+  if (nextUnit.length > 0) rememberPrimaryUnit(nextCode, nextUnit)
+  book.value = loadPepBook(nextCode)
+})
+
+onShow(async () => {
+  await requireEnglishStudent()
+})
+
+function setMode(next: PepTextMode): void {
+  mode.value = next
+  writePrimaryTextMode(next)
+}
+
+function isReady(passage: PepPassage): boolean {
+  return passage.ready === true || (passage.body || '').trim().length > 0
+}
+
+function passageLines(passage: PepPassage): PassageLine[] {
+  const en = passage.body.split(/\n+/).map(line => line.trim()).filter(Boolean)
+  const zh = (passage.translation || '').split(/\n+/).map(line => line.trim()).filter(Boolean)
+  return en.map((line, index) => ({ en: line, zh: zh[index] || '' }))
+}
+
+function openCatalog(): void {
+  uni.reLaunch({ url: '/pages/primary/index' })
+}
+
+function startPassage(): void {
+  let ready = 0
+  for (let i = 0; i < activePassages.value.length; i++) {
+    if (isReady(activePassages.value[i])) ready += 1
+  }
+  if (ready === 0) {
+    uni.showToast({ title: mode.value === 'textbook' ? '原文尚未填入' : '暂无课文', icon: 'none' })
+    return
+  }
+  uni.showToast({ title: '文章拼读训练会在 M7 接入', icon: 'none' })
+}
+</script>
+
+<style>
+.desk {
+  min-height: 100vh;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+  padding: 22px 18px 90px;
+}
+
+.empty {
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.hero {
+  margin-bottom: 14px;
+}
+
+.hero-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  color: #8a8175;
+}
+
+.switch-book {
+  font-size: 13px;
+  color: #0f6e6a;
+}
+
+.title {
+  display: block;
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.lede,
+.section-note,
+.passage-source,
+.empty-block {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5c5348;
+}
+
+.mode-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.mode-label {
+  font-size: 14px;
+  color: #5c5348;
+}
+
+.seg {
+  display: flex;
+  flex-direction: row;
+  background-color: rgba(31, 26, 20, 0.06);
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.seg-item {
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  color: #5c5348;
+}
+
+.seg-item.on {
+  background-color: #1f1a14;
+  color: #f4f1ea;
+}
+
+.primary-btn {
+  margin-bottom: 18px;
+  background-color: #1f1a14;
+  color: #f4f1ea;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 38px;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.section-note {
+  margin-bottom: 10px;
+}
+
+.passage {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.passage-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.passage-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background-color: #f0eee9;
+  color: #8a8175;
+}
+
+.passage-source {
+  font-size: 11px;
+  color: #8a8175;
+  margin-bottom: 8px;
+}
+
+.line {
+  margin-top: 8px;
+}
+
+.en {
+  display: block;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1f1a14;
+}
+
+.zh {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.empty-block {
+  padding: 14px 0;
+  color: #8a8175;
+}
+
+.word-list {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 0 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #f0eee9;
+}
+
+.word-main {
+  flex: 1;
+}
+
+.word {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.phonetic {
+  display: block;
+  font-size: 11px;
+  color: #8a8175;
+}
+
+.meaning {
+  font-size: 13px;
+  color: #5c5348;
+  margin-left: 12px;
+}
+</style>
