@@ -166,6 +166,12 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
   await expect(page.getByText('默认课程', { exact: true })).toBeVisible({ timeout: 20_000 })
 
+  await navItem(page, '掌握').click()
+  await page.waitForURL(/pages\/vocabulary\/vocabulary/, { timeout: 20_000 })
+  await expect(page.getByText('语文掌握', { exact: true }).last()).toBeVisible()
+  await navItem(page, '今日').click()
+  await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
+
   await page.getByText('默认课程', { exact: true }).click()
   await page.waitForURL(/pages\/chinese\/drill/, { timeout: 20_000 })
   await expect(page.locator('.prompt')).toBeVisible({ timeout: 20_000 })

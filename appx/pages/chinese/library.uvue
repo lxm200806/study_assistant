@@ -1,0 +1,342 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">家长 · 语文</text>
+      <text class="title">组课</text>
+      <text class="desc">按年级、类型筛选后生成课程。组课页不显示答案。</text>
+    </view>
+
+    <view class="card">
+      <text class="label">课程名称</text>
+      <input class="input" v-model="name" placeholder="三年级上册默写" @input="nameTouched = true" />
+      <text class="label">备注</text>
+      <input class="input" v-model="note" placeholder="部编必背与日积月累" @input="nameTouched = true" />
+
+      <text class="label">年级</text>
+      <view class="chips">
+        <view
+          v-for="item in gradeOptions"
+          :key="item"
+          :class="['chip', grades.indexOf(item) >= 0 ? 'on' : '']"
+          @tap="toggle(grades, item)"
+        >{{ item }}</view>
+      </view>
+
+      <text class="label">类型</text>
+      <view class="chips">
+        <view
+          v-for="item in kindOptions"
+          :key="item.id"
+          :class="['chip', kinds.indexOf(item.id) >= 0 ? 'on' : '']"
+          @tap="toggle(kinds, item.id)"
+        >{{ item.label }}</view>
+      </view>
+
+      <text class="label">成语分层（不按年级）</text>
+      <view class="chips">
+        <view
+          v-for="item in difficultyOptions"
+          :key="item.id"
+          :class="['chip', difficulties.indexOf(item.id) >= 0 ? 'on' : '']"
+          @tap="toggleDifficulty(item.id)"
+        >{{ item.label }}</view>
+      </view>
+
+      <text class="label">每天学习时间</text>
+      <view class="chips">
+        <view
+          v-for="item in minuteOptions"
+          :key="item"
+          :class="['chip', dailyMinutes === item ? 'on' : '']"
+          @tap="dailyMinutes = item"
+        >{{ item }} 分钟</view>
+      </view>
+
+      <text class="muted">{{ loading ? '正在预览…' : previewText }}</text>
+      <button class="primary" :disabled="busy || loading || kinds.length === 0" @tap="createCourse">
+        {{ busy ? '正在生成…' : '生成课程' }}
+      </button>
+      <button class="ghost" @tap="goCourses">返回课程列表</button>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+import { buildQuery } from '@/utils/query'
+
+const GRADE_OPTIONS = [
+  '一年级上', '一年级下', '二年级上', '二年级下',
+  '三年级上', '三年级下', '四年级上', '四年级下',
+  '五年级上', '五年级下', '六年级上', '六年级下'
+]
+const KIND_OPTIONS = [
+  { id: 'poem', label: '古诗' },
+  { id: 'wenyan', label: '文言文' },
+  { id: 'idiom', label: '成语' },
+  { id: 'saying', label: '俗语名句' },
+  { id: 'sentence', label: '优美句子' },
+  { id: 'zi', label: '易错字' }
+]
+const DIFFICULTY_OPTIONS = [
+  { id: 'primary', label: '小学' },
+  { id: 'xiaoshengchu', label: '小升初' },
+  { id: 'junior', label: '初中' }
+]
+const LEVEL_OPTIONS = ['L1', 'L2', 'L3', 'L4']
+const minuteOptions = [10, 15, 20, 30]
+
+const userStore = useUserStore()
+const gradeOptions = GRADE_OPTIONS
+const kindOptions = KIND_OPTIONS
+const difficultyOptions = DIFFICULTY_OPTIONS
+const kinds = ref<string[]>(KIND_OPTIONS.map(item => item.id))
+const difficulties = ref<string[]>(DIFFICULTY_OPTIONS.map(item => item.id))
+const grades = ref<string[]>(['三年级上'])
+const dailyMinutes = ref(15)
+const name = ref('三年级上册默写')
+const note = ref('部编三年级上册必背与日积月累')
+const nameTouched = ref(false)
+const loading = ref(false)
+const busy = ref(false)
+const preview = ref<Record<string, unknown>>({})
+
+const previewText = computed(() => {
+  const entryCount = Number(preview.value.entryCount || 0)
+  const total = Number(preview.value.total || 0)
+  const pace = Number(preview.value.newPerDay || 0)
+  const days = Number(preview.value.estimatedDays || preview.value.dayCount || 0)
+  let text = `当前筛选 ${entryCount} 个词条、${total} 张题卡 · 每天 ${dailyMinutes.value} 分钟`
+  if (pace > 0) text += ` · 约 ${pace} 个新词条/天`
+  if (days > 0) text += ` · 预计 ${days} 天`
+  return text
+})
+
+function toggle(listRef: any, item: string): void {
+  const list = listRef.value as string[]
+  const index = list.indexOf(item)
+  if (index >= 0) list.splice(index, 1)
+  else list.push(item)
+  void loadPreview()
+}
+
+function toggleDifficulty(item: string): void {
+  if (difficulties.value.indexOf(item) >= 0 && difficulties.value.length <= 1) {
+    uni.showToast({ title: '至少选择一个难度', icon: 'none' })
+    return
+  }
+  toggle(difficulties, item)
+}
+
+async function loadPreview(): Promise<void> {
+  loading.value = true
+  try {
+    const query = buildQuery({
+      kinds: kinds.value.join(','),
+      levels: LEVEL_OPTIONS.join(','),
+      difficulties: difficulties.value.join(','),
+      grades: grades.value.join(','),
+      limit: 20
+    })
+    const data = await chineseAPI.library(query)
+    preview.value = {
+      entryCount: Number(data.entryCount || data.total || 0),
+      total: Number(data.total || 0)
+    }
+    const meta = await chineseAPI.previewCourse({
+      kinds: kinds.value,
+      levels: LEVEL_OPTIONS,
+      grades: grades.value,
+      difficulties: difficulties.value,
+      dailyMinutes: dailyMinutes.value
+    })
+    preview.value = { ...preview.value, ...meta }
+    if (!nameTouched.value && meta.suggestedName != null) {
+      name.value = String(meta.suggestedName)
+      note.value = String(meta.suggestedNote || note.value)
+    }
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '预览失败'), icon: 'none' })
+  } finally {
+    loading.value = false
+  }
+}
+
+function createCourse(): void {
+  void (async () => {
+    if (busy.value) return
+    if (name.value.trim().length === 0) {
+      uni.showToast({ title: '请填写课程名称', icon: 'none' })
+      return
+    }
+    busy.value = true
+    try {
+      const course = await chineseAPI.createCourse({
+        name: name.value.trim(),
+        note: note.value.trim(),
+        kinds: kinds.value,
+        levels: LEVEL_OPTIONS,
+        grades: grades.value,
+        difficulties: difficulties.value,
+        dailyMinutes: dailyMinutes.value
+      })
+      uni.showToast({
+        title: course.reused === true ? '已有相同课程' : '课程已生成',
+        icon: 'success'
+      })
+      setTimeout(() => {
+        uni.reLaunch({ url: '/pages/chinese/courses' })
+      }, 400)
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '生成失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function goCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isChinese) {
+    uni.showToast({ title: '请先切换到语文', icon: 'none' })
+    uni.reLaunch({ url: '/pages/home/home' })
+    return
+  }
+  if (!userStore.isParent) {
+    uni.showToast({ title: '请到账号里组课', icon: 'none' })
+    uni.reLaunch({ url: '/pages/home/home' })
+    return
+  }
+  await loadPreview()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 16px;
+  padding: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.label {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f6f1e7;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+.chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #f6f1e7;
+  color: #5c5348;
+  font-size: 12px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.chip.on {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.muted {
+  display: block;
+  margin: 14px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 44px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+</style>

@@ -6,6 +6,8 @@
       <text class="desc">按课程进入今日默写；组课与课程统计会在 M9b 继续迁入。</text>
     </view>
 
+    <button v-if="userStore.isParent" class="ghost" @tap="goLibrary">去组课</button>
+
     <text v-if="loading" class="state">正在加载课程…</text>
     <view v-else-if="courses.length === 0" class="card">
       <text class="card-title">还没有课程</text>
@@ -18,7 +20,11 @@
         {{ course.progress && course.progress.title ? course.progress.title : '今日默写' }}
         · {{ course.itemCount || course.item_count || 0 }} 条
       </text>
-      <button class="primary" @tap="startCourse(course.id)">开始今日默写</button>
+      <view class="actions">
+        <button class="primary" @tap="startCourse(course.id)">开始今日默写</button>
+        <button v-if="userStore.isParent" class="ghost" @tap="goPlan(course.id)">学习计划</button>
+        <button v-if="userStore.isParent" class="ghost" @tap="goStats(course.id)">查看掌握</button>
+      </view>
     </view>
 
     <button class="ghost" @tap="goHome">返回首页</button>
@@ -49,6 +55,18 @@ async function loadCourses(): Promise<void> {
 
 function startCourse(id: string): void {
   uni.navigateTo({ url: `/pages/chinese/drill?id=${encodeURIComponent(id)}` })
+}
+
+function goLibrary(): void {
+  uni.navigateTo({ url: '/pages/chinese/library' })
+}
+
+function goPlan(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/plan?id=${encodeURIComponent(id)}` })
+}
+
+function goStats(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/stats?id=${encodeURIComponent(id)}` })
 }
 
 function goHome(): void {
@@ -145,10 +163,14 @@ function errorMessage(error: unknown, fallback: string): string {
   color: #6d645b;
 }
 
+.actions {
+  margin-top: 12px;
+}
+
 .primary,
 .ghost {
   width: 100%;
-  margin-top: 12px;
+  margin-top: 8px;
   line-height: 42px;
   border-radius: 999px;
   font-size: 15px;
