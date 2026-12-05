@@ -1,0 +1,84 @@
+# APPX：uni-app → uni-app x 迁移队列
+
+本分支（`APPX`）只做迁移，不改 `main` 上的现有应用。迁移以**独立目录 `appx/`** 为载体，现有 `src/` 继续作为行为参考和回滚基线。
+
+- 目标框架：uni-app x，蒸汽模式（`manifest.json` → `"uni-app-x": { "vapor": true }`）
+- 当前工具链：HBuilderX 5.33（仅本机），`appx/` 由 HBuilderX CLI 创建
+- Web 开发端口：`5273`（避免占用现有 H5 的 `5173`）
+- API 约定：复用现有 Express API；H5 走本机 `:3005`，App / 微信小程序走局域网 `:3005`
+
+## 迁移原则
+
+1. **一次只迁一个模块**：按下面队列顺序推进；前一个模块的编译与冒烟测试通过后，才开始下一个。
+2. **行为先对齐，再优化**：先让页面在 uni-app x Web 跑通，再处理 App / 微信小程序差异。
+3. **平台边界不复制**：网络、存储、音频、流式响应继续走适配层；页面不直接调用 `window` / `document` / `MediaRecorder`。
+4. **每个模块都要有证据**：HBuilderX Web 编译通过 + 至少一个可执行的页面/单元测试；涉及 App / 小程序时补对应编译检查。
+5. **版权和敏感数据不进入分支**：教材原文、密钥、`.env*` 继续遵守现有 `.gitignore`。
+
+## 队列
+
+状态：`待开始` / `进行中` / `已完成` / `阻塞`
+
+| # | 模块 | 迁移内容 | 状态 | 验收 |
+|---|------|----------|------|------|
+| M0 | 工具链与骨架 | `appx/` 工程、Vapor 开关、Web/小程序编译脚本、迁移文档 | 已完成 | HBuilderX Web 编译成功；文档可执行 |
+| M1 | 认证与账号 | 请求客户端、Token 存储、`user` store 子集、登录、注册、角色页、学生切换 | 已完成 | 登录 → 角色页 → 进入学生；单元测试 + Web 冒烟 |
+| M2 | 首页与导航 | 学生首页、账户首页、底部导航（更多）、主题变量 | 待开始 | Web 手机宽度/宽屏导航正确 |
+| M3 | 词书与练习入口 | 词书列表、练习中心、进度/到期数、书切换 | 待开始 | 词书切换 + 练习入口可达 |
+| M4 | 认读训练 | 训练流、FSRS 答题、每日复盘、结算 | 待开始 | 认读完整一轮 |
+| M5 | 词汇与覆盖 | 词汇地图、掌握统计、覆盖页 | 待开始 | 页面加载 + 数据展示 |
+| M6 | 文章练习 | 小学 PEP 目录、书/单元、文章训练 | 待开始 | 目录 → 单元 → 训练 |
+| M7 | 拼读/键盘 | `typing-engine`、队列、四种模式、词单 | 待开始 | 拼读一轮 + 词单 |
+| M8 | 测验与筛选 | quiz、screening、每日复习结算 | 待开始 | 出题/提交/结算 |
+| M9 | 语文域 | 课程、今日默写、掌握、组课、覆盖、SM-2 | 待开始 | 课程 → 默写一轮 |
+| M10 | 会员与周边 | 会员、账单、聊天、语音、管理页、推送 | 待开始 | 关键路径冒烟 |
+| M11 | 平台适配 | 录音、流式 SSE、资源加载、支付、推送 | 待开始 | 各端降级行为明确 |
+| M12 | PC 壳与发布 | 宽屏左栏、主题、App/小程序发行配置、CI | 待开始 | 三端编译/冒烟通过 |
+
+## 当前进度（M1）
+
+- HBuilderX 5.33 Web 编译：通过（`http://localhost:5273`）
+- HBuilderX 5.33 微信小程序编译：通过（`appx/unpackage/dist/dev/mp-weixin`）
+- 单元测试：`npm run appx:test`，2 个文件 / 6 个用例
+- Web 冒烟：`npm run appx:e2e`，登录 → 角色页 → 学生首页
+- 账号：`mptest_20261205` / 学生“小明”（本地测试数据，不入库）
+- 首页目前是 M1 占位页；M2/M3 会替换为真实首页和词汇练习入口
+
+## 每模块 Definition of Done
+
+- [ ] 源文件已落到 `appx/`，没有从 `src/` 直接 import Vue 页面
+- [ ] 不引入浏览器专属全局对象；平台能力走 `appx/platform/`
+- [ ] HBuilderX Web 编译 0 error
+- [ ] 相关单元测试 / Playwright 冒烟通过
+- [ ] `doc/appx-migration.md` 队列状态更新
+- [ ] 在 `APPX` 分支提交，`main` 不动
+
+## 本地命令
+
+```bash
+# 启动 HBuilderX（CLI 依赖主程序运行）
+"/d/tool/HBuilderX/HBuilderX/cli.exe" open
+
+# 只编译 Web（不常驻）
+"/d/tool/HBuilderX/HBuilderX/cli.exe" launch web \
+  --project "D:/lixm/study_assistant/appx" --compile true
+
+# 运行 Web 开发服务器（端口 5273）
+"/d/tool/HBuilderX/HBuilderX/cli.exe" launch web \
+  --project "D:/lixm/study_assistant/appx"
+
+# 只编译微信小程序
+"/d/tool/HBuilderX/HBuilderX/cli.exe" launch mp-weixin \
+  --project "D:/lixm/study_assistant/appx" --compile true
+```
+
+Web 开发服务器端口写在 `appx/manifest.json` 的 `h5.devServer.port`。修改后需要重启 HBuilderX 运行，不依赖热更新。
+
+## 已知约束
+
+- uni-app x 不再使用 `src/` 的 Vite 工程结构；页面是 `.uvue`，入口是 `App.uvue` + `main.ts`。
+- uvue 的 CSS 是子集：优先类选择器，不依赖复杂组合器；App 端不支持 `scoped`，样式按页面/组件隔离处理。
+- 原生 tabBar 在 APPX 中保留，但学生角色仍使用自定义底部导航以保持与现有移动端行为一致（M2 处理）。
+- 微信小程序只允许在 tabBar 页面调用 `setTabBarItem`；沿用现有路由守卫。
+- 小程序端请求域名必须是 HTTPS 或在开发者工具中关闭校验；当前本地调试继续使用开发者工具“不校验合法域名”。
+- HBuilderX 首次运行 Web 会安装“内置浏览器”和 Node 运行组件；安装后需要重启 HBuilderX 再执行 CLI 编译。

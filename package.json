@@ -31,7 +31,12 @@
         "tts:server": "node scripts/tts-toolbox.mjs start",
         "tts:server:stop": "node scripts/tts-toolbox.mjs stop",
         "tts:server:status": "node scripts/tts-toolbox.mjs status",
-        "dev:mp-weixin": "node scripts/run-uni.mjs -p mp-weixin"
+        "dev:mp-weixin": "node scripts/run-uni.mjs -p mp-weixin",
+        "appx:compile:web": "node scripts/appx-hx.mjs launch web --project appx --compile true --continue-on-error true",
+        "appx:web": "node scripts/appx-hx.mjs launch web --project appx",
+        "appx:compile:mp-weixin": "node scripts/appx-hx.mjs launch mp-weixin --project appx --compile true --continue-on-error true",
+        "appx:test": "vitest run --config appx/vitest.config.ts",
+        "appx:e2e": "playwright test --config playwright.appx.config.ts"
     },
     "dependencies": {
         "@dcloudio/uni-app": "3.0.0-4020420240722001",

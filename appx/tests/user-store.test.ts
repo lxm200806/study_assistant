@@ -1,0 +1,124 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { createPinia, setActivePinia } from 'pinia'
+
+const authMocks = vi.hoisted(() => ({
+  login: vi.fn(),
+  register: vi.fn(),
+  profile: vi.fn(),
+  logout: vi.fn(),
+  onboard: vi.fn(),
+  setSubject: vi.fn(),
+  setRole: vi.fn(),
+  students: vi.fn(),
+  createStudent: vi.fn(),
+  setActiveStudent: vi.fn(),
+  renameStudent: vi.fn(),
+  archiveStudent: vi.fn()
+}))
+
+vi.mock('@/api/auth', () => ({ authAPI: authMocks }))
+
+import { useUserStore } from '@/stores/user'
+import type { AuthUser } from '@/types/auth'
+
+const demoUser: AuthUser = {
+  id: 'account-1',
+  username: 'mptest_20261205',
+  isAdmin: false,
+  hasOnboarded: true,
+  plan: 'free',
+  activeSubject: 'english',
+  activeRole: 'parent',
+  activeLearnerId: 'learner-1',
+  learner: { id: 'learner-1', name: '小明' },
+  children: [{ id: 'learner-1', name: '小明' }]
+}
+
+let storage: Map<string, unknown>
+let reLaunch: ReturnType<typeof vi.fn>
+let loginReLaunch: ReturnType<typeof vi.fn>
+
+beforeEach(() => {
+  storage = new Map()
+  reLaunch = vi.fn()
+  loginReLaunch = vi.fn()
+  setActivePinia(createPinia())
+  vi.useFakeTimers()
+  vi.stubGlobal('uni', {
+    getStorageSync: (key: string) => (storage.has(key) ? storage.get(key) : ''),
+    setStorageSync: (key: string, value: unknown) => {
+      storage.set(key, value)
+    },
+    removeStorageSync: (key: string) => {
+      storage.delete(key)
+    },
+    showToast: vi.fn(),
+    showModal: vi.fn(),
+    reLaunch: (options: { url: string }) => {
+      if (options.url.includes('login')) loginReLaunch(options)
+      else reLaunch(options)
+    }
+  })
+  vi.clearAllMocks()
+})
+
+describe('appx user store', () => {
+  it('logs in, stores tokens, and lands on role selection', async () => {
+    authMocks.login.mockResolvedValue({
+      accessToken: 'access-1',
+      refreshToken: 'refresh-1',
+      user: demoUser
+    })
+    authMocks.setRole.mockResolvedValue({
+      user: { ...demoUser, activeRole: 'parent' }
+    })
+
+    const store = useUserStore()
+    await store.login('mptest_20261205', 'test123456')
+    await vi.runAllTimersAsync()
+
+    expect(storage.get('accessToken')).toBe('access-1')
+    expect(storage.get('refreshToken')).toBe('refresh-1')
+    expect(store.isLoggedIn).toBe(true)
+    expect(store.learnerName).toBe('小明')
+    expect(authMocks.setRole).toHaveBeenCalledWith('parent')
+    expect(reLaunch).toHaveBeenCalledWith({ url: '/pages/family/students' })
+  })
+
+  it('restores a stored session and enters a student role', async () => {
+    storage.set('accessToken', 'access-1')
+    storage.set('user', demoUser)
+    authMocks.setRole.mockResolvedValue({
+      user: {
+        ...demoUser,
+        activeRole: 'student',
+        activeLearnerId: 'learner-1',
+        learner: { id: 'learner-1', name: '小明' }
+      }
+    })
+
+    const store = useUserStore()
+    expect(await store.checkLogin()).toBe(true)
+    expect(store.isLoggedIn).toBe(true)
+
+    await store.chooseStudentRole('learner-1')
+    expect(store.activeRole).toBe('student')
+    expect(store.activeLearnerId).toBe('learner-1')
+    expect(storage.get('roleChosen')).toBe('1')
+  })
+
+  it('clears tokens and returns to login on logout', () => {
+    storage.set('accessToken', 'access-1')
+    storage.set('refreshToken', 'refresh-1')
+    storage.set('user', demoUser)
+    authMocks.logout.mockResolvedValue({ success: true })
+
+    const store = useUserStore()
+    store.logout()
+
+    expect(storage.has('accessToken')).toBe(false)
+    expect(storage.has('refreshToken')).toBe(false)
+    expect(store.isLoggedIn).toBe(false)
+    expect(loginReLaunch).toHaveBeenCalledWith({ url: '/pages/login/login' })
+  })
+})

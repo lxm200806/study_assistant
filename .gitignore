@@ -56,3 +56,8 @@ server/prisma/dev.db
 server/prisma/dev.db-journal
 server/tmp/
 src/data/primary/local/*.json
+
+# uni-app x branch build/cache
+appx/unpackage/
+appx/.hbuilderx/
+appx/node_modules/
