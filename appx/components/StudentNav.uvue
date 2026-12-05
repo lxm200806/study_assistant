@@ -22,6 +22,7 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
+import { lastPrimaryBookCode, lastPrimaryUnitId } from '@/utils/primary'
 
 interface NavItem {
   key: string
@@ -85,8 +86,26 @@ onUnmounted(() => {
   }
 })
 
+function openArticle(): void {
+  const code = lastPrimaryBookCode()
+  if (code.length === 0) {
+    uni.reLaunch({ url: '/pages/primary/index' })
+    return
+  }
+  const unit = lastPrimaryUnitId(code)
+  uni.reLaunch({
+    url: unit.length > 0
+      ? `/pages/primary/unit?code=${encodeURIComponent(code)}&id=${encodeURIComponent(unit)}`
+      : `/pages/primary/book?code=${encodeURIComponent(code)}`
+  })
+}
+
 function goPrimary(item: NavItem): void {
   if (props.active === item.key) return
+  if (item.key === 'article') {
+    openArticle()
+    return
+  }
   uni.reLaunch({ url: item.url })
 }
 

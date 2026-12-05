@@ -16,6 +16,7 @@ import type {
   StudySettings,
   Vocabulary
 } from '@/types/learning'
+import type { VocabularyMapData } from '@/types/map'
 
 const DEFAULT_BOOK_CODE = 'mse-ket'
 
@@ -69,6 +70,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const vocabularyList = ref<Vocabulary[]>([])
   const sessionTokens = ref<string[]>([])
   const lastSessionUnit = ref<SessionUnitMeta | null>(null)
+  const bookMapData = ref<VocabularyMapData | null>(null)
+  const globalMapData = ref<VocabularyMapData | null>(null)
 
   const getCurrentBook = computed<Book | null>(() => {
     const code = currentBookCode.value
@@ -238,6 +241,18 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     return true
   }
 
+  async function loadBookMap(bookCode?: string, trainingType?: string): Promise<void> {
+    const code = bookCode != null && bookCode.length > 0 ? bookCode : currentBookCode.value
+    if (code.length === 0) return
+    const result = await statsAPI.bookMap(code, trainingType)
+    bookMapData.value = result.data ?? null
+  }
+
+  async function loadGlobalMap(): Promise<void> {
+    const result = await statsAPI.globalMap()
+    globalMapData.value = result.data ?? null
+  }
+
   async function loadDailyStats(): Promise<void> {
     try {
       const goal = uni.getStorageSync('dailyGoal')
@@ -270,6 +285,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     vocabularyList.value = []
     sessionTokens.value = []
     lastSessionUnit.value = null
+    bookMapData.value = null
+    globalMapData.value = null
   }
 
   return {
@@ -285,6 +302,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     vocabularyList,
     sessionTokens,
     lastSessionUnit,
+    bookMapData,
+    globalMapData,
     getCurrentBook,
     loadBooks,
     loadSettings,
@@ -302,6 +321,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     resetSessionTokens,
     practiceWord,
     completeSession,
+    loadBookMap,
+    loadGlobalMap,
     getTypeStats,
     resetLearnerState
   }

@@ -10,6 +10,7 @@ import type {
   ServerStats,
   SkillType
 } from '@/types/learning'
+import type { VocabularyMapData } from '@/types/map'
 import type { ApiResponse } from '@/types/auth'
 
 export const vocabularyAPI = {
@@ -78,5 +79,17 @@ export const trainingAPI = {
 export const statsAPI = {
   daily(): Promise<ApiResponse<DailyStats>> {
     return request<DailyStats>('/stats/daily', 'GET')
+  },
+
+  bookMap(code: string, type?: string): Promise<ApiResponse<VocabularyMapData>> {
+    const query = buildQuery({ type })
+    return request<VocabularyMapData>(
+      `/vocab/maps/book/${encodeURIComponent(code)}${query.length > 0 ? `?${query}` : ''}`,
+      'GET'
+    )
+  },
+
+  globalMap(): Promise<ApiResponse<VocabularyMapData>> {
+    return request<VocabularyMapData>('/vocab/maps/global?limit=20000', 'GET')
   }
 }

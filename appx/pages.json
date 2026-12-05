@@ -55,6 +55,18 @@
       }
     },
     {
+      "path": "pages/primary/book",
+      "style": {
+        "navigationBarTitleText": "文章课本"
+      }
+    },
+    {
+      "path": "pages/primary/unit",
+      "style": {
+        "navigationBarTitleText": "课文"
+      }
+    },
+    {
       "path": "pages/vocabulary-map/vocabulary-map",
       "style": {
         "navigationBarTitleText": "词汇地图"

@@ -1,44 +1,513 @@
 <template>
   <view class="page">
-    <text class="eyebrow">M5</text>
-    <text class="title">词汇地图</text>
-    <text class="desc">该模块正在按队列迁移。M5 会迁入词汇地图、掌握统计与覆盖页；底部导航与状态先占位。</text>
-    <StudentNav active="vocab-map" />
+    <view v-if="userStore.isChinese" class="shell">
+      <text class="eyebrow">覆盖</text>
+      <text class="title">全库覆盖</text>
+      <text class="desc">语文覆盖统计会在 M9 随语文课程一起迁入。</text>
+      <StudentNav active="vocab-map" />
+    </view>
+
+    <view v-else class="shell">
+      <view class="head">
+        <view class="head-copy">
+          <text class="eyebrow">词汇 · {{ wordCountLabel }}</text>
+          <text class="title">词汇地图</text>
+        </view>
+        <view class="scope">
+          <text :class="['scope-btn', scope === 'book' ? 'on' : '']" @tap="switchScope('book')">本书</text>
+          <text :class="['scope-btn', scope === 'global' ? 'on' : '']" @tap="switchScope('global')">全局</text>
+        </view>
+      </view>
+
+      <BookSwitcher compact :show-due="false" />
+
+      <view class="search">
+        <input
+          class="search-input"
+          v-model="query"
+          type="text"
+          confirm-type="search"
+          placeholder="搜索单词或中文释义"
+          :adjust-position="false"
+        />
+        <text v-if="query.length > 0" class="clear" @tap="query = ''">×</text>
+      </view>
+
+      <view v-if="loading" class="state">加载中…</view>
+      <view v-else-if="loadError.length > 0" class="state">
+        <text>{{ loadError }}</text>
+        <text class="retry" @tap="loadMap">重试</text>
+      </view>
+
+      <template v-else-if="mapData">
+        <view class="summary-card">
+          <text class="summary-title">{{ mapData.book ? mapData.book.name : '全部词书' }}</text>
+          <view class="summary-grid">
+            <view class="summary-item">
+              <text class="summary-value">{{ mapData.summary.practiced || 0 }}</text>
+              <text class="summary-label">在学</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ mapData.summary.mastered || 0 }}</text>
+              <text class="summary-label">掌握</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ mapData.summary.unpracticed || 0 }}</text>
+              <text class="summary-label">未练</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ mapData.summary.coverageRate || 0 }}%</text>
+              <text class="summary-label">覆盖</text>
+            </view>
+          </view>
+        </view>
+
+        <view class="filters">
+          <text
+            v-for="item in statusOptions"
+            :key="item.key"
+            :class="['filter-chip', status === item.key ? 'on' : '']"
+            @tap="status = item.key"
+          >{{ item.label }}</text>
+          <text class="result-count">{{ resultLabel }}</text>
+        </view>
+
+        <view class="word-list">
+          <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
+            <view class="word-main">
+              <text class="word-text">{{ word.word }}</text>
+              <text class="word-meaning">{{ word.meaning }}</text>
+              <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
+            </view>
+            <view class="word-side">
+              <text :class="['status-tag', word.status]">{{ statusLabel(word) }}</text>
+              <text v-if="word.recognize != null" class="mastery">{{ word.recognize }}/5</text>
+            </view>
+          </view>
+        </view>
+
+        <view v-if="pageCount > 1" class="pager">
+          <text :class="['pager-btn', page <= 1 ? 'disabled' : '']" @tap="goPage(page - 1)">上一页</text>
+          <text class="pager-info">第 {{ page }} / {{ pageCount }} 页</text>
+          <text :class="['pager-btn', page >= pageCount ? 'disabled' : '']" @tap="goPage(page + 1)">下一页</text>
+        </view>
+      </template>
+    </view>
+
+    <StudentNav v-if="!userStore.isChinese" active="vocab-map" />
   </view>
 </template>
 
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
+import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { requireEnglishStudent } from '@/utils/subject'
+import { STATUS_LABELS, type MapWordEntry, type VocabularyMapData } from '@/types/map'
+
+type Scope = 'book' | 'global'
+type StatusFilter = 'all' | 'new' | 'learning' | 'mastered'
+
+const PAGE_SIZE = 50
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const scope = ref<Scope>('book')
+const loading = ref(false)
+const loadError = ref('')
+const query = ref('')
+const status = ref<StatusFilter>('all')
+const page = ref(1)
+
+const statusOptions: Array<{ key: StatusFilter; label: string }> = [
+  { key: 'all', label: '全部' },
+  { key: 'new', label: '未学' },
+  { key: 'learning', label: '学习中' },
+  { key: 'mastered', label: '已掌握' }
+]
+
+const mapData = computed<VocabularyMapData | null>(() =>
+  scope.value === 'global' ? vocabStore.globalMapData : vocabStore.bookMapData
+)
+const wordCountLabel = computed(() => {
+  const data = mapData.value
+  if (data == null) return '0 词'
+  const total = data.words.length > 0 ? data.words.length : data.book?.wordCount ?? 0
+  return `${total} 词`
+})
+
+const filteredWords = computed<MapWordEntry[]>(() => {
+  const data = mapData.value
+  if (data == null) return []
+  const q = query.value.trim().toLowerCase()
+  return data.words.filter((word: MapWordEntry) => {
+    if (status.value === 'new' && word.status !== 'unpracticed') return false
+    if (status.value === 'learning' && word.status !== 'learning' && word.status !== 'unfamiliar') return false
+    if (status.value === 'mastered' && word.status !== 'mastered') return false
+    if (q.length > 0) {
+      const hay = `${word.word} ${word.meaning}`.toLowerCase()
+      if (hay.indexOf(q) < 0) return false
+    }
+    return true
+  })
+})
+
+const pageCount = computed(() => Math.max(1, Math.ceil(filteredWords.value.length / PAGE_SIZE)))
+const pagedWords = computed(() => {
+  const start = (page.value - 1) * PAGE_SIZE
+  return filteredWords.value.slice(start, start + PAGE_SIZE)
+})
+const resultLabel = computed(() => {
+  const total = filteredWords.value.length
+  if (total === 0) return '0 个结果'
+  const start = (page.value - 1) * PAGE_SIZE + 1
+  const end = Math.min(page.value * PAGE_SIZE, total)
+  return `${start}–${end} / 共 ${total} 词`
+})
+
+function statusLabel(word: MapWordEntry): string {
+  return STATUS_LABELS[word.status] ?? word.status
+}
+
+function goPage(next: number): void {
+  if (next < 1 || next > pageCount.value) return
+  page.value = next
+  uni.pageScrollTo({ scrollTop: 0, duration: 200 })
+}
+
+async function loadMap(): Promise<void> {
+  loading.value = true
+  loadError.value = ''
+  page.value = 1
+  try {
+    if (scope.value === 'global') await vocabStore.loadGlobalMap()
+    else await vocabStore.loadBookMap(vocabStore.currentBookCode)
+    if (mapData.value == null) loadError.value = '词汇数据加载失败，请确认已选择角色'
+  } catch (error) {
+    loadError.value = errorMessage(error, '词汇数据加载失败')
+  } finally {
+    loading.value = false
+  }
+}
+
+async function switchScope(next: Scope): Promise<void> {
+  if (scope.value === next) return
+  scope.value = next
+  await loadMap()
+}
+
+function showWord(word: MapWordEntry): void {
+  const recognize = word.recognize == null ? '未练' : `${word.recognize}/5`
+  const write = word.write == null ? '未练' : `${word.write}/5`
+  uni.showModal({
+    title: word.word,
+    content: `${word.meaning}\n\n认识 ${recognize}\n会写 ${write}\n${statusLabel(word)}`,
+    showCancel: false
+  })
+}
+
+onShow(async () => {
+  if (userStore.isChinese) return
+  if (!(await requireEnglishStudent())) return
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await loadMap()
+})
+
+watch(query, () => {
+  page.value = 1
+})
+watch(status, () => {
+  page.value = 1
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
 </script>
 
 <style>
 .page {
   min-height: 100vh;
-  box-sizing: border-box;
-  padding: 40px 22px 90px;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: #f6f1e7;
+  color: #1a2035;
+  padding-bottom: 80px;
+}
+
+.shell {
+  padding: 18px 18px 40px;
+}
+
+.head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 14px;
+}
+
+.head-copy {
+  flex: 1;
 }
 
 .eyebrow {
   display: block;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #8a8175;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #7a7d8a;
 }
 
 .title {
   display: block;
-  margin-top: 10px;
-  font-size: 34px;
+  margin-top: 4px;
+  font-size: 30px;
   font-weight: bold;
+  color: #1a2035;
 }
 
 .desc {
   display: block;
-  margin-top: 14px;
-  font-size: 15px;
-  line-height: 1.65;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
   color: #6d645b;
+}
+
+.scope {
+  display: flex;
+  flex-direction: row;
+  background-color: #eee7d9;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.scope-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #7a7d8a;
+}
+
+.scope-btn.on {
+  background-color: #fffdf8;
+  color: #1a2035;
+  font-weight: bold;
+}
+
+.search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #fffdf8;
+  border-radius: 999px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.15);
+  padding: 0 12px;
+  height: 38px;
+  margin-top: 12px;
+}
+
+.search-input {
+  flex: 1;
+  height: 34px;
+  font-size: 14px;
+  color: #1a2035;
+}
+
+.clear {
+  font-size: 20px;
+  color: #7a7d8a;
+  padding-left: 8px;
+}
+
+.state {
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #7a7d8a;
+}
+
+.retry {
+  display: block;
+  margin-top: 10px;
+  color: #0f6e6a;
+}
+
+.summary-card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.1);
+}
+
+.summary-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.summary-grid {
+  display: flex;
+  flex-direction: row;
+}
+
+.summary-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.summary-label {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.filters {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.filter-chip {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #fffdf8;
+  color: #434b65;
+  font-size: 12px;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.15);
+}
+
+.filter-chip.on {
+  background-color: #1a2035;
+  color: #f6f1e7;
+  border-color: #1a2035;
+}
+
+.result-count {
+  margin-left: auto;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.word-list {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.1);
+  overflow: hidden;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgba(26, 32, 53, 0.08);
+}
+
+.word-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.word-text {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.word-meaning {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: #434b65;
+}
+
+.word-phonetic {
+  display: block;
+  margin-top: 1px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.word-side {
+  align-items: flex-end;
+  margin-left: 12px;
+}
+
+.status-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #f0eee9;
+  color: #7a7d8a;
+}
+
+.status-tag.mastered {
+  background-color: #e7f3ef;
+  color: #0f6e6a;
+}
+
+.status-tag.learning {
+  background-color: #edf2fb;
+  color: #3563a8;
+}
+
+.mastery {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.pager {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.pager-btn {
+  font-size: 13px;
+  color: #0f6e6a;
+  padding: 6px 10px;
+}
+
+.pager-btn.disabled {
+  color: #b8b2a8;
+}
+
+.pager-info {
+  font-size: 12px;
+  color: #7a7d8a;
 }
 </style>

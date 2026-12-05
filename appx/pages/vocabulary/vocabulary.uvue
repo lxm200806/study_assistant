@@ -1,23 +1,115 @@
 <template>
   <view class="page">
-    <text class="eyebrow">M9</text>
-    <text class="title">语文掌握</text>
-    <text class="desc">该模块正在按队列迁移。M9 会迁入语文课程、今日默写与 SM-2 掌握页。</text>
-    <StudentNav active="mastery" />
+    <view class="head">
+      <text class="eyebrow">统计</text>
+      <text class="title">词汇掌握</text>
+      <text class="desc">四类练习的累计掌握情况。数据来自服务端 FSRS 统计。</text>
+    </view>
+
+    <view v-if="userStore.isChinese" class="card">
+      <text class="card-title">语文掌握迁移中</text>
+      <text class="card-desc">M9 会随语文课程、今日默写与 SM-2 掌握页一起迁入。</text>
+    </view>
+
+    <template v-else>
+      <view class="daily-card">
+        <view class="daily-top">
+          <text class="card-title">今日进度</text>
+          <text class="daily-meta">{{ vocabStore.dailyStats.wordCount }}/{{ vocabStore.dailyStats.goal }} 词 · 🔥 {{ vocabStore.dailyStats.streak }} 天</text>
+        </view>
+        <view class="progress-bar">
+          <view class="progress-fill" :style="{ width: vocabStore.dailyStats.progress + '%' }" />
+        </view>
+      </view>
+
+      <view class="skills">
+        <view v-for="skill in skills" :key="skill.key" class="skill-card">
+          <text class="skill-icon">{{ skill.icon }}</text>
+          <text class="skill-name">{{ skill.label }}</text>
+          <text class="skill-total">{{ statsOf(skill.key).total }} 词</text>
+          <text class="skill-mastered">已掌握 {{ statsOf(skill.key).mastered }}</text>
+          <view class="stars">
+            <text
+              v-for="i in 5"
+              :key="i"
+              :class="['star', i <= statsOf(skill.key).avgMastery ? 'on' : '']"
+            >★</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="book-card">
+        <text class="card-title">{{ vocabStore.getCurrentBook ? vocabStore.getCurrentBook.name : '当前词书' }}</text>
+        <text class="card-desc">
+          {{ vocabStore.bookProgress
+            ? '已学 ' + vocabStore.bookProgress.practicedCount + '/' + vocabStore.bookProgress.wordCount
+            : '还没有学习进度' }}
+          <text v-if="vocabStore.dueCount.dueCount > 0"> · 到期 {{ vocabStore.dueCount.dueCount }}</text>
+        </text>
+      </view>
+
+      <button class="primary" @tap="goPractice">去词汇练习</button>
+      <button class="ghost" @tap="goHome">返回首页</button>
+    </template>
+
+    <StudentNav active="home" />
   </view>
 </template>
 
 <script setup lang="ts">
 import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { requireEnglishStudent } from '@/utils/subject'
+import type { SkillStat, SkillType } from '@/types/learning'
+
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+
+const skills: Array<{ key: SkillType; label: string; icon: string }> = [
+  { key: 'listening', label: '听力词汇', icon: '🎧' },
+  { key: 'speaking', label: '口语词汇', icon: '👄' },
+  { key: 'reading', label: '认读词汇', icon: '📖' },
+  { key: 'writing', label: '拼写词汇', icon: '✏️' }
+]
+
+function statsOf(type: SkillType): SkillStat {
+  return vocabStore.getTypeStats(type)
+}
+
+onShow(async () => {
+  if (userStore.isChinese) return
+  if (!(await requireEnglishStudent())) return
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await Promise.all([
+    vocabStore.loadServerStats(),
+    vocabStore.loadDailyStats(),
+    vocabStore.loadBookProgress(),
+    vocabStore.loadDueCount(vocabStore.currentBookCode, 'reading')
+  ])
+})
+
+function goPractice(): void {
+  uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+}
+
+function goHome(): void {
+  uni.reLaunch({ url: '/pages/home/home' })
+}
 </script>
 
 <style>
 .page {
   min-height: 100vh;
   box-sizing: border-box;
-  padding: 40px 22px 90px;
+  padding: 24px 18px 90px;
   background-color: #f4f1ea;
   color: #1f1a14;
+}
+
+.head {
+  margin-bottom: 18px;
 }
 
 .eyebrow {
@@ -29,16 +121,154 @@ import StudentNav from '@/components/StudentNav.uvue'
 
 .title {
   display: block;
-  margin-top: 10px;
-  font-size: 34px;
+  margin-top: 6px;
+  font-size: 30px;
   font-weight: bold;
 }
 
 .desc {
   display: block;
-  margin-top: 14px;
-  font-size: 15px;
-  line-height: 1.65;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
   color: #6d645b;
+}
+
+.daily-card,
+.book-card,
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.daily-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.daily-meta {
+  font-size: 12px;
+  color: #6d645b;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #efe7da;
+  border-radius: 4px;
+}
+
+.progress-fill {
+  height: 8px;
+  background-color: #0f6e6a;
+  border-radius: 4px;
+}
+
+.skills {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.skill-card {
+  width: calc(50% - 5px);
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.skill-card:nth-child(odd) {
+  margin-right: 10px;
+}
+
+.skill-icon {
+  font-size: 22px;
+}
+
+.skill-name {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6d645b;
+}
+
+.skill-total {
+  display: block;
+  margin-top: 2px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.skill-mastered {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.stars {
+  display: flex;
+  flex-direction: row;
+  margin-top: 6px;
+}
+
+.star {
+  font-size: 13px;
+  color: #ddd8cf;
+  margin-right: 2px;
+}
+
+.star.on {
+  color: #0f6e6a;
+}
+
+.card-desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 46px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
 }
 </style>
