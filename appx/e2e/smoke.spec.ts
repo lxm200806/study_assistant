@@ -45,7 +45,7 @@ test('login → role selection → home → practice hub → books → nav', asy
 
   await page.getByText('MSE PET', { exact: true }).first().click()
   await expect(page.getByText('词书未解锁', { exact: true })).toBeVisible()
-  await page.getByText('知道了', { exact: true }).last().click()
+  await page.getByText('取消', { exact: true }).last().click()
 
   await page.getByText('人教 PEP 三上', { exact: true }).first().click()
   await expect(page.getByText('切换词汇练习词书？', { exact: true })).toBeVisible()

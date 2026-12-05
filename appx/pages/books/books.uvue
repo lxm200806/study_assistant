@@ -220,9 +220,12 @@ function isLocked(book: Book): boolean {
 function showLockedModal(book: Book): void {
   uni.showModal({
     title: '词书未解锁',
-    content: `「${book.name}」需要会员。APPX 的会员购买页会在 M10 迁入，当前请先使用 KET / PEP 等免费词书。`,
-    showCancel: false,
-    confirmText: '知道了'
+    content: `「${book.name}」需要会员。免费用户可使用 KET / PEP 等免费词书。`,
+    confirmText: '了解会员',
+    cancelText: '取消',
+    success: (modal: any) => {
+      if (modal.confirm) uni.navigateTo({ url: '/pages/membership/membership' })
+    }
   })
 }
 
