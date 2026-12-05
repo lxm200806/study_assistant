@@ -52,3 +52,36 @@ export interface StudySettings {
   groupCount: number
   sessionMode: SessionMode
 }
+
+export interface Vocabulary {
+  id: string
+  word: string
+  meaning: string
+  phonetic?: string
+  englishMeaning?: string
+  example?: string
+  senseLabel?: string
+  visual?: boolean
+}
+
+export interface SessionUnitMeta {
+  id: string
+  name?: string
+}
+
+export interface BookSessionData {
+  words: Vocabulary[]
+  progress: BookProgress | null
+  mode?: string
+  sessionToken?: string
+  unit?: SessionUnitMeta | null
+}
+
+export interface PracticeResult {
+  mastery?: number
+  practiceCount?: number
+  correctCount?: number
+  due?: string
+  retrievability?: number
+}
+

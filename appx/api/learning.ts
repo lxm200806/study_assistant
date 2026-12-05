@@ -3,9 +3,12 @@ import { buildQuery } from '@/utils/query'
 import type {
   Book,
   BookProgress,
+  BookSessionData,
   DailyStats,
   DueCount,
-  ServerStats
+  PracticeResult,
+  ServerStats,
+  SkillType
 } from '@/types/learning'
 import type { ApiResponse } from '@/types/auth'
 
@@ -34,6 +37,41 @@ export const bookAPI = {
       `/books/${encodeURIComponent(code)}/due-count${query.length > 0 ? `?${query}` : ''}`,
       'GET'
     )
+  },
+
+  session(
+    code: string,
+    count: number,
+    mode: string,
+    type?: string
+  ): Promise<ApiResponse<BookSessionData>> {
+    const query = buildQuery({ count, mode, type })
+    return request<BookSessionData>(
+      `/books/${encodeURIComponent(code)}/session?${query}`,
+      'GET'
+    )
+  }
+}
+
+export const trainingAPI = {
+  practice(
+    wordId: string,
+    type: SkillType,
+    isCorrect: boolean
+  ): Promise<ApiResponse<PracticeResult>> {
+    return request<PracticeResult>('/training/practice', 'POST', { wordId, type, isCorrect })
+  },
+
+  completeSession(
+    bookCode: string,
+    wordIds: string[],
+    sessionTokens: string[]
+  ): Promise<ApiResponse<{ newlyCovered?: number }> & { newlyCovered?: number }> {
+    return request<{ newlyCovered?: number }>('/training/session/complete', 'POST', {
+      bookCode,
+      wordIds,
+      sessionTokens
+    }) as unknown as Promise<ApiResponse<{ newlyCovered?: number }> & { newlyCovered?: number }>
   }
 }
 
