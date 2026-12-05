@@ -88,10 +88,12 @@
     </view>
 
     <view class="bottom-space"></view>
+    <StudentNav active="books" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { computed, ref } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { requireSubject } from '@/utils/subject'

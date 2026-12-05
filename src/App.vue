@@ -27,7 +27,7 @@ onHide(() => {
 </script>
 
 <style lang="scss">
-:root {
+@mixin pc-default-theme {
   /* 默认 = 日间米色全层；切换主题由 pc-theme.applyPcTheme 覆盖 */
   --pc-rail-bg: #e8eaed;
   --pc-main-bg: #f4f1ea;
@@ -53,6 +53,19 @@ onHide(() => {
   --pc-rail-on: color-mix(in srgb, var(--pc-rail-bg) 74%, var(--pc-text));
   --atlas-paper: var(--pc-main-bg);
 }
+
+/* H5 / App 的根节点是 html；小程序没有 :root，变量必须挂在 page 上 */
+/* #ifndef MP-WEIXIN */
+:root {
+  @include pc-default-theme;
+}
+/* #endif */
+
+/* #ifdef MP-WEIXIN */
+page {
+  @include pc-default-theme;
+}
+/* #endif */
 
 page {
   background-color: var(--pc-main-bg, #f4f1ea);

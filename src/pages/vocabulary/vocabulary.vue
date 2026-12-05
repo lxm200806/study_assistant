@@ -121,10 +121,12 @@
       <text class="empty-text">{{ emptyText }}</text>
       <text class="empty-hint">开始训练来积累词汇吧!</text>
     </view>
+    <StudentNav active="mastery" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { ref, computed, onMounted, watch } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { useVocabularyStore } from '@/stores/vocabulary'

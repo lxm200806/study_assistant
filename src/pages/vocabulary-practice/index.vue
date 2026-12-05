@@ -50,10 +50,12 @@
         </view>
       </view>
     </template>
+    <StudentNav active="vocab" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { computed, ref } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { useVocabularyStore } from '@/stores/vocabulary'

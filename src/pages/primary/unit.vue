@@ -74,10 +74,12 @@
         </view>
       </view>
     </template>
+    <StudentNav active="article" />
   </view>
 </template>
 
 <script setup lang="ts">
+import StudentNav from '@/components/StudentNav.vue'
 import { computed, ref } from 'vue'
 import { onLoad, onShow } from '@dcloudio/uni-app'
 import { usePepTextMode } from '@/composables/usePepTextMode'

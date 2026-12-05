@@ -1,4 +1,5 @@
 import { request, requestDirect } from './client'
+import { buildQuery } from '@/utils/query'
 import type {
   ChineseReviewBody,
   ChineseReviewResponse,
@@ -16,11 +17,11 @@ export const chineseAPI = {
   deleteCourse: (id: string) => request(`/chinese/courses/${id}`, 'DELETE'),
   syncCourse: (id: string) => request(`/chinese/courses/${id}/sync`, 'POST'),
   today: (id: string, mode?: string, options?: { extraMinutes?: number; reciteOffset?: number }) => {
-    const params = new URLSearchParams()
-    if (mode) params.set('mode', mode)
-    if (options?.extraMinutes) params.set('extraMinutes', String(options.extraMinutes))
-    if (options?.reciteOffset) params.set('reciteOffset', String(options.reciteOffset))
-    const query = params.toString()
+    const query = buildQuery({
+      mode,
+      extraMinutes: options?.extraMinutes,
+      reciteOffset: options?.reciteOffset
+    })
     return requestDirect<ChineseTodayResponse>(
       `/chinese/courses/${id}/today${query ? `?${query}` : ''}`,
       'GET'
