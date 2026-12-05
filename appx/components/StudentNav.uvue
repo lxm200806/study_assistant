@@ -1,6 +1,6 @@
 <template>
   <view v-if="visible">
-    <view class="student-nav">
+    <view :class="['student-nav', isWide ? 'is-wide' : '']">
       <view
         v-for="item in primaryItems"
         :key="item.key"
@@ -51,9 +51,9 @@ const CHINESE_PRIMARY: NavItem[] = [
 const primaryItems = computed<NavItem[]>(() =>
   userStore.isChinese ? CHINESE_PRIMARY : ENGLISH_PRIMARY
 )
-const visible = computed(
-  () => userStore.isStudentRole && windowWidth.value > 0 && windowWidth.value < 768
-)
+const isWide = computed(() => windowWidth.value >= 768)
+// 窄屏用底部导航；宽屏在 PC 壳完成前先保留同样的入口，避免导航消失。
+const visible = computed(() => userStore.isStudentRole && windowWidth.value > 0)
 
 function readWindowWidth(): void {
   try {
@@ -159,6 +159,22 @@ function openMore(): void {
   border-top-width: 1px;
   border-top-style: solid;
   border-top-color: rgba(31, 26, 20, 0.1);
+}
+
+.student-nav.is-wide {
+  left: 50%;
+  right: auto;
+  width: 720px;
+  max-width: 100%;
+  transform: translateX(-50%);
+  border-left-width: 1px;
+  border-left-style: solid;
+  border-left-color: rgba(31, 26, 20, 0.1);
+  border-right-width: 1px;
+  border-right-style: solid;
+  border-right-color: rgba(31, 26, 20, 0.1);
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
 }
 
 .nav-item {
