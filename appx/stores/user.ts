@@ -3,6 +3,7 @@ import { defineStore } from 'pinia'
 import { authAPI } from '@/api/auth'
 import { clearTokenPair, getAuthToken, saveTokenPair } from '@/api/client'
 import { unwrapStorage } from '@/platform/storage'
+import { useEntitlementsStore } from '@/stores/entitlements'
 import type { ActiveRole, AuthUser, LearnerInfo, Subject } from '@/types/auth'
 
 const ROLE_CHOSEN_KEY = 'roleChosen'
@@ -112,6 +113,7 @@ export const useUserStore = defineStore('user', () => {
       const result = await authAPI.profile()
       const profile = result.data
       if (profile != null) persistUser(profile)
+      await useEntitlementsStore().load(true)
     } catch (_) {
       // 交给外层的登录态检查
     }
@@ -210,6 +212,7 @@ export const useUserStore = defineStore('user', () => {
         clearRoleChosen()
         if (result.user != null) persistUser(result.user)
         isLoggedIn.value = true
+        await useEntitlementsStore().load(true)
         uni.showToast({ title: '登录成功', icon: 'success' })
         navigateAfterAuth()
       }
@@ -229,6 +232,7 @@ export const useUserStore = defineStore('user', () => {
           persistUser({ ...result.user, hasOnboarded: false })
         }
         isLoggedIn.value = true
+        await useEntitlementsStore().load(true)
         uni.showToast({ title: '注册成功', icon: 'success' })
         navigateAfterAuth()
       }
@@ -239,6 +243,7 @@ export const useUserStore = defineStore('user', () => {
   }
 
   function clearSession(options: { toast?: string } = {}): void {
+    useEntitlementsStore().reset()
     isLoggedIn.value = false
     username.value = ''
     userId.value = ''
@@ -284,6 +289,7 @@ export const useUserStore = defineStore('user', () => {
     }
     roleChosen.value = uni.getStorageSync(ROLE_CHOSEN_KEY) === '1'
     isLoggedIn.value = true
+    await useEntitlementsStore().load()
     return true
   }
 

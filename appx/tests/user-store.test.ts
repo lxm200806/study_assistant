@@ -18,6 +18,21 @@ const authMocks = vi.hoisted(() => ({
 
 vi.mock('@/api/auth', () => ({ authAPI: authMocks }))
 
+vi.mock('@/api/entitlements', () => ({
+  entitlementsAPI: {
+    get: vi.fn(async () => ({
+      data: {
+        accountId: 'account-1',
+        isAdmin: false,
+        permissions: {},
+        subscriptions: [],
+        credits: { balance: 0 },
+        legacyPlan: { plan: 'free', expiresAt: null }
+      }
+    }))
+  }
+}))
+
 import { useUserStore } from '@/stores/user'
 import type { AuthUser } from '@/types/auth'
 

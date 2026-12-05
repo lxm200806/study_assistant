@@ -1,0 +1,122 @@
+<template>
+  <view :class="['book-switcher', compact ? 'compact' : '']" @tap="openPicker">
+    <view class="book-main">
+      <text class="book-icon">📚</text>
+      <view class="book-info">
+        <text v-if="vocabStore.getCurrentBook" class="book-name">{{ vocabStore.getCurrentBook.name }}</text>
+        <text v-else class="book-name placeholder">请选择词汇书</text>
+        <text v-if="vocabStore.getCurrentBook" class="book-meta">
+          {{ vocabStore.getCurrentBook.level }} · {{ vocabStore.getCurrentBook.wordCount }} 词
+          <text v-if="showDue && vocabStore.dueCount.dueCount > 0"> · 待复习 {{ vocabStore.dueCount.dueCount }}</text>
+        </text>
+      </view>
+    </view>
+    <text class="switch-hint">切换 ›</text>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, watch } from 'vue'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { isBookAccessible } from '@/utils/book-access'
+import type { Book } from '@/types/learning'
+
+const props = withDefaults(
+  defineProps<{
+    compact?: boolean
+    showDue?: boolean
+  }>(),
+  {
+    compact: false,
+    showDue: true
+  }
+)
+
+const vocabStore = useVocabularyStore()
+const currentBook = computed(() => vocabStore.getCurrentBook)
+
+async function refreshBookMeta(code: string): Promise<void> {
+  if (code.length === 0) return
+  const book = vocabStore.getCurrentBook
+  if (book != null && !isBookAccessible(book.code, book.isFree)) return
+  await vocabStore.loadBookProgress(code)
+  if (props.showDue) await vocabStore.loadDueCount(code, 'reading')
+}
+
+function openPicker(): void {
+  uni.navigateTo({ url: '/pages/books/books' })
+}
+
+onMounted(() => {
+  const book = vocabStore.getCurrentBook
+  if (book != null) void refreshBookMeta(book.code)
+})
+
+watch(
+  () => vocabStore.getCurrentBook,
+  (book: Book | null) => {
+    if (book != null) void refreshBookMeta(book.code)
+  }
+)
+</script>
+
+<style>
+.book-switcher {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.book-switcher.compact {
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.book-main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1;
+}
+
+.book-icon {
+  font-size: 26px;
+  margin-right: 12px;
+}
+
+.book-info {
+  flex: 1;
+}
+
+.book-name {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.book-name.placeholder {
+  color: #0f6e6a;
+}
+
+.book-meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.switch-hint {
+  font-size: 13px;
+  color: #0f6e6a;
+  margin-left: 12px;
+}
+</style>

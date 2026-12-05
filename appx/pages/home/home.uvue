@@ -1,36 +1,167 @@
 <template>
-  <view class="page">
-    <text class="eyebrow">APPX · M1</text>
-    <text class="title">你好，{{ userStore.learnerName }}</text>
-    <text class="desc">迁移骨架已跑通。当前已进入{{ userStore.isChinese ? '语文' : '英语' }}角色；学习页会在后续模块按队列迁入。</text>
-
-    <view class="card">
-      <text class="row-label">当前角色</text>
-      <text class="row-value">{{ userStore.learnerName }} · {{ userStore.isStudentRole ? '学生' : '家长' }}</text>
-      <text class="row-label">当前学科</text>
-      <text class="row-value">{{ userStore.isChinese ? '语文' : '英语' }}</text>
-      <text class="row-label">学习角色数</text>
-      <text class="row-value">{{ userStore.children.length }}</text>
+  <view class="container">
+    <view class="header" @tap="switchRole">
+      <view class="user-info">
+        <view class="avatar">
+          <text class="avatar-text">{{ headerName.slice(0, 1) }}</text>
+        </view>
+        <view class="greeting">
+          <text class="greeting-text">你好，{{ headerName }}</text>
+          <text class="date-text">{{ roleLabel }} · {{ dateText }}</text>
+        </view>
+      </view>
+      <text class="header-link">切换 ›</text>
     </view>
 
-    <button class="primary" @tap="switchRole">切换角色</button>
-    <button class="ghost" @tap="logout">退出登录</button>
+    <template v-if="userStore.isStudentRole">
+      <template v-if="userStore.isChinese">
+        <view class="card">
+          <text class="action-title">语文首页迁移中</text>
+          <text class="action-desc">语文课程、今日默写和 SM-2 复习会在后续模块按队列迁入。</text>
+        </view>
+      </template>
+
+      <template v-else>
+        <BookSwitcher />
+
+        <view class="stats-card">
+          <view class="stats-header">
+            <text class="stats-title">今日进度</text>
+            <text class="stats-subtitle">{{ vocabStore.dailyStats.wordCount }}/{{ vocabStore.dailyStats.goal }} 词 · 🔥 {{ vocabStore.dailyStats.streak }} 天</text>
+          </view>
+          <view class="progress-bar">
+            <view class="progress-fill" :style="{ width: vocabStore.dailyStats.progress + '%' }" />
+          </view>
+          <text class="rail-hint">
+            {{ vocabStore.bookProgress
+              ? '已学 ' + vocabStore.bookProgress.practicedCount + '/' + vocabStore.bookProgress.wordCount
+              : '还没有学习进度' }}
+            <text v-if="vocabStore.dueCount.dueCount > 0"> · 到期 {{ vocabStore.dueCount.dueCount }}</text>
+          </text>
+        </view>
+
+        <view class="skills-card">
+          <view class="section-header">
+            <text class="section-title">词汇掌握</text>
+          </view>
+          <view class="skill-grid">
+            <view class="skill-item">
+              <text class="skill-icon">🎧</text>
+              <text class="skill-label">听力词汇</text>
+              <text class="skill-value">{{ listeningStats.total }} 词</text>
+            </view>
+            <view class="skill-item">
+              <text class="skill-icon">👄</text>
+              <text class="skill-label">口语词汇</text>
+              <text class="skill-value">{{ speakingStats.total }} 词</text>
+            </view>
+            <view class="skill-item">
+              <text class="skill-icon">📖</text>
+              <text class="skill-label">认读词汇</text>
+              <text class="skill-value">{{ readingStats.total }} 词</text>
+            </view>
+            <view class="skill-item">
+              <text class="skill-icon">✏️</text>
+              <text class="skill-label">拼写词汇</text>
+              <text class="skill-value">{{ writingStats.total }} 词</text>
+            </view>
+          </view>
+        </view>
+
+        <view class="quick-actions">
+          <view class="action-card" @tap="goBooks">
+            <text class="action-icon">📚</text>
+            <text class="action-title">词汇书</text>
+            <text class="action-desc">选择与切换词书</text>
+          </view>
+          <view class="action-card" @tap="switchRole">
+            <text class="action-icon">👤</text>
+            <text class="action-title">切换角色</text>
+            <text class="action-desc">回到角色列表</text>
+          </view>
+        </view>
+      </template>
+    </template>
+
+    <template v-else>
+      <text class="section-title">孩子角色</text>
+      <view class="children">
+        <view
+          v-for="item in userStore.children"
+          :key="item.id"
+          :class="['child-chip', item.id === userStore.activeLearnerId ? 'active' : '']"
+          @tap="enterChild(item.id)"
+        >
+          <text>{{ item.name }}</text>
+        </view>
+        <view class="child-chip add" @tap="switchRole">+ 管理</view>
+      </view>
+      <view v-if="!userStore.children.length" class="card">
+        <text class="action-title">还没有角色</text>
+        <text class="action-desc">先到角色页添加一个孩子，再开始学习。</text>
+      </view>
+    </template>
+
+    <button class="logout" @tap="logout">退出登录</button>
   </view>
 </template>
 
 <script setup lang="ts">
+import { computed, ref } from 'vue'
+import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { isBookAccessible } from '@/utils/book-access'
+import type { SkillStat } from '@/types/learning'
 
 const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const dateText = ref('')
+
+const headerName = computed(() =>
+  userStore.isStudentRole ? userStore.learnerName : userStore.displayName || userStore.username
+)
+const roleLabel = computed(() => (userStore.isStudentRole ? '学生' : '家长'))
+
+const listeningStats = computed<SkillStat>(() => vocabStore.getTypeStats('listening'))
+const speakingStats = computed<SkillStat>(() => vocabStore.getTypeStats('speaking'))
+const readingStats = computed<SkillStat>(() => vocabStore.getTypeStats('reading'))
+const writingStats = computed<SkillStat>(() => vocabStore.getTypeStats('writing'))
+
+function updateDate(): void {
+  const now = new Date()
+  const week = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
+  dateText.value = `${now.getMonth() + 1}月${now.getDate()}日 ${week[now.getDay()]}`
+}
+
+async function loadEnglishHome(): Promise<void> {
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  const current = vocabStore.getCurrentBook
+  if (current != null && !isBookAccessible(current.code, current.isFree)) {
+    vocabStore.setCurrentBook('mse-ket')
+  }
+  await Promise.all([
+    vocabStore.loadBookProgress(),
+    vocabStore.loadDueCount(undefined, 'reading'),
+    vocabStore.loadServerStats(),
+    vocabStore.loadDailyStats()
+  ])
+}
 
 onShow(async () => {
+  updateDate()
   const loggedIn = await userStore.checkLogin()
   if (!loggedIn) {
     uni.reLaunch({ url: '/pages/login/login' })
     return
   }
-  if (!userStore.roleChosen || userStore.isParent) {
+  if (!userStore.roleChosen && userStore.isStudentRole) {
     uni.reLaunch({ url: '/pages/family/students' })
+    return
+  }
+  if (userStore.isStudentRole && !userStore.isChinese) {
+    await loadEnglishHome()
   }
 })
 
@@ -38,88 +169,266 @@ function switchRole(): void {
   userStore.goRoles()
 }
 
+function goBooks(): void {
+  uni.navigateTo({ url: '/pages/books/books' })
+}
+
+async function enterChild(id: string): Promise<void> {
+  try {
+    await userStore.chooseStudentRole(id)
+    updateDate()
+    if (!userStore.isChinese) await loadEnglishHome()
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
+  }
+}
+
 function logout(): void {
   userStore.logout()
+}
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
 }
 </script>
 
 <style>
-.page {
+.container {
   min-height: 100vh;
   box-sizing: border-box;
-  padding: 48px 24px 80px;
+  padding: 20px 18px 80px;
   background-color: #f4f1ea;
   color: #1f1a14;
 }
 
-.eyebrow {
-  display: block;
-  font-size: 13px;
-  letter-spacing: 2px;
-  color: #8a8175;
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 20px;
 }
 
-.title {
-  display: block;
-  margin-top: 12px;
-  font-size: 40px;
+.user-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  background-color: #1f1a14;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.avatar-text {
+  font-size: 18px;
+  color: #f4f1ea;
+  font-weight: bold;
+}
+
+.greeting {
+  display: flex;
+  flex-direction: column;
+}
+
+.greeting-text {
+  font-size: 22px;
+  font-weight: bold;
   color: #1f1a14;
 }
 
-.desc {
-  display: block;
-  margin-top: 12px;
-  color: #6d645b;
-  font-size: 15px;
-  line-height: 1.65;
+.date-text {
+  font-size: 13px;
+  color: #8a8175;
+  margin-top: 3px;
 }
 
+.header-link {
+  font-size: 14px;
+  color: #0f6e6a;
+}
+
+.stats-card,
+.skills-card,
 .card {
-  display: block;
-  margin-top: 28px;
-  padding: 20px;
+  background-color: #ffffff;
   border-width: 1px;
   border-style: solid;
   border-color: #e0d7cb;
   border-radius: 16px;
-  background-color: #ffffff;
+  padding: 18px;
+  margin-bottom: 16px;
 }
 
-.row-label {
+.stats-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.stats-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.stats-subtitle {
+  font-size: 13px;
+  color: #6d645b;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #efe7da;
+  border-radius: 4px;
+}
+
+.progress-fill {
+  height: 8px;
+  background-color: #0f6e6a;
+  border-radius: 4px;
+}
+
+.rail-hint {
   display: block;
-  margin-top: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6d645b;
+}
+
+.section-header {
+  margin-bottom: 12px;
+}
+
+.section-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f1a14;
+  margin-bottom: 10px;
+}
+
+.skill-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.skill-item {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-icon {
+  font-size: 22px;
+}
+
+.skill-label {
+  font-size: 13px;
+  color: #6d645b;
+  margin-top: 4px;
+}
+
+.skill-value {
+  font-size: 17px;
+  color: #1f1a14;
+  margin-top: 2px;
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 16px;
+}
+
+.action-card {
+  flex: 1;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 14px;
+  padding: 14px;
+  margin-right: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.action-card:last-child {
+  margin-right: 0;
+}
+
+.action-icon {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.action-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.action-desc {
+  display: block;
+  margin-top: 4px;
   font-size: 12px;
   color: #8a8175;
 }
 
-.row-value {
-  display: block;
-  margin-top: 2px;
-  font-size: 17px;
-  color: #1f1a14;
+.children {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
 }
 
-.primary,
-.ghost {
-  display: block;
-  width: 100%;
-  margin-top: 16px;
-  line-height: 46px;
+.child-chip {
+  background-color: #ffffff;
   border-radius: 999px;
-  font-size: 16px;
-}
-
-.primary {
-  margin-top: 28px;
-  background-color: #0f6e6a;
-  color: #ffffff;
-}
-
-.ghost {
-  background-color: transparent;
-  color: #1f1a14;
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #555555;
   border-width: 1px;
   border-style: solid;
   border-color: #e0d7cb;
+}
+
+.child-chip.active {
+  color: #ffffff;
+  background-color: #1f1a14;
+  border-color: #1f1a14;
+}
+
+.child-chip.add {
+  color: #0f6e6a;
+}
+
+.logout {
+  margin-top: 16px;
+  background-color: transparent;
+  color: #b91c1c;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 999px;
 }
 </style>
