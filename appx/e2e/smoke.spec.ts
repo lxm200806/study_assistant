@@ -73,6 +73,28 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/primary\/unit/, { timeout: 20_000 })
   await expect(page.getByText('单词', { exact: true }).last()).toBeVisible()
 
+  await page.getByText('课文练习', { exact: true }).click()
+  await page.waitForURL(/pages\/typing\/typing/, { timeout: 20_000 })
+  await expect(page.locator('.article-sentence')).toBeVisible({ timeout: 20_000 })
+  for (let i = 0; i < 10; i++) {
+    const sentence = page.locator('.article-sentence')
+    if ((await sentence.count()) === 0) break
+    const text = (await sentence.innerText()).trim()
+    await page.locator('.type-input input').fill(text)
+    await page.getByText('检查', { exact: true }).click()
+    await page.waitForTimeout(250)
+    const next = page.getByText('下一句', { exact: true })
+    if ((await next.count()) > 0) {
+      await next.click()
+    } else {
+      await page.getByText('完成训练', { exact: true }).click()
+      break
+    }
+  }
+  await expect(page.getByText('文章练习 · 完成', { exact: false })).toBeVisible({ timeout: 20_000 })
+  await page.getByText('返回词汇练习', { exact: true }).click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+
   await navItem(page, '词书').click()
   await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
   await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词书')
@@ -104,6 +126,27 @@ test('login → role selection → home → practice hub → books → nav', asy
     }
   }
   await expect(page.getByText('返回词汇练习', { exact: true })).toBeVisible({ timeout: 20_000 })
+
+  await page.getByText('返回词汇练习', { exact: true }).click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await page.getByText('拼读练习', { exact: true }).first().click()
+  await page.waitForURL(/pages\/typing\/typing/, { timeout: 20_000 })
+  await page.getByText('5', { exact: true }).first().click()
+  await page.getByText('开始', { exact: true }).last().click()
+  await expect(page.locator('.target-word')).toBeVisible({ timeout: 20_000 })
+
+  for (let i = 0; i < 5; i++) {
+    const target = (await page.locator('.target-word').innerText()).trim()
+    await page.locator('.type-input input').fill(target)
+    await page.getByText('检查', { exact: true }).click()
+    await page.waitForTimeout(250)
+    if (i < 4) {
+      await page.getByText('下一词', { exact: true }).click()
+    } else {
+      await page.getByText('完成训练', { exact: true }).click()
+    }
+  }
+  await expect(page.getByText('拼读练习 · 完成', { exact: false })).toBeVisible({ timeout: 20_000 })
 
   expect(consoleErrors).toEqual([])
 })

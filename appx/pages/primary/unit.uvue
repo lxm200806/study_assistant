@@ -70,6 +70,7 @@ import { computed, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { requireEnglishStudent } from '@/utils/subject'
 import { loadPepBook, type PepBook, type PepPassage } from '@/data/primary/load'
+
 import {
   readPrimaryTextMode,
   rememberPrimaryBook,
@@ -136,15 +137,21 @@ function openCatalog(): void {
 }
 
 function startPassage(): void {
-  let ready = 0
+  let target: PepPassage | null = null
   for (let i = 0; i < activePassages.value.length; i++) {
-    if (isReady(activePassages.value[i])) ready += 1
+    if (isReady(activePassages.value[i])) {
+      target = activePassages.value[i]
+      break
+    }
   }
-  if (ready === 0) {
+  if (target == null) {
     uni.showToast({ title: mode.value === 'textbook' ? '原文尚未填入' : '暂无课文', icon: 'none' })
     return
   }
-  uni.showToast({ title: '文章拼读训练会在 M7 接入', icon: 'none' })
+  rememberPrimaryUnit(code.value, unitId.value)
+  uni.navigateTo({
+    url: `/pages/typing/typing?lane=article&article=${encodeURIComponent(`builtin:${target.key}`)}&book=${encodeURIComponent(code.value)}`
+  })
 }
 </script>
 
