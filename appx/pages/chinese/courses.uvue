@@ -1,0 +1,169 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">语文</text>
+      <text class="title">我的课程</text>
+      <text class="desc">按课程进入今日默写；组课与课程统计会在 M9b 继续迁入。</text>
+    </view>
+
+    <text v-if="loading" class="state">正在加载课程…</text>
+    <view v-else-if="courses.length === 0" class="card">
+      <text class="card-title">还没有课程</text>
+      <text class="card-desc">先按年级生成一份课程，之后会出现在这里。</text>
+    </view>
+
+    <view v-for="course in courses" :key="course.id" class="card course-card">
+      <text class="card-title">{{ course.name }}</text>
+      <text class="card-desc">
+        {{ course.progress && course.progress.title ? course.progress.title : '今日默写' }}
+        · {{ course.itemCount || course.item_count || 0 }} 条
+      </text>
+      <button class="primary" @tap="startCourse(course.id)">开始今日默写</button>
+    </view>
+
+    <button class="ghost" @tap="goHome">返回首页</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { chineseAPI, type ChineseCourse } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const courses = ref<ChineseCourse[]>([])
+const loading = ref(false)
+
+async function loadCourses(): Promise<void> {
+  loading.value = true
+  try {
+    const list = await chineseAPI.courses()
+    courses.value = Array.isArray(list) ? list : []
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    courses.value = []
+  } finally {
+    loading.value = false
+  }
+}
+
+function startCourse(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/drill?id=${encodeURIComponent(id)}` })
+}
+
+function goHome(): void {
+  uni.reLaunch({ url: '/pages/home/home' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isChinese) {
+    uni.showToast({ title: '请先切换到语文', icon: 'none' })
+    uni.reLaunch({ url: '/pages/home/home' })
+    return
+  }
+  await loadCourses()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 6px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.state {
+  display: block;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.card-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.card-desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+</style>

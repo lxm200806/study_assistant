@@ -1,0 +1,422 @@
+<template>
+  <view class="page">
+    <text v-if="courseName.length > 0" class="course-name">{{ courseName }}</text>
+
+    <view class="mode-switch">
+      <view
+        v-for="item in modeOptions"
+        :key="item.id"
+        :class="['mode-btn', mode === item.id ? 'active' : '']"
+        @tap="selectMode(item.id)"
+      >
+        <text class="mode-label">{{ item.label }}</text>
+        <text class="mode-hint">{{ item.hint }}</text>
+      </view>
+    </view>
+
+    <text v-if="loading" class="muted">正在准备今日默写…</text>
+    <template v-else>
+      <view class="card status">
+        <text class="today-title">{{ statusTitle }}</text>
+        <text class="hint">{{ statusHint }}</text>
+      </view>
+
+      <template v-if="card">
+        <text class="muted">
+          {{ card.grade || '未分年级' }} · {{ kindLabel(card.kind) }}
+          · {{ mode === 'recite' ? '朗读背诵' : card.role === 'review' ? '复习' : '新学' }}
+          · 第 {{ index + 1 }} / {{ queue.length }} 题
+        </text>
+        <text v-if="card.source && mode !== 'test'" class="muted">{{ card.source }}</text>
+        <text class="question-type">{{ questionTypeLabel(card.questionType) }}</text>
+        <text class="prompt">{{ card.prompt }}</text>
+
+        <template v-if="!result">
+          <view v-if="choiceOptions.length > 0">
+            <button
+              v-for="(choice, choiceIndex) in choiceOptions"
+              :key="choiceIndex"
+              class="choice-btn"
+              @tap="pickAnswer(choice)"
+            >{{ choice }}</button>
+          </view>
+
+          <view v-else-if="isJudge" class="judge-row">
+            <button class="choice-btn" @tap="pickAnswer('对')">对</button>
+            <button class="choice-btn" @tap="pickAnswer('错')">错</button>
+          </view>
+
+          <template v-else>
+            <textarea v-if="mode !== 'recite'" class="answer" v-model="answer" placeholder="默写答案" />
+            <button v-if="mode !== 'recite'" class="primary" :disabled="busy" @tap="submit(false)">提交</button>
+            <button v-if="mode === 'learn' || mode === 'test'" class="ghost" :disabled="busy" @tap="submit(true)">
+              不会，看答案
+            </button>
+            <view v-if="mode === 'recite'" class="judge-row">
+              <button class="choice-btn" :disabled="busy" @tap="selfAssess('known')">会背了</button>
+              <button class="choice-btn" :disabled="busy" @tap="selfAssess('again')">还要再练</button>
+            </view>
+          </template>
+        </template>
+
+        <view v-else class="card result">
+          <text class="today-title">{{ feedbackTitle }}</text>
+          <text class="hint">{{ feedbackHint }}</text>
+          <text class="answer-line">标准答案：{{ result.answer }}</text>
+          <text v-if="result.feedback && result.feedback.next" class="muted">{{ result.feedback.next }}</text>
+          <button class="primary" @tap="nextCard">下一题</button>
+        </view>
+      </template>
+
+      <view v-else class="card empty">
+        <text class="today-title">这一轮完成了</text>
+        <text class="hint">{{ mode === 'recite' ? '朗读背诵不计成绩。' : '可以切到其他模式继续，或返回首页。' }}</text>
+        <button class="ghost" @tap="goHome">返回首页</button>
+      </view>
+    </template>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import {
+  chineseAPI,
+  type ChineseCard,
+  type ChineseReviewResult
+} from '@/api/chinese'
+import { requireChineseStudent } from '@/utils/subject'
+
+const modeOptions = [
+  { id: 'learn', label: '学一学', hint: '新题＋提示' },
+  { id: 'test', label: '复习测验', hint: '只测到期' },
+  { id: 'filter', label: '快速筛选', hint: '标出会的词' },
+  { id: 'recite', label: '朗读背诵', hint: '不计成绩' }
+]
+
+const KIND_LABELS: Record<string, string> = {
+  poem: '古诗',
+  wenyan: '文言文',
+  idiom: '成语',
+  saying: '俗语名句',
+  sentence: '优美句子',
+  zi: '易错字'
+}
+
+const QUESTION_LABELS: Record<string, string> = {
+  dictation: '默写',
+  pinyin_choice: '拼音选择',
+  spelling_choice: '字形选择',
+  meaning_choice: '释义选择',
+  context_choice: '语境选择',
+  char_judge: '正误判断',
+  usage_judge: '用法判断',
+  recite: '朗读背诵'
+}
+
+const courseId = ref('')
+const courseName = ref('')
+const queue = ref<ChineseCard[]>([])
+const index = ref(0)
+const mode = ref('learn')
+const loading = ref(false)
+const busy = ref(false)
+const answer = ref('')
+const result = ref<ChineseReviewResult | null>(null)
+const progressTitle = ref('')
+const progressHint = ref('')
+
+const card = computed<ChineseCard | null>(() => queue.value[index.value] ?? null)
+const choiceOptions = computed<string[]>(() => card.value?.options?.choices ?? [])
+const isJudge = computed(() =>
+  card.value != null && ['char_judge', 'usage_judge'].indexOf(card.value.questionType) >= 0
+)
+const statusTitle = computed(() => progressTitle.value || '今日学习')
+const statusHint = computed(() => progressHint.value || '按课程计划先复习，再学新内容。')
+const feedbackTitle = computed(() => result.value?.feedback?.title || (result.value?.correct ? '全对！' : '这题先记下'))
+const feedbackHint = computed(() => result.value?.feedback?.hint || '')
+
+function kindLabel(kind: string): string {
+  return KIND_LABELS[kind] ?? kind
+}
+
+function questionTypeLabel(type: string): string {
+  return QUESTION_LABELS[type] ?? '练习'
+}
+
+async function loadToday(nextMode = mode.value): Promise<void> {
+  if (courseId.value.length === 0) return
+  loading.value = true
+  result.value = null
+  answer.value = ''
+  try {
+    const data = await chineseAPI.today(courseId.value, nextMode)
+    courseName.value = data.courseName || courseName.value
+    queue.value = Array.isArray(data.items) ? data.items : []
+    index.value = 0
+    progressTitle.value = data.progress?.title || ''
+    progressHint.value = data.progress?.hint || ''
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    queue.value = []
+  } finally {
+    loading.value = false
+  }
+}
+
+function selectMode(next: string): void {
+  if (busy.value || result.value != null) return
+  if (mode.value === next) return
+  mode.value = next
+  void loadToday(next)
+}
+
+async function submit(reveal: boolean, selfRating: '' | 'known' | 'again' = ''): Promise<void> {
+  if (card.value == null || busy.value) return
+  busy.value = true
+  try {
+    result.value = await chineseAPI.review(courseId.value, {
+      pointId: card.value.id,
+      answer: answer.value,
+      reveal,
+      mode: mode.value,
+      selfRating
+    })
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '提交失败'), icon: 'none' })
+  } finally {
+    busy.value = false
+  }
+}
+
+function pickAnswer(value: string): void {
+  if (result.value != null) return
+  answer.value = value
+  void submit(false)
+}
+
+function selfAssess(value: 'known' | 'again'): void {
+  void submit(false, value)
+}
+
+async function nextCard(): Promise<void> {
+  result.value = null
+  answer.value = ''
+  if (index.value + 1 < queue.value.length) {
+    index.value += 1
+    return
+  }
+  if (mode.value === 'recite') {
+    queue.value = []
+    return
+  }
+  await loadToday(mode.value)
+}
+
+function goHome(): void {
+  uni.reLaunch({ url: '/pages/home/home' })
+}
+
+onLoad((query: any) => {
+  void (async () => {
+    if (!(await requireChineseStudent())) return
+    courseId.value = String(query?.id || '')
+    await loadToday('learn')
+  })()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.course-name {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 4px 4px 14px;
+}
+
+.mode-switch {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.mode-btn {
+  width: calc(50% - 5px);
+  box-sizing: border-box;
+  background-color: #fffdf8;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.mode-btn:nth-child(odd) {
+  margin-right: 10px;
+}
+
+.mode-btn.active {
+  background-color: #1a2035;
+  border-color: #1a2035;
+}
+
+.mode-label {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.mode-btn.active .mode-label,
+.mode-btn.active .mode-hint {
+  color: #f6f1e7;
+}
+
+.mode-hint {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  color: #8a8175;
+}
+
+.muted,
+.hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.status {
+  margin-bottom: 12px;
+}
+
+.today-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.question-type {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #0f6e6a;
+}
+
+.prompt {
+  display: block;
+  margin: 14px 0 18px;
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: bold;
+}
+
+.choice-btn {
+  display: block;
+  width: 100%;
+  background-color: #ffffff;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 40px;
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 14px;
+}
+
+.judge-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.judge-row .choice-btn {
+  flex: 1;
+  margin-right: 8px;
+  text-align: center;
+  padding-left: 0;
+}
+
+.answer {
+  width: 100%;
+  height: 90px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.result {
+  margin-top: 12px;
+}
+
+.answer-line {
+  display: block;
+  margin-top: 8px;
+  font-size: 15px;
+  color: #1f1a14;
+}
+
+.empty {
+  text-align: center;
+  padding: 30px 16px;
+}
+</style>

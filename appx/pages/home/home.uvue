@@ -15,9 +15,33 @@
 
     <template v-if="userStore.isStudentRole">
       <template v-if="userStore.isChinese">
-        <view class="card">
-          <text class="action-title">语文首页迁移中</text>
-          <text class="action-desc">语文课程、今日默写和 SM-2 复习会在后续模块按队列迁入。</text>
+        <view v-if="chineseCourses.length === 0" class="card">
+          <text class="action-title">还没有语文课程</text>
+          <text class="action-desc">先由家长在账号里组课，课程会出现在这里。</text>
+        </view>
+        <view
+          v-for="course in chineseCourses"
+          :key="course.id"
+          class="card course-card"
+          @tap="goChineseDrill(course.id)"
+        >
+          <text class="action-title">{{ course.name }}</text>
+          <text class="action-desc">
+            {{ course.progress && course.progress.title ? course.progress.title : '今日默写' }}
+            · {{ course.itemCount || course.item_count || 0 }} 条
+          </text>
+        </view>
+        <view class="quick-actions">
+          <view class="action-card" @tap="switchRole">
+            <text class="action-icon">👤</text>
+            <text class="action-title">切换角色</text>
+            <text class="action-desc">回到角色列表</text>
+          </view>
+          <view class="action-card" @tap="refreshChinese">
+            <text class="action-icon">🔄</text>
+            <text class="action-title">刷新课程</text>
+            <text class="action-desc">重新读取今日课程</text>
+          </view>
         </view>
       </template>
 
@@ -114,12 +138,14 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { chineseAPI, type ChineseCourse } from '@/api/chinese'
 import { isBookAccessible } from '@/utils/book-access'
 import type { SkillStat } from '@/types/learning'
 
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
 const dateText = ref('')
+const chineseCourses = ref<ChineseCourse[]>([])
 
 const headerName = computed(() =>
   userStore.isStudentRole ? userStore.learnerName : userStore.displayName || userStore.username
@@ -165,8 +191,27 @@ onShow(async () => {
   }
   if (userStore.isStudentRole && !userStore.isChinese) {
     await loadEnglishHome()
+  } else if (userStore.isStudentRole && userStore.isChinese) {
+    await loadChineseHome()
   }
 })
+
+async function loadChineseHome(): Promise<void> {
+  try {
+    const list = await chineseAPI.courses()
+    chineseCourses.value = Array.isArray(list) ? list : []
+  } catch (_) {
+    chineseCourses.value = []
+  }
+}
+
+function refreshChinese(): void {
+  void loadChineseHome()
+}
+
+function goChineseDrill(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/drill?id=${encodeURIComponent(id)}` })
+}
 
 function switchRole(): void {
   userStore.goRoles()
@@ -184,7 +229,8 @@ async function enterChild(id: string): Promise<void> {
   try {
     await userStore.chooseStudentRole(id)
     updateDate()
-    if (!userStore.isChinese) await loadEnglishHome()
+    if (userStore.isChinese) await loadChineseHome()
+    else await loadEnglishHome()
   } catch (error) {
     uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
   }
