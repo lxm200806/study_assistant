@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { bookAPI, statsAPI, vocabularyAPI } from '@/api/learning'
+import { bookAPI, statsAPI, trainingAPI, vocabularyAPI } from '@/api/learning'
 import { unwrapStorage } from '@/platform/storage'
 import type {
   Book,
@@ -8,10 +8,13 @@ import type {
   DailyStats,
   DueCount,
   MeaningType,
+  PracticeResult,
   ServerStats,
   SessionMode,
+  SessionUnitMeta,
   SkillType,
-  StudySettings
+  StudySettings,
+  Vocabulary
 } from '@/types/learning'
 
 const DEFAULT_BOOK_CODE = 'mse-ket'
@@ -63,6 +66,9 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const serverStats = ref<ServerStats>(emptyServerStats())
   const serverStatsLoaded = ref(false)
   const dailyStats = ref<DailyStats>({ date: '', wordCount: 0, goal: 30, streak: 0, progress: 0 })
+  const vocabularyList = ref<Vocabulary[]>([])
+  const sessionTokens = ref<string[]>([])
+  const lastSessionUnit = ref<SessionUnitMeta | null>(null)
 
   const getCurrentBook = computed<Book | null>(() => {
     const code = currentBookCode.value
@@ -152,6 +158,86 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     }
   }
 
+  async function loadSessionVocabulary(
+    count = 10,
+    trainingType: SkillType = 'reading',
+    mode: SessionMode = 'smart'
+  ): Promise<Vocabulary[]> {
+    const code = currentBookCode.value
+    if (code.length === 0) {
+      vocabularyList.value = []
+      return []
+    }
+    const result = await bookAPI.session(code, count, mode, trainingType)
+    const data = result.data
+    if (data == null) {
+      vocabularyList.value = []
+      return []
+    }
+    vocabularyList.value = data.words ?? []
+    if (data.progress != null) bookProgress.value = data.progress
+    lastSessionUnit.value = data.unit ?? null
+    if (data.sessionToken != null && data.sessionToken.length > 0) {
+      addSessionToken(data.sessionToken)
+    }
+    return vocabularyList.value
+  }
+
+  function addSessionToken(token: string): void {
+    if (token.length === 0 || sessionTokens.value.indexOf(token) >= 0) return
+    sessionTokens.value = [...sessionTokens.value, token].slice(-50)
+  }
+
+  function resetSessionTokens(): void {
+    sessionTokens.value = []
+  }
+
+  async function practiceWord(
+    wordId: string,
+    type: SkillType,
+    isCorrect: boolean
+  ): Promise<PracticeResult | null> {
+    try {
+      const result = await trainingAPI.practice(wordId, type, isCorrect)
+      return result.data ?? null
+    } catch (error) {
+      console.error('Failed to sync practice:', error)
+      throw error
+    }
+  }
+
+  async function completeSession(wordIds: string[]): Promise<number> {
+    const code = currentBookCode.value
+    if (code.length === 0 || wordIds.length === 0) return 0
+    if (sessionTokens.value.length === 0) {
+      console.warn('Skipped session completion: no session token')
+      return 0
+    }
+    try {
+      const result = await trainingAPI.completeSession(code, wordIds, sessionTokens.value)
+      await loadBookProgress(code)
+      await loadServerStats()
+      await loadDailyStats()
+      return result.newlyCovered ?? result.data?.newlyCovered ?? 0
+    } catch (error) {
+      console.error('Failed to complete session:', error)
+      return 0
+    }
+  }
+
+  function setSessionMode(mode: SessionMode): void {
+    if (mode === 'unit') return
+    setStudySettings({ sessionMode: mode })
+  }
+
+  function ensureBookSelected(): boolean {
+    if (currentBookCode.value.length === 0) {
+      uni.showToast({ title: '请先选择词汇书', icon: 'none' })
+      return false
+    }
+    return true
+  }
+
   async function loadDailyStats(): Promise<void> {
     try {
       const goal = uni.getStorageSync('dailyGoal')
@@ -181,6 +267,9 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     serverStats.value = emptyServerStats()
     serverStatsLoaded.value = false
     dailyStats.value = { date: '', wordCount: 0, goal: 30, streak: 0, progress: 0 }
+    vocabularyList.value = []
+    sessionTokens.value = []
+    lastSessionUnit.value = null
   }
 
   return {
@@ -193,16 +282,26 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     serverStats,
     serverStatsLoaded,
     dailyStats,
+    vocabularyList,
+    sessionTokens,
+    lastSessionUnit,
     getCurrentBook,
     loadBooks,
     loadSettings,
     setCurrentBook,
     setMeaningType,
     setStudySettings,
+    setSessionMode,
+    ensureBookSelected,
     loadBookProgress,
     loadDueCount,
     loadServerStats,
     loadDailyStats,
+    loadSessionVocabulary,
+    addSessionToken,
+    resetSessionTokens,
+    practiceWord,
+    completeSession,
     getTypeStats,
     resetLearnerState
   }

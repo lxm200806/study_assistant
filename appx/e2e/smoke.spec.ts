@@ -60,5 +60,33 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
   await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词书')
 
+  await navItem(page, '词汇练习').click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await page.getByText('认读练习', { exact: true }).click()
+  await page.waitForURL(/pages\/recognition\/recognition/, { timeout: 20_000 })
+
+  await page.getByText('5', { exact: true }).first().click()
+  await page.getByText('开始', { exact: true }).last().click()
+  await expect(page.getByText('认识了', { exact: true })).toBeVisible({ timeout: 20_000 })
+
+  for (let i = 0; i < 10; i++) {
+    const know = page.getByText('认识了', { exact: true })
+    if ((await know.count()) === 0) break
+    await know.last().click()
+    await page.waitForTimeout(200)
+  }
+  await page.getByText('开始检测', { exact: true }).click()
+
+  for (let i = 0; i < 5; i++) {
+    await page.locator('.option').first().click()
+    await page.waitForTimeout(250)
+    if (i < 4) {
+      await page.getByText('继续', { exact: true }).last().click()
+    } else {
+      await page.getByText('完成训练', { exact: true }).last().click()
+    }
+  }
+  await expect(page.getByText('返回词汇练习', { exact: true })).toBeVisible({ timeout: 20_000 })
+
   expect(consoleErrors).toEqual([])
 })
