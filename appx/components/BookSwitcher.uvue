@@ -25,10 +25,12 @@ const props = withDefaults(
   defineProps<{
     compact?: boolean
     showDue?: boolean
+    trainingType?: 'listening' | 'speaking' | 'reading' | 'writing'
   }>(),
   {
     compact: false,
-    showDue: true
+    showDue: true,
+    trainingType: 'reading'
   }
 )
 
@@ -40,7 +42,7 @@ async function refreshBookMeta(code: string): Promise<void> {
   const book = vocabStore.getCurrentBook
   if (book != null && !isBookAccessible(book.code, book.isFree)) return
   await vocabStore.loadBookProgress(code)
-  if (props.showDue) await vocabStore.loadDueCount(code, 'reading')
+  if (props.showDue) await vocabStore.loadDueCount(code, props.trainingType)
 }
 
 function openPicker(): void {

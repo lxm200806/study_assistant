@@ -1,0 +1,132 @@
+import { request } from '@/api/client'
+import { buildQuery } from '@/utils/query'
+import type { ApiResponse } from '@/types/auth'
+
+export interface TypingSummary {
+  bookCode: string
+  mode: string
+  bookWords: number
+  due: number
+  unseen: number
+  skipped: number
+  wrong: number
+  favorite: number
+}
+
+export interface TypingQueueWord {
+  id: string
+  word: string
+  meaning: string
+  phonetic?: string
+  englishMeaning?: string
+  example?: string
+  favorite?: boolean
+  skipMastered?: boolean
+  inWrongBook?: boolean
+  practiced?: boolean
+}
+
+export interface TypingQueueData {
+  source: string
+  mode: string
+  scopedToBook: boolean
+  bookCode?: string
+  words: TypingQueueWord[]
+}
+
+export interface TypingAnswerData {
+  mastery?: number
+  practiceCount?: number
+  correctCount?: number
+}
+
+export interface TypingArticleSentence {
+  index: number
+  text: string
+  translation: string
+  articleKey: string
+  title: string
+  practiceCount?: number
+  due?: string | null
+  fsrsState?: string
+}
+
+export interface TypingArticleData {
+  id: string
+  title: string
+  source: string
+  builtin: boolean
+  body: string
+  translation: string
+  sentences: TypingArticleSentence[]
+}
+
+export interface TypingSessionBody {
+  date: string
+  durationMs: number
+  typedChars: number
+  correctChars: number
+  itemCount: number
+  correctCount: number
+  kind: 'words' | 'article'
+}
+
+export const typingAPI = {
+  summary(bookCode: string, mode = 'follow'): Promise<ApiResponse<TypingSummary>> {
+    return request<TypingSummary>(
+      `/typing/summary?${buildQuery({ bookCode, mode })}`,
+      'GET'
+    )
+  },
+
+  queue(options: {
+    source: 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
+    count: number
+    bookCode?: string
+    mode?: string
+  }): Promise<ApiResponse<TypingQueueData>> {
+    return request<TypingQueueData>(
+      `/typing/queue?${buildQuery({
+        source: options.source,
+        count: options.count,
+        bookCode: options.bookCode,
+        mode: options.mode
+      })}`,
+      'GET'
+    )
+  },
+
+  answer(
+    wordId: string,
+    isCorrect: boolean,
+    mode = 'follow'
+  ): Promise<ApiResponse<TypingAnswerData>> {
+    return request<TypingAnswerData>('/typing/answer', 'POST', { wordId, isCorrect, mode })
+  },
+
+  article(id: string): Promise<ApiResponse<TypingArticleData>> {
+    return request<TypingArticleData>(`/typing/articles/${encodeURIComponent(id)}`, 'GET')
+  },
+
+  articleAnswer(
+    articleKey: string,
+    sentenceIndex: number,
+    isCorrect: boolean,
+    linear = false
+  ): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/typing/articles/answer', 'POST', {
+      articleKey,
+      sentenceIndex,
+      isCorrect,
+      linear
+    })
+  },
+
+  session(body: TypingSessionBody): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/typing/sessions', 'POST', body)
+  },
+
+  flushReviews(): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/typing/reviews/flush', 'POST')
+  }
+}
