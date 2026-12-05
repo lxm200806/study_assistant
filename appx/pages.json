@@ -29,6 +29,42 @@
       "style": {
         "navigationBarTitleText": "词汇书"
       }
+    },
+    {
+      "path": "pages/vocabulary-practice/index",
+      "style": {
+        "navigationBarTitleText": "词汇练习"
+      }
+    },
+    {
+      "path": "pages/recognition/recognition",
+      "style": {
+        "navigationBarTitleText": "认读练习"
+      }
+    },
+    {
+      "path": "pages/typing/typing",
+      "style": {
+        "navigationBarTitleText": "拼读练习"
+      }
+    },
+    {
+      "path": "pages/primary/index",
+      "style": {
+        "navigationBarTitleText": "文章练习"
+      }
+    },
+    {
+      "path": "pages/vocabulary-map/vocabulary-map",
+      "style": {
+        "navigationBarTitleText": "词汇地图"
+      }
+    },
+    {
+      "path": "pages/vocabulary/vocabulary",
+      "style": {
+        "navigationBarTitleText": "掌握"
+      }
     }
   ],
   "globalStyle": {

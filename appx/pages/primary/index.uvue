@@ -1,0 +1,44 @@
+<template>
+  <view class="page">
+    <text class="eyebrow">M6</text>
+    <text class="title">文章练习</text>
+    <text class="desc">该模块正在按队列迁移。M6 会迁入小学 PEP 目录、书/单元和文章训练；底部导航与状态先占位。</text>
+    <StudentNav active="article" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import StudentNav from '@/components/StudentNav.uvue'
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px 22px 90px;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 10px;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #6d645b;
+}
+</style>
