@@ -110,11 +110,29 @@ function goPrimary(item: NavItem): void {
 }
 
 function openMore(): void {
+  const subjectLabel = userStore.isChinese ? '切换到英语' : '切换到语文'
   uni.showActionSheet({
-    itemList: ['阶段小测', '切换角色'],
+    itemList: ['阶段小测', subjectLabel, '切换角色'],
     success: (res: any) => {
       if (res.tapIndex === 0) {
         uni.navigateTo({ url: '/pages/quiz/quiz' })
+        return
+      }
+      if (res.tapIndex === 1) {
+        const nextSubject = userStore.isChinese ? 'english' : 'chinese'
+        void (async () => {
+          try {
+            await userStore.setSubject(nextSubject)
+            uni.reLaunch({
+              url: nextSubject === 'chinese' ? '/pages/home/home' : '/pages/vocabulary-practice/index'
+            })
+          } catch (error) {
+            const message = error != null && typeof error === 'object' && 'message' in error
+              ? String((error as { message: unknown }).message)
+              : '切换学科失败'
+            uni.showToast({ title: message, icon: 'none' })
+          }
+        })()
         return
       }
       uni.reLaunch({ url: '/pages/family/students' })

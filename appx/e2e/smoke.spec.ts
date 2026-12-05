@@ -159,5 +159,29 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.getByText('结束', { exact: true }).click()
   await expect(page.getByText('测验完成', { exact: true })).toBeVisible({ timeout: 20_000 })
 
+  await page.getByText('返回首页', { exact: true }).click()
+  await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
+  await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
+  await page.getByText('切换到语文', { exact: true }).click()
+  await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
+  await expect(page.getByText('默认课程', { exact: true })).toBeVisible({ timeout: 20_000 })
+
+  await page.getByText('默认课程', { exact: true }).click()
+  await page.waitForURL(/pages\/chinese\/drill/, { timeout: 20_000 })
+  await expect(page.locator('.prompt')).toBeVisible({ timeout: 20_000 })
+  const choice = page.locator('.choice-btn').first()
+  if ((await choice.count()) > 0) {
+    await choice.click()
+  } else {
+    await page.getByText('不会，看答案', { exact: true }).click()
+  }
+  await expect(page.getByText('标准答案：', { exact: false })).toBeVisible({ timeout: 20_000 })
+
+  await page.goto('/#/pages/home/home')
+  await page.waitForTimeout(1500)
+  await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
+  await page.getByText('切换到英语', { exact: true }).click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+
   expect(consoleErrors).toEqual([])
 })
