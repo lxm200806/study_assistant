@@ -1,0 +1,337 @@
+import { computed, ref } from 'vue'
+import { defineStore } from 'pinia'
+import { authAPI } from '@/api/auth'
+import { clearTokenPair, getAuthToken, saveTokenPair } from '@/api/client'
+import { unwrapStorage } from '@/platform/storage'
+import type { ActiveRole, AuthUser, LearnerInfo, Subject } from '@/types/auth'
+
+const ROLE_CHOSEN_KEY = 'roleChosen'
+const USER_STORAGE_KEY = 'user'
+
+function readStoredUser(): AuthUser | null {
+  const raw = uni.getStorageSync(USER_STORAGE_KEY)
+  const unwrapped = unwrapStorage<AuthUser>(raw)
+  if (unwrapped != null) return unwrapped
+  return raw as AuthUser | null
+}
+
+export const useUserStore = defineStore('user', () => {
+  const isLoggedIn = ref(false)
+  const username = ref('')
+  const userId = ref('')
+  const isAdmin = ref(false)
+  const hasOnboarded = ref(true)
+  const plan = ref('free')
+  const activeSubject = ref<Subject>('english')
+  const activeRole = ref<ActiveRole>('parent')
+  const displayName = ref('')
+  const activeLearnerId = ref<string | null>(null)
+  const learner = ref<LearnerInfo | null>(null)
+  const children = ref<LearnerInfo[]>([])
+  const roleChosen = ref(false)
+
+  const isChinese = computed(() => activeSubject.value === 'chinese')
+  const isParent = computed(() => activeRole.value === 'parent')
+  const isStudentRole = computed(() => activeRole.value === 'student')
+  const learnerName = computed(() => {
+    const current = learner.value
+    if (current != null && current.name.length > 0) return current.name
+    if (displayName.value.length > 0) return displayName.value
+    return username.value
+  })
+
+  function persistUser(user: AuthUser): void {
+    username.value = user.username
+    userId.value = user.id
+    isAdmin.value = user.isAdmin === true
+    hasOnboarded.value = user.hasOnboarded !== false
+    plan.value = user.plan != null && user.plan.length > 0 ? user.plan : 'free'
+    activeSubject.value = user.activeSubject === 'chinese' ? 'chinese' : 'english'
+    activeRole.value = user.activeRole === 'student' ? 'student' : 'parent'
+    displayName.value =
+      user.displayName != null && user.displayName.length > 0 ? user.displayName : user.username
+    activeLearnerId.value = user.activeLearnerId != null ? user.activeLearnerId : user.learner?.id ?? null
+    learner.value = user.learner ?? null
+    children.value = user.children ?? []
+
+    uni.setStorageSync(USER_STORAGE_KEY, {
+      ...user,
+      accountType: 'parent',
+      activeSubject: activeSubject.value,
+      activeRole: activeRole.value,
+      displayName: displayName.value,
+      activeLearnerId: activeLearnerId.value,
+      learner: learner.value,
+      children: children.value
+    })
+  }
+
+  function applyProfile(user: AuthUser): void {
+    persistUser(user)
+  }
+
+  function markRoleChosen(): void {
+    roleChosen.value = true
+    uni.setStorageSync(ROLE_CHOSEN_KEY, '1')
+  }
+
+  function clearRoleChosen(): void {
+    roleChosen.value = false
+    uni.removeStorageSync(ROLE_CHOSEN_KEY)
+  }
+
+  function setOnboarded(value: boolean): void {
+    hasOnboarded.value = value
+    const user = readStoredUser()
+    if (user != null) {
+      persistUser({
+        ...user,
+        hasOnboarded: value,
+        activeSubject: activeSubject.value,
+        activeRole: activeRole.value
+      })
+    }
+  }
+
+  async function setSubject(subject: Subject, persistRemote = true): Promise<void> {
+    activeSubject.value = subject
+    const user = readStoredUser()
+    if (user != null) persistUser({ ...user, activeSubject: subject })
+    if (persistRemote) {
+      try {
+        const result = await authAPI.setSubject(subject)
+        if (result.user != null) persistUser(result.user)
+      } catch (_) {
+        // 网络短暂不可用时保留本地切换结果
+      }
+    }
+  }
+
+  async function refreshProfile(): Promise<void> {
+    try {
+      const result = await authAPI.profile()
+      const profile = result.data
+      if (profile != null) persistUser(profile)
+    } catch (_) {
+      // 交给外层的登录态检查
+    }
+  }
+
+  async function createStudent(name: string): Promise<LearnerInfo | undefined> {
+    const result = await authAPI.createStudent(name)
+    if (result.user != null) persistUser(result.user)
+    return result.learner
+  }
+
+  async function switchStudent(studentId: string): Promise<void> {
+    const result = await authAPI.setActiveStudent(studentId)
+    if (result.user != null) persistUser(result.user)
+  }
+
+  async function chooseParentRole(): Promise<void> {
+    const result = await authAPI.setRole('parent')
+    if (result.user != null) persistUser(result.user)
+    else {
+      activeRole.value = 'parent'
+    }
+    markRoleChosen()
+  }
+
+  async function chooseStudentRole(studentId: string): Promise<void> {
+    const result = await authAPI.setRole('student', studentId)
+    if (result.user != null) {
+      persistUser(result.user)
+    } else {
+      activeRole.value = 'student'
+      activeLearnerId.value = studentId
+      const match = children.value.find((item: LearnerInfo) => item.id === studentId)
+      if (match != null) learner.value = match
+    }
+    markRoleChosen()
+  }
+
+  async function renameStudent(studentId: string, name: string): Promise<void> {
+    const result = await authAPI.renameStudent(studentId, name)
+    if (result.user != null) persistUser(result.user)
+  }
+
+  async function removeStudent(studentId: string): Promise<void> {
+    const previousLearnerId = activeLearnerId.value
+    const result = await authAPI.archiveStudent(studentId)
+    if (result.user != null) persistUser(result.user)
+    if (studentId === previousLearnerId) {
+      learner.value = null
+      activeLearnerId.value = null
+    }
+  }
+
+  function goRoles(): void {
+    uni.reLaunch({ url: '/pages/family/students' })
+  }
+
+  function goHome(): void {
+    // M1 暂时落到迁移用首页；M2/M3 会改成语文今日 / 词汇练习入口。
+    uni.reLaunch({ url: '/pages/home/home' })
+  }
+
+  async function ensureAccountReady(): Promise<void> {
+    if (!hasOnboarded.value) {
+      try {
+        const result = await authAPI.onboard('english')
+        if (result.user != null) persistUser(result.user)
+        else setOnboarded(true)
+      } catch (_) {
+        setOnboarded(true)
+      }
+      await setSubject('english', false)
+    }
+    try {
+      await chooseParentRole()
+    } catch (_) {
+      markRoleChosen()
+      activeRole.value = 'parent'
+    }
+  }
+
+  function navigateAfterAuth(): void {
+    setTimeout(() => {
+      void (async () => {
+        await ensureAccountReady()
+        goRoles()
+      })()
+    }, 400)
+  }
+
+  async function login(user: string, password: string, code?: string): Promise<void> {
+    try {
+      const result = await authAPI.login(user, password, code)
+      if (result.accessToken != null && result.accessToken.length > 0) {
+        saveTokenPair(result.accessToken, result.refreshToken)
+        clearRoleChosen()
+        if (result.user != null) persistUser(result.user)
+        isLoggedIn.value = true
+        uni.showToast({ title: '登录成功', icon: 'success' })
+        navigateAfterAuth()
+      }
+    } catch (error) {
+      const message = errorMessage(error, '登录失败')
+      uni.showToast({ title: message, icon: 'none' })
+    }
+  }
+
+  async function register(user: string, password: string): Promise<void> {
+    try {
+      const result = await authAPI.register(user, password)
+      if (result.accessToken != null && result.accessToken.length > 0) {
+        saveTokenPair(result.accessToken, result.refreshToken)
+        clearRoleChosen()
+        if (result.user != null) {
+          persistUser({ ...result.user, hasOnboarded: false })
+        }
+        isLoggedIn.value = true
+        uni.showToast({ title: '注册成功', icon: 'success' })
+        navigateAfterAuth()
+      }
+    } catch (error) {
+      const message = errorMessage(error, '注册失败')
+      uni.showToast({ title: message, icon: 'none' })
+    }
+  }
+
+  function clearSession(options: { toast?: string } = {}): void {
+    isLoggedIn.value = false
+    username.value = ''
+    userId.value = ''
+    isAdmin.value = false
+    hasOnboarded.value = true
+    plan.value = 'free'
+    activeSubject.value = 'english'
+    activeRole.value = 'parent'
+    displayName.value = ''
+    activeLearnerId.value = null
+    learner.value = null
+    children.value = []
+    clearRoleChosen()
+    clearTokenPair()
+    uni.removeStorageSync(USER_STORAGE_KEY)
+    if (options.toast != null && options.toast.length > 0) {
+      uni.showToast({ title: options.toast, icon: 'none' })
+    }
+    uni.reLaunch({ url: '/pages/login/login' })
+  }
+
+  function logout(): void {
+    void authAPI.logout().catch(() => undefined)
+    clearSession({ toast: '已退出登录' })
+  }
+
+  async function checkLogin(): Promise<boolean> {
+    const token = getAuthToken()
+    if (token == null) return false
+
+    const user = readStoredUser()
+    if (user != null) {
+      persistUser({
+        ...user,
+        isAdmin: user.isAdmin === true,
+        hasOnboarded: user.hasOnboarded !== false,
+        plan: user.plan != null && user.plan.length > 0 ? user.plan : 'free',
+        activeSubject: user.activeSubject === 'chinese' ? 'chinese' : 'english',
+        activeRole: user.activeRole === 'student' ? 'student' : 'parent'
+      })
+    } else {
+      await refreshProfile()
+    }
+    roleChosen.value = uni.getStorageSync(ROLE_CHOSEN_KEY) === '1'
+    isLoggedIn.value = true
+    return true
+  }
+
+  return {
+    isLoggedIn,
+    username,
+    userId,
+    isAdmin,
+    hasOnboarded,
+    plan,
+    activeSubject,
+    isChinese,
+    activeRole,
+    displayName,
+    isParent,
+    isStudentRole,
+    activeLearnerId,
+    learner,
+    children,
+    learnerName,
+    roleChosen,
+    login,
+    register,
+    logout,
+    clearSession,
+    checkLogin,
+    setOnboarded,
+    setSubject,
+    ensureAccountReady,
+    createStudent,
+    switchStudent,
+    chooseParentRole,
+    chooseStudentRole,
+    renameStudent,
+    removeStudent,
+    refreshProfile,
+    applyProfile,
+    goRoles,
+    goHome,
+    markRoleChosen,
+    clearRoleChosen
+  }
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}

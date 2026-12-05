@@ -1,0 +1,125 @@
+<template>
+  <view class="page">
+    <text class="eyebrow">APPX · M1</text>
+    <text class="title">你好，{{ userStore.learnerName }}</text>
+    <text class="desc">迁移骨架已跑通。当前已进入{{ userStore.isChinese ? '语文' : '英语' }}角色；学习页会在后续模块按队列迁入。</text>
+
+    <view class="card">
+      <text class="row-label">当前角色</text>
+      <text class="row-value">{{ userStore.learnerName }} · {{ userStore.isStudentRole ? '学生' : '家长' }}</text>
+      <text class="row-label">当前学科</text>
+      <text class="row-value">{{ userStore.isChinese ? '语文' : '英语' }}</text>
+      <text class="row-label">学习角色数</text>
+      <text class="row-value">{{ userStore.children.length }}</text>
+    </view>
+
+    <button class="primary" @tap="switchRole">切换角色</button>
+    <button class="ghost" @tap="logout">退出登录</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.roleChosen || userStore.isParent) {
+    uni.reLaunch({ url: '/pages/family/students' })
+  }
+})
+
+function switchRole(): void {
+  userStore.goRoles()
+}
+
+function logout(): void {
+  userStore.logout()
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 48px 24px 80px;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 12px;
+  font-size: 40px;
+  color: #1f1a14;
+}
+
+.desc {
+  display: block;
+  margin-top: 12px;
+  color: #6d645b;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.card {
+  display: block;
+  margin-top: 28px;
+  padding: 20px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+.row-label {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.row-value {
+  display: block;
+  margin-top: 2px;
+  font-size: 17px;
+  color: #1f1a14;
+}
+
+.primary,
+.ghost {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  line-height: 46px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.primary {
+  margin-top: 28px;
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+</style>

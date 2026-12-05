@@ -1,0 +1,35 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "注册"
+      }
+    },
+    {
+      "path": "pages/family/students",
+      "style": {
+        "navigationBarTitleText": "角色"
+      }
+    },
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "知语"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "知语",
+    "navigationBarBackgroundColor": "#f4f1ea",
+    "backgroundColor": "#f4f1ea"
+  },
+  "uniIdRouter": {}
+}

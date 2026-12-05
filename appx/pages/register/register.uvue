@@ -1,0 +1,155 @@
+<template>
+  <view class="desk">
+    <view class="panel">
+      <text class="eyebrow">知语 · APPX</text>
+      <text class="title">注册</text>
+      <text class="lede">注册后先创建孩子的学习角色。</text>
+
+      <view class="form">
+        <text class="label">用户名</text>
+        <input class="field" type="text" v-model="username" placeholder="用户名" />
+        <text class="label">密码</text>
+        <input class="field" type="password" v-model="password" placeholder="至少 6 位" />
+        <text class="label">确认密码</text>
+        <input class="field" type="password" v-model="confirmPassword" placeholder="再输入一次" @confirm="handleRegister" />
+        <button class="start" :disabled="busy" @tap="handleRegister">{{ busy ? '注册中…' : '注册' }}</button>
+        <button class="ghost" @tap="goLogin">返回登录</button>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const username = ref('')
+const password = ref('')
+const confirmPassword = ref('')
+const busy = ref(false)
+
+async function handleRegister(): Promise<void> {
+  if (busy.value) return
+  if (username.value.length === 0 || password.value.length === 0) {
+    uni.showToast({ title: '请输入用户名和密码', icon: 'none' })
+    return
+  }
+  if (password.value !== confirmPassword.value) {
+    uni.showToast({ title: '两次密码不一致', icon: 'none' })
+    return
+  }
+  busy.value = true
+  try {
+    await userStore.register(username.value, password.value)
+  } finally {
+    busy.value = false
+  }
+}
+
+function goLogin(): void {
+  uni.navigateBack({
+    fail: () => uni.reLaunch({ url: '/pages/login/login' })
+  })
+}
+</script>
+
+<style>
+.desk {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+}
+
+.panel {
+  width: 100%;
+  max-width: 420px;
+}
+
+.eyebrow,
+.title,
+.lede {
+  display: block;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  margin-top: 14px;
+  font-size: 52px;
+  line-height: 1.05;
+  color: #1f1a14;
+}
+
+.lede {
+  margin: 14px auto 0;
+  max-width: 22em;
+  color: #6d645b;
+  font-size: 15px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.form {
+  margin-top: 8px;
+}
+
+.label {
+  display: block;
+  margin: 24px 0 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-size: 16px;
+  color: #1f1a14;
+  line-height: 48px;
+}
+
+.start,
+.ghost {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  line-height: 46px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.start {
+  margin-top: 28px;
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+</style>
