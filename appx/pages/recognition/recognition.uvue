@@ -12,6 +12,15 @@
         <text class="summary-item">掌握 {{ readingStats.mastered }}</text>
       </view>
 
+      <text class="label">词从哪来</text>
+      <view class="chips">
+        <view :class="['chip', sourceMode === 'smart' ? 'on' : '']" @tap="sourceMode = 'smart'">智能推荐</view>
+        <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
+      </view>
+      <text class="hint">{{ sourceMode === 'screen'
+        ? '快速筛选只测不学：一次选择直接写筛选结果，不再学习一遍。'
+        : '智能推荐：优先到期、薄弱词；先学后测。' }}</text>
+
       <text class="label">本组词数</text>
       <view class="chips">
         <view
@@ -93,12 +102,12 @@
     </view>
 
     <view v-else class="setup done">
-      <text class="eyebrow">认读练习 · 完成</text>
+      <text class="eyebrow">认读练习 · {{ screenMode ? '筛选完成' : '完成' }}</text>
       <text class="score">{{ accuracy }}%</text>
       <text class="lede">{{ correctCount }}/{{ answeredCount }} 正确</text>
       <view class="summary done-summary">
         <text class="summary-item">本组 {{ words.length }} 词</text>
-        <text class="summary-item">新覆盖 {{ newlyCovered }}</text>
+        <text v-if="!screenMode" class="summary-item">新覆盖 {{ newlyCovered }}</text>
       </view>
       <button class="start" @tap="restart">再练一组</button>
       <button class="ghost" @tap="exitToHub">返回词汇练习</button>
@@ -113,12 +122,15 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
+import { screeningAPI } from '@/api/screening'
 import type { SkillStat, Vocabulary } from '@/types/learning'
 
 type Phase = 'setup' | 'study' | 'bridge' | 'quiz' | 'done'
 
 const vocabStore = useVocabularyStore()
 const phase = ref<Phase>('setup')
+const sourceMode = ref<'smart' | 'screen'>('smart')
+const screenMode = ref(false)
 const starting = ref(false)
 const finishing = ref(false)
 const studyIndex = ref(0)
@@ -220,14 +232,30 @@ function startTraining(): void {
       correctCount.value = 0
       answeredCount.value = 0
       newlyCovered.value = 0
+      studyIndex.value = 0
       const count = vocabStore.studySettings.wordsPerGroup
+      screenMode.value = sourceMode.value === 'screen'
+
+      if (screenMode.value) {
+        const result = await screeningAPI.queue(vocabStore.currentBookCode, 'reading', count)
+        words.value = result.data?.words ?? []
+        if (words.value.length === 0) {
+          uni.showToast({
+            title: result.data?.total ? '这一本书已经筛完了' : '暂无可筛选的词',
+            icon: 'none'
+          })
+          return
+        }
+        startQuiz()
+        return
+      }
+
       const loaded = await vocabStore.loadSessionVocabulary(count, 'reading', 'smart')
       words.value = loaded
       if (words.value.length === 0) {
         uni.showToast({ title: '暂无可用词汇，请换一本词书', icon: 'none' })
         return
       }
-      studyIndex.value = 0
       phase.value = 'study'
     } catch (error) {
       uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
@@ -257,6 +285,19 @@ function selectOption(index: number): void {
   answeredCount.value += 1
   if (isCorrect.value) correctCount.value += 1
 
+  if (screenMode.value) {
+    void screeningAPI
+      .answer({
+        bookCode: vocabStore.currentBookCode,
+        wordId: current.id,
+        skill: 'reading',
+        firstTryCorrect: isCorrect.value,
+        eventuallyCorrect: isCorrect.value
+      })
+      .catch(() => uni.showToast({ title: '这题的筛选结果没保存', icon: 'none' }))
+    return
+  }
+
   pendingPractice.push(
     vocabStore.practiceWord(current.id, 'reading', isCorrect.value).catch(() => {
       uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
@@ -277,7 +318,9 @@ function finishTraining(): void {
     finishing.value = true
     try {
       await Promise.all(pendingPractice)
-      newlyCovered.value = await vocabStore.completeSession(words.value.map((word: Vocabulary) => word.id))
+      if (!screenMode.value) {
+        newlyCovered.value = await vocabStore.completeSession(words.value.map((word: Vocabulary) => word.id))
+      }
       await vocabStore.loadServerStats()
       await vocabStore.loadDailyStats()
       phase.value = 'done'

@@ -111,8 +111,12 @@ function goPrimary(item: NavItem): void {
 
 function openMore(): void {
   uni.showActionSheet({
-    itemList: ['切换角色'],
-    success: () => {
+    itemList: ['阶段小测', '切换角色'],
+    success: (res: any) => {
+      if (res.tapIndex === 0) {
+        uni.navigateTo({ url: '/pages/quiz/quiz' })
+        return
+      }
       uni.reLaunch({ url: '/pages/family/students' })
     },
     fail: () => {}

@@ -1,0 +1,342 @@
+<template>
+  <view class="page">
+    <view v-if="!started && !finished" class="center-screen">
+      <BookSwitcher compact />
+      <text class="start-icon">📝</text>
+      <text class="start-title">阶段模拟小测</text>
+      <text class="start-desc">10 词四选一，检验掌握程度（不更新复习计划）</text>
+      <button class="primary" :disabled="busy" @tap="startQuiz">{{ busy ? '加载中…' : '开始测验' }}</button>
+    </view>
+
+    <view v-else-if="!finished" class="quiz-screen">
+      <view class="quiz-header">
+        <text>{{ currentIndex + 1 }} / {{ words.length }}</text>
+        <text>{{ timeLeft }}s</text>
+        <text class="end-link" @tap="submitQuiz">结束</text>
+      </view>
+
+      <view class="question-card">
+        <text class="question-label">选择正确的英文单词</text>
+        <text class="question-hint">{{ currentWord ? currentWord.meaning : '' }}</text>
+      </view>
+
+      <view class="options">
+        <view
+          v-for="(opt, i) in options"
+          :key="opt.id"
+          :class="['option', selected === i ? 'selected' : '', showAnswer ? optionClass(i) : '']"
+          @tap="selectOption(i)"
+        >
+          <text>{{ opt.label }}</text>
+        </view>
+      </view>
+
+      <button v-if="showAnswer" class="next" @tap="nextQuestion">
+        {{ currentIndex >= words.length - 1 ? '提交测验' : '下一题' }}
+      </button>
+    </view>
+
+    <view v-else class="center-screen">
+      <text class="result-icon">{{ (result ? result.accuracy : 0) >= 80 ? '🎉' : '💪' }}</text>
+      <text class="result-title">测验完成</text>
+      <text class="result-score">
+        {{ result ? result.correct + '/' + result.total + ' · ' + result.accuracy + '%' : '0/0' }}
+      </text>
+      <button class="primary" @tap="goMap">查看词汇地图</button>
+      <button class="ghost" @tap="goHome">返回首页</button>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import BookSwitcher from '@/components/BookSwitcher.uvue'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { quizAPI, type QuizAnswerItem, type QuizResult } from '@/api/quiz'
+import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
+import { requireEnglishStudent } from '@/utils/subject'
+import type { Vocabulary } from '@/types/learning'
+
+const vocabStore = useVocabularyStore()
+const started = ref(false)
+const finished = ref(false)
+const busy = ref(false)
+const words = ref<Vocabulary[]>([])
+const currentIndex = ref(0)
+const options = ref<QuizOption[]>([])
+const selected = ref(-1)
+const showAnswer = ref(false)
+const answers = ref<QuizAnswerItem[]>([])
+const timeLeft = ref(600)
+const result = ref<QuizResult | null>(null)
+let timer: ReturnType<typeof setInterval> | null = null
+
+const currentWord = computed<Vocabulary | null>(() => words.value[currentIndex.value] ?? null)
+
+function optionClass(index: number): string {
+  const current = currentWord.value
+  const option = options.value[index]
+  if (current == null || option == null) return ''
+  if (option.id === current.id) return 'correct'
+  if (index === selected.value) return 'wrong'
+  return ''
+}
+
+function buildOptions(): void {
+  const current = currentWord.value
+  if (current == null) {
+    options.value = []
+    return
+  }
+  options.value = buildWordOptions(current, words.value, 4)
+}
+
+function clearTimer(): void {
+  if (timer != null) {
+    clearInterval(timer)
+    timer = null
+  }
+}
+
+function startQuiz(): void {
+  void (async () => {
+    if (busy.value) return
+    busy.value = true
+    try {
+      if (!(await requireEnglishStudent())) return
+      if (!vocabStore.ensureBookSelected()) return
+      const res = await quizAPI.words(vocabStore.currentBookCode, 10)
+      words.value = res.data ?? []
+      if (words.value.length === 0) {
+        uni.showToast({ title: '暂无词汇', icon: 'none' })
+        return
+      }
+      answers.value = []
+      currentIndex.value = 0
+      selected.value = -1
+      showAnswer.value = false
+      timeLeft.value = 600
+      started.value = true
+      buildOptions()
+      clearTimer()
+      timer = setInterval(() => {
+        timeLeft.value -= 1
+        if (timeLeft.value <= 0) {
+          clearTimer()
+          submitQuiz()
+        }
+      }, 1000)
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function selectOption(index: number): void {
+  if (showAnswer.value || currentWord.value == null) return
+  selected.value = index
+  showAnswer.value = true
+  const option = options.value[index]
+  answers.value.push({
+    wordId: currentWord.value.id,
+    isCorrect: option != null && option.id === currentWord.value.id
+  })
+}
+
+function nextQuestion(): void {
+  if (currentIndex.value >= words.value.length - 1) {
+    submitQuiz()
+    return
+  }
+  currentIndex.value += 1
+  selected.value = -1
+  showAnswer.value = false
+  buildOptions()
+}
+
+function submitQuiz(): void {
+  void (async () => {
+    clearTimer()
+    try {
+      const res = await quizAPI.submit(vocabStore.currentBookCode, answers.value)
+      result.value = res.data ?? null
+    } catch (_) {
+      let correct = 0
+      for (let i = 0; i < answers.value.length; i++) {
+        if (answers.value[i].isCorrect) correct += 1
+      }
+      result.value = {
+        total: answers.value.length,
+        correct,
+        accuracy: answers.value.length > 0 ? Math.round((correct / answers.value.length) * 100) : 0
+      }
+    }
+    finished.value = true
+  })()
+}
+
+function goMap(): void {
+  uni.reLaunch({ url: '/pages/vocabulary-map/vocabulary-map' })
+}
+
+function goHome(): void {
+  uni.reLaunch({ url: '/pages/home/home' })
+}
+
+onUnmounted(() => {
+  clearTimer()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f4f1ea;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.center-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 12px;
+}
+
+.start-icon,
+.result-icon {
+  font-size: 56px;
+  margin: 18px 0;
+}
+
+.start-title,
+.result-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.start-desc {
+  margin: 10px 0 20px;
+  font-size: 13px;
+  color: #8a8175;
+  text-align: center;
+}
+
+.result-score {
+  margin: 10px 0 20px;
+  font-size: 20px;
+  color: #0f6e6a;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 46px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.quiz-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 4px;
+  font-size: 13px;
+  color: #6d645b;
+}
+
+.end-link {
+  color: #b91c1c;
+}
+
+.question-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.question-label {
+  display: block;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.question-hint {
+  display: block;
+  margin-top: 12px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.options {
+  margin-top: 4px;
+}
+
+.option {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 10px;
+  font-size: 17px;
+  color: #1f1a14;
+  border-width: 2px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.option.selected {
+  border-color: #8a8175;
+}
+
+.option.correct {
+  border-color: #0f6e6a;
+  background-color: #e7f3ef;
+}
+
+.option.wrong {
+  border-color: #b91c1c;
+  background-color: #fdecec;
+}
+
+.next {
+  width: 100%;
+  margin-top: 8px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: #1f1a14;
+  color: #f4f1ea;
+  font-size: 15px;
+}
+</style>
