@@ -74,11 +74,13 @@
         </view>
       </view>
     </view>
+    <StudentNav active="books" />
   </view>
 </template>
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isBookAccessible } from '@/utils/book-access'

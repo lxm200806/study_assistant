@@ -1,0 +1,56 @@
+<template>
+  <view class="page">
+    <text class="eyebrow">M7</text>
+    <text class="title">拼读练习</text>
+    <text class="desc">该模块正在按队列迁移。M7 会接入 typing-engine、四种拼写模式和词单。</text>
+    <button class="ghost" @tap="back">返回词汇练习</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+function back(): void {
+  uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px 22px;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 10px;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #6d645b;
+}
+
+.ghost {
+  margin-top: 24px;
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  border-radius: 999px;
+}
+</style>

@@ -1,0 +1,44 @@
+<template>
+  <view class="page">
+    <text class="eyebrow">M5</text>
+    <text class="title">词汇地图</text>
+    <text class="desc">该模块正在按队列迁移。M5 会迁入词汇地图、掌握统计与覆盖页；底部导航与状态先占位。</text>
+    <StudentNav active="vocab-map" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import StudentNav from '@/components/StudentNav.uvue'
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px 22px 90px;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 10px;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #6d645b;
+}
+</style>

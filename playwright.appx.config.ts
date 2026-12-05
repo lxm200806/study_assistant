@@ -12,6 +12,9 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:5273',
     channel: process.platform === 'win32' ? 'msedge' : undefined,
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure'
   },

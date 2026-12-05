@@ -1,6 +1,10 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
 
-test('login → role selection → student home', async ({ page }) => {
+function navItem(page: Page, label: string) {
+  return page.locator('.student-nav .nav-label').filter({ hasText: new RegExp(`^${label}$`) })
+}
+
+test('login → role selection → home → practice hub → books → nav', async ({ page }) => {
   const consoleErrors: string[] = []
   page.on('console', message => {
     if (message.type() === 'error') consoleErrors.push(message.text())
@@ -21,17 +25,40 @@ test('login → role selection → student home', async ({ page }) => {
   await page.getByText('小明', { exact: true }).first().click()
   await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
   await expect(page.getByText('你好，小明', { exact: false })).toBeVisible()
-  await expect(page.getByText('学生', { exact: false }).first()).toBeVisible()
   await expect(page.getByText('今日进度', { exact: true })).toBeVisible()
-  await expect(page.getByText('MSE KET', { exact: true }).first()).toBeVisible()
+  await expect(navItem(page, '词汇练习')).toBeVisible()
+  await expect(navItem(page, '词书')).toBeVisible()
 
-  await page.getByText('词汇书', { exact: true }).first().click()
+  await navItem(page, '词汇练习').click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await expect(page.getByText('第一次使用，先选一本词汇书', { exact: true })).toBeVisible()
+
+  await page.getByText('选择词汇书', { exact: true }).click()
   await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
   await expect(page.getByText('剑桥 MSE', { exact: true }).first()).toBeVisible()
 
   await page.getByText('MSE PET', { exact: true }).first().click()
   await expect(page.getByText('词书未解锁', { exact: true })).toBeVisible()
   await page.getByText('知道了', { exact: true }).last().click()
+
+  await page.getByText('人教 PEP 三上', { exact: true }).first().click()
+  await expect(page.getByText('切换词汇练习词书？', { exact: true })).toBeVisible()
+  await page.getByText('确认', { exact: true }).last().click()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await expect(page.getByText('人教 PEP 三上', { exact: true }).first()).toBeVisible()
+  await expect(page.getByText('认读练习', { exact: true })).toBeVisible()
+
+  await navItem(page, '词汇').click()
+  await page.waitForURL(/pages\/vocabulary-map\/vocabulary-map/, { timeout: 20_000 })
+  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词汇')
+
+  await navItem(page, '文章练习').click()
+  await page.waitForURL(/pages\/primary\/index/, { timeout: 20_000 })
+  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('文章练习')
+
+  await navItem(page, '词书').click()
+  await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
+  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词书')
 
   expect(consoleErrors).toEqual([])
 })
