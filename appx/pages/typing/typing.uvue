@@ -31,14 +31,14 @@
         <text class="label">练习方式</text>
         <view class="chips">
           <view :class="['chip', practiceMode === 'follow' ? 'on' : '']" @tap="practiceMode = 'follow'">跟写</view>
-          <view :class="['chip', practiceMode === 'self' ? 'on' : '']" @tap="practiceMode = 'self'">默写</view>
+          <view :class="['chip', practiceMode === 'recall' ? 'on' : '']" @tap="practiceMode = 'recall'">默写</view>
           <view :class="['chip', practiceMode === 'dictation' ? 'on' : '']" @tap="practiceMode = 'dictation'">听写</view>
         </view>
         <text class="hint">{{ practiceMode === 'follow'
-          ? '跟写：看着单词输入。'
-          : practiceMode === 'self'
-            ? '默写：隐藏单词，看中文释义输入。'
-            : '听写：隐藏单词和释义，点「听」后输入。' }}</text>
+          ? '跟写：看着单词输入。Enter 提交/继续，Alt+R 重听。'
+          : practiceMode === 'recall'
+            ? '默写：隐藏单词，看中文释义输入。Enter 提交/继续，Alt+R 重听。'
+            : '听写：隐藏单词和释义，点「听」后输入。Enter 提交/继续，Alt+R 重听。' }}</text>
       </template>
 
       <text class="label">本组词数</text>
@@ -82,6 +82,15 @@
             />
           </view>
           <text class="hint">最近 {{ historyDays.length }} 天 · 今天 {{ todayItems }} 词/句</text>
+          <template v-if="historySpeed.length > 0">
+            <text class="label">速度 · 每分钟正确字符</text>
+            <view class="speed-chart">
+              <view v-for="(point, index) in historySpeed" :key="index" class="speed-col">
+                <view class="speed-bar" :style="{ height: speedHeight(point.charsPerMinute) }" />
+              </view>
+            </view>
+            <text class="hint">最近 {{ historySpeed.length }} 组 · 最高 {{ maxSpeed }}</text>
+          </template>
         </template>
       </view>
     </view>
@@ -144,6 +153,9 @@
         <text v-if="current && current.phonetic && practiceMode !== 'dictation'" class="phonetic">{{ current.phonetic }}</text>
         <text v-if="practiceMode !== 'dictation' || screenMode" class="meaning">{{ current ? current.meaning : '' }}</text>
         <text v-if="current && current.englishMeaning && practiceMode !== 'dictation'" class="english-meaning">{{ current.englishMeaning }}</text>
+        <view v-if="!screenMode && practiceMode === 'follow' && typed.length > 0 && !answered" class="char-strip">
+          <text v-for="(mark, i) in charMarks" :key="i" :class="['char', mark.state]">{{ mark.char }}</text>
+        </view>
       </view>
 
       <input
@@ -179,7 +191,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import {
@@ -196,6 +208,7 @@ import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
+import { buildCharMarks } from '@/utils/typing-char-state'
 
 type Stage = 'setup' | 'practice' | 'done'
 
@@ -203,7 +216,7 @@ const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const lane = ref<'words' | 'article'>('words')
 const sourceMode = ref<'smart' | 'screen'>('smart')
-const practiceMode = ref<'follow' | 'self' | 'dictation'>('follow')
+const practiceMode = ref<'follow' | 'recall' | 'dictation'>('follow')
 const screenMode = ref(false)
 const article = ref<TypingArticleData | null>(null)
 const articleLoading = ref(false)
@@ -217,6 +230,7 @@ const words = ref<TypingQueueWord[]>([])
 const summary = ref<TypingSummary | null>(null)
 const lists = ref<TypingList[]>([])
 const historyDays = ref<TypingHistoryDay[]>([])
+const historySpeed = ref<Array<{ at: string; charsPerMinute: number }>>([])
 const listName = ref('')
 const listText = ref('')
 const listBusy = ref(false)
@@ -251,8 +265,23 @@ const articleProgressPct = computed(() => {
   return Math.min(100, Math.round(((articleIndex.value + (answered.value ? 1 : 0)) / total) * 100))
 })
 const practiceModeLabel = computed(() =>
-  practiceMode.value === 'self' ? '默写' : practiceMode.value === 'dictation' ? '听写' : '跟写'
+  practiceMode.value === 'recall' ? '默写' : practiceMode.value === 'dictation' ? '听写' : '跟写'
 )
+const charMarks = computed(() => buildCharMarks(current.value?.word ?? '', typed.value))
+const maxSpeed = computed(() => {
+  let max = 0
+  for (let i = 0; i < historySpeed.value.length; i++) {
+    const value = Number(historySpeed.value[i].charsPerMinute) || 0
+    if (value > max) max = value
+  }
+  return max
+})
+
+function speedHeight(value: number): string {
+  if (maxSpeed.value <= 0) return '4px'
+  const pct = Math.max(8, Math.round((Number(value) / maxSpeed.value) * 100))
+  return `${pct}%`
+}
 const todayItems = computed(() => {
   const key = todayKey()
   for (let i = 0; i < historyDays.value.length; i++) {
@@ -271,8 +300,10 @@ async function loadWordTools(): Promise<void> {
   try {
     const history = await typingAPI.history(todayKey())
     historyDays.value = history.data?.days ?? []
+    historySpeed.value = history.data?.speed ?? []
   } catch (_) {
     historyDays.value = []
+    historySpeed.value = []
   }
 }
 
@@ -630,6 +661,41 @@ function exitPractice(): void {
   uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
 }
 
+function onKeyDown(event: KeyboardEvent): void {
+  if (event.metaKey || event.ctrlKey || event.isComposing) return
+  const key = String(event.key || '').toLowerCase()
+  if (event.altKey && key === 'r') {
+    event.preventDefault()
+    playCurrent()
+    return
+  }
+  if (event.altKey && stage.value === 'setup' && lane.value === 'words') {
+    if (key === '1') practiceMode.value = 'follow'
+    else if (key === '2') practiceMode.value = 'recall'
+    else if (key === '3') practiceMode.value = 'dictation'
+    return
+  }
+  if (stage.value !== 'practice' || lane.value !== 'words') return
+  if (event.key === 'Enter') {
+    event.preventDefault()
+    if (!answered.value) submit()
+    else if (index.value < words.value.length - 1) nextWord()
+    else finish()
+  }
+}
+
+onMounted(() => {
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('keydown', onKeyDown)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('keydown', onKeyDown)
+  }
+})
+
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
   if (lane.value === 'article') return
@@ -936,6 +1002,54 @@ function errorMessage(error: unknown, fallback: string): string {
   font-weight: bold;
   line-height: 1.45;
   color: var(--appx-ink, #1f1a14);
+}
+
+.char-strip {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.char {
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.char.correct {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.char.wrong {
+  color: var(--appx-danger, #b91c1c);
+  text-decoration: line-through;
+}
+
+.speed-chart {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  height: 70px;
+  margin-top: 8px;
+}
+
+.speed-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 70px;
+  margin-right: 3px;
+}
+
+.speed-bar {
+  width: 100%;
+  min-height: 3px;
+  background-color: var(--appx-accent, #0f6e6a);
+  border-radius: 3px 3px 0 0;
 }
 
 .word-row {
