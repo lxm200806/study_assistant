@@ -3,7 +3,7 @@
     <view class="head">
       <text class="eyebrow">AI · 文字版</text>
       <text class="title">AI 陪聊</text>
-      <text class="desc">当前迁入文字聊天；语音对话、情景角色与朗读会在 M11 接入。</text>
+      <text class="desc">文字聊天已接入流式回复；语音对话和情景角色仍待后续批次。</text>
     </view>
 
     <view class="mode-tabs">
@@ -15,11 +15,8 @@
 
     <scroll-view class="messages" scroll-y :scroll-into-view="scrollTo">
       <view v-for="msg in messages" :key="msg.id" :id="'msg-' + msg.id" :class="['message', msg.user ? 'user' : 'ai']">
-        <text class="bubble">{{ msg.text }}</text>
-        <text v-if="!msg.user" class="listen" @tap.stop="speak(msg.text)">听</text>
-      </view>
-      <view v-if="sending" id="msg-loading" class="message ai">
-        <text class="bubble">…</text>
+        <text class="bubble">{{ msg.text || (msg.streaming ? '…' : '') }}</text>
+        <text v-if="!msg.user && !msg.streaming && msg.text.length > 0" class="listen" @tap.stop="speak(msg.text)">听</text>
       </view>
     </scroll-view>
 
@@ -43,11 +40,13 @@ import { chatAPI } from '@/services/chat'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
+import { streamChatMessage } from '@/platform/stream'
 
 interface Message {
   id: string
   text: string
   user: boolean
+  streaming?: boolean
 }
 
 const userStore = useUserStore()
@@ -67,9 +66,17 @@ function nextId(): string {
   return `m${seq}`
 }
 
-function append(text: string, user: boolean): void {
+function append(text: string, user: boolean, streaming = false): string {
   const id = nextId()
-  messages.value.push({ id, text, user })
+  messages.value.push({ id, text, user, streaming })
+  scrollTo.value = `msg-${id}`
+  return id
+}
+
+function updateMessage(id: string, patch: Partial<Message>): void {
+  const index = messages.value.findIndex((item: Message) => item.id === id)
+  if (index < 0) return
+  messages.value[index] = { ...messages.value[index], ...patch }
   scrollTo.value = `msg-${id}`
 }
 
@@ -93,23 +100,41 @@ function send(): void {
     if (content.length === 0 || sending.value) return
     inputText.value = ''
     append(content, true)
+    const aiId = append('', false, true)
     sending.value = true
     try {
-      const result = await chatAPI.send(
+      await streamChatMessage({
         content,
-        vocabStore.currentBookCode,
-        mode.value
-      )
-      const data = result.data
-      if (data != null) {
-        append(data.aiResponse, false)
-        if (data.remainingFree != null) quota.value = data.remainingFree
-      }
+        bookCode: vocabStore.currentBookCode,
+        mode: mode.value,
+        onToken: (token: string) => {
+          const current = messages.value.find((item: Message) => item.id === aiId)
+          updateMessage(aiId, { text: (current?.text ?? '') + token })
+        },
+        onDone: payload => {
+          updateMessage(aiId, {
+            text: payload.fullText,
+            streaming: false
+          })
+          if (payload.remainingFree != null) quota.value = payload.remainingFree
+          if (payload.usedFallback) {
+            uni.showToast({ title: '模型未连通，已使用备用回复', icon: 'none' })
+          }
+        },
+        onError: message => {
+          updateMessage(aiId, {
+            text: message.length > 0 ? message : '消息发送失败',
+            streaming: false
+          })
+        }
+      })
     } catch (error) {
-      append(errorMessage(error, '消息发送失败'), false)
+      updateMessage(aiId, {
+        text: errorMessage(error, '消息发送失败'),
+        streaming: false
+      })
     } finally {
       sending.value = false
-      scrollTo.value = 'msg-loading'
     }
   })()
 }

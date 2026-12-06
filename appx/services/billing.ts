@@ -24,6 +24,15 @@ export interface PaymentOrder {
   paidAt?: string | null
 }
 
+export interface WechatPaymentData {
+  channel: 'native' | 'h5'
+  appid: string
+  prepayId: string
+  codeUrl?: string
+  h5Url?: string
+  qrCodeDataUrl?: string
+}
+
 export const billingAPI = {
   plans(): Promise<ApiResponse<BillingPlan[]>> {
     return request<BillingPlan[]>('/billing/plans', 'GET')
@@ -35,5 +44,17 @@ export const billingAPI = {
 
   payOrder(id: string): Promise<ApiResponse<PaymentOrder>> {
     return request<PaymentOrder>(`/billing/orders/${id}/pay`, 'POST', { provider: 'mock' })
+  },
+
+  order(id: string): Promise<ApiResponse<PaymentOrder>> {
+    return request<PaymentOrder>(`/billing/orders/${encodeURIComponent(id)}`, 'GET')
+  },
+
+  wechatPay(id: string, channel: 'native' | 'h5'): Promise<ApiResponse<WechatPaymentData>> {
+    return request<WechatPaymentData>(
+      `/billing/orders/${encodeURIComponent(id)}/wechat-pay`,
+      'POST',
+      { channel }
+    )
   }
 }

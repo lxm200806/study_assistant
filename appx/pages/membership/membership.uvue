@@ -31,20 +31,36 @@
     </view>
 
     <button class="ghost" @tap="goHome">返回首页</button>
+
+    <view v-if="qrVisible" class="pay-mask" @tap="closeQr">
+      <view class="pay-panel" @tap.stop>
+        <text class="pay-title">微信扫码支付</text>
+        <text class="muted">{{ qrPlanName }} · {{ qrAmount }}</text>
+        <image v-if="qrCodeDataUrl.length > 0" class="pay-qr" :src="qrCodeDataUrl" mode="aspectFit" />
+        <text class="muted">请使用微信扫一扫完成支付，支付成功后自动开通。</text>
+        <button class="ghost" @tap="closeQr">稍后支付</button>
+      </view>
+    </view>
   </view>
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onUnmounted, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
 import { useEntitlementsStore } from '@/stores/entitlements'
-import { billingAPI, type BillingPlan } from '@/services/billing'
+import { billingAPI, type BillingPlan, type PaymentOrder } from '@/services/billing'
+import { isBrowserH5 } from '@/platform/runtime'
 
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()
 const plans = ref<BillingPlan[]>([])
 const loading = ref(false)
 const paying = ref(false)
+const qrVisible = ref(false)
+const qrCodeDataUrl = ref('')
+const qrPlanName = ref('')
+const qrAmount = ref('')
+let pollTimer: ReturnType<typeof setInterval> | null = null
 
 const currentPlanTitle = computed(() => {
   if (entitlements.has('english.books.all')) return '英语会员已开通'
@@ -79,10 +95,76 @@ async function loadPlans(): Promise<void> {
   }
 }
 
+function stopPolling(): void {
+  if (pollTimer != null) {
+    clearInterval(pollTimer)
+    pollTimer = null
+  }
+}
+
+function startPolling(orderId: string): void {
+  stopPolling()
+  const startedAt = Date.now()
+  pollTimer = setInterval(() => {
+    void (async () => {
+      if (Date.now() - startedAt > 5 * 60 * 1000) {
+        stopPolling()
+        uni.showToast({ title: '支付确认超时，请稍后查看订单', icon: 'none' })
+        return
+      }
+      try {
+        const result = await billingAPI.order(orderId)
+        if (result.data?.status === 'paid') {
+          stopPolling()
+          qrVisible.value = false
+          await entitlements.load(true)
+          uni.showToast({ title: '会员已开通', icon: 'success' })
+        }
+      } catch (_) {
+        // 下一轮继续
+      }
+    })()
+  }, 2000)
+}
+
+async function startWechatPay(order: PaymentOrder, plan: BillingPlan): Promise<void> {
+  if (!isBrowserH5()) {
+    uni.showToast({ title: '小程序微信支付需要 JSAPI 商户配置，当前暂不可用', icon: 'none' })
+    return
+  }
+  const mobile = typeof window !== 'undefined' && window.innerWidth < 768
+  const result = await billingAPI.wechatPay(order.id, mobile ? 'h5' : 'native')
+  const data = result.data
+  if (data == null) throw new Error('微信支付下单失败')
+  if (data.channel === 'h5') {
+    if (data.h5Url != null && data.h5Url.length > 0 && typeof window !== 'undefined') {
+      uni.showToast({ title: '正在跳转微信支付', icon: 'none' })
+      window.location.href = data.h5Url
+      return
+    }
+    throw new Error('微信支付链接缺失')
+  }
+  if (data.qrCodeDataUrl == null || data.qrCodeDataUrl.length === 0) {
+    throw new Error('二维码生成失败')
+  }
+  qrCodeDataUrl.value = data.qrCodeDataUrl
+  qrPlanName.value = plan.name
+  qrAmount.value = priceLabel(plan)
+  qrVisible.value = true
+  startPolling(order.id)
+}
+
+function closeQr(): void {
+  qrVisible.value = false
+  stopPolling()
+}
+
+onUnmounted(stopPolling)
+
 function subscribe(plan: BillingPlan): void {
   uni.showModal({
     title: '购买会员',
-    content: `${plan.name} · ${priceLabel(plan)}（开发环境将使用模拟支付）`,
+    content: `${plan.name} · ${priceLabel(plan)}`,
     confirmText: '购买',
     success: (modal: any) => {
       if (!modal.confirm) return
@@ -96,8 +178,10 @@ function subscribe(plan: BillingPlan): void {
             await billingAPI.payOrder(data.id)
             await entitlements.load(true)
             uni.showToast({ title: '已开通', icon: 'success' })
+          } else if (data.provider === 'wechat') {
+            await startWechatPay(data, plan)
           } else {
-            uni.showToast({ title: 'APPX 微信支付将在 M10b 接入', icon: 'none' })
+            uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
           }
         } catch (error) {
           uni.showToast({ title: errorMessage(error, '支付失败'), icon: 'none' })
@@ -208,6 +292,43 @@ function errorMessage(error: unknown, fallback: string): string {
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
+}
+
+.pay-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.pay-panel {
+  width: 300px;
+  max-width: 86%;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pay-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.pay-qr {
+  width: 220px;
+  height: 220px;
+  margin: 12px 0;
 }
 
 .ghost {
