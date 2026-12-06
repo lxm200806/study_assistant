@@ -6,7 +6,11 @@
       <text class="desc">按课程进入今日默写；组课与课程统计会在 M9b 继续迁入。</text>
     </view>
 
-    <button v-if="userStore.isParent" class="ghost" @tap="goLibrary">去组课</button>
+    <view v-if="userStore.isParent" class="toolbar">
+      <button class="toolbar-btn" @tap="goLibrary">去组课</button>
+      <button class="toolbar-btn" @tap="goPoints">知识点</button>
+      <button class="toolbar-btn" @tap="goMaterials">教材</button>
+    </view>
 
     <text v-if="loading" class="state">正在加载课程…</text>
     <view v-else-if="courses.length === 0" class="card">
@@ -59,6 +63,14 @@ function startCourse(id: string): void {
 
 function goLibrary(): void {
   uni.navigateTo({ url: '/pages/chinese/library' })
+}
+
+function goPoints(): void {
+  uni.navigateTo({ url: '/pages/chinese/points' })
+}
+
+function goMaterials(): void {
+  uni.navigateTo({ url: '/pages/chinese/materials' })
 }
 
 function goPlan(id: string): void {
@@ -161,6 +173,29 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 13px;
   line-height: 1.5;
   color: #6d645b;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 14px;
+}
+
+.toolbar-btn {
+  flex: 1;
+  margin-right: 8px;
+  line-height: 38px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+  font-size: 13px;
+}
+
+.toolbar-btn:last-child {
+  margin-right: 0;
 }
 
 .actions {

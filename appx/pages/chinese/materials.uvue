@@ -1,0 +1,280 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">语文 · 教材库</text>
+      <text class="title">语文教材</text>
+      <text class="desc">{{ userStore.isAdmin ? '官方册同步后直接进已发布库。' : '这里只查看已同步的官方教材。' }}</text>
+    </view>
+
+    <view v-if="userStore.isAdmin" class="toolbar">
+      <button class="primary small" :disabled="busy" @tap="sync(false)">增量同步</button>
+      <button class="ghost small" :disabled="busy" @tap="sync(true)">全部重同步</button>
+    </view>
+    <view v-if="userStore.isAdmin" class="toolbar">
+      <button class="ghost small" @tap="goDrafts">草稿审核</button>
+      <button class="ghost small" @tap="goPoints">知识点</button>
+    </view>
+
+    <text v-if="message.length > 0" class="banner">{{ message }}</text>
+    <text v-if="loading" class="muted">加载中…</text>
+    <view v-for="item in resources" :key="String(item.id)" class="card">
+      <view class="row-between">
+        <text class="name">{{ item.title || item.filename }}</text>
+        <text class="tag">{{ item.status || item.syncState || '' }}</text>
+      </view>
+      <text class="muted">{{ item.filename }} · 已同步 v{{ item.syncedVersion || 0 }} · {{ item.pointCount || 0 }} 条</text>
+      <view class="actions">
+        <button v-if="userStore.isAdmin && item.isPack" class="primary small" :disabled="busy" @tap="syncOne(String(item.id))">同步本册</button>
+        <button class="ghost small" @tap="preview(String(item.id))">查看原文</button>
+        <button v-if="userStore.isAdmin" class="ghost small" @tap="openDrafts(String(item.id))">用作抽取</button>
+      </view>
+    </view>
+
+    <view v-if="previewText.length > 0" class="card">
+      <text class="section-title">原文预览</text>
+      <text class="preview">{{ previewText }}</text>
+    </view>
+
+    <button class="ghost" @tap="goCourses">返回课程</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const resources = ref<Array<Record<string, any>>>([])
+const loading = ref(false)
+const busy = ref(false)
+const message = ref('')
+const previewText = ref('')
+
+function load(): void {
+  void (async () => {
+    loading.value = true
+    try {
+      const list = await chineseAPI.resources()
+      resources.value = Array.isArray(list) ? list : []
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      loading.value = false
+    }
+  })()
+}
+
+function sync(all: boolean): void {
+  void (async () => {
+    busy.value = true
+    try {
+      const result = all ? await chineseAPI.syncAll() : await chineseAPI.syncIncremental()
+      message.value = `同步完成：写入 ${result.synced || 0} 册，新增 ${result.inserted || 0}，更新 ${result.updated || 0}`
+      load()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '同步失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function syncOne(id: string): void {
+  void (async () => {
+    busy.value = true
+    try {
+      const result = await chineseAPI.syncResource(id)
+      message.value = `已同步：新增 ${result.inserted || 0}，更新 ${result.updated || 0}`
+      load()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '同步失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function preview(id: string): void {
+  void (async () => {
+    try {
+      const data = await chineseAPI.resource(id)
+      previewText.value = String(data.original || '（空）')
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '预览失败'), icon: 'none' })
+    }
+  })()
+}
+
+function openDrafts(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/drafts?resourceId=${encodeURIComponent(id)}` })
+}
+
+function goDrafts(): void {
+  uni.navigateTo({ url: '/pages/chinese/drafts' })
+}
+
+function goPoints(): void {
+  uni.navigateTo({ url: '/pages/chinese/points' })
+}
+
+function goCourses(): void {
+  uni.reLaunch({ url: '/pages/chinese/courses' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isChinese) {
+    uni.showToast({ title: '请先切换到语文', icon: 'none' })
+    uni.reLaunch({ url: '/pages/home/home' })
+    return
+  }
+  load()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 12px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 8px;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.row-between {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name {
+  flex: 1;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.tag {
+  font-size: 11px;
+  color: #0f6e6a;
+  background-color: #e7f3ef;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.primary,
+.ghost {
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 38px;
+  margin: 0 8px 8px 0;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.small {
+  flex: 1;
+  min-width: 100px;
+  width: auto;
+}
+
+.banner {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #0f6e6a;
+}
+
+.section-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.preview {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #434b65;
+}
+
+.page > .ghost {
+  width: 100%;
+  margin-top: 12px;
+}
+</style>
