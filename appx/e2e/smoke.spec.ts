@@ -146,7 +146,7 @@ test('login → role selection → home → practice hub → books → nav', asy
       await page.getByText('完成训练', { exact: true }).click()
     }
   }
-  await expect(page.getByText('拼读练习 · 完成', { exact: false })).toBeVisible({ timeout: 20_000 })
+  await expect(page.getByText('跟写 · 完成', { exact: false })).toBeVisible({ timeout: 20_000 })
 
   await page.getByText('返回词汇练习', { exact: true }).click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })

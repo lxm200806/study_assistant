@@ -27,6 +27,20 @@
         ? '快速筛选只测不学：看中文输入英文，一次对错直接写筛选结果。'
         : '智能推荐：优先到期、薄弱词，正确与错误写入拼读 FSRS。' }}</text>
 
+      <template v-if="sourceMode === 'smart'">
+        <text class="label">练习方式</text>
+        <view class="chips">
+          <view :class="['chip', practiceMode === 'follow' ? 'on' : '']" @tap="practiceMode = 'follow'">跟写</view>
+          <view :class="['chip', practiceMode === 'self' ? 'on' : '']" @tap="practiceMode = 'self'">默写</view>
+          <view :class="['chip', practiceMode === 'dictation' ? 'on' : '']" @tap="practiceMode = 'dictation'">听写</view>
+        </view>
+        <text class="hint">{{ practiceMode === 'follow'
+          ? '跟写：看着单词输入。'
+          : practiceMode === 'self'
+            ? '默写：隐藏单词，看中文释义输入。'
+            : '听写：隐藏单词和释义，点「听」后输入。' }}</text>
+      </template>
+
       <text class="label">本组词数</text>
       <view class="chips">
         <view
@@ -91,14 +105,14 @@
       </view>
 
       <view class="stage">
-        <text class="kicker">{{ screenMode ? '快速筛选' : '跟写' }}</text>
+        <text class="kicker">{{ screenMode ? '快速筛选' : practiceModeLabel }}</text>
         <view class="word-row">
-          <text v-if="!screenMode" class="target-word">{{ current ? current.word : '' }}</text>
+          <text v-if="!screenMode && practiceMode === 'follow'" class="target-word">{{ current ? current.word : '' }}</text>
           <text class="listen" @tap.stop="playCurrent">听</text>
         </view>
-        <text v-if="current && current.phonetic" class="phonetic">{{ current.phonetic }}</text>
-        <text class="meaning">{{ current ? current.meaning : '' }}</text>
-        <text v-if="current && current.englishMeaning" class="english-meaning">{{ current.englishMeaning }}</text>
+        <text v-if="current && current.phonetic && practiceMode !== 'dictation'" class="phonetic">{{ current.phonetic }}</text>
+        <text v-if="practiceMode !== 'dictation' || screenMode" class="meaning">{{ current ? current.meaning : '' }}</text>
+        <text v-if="current && current.englishMeaning && practiceMode !== 'dictation'" class="english-meaning">{{ current.englishMeaning }}</text>
       </view>
 
       <input
@@ -124,7 +138,7 @@
     </view>
 
     <view v-else class="setup done">
-      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : '拼读练习 · 完成') }}</text>
+      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : practiceModeLabel + ' · 完成') }}</text>
       <text class="score">{{ lane === 'article' ? articleAccuracy : accuracy }}%</text>
       <text class="lede">{{ correctCount }}/{{ lane === 'article' ? articleSentences.length : words.length }} 正确</text>
       <button v-if="lane === 'words'" class="start" @tap="restart">再练一组</button>
@@ -156,6 +170,7 @@ const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const lane = ref<'words' | 'article'>('words')
 const sourceMode = ref<'smart' | 'screen'>('smart')
+const practiceMode = ref<'follow' | 'self' | 'dictation'>('follow')
 const screenMode = ref(false)
 const article = ref<TypingArticleData | null>(null)
 const articleLoading = ref(false)
@@ -197,6 +212,9 @@ const articleProgressPct = computed(() => {
   const total = Math.max(1, articleSentences.value.length)
   return Math.min(100, Math.round(((articleIndex.value + (answered.value ? 1 : 0)) / total) * 100))
 })
+const practiceModeLabel = computed(() =>
+  practiceMode.value === 'self' ? '默写' : practiceMode.value === 'dictation' ? '听写' : '跟写'
+)
 
 onLoad((query: any) => {
   const requestedLane = String(query?.lane || '')
@@ -283,7 +301,7 @@ function startWords(): void {
           source: 'smart',
           count: groupSize.value,
           bookCode: vocabStore.currentBookCode,
-          mode: 'follow'
+          mode: practiceMode.value
         })
         words.value = result.data?.words ?? []
         if (words.value.length === 0) {
@@ -362,7 +380,7 @@ function submit(): void {
           eventuallyCorrect: correct
         })
       } else {
-        await typingAPI.answer(current.value.id, correct, 'follow')
+        await typingAPI.answer(current.value.id, correct, practiceMode.value)
       }
     } catch (_) {
       uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
