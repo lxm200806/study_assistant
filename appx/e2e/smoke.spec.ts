@@ -47,6 +47,12 @@ test('login → role selection → home → practice hub → books → nav', asy
   await expect(page.getByText('词书未解锁', { exact: true })).toBeVisible()
   await page.getByText('取消', { exact: true }).last().click()
 
+  await page.getByText('单元', { exact: true }).first().click()
+  await page.waitForURL(/pages\/books\/book-units/, { timeout: 20_000 })
+  await expect(page.getByText('使用这本词书', { exact: true })).toBeVisible()
+  await page.goBack()
+  await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
+
   await page.getByText('人教 PEP 三上', { exact: true }).first().click()
   await expect(page.getByText('切换词汇练习词书？', { exact: true })).toBeVisible()
   await page.getByText('确认', { exact: true }).last().click()
@@ -193,6 +199,10 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForTimeout(800)
   await expect(page.locator('.student-nav.is-wide')).toBeVisible()
   await expect(navItem(page, '词书')).toBeVisible()
+  const railBox = await page.locator('.student-nav.is-wide').boundingBox()
+  expect(railBox?.width).toBe(200)
+  const hubTitleBox = await page.locator('.hub .title').boundingBox()
+  expect(hubTitleBox?.x ?? 0).toBeGreaterThanOrEqual(200)
 
   await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
   await page.getByText('口语', { exact: true }).click()

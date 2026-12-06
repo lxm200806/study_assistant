@@ -1,5 +1,5 @@
 <template>
-  <view class="page">
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="head">
       <text class="eyebrow">{{ userStore.isChinese ? '语文' : '统计' }}</text>
       <text class="title">{{ userStore.isChinese ? '语文掌握' : '词汇掌握' }}</text>

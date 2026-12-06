@@ -12,6 +12,7 @@ import type {
 } from '@/types/learning'
 import type { VocabularyMapData } from '@/types/map'
 import type { ApiResponse } from '@/types/auth'
+import type { BookUnitData, BookUnitsData } from '@/types/learning'
 
 export const vocabularyAPI = {
   list(page = 1, limit = 20): Promise<ApiResponse<unknown>> {
@@ -36,6 +37,17 @@ export const bookAPI = {
     const query = buildQuery({ type })
     return request<DueCount>(
       `/books/${encodeURIComponent(code)}/due-count${query.length > 0 ? `?${query}` : ''}`,
+      'GET'
+    )
+  },
+
+  units(code: string): Promise<ApiResponse<BookUnitsData>> {
+    return request<BookUnitsData>(`/books/${encodeURIComponent(code)}/units`, 'GET')
+  },
+
+  unit(code: string, unitId: string): Promise<ApiResponse<BookUnitData>> {
+    return request<BookUnitData>(
+      `/books/${encodeURIComponent(code)}/units/${encodeURIComponent(unitId)}`,
       'GET'
     )
   },

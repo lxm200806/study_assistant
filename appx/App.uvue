@@ -48,4 +48,12 @@
 	.uni-column {
 		flex-direction: column;
 	}
+
+	/* 宽屏学生左栏；页面根节点带 appx-student-page 时让出 200px。 */
+	@media screen and (min-width: 768px) {
+		.appx-student-page {
+			padding-left: 216px !important;
+			box-sizing: border-box;
+		}
+	}
 </style>

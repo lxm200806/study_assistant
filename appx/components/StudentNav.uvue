@@ -1,6 +1,7 @@
 <template>
   <view v-if="visible">
     <view :class="['student-nav', isWide ? 'is-wide' : '']">
+      <text v-if="isWide" class="rail-brand">知语</text>
       <view
         v-for="item in primaryItems"
         :key="item.key"
@@ -15,7 +16,7 @@
         <text class="nav-label">更多</text>
       </view>
     </view>
-    <view class="student-nav-space" />
+    <view :class="['student-nav-space', isWide ? 'is-wide' : '']" />
   </view>
 </template>
 
@@ -174,19 +175,63 @@ function openMore(): void {
 }
 
 .student-nav.is-wide {
-  left: 50%;
+  top: 44px;
+  bottom: 0;
+  left: 0;
   right: auto;
-  width: 720px;
-  max-width: 100%;
-  transform: translateX(-50%);
-  border-left-width: 1px;
-  border-left-style: solid;
-  border-left-color: rgba(31, 26, 20, 0.1);
+  width: 200px;
+  height: auto;
+  transform: none;
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #1f1a14;
+  border-top-width: 0;
   border-right-width: 1px;
   border-right-style: solid;
-  border-right-color: rgba(31, 26, 20, 0.1);
-  border-top-left-radius: 14px;
-  border-top-right-radius: 14px;
+  border-right-color: rgba(255, 255, 255, 0.08);
+}
+
+.rail-brand {
+  display: block;
+  padding: 0 22px 22px;
+  color: #f4f1ea;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.student-nav.is-wide .nav-item {
+  flex: 0 0 auto;
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 20px;
+  color: #c9c1b5;
+}
+
+.student-nav.is-wide .nav-item.is-on {
+  color: #ffffff;
+}
+
+.student-nav.is-wide .nav-glyph {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 9px;
+  background-color: rgba(255, 255, 255, 0.08);
+  margin-right: 12px;
+}
+
+.student-nav.is-wide .nav-item.is-on .nav-glyph {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.student-nav.is-wide .nav-label {
+  font-size: 14px;
 }
 
 .nav-item {
@@ -223,5 +268,9 @@ function openMore(): void {
 
 .student-nav-space {
   height: 54px;
+}
+
+.student-nav-space.is-wide {
+  height: 0;
 }
 </style>

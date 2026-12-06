@@ -1,5 +1,5 @@
 <template>
-  <view class="container">
+  <view :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="hero">
       <text class="hero-title">选择文章课本</text>
       <text class="hero-desc">第一次请先选一册；之后从「文章练习」入口可继续。文章练习按单元顺序推进，与词汇书进度独立。</text>
@@ -51,11 +51,13 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
 import { listPepBooks, type PepCatalogBook } from '@/data/primary/load'
 import { rememberPrimaryBook } from '@/utils/primary'
 
 const books = listPepBooks()
+const userStore = useUserStore()
 const grade = ref('全部')
 const series = ref('全部')
 const GRADE_ORDER = ['三年级', '四年级', '五年级', '六年级']

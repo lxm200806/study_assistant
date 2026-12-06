@@ -1,5 +1,5 @@
 <template>
-  <view class="page">
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view v-if="userStore.isChinese" class="shell">
       <text class="eyebrow">覆盖</text>
       <text class="title">全库覆盖</text>
