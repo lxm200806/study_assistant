@@ -52,7 +52,10 @@
 
       <view class="stage">
         <text class="kicker">跟写</text>
-        <text class="article-sentence">{{ articleSentence ? articleSentence.text : '' }}</text>
+        <view class="word-row">
+          <text class="article-sentence">{{ articleSentence ? articleSentence.text : '' }}</text>
+          <text class="listen" @tap.stop="playArticle">听</text>
+        </view>
         <text v-if="articleSentence && articleSentence.translation" class="english-meaning">{{ articleSentence.translation }}</text>
       </view>
 
@@ -89,7 +92,10 @@
 
       <view class="stage">
         <text class="kicker">{{ screenMode ? '快速筛选' : '跟写' }}</text>
-        <text v-if="!screenMode" class="target-word">{{ current ? current.word : '' }}</text>
+        <view class="word-row">
+          <text v-if="!screenMode" class="target-word">{{ current ? current.word : '' }}</text>
+          <text class="listen" @tap.stop="playCurrent">听</text>
+        </view>
         <text v-if="current && current.phonetic" class="phonetic">{{ current.phonetic }}</text>
         <text class="meaning">{{ current ? current.meaning : '' }}</text>
         <text v-if="current && current.englishMeaning" class="english-meaning">{{ current.englishMeaning }}</text>
@@ -139,6 +145,7 @@ import {
   type TypingSummary
 } from '@/api/typing'
 import { screeningAPI } from '@/api/screening'
+import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
@@ -300,6 +307,34 @@ function startWords(): void {
     }
   })()
 }
+
+function playCurrent(): void {
+  const word = current.value
+  if (word == null) return
+  void playTtsText(word.word)
+}
+
+function playArticle(): void {
+  const sentence = articleSentence.value
+  if (sentence == null) return
+  void playTtsText(sentence.text)
+}
+
+async function playTtsText(text: string): Promise<void> {
+  if (!isTtsSupported()) {
+    uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+    return
+  }
+  try {
+    await speakTts(text)
+  } catch (_) {
+    uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+  }
+}
+
+onUnload(() => {
+  stopTts()
+})
 
 function submit(): void {
   void (async () => {
@@ -647,11 +682,32 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .article-sentence {
+  flex: 1;
   display: block;
   font-size: 24px;
   font-weight: bold;
   line-height: 1.45;
   color: #1f1a14;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.listen {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  line-height: 38px;
+  text-align: center;
+  border-radius: 19px;
+  background-color: #e7f3ef;
+  color: #0f6e6a;
+  font-size: 14px;
+  margin-left: 12px;
 }
 
 .type-input {

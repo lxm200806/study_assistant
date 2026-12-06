@@ -16,6 +16,7 @@
     <scroll-view class="messages" scroll-y :scroll-into-view="scrollTo">
       <view v-for="msg in messages" :key="msg.id" :id="'msg-' + msg.id" :class="['message', msg.user ? 'user' : 'ai']">
         <text class="bubble">{{ msg.text }}</text>
+        <text v-if="!msg.user" class="listen" @tap.stop="speak(msg.text)">听</text>
       </view>
       <view v-if="sending" id="msg-loading" class="message ai">
         <text class="bubble">…</text>
@@ -41,6 +42,7 @@ import { ref } from 'vue'
 import { chatAPI } from '@/api/chat'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 
 interface Message {
   id: string
@@ -70,6 +72,20 @@ function append(text: string, user: boolean): void {
   messages.value.push({ id, text, user })
   scrollTo.value = `msg-${id}`
 }
+
+function speak(text: string): void {
+  if (!isTtsSupported()) {
+    uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+    return
+  }
+  void speakTts(text).catch(() => {
+    uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+  })
+}
+
+onUnload(() => {
+  stopTts()
+})
 
 function send(): void {
   void (async () => {
@@ -223,6 +239,19 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 1.5;
   background-color: #f1ece3;
   color: #1f1a14;
+}
+
+.listen {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 15px;
+  background-color: #e7f3ef;
+  color: #0f6e6a;
+  font-size: 12px;
+  margin-left: 6px;
+  align-self: center;
 }
 
 .message.user .bubble {

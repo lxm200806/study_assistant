@@ -46,7 +46,10 @@
 
       <view class="stage">
         <text class="kicker">初次见面</text>
-        <text class="big-word">{{ currentWord ? currentWord.word : '' }}</text>
+        <view class="word-row">
+          <text class="big-word">{{ currentWord ? currentWord.word : '' }}</text>
+          <text class="listen" @tap.stop="playCurrent">听</text>
+        </view>
         <text v-if="currentWord && currentWord.phonetic" class="phonetic">{{ currentWord.phonetic }}</text>
         <text class="intro-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
         <text v-if="currentWord && currentWord.englishMeaning" class="intro-en">{{ currentWord.englishMeaning }}</text>
@@ -123,6 +126,7 @@ import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
 import { screeningAPI } from '@/api/screening'
+import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import type { SkillStat, Vocabulary } from '@/types/learning'
 
 type Phase = 'setup' | 'study' | 'bridge' | 'quiz' | 'done'
@@ -144,6 +148,7 @@ const isCorrect = ref(false)
 const correctCount = ref(0)
 const answeredCount = ref(0)
 const newlyCovered = ref(0)
+const speaking = ref(false)
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
 const groupCounts = [5, 10, 15, 20]
 let pendingPractice: Array<Promise<unknown>> = []
@@ -193,6 +198,29 @@ async function ensureAccessibleCurrentBook(): Promise<boolean> {
   }
   return true
 }
+
+function playCurrent(): void {
+  void (async () => {
+    const word = currentWord.value
+    if (word == null) return
+    if (!isTtsSupported()) {
+      uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+      return
+    }
+    speaking.value = true
+    try {
+      await speakTts(word.word)
+    } catch (_) {
+      uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+    } finally {
+      speaking.value = false
+    }
+  })()
+}
+
+onUnload(() => {
+  stopTts()
+})
 
 function prepareQuizCard(): void {
   selectedIndex.value = -1
@@ -535,12 +563,33 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-bottom: 18px;
 }
 
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .big-word {
+  flex: 1;
   display: block;
   font-size: 40px;
   font-weight: bold;
   line-height: 1.2;
   color: #1f1a14;
+}
+
+.listen {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  line-height: 38px;
+  text-align: center;
+  border-radius: 19px;
+  background-color: #e7f3ef;
+  color: #0f6e6a;
+  font-size: 14px;
+  margin-left: 12px;
 }
 
 .phonetic {
