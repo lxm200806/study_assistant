@@ -112,7 +112,7 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.getByText('认读练习', { exact: true }).click()
   await page.waitForURL(/pages\/recognition\/recognition/, { timeout: 20_000 })
 
-  await page.getByText('5', { exact: true }).first().click()
+  await page.locator('.chip').filter({ hasText: /^5$/ }).first().click()
   await page.getByText('开始', { exact: true }).last().click()
   await expect(page.getByText('认识了', { exact: true })).toBeVisible({ timeout: 20_000 })
 
@@ -138,9 +138,21 @@ test('login → role selection → home → practice hub → books → nav', asy
 
   await page.getByText('返回词汇练习', { exact: true }).click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+
+  // 换一本未刷完的免费词书，避免拼读智能队列被历史测试数据耗尽。
+  await navItem(page, '词书').click()
+  await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
+  await page.getByText('知语主题词汇 A1', { exact: true }).first().click()
+  await expect(page.getByText('切换词汇练习词书？', { exact: true })).toBeVisible()
+  await page.getByText('确认', { exact: true }).last().click()
+  await page.waitForTimeout(800)
+  await page.goto('/#/pages/vocabulary-practice/index')
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await expect(page.getByText('知语主题词汇 A1', { exact: true }).first()).toBeVisible()
+
   await page.getByText('拼读练习', { exact: true }).first().click()
   await page.waitForURL(/pages\/typing\/typing/, { timeout: 20_000 })
-  await page.getByText('5', { exact: true }).first().click()
+  await page.locator('.chip').filter({ hasText: /^5$/ }).first().click()
   await page.getByText('开始', { exact: true }).last().click()
   await expect(page.locator('.target-word')).toBeVisible({ timeout: 20_000 })
 

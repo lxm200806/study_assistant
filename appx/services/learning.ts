@@ -1,4 +1,4 @@
-import { request } from '@/api/client'
+import { request } from '@/services/client'
 import { buildQuery } from '@/utils/query'
 import type {
   Book,

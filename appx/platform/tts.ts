@@ -1,8 +1,11 @@
 import { getApiBaseUrl } from '@/config/env'
-import { getAuthToken } from '@/api/client'
+import { getAuthToken } from '@/services/client'
 
 let activeAudio: any = null
 let generation = 0
+let unlocked = false
+const SILENT_WAV =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA'
 
 export interface TtsUrlOptions {
   baseUrl?: string
@@ -24,6 +27,23 @@ export function buildTtsUrl(text: string, options: TtsUrlOptions = {}): string {
 
 export function isTtsSupported(): boolean {
   return typeof uni !== 'undefined' && typeof uni.createInnerAudioContext === 'function'
+}
+
+/** H5 需要在用户手势里解锁音频；小程序直接播放。 */
+export async function unlockTtsPlayback(): Promise<void> {
+  if (unlocked) return
+  if (typeof Audio === 'undefined') {
+    unlocked = true
+    return
+  }
+  try {
+    const audio = new Audio(SILENT_WAV)
+    audio.volume = 0.01
+    await audio.play()
+    unlocked = true
+  } catch (_) {
+    // 下次点击「听」时仍会尝试
+  }
 }
 
 export function stopTts(): void {

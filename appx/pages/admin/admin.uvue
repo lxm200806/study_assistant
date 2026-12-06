@@ -57,7 +57,7 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { adminAPI, type MissingSummaryItem, type MissingWordItem } from '@/api/admin'
+import { adminAPI, type MissingSummaryItem, type MissingWordItem } from '@/services/admin'
 import { useUserStore } from '@/stores/user'
 
 const PAGE_SIZE = 50

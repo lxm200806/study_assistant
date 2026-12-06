@@ -20,6 +20,39 @@ for (let i = 0; i < args.length; i++) {
   }
 }
 
+let assetServer = null
+const isWebLaunch = args[0] === 'launch' && args[1] === 'web'
+if (isWebLaunch) {
+  assetServer = spawn(process.execPath, [path.join(repoRoot, 'scripts', 'appx-assets.mjs')], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+    windowsHide: false
+  })
+  assetServer.on('error', error => {
+    console.error('[appx] 图鉴资源服务启动失败，图片将降级为占位符')
+    console.error(error.message)
+  })
+}
+
+function stopAssetServer() {
+  if (assetServer && !assetServer.killed) {
+    try {
+      assetServer.kill()
+    } catch {
+      // ignore
+    }
+  }
+}
+
+process.on('SIGINT', () => {
+  stopAssetServer()
+  process.exit(0)
+})
+process.on('SIGTERM', () => {
+  stopAssetServer()
+  process.exit(0)
+})
+
 const child = spawn(cliPath, args, {
   cwd: repoRoot,
   stdio: 'inherit',
@@ -27,6 +60,7 @@ const child = spawn(cliPath, args, {
 })
 
 child.on('error', error => {
+  stopAssetServer()
   console.error(`[appx] 无法启动 HBuilderX CLI: ${cliPath}`)
   console.error(error.message)
   console.error('设置 HBUILDERX_CLI 指向 cli.exe，并先执行 cli.exe open 启动 HBuilderX。')
@@ -34,5 +68,6 @@ child.on('error', error => {
 })
 
 child.on('exit', code => {
+  stopAssetServer()
   process.exit(code == null ? 1 : code)
 })

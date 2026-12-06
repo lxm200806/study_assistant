@@ -39,7 +39,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { chatAPI } from '@/api/chat'
+import { chatAPI } from '@/services/chat'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'

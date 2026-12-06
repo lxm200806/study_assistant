@@ -1,4 +1,4 @@
-import { request } from '@/api/client'
+import { request } from '@/services/client'
 import type { ApiResponse } from '@/types/auth'
 
 export interface SpeechAssessResult {

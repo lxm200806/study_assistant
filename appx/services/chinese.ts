@@ -1,4 +1,4 @@
-import { requestDirect } from '@/api/client'
+import { requestDirect } from '@/services/client'
 import { buildQuery } from '@/utils/query'
 
 export interface ChineseCourse {

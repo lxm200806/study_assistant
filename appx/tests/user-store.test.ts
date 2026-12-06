@@ -16,9 +16,9 @@ const authMocks = vi.hoisted(() => ({
   archiveStudent: vi.fn()
 }))
 
-vi.mock('@/api/auth', () => ({ authAPI: authMocks }))
+vi.mock('@/services/auth', () => ({ authAPI: authMocks }))
 
-vi.mock('@/api/entitlements', () => ({
+vi.mock('@/services/entitlements', () => ({
   entitlementsAPI: {
     get: vi.fn(async () => ({
       data: {
