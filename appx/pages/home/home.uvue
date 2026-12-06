@@ -1,5 +1,5 @@
 <template>
-  <view class="container">
+  <view :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="header" @tap="switchRole">
       <view class="user-info">
         <view class="avatar">

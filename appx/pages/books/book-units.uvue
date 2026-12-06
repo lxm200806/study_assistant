@@ -1,0 +1,308 @@
+<template>
+  <view class="page">
+    <text v-if="loading" class="state">加载单元…</text>
+    <view v-else-if="error.length > 0" class="state">
+      <text>{{ error }}</text>
+      <button class="ghost" @tap="loadBook">重试</button>
+    </view>
+
+    <template v-else-if="data">
+      <view class="hero">
+        <text class="eyebrow">{{ data.book.level }}</text>
+        <text class="title">{{ data.book.name }}</text>
+        <text class="desc">{{ data.book.description }}</text>
+        <view class="stats">
+          <text class="stat">{{ data.book.wordCount }} 词</text>
+          <text class="stat">{{ data.unitCount }} 个单元</text>
+          <text class="stat">{{ data.book.isFree ? '免费' : '会员' }}</text>
+        </view>
+        <button v-if="!isCurrent" class="primary" @tap="chooseBook">使用这本词书</button>
+      </view>
+
+      <view v-for="(unit, index) in data.units" :key="unit.id" class="unit">
+        <view class="unit-head" @tap="toggleUnit(unit.id)">
+          <text class="unit-no">{{ index + 1 }}</text>
+          <view class="unit-copy">
+            <text class="unit-title">{{ unit.title }}</text>
+            <text class="unit-meta">{{ unit.wordCount }} 词</text>
+          </view>
+          <text class="chevron">{{ openUnits.indexOf(unit.id) >= 0 ? '⌄' : '›' }}</text>
+        </view>
+        <view v-if="openUnits.indexOf(unit.id) >= 0" class="unit-body">
+          <text v-if="loadingUnit(unit.id)" class="muted">加载单词…</text>
+          <view v-else-if="wordsOf(unit.id).length > 0">
+            <view v-for="word in wordsOf(unit.id)" :key="word.id" class="word-row">
+              <view class="word-main">
+                <text class="word">{{ word.word }}</text>
+                <text v-if="word.phonetic" class="phonetic">{{ word.phonetic }}</text>
+              </view>
+              <text class="meaning">{{ word.meaning }}</text>
+            </view>
+          </view>
+          <text v-else class="muted">暂无单词</text>
+        </view>
+      </view>
+    </template>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { bookAPI } from '@/api/learning'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { useUserStore } from '@/stores/user'
+import { requireEnglishStudent } from '@/utils/subject'
+import type { BookUnitData, BookUnitsData, Vocabulary } from '@/types/learning'
+
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const code = ref('')
+const loading = ref(false)
+const error = ref('')
+const data = ref<BookUnitsData | null>(null)
+const openUnits = ref<string[]>([])
+const loadingUnits = ref<string[]>([])
+const unitWords = ref<Record<string, Vocabulary[]>>({})
+
+const isCurrent = computed(() => data.value != null && data.value.book.code === vocabStore.currentBookCode)
+
+function loadBook(): void {
+  void (async () => {
+    if (code.value.length === 0) {
+      error.value = '缺少词书编码'
+      return
+    }
+    loading.value = true
+    error.value = ''
+    try {
+      const result = await bookAPI.units(code.value)
+      data.value = result.data ?? null
+      if (data.value == null) {
+        error.value = '没有找到这本词书'
+        return
+      }
+      if (data.value.units.length > 0) {
+        openUnits.value = [data.value.units[0].id]
+        void loadUnitWords(data.value.units[0].id)
+      }
+    } catch (_) {
+      error.value = '词书加载失败，请稍后重试'
+    } finally {
+      loading.value = false
+    }
+  })()
+}
+
+function loadingUnit(unitId: string): boolean {
+  return loadingUnits.value.indexOf(unitId) >= 0
+}
+
+function wordsOf(unitId: string): Vocabulary[] {
+  return unitWords.value[unitId] ?? []
+}
+
+function toggleUnit(unitId: string): void {
+  const index = openUnits.value.indexOf(unitId)
+  if (index >= 0) {
+    openUnits.value = openUnits.value.filter((id: string) => id !== unitId)
+    return
+  }
+  openUnits.value = [...openUnits.value, unitId]
+  void loadUnitWords(unitId)
+}
+
+function loadUnitWords(unitId: string): void {
+  void (async () => {
+    if (unitWords.value[unitId] != null || loadingUnit(unitId)) return
+    loadingUnits.value = [...loadingUnits.value, unitId]
+    try {
+      const result = await bookAPI.unit(code.value, unitId)
+      const words = result.data?.words ?? []
+      unitWords.value = { ...unitWords.value, [unitId]: words }
+    } catch (_) {
+      uni.showToast({ title: '单元加载失败', icon: 'none' })
+    } finally {
+      loadingUnits.value = loadingUnits.value.filter((id: string) => id !== unitId)
+    }
+  })()
+}
+
+function chooseBook(): void {
+  if (data.value == null) return
+  vocabStore.setCurrentBook(data.value.book.code)
+  uni.showToast({ title: '已选择该词书', icon: 'success' })
+}
+
+onLoad(async (query: any) => {
+  code.value = String(query?.code || '').trim()
+  if (!(await requireEnglishStudent())) return
+  loadBook()
+})
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f4f1ea;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.state {
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #6d645b;
+}
+
+.hero {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6d645b;
+}
+
+.stats {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+.stat {
+  font-size: 12px;
+  color: #8a8175;
+  margin-right: 12px;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.unit {
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(31, 26, 20, 0.1);
+}
+
+.unit-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.unit-no {
+  width: 28px;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.unit-copy {
+  flex: 1;
+}
+
+.unit-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.unit-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.chevron {
+  color: #8a8175;
+  font-size: 20px;
+}
+
+.unit-body {
+  padding: 0 0 12px 28px;
+}
+
+.muted {
+  display: block;
+  font-size: 12px;
+  color: #8a8175;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+}
+
+.word-main {
+  flex: 1;
+}
+
+.word {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.phonetic {
+  display: block;
+  font-size: 11px;
+  color: #8a8175;
+}
+
+.meaning {
+  font-size: 13px;
+  color: #5c5348;
+  margin-left: 12px;
+}
+</style>

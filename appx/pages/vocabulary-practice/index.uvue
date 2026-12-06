@@ -1,5 +1,5 @@
 <template>
-  <view class="hub">
+  <view :class="['hub', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="hero">
       <text class="eyebrow">英语 · 词汇练习</text>
       <text class="title">词汇练习</text>
@@ -50,6 +50,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
@@ -58,6 +59,7 @@ import type { Book } from '@/types/learning'
 type PracticeMode = 'recognition' | 'typing'
 
 const MODE_KEY = 'vocabPracticeMode'
+const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
 const hasChosen = ref(false)
 const lastMode = ref<PracticeMode | ''>('')

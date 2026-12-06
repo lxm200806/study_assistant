@@ -77,6 +77,24 @@ export interface BookSessionData {
   unit?: SessionUnitMeta | null
 }
 
+export interface BookUnitMeta {
+  id: string
+  title: string
+  wordCount: number
+}
+
+export interface BookUnitsData {
+  book: Book
+  unitCount: number
+  units: BookUnitMeta[]
+}
+
+export interface BookUnitData {
+  book: Book
+  unit: BookUnitMeta
+  words: Vocabulary[]
+}
+
 export interface PracticeResult {
   mastery?: number
   practiceCount?: number
