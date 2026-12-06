@@ -112,25 +112,21 @@ function goPrimary(item: NavItem): void {
 function openMore(): void {
   const subjectLabel = userStore.isChinese ? '切换到英语' : '切换到语文'
   uni.showActionSheet({
-    itemList: ['阶段小测', 'AI陪聊', '会员', '账号', subjectLabel, '切换角色'],
+    itemList: ['口语', '阶段小测', 'AI陪聊', subjectLabel, '账号', '切换角色'],
     success: (res: any) => {
       if (res.tapIndex === 0) {
-        uni.navigateTo({ url: '/pages/quiz/quiz' })
+        uni.navigateTo({ url: '/pages/speaking/speaking' })
         return
       }
       if (res.tapIndex === 1) {
-        uni.navigateTo({ url: '/pages/chat/chat' })
+        uni.navigateTo({ url: '/pages/quiz/quiz' })
         return
       }
       if (res.tapIndex === 2) {
-        uni.navigateTo({ url: '/pages/membership/membership' })
+        uni.navigateTo({ url: '/pages/chat/chat' })
         return
       }
       if (res.tapIndex === 3) {
-        uni.navigateTo({ url: '/pages/mine/mine' })
-        return
-      }
-      if (res.tapIndex === 4) {
         const nextSubject = userStore.isChinese ? 'english' : 'chinese'
         void (async () => {
           try {
@@ -145,6 +141,10 @@ function openMore(): void {
             uni.showToast({ title: message, icon: 'none' })
           }
         })()
+        return
+      }
+      if (res.tapIndex === 4) {
+        uni.navigateTo({ url: '/pages/mine/mine' })
         return
       }
       uni.reLaunch({ url: '/pages/family/students' })
