@@ -150,8 +150,8 @@ function goHome(): void {
   min-height: 100vh;
   box-sizing: border-box;
   padding: 24px 18px 90px;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
 }
 
 .head {
@@ -162,7 +162,7 @@ function goHome(): void {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -177,19 +177,19 @@ function goHome(): void {
   margin-top: 8px;
   font-size: 14px;
   line-height: 1.6;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .daily-card,
 .book-card,
 .card {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 14px;
   padding: 16px;
   margin-bottom: 14px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .daily-top {
@@ -204,23 +204,23 @@ function goHome(): void {
   display: block;
   font-size: 16px;
   font-weight: bold;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .daily-meta {
   font-size: 12px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .progress-bar {
   height: 8px;
-  background-color: #efe7da;
+  background-color: var(--appx-track, #efe7da);
   border-radius: 4px;
 }
 
 .progress-fill {
   height: 8px;
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   border-radius: 4px;
 }
 
@@ -234,13 +234,13 @@ function goHome(): void {
 .skill-card {
   width: calc(50% - 5px);
   box-sizing: border-box;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 14px;
   padding: 14px;
   margin-bottom: 10px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .skill-card:nth-child(odd) {
@@ -255,7 +255,7 @@ function goHome(): void {
   display: block;
   margin-top: 6px;
   font-size: 14px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .skill-total {
@@ -269,7 +269,7 @@ function goHome(): void {
   display: block;
   margin-top: 2px;
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .stars {
@@ -285,7 +285,7 @@ function goHome(): void {
 }
 
 .star.on {
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .card-desc {
@@ -293,7 +293,7 @@ function goHome(): void {
   margin-top: 6px;
   font-size: 13px;
   line-height: 1.5;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .primary,
@@ -306,15 +306,15 @@ function goHome(): void {
 }
 
 .primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 </style>

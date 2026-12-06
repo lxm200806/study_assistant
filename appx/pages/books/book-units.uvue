@@ -147,8 +147,8 @@ onShow(async () => {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 20px 18px 60px;
   box-sizing: border-box;
 }
@@ -157,24 +157,24 @@ onShow(async () => {
   padding: 40px 10px;
   text-align: center;
   font-size: 14px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .hero {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 16px;
   padding: 18px;
   margin-bottom: 16px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .eyebrow {
   display: block;
   font-size: 12px;
   letter-spacing: 1.5px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -189,7 +189,7 @@ onShow(async () => {
   margin-top: 8px;
   font-size: 13px;
   line-height: 1.5;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .stats {
@@ -200,7 +200,7 @@ onShow(async () => {
 
 .stat {
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   margin-right: 12px;
 }
 
@@ -214,22 +214,22 @@ onShow(async () => {
 }
 
 .primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .unit {
   border-top-width: 1px;
   border-top-style: solid;
-  border-top-color: rgba(31, 26, 20, 0.1);
+  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.1));
 }
 
 .unit-head {
@@ -242,7 +242,7 @@ onShow(async () => {
 .unit-no {
   width: 28px;
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .unit-copy {
@@ -259,11 +259,11 @@ onShow(async () => {
   display: block;
   margin-top: 2px;
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .chevron {
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   font-size: 20px;
 }
 
@@ -274,7 +274,7 @@ onShow(async () => {
 .muted {
   display: block;
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .word-row {
@@ -297,12 +297,12 @@ onShow(async () => {
 .phonetic {
   display: block;
   font-size: 11px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .meaning {
   font-size: 13px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
   margin-left: 12px;
 }
 </style>

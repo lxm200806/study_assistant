@@ -212,6 +212,22 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 
   await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
+  await page.getByText('主题', { exact: true }).click()
+  await page.waitForURL(/pages\/theme\/theme/, { timeout: 20_000 })
+  await page.getByText('夜间 · 墨灰', { exact: true }).click()
+  const nightBg = await page.evaluate(() =>
+    getComputedStyle(document.documentElement).getPropertyValue('--appx-main-bg').trim()
+  )
+  expect(nightBg).toBe('#2c323a')
+  await page.getByText('日间 · 米色', { exact: true }).click()
+  const dayBg = await page.evaluate(() =>
+    getComputedStyle(document.documentElement).getPropertyValue('--appx-main-bg').trim()
+  )
+  expect(dayBg).toBe('#f4f1ea')
+  await page.goBack()
+  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+
+  await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
   await page.getByText('账号', { exact: true }).click()
   await page.waitForURL(/pages\/mine\/mine/, { timeout: 20_000 })
   await expect(page.getByText('AI 点数', { exact: true })).toBeVisible()

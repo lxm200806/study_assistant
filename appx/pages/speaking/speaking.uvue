@@ -329,8 +329,8 @@ function errorMessage(error: unknown, fallback: string): string {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   box-sizing: border-box;
 }
 
@@ -342,7 +342,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .lede {
@@ -350,7 +350,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin: 10px 0 18px;
   font-size: 15px;
   line-height: 1.6;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .summary {
@@ -362,15 +362,15 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .summary-item {
   font-size: 13px;
-  color: #6d645b;
-  background-color: #ffffff;
+  color: var(--appx-text-2, #6d645b);
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 999px;
   padding: 5px 12px;
   margin-right: 8px;
   margin-bottom: 8px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .label {
@@ -389,7 +389,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .chip {
   padding: 7px 16px;
   border-radius: 999px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   color: #555555;
   font-size: 14px;
   margin-right: 8px;
@@ -400,9 +400,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .chip.on {
-  background-color: #e7f3ef;
-  color: #0f6e6a;
-  border-color: #0f6e6a;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  border-color: var(--appx-accent, #0f6e6a);
   font-weight: bold;
 }
 
@@ -416,16 +416,16 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .start {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .practice {
@@ -439,7 +439,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .progress-fill {
   height: 6px;
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
 }
 
 .topbar {
@@ -452,12 +452,12 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .top-meta {
   font-size: 13px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .top-link {
   font-size: 13px;
-  color: #b91c1c;
+  color: var(--appx-danger, #b91c1c);
 }
 
 .mode-toggle {
@@ -470,30 +470,30 @@ function errorMessage(error: unknown, fallback: string): string {
   flex: 1;
   text-align: center;
   padding: 8px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 10px;
   font-size: 14px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
   margin-right: 8px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .mode-btn.on {
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
-  border-color: #1f1a14;
+  border-color: var(--appx-ink, #1f1a14);
 }
 
 .word-card {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 16px;
   padding: 26px 20px;
   text-align: center;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   margin-bottom: 12px;
 }
 
@@ -512,14 +512,14 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   margin-top: 6px;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .meaning {
   display: block;
   margin-top: 10px;
   font-size: 18px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .action-row {
@@ -534,11 +534,11 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 44px;
   border-radius: 999px;
   font-size: 15px;
-  background-color: #ffffff;
-  color: #1f1a14;
+  background-color: var(--appx-surface-2, #ffffff);
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .audio {
@@ -546,9 +546,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .record.recording {
-  background-color: #fdecec;
-  color: #b91c1c;
-  border-color: #b91c1c;
+  background-color: var(--appx-danger-soft, #fdecec);
+  color: var(--appx-danger, #b91c1c);
+  border-color: var(--appx-danger, #b91c1c);
 }
 
 .assess-card {
@@ -562,24 +562,24 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 13px;
   line-height: 1.5;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .self-check {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 12px;
   padding: 14px;
   margin-top: 10px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .check-hint {
   display: block;
   text-align: center;
   font-size: 13px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
   margin-bottom: 10px;
 }
 
@@ -597,8 +597,8 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .good {
-  background-color: #e7f3ef;
-  color: #0f6e6a;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
   margin-right: 8px;
 }
 
@@ -617,6 +617,6 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 14px;
   font-size: 64px;
   font-weight: bold;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 </style>

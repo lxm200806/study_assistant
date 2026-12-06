@@ -150,8 +150,8 @@ function errorMessage(error: unknown, fallback: string): string {
 <style>
 .desk {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
 }
 
 .setup {
@@ -165,21 +165,21 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 13px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
   display: block;
   margin-top: 8px;
   font-size: 40px;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .lede,
 .muted,
 .label {
   display: block;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
   font-size: 14px;
   line-height: 1.6;
 }
@@ -194,13 +194,13 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 16px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   border-radius: 16px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
 }
 
 .card.active {
-  border-color: #0f6e6a;
+  border-color: var(--appx-accent, #0f6e6a);
 }
 
 .row {
@@ -213,15 +213,15 @@ function errorMessage(error: unknown, fallback: string): string {
 .name {
   font-size: 18px;
   font-weight: bold;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .tag {
   font-size: 12px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   border-width: 1px;
   border-style: solid;
-  border-color: #0f6e6a;
+  border-color: var(--appx-accent, #0f6e6a);
   padding: 2px 10px;
   border-radius: 999px;
 }
@@ -233,29 +233,29 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .link {
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   font-size: 14px;
   margin-right: 16px;
 }
 
 .link.danger {
-  color: #b91c1c;
+  color: var(--appx-danger, #b91c1c);
 }
 
 .input {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   border-radius: 12px;
   padding: 12px;
   font-size: 15px;
   margin: 12px 0;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .btn-primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
   border-radius: 999px;
   line-height: 42px;
@@ -265,10 +265,10 @@ function errorMessage(error: unknown, fallback: string): string {
 .btn-logout {
   margin-top: 12px;
   background-color: transparent;
-  color: #b91c1c;
+  color: var(--appx-danger, #b91c1c);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   border-radius: 999px;
 }
 </style>

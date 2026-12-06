@@ -156,8 +156,8 @@ function errorMessage(error: unknown, fallback: string): string {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f6f1e7;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 20px 18px 60px;
   box-sizing: border-box;
 }
@@ -170,7 +170,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -186,17 +186,17 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 6px;
   font-size: 12px;
   line-height: 1.5;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .card {
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 14px;
   padding: 14px;
   margin-bottom: 12px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .card-title {
@@ -210,14 +210,14 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   margin: 10px 0 6px;
   font-size: 12px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .input,
 .area {
   width: 100%;
   box-sizing: border-box;
-  background-color: #f6f1e7;
+  background-color: var(--appx-main-bg, #f4f1ea);
   border-radius: 10px;
   padding: 8px 10px;
   font-size: 13px;
@@ -237,23 +237,23 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .message {
   display: block;
   margin-top: 8px;
   font-size: 12px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .draft {
@@ -263,7 +263,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 10px 0;
   border-bottom-width: 1px;
   border-bottom-style: solid;
-  border-bottom-color: #f0eee9;
+  border-bottom-color: var(--appx-line, #f0eee9);
 }
 
 .draft-main {
@@ -284,11 +284,11 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .action {
   font-size: 12px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   padding: 4px 0;
 }
 
 .action.danger {
-  color: #b91c1c;
+  color: var(--appx-danger, #b91c1c);
 }
 </style>

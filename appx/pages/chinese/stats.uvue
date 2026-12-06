@@ -104,8 +104,8 @@ function errorMessage(error: unknown, fallback: string): string {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f6f1e7;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 20px 18px 60px;
   box-sizing: border-box;
 }
@@ -118,7 +118,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -135,7 +135,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 6px;
   font-size: 12px;
   line-height: 1.5;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .state {
@@ -143,17 +143,17 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 30px 0;
   text-align: center;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .card {
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 14px;
   padding: 14px;
   margin-bottom: 12px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .card-title {
@@ -178,7 +178,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 20px;
   font-weight: bold;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .item-title {
@@ -189,14 +189,14 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .bar {
   height: 6px;
-  background-color: #efe7da;
+  background-color: var(--appx-track, #efe7da);
   border-radius: 3px;
   margin-top: 8px;
 }
 
 .fill {
   height: 6px;
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   border-radius: 3px;
 }
 
@@ -206,10 +206,10 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 44px;
   border-radius: 999px;
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   font-size: 15px;
 }
 </style>

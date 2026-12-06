@@ -62,8 +62,8 @@ function goLogin(): void {
   align-items: center;
   justify-content: center;
   padding: 48px 24px;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
 }
 
 .panel {
@@ -81,20 +81,20 @@ function goLogin(): void {
 .eyebrow {
   font-size: 13px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
   margin-top: 14px;
   font-size: 52px;
   line-height: 1.05;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .lede {
   margin: 14px auto 0;
   max-width: 22em;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
   font-size: 15px;
   line-height: 1.65;
   text-align: center;
@@ -109,7 +109,7 @@ function goLogin(): void {
   margin: 24px 0 8px;
   font-size: 13px;
   font-weight: bold;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .field {
@@ -119,13 +119,13 @@ function goLogin(): void {
   box-sizing: border-box;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
-  background-color: #ffffff;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 12px;
   padding-left: 16px;
   padding-right: 16px;
   font-size: 16px;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   line-height: 48px;
 }
 
@@ -141,15 +141,15 @@ function goLogin(): void {
 
 .start {
   margin-top: 28px;
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 </style>

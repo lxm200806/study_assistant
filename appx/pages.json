@@ -19,6 +19,12 @@
       }
     },
     {
+      "path": "pages/family/roles",
+      "style": {
+        "navigationBarTitleText": "切换"
+      }
+    },
+    {
       "path": "pages/home/home",
       "style": {
         "navigationBarTitleText": "知语"
@@ -68,6 +74,18 @@
     },
     {
       "path": "pages/primary/unit",
+      "style": {
+        "navigationBarTitleText": "课文"
+      }
+    },
+    {
+      "path": "pages/primary/pep-g3a",
+      "style": {
+        "navigationBarTitleText": "课本"
+      }
+    },
+    {
+      "path": "pages/primary/pep-g3a-unit",
       "style": {
         "navigationBarTitleText": "课文"
       }
@@ -166,6 +184,18 @@
       "path": "pages/speaking/speaking",
       "style": {
         "navigationBarTitleText": "口语训练"
+      }
+    },
+    {
+      "path": "pages/admin/admin",
+      "style": {
+        "navigationBarTitleText": "词库管理"
+      }
+    },
+    {
+      "path": "pages/theme/theme",
+      "style": {
+        "navigationBarTitleText": "主题"
       }
     }
   ],
