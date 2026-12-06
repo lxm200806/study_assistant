@@ -53,6 +53,37 @@
       <text class="hint">当前只迁入跟写；自测/默写/听写、词单和文章逐句会在后续补齐。</text>
 
       <button class="start" :disabled="busy" @tap="startWords">{{ busy ? '加载中…' : '开始' }}</button>
+
+      <view class="panel">
+        <text class="panel-title">词单</text>
+        <view v-if="lists.length === 0" class="hint">还没有词单。粘贴一组单词保存后，可直接练这个词单。</view>
+        <view v-for="list in lists" :key="list.id" class="list-row">
+          <view class="list-main">
+            <text class="list-name">{{ list.name }}</text>
+            <text class="hint">{{ list.count }} 词</text>
+          </view>
+          <text class="list-action" @tap="startList(list.id)">练习</text>
+          <text class="list-action danger" @tap="removeList(list.id)">删除</text>
+        </view>
+        <input class="list-input" v-model="listName" placeholder="词单名称" />
+        <textarea class="list-area" v-model="listText" placeholder="每行一个单词，或粘贴英文短文" />
+        <button class="ghost" :disabled="listBusy" @tap="saveList">{{ listBusy ? '保存中…' : '保存词单' }}</button>
+      </view>
+
+      <view class="panel">
+        <text class="panel-title">练习记录</text>
+        <text v-if="historyDays.length === 0" class="hint">完成一组后，这里会显示每天练习热力图。</text>
+        <template v-else>
+          <view class="heat">
+            <view
+              v-for="day in historyDays"
+              :key="day.date"
+              :class="['heat-cell', 'lv-' + day.level]"
+            />
+          </view>
+          <text class="hint">最近 {{ historyDays.length }} 天 · 今天 {{ todayItems }} 词/句</text>
+        </template>
+      </view>
     </view>
 
     <view v-else-if="stage === 'practice' && lane === 'article'" class="practice">
@@ -155,6 +186,8 @@ import {
   typingAPI,
   type TypingArticleData,
   type TypingArticleSentence,
+  type TypingHistoryDay,
+  type TypingList,
   type TypingQueueWord,
   type TypingSummary
 } from '@/api/typing'
@@ -182,6 +215,11 @@ const groupSize = ref(5)
 const counts = [5, 10, 15, 20]
 const words = ref<TypingQueueWord[]>([])
 const summary = ref<TypingSummary | null>(null)
+const lists = ref<TypingList[]>([])
+const historyDays = ref<TypingHistoryDay[]>([])
+const listName = ref('')
+const listText = ref('')
+const listBusy = ref(false)
 const index = ref(0)
 const typed = ref('')
 const answered = ref(false)
@@ -215,6 +253,103 @@ const articleProgressPct = computed(() => {
 const practiceModeLabel = computed(() =>
   practiceMode.value === 'self' ? '默写' : practiceMode.value === 'dictation' ? '听写' : '跟写'
 )
+const todayItems = computed(() => {
+  const key = todayKey()
+  for (let i = 0; i < historyDays.value.length; i++) {
+    if (historyDays.value[i].date === key) return historyDays.value[i].items
+  }
+  return 0
+})
+
+async function loadWordTools(): Promise<void> {
+  try {
+    const result = await typingAPI.lists()
+    lists.value = result.data ?? []
+  } catch (_) {
+    lists.value = []
+  }
+  try {
+    const history = await typingAPI.history(todayKey())
+    historyDays.value = history.data?.days ?? []
+  } catch (_) {
+    historyDays.value = []
+  }
+}
+
+function saveList(): void {
+  void (async () => {
+    if (listBusy.value) return
+    if (listName.value.trim().length === 0 || listText.value.trim().length === 0) {
+      uni.showToast({ title: '请填写词单名称和单词', icon: 'none' })
+      return
+    }
+    listBusy.value = true
+    try {
+      await typingAPI.createList(listName.value.trim(), listText.value)
+      listName.value = ''
+      listText.value = ''
+      await loadWordTools()
+      uni.showToast({ title: '词单已保存', icon: 'success' })
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '保存失败'), icon: 'none' })
+    } finally {
+      listBusy.value = false
+    }
+  })()
+}
+
+function removeList(id: string): void {
+  uni.showModal({
+    title: '删除词单',
+    content: '确定删除这个词单？',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      void (async () => {
+        try {
+          await typingAPI.deleteList(id)
+          await loadWordTools()
+        } catch (error) {
+          uni.showToast({ title: errorMessage(error, '删除失败'), icon: 'none' })
+        }
+      })()
+    }
+  })
+}
+
+function startList(id: string): void {
+  void (async () => {
+    if (busy.value) return
+    busy.value = true
+    try {
+      if (!(await requireEnglishStudent())) return
+      screenMode.value = false
+      const result = await typingAPI.queue({
+        source: 'list',
+        listId: id,
+        count: 50,
+        mode: practiceMode.value
+      })
+      words.value = result.data?.words ?? []
+      if (words.value.length === 0) {
+        uni.showToast({ title: '这个词单还没有可练的单词', icon: 'none' })
+        return
+      }
+      index.value = 0
+      typed.value = ''
+      answered.value = false
+      isCorrect.value = false
+      correctCount.value = 0
+      typedChars.value = 0
+      correctChars.value = 0
+      startedAt = Date.now()
+      stage.value = 'practice'
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
 
 onLoad((query: any) => {
   const requestedLane = String(query?.lane || '')
@@ -501,6 +636,7 @@ onShow(async () => {
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await loadSummary()
+  await loadWordTools()
 })
 
 function errorMessage(error: unknown, fallback: string): string {
@@ -598,6 +734,100 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 12px;
   line-height: 1.5;
   color: #8a8175;
+}
+
+.panel {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.panel-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.list-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #f0eee9;
+}
+
+.list-main {
+  flex: 1;
+}
+
+.list-name {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.list-action {
+  font-size: 13px;
+  color: #0f6e6a;
+  margin-left: 12px;
+}
+
+.list-action.danger {
+  color: #b91c1c;
+}
+
+.list-input,
+.list-area {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f6f1e7;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.list-area {
+  height: 86px;
+}
+
+.heat {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.heat-cell {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background-color: #f0eee9;
+  margin-right: 3px;
+  margin-bottom: 3px;
+}
+
+.heat-cell.lv-1 {
+  background-color: #d7ece6;
+}
+
+.heat-cell.lv-2 {
+  background-color: #a8d8cc;
+}
+
+.heat-cell.lv-3 {
+  background-color: #5bae9d;
+}
+
+.heat-cell.lv-4 {
+  background-color: #0f6e6a;
 }
 
 .start,

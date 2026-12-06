@@ -61,6 +61,26 @@ export interface TypingArticleData {
   sentences: TypingArticleSentence[]
 }
 
+export interface TypingList {
+  id: string
+  name: string
+  count: number
+  createdAt?: string
+}
+
+export interface TypingHistoryDay {
+  date: string
+  items: number
+  minutes: number
+  charsPerMinute: number
+  level: number
+}
+
+export interface TypingHistoryData {
+  days: TypingHistoryDay[]
+  speed: Array<{ at: string; charsPerMinute: number }>
+}
+
 export interface TypingSessionBody {
   date: string
   durationMs: number
@@ -84,13 +104,15 @@ export const typingAPI = {
     count: number
     bookCode?: string
     mode?: string
+    listId?: string
   }): Promise<ApiResponse<TypingQueueData>> {
     return request<TypingQueueData>(
       `/typing/queue?${buildQuery({
         source: options.source,
         count: options.count,
         bookCode: options.bookCode,
-        mode: options.mode
+        mode: options.mode,
+        listId: options.listId
       })}`,
       'GET'
     )
@@ -128,5 +150,24 @@ export const typingAPI = {
 
   flushReviews(): Promise<ApiResponse<unknown>> {
     return request<unknown>('/typing/reviews/flush', 'POST')
+  },
+
+  lists(): Promise<ApiResponse<TypingList[]>> {
+    return request<TypingList[]>('/typing/lists', 'GET')
+  },
+
+  createList(name: string, text: string): Promise<ApiResponse<TypingList>> {
+    return request<TypingList>('/typing/lists', 'POST', { name, text })
+  },
+
+  deleteList(id: string): Promise<ApiResponse<unknown>> {
+    return request<unknown>(`/typing/lists/${encodeURIComponent(id)}`, 'DELETE')
+  },
+
+  history(end: string): Promise<ApiResponse<TypingHistoryData>> {
+    return request<TypingHistoryData>(
+      `/typing/history?${buildQuery({ end, days: 112 })}`,
+      'GET'
+    )
   }
 }
