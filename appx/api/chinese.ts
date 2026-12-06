@@ -119,5 +119,57 @@ export const chineseAPI = {
 
   coverage(): Promise<Record<string, unknown>> {
     return requestDirect<Record<string, unknown>>('/chinese/library/coverage')
+  },
+
+  resources(): Promise<Record<string, unknown>[]> {
+    return requestDirect<Record<string, unknown>[]>('/chinese/resources')
+  },
+
+  resource(id: string): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(`/chinese/resources/${encodeURIComponent(id)}`)
+  },
+
+  syncResource(id: string): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(
+      `/chinese/resources/${encodeURIComponent(id)}/sync`,
+      'POST'
+    )
+  },
+
+  syncIncremental(): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/resources/sync-incremental', 'POST')
+  },
+
+  syncAll(): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/resources/sync-all', 'POST')
+  },
+
+  drafts(query = ''): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(
+      `/chinese/drafts${query.length > 0 ? `?${query}` : ''}`
+    )
+  },
+
+  importDrafts(body: Record<string, unknown>): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/drafts/import', 'POST', body)
+  },
+
+  patchDraft(id: string, body: Record<string, unknown>): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(
+      `/chinese/drafts/${encodeURIComponent(id)}`,
+      'PUT',
+      body
+    )
+  },
+
+  publishDraft(id: string): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>(
+      `/chinese/drafts/${encodeURIComponent(id)}/publish`,
+      'POST'
+    )
+  },
+
+  publishDrafts(ids: string[]): Promise<Record<string, unknown>> {
+    return requestDirect<Record<string, unknown>>('/chinese/drafts/publish-batch', 'POST', { ids })
   }
 }

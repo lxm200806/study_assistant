@@ -1,0 +1,294 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">管理员 · 语文</text>
+      <text class="title">草稿审核</text>
+      <text class="desc">粘贴 CSV/JSON 写入草稿，再审核发布到知识库。</text>
+    </view>
+
+    <view v-if="!userStore.isAdmin" class="card">
+      <text class="card-title">需要管理员权限</text>
+      <text class="muted">请使用管理员账号进入。</text>
+    </view>
+
+    <template v-else>
+      <view class="card">
+        <text class="label">关联资源 ID（可选）</text>
+        <input class="input" v-model="resourceId" placeholder="从教材页带入" />
+        <text class="label">CSV 或 JSON</text>
+        <textarea class="area" v-model="importText" placeholder="kind,level,grade,prompt,answer,tags,source" />
+        <button class="primary" :disabled="busy" @tap="importDrafts">{{ busy ? '写入中…' : '写入草稿' }}</button>
+        <text v-if="message.length > 0" class="message">{{ message }}</text>
+      </view>
+
+      <view class="card">
+        <text class="card-title">待审队列</text>
+        <text class="muted">{{ loading ? '加载中…' : `待审 ${total} 条` }}</text>
+        <view v-for="item in drafts" :key="String(item.id)" class="draft">
+          <view class="draft-main">
+            <text class="draft-title">{{ item.prompt }}</text>
+            <text class="muted">{{ item.answer }}</text>
+            <text class="muted">{{ item.kind }} · {{ item.level }} · {{ item.grade || '未分年级' }}</text>
+          </view>
+          <view class="draft-actions">
+            <text class="action" @tap="publish(String(item.id))">发布</text>
+            <text class="action danger" @tap="discard(String(item.id))">弃用</text>
+          </view>
+        </view>
+        <text v-if="!loading && drafts.length === 0" class="muted">暂无待审草稿。</text>
+      </view>
+    </template>
+
+    <button class="ghost" @tap="goMaterials">返回教材</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { chineseAPI } from '@/api/chinese'
+import { useUserStore } from '@/stores/user'
+import { buildQuery } from '@/utils/query'
+
+const PAGE_SIZE = 20
+const userStore = useUserStore()
+const resourceId = ref('')
+const importText = ref('')
+const drafts = ref<Array<Record<string, any>>>([])
+const total = ref(0)
+const loading = ref(false)
+const busy = ref(false)
+const message = ref('')
+
+function loadDrafts(): void {
+  void (async () => {
+    loading.value = true
+    try {
+      const data = await chineseAPI.drafts(buildQuery({ status: 'draft', limit: PAGE_SIZE, offset: 0 }))
+      drafts.value = Array.isArray(data.items) ? data.items : []
+      total.value = Number(data.total || 0)
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      loading.value = false
+    }
+  })()
+}
+
+function importDrafts(): void {
+  void (async () => {
+    if (busy.value) return
+    if (importText.value.trim().length === 0) {
+      uni.showToast({ title: '请粘贴 CSV 或 JSON', icon: 'none' })
+      return
+    }
+    busy.value = true
+    try {
+      const body: Record<string, unknown> = { text: importText.value }
+      if (resourceId.value.trim().length > 0) body.resourceId = resourceId.value.trim()
+      const result = await chineseAPI.importDrafts(body)
+      message.value = `写入 ${result.ok || 0} 条，跳过 ${result.skip || 0}`
+      importText.value = ''
+      loadDrafts()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '导入失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function publish(id: string): void {
+  void (async () => {
+    busy.value = true
+    try {
+      await chineseAPI.publishDraft(id)
+      message.value = '已发布'
+      loadDrafts()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '发布失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function discard(id: string): void {
+  void (async () => {
+    busy.value = true
+    try {
+      await chineseAPI.patchDraft(id, { status: 'discarded' })
+      loadDrafts()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '弃用失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function goMaterials(): void {
+  uni.reLaunch({ url: '/pages/chinese/materials' })
+}
+
+onLoad((query: any) => {
+  resourceId.value = String(query?.resourceId || '')
+})
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isAdmin) return
+  loadDrafts()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: #f6f1e7;
+  color: #1f1a14;
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8175;
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8175;
+}
+
+.card {
+  background-color: #fffdf8;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 12px;
+  color: #6d645b;
+}
+
+.input,
+.area {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f6f1e7;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.area {
+  height: 100px;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.primary {
+  background-color: #0f6e6a;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #1f1a14;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e0d7cb;
+}
+
+.message {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #0f6e6a;
+}
+
+.draft {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #f0eee9;
+}
+
+.draft-main {
+  flex: 1;
+}
+
+.draft-title {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.draft-actions {
+  display: flex;
+  flex-direction: column;
+  margin-left: 12px;
+}
+
+.action {
+  font-size: 12px;
+  color: #0f6e6a;
+  padding: 4px 0;
+}
+
+.action.danger {
+  color: #b91c1c;
+}
+</style>
