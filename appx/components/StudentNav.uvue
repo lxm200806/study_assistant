@@ -165,13 +165,16 @@ function openMore(): void {
   display: flex;
   flex-direction: row;
   align-items: stretch;
-  height: 54px;
-  padding-bottom: constant(safe-area-inset-bottom);
-  padding-bottom: env(safe-area-inset-bottom);
-  background-color: var(--appx-surface, #fffdf8);
+  height: 82px;
+  box-sizing: border-box;
+  padding-top: 4px;
+  /* 小程序下 env() 在部分基础库/模拟器返回 0；固定留出 Home 指示条空间。 */
+  padding-bottom: 34px;
+  background-color: var(--appx-surface-2, #ffffff);
   border-top-width: 1px;
   border-top-style: solid;
-  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.1));
+  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.14));
+  box-shadow: 0 -6px 18px rgba(26, 32, 53, 0.08);
 }
 
 .student-nav.is-wide {
@@ -240,7 +243,7 @@ function openMore(): void {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: var(--appx-text-3, #8a8175);
+  color: var(--appx-text-2, #6d645b);
 }
 
 .nav-item.is-on {
@@ -248,26 +251,34 @@ function openMore(): void {
 }
 
 .nav-glyph {
-  width: 22px;
-  height: 22px;
-  line-height: 22px;
-  border-radius: 7px;
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  border-radius: 8px;
   text-align: center;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: bold;
+  background-color: var(--appx-surface, #fffdf8);
+  margin-bottom: 3px;
 }
 
 .nav-item.is-on .nav-glyph {
   background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .nav-label {
-  font-size: 11px;
-  line-height: 1;
+  font-size: 13px;
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.nav-item.is-on .nav-label {
+  font-weight: bold;
 }
 
 .student-nav-space {
-  height: 54px;
+  height: 92px;
 }
 
 .student-nav-space.is-wide {

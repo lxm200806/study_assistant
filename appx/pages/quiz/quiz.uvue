@@ -23,7 +23,7 @@
       <view class="options">
         <view
           v-for="(opt, i) in options"
-          :key="opt.id"
+          :key="currentIndex + '-' + opt.id"
           :class="['option', selected === i ? 'selected' : '', showAnswer ? optionClass(i) : '']"
           @tap="selectOption(i)"
         >
