@@ -193,6 +193,10 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForTimeout(800)
   await expect(page.locator('.student-nav.is-wide')).toBeVisible()
   await expect(navItem(page, '词书')).toBeVisible()
+  await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
+  await page.getByText('账号', { exact: true }).click()
+  await page.waitForURL(/pages\/mine\/mine/, { timeout: 20_000 })
+  await expect(page.getByText('AI 点数', { exact: true })).toBeVisible()
 
   expect(consoleErrors).toEqual([])
 })
