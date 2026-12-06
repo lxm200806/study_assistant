@@ -113,7 +113,7 @@ function goPrimary(item: NavItem): void {
 function openMore(): void {
   const subjectLabel = userStore.isChinese ? '切换到英语' : '切换到语文'
   uni.showActionSheet({
-    itemList: ['口语', '阶段小测', 'AI陪聊', subjectLabel, '账号', '切换角色'],
+    itemList: ['口语', '阶段小测', '主题', subjectLabel, '账号', '切换角色'],
     success: (res: any) => {
       if (res.tapIndex === 0) {
         uni.navigateTo({ url: '/pages/speaking/speaking' })
@@ -124,7 +124,7 @@ function openMore(): void {
         return
       }
       if (res.tapIndex === 2) {
-        uni.navigateTo({ url: '/pages/chat/chat' })
+        uni.navigateTo({ url: '/pages/theme/theme' })
         return
       }
       if (res.tapIndex === 3) {
@@ -168,10 +168,10 @@ function openMore(): void {
   height: 54px;
   padding-bottom: constant(safe-area-inset-bottom);
   padding-bottom: env(safe-area-inset-bottom);
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-top-width: 1px;
   border-top-style: solid;
-  border-top-color: rgba(31, 26, 20, 0.1);
+  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.1));
 }
 
 .student-nav.is-wide {
@@ -186,7 +186,7 @@ function openMore(): void {
   align-items: stretch;
   padding-top: 20px;
   padding-bottom: 20px;
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   border-top-width: 0;
   border-right-width: 1px;
   border-right-style: solid;
@@ -226,7 +226,7 @@ function openMore(): void {
 }
 
 .student-nav.is-wide .nav-item.is-on .nav-glyph {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
@@ -240,11 +240,11 @@ function openMore(): void {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .nav-item.is-on {
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .nav-glyph {
@@ -258,7 +258,7 @@ function openMore(): void {
 }
 
 .nav-item.is-on .nav-glyph {
-  background-color: #e7f3ef;
+  background-color: var(--appx-accent-soft, #e7f3ef);
 }
 
 .nav-label {

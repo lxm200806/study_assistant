@@ -96,8 +96,8 @@ onLoad((query: any) => {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f6f1e7;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 20px 18px 60px;
   box-sizing: border-box;
 }
@@ -110,7 +110,7 @@ onLoad((query: any) => {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -126,7 +126,7 @@ onLoad((query: any) => {
   margin-top: 6px;
   font-size: 12px;
   line-height: 1.5;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .state {
@@ -134,17 +134,17 @@ onLoad((query: any) => {
   padding: 30px 0;
   text-align: center;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .card {
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 14px;
   padding: 14px;
   margin-bottom: 12px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .card-title {
@@ -171,10 +171,10 @@ onLoad((query: any) => {
   line-height: 44px;
   border-radius: 999px;
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   font-size: 15px;
 }
 </style>

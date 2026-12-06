@@ -131,8 +131,8 @@ function start(mode: PracticeMode): void {
   min-height: 100vh;
   box-sizing: border-box;
   padding: 22px 18px 80px;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
 }
 
 .hero {
@@ -143,7 +143,7 @@ function start(mode: PracticeMode): void {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   margin-bottom: 8px;
 }
 
@@ -163,13 +163,13 @@ function start(mode: PracticeMode): void {
   display: block;
   font-size: 14px;
   line-height: 1.55;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .first-card,
 .book-card,
 .mode-card {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-width: 1px;
   border-style: solid;
   border-color: rgba(31, 26, 20, 0.1);
@@ -219,13 +219,13 @@ function start(mode: PracticeMode): void {
 .book-progress {
   margin-top: 6px;
   font-size: 13px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .swap {
   flex-shrink: 0;
   font-size: 13px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   padding: 4px 0;
   margin-left: 12px;
 }
@@ -241,7 +241,7 @@ function start(mode: PracticeMode): void {
 }
 
 .mode-card.is-last {
-  border-color: #0f6e6a;
+  border-color: var(--appx-accent, #0f6e6a);
 }
 
 .mode-top {
@@ -260,8 +260,8 @@ function start(mode: PracticeMode): void {
   font-size: 11px;
   padding: 2px 8px;
   border-radius: 999px;
-  background-color: #e7f3ef;
-  color: #0f6e6a;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
   margin-left: 8px;
 }
 
@@ -269,7 +269,7 @@ function start(mode: PracticeMode): void {
   display: block;
   margin-top: 10px;
   font-size: 13px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .btn {
@@ -282,7 +282,7 @@ function start(mode: PracticeMode): void {
 }
 
 .btn.primary {
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
 }
 </style>

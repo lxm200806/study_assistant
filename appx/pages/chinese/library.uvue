@@ -232,8 +232,8 @@ function errorMessage(error: unknown, fallback: string): string {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f6f1e7;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 20px 18px 60px;
   box-sizing: border-box;
 }
@@ -246,7 +246,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -261,16 +261,16 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 6px;
   font-size: 13px;
   line-height: 1.5;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .card {
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 16px;
   padding: 16px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .label {
@@ -283,7 +283,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .input {
   width: 100%;
   box-sizing: border-box;
-  background-color: #f6f1e7;
+  background-color: var(--appx-main-bg, #f4f1ea);
   border-radius: 10px;
   padding: 10px 12px;
   font-size: 15px;
@@ -298,15 +298,15 @@ function errorMessage(error: unknown, fallback: string): string {
 .chip {
   padding: 6px 12px;
   border-radius: 999px;
-  background-color: #f6f1e7;
-  color: #5c5348;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-text-2, #5c5348);
   font-size: 12px;
   margin-right: 8px;
   margin-bottom: 8px;
 }
 
 .chip.on {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
@@ -315,7 +315,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin: 14px 0;
   font-size: 12px;
   line-height: 1.5;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .primary,
@@ -328,15 +328,15 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 </style>

@@ -1,9 +1,12 @@
 <script setup>
+	import { initTheme } from '@/utils/theme'
+
 	// #ifdef APP-ANDROID || APP-HARMONY
 	let firstBackTime = 0
 	// #endif
 
 	onLaunch(() => {
+		initTheme()
 		console.log('App Launch')
 	})
 
@@ -47,6 +50,23 @@
 
 	.uni-column {
 		flex-direction: column;
+	}
+
+	page {
+		--appx-main-bg: #f4f1ea;
+		--appx-surface: #fffdf8;
+		--appx-surface-2: #ffffff;
+		--appx-ink: #1f1a14;
+		--appx-text-2: #6d645b;
+		--appx-text-3: #8a8175;
+		--appx-accent: #0f6e6a;
+		--appx-accent-soft: #e7f3ef;
+		--appx-border: #e0d7cb;
+		--appx-danger: #b91c1c;
+		--appx-danger-soft: #fdecec;
+		--appx-track: #efe7da;
+		--appx-line: #f0eee9;
+		--appx-border-strong: rgba(31, 26, 20, 0.1);
 	}
 
 	/* 宽屏学生左栏；页面根节点带 appx-student-page 时让出 200px。 */

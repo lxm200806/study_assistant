@@ -1,0 +1,177 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">主题</text>
+      <text class="title">配色</text>
+      <text class="desc">H5/PC 即时生效；微信小程序沿用默认浅色，导航栏会跟随切换。</text>
+    </view>
+
+    <view class="preset-grid">
+      <view
+        v-for="theme in themes"
+        :key="theme.id"
+        :class="['preset', activeId === theme.id ? 'on' : '']"
+        @tap="pick(theme)"
+      >
+        <view class="preview">
+          <view class="preview-rail" :style="{ backgroundColor: theme.id.indexOf('night') === 0 ? '#1f1a14' : '#e8eaed' }" />
+          <view class="preview-main" :style="{ backgroundColor: theme.mainBg }">
+            <view class="preview-card" :style="{ backgroundColor: theme.surface }" />
+            <view class="preview-accent" :style="{ backgroundColor: theme.accent }" />
+          </view>
+        </view>
+        <text class="preset-name">{{ theme.label }}</text>
+        <text class="preset-desc">{{ theme.desc }}</text>
+        <text v-if="activeId === theme.id" class="preset-active">使用中</text>
+      </view>
+    </view>
+
+    <button class="ghost" @tap="goBack">返回</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { APPX_THEMES, applyTheme, storedThemeId, type AppxTheme } from '@/utils/theme'
+
+const themes = APPX_THEMES
+const activeId = ref(storedThemeId())
+
+function pick(theme: AppxTheme): void {
+  activeId.value = theme.id
+  applyTheme(theme)
+  uni.showToast({ title: `已应用${theme.label}`, icon: 'none' })
+}
+
+function goBack(): void {
+  uni.navigateBack({
+    fail: () => uni.reLaunch({ url: '/pages/home/home' })
+  })
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.preset-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.preset {
+  width: calc(50% - 5px);
+  box-sizing: border-box;
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.preset:nth-child(odd) {
+  margin-right: 10px;
+}
+
+.preset.on {
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.preview {
+  display: flex;
+  flex-direction: row;
+  height: 62px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.preview-rail {
+  width: 26%;
+}
+
+.preview-main {
+  flex: 1;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.preview-card {
+  height: 18px;
+  border-radius: 4px;
+}
+
+.preview-accent {
+  width: 42%;
+  height: 14px;
+  border-radius: 7px;
+  margin-top: 6px;
+}
+
+.preset-name {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.preset-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.preset-active {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  font-size: 15px;
+}
+</style>

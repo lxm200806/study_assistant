@@ -30,7 +30,9 @@
     </view>
 
     <button class="primary" @tap="goMembership">会员与套餐</button>
+    <button class="ghost" @tap="goChat">AI 陪聊</button>
     <button class="ghost" @tap="goSubjectHome">{{ userStore.isChinese ? '语文课程' : '词汇书' }}</button>
+    <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
     <button class="ghost" @tap="switchRole">切换角色</button>
     <button class="danger" @tap="logout">退出登录</button>
   </view>
@@ -53,6 +55,14 @@ const planTitle = computed(() => {
 
 function goMembership(): void {
   uni.navigateTo({ url: '/pages/membership/membership' })
+}
+
+function goChat(): void {
+  uni.navigateTo({ url: '/pages/chat/chat' })
+}
+
+function goAdmin(): void {
+  uni.navigateTo({ url: '/pages/admin/admin' })
 }
 
 function goSubjectHome(): void {
@@ -88,8 +98,8 @@ onShow(async () => {
 <style>
 .page {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 22px 18px 60px;
   box-sizing: border-box;
 }
@@ -102,7 +112,7 @@ onShow(async () => {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -116,17 +126,17 @@ onShow(async () => {
   display: block;
   margin-top: 6px;
   font-size: 13px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .card {
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 14px;
   padding: 14px 16px;
   margin-bottom: 14px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .row {
@@ -137,17 +147,17 @@ onShow(async () => {
   padding: 8px 0;
   border-bottom-width: 1px;
   border-bottom-style: solid;
-  border-bottom-color: #f0eee9;
+  border-bottom-color: var(--appx-line, #f0eee9);
 }
 
 .row-label {
   font-size: 13px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .row-value {
   font-size: 14px;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .primary,
@@ -161,23 +171,23 @@ onShow(async () => {
 }
 
 .primary {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
 .ghost {
   background-color: transparent;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .danger {
   background-color: transparent;
-  color: #b91c1c;
+  color: var(--appx-danger, #b91c1c);
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 </style>

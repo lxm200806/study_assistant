@@ -1,0 +1,150 @@
+<template>
+  <view class="desk">
+    <text class="eyebrow">知语</text>
+    <text class="title">切换</text>
+    <text class="lede">选账号看全部角色，选角色开始学习。</text>
+
+    <view :class="['card', userStore.isParent ? 'on' : '']" @tap="pickAccount">
+      <view class="copy">
+        <text class="name">账号</text>
+        <text class="muted">{{ accountHint }}</text>
+      </view>
+      <text class="arrow">›</text>
+    </view>
+
+    <view
+      v-for="item in userStore.children"
+      :key="item.id"
+      :class="['card', isCurrentRole(item.id) ? 'on' : '']"
+      @tap="pickRole(item.id)"
+    >
+      <view class="copy">
+        <text class="name">{{ item.name }}</text>
+        <text class="muted">只看这个角色自己的学习</text>
+      </view>
+      <text class="arrow">›</text>
+    </view>
+
+    <text v-if="userStore.children.length === 0" class="muted">还没有角色。进账号后可以添加。</text>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const accountHint = computed(() => {
+  const name = userStore.displayName || userStore.username || '当前账号'
+  return userStore.children.length > 0
+    ? `${name} · ${userStore.children.length} 个角色`
+    : name
+})
+
+function isCurrentRole(id: string): boolean {
+  return userStore.isStudentRole && userStore.activeLearnerId === id
+}
+
+function pickAccount(): void {
+  void (async () => {
+    try {
+      if (!userStore.isParent) await userStore.chooseParentRole()
+      uni.reLaunch({ url: '/pages/mine/mine' })
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
+    }
+  })()
+}
+
+function pickRole(id: string): void {
+  void (async () => {
+    try {
+      if (!isCurrentRole(id)) await userStore.chooseStudentRole(id)
+      userStore.goHome()
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
+    }
+  })()
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) uni.reLaunch({ url: '/pages/login/login' })
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.desk {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px 22px 80px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.eyebrow {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 8px;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.lede,
+.muted {
+  display: block;
+  color: var(--appx-text-2, #6d645b);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lede {
+  margin: 10px 0 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.card.on {
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.copy {
+  flex: 1;
+}
+
+.name {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.arrow {
+  color: var(--appx-text-3, #8a8175);
+  font-size: 22px;
+}
+</style>

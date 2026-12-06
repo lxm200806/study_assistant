@@ -121,8 +121,8 @@ function startPassage(unit: PepUnit): void {
 <style>
 .desk {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 22px 18px 90px;
 }
 
@@ -130,7 +130,7 @@ function startPassage(unit: PepUnit): void {
   padding: 40px 10px;
   text-align: center;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .hero {
@@ -148,12 +148,12 @@ function startPassage(unit: PepUnit): void {
 .eyebrow {
   font-size: 12px;
   letter-spacing: 1.5px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .switch-book {
   font-size: 13px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .title {
@@ -169,7 +169,7 @@ function startPassage(unit: PepUnit): void {
   display: block;
   font-size: 13px;
   line-height: 1.5;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .mode-bar {
@@ -182,7 +182,7 @@ function startPassage(unit: PepUnit): void {
 
 .mode-label {
   font-size: 14px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .seg {
@@ -197,11 +197,11 @@ function startPassage(unit: PepUnit): void {
   padding: 6px 14px;
   font-size: 13px;
   border-radius: 6px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .seg-item.on {
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
 }
 
@@ -214,7 +214,7 @@ function startPassage(unit: PepUnit): void {
   padding: 16px 0;
   border-top-width: 1px;
   border-top-style: solid;
-  border-top-color: rgba(31, 26, 20, 0.1);
+  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.1));
 }
 
 .unit-head {
@@ -228,7 +228,7 @@ function startPassage(unit: PepUnit): void {
   width: 30px;
   padding-top: 4px;
   font-size: 11px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .unit-copy {
@@ -245,12 +245,12 @@ function startPassage(unit: PepUnit): void {
   display: block;
   margin-top: 4px;
   font-size: 13px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .chevron {
   font-size: 22px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .actions {
@@ -267,6 +267,6 @@ function startPassage(unit: PepUnit): void {
   font-size: 13px;
   border-radius: 8px;
   background-color: rgba(31, 26, 20, 0.06);
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 </style>

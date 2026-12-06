@@ -144,8 +144,8 @@ function errorMessage(error: unknown, fallback: string): string {
 .page {
   min-height: 100vh;
   box-sizing: border-box;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 18px;
   display: flex;
   flex-direction: column;
@@ -159,7 +159,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .title {
@@ -174,7 +174,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 6px;
   font-size: 12px;
   line-height: 1.5;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .mode-tabs {
@@ -187,24 +187,24 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 7px 14px;
   border-radius: 999px;
   font-size: 13px;
-  color: #6d645b;
-  background-color: #ffffff;
+  color: var(--appx-text-2, #6d645b);
+  background-color: var(--appx-surface-2, #ffffff);
   margin-right: 8px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .mode-tab.on {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
-  border-color: #0f6e6a;
+  border-color: var(--appx-accent, #0f6e6a);
 }
 
 .quota {
   display: block;
   font-size: 12px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   margin-bottom: 6px;
 }
 
@@ -212,12 +212,12 @@ function errorMessage(error: unknown, fallback: string): string {
   flex: 1;
   min-height: 320px;
   height: 55vh;
-  background-color: #fffdf8;
+  background-color: var(--appx-surface, #fffdf8);
   border-radius: 14px;
   padding: 10px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   box-sizing: border-box;
 }
 
@@ -238,7 +238,7 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 14px;
   line-height: 1.5;
   background-color: #f1ece3;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .listen {
@@ -247,15 +247,15 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 30px;
   text-align: center;
   border-radius: 15px;
-  background-color: #e7f3ef;
-  color: #0f6e6a;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
   font-size: 12px;
   margin-left: 6px;
   align-self: center;
 }
 
 .message.user .bubble {
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
 }
 
@@ -269,11 +269,11 @@ function errorMessage(error: unknown, fallback: string): string {
 .chat-input {
   flex: 1;
   height: 42px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 999px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
   padding-left: 14px;
   padding-right: 14px;
   font-size: 14px;
@@ -285,7 +285,7 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 42px;
   margin-left: 8px;
   border-radius: 999px;
-  background-color: #0f6e6a;
+  background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
   font-size: 14px;
 }

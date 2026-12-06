@@ -160,8 +160,8 @@ function startPassage(): void {
 <style>
 .desk {
   min-height: 100vh;
-  background-color: #f4f1ea;
-  color: #1f1a14;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
   padding: 22px 18px 90px;
 }
 
@@ -169,7 +169,7 @@ function startPassage(): void {
   padding: 40px 10px;
   text-align: center;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .hero {
@@ -187,12 +187,12 @@ function startPassage(): void {
 .eyebrow {
   font-size: 12px;
   letter-spacing: 1.4px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .switch-book {
   font-size: 13px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .title {
@@ -210,7 +210,7 @@ function startPassage(): void {
   display: block;
   font-size: 13px;
   line-height: 1.5;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .mode-bar {
@@ -223,7 +223,7 @@ function startPassage(): void {
 
 .mode-label {
   font-size: 14px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .seg {
@@ -238,17 +238,17 @@ function startPassage(): void {
   padding: 6px 14px;
   font-size: 13px;
   border-radius: 6px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .seg-item.on {
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
 }
 
 .primary-btn {
   margin-bottom: 18px;
-  background-color: #1f1a14;
+  background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
   border-radius: 8px;
   font-size: 14px;
@@ -271,13 +271,13 @@ function startPassage(): void {
 }
 
 .passage {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 14px;
   padding: 14px;
   margin-bottom: 10px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .passage-head {
@@ -298,12 +298,12 @@ function startPassage(): void {
   padding: 2px 6px;
   border-radius: 999px;
   background-color: #f0eee9;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .passage-source {
   font-size: 11px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   margin-bottom: 8px;
 }
 
@@ -315,7 +315,7 @@ function startPassage(): void {
   display: block;
   font-size: 14px;
   line-height: 1.6;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .zh {
@@ -323,21 +323,21 @@ function startPassage(): void {
   margin-top: 2px;
   font-size: 12px;
   line-height: 1.5;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .empty-block {
   padding: 14px 0;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .word-list {
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
   border-radius: 14px;
   padding: 0 14px;
   border-width: 1px;
   border-style: solid;
-  border-color: #e0d7cb;
+  border-color: var(--appx-border, #e0d7cb);
 }
 
 .word-row {
@@ -348,7 +348,7 @@ function startPassage(): void {
   padding: 10px 0;
   border-bottom-width: 1px;
   border-bottom-style: solid;
-  border-bottom-color: #f0eee9;
+  border-bottom-color: var(--appx-line, #f0eee9);
 }
 
 .word-main {
@@ -363,12 +363,12 @@ function startPassage(): void {
 .phonetic {
   display: block;
   font-size: 11px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .meaning {
   font-size: 13px;
-  color: #5c5348;
+  color: var(--appx-text-2, #5c5348);
   margin-left: 12px;
 }
 </style>

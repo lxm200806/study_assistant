@@ -1,0 +1,298 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">管理员</text>
+      <text class="title">词库问题</text>
+      <text class="desc">缺释义 / 解析错误排查 · {{ userStore.username }}</text>
+    </view>
+
+    <view v-if="!userStore.isAdmin" class="card">
+      <text class="card-title">需要管理员权限</text>
+    </view>
+
+    <template v-else>
+      <view class="filters">
+        <text
+          v-for="tab in issueTabs"
+          :key="tab.value"
+          :class="['chip', issueType === tab.value ? 'on' : '']"
+          @tap="selectIssue(tab.value)"
+        >{{ tab.label }}</text>
+      </view>
+
+      <view class="books">
+        <text :class="['book-chip', activeBook === '' ? 'on' : '']" @tap="selectBook('')">全部</text>
+        <text
+          v-for="item in summary"
+          :key="item.bookCode"
+          :class="['book-chip', activeBook === item.bookCode ? 'on' : '']"
+          @tap="selectBook(item.bookCode)"
+        >{{ item.bookName }} · {{ countFor(item) }}</text>
+      </view>
+
+      <text class="muted">{{ loading ? '加载中…' : `共 ${total} 个问题` }}</text>
+
+      <view v-for="item in words" :key="item.id + item.word" class="card">
+        <view class="word-top">
+          <text class="word">{{ item.word }}</text>
+          <text :class="['tag', item.issueType === 'parse_error' ? 'parse' : '']">
+            {{ item.issueType === 'parse_error' ? '解析错误' : '缺释义' }}
+          </text>
+        </view>
+        <text class="muted">{{ item.meaning || '（无释义）' }}</text>
+        <text v-if="item.phonetic" class="muted">{{ item.phonetic }}</text>
+        <text v-if="item.bookName" class="muted">{{ item.bookName }}</text>
+      </view>
+
+      <view v-if="totalPages > 1" class="pager">
+        <text :class="['pager-btn', page <= 1 ? 'disabled' : '']" @tap="goPage(page - 1)">上一页</text>
+        <text class="pager-info">{{ page }} / {{ totalPages }}</text>
+        <text :class="['pager-btn', page >= totalPages ? 'disabled' : '']" @tap="goPage(page + 1)">下一页</text>
+      </view>
+    </template>
+
+    <button class="ghost" @tap="goMine">返回账号</button>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { adminAPI, type MissingSummaryItem, type MissingWordItem } from '@/api/admin'
+import { useUserStore } from '@/stores/user'
+
+const PAGE_SIZE = 50
+const userStore = useUserStore()
+const issueTabs = [
+  { label: '全部', value: '' },
+  { label: '缺释义', value: 'missing_cn' },
+  { label: '解析错误', value: 'parse_error' }
+]
+const summary = ref<MissingSummaryItem[]>([])
+const words = ref<MissingWordItem[]>([])
+const issueType = ref('')
+const activeBook = ref('')
+const page = ref(1)
+const total = ref(0)
+const loading = ref(false)
+const totalPages = computed(() => Math.max(1, Math.ceil(total.value / PAGE_SIZE)))
+
+function countFor(item: MissingSummaryItem): number {
+  if (issueType.value === 'missing_cn') return item.missingCount || 0
+  if (issueType.value === 'parse_error') return item.parseErrorCount || 0
+  return item.issueCount || 0
+}
+
+function loadSummary(): void {
+  void (async () => {
+    try {
+      const result = await adminAPI.missingSummary()
+      summary.value = result.data ?? []
+    } catch (_) {
+      summary.value = []
+    }
+  })()
+}
+
+function loadWords(): void {
+  void (async () => {
+    loading.value = true
+    try {
+      const result = await adminAPI.missingWords({
+        bookCode: activeBook.value || undefined,
+        issueType: issueType.value || undefined,
+        page: page.value,
+        limit: PAGE_SIZE
+      })
+      words.value = result.data?.items ?? []
+      total.value = result.data?.total ?? 0
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+    } finally {
+      loading.value = false
+    }
+  })()
+}
+
+function selectIssue(value: string): void {
+  issueType.value = value
+  page.value = 1
+  loadWords()
+}
+
+function selectBook(value: string): void {
+  activeBook.value = value
+  page.value = 1
+  loadWords()
+}
+
+function goPage(next: number): void {
+  if (next < 1 || next > totalPages.value) return
+  page.value = next
+  loadWords()
+}
+
+function goMine(): void {
+  uni.reLaunch({ url: '/pages/mine/mine' })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.isAdmin) return
+  loadSummary()
+  loadWords()
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 20px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc,
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.filters,
+.books {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.chip,
+.book-chip {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: var(--appx-surface-2, #ffffff);
+  color: var(--appx-text-2, #6d645b);
+  font-size: 12px;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.chip.on,
+.book-chip.on {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.word-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.word {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tag {
+  font-size: 11px;
+  color: #b45309;
+  background-color: #fff3e0;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.tag.parse {
+  color: var(--appx-danger, #b91c1c);
+  background-color: var(--appx-danger-soft, #fdecec);
+}
+
+.pager {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.pager-btn {
+  color: var(--appx-accent, #0f6e6a);
+  font-size: 13px;
+}
+
+.pager-btn.disabled {
+  color: #b8b2a8;
+}
+
+.pager-info {
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  font-size: 15px;
+}
+</style>
