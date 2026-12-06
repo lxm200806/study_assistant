@@ -83,7 +83,7 @@ import {
   chineseAPI,
   type ChineseCard,
   type ChineseReviewResult
-} from '@/api/chinese'
+} from '@/services/chinese'
 import { requireChineseStudent } from '@/utils/subject'
 
 const modeOptions = [

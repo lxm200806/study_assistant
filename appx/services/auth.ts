@@ -1,4 +1,4 @@
-import { request, requestDirect } from '@/api/client'
+import { request, requestDirect } from '@/services/client'
 import type { ApiResponse, AuthUser, LearnerInfo } from '@/types/auth'
 
 export interface TokenResponse extends ApiResponse<unknown> {

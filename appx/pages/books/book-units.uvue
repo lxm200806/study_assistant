@@ -48,7 +48,7 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { bookAPI } from '@/api/learning'
+import { bookAPI } from '@/services/learning'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'

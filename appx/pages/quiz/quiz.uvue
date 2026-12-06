@@ -52,7 +52,7 @@
 import { computed, ref } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
-import { quizAPI, type QuizAnswerItem, type QuizResult } from '@/api/quiz'
+import { quizAPI, type QuizAnswerItem, type QuizResult } from '@/services/quiz'
 import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
 import { requireEnglishStudent } from '@/utils/subject'
 import type { Vocabulary } from '@/types/learning'

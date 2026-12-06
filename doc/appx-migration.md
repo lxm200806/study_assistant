@@ -51,6 +51,8 @@
 - 英语：首页、词书/单元、地图/掌握、认读、拼读（跟写/默写/听写、词单、热力图）、文章、阶段小测、快速筛选、口语录音评估
 - 会员/文字聊天/mine/账号/管理员词库问题页已迁入
 - TTS：认读/拼读/文章/AI 回复均可听；录音与 `/speech/assess` 已接入
+- 认读学习卡恢复词光缩略图与自动标准音；图鉴由 `npm run appx:assets` 在 5174 提供，`appx:web` 会自动启动
+- H5 的 `/api` 改走同源 HBuilderX devServer 代理，修复音频被跨源 CORP 拦截；源码目录改为 `appx/services` 避免与 `/api` 代理冲突
 - PC：>=768px 使用 200px 左栏，内容区预留 216px；移动端底部导航
 - 主题：4 套预设，H5/PC 即时切换；小程序使用默认浅色、导航栏跟随
 - 所有页面颜色已切到 `--appx-*` CSS 变量，后续主题/暗色只需调变量
@@ -82,6 +84,9 @@
 ```bash
 # 启动 HBuilderX（CLI 依赖主程序运行）
 "/d/tool/HBuilderX/HBuilderX/cli.exe" open
+
+# 图鉴资源服务（Web 由 appx:web 自动启动；小程序测试单独启动）
+npm run appx:assets
 
 # 只编译 Web（不常驻）
 "/d/tool/HBuilderX/HBuilderX/cli.exe" launch web \

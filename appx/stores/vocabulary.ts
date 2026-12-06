@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { bookAPI, statsAPI, trainingAPI, vocabularyAPI } from '@/api/learning'
+import { bookAPI, statsAPI, trainingAPI, vocabularyAPI } from '@/services/learning'
 import { unwrapStorage } from '@/platform/storage'
 import type {
   Book,

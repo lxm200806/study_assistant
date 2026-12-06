@@ -9,7 +9,7 @@ const learningMocks = vi.hoisted(() => ({
   daily: vi.fn()
 }))
 
-vi.mock('@/api/learning', () => ({
+vi.mock('@/services/learning', () => ({
   bookAPI: {
     list: learningMocks.bookList,
     progress: learningMocks.bookProgress,

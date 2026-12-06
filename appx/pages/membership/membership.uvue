@@ -38,7 +38,7 @@
 import { computed, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
 import { useEntitlementsStore } from '@/stores/entitlements'
-import { billingAPI, type BillingPlan } from '@/api/billing'
+import { billingAPI, type BillingPlan } from '@/services/billing'
 
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()

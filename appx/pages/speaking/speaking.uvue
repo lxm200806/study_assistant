@@ -89,7 +89,7 @@
 import { computed, ref } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
-import { speechAPI, type SpeechAssessResult } from '@/api/speech'
+import { speechAPI, type SpeechAssessResult } from '@/services/speech'
 import {
   playRecording,
   recordingToBase64,

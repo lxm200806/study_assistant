@@ -14,7 +14,13 @@
     "h5" : {
         "devServer" : {
             "port" : 5273,
-            "https" : false
+            "https" : false,
+            "proxy" : {
+                "/api" : {
+                    "target" : "http://127.0.0.1:3005",
+                    "changeOrigin" : true
+                }
+            }
         }
     },
     "mp-weixin" : {

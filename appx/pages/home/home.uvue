@@ -138,7 +138,7 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
-import { chineseAPI, type ChineseCourse } from '@/api/chinese'
+import { chineseAPI, type ChineseCourse } from '@/services/chinese'
 import { isBookAccessible } from '@/utils/book-access'
 import type { SkillStat } from '@/types/learning'
 

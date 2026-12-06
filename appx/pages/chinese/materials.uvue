@@ -41,7 +41,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { chineseAPI } from '@/api/chinese'
+import { chineseAPI } from '@/services/chinese'
 import { useUserStore } from '@/stores/user'
 
 const userStore = useUserStore()

@@ -1,7 +1,7 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { entitlementsAPI } from '@/api/entitlements'
-import type { EntitlementsSnapshot } from '@/api/entitlements'
+import { entitlementsAPI } from '@/services/entitlements'
+import type { EntitlementsSnapshot } from '@/services/entitlements'
 
 export const useEntitlementsStore = defineStore('entitlements', () => {
   const snapshot = ref<EntitlementsSnapshot | null>(null)

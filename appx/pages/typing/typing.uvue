@@ -190,8 +190,8 @@ import {
   type TypingList,
   type TypingQueueWord,
   type TypingSummary
-} from '@/api/typing'
-import { screeningAPI } from '@/api/screening'
+} from '@/services/typing'
+import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'

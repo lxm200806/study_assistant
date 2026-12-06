@@ -46,6 +46,7 @@
 
       <view class="stage">
         <text class="kicker">初次见面</text>
+        <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
         <view class="word-row">
           <text class="big-word">{{ currentWord ? currentWord.word : '' }}</text>
           <text class="listen" @tap.stop="playCurrent">听</text>
@@ -92,6 +93,7 @@
       </view>
 
       <view v-if="answered" :class="['feedback', isCorrect ? 'good' : 'bad']">
+        <image v-if="thumb.length > 0" class="feedback-art" :src="thumb" mode="aspectFill" />
         <text class="verdict">{{ isCorrect ? '答对了' : '记住它' }}</text>
         <text class="feedback-word">{{ currentWord ? currentWord.word : '' }}</text>
         <text class="feedback-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
@@ -119,14 +121,19 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
-import { screeningAPI } from '@/api/screening'
-import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
+import { screeningAPI } from '@/services/screening'
+import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
+import {
+  atlasThumbUrl,
+  preloadWordAtlasIndex,
+  resolveAtlasId
+} from '@/utils/wordAtlas'
 import type { SkillStat, Vocabulary } from '@/types/learning'
 
 type Phase = 'setup' | 'study' | 'bridge' | 'quiz' | 'done'
@@ -149,6 +156,7 @@ const correctCount = ref(0)
 const answeredCount = ref(0)
 const newlyCovered = ref(0)
 const speaking = ref(false)
+const thumb = ref('')
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
 const groupCounts = [5, 10, 15, 20]
 let pendingPractice: Array<Promise<unknown>> = []
@@ -160,6 +168,17 @@ const currentWord = computed<Vocabulary | null>(() => {
     return index != null ? words.value[index] ?? null : null
   }
   return null
+})
+
+watch(currentWord, (word: Vocabulary | null) => {
+  thumb.value = ''
+  if (word == null || word.word.length === 0) return
+  void (async () => {
+    const id = await resolveAtlasId(word.word)
+    if (currentWord.value?.word === word.word) {
+      thumb.value = atlasThumbUrl(id) ?? ''
+    }
+  })()
 })
 
 const isLastQuiz = computed(() => quizIndex.value >= words.value.length - 1)
@@ -218,6 +237,13 @@ function playCurrent(): void {
   })()
 }
 
+/** 学习卡自动发音：失败不打扰用户，听按钮仍可重试。 */
+function autoPlayCurrent(): void {
+  const word = currentWord.value
+  if (word == null || !isTtsSupported()) return
+  void speakTts(word.word).catch(() => undefined)
+}
+
 onUnload(() => {
   stopTts()
 })
@@ -247,6 +273,7 @@ function startQuiz(): void {
 }
 
 function startTraining(): void {
+  void unlockTtsPlayback()
   void (async () => {
     if (starting.value) return
     starting.value = true
@@ -286,6 +313,7 @@ function startTraining(): void {
         return
       }
       phase.value = 'study'
+      autoPlayCurrent()
     } catch (error) {
       uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
     } finally {
@@ -295,11 +323,13 @@ function startTraining(): void {
 }
 
 function advanceStudy(): void {
+  void unlockTtsPlayback()
   if (studyIndex.value + 1 >= words.value.length) {
     phase.value = 'bridge'
     return
   }
   studyIndex.value += 1
+  autoPlayCurrent()
 }
 
 function selectOption(index: number): void {
@@ -382,6 +412,7 @@ function exitToHub(): void {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
+  preloadWordAtlasIndex()
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await vocabStore.loadServerStats()
@@ -562,6 +593,22 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 12px;
   color: var(--appx-text-3, #8a8175);
   margin-bottom: 18px;
+}
+
+.intro-art {
+  width: 100%;
+  height: 150px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  background-color: var(--appx-surface, #fffdf8);
+}
+
+.feedback-art {
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: var(--appx-surface, #fffdf8);
 }
 
 .word-row {
