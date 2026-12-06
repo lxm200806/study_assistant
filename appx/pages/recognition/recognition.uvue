@@ -82,7 +82,7 @@
       <view class="options">
         <view
           v-for="(option, index) in options"
-          :key="option.id"
+          :key="quizIndex + '-' + option.id"
           :class="['option', optionClass(index)]"
           @tap="selectOption(index)"
         >
@@ -226,6 +226,7 @@ function prepareQuizCard(): void {
   selectedIndex.value = -1
   answered.value = false
   isCorrect.value = false
+  options.value = []
   const current = currentWord.value
   options.value = current != null ? buildWordOptions(current, words.value, 4) : []
 }
