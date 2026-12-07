@@ -31,7 +31,8 @@ const seedMock = vi.hoisted(() => ({
 
 const activationMock = vi.hoisted(() => ({
   activatePlanInTx: vi.fn(),
-  addCreditsInTx: vi.fn()
+  addCreditsInTx: vi.fn(),
+  invalidatePermissionCache: vi.fn()
 }))
 
 vi.mock('../prisma/client', () => ({ default: prismaMock }))
@@ -39,6 +40,7 @@ vi.mock('../entitlements/seed', () => seedMock)
 vi.mock('../entitlements/entitlement.service', () => activationMock)
 
 import {
+  clearBillingPlansCache,
   closePaymentOrder,
   createPaymentOrder,
   listBillingPlans,
@@ -450,13 +452,17 @@ describe('refunds', () => {
 })
 
 describe('billing plans', () => {
-  it('seeds the catalog and lists active purchasable plans', async () => {
+  it('seeds the catalog, lists active plans and caches the result', async () => {
+    clearBillingPlansCache()
     prismaMock.membershipPlan.findMany.mockResolvedValue([])
 
     await listBillingPlans()
     await listBillingPlans()
-
     expect(seedMock.seedEntitlementCatalogOnce).toHaveBeenCalled()
+    expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(1)
+
+    clearBillingPlansCache()
+    await listBillingPlans()
     expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(2)
   })
 })

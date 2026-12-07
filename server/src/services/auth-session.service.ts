@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from 'crypto'
 import prisma from '../prisma/client'
 import { generateAccessToken, generateRefreshToken, verifyRefreshToken } from '../utils/jwt'
+import { dropSessionCache, writeVersionCache } from './auth-cache.service'
 
 export interface SessionContext {
   userAgent?: string
@@ -89,11 +90,12 @@ export async function revokeSession(sessionId: string): Promise<void> {
     where: { id: sessionId, revokedAt: null },
     data: { revokedAt: new Date() }
   })
+  await dropSessionCache(sessionId)
 }
 
 /** 撤销该账号全部设备会话，并让所有旧 access/refresh token 失效。 */
 export async function revokeAllSessions(userId: string): Promise<void> {
-  await prisma.$transaction([
+  const [, updated] = await prisma.$transaction([
     prisma.authSession.updateMany({
       where: { userId, revokedAt: null },
       data: { revokedAt: new Date() }
@@ -103,6 +105,8 @@ export async function revokeAllSessions(userId: string): Promise<void> {
       data: { tokenVersion: { increment: 1 } }
     })
   ])
+  // 旧 access token 的 ver 立即对不上缓存版本，无需扫描删除所有会话缓存。
+  await writeVersionCache(userId, updated.tokenVersion)
 }
 
 export async function listSessions(userId: string, currentSessionId?: string) {

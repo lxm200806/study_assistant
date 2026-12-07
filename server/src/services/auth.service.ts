@@ -8,6 +8,7 @@ import {
   rotateSessionTokens,
   type SessionContext
 } from './auth-session.service'
+import { writeVersionCache } from './auth-cache.service'
 import { buildTotpUri, generateTotpSecret, verifyTotp } from '../utils/totp'
 
 function normalizeSubject(value?: string | null) {
@@ -286,7 +287,7 @@ export async function changePassword(
 
   const passwordHash = await hashPassword(newPassword)
   const revokedAt = new Date()
-  await prisma.$transaction([
+  const [updated] = await prisma.$transaction([
     prisma.user.update({
       where: { id: userId },
       data: { passwordHash, tokenVersion: { increment: 1 } }
@@ -296,5 +297,7 @@ export async function changePassword(
       data: { revokedAt }
     })
   ])
+  // 改密后旧 access token 的 ver 立即失效
+  await writeVersionCache(userId, updated.tokenVersion)
   return { reloginRequired: true }
 }

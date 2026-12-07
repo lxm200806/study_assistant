@@ -1,5 +1,13 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { kvDelete, kvGet, kvIncrWindow, kvSet, redisEnabled, resetKvMemory } from './kv.service'
+import {
+  kvDelete,
+  kvGet,
+  kvIncrWindow,
+  kvMget,
+  kvSet,
+  redisEnabled,
+  resetKvMemory
+} from './kv.service'
 
 beforeEach(() => {
   resetKvMemory()
@@ -23,6 +31,16 @@ describe('kv service (memory fallback)', () => {
     expect(await kvGet<{ a: number }>('json:key')).toEqual({ a: 1 })
     await kvDelete('json:key')
     expect(await kvGet('json:key')).toBeNull()
+  })
+
+  it('reads multiple keys in one call', async () => {
+    await kvSet('multi:a', { n: 1 }, 1_000)
+    await kvSet('multi:c', 'plain', 1_000)
+    expect(await kvMget<unknown>(['multi:a', 'multi:b', 'multi:c'])).toEqual([
+      { n: 1 },
+      null,
+      'plain'
+    ])
   })
 
   it('expires values', async () => {

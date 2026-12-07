@@ -2,6 +2,7 @@ import { Prisma } from '@prisma/client'
 import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { TtlCache } from '../utils/ttl-cache'
+import { kvDelete, kvGet, kvSet } from '../services/kv.service'
 import { PERMISSIONS_CATALOG, type PermissionKey } from './permissions'
 
 export interface PermissionRule {
@@ -311,28 +312,71 @@ async function attachUsage(
   }
 }
 
-export async function hasPermission(accountId: string, permissionKey: string): Promise<boolean> {
+interface CachedPermissionSet {
+  isAdmin: boolean
+  keys: string[]
+}
+
+const PERMISSION_CACHE_TTL_MS = Math.max(0, Number(process.env.PERMISSION_CACHE_TTL_MS ?? 20_000))
+const permissionCacheEnabled = process.env.NODE_ENV !== 'test' && PERMISSION_CACHE_TTL_MS > 0
+
+function permissionSetKey(accountId: string): string {
+  return `ent:perm:${accountId}`
+}
+
+/** 管理员授予/撤销、支付成功、退款后调用，让权限判定立即生效。 */
+export async function invalidatePermissionCache(accountId: string): Promise<void> {
+  if (!permissionCacheEnabled) return
+  await kvDelete(permissionSetKey(accountId))
+}
+
+async function getPermissionSet(accountId: string): Promise<CachedPermissionSet> {
+  if (permissionCacheEnabled) {
+    const cached = await kvGet<CachedPermissionSet>(permissionSetKey(accountId))
+    if (cached != null && typeof cached.isAdmin === 'boolean' && Array.isArray(cached.keys)) {
+      return cached
+    }
+  }
+
   const user = await prisma.user.findUnique({
     where: { id: accountId },
     select: { isAdmin: true }
   })
-  if (!user) return false
-  if (user.isAdmin) return true
 
-  const now = new Date()
-  const grant = await prisma.entitlementGrant.findFirst({
-    where: {
-      accountId,
-      permissionKey,
-      startsAt: { lte: now },
-      OR: [{ endsAt: null }, { endsAt: { gt: now } }]
-    },
-    select: { id: true }
-  })
-  if (grant) return true
+  let result: CachedPermissionSet
+  if (!user) {
+    result = { isAdmin: false, keys: [] }
+  } else if (user.isAdmin) {
+    result = { isAdmin: true, keys: [] }
+  } else {
+    const now = new Date()
+    const [grants, freeKeys] = await Promise.all([
+      prisma.entitlementGrant.findMany({
+        where: {
+          accountId,
+          startsAt: { lte: now },
+          OR: [{ endsAt: null }, { endsAt: { gt: now } }]
+        },
+        select: { permissionKey: true },
+        distinct: ['permissionKey']
+      }),
+      getFreePermissionKeys()
+    ])
+    result = {
+      isAdmin: false,
+      keys: [...new Set([...grants.map(grant => grant.permissionKey), ...freeKeys])]
+    }
+  }
 
-  const freeKeys = await getFreePermissionKeys()
-  return freeKeys.has(permissionKey)
+  if (permissionCacheEnabled) {
+    await kvSet(permissionSetKey(accountId), result, PERMISSION_CACHE_TTL_MS)
+  }
+  return result
+}
+
+export async function hasPermission(accountId: string, permissionKey: string): Promise<boolean> {
+  const set = await getPermissionSet(accountId)
+  return set.isAdmin || set.keys.includes(permissionKey)
 }
 
 export async function assertPermission(accountId: string, permissionKey: string): Promise<void> {
@@ -366,6 +410,7 @@ export async function grantPermissions(
       metadata: (grant.metadata || {}) as Prisma.InputJsonValue
     }))
   })
+  await invalidatePermissionCache(accountId)
 }
 
 export async function revokePermissions(
@@ -377,6 +422,7 @@ export async function revokePermissions(
   if (filter.sourceType) where.sourceType = filter.sourceType
   if (filter.sourceId) where.sourceId = filter.sourceId
   const result = await prisma.entitlementGrant.deleteMany({ where })
+  await invalidatePermissionCache(accountId)
   return result.count
 }
 

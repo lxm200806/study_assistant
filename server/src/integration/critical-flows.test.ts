@@ -1201,10 +1201,11 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
   })
 
   it('adds AI credits when purchasing a credit pack', async () => {
-    await prisma.membershipPlan.update({
-      where: { code: 'ai_voice_pack_small' },
-      data: { active: true }
+    // 走管理端接口激活，顺带验证套餐列表缓存失效
+    const activated = await authed(api.patch('/api/admin/plans/ai_voice_pack_small')).send({
+      active: true
     })
+    expect(activated.status).toBe(200)
     const plans = await api.get('/api/billing/plans')
     const pack = plans.body.data.find(
       (plan: { code: string }) => plan.code === 'ai_voice_pack_small'
