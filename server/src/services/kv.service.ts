@@ -70,6 +70,38 @@ export async function kvIncrWindow(
   return { count, resetAt: existing.expiresAt }
 }
 
+function parseValue<T>(value: string | null | undefined): T | null {
+  if (value == null) return null
+  try {
+    return JSON.parse(value) as T
+  } catch {
+    return value as unknown as T
+  }
+}
+
+/** 一次取多个键；Redis 下用 MGET 合并往返，内存模式逐键读取。 */
+export async function kvMget<T>(keys: string[]): Promise<Array<T | null>> {
+  if (keys.length === 0) return []
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const values = await redis.mget(...keys)
+      return values.map(value => parseValue<T>(value))
+    } catch {
+      // fall through
+    }
+  }
+  return keys.map(key => {
+    const entry = memory.get(key)
+    if (!entry) return null
+    if (entry.expiresAt <= Date.now()) {
+      memory.delete(key)
+      return null
+    }
+    return parseValue<T>(entry.value)
+  })
+}
+
 export async function kvGet<T>(key: string): Promise<T | null> {
   const redis = await readyClient()
   if (redis) {

@@ -3,12 +3,18 @@ import { register, login, refreshToken, getProfile, completeOnboarding, wechatLo
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
 import { listSessions, revokeAllSessions, revokeSession, type SessionContext } from '../services/auth-session.service'
 import { deleteAccount, exportAccount } from '../services/account.service'
+import { dropSessionCache, dropUserCache } from '../services/auth-cache.service'
 
 function sessionContext(req: Request): SessionContext {
   return {
     userAgent: String(req.headers['user-agent'] || ''),
     ip: String(req.ip || '')
   }
+}
+
+/** 学生增删/切换后清掉当前会话缓存，让下一次请求重新解析 activeLearnerId。 */
+async function invalidateLearnerCache(req: Request): Promise<void> {
+  await Promise.all([dropSessionCache(req.sessionId), dropUserCache(req.userId)])
 }
 
 export async function registerHandler(req: Request, res: Response) {
@@ -191,6 +197,7 @@ export async function createStudentHandler(req: Request, res: Response) {
   try {
     const learner = await createChild(req.userId!, String(req.body?.name || ''))
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(201).json({ success: true, learner, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -211,6 +218,7 @@ export async function archiveStudentHandler(req: Request, res: Response) {
   try {
     await archiveChild(req.userId!, req.params.id)
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(200).json({ success: true, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -221,6 +229,7 @@ export async function setActiveStudentHandler(req: Request, res: Response) {
   try {
     const learner = await setActiveLearner(req.userId!, String(req.body?.studentId || req.body?.id || ''))
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(200).json({ success: true, learner, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -230,6 +239,7 @@ export async function setActiveStudentHandler(req: Request, res: Response) {
 export async function setRoleHandler(req: Request, res: Response) {
   try {
     const user = await setActiveRole(req.userId!, String(req.body?.role || ''), String(req.body?.studentId || req.body?.id || ''))
+    await invalidateLearnerCache(req)
     res.status(200).json({ success: true, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })

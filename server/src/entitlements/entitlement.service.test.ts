@@ -151,7 +151,9 @@ describe('hasPermission', () => {
   })
 
   it('accepts explicit grants', async () => {
-    prismaMock.entitlementGrant.findFirst.mockResolvedValue({ id: 'grant-1' })
+    prismaMock.entitlementGrant.findMany.mockResolvedValue([
+      { permissionKey: PERMISSIONS.ENGLISH_BOOKS_ALL }
+    ])
 
     await expect(hasPermission('acc-1', PERMISSIONS.ENGLISH_BOOKS_ALL)).resolves.toBe(true)
   })
@@ -160,7 +162,7 @@ describe('hasPermission', () => {
     prismaMock.user.findUnique.mockResolvedValue(freeUser({ isAdmin: true }))
 
     await expect(hasPermission('acc-1', PERMISSIONS.MATH_AI_TUTOR)).resolves.toBe(true)
-    expect(prismaMock.entitlementGrant.findFirst).not.toHaveBeenCalled()
+    expect(prismaMock.entitlementGrant.findMany).not.toHaveBeenCalled()
   })
 })
 

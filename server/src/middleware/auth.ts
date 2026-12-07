@@ -5,6 +5,14 @@ import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { apiErrorBody } from '../utils/api-response'
 import { kvIncrWindow } from '../services/kv.service'
+import {
+  isAuthCacheEnabled,
+  readSessionCache,
+  readUserCache,
+  writeSessionCache,
+  writeUserCache,
+  writeVersionCache
+} from '../services/auth-cache.service'
 import { log } from '../utils/logger'
 
 assertAuthConfig()
@@ -37,6 +45,15 @@ async function recordAccountActiveThrottled(userId: string): Promise<void> {
     create: { userId, date },
     update: { lastSeenAt: new Date() }
   })
+}
+
+function recordAccountActive(userId: string): void {
+  void recordAccountActiveThrottled(userId).catch(error =>
+    log('warn', 'account_active_failed', {
+      userId,
+      error: (error as Error).message
+    })
+  )
 }
 
 async function resolveActiveLearner(
@@ -81,8 +98,25 @@ export function authMiddleware(req: Request, res: Response, next: NextFunction) 
 
   void (async () => {
     try {
+      const expectedVersion = decoded.ver ?? 0
+
       // 常见路径：一次查询同时拿到会话、账号版本和当前学生，避免 3 次串行查询。
       if (decoded.sid) {
+        if (isAuthCacheEnabled()) {
+          const cached = await readSessionCache(decoded.sid, decoded.userId)
+          if (cached.ver != null && cached.ver !== expectedVersion) {
+            return res.status(401).json(apiErrorBody('Session revoked', 'SESSION_REVOKED'))
+          }
+          if (cached.session && cached.session.userId === decoded.userId) {
+            req.userId = cached.session.userId
+            req.sessionId = decoded.sid
+            req.learnerId = cached.session.learnerId ?? undefined
+            recordAccountActive(cached.session.userId)
+            next()
+            return
+          }
+        }
+
         const session = await prisma.authSession.findFirst({
           where: { id: decoded.sid, userId: decoded.userId, revokedAt: null },
           select: {
@@ -102,24 +136,35 @@ export function authMiddleware(req: Request, res: Response, next: NextFunction) 
         if (!session) {
           return res.status(401).json(apiErrorBody('Session revoked', 'SESSION_REVOKED'))
         }
-        if (session.user.tokenVersion !== (decoded.ver ?? 0)) {
+        if (session.user.tokenVersion !== expectedVersion) {
           return res.status(401).json(apiErrorBody('Session revoked', 'SESSION_REVOKED'))
         }
 
         req.userId = session.user.id
         req.sessionId = session.id
         req.learnerId = await resolveActiveLearner(session.user.id, session.user.activeLearner)
-        void recordAccountActiveThrottled(session.user.id).catch(error =>
-          log('warn', 'account_active_failed', {
-            userId: session.user.id,
-            error: (error as Error).message
-          })
-        )
+        if (isAuthCacheEnabled()) {
+          await Promise.all([
+            writeSessionCache(session.id, session.user.id, req.learnerId ?? null),
+            writeVersionCache(session.user.id, expectedVersion)
+          ])
+        }
+        recordAccountActive(session.user.id)
         next()
         return
       }
 
       // 兼容没有 sid 的旧 token：不再做设备会话校验，只校验账号级 tokenVersion。
+      if (isAuthCacheEnabled()) {
+        const cached = await readUserCache(decoded.userId)
+        if (cached != null && cached.ver === expectedVersion) {
+          req.learnerId = cached.learnerId ?? undefined
+          recordAccountActive(decoded.userId)
+          next()
+          return
+        }
+      }
+
       const user = await prisma.user.findUnique({
         where: { id: decoded.userId },
         select: {
@@ -133,17 +178,15 @@ export function authMiddleware(req: Request, res: Response, next: NextFunction) 
       if (!user) {
         return res.status(401).json(apiErrorBody('Unauthorized', 'UNAUTHORIZED'))
       }
-      if (user.tokenVersion !== (decoded.ver ?? 0)) {
+      if (user.tokenVersion !== expectedVersion) {
         return res.status(401).json(apiErrorBody('Session revoked', 'SESSION_REVOKED'))
       }
 
       req.learnerId = await resolveActiveLearner(user.id, user.activeLearner)
-      void recordAccountActiveThrottled(user.id).catch(error =>
-        log('warn', 'account_active_failed', {
-          userId: user.id,
-          error: (error as Error).message
-        })
-      )
+      if (isAuthCacheEnabled()) {
+        await writeUserCache(user.id, expectedVersion, req.learnerId ?? null)
+      }
+      recordAccountActive(user.id)
       next()
     } catch {
       res.status(401).json(apiErrorBody('Unauthorized', 'UNAUTHORIZED'))

@@ -1,5 +1,6 @@
 import prisma from '../prisma/client'
 import { comparePassword } from '../utils/password'
+import { dropUserCache, writeVersionCache } from './auth-cache.service'
 
 /** 导出账号及其全部学习数据。 */
 export async function exportAccount(userId: string) {
@@ -96,4 +97,6 @@ export async function deleteAccount(userId: string, password: string): Promise<v
   const valid = await comparePassword(password, user.passwordHash)
   if (!valid) throw new Error('密码不正确')
   await prisma.user.delete({ where: { id: userId } })
+  // 账号已删除：用不可能的版本号让残留 access token 立即失效
+  await Promise.all([writeVersionCache(userId, -1), dropUserCache(userId)])
 }
