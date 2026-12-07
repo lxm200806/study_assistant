@@ -25,6 +25,9 @@ logs
 *.log
 *.pid
 
+# 词光图鉴（约 0.5GB）走 CDN/OSS，不进镜像、不传构建上下文
+assets/atlas
+
 # Large local data not needed for image build
 server/data/sources/*
 # 全局词典分片（运行时起始同步需要补齐释义/例句中文）

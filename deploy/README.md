@@ -1,5 +1,8 @@
 # Docker 生产部署
 
+> 词光图鉴（约 0.5GB）不入镜像，可单独部署到极空间/NAS 或 CDN，
+> 见 [`deploy/atlas/README.md`](atlas/README.md)。
+
 服务器**只需安装 Docker**，无需 Node.js / npm / git clone 后手动装依赖。
 
 ## 快速开始

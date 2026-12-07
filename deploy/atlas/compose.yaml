@@ -1,0 +1,29 @@
+# 词光图鉴静态资源服务（极空间 / 任意 Docker 主机）
+#
+# 目录约定：
+#   <ATLAS_DIR>/{64,128,256,512}/*.webp + word-to-id.json
+#   -> 容器 /srv/static/atlas（只读）
+#
+# 启动：
+#   ATLAS_DIR=/vol1/1000/docker/study-atlas/atlas docker compose -f compose.yaml up -d
+#
+# 访问：
+#   http://<nas-ip>:8090/static/atlas/512/abandon.webp
+#   http://<nas-ip>:8090/static/atlas/word-to-id.json
+#
+# 极空间 Docker 项目里：把 ATLAS_DIR 改成界面上显示的实际宿主机路径。
+services:
+  study-atlas:
+    image: nginx:1.27-alpine
+    container_name: study-atlas
+    restart: unless-stopped
+    ports:
+      - "${ATLAS_PORT:-8090}:80"
+    volumes:
+      - ${ATLAS_DIR:-./atlas}:/srv/static/atlas:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/static/atlas/word-to-id.json >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

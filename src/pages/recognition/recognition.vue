@@ -194,7 +194,7 @@ import { useDailySession } from '@/composables/useDailySession'
 import { onLoad } from '@dcloudio/uni-app'
 import { requireSubject } from '@/utils/subject'
 import { isBrowserH5 } from '@/platform/runtime'
-import { atlasThumbUrl, resolveAtlasId } from '@/utils/wordAtlas'
+import { atlasThumbUrl, pickAtlasSize, resolveAtlasId } from '@/utils/wordAtlas'
 import {
   RECOG_MODES as recogModes,
   RECOG_MODE_ORDER,
@@ -554,7 +554,7 @@ watch(currentWord, async (word) => {
   if (!word?.word) return
   preloadWordAudio(word.word)
   const id = await resolveAtlasId(word.word)
-  if (currentWord.value?.word === word.word) thumb.value = atlasThumbUrl(id) || ''
+  if (currentWord.value?.word === word.word) thumb.value = atlasThumbUrl(id, pickAtlasSize(360)) || ''
 })
 
 function onKeyDown(event: KeyboardEvent) {
