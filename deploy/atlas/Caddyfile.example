@@ -1,0 +1,30 @@
+# 复制为 Caddyfile，替换域名和邮箱后使用。
+# 自动申请 / 续期 Let's Encrypt 证书（需要 80 和 443 都能从公网访问）。
+{
+    email you@example.com
+}
+
+cdn.example.com {
+    root * /srv
+
+    # 索引短缓存，便于图片更新后尽快生效
+    @index path /static/atlas/word-to-id.json
+    handle @index {
+        header Access-Control-Allow-Origin "*"
+        header Cache-Control "public, max-age=600"
+        header X-Content-Type-Options "nosniff"
+        file_server
+    }
+
+    # 图片长缓存
+    handle /static/atlas/* {
+        header Access-Control-Allow-Origin "*"
+        header Cache-Control "public, max-age=604800"
+        header X-Content-Type-Options "nosniff"
+        file_server
+    }
+
+    handle {
+        respond 404
+    }
+}

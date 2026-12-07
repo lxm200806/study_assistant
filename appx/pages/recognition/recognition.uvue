@@ -131,6 +131,7 @@ import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import {
   atlasThumbUrl,
+  pickAtlasSize,
   preloadWordAtlasIndex,
   resolveAtlasId
 } from '@/utils/wordAtlas'
@@ -176,7 +177,7 @@ watch(currentWord, (word: Vocabulary | null) => {
   void (async () => {
     const id = await resolveAtlasId(word.word)
     if (currentWord.value?.word === word.word) {
-      thumb.value = atlasThumbUrl(id) ?? ''
+      thumb.value = atlasThumbUrl(id, pickAtlasSize(360)) ?? ''
     }
   })()
 })

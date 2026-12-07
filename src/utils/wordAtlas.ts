@@ -8,7 +8,12 @@
 import { loadJsonAsset, tryAssetUrl } from '@/platform/assets'
 
 const ATLAS_INDEX_PATH = 'static/atlas/word-to-id.json'
-const ATLAS_THUMB_PREFIX = 'static/atlas/thumb'
+const ATLAS_ROOT = 'static/atlas'
+
+export type AtlasSize = 64 | 128 | 256 | 512
+
+export const ATLAS_SIZES: readonly AtlasSize[] = [64, 128, 256, 512]
+export const DEFAULT_ATLAS_SIZE: AtlasSize = 256
 
 let wordToId: Record<string, string> | null = null
 let loading: Promise<Record<string, string>> | null = null
@@ -68,13 +73,53 @@ export async function resolveAtlasId(word: string): Promise<string | null> {
   return resolveAtlasIdSync(word, map)
 }
 
-export function atlasThumbUrl(id: string | null | undefined): string | null {
-  if (!id) return null
-  return tryAssetUrl(`${ATLAS_THUMB_PREFIX}/${id}.webp`)
+function readPixelRatio(): number {
+  try {
+    if (typeof uni !== 'undefined' && typeof uni.getSystemInfoSync === 'function') {
+      const info = uni.getSystemInfoSync()
+      const ratio = Number((info as { pixelRatio?: number }).pixelRatio)
+      if (ratio > 0) return ratio
+    }
+  } catch {
+    // ignore
+  }
+  if (typeof window !== 'undefined' && window.devicePixelRatio > 0) {
+    return window.devicePixelRatio
+  }
+  return 1
 }
 
-export async function getAtlasThumbUrl(word: string): Promise<string | null> {
-  return atlasThumbUrl(await resolveAtlasId(word))
+/**
+ * 按显示宽度和屏幕像素比选最近的图鉴档位。
+ * 例：手机 343 CSS px、DPR 3 → 512；桌面 200 CSS px、DPR 1 → 256。
+ */
+export function pickAtlasSize(cssPx: number, pixelRatio?: number): AtlasSize {
+  if (!Number.isFinite(cssPx) || cssPx <= 0) return DEFAULT_ATLAS_SIZE
+  const ratio = pixelRatio != null && pixelRatio > 0 ? pixelRatio : readPixelRatio()
+  const needed = cssPx * ratio
+  for (const size of ATLAS_SIZES) {
+    if (needed <= size) return size
+  }
+  return 512
+}
+
+export function atlasImagePath(id: string, size: AtlasSize = DEFAULT_ATLAS_SIZE): string {
+  return `${ATLAS_ROOT}/${size}/${id}.webp`
+}
+
+export function atlasThumbUrl(
+  id: string | null | undefined,
+  size: AtlasSize = DEFAULT_ATLAS_SIZE
+): string | null {
+  if (!id) return null
+  return tryAssetUrl(atlasImagePath(id, size))
+}
+
+export async function getAtlasThumbUrl(
+  word: string,
+  size: AtlasSize = DEFAULT_ATLAS_SIZE
+): Promise<string | null> {
+  return atlasThumbUrl(await resolveAtlasId(word), size)
 }
 
 export function getAtlasIndex(): Record<string, string> | null {

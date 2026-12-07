@@ -8,7 +8,10 @@ RUN npm ci --no-audit --no-fund
 
 COPY index.html vite.config.ts tsconfig.json tsconfig.node.json ./
 COPY src ./src
-COPY assets ./assets
+
+# 词光图鉴不进镜像：H5 构建通过 CDN/OSS 加载（VITE_ASSET_BASE）
+ARG VITE_ASSET_BASE=""
+ENV VITE_ASSET_BASE=${VITE_ASSET_BASE}
 
 RUN node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build
 

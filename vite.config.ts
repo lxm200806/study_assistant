@@ -32,7 +32,8 @@ function mimeType(filePath: string): string {
 /**
  * 图鉴资源不放在 src/static，避免被小程序/App 打进代码包：
  * - H5 dev：由 Vite 中间件从 assets/atlas 提供 /static/atlas/*
- * - H5 build：把 assets/atlas 拷到 dist/build/h5/static/atlas
+ * - H5 build：默认不拷贝，生产通过 VITE_ASSET_BASE 走 CDN/OSS；
+ *   需要离线产物时显式设置 ATLAS_COPY_TO_H5=1
  * - mp/App：不拷贝，客户端通过 VITE_ASSET_BASE 从 CDN/OSS 加载
  */
 function atlasAssetsPlugin(options: {
@@ -90,7 +91,15 @@ function atlasAssetsPlugin(options: {
       const isH5 = normalized.endsWith('/build/h5')
 
       if (isH5) {
-        if (!options.copyToH5) return
+        if (!options.copyToH5) {
+          if (!options.remoteBaseConfigured && !warnedMissingBase) {
+            warnedMissingBase = true
+            console.warn(
+              '[atlas] 未配置 VITE_ASSET_BASE，H5 构建不会拷贝图鉴；生产请走 CDN/OSS，或设置 ATLAS_COPY_TO_H5=1'
+            )
+          }
+          return
+        }
         const dest = resolve(outDir, 'static/atlas')
         rmSync(dest, { recursive: true, force: true })
         cpSync(ATLAS_DIR, dest, { recursive: true })
@@ -111,9 +120,11 @@ function atlasAssetsPlugin(options: {
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   const remoteBaseConfigured = Boolean((env.VITE_ASSET_BASE || '').trim())
+  // 图鉴默认不进 dist：生产走 CDN/OSS；本地需要自包含产物时显式开启
+  const copyAtlasToH5 = !remoteBaseConfigured && (process.env.ATLAS_COPY_TO_H5 || '').trim() === '1'
 
   return {
-    plugins: [uni(), atlasAssetsPlugin({ copyToH5: !remoteBaseConfigured, remoteBaseConfigured })],
+    plugins: [uni(), atlasAssetsPlugin({ copyToH5: copyAtlasToH5, remoteBaseConfigured })],
     css: {
       preprocessorOptions: {
         scss: {

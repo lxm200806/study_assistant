@@ -3,7 +3,8 @@
 ## 原则
 
 - **小资源**（图标、键盘音效、必要 JSON）放 `src/static/`，随代码包分发。
-- **大资源**（词光图鉴，约 86MB）放 `assets/`，**不要**放 `src/static/`，否则会被打进微信小程序和 App 包。
+- **大资源**（词光图鉴，4 档 WebP 合计约 0.5GB）放 `assets/atlas/`，**不要**放 `src/static/`，否则会被打进微信小程序和 App 包。
+- `assets/atlas/` **不入 git、不进 dist、不进 Docker 镜像**：生产统一通过 `VITE_ASSET_BASE` 从 CDN/OSS 加载；本地索引由 `npm run atlas:index` 生成。
 - 页面不要手写 `/static/...` 绝对路径，统一走 `src/platform/assets.ts`：
   - `assetUrl(path)`：按平台和 `VITE_ASSET_BASE` 解析资源 URL
   - `tryAssetUrl(path)`：解析失败返回 `null`，用于图鉴占位降级
@@ -13,7 +14,7 @@
 
 | 资源 | H5 / PC | 微信小程序 | App |
 |------|---------|------------|-----|
-| 图鉴缩略图 | H5 dev 由 Vite 中间件从 `assets/atlas` 提供 `/static/atlas/*`；H5 build 拷到 `dist/build/h5/static/atlas` | 不打包；通过 `VITE_ASSET_BASE` 从 CDN/OSS 加载 | 同小程序；后续可做本地缓存 |
+| 图鉴缩略图 | H5 dev 由 Vite 中间件从 `assets/atlas` 提供 `/static/atlas/*`；H5 build 拷到 `dist/build/h5/static/atlas` | 不打包；通过 `VITE_ASSET_BASE` 从 CDN/OSS 加载（按需选 64/128/256/512 档） | 同小程序；后续可做本地缓存 |
 | `word-to-id.json` | 同源 `fetch` 或 CDN | `uni.request`（需配置 request 合法域名） | `uni.request` |
 | 键盘音效 | 本地 `src/static/sound` + `Audio` 池 | 本地 `src/static/sound` + `uni.createInnerAudioContext` 池 | 同小程序 |
 | 单词 TTS | 有道 / 浏览器 TTS / 后端 `/api/tts` | 后端 `/api/tts` + `innerAudioContext` | 后端 `/api/tts` + `innerAudioContext` |
@@ -24,7 +25,8 @@
 | 变量 | 说明 |
 |------|------|
 | `VITE_API_BASE` | API 根地址。H5 默认同源 `/api`；小程序/App 必须配置 |
-| `VITE_ASSET_BASE` | 大资源 CDN/OSS 根地址，例如 `https://cdn.example.com/study`。小程序/App 必须配置；H5 留空时使用同源 `/static`，设置后 H5 构建不再拷贝本地图鉴 |
+| `VITE_ASSET_BASE` | 大资源 CDN/OSS 根地址，例如 `https://cdn.example.com/study`。小程序/App/生产 H5 必须配置 |
+| `ATLAS_COPY_TO_H5` | 本地离线构建开关：设为 `1` 且未配置 `VITE_ASSET_BASE` 时，H5 构建把 `assets/atlas` 拷到 `dist/build/h5/static/atlas`；默认不拷贝 |
 
 Vite 只把 `VITE_*` 变量注入客户端。示例（不要提交真实密钥；这些变量本身是公开的）：
 
@@ -37,15 +39,15 @@ VITE_ASSET_BASE=https://cdn.example.com/study
 
 ```text
 <VITE_ASSET_BASE>/static/atlas/word-to-id.json
-<VITE_ASSET_BASE>/static/atlas/thumb/<id>.webp
+<VITE_ASSET_BASE>/static/atlas/<64|128|256|512>/<id>.webp
 ```
 
 H5 如果跨域 `fetch` 索引 JSON，CDN 需要返回 CORS 头；图片不需要。H5 优先同源部署，跨域仅在小程序/App 必须时使用。
 
 如果暂时没有独立 CDN，也可以直接把生产 H5 的 Nginx 当资源服务器：
 
-1. H5 正常构建（不设置 `VITE_ASSET_BASE`），`assets/atlas` 会进入 `/usr/share/nginx/html/static/atlas`。
-2. 小程序/App 构建时设置 `VITE_ASSET_BASE=https://你的域名`。
+1. H5 构建时设置 `VITE_ASSET_BASE=https://你的域名`，并把 `assets/atlas` 上传到该域名的 `static/atlas/` 下（沿用 4 档目录结构）。
+2. 小程序/App 同样设置 `VITE_ASSET_BASE=https://你的域名`。
 3. 在微信后台配置该域名的 request/downloadFile 合法域名，并确保 HTTPS 可用。
 
 ### 没有 HTTPS / 只有端口转发时
@@ -71,11 +73,25 @@ npm run dev:app:lan
 
 ## H5 / PC
 
-- 源码：`assets/atlas/`（`thumb/*.webp` + `word-to-id.json`）。
+- 源码：`assets/atlas/`（`64|128|256|512/*.webp` + `word-to-id.json`），11,548 个词 × 4 档。
+- 档位选择：`src/utils/wordAtlas.ts` 的 `pickAtlasSize(cssPx)` 按「CSS 宽度 × DPR」取最近档位；认读大图用 512，列表/图标可用 64/128。
+- 索引重建：图片增删后运行 `node scripts/build-atlas-index.mjs` 重新生成 `word-to-id.json`（会校验 4 档文件集合一致）。
 - 开发：`vite.config.ts` 中的 `atlasAssetsPlugin` 把 `/static/atlas/*` 映射到 `assets/atlas`，不需要额外启动静态服务器。
-- 构建：未设置 `VITE_ASSET_BASE` 时，插件在 `closeBundle` 把 `assets/atlas` 拷到 `dist/build/h5/static/atlas`；Nginx 的 `/static/` 已有 7 天缓存。
-- Docker：`deploy/web/Dockerfile` 已 `COPY assets ./assets`，构建阶段会自动拷贝。
-- 设置 `VITE_ASSET_BASE` 后跳过本地拷贝，H5 也走 CDN。
+- 构建：默认**不拷贝**图鉴；设置 `VITE_ASSET_BASE` 后 H5 从 CDN/OSS 加载。确需自包含产物时执行 `ATLAS_COPY_TO_H5=1 npm run build:h5`，插件会把 `assets/atlas` 拷到 `dist/build/h5/static/atlas`。
+- Docker：`deploy/web/Dockerfile` 不再 COPY `assets`；构建参数 `VITE_ASSET_BASE` 由 `docker-compose.prod.yml` 的 `build.args` 传入（读取 `.env.prod`）。
+- `.gitignore` / `.dockerignore` 均已排除 `assets/atlas/`，避免 0.5GB 图鉴进入仓库或镜像。
+
+## 自托管到 NAS（极空间 / Docker）
+
+`deploy/atlas/` 提供了可直接使用的模板：
+
+- `compose.yaml` + `nginx.conf`：Nginx 只读分发，默认宿主机 `8090` 端口，图片缓存 7 天、索引 10 分钟
+- `compose.https.yaml` + `Caddyfile.example`：需要 HTTPS（小程序正式版）时用 Caddy 自动申请证书
+- `README.md`：上传（SMB + robocopy）、端口转发、验证、前端指向的完整步骤
+
+目录约定：把 `assets/atlas` 内容挂到容器 `/srv/static/atlas`，对外就是 `/static/atlas/<size>/<id>.webp`。
+`VITE_ASSET_BASE` 填 NAS 的对外地址（如 `http://<公网IP>:18080` 或 `https://cdn.example.com`）。
+图鉴目录已在 `.gitignore` 中排除，不会被误提交。
 
 ## 微信小程序
 
