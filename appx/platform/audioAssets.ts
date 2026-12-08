@@ -106,8 +106,16 @@ function normalizeExampleKey(text: string): string | null {
   return key.length > 0 ? key : null
 }
 
-function shardForExample(key: string): string {
-  return /^[a-z]/.test(key) ? key[0] : '_'
+const EXAMPLE_INDEX_BUCKETS = 64
+
+/** 例句索引按 FNV-1a 哈希分桶；必须与 server/scripts/tts-assets.ts 保持一致。 */
+export function exampleAudioBucket(key: string): string {
+  let hash = 0x811c9dc5
+  for (let i = 0; i < key.length; i += 1) {
+    hash ^= key.charCodeAt(i)
+    hash = Math.imul(hash, 0x01000193)
+  }
+  return `bucket-${String((hash >>> 0) % EXAMPLE_INDEX_BUCKETS).padStart(2, '0')}`
 }
 
 /**
@@ -158,7 +166,7 @@ export async function resolveExampleAudioUrl(
     return null
   }
 
-  const index = await loadExampleIndex(profile.id, shardForExample(key))
+  const index = await loadExampleIndex(profile.id, exampleAudioBucket(key))
   if (index == null || typeof index.entries !== 'object') return null
   const relative = index.entries[key]
   if (typeof relative !== 'string' || relative.length === 0) return null
