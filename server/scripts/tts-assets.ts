@@ -49,7 +49,7 @@ const USAGE = `
   assets/audio/<profile>/examples/<hash前两位>/<hash>.mp3
   assets/audio/<profile>/manifest.json     每次运行后重建的清单/报告
   assets/audio/<profile>/word-index.json   客户端单词直连索引
-  assets/audio/<profile>/examples-index/   客户端例句直连索引（按首字母分片）
+  assets/audio/<profile>/examples-index/   客户端例句直连索引（按哈希分桶）
   assets/audio/profiles.json               音色档案快照
 
 说明：
@@ -781,28 +781,40 @@ async function main(): Promise<void> {
   })
   console.log(`word-index：${path.join(profileDir, 'word-index.json')}`)
 
-  // 客户端例句直连索引：按清洗后文本首字母分片，避免一次加载数 MB。
+  // 客户端例句直连索引：按归一化文本做 FNV-1a 哈希分桶。
+  // 按首字母/第二字母分片会被 "The ..." 这类高频句首拖垮（th 仍有 742KB raw），
+  // 所以改成均匀哈希桶，首播一个句子只拉一个很小的桶。
+  const EXAMPLE_INDEX_BUCKETS = 64
+  function exampleBucket(key: string): number {
+    let hash = 0x811c9dc5
+    for (let i = 0; i < key.length; i += 1) {
+      hash ^= key.charCodeAt(i)
+      hash = Math.imul(hash, 0x01000193)
+    }
+    return (hash >>> 0) % EXAMPLE_INDEX_BUCKETS
+  }
   const exampleIndexDir = path.join(profileDir, 'examples-index')
   fs.rmSync(exampleIndexDir, { recursive: true, force: true })
-  const exampleIndexes = new Map<string, Record<string, string>>()
+  const exampleBuckets = new Map<number, Record<string, string>>()
   for (const item of finalPresentExamples) {
-    const shard = /^[a-z]/.test(item.key) ? item.key[0] : '_'
-    let entries = exampleIndexes.get(shard)
+    const bucket = exampleBucket(item.key)
+    let entries = exampleBuckets.get(bucket)
     if (!entries) {
       entries = {}
-      exampleIndexes.set(shard, entries)
+      exampleBuckets.set(bucket, entries)
     }
     entries[item.key] = item.relative
   }
-  for (const [shard, entries] of exampleIndexes) {
+  for (let index = 0; index < EXAMPLE_INDEX_BUCKETS; index += 1) {
+    const shard = `bucket-${String(index).padStart(2, '0')}`
     writeJsonAtomic(path.join(exampleIndexDir, `${shard}.json`), {
       version: 1,
       profile: profile.id,
       shard,
-      entries
+      entries: exampleBuckets.get(index) || {}
     })
   }
-  console.log(`examples-index：${exampleIndexDir}（${exampleIndexes.size} 个分片）`)
+  console.log(`examples-index：${exampleIndexDir}（${EXAMPLE_INDEX_BUCKETS} 个哈希分桶）`)
   console.log(`manifest：${path.join(profileDir, 'manifest.json')}`)
 
   if (orphanWords.length || orphanExamples.length) {

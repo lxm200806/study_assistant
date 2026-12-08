@@ -4,6 +4,7 @@ vi.mock('@/platform/assets', () => ({ loadJsonAsset: vi.fn() }))
 
 import { loadJsonAsset } from '@/platform/assets'
 import {
+  exampleAudioBucket,
   isWordAudioCandidate,
   resolveExampleAudioUrl,
   resolveWordAudioUrl
@@ -31,11 +32,11 @@ beforeEach(() => {
         }
       } as never
     }
-    if (path.endsWith('/examples-index/t.json')) {
+    if (path.includes('/examples-index/')) {
       return {
         version: 1,
         profile: PROFILE,
-        shard: 't',
+        shard: 'bucket-test',
         entries: {
           'the kingdom has a kind queen.':
             'examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3'
@@ -88,6 +89,12 @@ describe('resolveWordAudioUrl', () => {
 })
 
 describe('resolveExampleAudioUrl', () => {
+  it('hashes sentences into stable 64 buckets', () => {
+    const bucket = exampleAudioBucket('the kingdom has a kind queen.')
+    expect(bucket).toMatch(/^bucket-(0[0-9]|[1-5][0-9]|6[0-3])$/)
+    expect(exampleAudioBucket('the kingdom has a kind queen.')).toBe(bucket)
+  })
+
   it('maps a sentence to the NAS URL', async () => {
     await expect(resolveExampleAudioUrl('The kingdom has a kind queen.', 'us')).resolves.toBe(
       `${BASE}/static/audio/${PROFILE}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`

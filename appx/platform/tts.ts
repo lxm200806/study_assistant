@@ -112,7 +112,7 @@ export async function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promis
 
   const token = ++generation
 
-  // 单词/短词优先查 word-index；句子查按首字母分片的 examples-index。
+  // 单词/短词优先查 word-index；句子查按哈希分桶的 examples-index。
   // 命中后都直连 NAS，完全绕过 API。
   let directUrl: string | null = null
   try {

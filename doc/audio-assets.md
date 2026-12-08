@@ -20,7 +20,7 @@ assets/audio/
     examples/66/667da0...mp3            # 例句：文本 sha256 前 32 位，按前两位分片
     manifest.json                       # 每次生成后重建的清单/报告
     word-index.json                     # 单词 → 相对路径，客户端直连 NAS 用（每次生成后重建）
-    examples-index/{a..z,_}.json        # 例句：清洗文本 → 路径，按首字母分片（约 3MB）
+    examples-index/bucket-00..63.json   # 例句：清洗文本 → 路径，按哈希分桶（每桶约 20KB gzip）
 ```
 
 - **第一维是音色档案**：生成、换音色、打包、上传、备份都按音色包操作。
@@ -32,8 +32,9 @@ assets/audio/
   用来判断该不该 302 到外部静态地址；本地有文件但 manifest 过期时仍会检查文件。
 - `word-index.json` 是给客户端用的精简索引（约 440KB）：APPX 启动时从 NAS
   加载 `profiles.json` + 该文件，单词/短语直接拼 NAS URL 播放，不再经过 API。
-- `examples-index/` 是例句索引（26 个分片，总计约 3MB）：客户端按清洗后的文本
-  首字母按需加载一个分片，命中后同样直接走 NAS。索引随
+- `examples-index/` 是例句索引（64 个哈希桶）：客户端按清洗后文本做 FNV-1a
+  哈希，按需加载一个桶（最大约 52KB raw / 22KB gzip），命中后同样直接走 NAS。
+  按首字母分片会被 “The ...” 这类高频句首拖垮，所以用哈希分桶。索引随
   `tts:assets --manifest-only` 重建；未命中才回退 `/api/tts`。
 
 ## 音色档案
@@ -159,7 +160,7 @@ APPX 在单词直连或 API 播放失败时**不播放**，不会请求服务端
 
 APPX 播放会优先读 NAS 上的 `profiles.json`：
 - 单词/短语查 `<profile>/word-index.json`；
-- 例句查 `<profile>/examples-index/<首字母>.json`。
+- 例句查 `<profile>/examples-index/<哈希桶>.json`。
 
 命中后直接请求 `<ASSET_BASE>/static/audio/<profile>/<relative>`，完全绕过 API；
 两个索引都未命中，或直连播放失败时，才回退到 `/api/tts` 用 manifest 再解析一次
