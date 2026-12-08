@@ -63,11 +63,8 @@ import {
   typingActivityBodySchema,
   typingAnswerBodySchema,
   typingArticleAnswerBodySchema,
-  typingArticleCreateBodySchema,
-  typingArticleUpdateBodySchema,
   typingDueQuerySchema,
   typingHistoryQuerySchema,
-  typingListBodySchema,
   typingMarkBodySchema,
   typingQueueQuerySchema,
   typingSessionBodySchema,
@@ -132,13 +129,9 @@ import {
   typingArticleAnswerResponseSchema,
   typingArticleResponseSchema,
   typingArticlesResponseSchema,
-  typingCreateListResponseSchema,
-  typingDeleteListResponseSchema,
-  typingDeleteResponseSchema,
   typingDueArticlesResponseSchema,
   typingFlushReviewsResponseSchema,
   typingHistoryResponseSchema,
-  typingListsResponseSchema,
   typingMarkResponseSchema,
   typingQueueResponseSchema,
   typingSessionResponseSchema,
@@ -175,19 +168,10 @@ const historyQuery = registry.register('HistoryQuery', historyQuerySchema)
 const quizWordsQuery = registry.register('QuizWordsQuery', quizWordsQuerySchema)
 const quizSubmitBody = registry.register('QuizSubmitBody', quizSubmitBodySchema)
 const typingSummaryQuery = registry.register('TypingSummaryQuery', typingSummaryQuerySchema)
-const typingListBody = registry.register('TypingListBody', typingListBodySchema)
 const typingMarkBody = registry.register('TypingMarkBody', typingMarkBodySchema)
 const typingActivityBody = registry.register('TypingActivityBody', typingActivityBodySchema)
 const typingHistoryQuery = registry.register('TypingHistoryQuery', typingHistoryQuerySchema)
 const typingSessionBody = registry.register('TypingSessionBody', typingSessionBodySchema)
-const typingArticleCreateBody = registry.register(
-  'TypingArticleCreateBody',
-  typingArticleCreateBodySchema
-)
-const typingArticleUpdateBody = registry.register(
-  'TypingArticleUpdateBody',
-  typingArticleUpdateBodySchema
-)
 const typingArticleAnswerBody = registry.register(
   'TypingArticleAnswerBody',
   typingArticleAnswerBodySchema
@@ -377,15 +361,6 @@ const historyResponse = registry.register('HistoryResponse', historyResponseSche
 const quizWordsResponse = registry.register('QuizWordsResponse', quizWordsResponseSchema)
 const quizSubmitResponse = registry.register('QuizSubmitResponse', quizSubmitResponseSchema)
 const typingSummaryResponse = registry.register('TypingSummaryResponse', typingSummaryResponseSchema)
-const typingListsResponse = registry.register('TypingListsResponse', typingListsResponseSchema)
-const typingCreateListResponse = registry.register(
-  'TypingCreateListResponse',
-  typingCreateListResponseSchema
-)
-const typingDeleteListResponse = registry.register(
-  'TypingDeleteListResponse',
-  typingDeleteListResponseSchema
-)
 const chatSendResponse = registry.register('ChatSendResponse', chatSendResponseSchema)
 const chatHistoryResponse = registry.register('ChatHistoryResponse', chatHistoryResponseSchema)
 const chatQuotaResponse = registry.register('ChatQuotaResponse', chatQuotaResponseSchema)
@@ -409,7 +384,6 @@ const typingArticleAnswerResponse = registry.register(
   'TypingArticleAnswerResponse',
   typingArticleAnswerResponseSchema
 )
-const typingDeleteResponse = registry.register('TypingDeleteResponse', typingDeleteResponseSchema)
 const chineseObjectResponse = registry.register(
   'ChineseObjectResponse',
   chineseObjectResponseSchema
@@ -865,35 +839,6 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
-  path: '/api/typing/lists',
-  tags: ['typing'],
-  summary: '练习词表列表',
-  security: [{ bearerAuth: [] }],
-  responses: { 200: success(typingListsResponse) }
-})
-
-registry.registerPath({
-  method: 'post',
-  path: '/api/typing/lists',
-  tags: ['typing'],
-  summary: '创建练习词表',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: typingListBody } } } },
-  responses: { 201: success(typingCreateListResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'delete',
-  path: '/api/typing/lists/{id}',
-  tags: ['typing'],
-  summary: '删除练习词表',
-  security: [{ bearerAuth: [] }],
-  request: { params: idParams },
-  responses: { 200: success(typingDeleteListResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'get',
   path: '/api/typing/queue',
   tags: ['typing'],
   summary: '取拼读队列',
@@ -971,16 +916,6 @@ registry.registerPath({
 })
 
 registry.registerPath({
-  method: 'post',
-  path: '/api/typing/articles',
-  tags: ['typing'],
-  summary: '创建短文',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: typingArticleCreateBody } } } },
-  responses: { 201: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
   method: 'get',
   path: '/api/typing/articles/due',
   tags: ['typing'],
@@ -1001,32 +936,6 @@ registry.registerPath({
 })
 
 registry.registerPath({
-  method: 'post',
-  path: '/api/typing/articles/{id}/preview',
-  tags: ['typing'],
-  summary: '预览短文编辑影响',
-  security: [{ bearerAuth: [] }],
-  request: {
-    params: idParams,
-    body: { content: { 'application/json': { schema: typingArticleUpdateBody } } }
-  },
-  responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'put',
-  path: '/api/typing/articles/{id}',
-  tags: ['typing'],
-  summary: '更新短文',
-  security: [{ bearerAuth: [] }],
-  request: {
-    params: idParams,
-    body: { content: { 'application/json': { schema: typingArticleUpdateBody } } }
-  },
-  responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
   method: 'get',
   path: '/api/typing/articles/{id}',
   tags: ['typing'],
@@ -1034,16 +943,6 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { params: idParams },
   responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'delete',
-  path: '/api/typing/articles/{id}',
-  tags: ['typing'],
-  summary: '删除短文',
-  security: [{ bearerAuth: [] }],
-  request: { params: idParams },
-  responses: { 200: success(typingDeleteResponse), 400: badRequest }
 })
 
 registry.registerPath({

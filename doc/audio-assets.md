@@ -20,6 +20,7 @@ assets/audio/
     examples/66/667da0...mp3            # 例句：文本 sha256 前 32 位，按前两位分片
     manifest.json                       # 每次生成后重建的清单/报告
     word-index.json                     # 单词 → 相对路径，客户端直连 NAS 用（每次生成后重建）
+    examples-index/{a..z,_}.json        # 例句：清洗文本 → 路径，按首字母分片（约 3MB）
 ```
 
 - **第一维是音色档案**：生成、换音色、打包、上传、备份都按音色包操作。
@@ -30,8 +31,10 @@ assets/audio/
   `TTS_ASSET_BASE_URL` 后，API 会把 manifest 当轻量索引（按 mtime 缓存），
   用来判断该不该 302 到外部静态地址；本地有文件但 manifest 过期时仍会检查文件。
 - `word-index.json` 是给客户端用的精简索引（约 440KB）：APPX 启动时从 NAS
-  加载 `profiles.json` + 该文件，单词/短语直接拼 NAS URL 播放，不再经过 API；
-  例句仍由 `/api/tts` 解析 hash。索引随 `tts:assets --manifest-only` 重建。
+  加载 `profiles.json` + 该文件，单词/短语直接拼 NAS URL 播放，不再经过 API。
+- `examples-index/` 是例句索引（26 个分片，总计约 3MB）：客户端按清洗后的文本
+  首字母按需加载一个分片，命中后同样直接走 NAS。索引随
+  `tts:assets --manifest-only` 重建；未命中才回退 `/api/tts`。
 
 ## 音色档案
 
@@ -130,6 +133,15 @@ npm run tts:repair -- --report data/audio-reports/<report>.json --dry-run
 npm run tts:repair -- --report data/audio-reports/<report>.json
 ```
 
+发布前校验本地 manifest / word-index / examples-index / mp3 是否一致，并可对
+NAS 做 HEAD 抽样检查：
+
+```bash
+cd server
+npm run tts:verify -- --remote http://192.168.31.184:18090/static/audio
+npm run tts:verify -- --remote <base> --all   # 检查远端全部 MP3
+```
+
 `GET /api/tts` 对音频返回 `Cache-Control: immutable`，同一 token 会话内客户端可能
 继续使用旧缓存；重新生成后如果用户仍听到旧音频，需要刷新 token 或给 URL 加版本参数。
 
@@ -145,10 +157,13 @@ npm run tts:repair -- --report data/audio-reports/<report>.json
 APPX 在单词直连或 API 播放失败时**不播放**，不会请求服务端补生成。
 `tts-cache` 和 sidecar 实时合成仍可用于离线生成工具，但不在 `/api/tts` 请求链路里。
 
-APPX 的单词播放会优先读 NAS 上的 `profiles.json` 和
-`<profile>/word-index.json`，命中就直接请求
-`<ASSET_BASE>/static/audio/<profile>/<relative>`，完全绕过 API；
-索引未命中或文本是整句时才回退到上面的 `/api/tts` 流程。
+APPX 播放会优先读 NAS 上的 `profiles.json`：
+- 单词/短语查 `<profile>/word-index.json`；
+- 例句查 `<profile>/examples-index/<首字母>.json`。
+
+命中后直接请求 `<ASSET_BASE>/static/audio/<profile>/<relative>`，完全绕过 API；
+两个索引都未命中，或直连播放失败时，才回退到 `/api/tts` 用 manifest 再解析一次
+（只 302 / 404，不补生成）；仍没有就不播放。
 
 开关：
 

@@ -10,22 +10,15 @@ import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
 import type { TypingDueQuery, TypingHistoryQuery, TypingQueueQuery, TypingSummaryQuery } from '../validation/schemas'
 import {
-  createPracticeArticle,
-  deletePracticeArticle,
   getDueArticleSentences,
   getPracticeArticle,
   listPracticeArticles,
-  previewArticleEdit,
-  submitSentenceAnswer,
-  updatePracticeArticle
+  submitSentenceAnswer
 } from '../services/typing-article.service'
 import {
-  createPracticeList,
-  deletePracticeList,
   getTypingHistory,
   getTypingQueue,
   getTypingSummary,
-  listPracticeLists,
   recordTypingActivity,
   recordTypingSession,
   submitTypingAnswer,
@@ -158,57 +151,12 @@ export async function typingActivityHandler(req: Request, res: Response) {
   }
 }
 
-export async function typingListsHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    const data = await listPracticeLists(learnerId)
-    res.status(200).json({ success: true, data })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
-export async function typingCreateListHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    const { name, text } = req.body as { name?: string; text?: string }
-    const data = await createPracticeList(learnerId, name, text)
-    res.status(201).json({ success: true, data })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
-export async function typingDeleteListHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    await deletePracticeList(learnerId, req.params.id)
-    res.status(200).json({ success: true })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
 export async function typingArticlesHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
     const data = await listPracticeArticles(learnerId)
     res.status(200).json({ success: true, data })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
-export async function typingCreateArticleHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    const data = await createPracticeArticle(learnerId, req.body || {})
-    res.status(201).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)
   }
@@ -225,45 +173,12 @@ export async function typingArticleHandler(req: Request, res: Response) {
   }
 }
 
-export async function typingDeleteArticleHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    await deletePracticeArticle(learnerId, req.params.id)
-    res.status(200).json({ success: true })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
 export async function typingDueArticlesHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
     const { count } = validatedQuery<TypingDueQuery>(res)
     const data = await getDueArticleSentences(learnerId, count)
-    res.status(200).json({ success: true, data })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
-export async function typingUpdateArticleHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    const data = await updatePracticeArticle(learnerId, req.params.id, req.body || {})
-    res.status(200).json({ success: true, data })
-  } catch (error) {
-    sendTypingError(res, error)
-  }
-}
-
-export async function typingPreviewArticleHandler(req: Request, res: Response) {
-  try {
-    const learnerId = studyOrReply(req, res)
-    if (!learnerId) return
-    const data = await previewArticleEdit(learnerId, req.params.id, req.body || {})
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)

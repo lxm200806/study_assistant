@@ -8,11 +8,8 @@ import {
   typingActivityBodySchema,
   typingAnswerBodySchema,
   typingArticleAnswerBodySchema,
-  typingArticleCreateBodySchema,
-  typingArticleUpdateBodySchema,
   typingDueQuerySchema,
   typingHistoryQuerySchema,
-  typingListBodySchema,
   typingMarkBodySchema,
   typingQueueQuerySchema,
   typingSessionBodySchema,
@@ -23,21 +20,14 @@ import {
   typingAnswerHandler,
   typingArticleHandler,
   typingArticlesHandler,
-  typingCreateArticleHandler,
-  typingCreateListHandler,
   typingArticleAnswerHandler,
-  typingDeleteArticleHandler,
-  typingDeleteListHandler,
   typingDueArticlesHandler,
   typingFlushReviewsHandler,
   typingHistoryHandler,
-  typingListsHandler,
   typingMarkHandler,
-  typingPreviewArticleHandler,
   typingQueueHandler,
   typingSessionHandler,
-  typingSummaryHandler,
-  typingUpdateArticleHandler
+  typingSummaryHandler
 } from '../controllers/typing.controller'
 
 const router = Router()
@@ -53,17 +43,11 @@ router.get('/history', ...typingGate, validateQuery(typingHistoryQuerySchema), t
 router.post('/sessions', ...typingGate, validateBody(typingSessionBodySchema), typingSessionHandler)
 router.post('/reviews/flush', ...typingGate, typingFlushReviewsHandler)
 
-router.get('/lists', ...typingGate, typingListsHandler)
-router.post('/lists', ...typingGate, validateBody(typingListBodySchema), typingCreateListHandler)
-router.delete('/lists/:id', ...typingGate, validateParams(idParamsSchema), typingDeleteListHandler)
-
+// 用户自建词单已移除；保留既有词单的练习入口不再暴露。
+// 用户自建文章已移除；只保留内置短文列表、练习与复习。
 router.get('/articles', ...articleGate, typingArticlesHandler)
-router.post('/articles', ...articleGate, validateBody(typingArticleCreateBodySchema), typingCreateArticleHandler)
 router.get('/articles/due', ...articleGate, validateQuery(typingDueQuerySchema), typingDueArticlesHandler)
 router.post('/articles/answer', ...articleGate, validateBody(typingArticleAnswerBodySchema), typingArticleAnswerHandler)
-router.post('/articles/:id/preview', ...articleGate, validateParams(idParamsSchema), validateBody(typingArticleUpdateBodySchema), typingPreviewArticleHandler)
-router.put('/articles/:id', ...articleGate, validateParams(idParamsSchema), validateBody(typingArticleUpdateBodySchema), typingUpdateArticleHandler)
 router.get('/articles/:id', ...articleGate, validateParams(idParamsSchema), typingArticleHandler)
-router.delete('/articles/:id', ...articleGate, validateParams(idParamsSchema), typingDeleteArticleHandler)
 
 export default router

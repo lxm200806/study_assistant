@@ -34,9 +34,9 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | 语文 | `chinese_review_states` | 语文 SM-2 复习状态 |
 | 语文 | `chinese_review_logs` | 语文答题流水 |
 | 拼读 | `learner_word_marks` | 收藏 / 跳过已掌握 / 错词本标记 |
-| 拼读 | `practice_lists` | 自定义练习词表 |
-| 拼读 | `practice_list_items` | 词表条目 |
-| 拼读 | `practice_articles` | 用户短文 |
+| 拼读 | `practice_lists` | 历史：自定义练习词表（功能已移除，仅保留旧数据） |
+| 拼读 | `practice_list_items` | 历史：词表条目 |
+| 拼读 | `practice_articles` | 历史：用户短文（功能已移除，仅保留旧数据） |
 | 拼读 | `article_sentence_cards` | 短文句子的 FSRS 卡片 |
 | 拼读 | `typing_mode_stats` | 键盘练习分模式的 FSRS 状态 |
 | 拼读 | `typing_session_logs` | 键盘练习用时/字数流水 |
@@ -147,7 +147,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `tags` | TEXT[] | 默认空数组 | 标签 |
 | `senseKey` | TEXT | 默认空 | 旧义项键，保留兼容，不再拆义项 |
 | `senseLabel` | TEXT | 默认空 | 旧义项标签 |
-| `ownerLearnerId` | TEXT | 可空，外键 → `Learner.id`，删除时置空 | 学习者自建词条；词书词为空 |
+| `ownerLearnerId` | TEXT | 可空，外键 → `Learner.id`，删除时置空 | 历史学习者自建词条（功能已移除，不再新建）；词书词为空 |
 | `phoneticUk` | TEXT | 可空 | 英音音标 |
 | `phoneticUs` | TEXT | 可空 | 美音音标 |
 | `synonyms` | TEXT | 默认空 | 同义词 |
@@ -542,7 +542,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 ### `practice_lists`
 
-学习者自建的练习词表。
+历史表：学习者自建的练习词表。用户自建词单功能已移除，API 不再创建/读取，仅保留旧数据。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
@@ -557,7 +557,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 ### `practice_list_items`
 
-词表里的每一条。词书里没有的拼写会先写成学习者自建词条，再挂到这里。
+历史表：词表里的每一条。新功能已移除，不再为词书外的拼写创建学习者自建词条。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
@@ -706,4 +706,4 @@ chinese_resources ← chinese_published
 - 语文发布包同步时按 `pointKey` 更新 `chinese_published`，按 `entryKey` 更新 `chinese_entries`。
 - 成语词条的拼音、释义以 `server/data/chinese/raw/idioms/` 下的分卷 JSON 为准，数据库只存发布后的题卡。
 - 键盘拼读的复习状态写 `typing_mode_stats` / `article_sentence_cards`，不要写 `VocabularyStat.writing`。
-- 词书里没有的拼写用 `Vocabulary.ownerLearnerId` 标记为自建词条，不要为同一拼写新增第二行。
+- `Vocabulary.ownerLearnerId` 仅为历史自建词条；用户自建新词功能已移除，不再新建这类行。

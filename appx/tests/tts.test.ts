@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 vi.mock('@/platform/audioAssets', () => ({
-  resolveWordAudioUrl: vi.fn(async () => null)
+  resolveWordAudioUrl: vi.fn(async () => null),
+  resolveExampleAudioUrl: vi.fn(async () => null)
 }))
 
-import { resolveWordAudioUrl } from '@/platform/audioAssets'
+import { resolveExampleAudioUrl, resolveWordAudioUrl } from '@/platform/audioAssets'
 import { buildTtsUrl, speakTts } from '@/platform/tts'
 
 class FakeAudio {
@@ -59,6 +60,8 @@ function installUniMock(succeed = false): FakeAudio[] {
 beforeEach(() => {
   vi.mocked(resolveWordAudioUrl).mockReset()
   vi.mocked(resolveWordAudioUrl).mockResolvedValue(null)
+  vi.mocked(resolveExampleAudioUrl).mockReset()
+  vi.mocked(resolveExampleAudioUrl).mockResolvedValue(null)
 })
 
 afterEach(() => {
@@ -98,7 +101,20 @@ describe('appx tts playback', () => {
     expect(created[0].src).not.toContain('/api/tts')
   })
 
-  it('does not fall back to the API when the direct NAS URL fails', async () => {
+  it('plays a direct NAS example URL without calling the API', async () => {
+    vi.mocked(resolveExampleAudioUrl).mockResolvedValue(
+      'http://nas.local:18090/static/audio/kokoro-us-female-af_heart/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3'
+    )
+    const created = installUniMock(true)
+
+    await speakTts('The kingdom has a kind queen.', 'us')
+
+    expect(created).toHaveLength(1)
+    expect(created[0].src).toContain('/examples/')
+    expect(created[0].src).not.toContain('/api/tts')
+  })
+
+  it('falls back to API resolution when the direct NAS URL fails', async () => {
     vi.mocked(resolveWordAudioUrl).mockResolvedValue(
       'http://nas.local:18090/static/audio/kokoro-us-female-af_heart/words/t/they.mp3'
     )
@@ -107,8 +123,10 @@ describe('appx tts playback', () => {
 
     await expect(speakTts('they', 'us')).resolves.toBeUndefined()
 
-    expect(created).toHaveLength(1)
+    expect(created).toHaveLength(2)
     expect(created[0].src).not.toContain('/api/tts')
+    expect(created[1].src).toContain('/api/tts')
+    expect(created[1].src).not.toContain('local=1')
     expect(warn).toHaveBeenCalled()
   })
 

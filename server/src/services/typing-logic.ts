@@ -209,14 +209,15 @@ export function parseTypingMode(raw: unknown, fallback: TypingMode = 'follow'): 
   return null
 }
 
-export type RejectReason = 'not_english' | 'too_long' | 'empty' | 'limit' | 'save_failed'
+export type RejectReason = 'not_english' | 'too_long' | 'empty' | 'limit' | 'save_failed' | 'not_in_book'
 
 export const REJECT_TEXT: Record<RejectReason, string> = {
   not_english: '不是可用的英文拼写',
   too_long: '超过长度限制',
   empty: '是空的',
   limit: '超过一次可导入的数量',
-  save_failed: '没能写入词库'
+  save_failed: '没能写入词库',
+  not_in_book: '不在词书/词典中'
 }
 
 export interface RejectedToken {

@@ -310,11 +310,6 @@ export const typingSummaryQuerySchema = z.object({
   mode: typingModeSchema.default('follow')
 })
 
-export const typingListBodySchema = z.object({
-  name: z.string().trim().max(40).optional(),
-  text: z.string().trim().min(1, '词表内容不能为空').max(20_000)
-})
-
 export const chatSendBodySchema = z.object({
   content: z.string().trim().min(1, '消息不能为空').max(2_000),
   bookCode: z.string().trim().min(1).max(64).optional(),
@@ -350,18 +345,6 @@ export const typingSessionBodySchema = z.object({
   itemCount: z.coerce.number().int().min(1).max(200),
   correctCount: z.coerce.number().int().min(0).max(200),
   kind: z.enum(['words', 'article'])
-})
-
-export const typingArticleCreateBodySchema = z.object({
-  title: z.string().trim().max(40).optional(),
-  body: z.string().trim().min(1, '短文内容不能为空').max(20_000),
-  translation: z.string().max(20_000).optional()
-})
-
-export const typingArticleUpdateBodySchema = z.object({
-  title: z.string().trim().max(40).optional(),
-  body: z.string().trim().min(1).max(20_000).optional(),
-  translation: z.string().max(20_000).optional()
 })
 
 export const typingArticleAnswerBodySchema = z.object({
@@ -544,15 +527,12 @@ export type RandomCountQuery = z.infer<typeof randomCountQuerySchema>
 export type GlobalMapQuery = z.infer<typeof globalMapQuerySchema>
 export type DueCountQuery = z.infer<typeof dueCountQuerySchema>
 export type TypingSummaryQuery = z.infer<typeof typingSummaryQuerySchema>
-export type TypingListBody = z.infer<typeof typingListBodySchema>
 export type ChatSendBody = z.infer<typeof chatSendBodySchema>
 export type ChatHistoryQuery = z.infer<typeof chatHistoryQuerySchema>
 export type TypingMarkBody = z.infer<typeof typingMarkBodySchema>
 export type TypingActivityBody = z.infer<typeof typingActivityBodySchema>
 export type TypingHistoryQuery = z.infer<typeof typingHistoryQuerySchema>
 export type TypingSessionBody = z.infer<typeof typingSessionBodySchema>
-export type TypingArticleCreateBody = z.infer<typeof typingArticleCreateBodySchema>
-export type TypingArticleUpdateBody = z.infer<typeof typingArticleUpdateBodySchema>
 export type TypingArticleAnswerBody = z.infer<typeof typingArticleAnswerBodySchema>
 export type TypingDueQuery = z.infer<typeof typingDueQuerySchema>
 export type ChineseCourseBody = z.infer<typeof chineseCourseBodySchema>

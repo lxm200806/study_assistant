@@ -709,5 +709,3 @@ export async function recordTypingActivity(learnerId: string, count: number) {
   await recordDailyStudy(learnerId, safe)
   return { recorded: safe }
 }
-
-export { createPracticeList, deletePracticeList, listPracticeLists } from './typing-list.service'

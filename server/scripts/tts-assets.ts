@@ -48,6 +48,8 @@ const USAGE = `
   assets/audio/<profile>/words/<首字母>/<slug>.mp3
   assets/audio/<profile>/examples/<hash前两位>/<hash>.mp3
   assets/audio/<profile>/manifest.json     每次运行后重建的清单/报告
+  assets/audio/<profile>/word-index.json   客户端单词直连索引
+  assets/audio/<profile>/examples-index/   客户端例句直连索引（按首字母分片）
   assets/audio/profiles.json               音色档案快照
 
 说明：
@@ -778,6 +780,29 @@ async function main(): Promise<void> {
     words: wordIndex
   })
   console.log(`word-index：${path.join(profileDir, 'word-index.json')}`)
+
+  // 客户端例句直连索引：按清洗后文本首字母分片，避免一次加载数 MB。
+  const exampleIndexDir = path.join(profileDir, 'examples-index')
+  fs.rmSync(exampleIndexDir, { recursive: true, force: true })
+  const exampleIndexes = new Map<string, Record<string, string>>()
+  for (const item of finalPresentExamples) {
+    const shard = /^[a-z]/.test(item.key) ? item.key[0] : '_'
+    let entries = exampleIndexes.get(shard)
+    if (!entries) {
+      entries = {}
+      exampleIndexes.set(shard, entries)
+    }
+    entries[item.key] = item.relative
+  }
+  for (const [shard, entries] of exampleIndexes) {
+    writeJsonAtomic(path.join(exampleIndexDir, `${shard}.json`), {
+      version: 1,
+      profile: profile.id,
+      shard,
+      entries
+    })
+  }
+  console.log(`examples-index：${exampleIndexDir}（${exampleIndexes.size} 个分片）`)
   console.log(`manifest：${path.join(profileDir, 'manifest.json')}`)
 
   if (orphanWords.length || orphanExamples.length) {

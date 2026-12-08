@@ -58,39 +58,11 @@
           <view v-for="item in articles" :key="item.id" class="article-block">
             <view class="saved-row">
               <text class="saved-name" @tap="startArticle(item.id)">{{ articleLabel(item) }}</text>
-              <text class="saved-edit" @tap="beginEdit(item)">{{ item.builtin ? '改编' : '编辑' }}</text>
-              <text v-if="item.builtin" class="keycap">示例</text>
-              <text v-else class="saved-delete" @tap="removeArticle(item.id)">删除</text>
+              <text v-if="item.dueCount" class="keycap">待复习 {{ item.dueCount }}</text>
             </view>
             <text v-if="item.source" class="hint source-line">{{ item.source }}</text>
           </view>
-          <input
-            class="field"
-            v-model="articleTitle"
-            placeholder="标题"
-            @focus="suspendKeys = true"
-            @blur="suspendKeys = false"
-          />
-          <textarea
-            class="area"
-            v-model="articleBody"
-            placeholder="粘贴英文短文"
-            @focus="suspendKeys = true"
-            @blur="onArticleFieldBlur"
-          />
-          <textarea
-            class="area"
-            v-model="articleTranslation"
-            placeholder="译文，可选。句数一致时会逐句对照"
-            @focus="suspendKeys = true"
-            @blur="onArticleFieldBlur"
-          />
-          <text v-if="editingId" class="hint">没改动的句子会留下复习进度。改过、拆开、合并或删掉的句子会重新开始。</text>
-          <text v-if="editingBuiltin" class="hint">示例原文不会改，保存后成为你自己的一篇。</text>
-          <text v-if="editImpact && editImpact.kept && (editImpact.reset || editImpact.retired)" class="hint">这次会保留 {{ editImpact.kept }} 句的进度，{{ editImpact.reset + editImpact.retired }} 句重新开始。</text>
-          <button class="ghost" @tap="saveArticle">{{ editingId ? '保存修改' : '保存短文' }}</button>
-          <button v-if="editingId" class="ghost" @tap="cancelEdit">取消编辑</button>
-          <button class="ghost" @tap="pickArticleFile">从文件导入</button>
+          <text v-if="articles.length === 0" class="hint">暂无内置短文。</text>
         </view>
       </template>
 
@@ -435,7 +407,6 @@ import {
   loadExamModes,
   shuffleInPlace
 } from './exam-builder'
-import { useTypingArticleEditor } from './useTypingArticleEditor'
 import { useTypingPreferences } from './useTypingPreferences'
 import { useTypingPresentation } from './useTypingPresentation'
 import { useTypingSetupOptions } from './useTypingSetupOptions'
@@ -517,21 +488,6 @@ const typingShowFull = ref(false)
 const committing = ref(false)
 const cardKey = ref(0)
 const wordCoreRef = ref<{ getTypoCount?: () => number } | null>(null)
-
-const {
-  articleTitle,
-  articleBody,
-  articleTranslation,
-  editingId,
-  editingBuiltin,
-  editImpact,
-  beginEdit,
-  cancelEdit,
-  onArticleFieldBlur,
-  saveArticle,
-  removeArticle,
-  pickArticleFile
-} = useTypingArticleEditor({ refreshArticles, suspendKeys })
 
 const {
   shortcuts,
@@ -839,7 +795,8 @@ const REJECT_LABEL: Record<string, string> = {
   not_english: '不是可用的英文拼写',
   too_long: '超过长度限制',
   limit: '超过一次可导入的数量',
-  save_failed: '没能写入词库'
+  save_failed: '没能写入词库',
+  not_in_book: '不在词书/词典中'
 }
 
 function rejectionNote(items?: RejectedToken[]) {
