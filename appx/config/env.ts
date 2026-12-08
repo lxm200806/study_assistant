@@ -5,7 +5,8 @@
  * 后续发布模块（M12）会把它换成构建期配置，避免把局域网地址带进生产包。
  */
 const LAN_API_BASE = 'http://192.168.31.245:3005/api'
-const LAN_ASSET_BASE = 'http://192.168.31.245:5174'
+// 图鉴静态资源：极空间 NAS（Nginx 容器，局域网内可直接访问）
+const LAN_ASSET_BASE = 'http://192.168.31.184:18090'
 const API_BASE_STORAGE_KEY = 'appxApiBase'
 const ASSET_BASE_STORAGE_KEY = 'appxAssetBase'
 
@@ -41,11 +42,8 @@ export function getAssetBaseUrl(): string {
     return trimTrailingSlash(stored)
   }
 
-  let base = LAN_ASSET_BASE
-  // #ifdef H5
-  base = `http://${location.hostname}:5174`
-  // #endif
-  return trimTrailingSlash(base)
+  // 图鉴统一走极空间 NAS；本地 5174 可用 setAssetBaseUrl 覆盖
+  return trimTrailingSlash(LAN_ASSET_BASE)
 }
 
 export function setAssetBaseUrl(value: string): void {
