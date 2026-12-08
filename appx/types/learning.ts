@@ -53,6 +53,13 @@ export interface StudySettings {
   sessionMode: SessionMode
 }
 
+export interface WordExampleItem {
+  en: string
+  zh?: string
+  role?: string
+  source?: string
+}
+
 export interface Vocabulary {
   id: string
   word: string
@@ -60,8 +67,16 @@ export interface Vocabulary {
   phonetic?: string
   englishMeaning?: string
   example?: string
-  senseLabel?: string
+  examples?: string[]
+  exampleItems?: WordExampleItem[]
+  image?: string
   visual?: boolean
+  senseLabel?: string
+  senseKey?: string
+  cefr?: string
+  topics?: string[]
+  tags?: string[]
+  contentType?: string
 }
 
 export interface SessionUnitMeta {
