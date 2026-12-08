@@ -3,8 +3,11 @@
 ## 原则
 
 - **小资源**（图标、键盘音效、必要 JSON）放 `src/static/`，随代码包分发。
-- **大资源**（词光图鉴，4 档 WebP 合计约 0.5GB）放 `assets/atlas/`，**不要**放 `src/static/`，否则会被打进微信小程序和 App 包。
-- `assets/atlas/` **不入 git、不进 dist、不进 Docker 镜像**：生产统一通过 `VITE_ASSET_BASE` 从 CDN/OSS 加载；本地索引由 `npm run atlas:index` 生成。
+- **大资源**（词光图鉴，4 档 WebP 约 0.5GB；词典/例句音频约 2GB）放
+  `assets/atlas/`、`assets/audio/`，**不要**放 `src/static/`，否则会被打进微信小程序和 App 包。
+- `assets/atlas/`、`assets/audio/` **不入 git、不进 dist、不进 Docker 镜像**：
+  图鉴通过 `VITE_ASSET_BASE` 从 CDN/NAS 加载；音频由 `/api/tts` 命中后
+  302 到 `TTS_ASSET_BASE_URL`，字节同样不经过应用服务器。
 - 页面不要手写 `/static/...` 绝对路径，统一走 `src/platform/assets.ts`：
   - `assetUrl(path)`：按平台和 `VITE_ASSET_BASE` 解析资源 URL
   - `tryAssetUrl(path)`：解析失败返回 `null`，用于图鉴占位降级
@@ -17,7 +20,8 @@
 | 图鉴缩略图 | H5 dev 由 Vite 中间件从 `assets/atlas` 提供 `/static/atlas/*`；H5 build 拷到 `dist/build/h5/static/atlas` | 不打包；通过 `VITE_ASSET_BASE` 从 CDN/OSS 加载（按需选 64/128/256/512 档） | 同小程序；后续可做本地缓存 |
 | `word-to-id.json` | 同源 `fetch` 或 CDN | `uni.request`（需配置 request 合法域名） | `uni.request` |
 | 键盘音效 | 本地 `src/static/sound` + `Audio` 池 | 本地 `src/static/sound` + `uni.createInnerAudioContext` 池 | 同小程序 |
-| 单词 TTS | 有道 / 浏览器 TTS / 后端 `/api/tts` | 后端 `/api/tts` + `innerAudioContext` | 后端 `/api/tts` + `innerAudioContext` |
+| 单词音频 | APPX 读 NAS 的 `profiles.json` + `<profile>/word-index.json`，命中后直连 NAS；未命中才走 `/api/tts` | 同左 + `innerAudioContext`（需配置合法域名） | 同左 + `innerAudioContext` |
+| 例句音频 | 后端 `/api/tts`（命中预渲染资产时 302 到 NAS/CDN；没有则 404 不播放，不再实时合成） | 同左 | 同左 |
 | AI 流式聊天 | fetch SSE | `uni.request` chunked | 降级到 `/chat/send` |
 
 ## 环境变量
@@ -26,6 +30,7 @@
 |------|------|
 | `VITE_API_BASE` | API 根地址。H5 默认同源 `/api`；小程序/App 必须配置 |
 | `VITE_ASSET_BASE` | 大资源 CDN/OSS 根地址，例如 `https://cdn.example.com/study`。小程序/App/生产 H5 必须配置 |
+| `TTS_ASSET_BASE_URL` | **服务端**变量（不是 Vite）：音频静态根地址，例如 `http://192.168.31.184:18090/static/audio`。设置后 `/api/tts` 命中资产返回 302；不设置则 API 直接流式返回 |
 | `ATLAS_COPY_TO_H5` | 本地离线构建开关：设为 `1` 且未配置 `VITE_ASSET_BASE` 时，H5 构建把 `assets/atlas` 拷到 `dist/build/h5/static/atlas`；默认不拷贝 |
 
 Vite 只把 `VITE_*` 变量注入客户端。示例（不要提交真实密钥；这些变量本身是公开的）：
@@ -83,15 +88,17 @@ npm run dev:app:lan
 
 ## 自托管到 NAS（极空间 / Docker）
 
-`deploy/atlas/` 提供了可直接使用的模板：
+`deploy/atlas/` 提供了可直接使用的模板（同一个 Nginx 容器同时服务图鉴和音频）：
 
-- `compose.yaml` + `nginx.conf`：Nginx 只读分发，默认宿主机 `8090` 端口，图片缓存 7 天、索引 10 分钟
+- `compose.yaml` + `nginx.conf`：Nginx 只读分发 `/static/atlas/` 和 `/static/audio/`，
+  默认宿主机 `8090` 端口，图片/音频缓存 7 天、索引 10 分钟
 - `compose.https.yaml` + `Caddyfile.example`：需要 HTTPS（小程序正式版）时用 Caddy 自动申请证书
-- `README.md`：上传（SMB + robocopy）、端口转发、验证、前端指向的完整步骤
+- `README.md`：上传（SMB / tar）、端口转发、验证、前端指向的完整步骤
 
-目录约定：把 `assets/atlas` 内容挂到容器 `/srv/static/atlas`，对外就是 `/static/atlas/<size>/<id>.webp`。
-`VITE_ASSET_BASE` 填 NAS 的对外地址（如 `http://<公网IP>:18080` 或 `https://cdn.example.com`）。
-图鉴目录已在 `.gitignore` 中排除，不会被误提交。
+目录约定：把 `assets/atlas` 挂到 `/srv/static/atlas`、`assets/audio` 挂到
+`/srv/static/audio`。`VITE_ASSET_BASE` 填 NAS 的对外地址（如
+`http://<公网IP>:18080`），服务端 `TTS_ASSET_BASE_URL` 填
+`http://<公网IP>:18080/static/audio`。两个目录都已在 `.gitignore` 中排除。
 
 ## 微信小程序
 

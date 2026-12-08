@@ -24,6 +24,14 @@ cdn.example.com {
         file_server
     }
 
+    # 词典/例句音频
+    handle /static/audio/* {
+        header Access-Control-Allow-Origin "*"
+        header Cache-Control "public, max-age=604800"
+        header X-Content-Type-Options "nosniff"
+        file_server
+    }
+
     handle {
         respond 404
     }

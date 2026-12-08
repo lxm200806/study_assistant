@@ -38,7 +38,9 @@
         "appx:test": "vitest run --config appx/vitest.config.ts",
         "appx:e2e": "playwright test --config playwright.appx.config.ts",
         "appx:assets": "node scripts/appx-assets.mjs",
-        "atlas:index": "node scripts/build-atlas-index.mjs"
+        "atlas:index": "node scripts/build-atlas-index.mjs",
+        "compress:atlas": "node assets/compress-atlas.mjs",
+        "compress:audio": "node assets/compress-audio.mjs"
     },
     "dependencies": {
         "@dcloudio/uni-app": "3.0.0-4020420240722001",

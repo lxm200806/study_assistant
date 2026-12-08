@@ -12,6 +12,7 @@ import {
   getAudioProfile,
   listAudioProfiles,
   prepareAssetText,
+  wordSynthesisOverride,
   type AudioProfile
 } from '../src/services/audio-assets'
 import { synthesizeLocalAudio } from '../src/services/tts-local'
@@ -25,7 +26,7 @@ const KOKORO_SECONDS_PER_WORD = 0.65
 const KOKORO_SECONDS_PER_EXAMPLE = 1.1
 
 const USAGE = `
-词典音频资产生成（senses 单词 + 例句 → data/audio/<profile>）
+词典音频资产生成（senses 单词 + 例句 → assets/audio/<profile>）
 
 用法：
   npm run tts:assets -- [options]
@@ -39,19 +40,19 @@ const USAGE = `
   --manifest-only              只扫描目录并重建 manifest，不生成音频
   --force                      已有音频也重新生成
   --retry <n>                  单条失败重试次数，默认 ${DEFAULT_RETRY}
-  --asset-dir <dir>            资产根目录，默认 TTS_ASSET_DIR 或 server/data/audio
+  --asset-dir <dir>            资产根目录，默认 TTS_ASSET_DIR 或 assets/audio
   --verbose                    每条都打印进度
   --help                       显示帮助
 
 目录：
-  data/audio/<profile>/words/<首字母>/<slug>.mp3
-  data/audio/<profile>/examples/<hash前两位>/<hash>.mp3
-  data/audio/<profile>/manifest.json     每次运行后重建的清单/报告
-  data/audio/profiles.json               音色档案快照
+  assets/audio/<profile>/words/<首字母>/<slug>.mp3
+  assets/audio/<profile>/examples/<hash前两位>/<hash>.mp3
+  assets/audio/<profile>/manifest.json     每次运行后重建的清单/报告
+  assets/audio/profiles.json               音色档案快照
 
 说明：
   - 直接调用 tts-service sidecar（默认 http://127.0.0.1:8020）。
-  - /api/tts 会优先读取本资产库；没有命中再走旧 tts-cache / 实时合成。
+  - /api/tts 只读取本资产库；没有命中直接 404，不再实时合成。
   - 例句按清洗后的文本哈希命名，最长 ${ASSET_EXAMPLE_MAX_CHARS} 字符（与 /api/tts 查询上限一致）。
   - 目录是“有没有音频”的权威来源；manifest 只是清单和审计。
   - H5 女声短词仍直接走有道，资产库主要服务 App/小程序、男声和 native 路径。
@@ -464,7 +465,12 @@ async function main(): Promise<void> {
         continue
       }
       plannedPaths.add(item.relative)
-      jobs.push({ kind: 'words', text: item.text, relative: item.relative, label: item.word })
+      jobs.push({
+        kind: 'words',
+        text: wordSynthesisOverride(item.word) ?? item.text,
+        relative: item.relative,
+        label: item.word
+      })
       plannedWords += 1
     }
   }
@@ -754,6 +760,24 @@ async function main(): Promise<void> {
 
   writeJsonAtomic(path.join(options.assetDir, 'profiles.json'), listAudioProfiles())
   writeJsonAtomic(path.join(profileDir, 'manifest.json'), manifest)
+
+  // 客户端单词直连 NAS 的轻量索引：单词 → 相对路径。
+  // 只收单词/短语，不包含例句；例句仍由 /api/tts 解析 hash。
+  // 路径与 manifest 保持同一来源，重新生成后自动更新。
+  const wordIndex: Record<string, string> = {}
+  for (const item of finalPresentWords) {
+    wordIndex[item.word] = item.relative
+    const lower = item.word.trim().toLowerCase().replace(/\s+/g, ' ')
+    if (lower.length > 0 && wordIndex[lower] == null) {
+      wordIndex[lower] = item.relative
+    }
+  }
+  writeJsonAtomic(path.join(profileDir, 'word-index.json'), {
+    version: 1,
+    profile: profile.id,
+    words: wordIndex
+  })
+  console.log(`word-index：${path.join(profileDir, 'word-index.json')}`)
   console.log(`manifest：${path.join(profileDir, 'manifest.json')}`)
 
   if (orphanWords.length || orphanExamples.length) {

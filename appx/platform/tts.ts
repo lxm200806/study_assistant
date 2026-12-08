@@ -1,5 +1,6 @@
 import { getApiBaseUrl } from '@/config/env'
 import { getAuthToken } from '@/services/client'
+import { resolveWordAudioUrl } from '@/platform/audioAssets'
 
 let activeAudio: any = null
 let generation = 0
@@ -59,17 +60,17 @@ export function stopTts(): void {
   }
 }
 
-export function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promise<void> {
-  stopTts()
-  if (text.trim().length === 0) return Promise.resolve()
-  if (!isTtsSupported()) return Promise.reject(new Error('当前环境不支持发音'))
-
-  const token = ++generation
-  const audio = uni.createInnerAudioContext()
-  activeAudio = audio
-  audio.src = buildTtsUrl(text, { accent })
-
+function playTtsUrl(url: string, token: number): Promise<void> {
   return new Promise<void>((resolve, reject) => {
+    if (token !== generation) {
+      resolve()
+      return
+    }
+
+    const audio = uni.createInnerAudioContext()
+    activeAudio = audio
+    audio.src = url
+
     let settled = false
     const finish = (error?: Error) => {
       if (settled) return
@@ -99,4 +100,41 @@ export function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promise<void
       finish(error instanceof Error ? error : new Error('发音播放失败'))
     }
   })
+}
+
+export async function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promise<void> {
+  stopTts()
+  if (text.trim().length === 0) return
+  if (!isTtsSupported()) throw new Error('当前环境不支持发音')
+
+  const token = ++generation
+
+  // 单词/短语优先直连 NAS，完全绕过 API；加载失败/未命中返回 null。
+  let directUrl: string | null = null
+  try {
+    directUrl = await resolveWordAudioUrl(text, accent)
+  } catch {
+    directUrl = null
+  }
+  if (token !== generation) return
+
+  if (directUrl != null) {
+    try {
+      await playTtsUrl(directUrl, token)
+    } catch {
+      if (token !== generation) return
+      // NAS 没命中或播放失败：直接不播放，不在服务端补生成。
+      console.warn('[tts] word audio unavailable, skip playback:', text)
+    }
+    return
+  }
+
+  // 句子或本地索引未命中：走 API 302（例句 hash 在服务端解析）。
+  try {
+    await playTtsUrl(buildTtsUrl(text, { accent }), token)
+  } catch {
+    if (token !== generation) return
+    // NAS/API 没有音频：不播放，不在服务端补生成。
+    console.warn('[tts] audio unavailable, skip playback:', text)
+  }
 }

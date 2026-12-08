@@ -4372,7 +4372,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** 文本转语音 */
+        /** 预渲染音频 */
         get: {
             parameters: {
                 query: {
@@ -4386,7 +4386,7 @@ export interface paths {
             };
             requestBody?: never;
             responses: {
-                /** @description MP3 音频 */
+                /** @description MP3 音频（未配置外部静态地址时本地流式返回） */
                 200: {
                     headers: {
                         [name: string]: unknown;
@@ -4395,8 +4395,22 @@ export interface paths {
                         "audio/mpeg": string;
                     };
                 };
+                /** @description 命中外部静态音频（NAS/CDN）时重定向 */
+                302: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
                 /** @description 请求参数不正确 */
                 400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 没有预渲染音频（不播放，不再实时合成） */
+                404: {
                     headers: {
                         [name: string]: unknown;
                     };

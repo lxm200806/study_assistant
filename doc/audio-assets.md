@@ -1,7 +1,10 @@
 # 音频资产库（词典 / 例句）
 
-预渲染的单词和例句音频独立存放在 `server/data/audio/`，不再依赖按需生成的
-`tts-cache`。`/api/tts` 会**优先命中资产库**，没有才回退到旧缓存或实时合成。
+预渲染的单词和例句音频独立存放在 `assets/audio/`（和 `assets/atlas` 同级），
+不再依赖按需生成的 `tts-cache`。`/api/tts` **只提供预渲染资产**：配置
+`TTS_ASSET_BASE_URL` 时命中资产返回 302，音频字节由极空间/NAS 或 CDN 直接提供；
+未配置时（本地开发）流式返回本地资产；没有资产则直接 404，**不再在请求链路里
+实时合成**。需要新音频时离线跑 `tts:assets` 批量生成。
 
 引擎仍然只有一个：`tts-service/`（Kokoro / Qwen3-TTS sidecar，默认 8020）。
 资产库只是生成、命名、清单和读取约定，不是第二个 TTS 服务。
@@ -9,20 +12,26 @@
 ## 目录结构
 
 ```
-server/data/audio/
+assets/audio/
   profiles.json                         # 音色档案快照（源文件在 server/src/data/audio-profiles.json）
   kokoro-us-female-af_heart/            # 一个音色包
     words/a/apple.mp3                   # 单词：首字母分片 + 可读 slug
     words/a/a_box_of.mp3
     examples/66/667da0...mp3            # 例句：文本 sha256 前 32 位，按前两位分片
     manifest.json                       # 每次生成后重建的清单/报告
+    word-index.json                     # 单词 → 相对路径，客户端直连 NAS 用（每次生成后重建）
 ```
 
 - **第一维是音色档案**：生成、换音色、打包、上传、备份都按音色包操作。
 - **第二维是内容类型**：`words` / `examples`，以后可加 `articles`。
 - **文件名**：单词用可读 slug（空格→`_`，保留 `'`；有损转换时追加短 hash），
   例句/短文用文本 hash；清单里记录原文，方便检索。
-- 目录是“有没有音频”的权威来源；`manifest.json` 只是报告，不在请求时读取。
+- 目录是“有没有音频”的权威来源；`manifest.json` 默认只是报告。配置
+  `TTS_ASSET_BASE_URL` 后，API 会把 manifest 当轻量索引（按 mtime 缓存），
+  用来判断该不该 302 到外部静态地址；本地有文件但 manifest 过期时仍会检查文件。
+- `word-index.json` 是给客户端用的精简索引（约 440KB）：APPX 启动时从 NAS
+  加载 `profiles.json` + 该文件，单词/短语直接拼 NAS URL 播放，不再经过 API；
+  例句仍由 `/api/tts` 解析 hash。索引随 `tts:assets --manifest-only` 重建。
 
 ## 音色档案
 
@@ -44,7 +53,8 @@ server/data/audio/
 - 新增人物音色 = 新增一个 profile，然后
   `npm run tts:assets -- --profile <id>`。
 - 服务端按 `accent + gender` 找**第一个**匹配的 profile。当前只有 us/female；
-  uk/male 等请求会继续走旧缓存/实时合成。
+  uk/male 等没有 profile 的请求会直接 404（APPX 不播放），需要先新增 profile
+  并生成资产。
 - 资产跟 profile 绑定：即使 `TTS_LOCAL_VOICE_*` 改了，只要 profile 存在，
   `/api/tts` 仍会返回该 profile 生成的文件。换音色请新增 profile 并调整顺序，
   或先关闭资产库（见下）。
@@ -77,7 +87,7 @@ npm run tts:assets -- --kind words --word apple --force
 - 词表来自 `server/data/sources/senses/*.json`（约 1.12 万词）；
   例句来自每条释义的 `sentences[].en`（去重后约 2.32 万条）。
 - 例句按清洗后的文本（最长 200 字符，与 `/api/tts` 查询上限一致）做 key；
-  统一小写 + 折叠空白。应用请求的文本清洗后必须一致才会命中，否则回退实时合成。
+  统一小写 + 折叠空白。应用请求的文本清洗后必须一致才会命中，否则 404（不播放）。
 - 跳过 3 个无法正确发音的词：`a`、`i`（不足 2 个字母）、`café`（非 ASCII 字母）；
   例句里同样无法正确清洗的会记录在 manifest 的 `unsupported.examples`。
 - 串行调用 sidecar。实测 20 条（10 词 + 10 例句）约 10 秒；单词约 0.5 秒，
@@ -86,21 +96,67 @@ npm run tts:assets -- --kind words --word apple --force
 - 生成被中断、目录里有新文件但 manifest 没更新时，用
   `npm run tts:assets -- --manifest-only` 只扫描目录并重建 manifest，不生成音频。
 
+## 质检
+
+生成后跑一遍信号级检查（需要 `ffmpeg` 在 PATH 中）：
+
+```bash
+cd server
+npm run tts:audit -- --kind words
+npm run tts:audit -- --kind examples --concurrency 12
+```
+
+每个文件解码成 PCM 后检查：结尾是否还有能量（`truncated`，通常是合成被截断）、
+语音时长是否过短/过长、开头静音是否过长、是否空文件或无法解码、是否削波。
+报告默认写到 `server/data/audio-reports/`（gitignored），摘要会列出最可疑的条目；
+`--top N` 控制条数，`--limit N` 可先小样本试跑，`--since <ISO时间>` 只检查这次
+新生成的文件（增量复检，例如用 manifest 的 `lastRun.startedAt`）。
+
+已知 Kokoro 对孤立小写词 `they`、缩写 `mm` 会截断或读错。`tts-assets.ts` 里的
+`WORD_SYNTHESIS_OVERRIDES` 只替换送去合成的文本（`They`、`M.M.`），资产路径和
+查询 key 仍是原单词。修复后强制重生成并复检：
+
+```bash
+npm run tts:assets -- --kind words --word they,mm --force
+npm run tts:audit -- --kind words --top 10
+```
+
+也可以直接按报告修复。默认只处理确定性故障（`truncated` / `empty` /
+`decode-error` / `clipped`）；`too-short`、`too-long`、`long-lead` 可能只是短词或
+短语的正常特征，需要检查后加 `--all-flags` 或 `--flags` 显式选择：
+
+```bash
+npm run tts:repair -- --report data/audio-reports/<report>.json --dry-run
+npm run tts:repair -- --report data/audio-reports/<report>.json
+```
+
+`GET /api/tts` 对音频返回 `Cache-Control: immutable`，同一 token 会话内客户端可能
+继续使用旧缓存；重新生成后如果用户仍听到旧音频，需要刷新 token 或给 URL 加版本参数。
+
 ## 服务端查找顺序
 
 `GET /api/tts?word=...&accent=us&gender=female`：
 
-1. `data/audio/<profile>/words/...`（单词）
-2. `data/audio/<profile>/examples/...`（例句哈希）
-3. 旧 `data/tts-cache`（edge 或 local 缓存）
-4. 实时合成并写缓存
+1. 配置 `TTS_ASSET_BASE_URL`：命中预渲染资产 → 302 到
+   `<TTS_ASSET_BASE_URL>/<profile>/<relative>`，API 不读取/传输音频文件。
+2. 未配置 `TTS_ASSET_BASE_URL`（本地开发）：命中预渲染资产 → 流式返回本地文件。
+3. 没有命中 → **404**，不再读取 `tts-cache`、也不再实时合成。
+
+APPX 在单词直连或 API 播放失败时**不播放**，不会请求服务端补生成。
+`tts-cache` 和 sidecar 实时合成仍可用于离线生成工具，但不在 `/api/tts` 请求链路里。
+
+APPX 的单词播放会优先读 NAS 上的 `profiles.json` 和
+`<profile>/word-index.json`，命中就直接请求
+`<ASSET_BASE>/static/audio/<profile>/<relative>`，完全绕过 API；
+索引未命中或文本是整句时才回退到上面的 `/api/tts` 流程。
 
 开关：
 
 | 环境变量 | 说明 |
 |---|---|
 | `TTS_ASSET_LIBRARY` | `off` / `false` / `0` 关闭资产读取；默认开启 |
-| `TTS_ASSET_DIR` | 资产根目录，默认 `server/data/audio` |
+| `TTS_ASSET_DIR` | 资产根目录，默认 `assets/audio`（生产容器通常是 `/app/data/audio`） |
+| `TTS_ASSET_BASE_URL` | 外部静态根地址，如 `http://192.168.31.184:18090/static/audio`；设置后命中资产走 302 |
 
 资产命中与 `TTS_PROVIDER` 无关：即使服务端是 `edge`，也会优先返回预渲染音频。
 H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/tts`（资产库 → 缓存 →
@@ -122,11 +178,14 @@ H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/
 
 ## 部署与缓存
 
-- `server/data/audio/` 已 gitignore，需要单独同步。生产 compose 已加
+- `assets/audio/` 已 gitignore，需要单独同步。生产 compose 已加
   `audio_assets` 卷（`/app/data/audio`）；本地生成后可 `docker cp` 进卷，或把卷
-  改成宿主目录挂载。
+  改成宿主目录挂载。API 若只做 302，也可以只同步 `manifest.json`，不复制 2GB 音频。
+- 极空间/NAS 静态分发：见 `deploy/atlas/`（同一 Nginx 容器同时服务
+  `/static/atlas/` 和 `/static/audio/`）。
 - 资产库不在 `tts-cache` 里，**不受 `TTS_CACHE_MAX_FILES` 清理影响**。
-- 长期资产统一用 `tts:assets`；未命中的请求在 `TTS_PROVIDER=local` 下实时合成并写缓存。
+- 长期资产统一用 `tts:assets`；`/api/tts` 未命中直接 404，不再实时合成。
+  新内容需要先离线生成并同步到 NAS。
 
 ### 发布（打包 / docker cp / rsync）
 
@@ -136,7 +195,7 @@ H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/
 # 只校验 + 打印计划，不写文件
 npm run publish:audio -- --dry-run
 
-# 生成发布包：server/data/audio-releases/<profile>-<ts>.tar.gz
+# 生成发布包：server/data/audio-releases/<profile>-<ts>.tar.gz（源：assets/audio）
 # 同时写 .sha256 和 .release.json
 npm run publish:audio
 
@@ -153,7 +212,8 @@ npm run publish:audio -- --rsync user@host:/srv/study-assistant/audio
   等生成结束后重跑，或先 `--manifest-only` 重建 manifest。确需强制打包加 `--allow-orphans`。
 - 允许部分发布（manifest 里 `missing > 0`），但会提示；适合先试一个音色包。
 - `docker cp` / `rsync` **不会删除**目标端旧文件；换音色/重生成后如需清理，手动处理，避免误删。
-- 发布包根目录包含 `profiles.json` + 音色包目录，解压到服务器的 `data/audio` 即可。
+- 发布包根目录包含 `profiles.json` + 音色包目录，解压到服务器的 `data/audio`
+  （或 `TTS_ASSET_DIR` 指向的目录）即可。
 - `--checksums` 会额外生成逐文件 sha256（大库较慢，通常不需要）。
-- 现在不上 MinIO：本地卷 + 一条发布命令即可。以后多实例/CDN 时再加 S3/MinIO 适配器，
-  `/api/tts` 走 302 或直接 CDN URL，不让音频经过 Node。
+- 对外分发优先用 `TTS_ASSET_BASE_URL` + `/api/tts` 302：音频字节不经过 Node，
+  API 只保留 manifest 或整库做命中判断。极空间部署见 `deploy/atlas/README.md`。

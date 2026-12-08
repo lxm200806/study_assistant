@@ -1,9 +1,12 @@
-# 词光图鉴自托管（极空间 / NAS Docker）
+# 词光图鉴 / 词典音频自托管（极空间 / NAS Docker）
 
-把 `assets/atlas`（4 档 WebP + 索引）放到极空间，用 Nginx 容器做只读静态分发，
-再通过路由器端口转发对外提供，前端用 `VITE_ASSET_BASE` 指向它。
+把 `assets/atlas`（4 档 WebP + 索引）和 `assets/audio`（预渲染单词/例句 MP3）
+放到极空间，用同一个 Nginx 容器做只读静态分发，再通过路由器端口转发对外提供。
+图鉴由前端 `VITE_ASSET_BASE` 直接加载；音频由 API 命中后 302 到
+`TTS_ASSET_BASE_URL`，字节不再经过应用服务器。
 
-> 图鉴目录不入 git：`assets/atlas/` 与 `deploy/atlas/atlas/` 都已加入 `.gitignore`。
+> 两个目录都不入 git：`assets/atlas/`、`assets/audio/` 与 `deploy/atlas/atlas|audio/`
+> 都已加入 `.gitignore`。
 
 ## 目录结构
 
@@ -13,12 +16,17 @@ deploy/atlas/
 ├── nginx.conf
 ├── compose.https.yaml    # 可选：HTTPS，Caddy 自动证书
 ├── Caddyfile.example     # 复制为 Caddyfile 并改域名
-└── atlas/                # 图鉴文件（本机可放这里，或使用 NAS 绝对路径）
-    ├── 64/
-    ├── 128/
-    ├── 256/
-    ├── 512/
-    └── word-to-id.json
+├── atlas/                # 图鉴文件（本机可放这里，或使用 NAS 绝对路径）
+│   ├── 64/
+│   ├── 128/
+│   ├── 256/
+│   ├── 512/
+│   └── word-to-id.json
+└── audio/                # 音频资产（同样可改用 NAS 绝对路径）
+    └── kokoro-us-female-af_heart/
+        ├── words/
+        ├── examples/
+        └── manifest.json
 ```
 
 图片有增删后，先在仓库根目录重新生成索引：
@@ -29,22 +37,44 @@ npm run atlas:index
 
 ## 1. 上传到极空间
 
-4.6 万个小文件不要用网页/App 上传，用同局域网 SMB + robocopy：
+4.6 万个图鉴小文件不要用网页/App 上传，用同局域网 SMB + robocopy：
 
 ```bat
 robocopy "D:\lixm\study_assistant\assets\atlas" "\\192.168.31.x\study-atlas\atlas" /MIR /MT:16 /R:2 /W:2
 ```
 
-极空间文件管理里先建共享目录（如 `study-atlas`）并开启 SMB。
-最终 NAS 路径示例：`/vol1/1000/docker/study-atlas/atlas/...`（以极空间 Docker 界面显示为准）。
+音频库约 2GB、3.5 万个小文件，建议先打包再上传。仓库根目录提供一键脚本：
+
+```bash
+npm run compress:atlas   # 生成 assets/atlas-<时间戳>.tar.gz
+npm run compress:audio   # 生成 assets/audio-<时间戳>.tar（MP3 已压缩，默认不再 gzip）
+```
+
+Windows 下也可以直接双击 `assets\compress-atlas.bat` / `assets\compress-audio.bat`
+（结束后窗口会停住；`--out` 等参数仍可从命令行传给 bat）。
+
+然后上传并解压（以实际生成的文件名为准）：
+
+```bash
+scp assets/audio-<时间戳>.tar lixm@192.168.31.x:/tmp/
+# NAS 上：
+mkdir -p /vol1/1000/docker/study-assets/audio
+tar -C /vol1/1000/docker/study-assets/audio --strip-components=1 -xf /tmp/audio-<时间戳>.tar
+```
+
+极空间文件管理里先建共享目录（如 `study-assets`）并开启 SMB。
+最终 NAS 路径示例：`/vol1/1000/docker/study-assets/atlas|audio/...`
+（以极空间 Docker 界面显示为准）。
 
 ## 2. 启动容器
 
 在极空间 Docker 的 Compose 项目里，把 `compose.yaml` 和 `nginx.conf` 放好，
-并把 `ATLAS_DIR` 改成实际路径：
+并把 `ATLAS_DIR` / `AUDIO_DIR` 改成实际路径：
 
 ```bash
-ATLAS_DIR=/vol1/1000/docker/study-atlas/atlas docker compose -f compose.yaml up -d
+ATLAS_DIR=/vol1/1000/docker/study-assets/atlas \
+AUDIO_DIR=/vol1/1000/docker/study-assets/audio \
+docker compose -f compose.yaml up -d
 ```
 
 或直接在极空间 Docker 界面里新建项目、粘贴 compose 内容，修改挂载路径。
@@ -54,6 +84,7 @@ ATLAS_DIR=/vol1/1000/docker/study-atlas/atlas docker compose -f compose.yaml up 
 ```bash
 curl -I http://192.168.31.x:8090/static/atlas/512/abandon.webp
 curl -o /dev/null -w "%{http_code}\n" http://192.168.31.x:8090/static/atlas/word-to-id.json
+curl -o /dev/null -w "%{http_code}\n" http://192.168.31.x:8090/static/audio/kokoro-us-female-af_heart/words/t/they.mp3
 ```
 
 ## 3. 端口转发
@@ -80,6 +111,7 @@ Cloudflare Tunnel 或极空间自带远程访问。
 | 旧 H5 构建 | `VITE_ASSET_BASE=http://<公网IP>:18080 npm run build:h5` |
 | 生产 Docker | `.env.prod` 设 `VITE_ASSET_BASE=http://<公网IP>:18080` 后重新构建 web 镜像 |
 | APPX Web/MP/App | 改 `appx/config/env.ts` 的 `LAN_ASSET_BASE`，或运行时覆盖 storage key `appxAssetBase` |
+| API 音频重定向 | `server/.env` / `.env.prod` 设 `TTS_ASSET_BASE_URL=http(s)://<域名或NAS>:<端口>/static/audio`；命中预渲染音频时 API 返回 302，音频直连 NAS |
 | 微信开发者工具 | 详情 → 本地设置 → 勾选「不校验合法域名」（仅开发/测试） |
 
 访问路径约定：
@@ -87,7 +119,11 @@ Cloudflare Tunnel 或极空间自带远程访问。
 ```text
 <VITE_ASSET_BASE>/static/atlas/word-to-id.json
 <VITE_ASSET_BASE>/static/atlas/<64|128|256|512>/<id>.webp
+<TTS_ASSET_BASE_URL>/<profile>/words|examples/...
 ```
+
+`TTS_ASSET_BASE_URL` 也建议配置到微信后台的 request/downloadFile 合法域名；
+H5 若页面是 HTTPS，音频地址也必须是 HTTPS。
 
 ## 5. HTTPS（小程序正式版必须）
 
@@ -98,14 +134,19 @@ Cloudflare Tunnel 或极空间自带远程访问。
 3. 启动：
 
 ```bash
-ATLAS_DIR=/vol1/1000/docker/study-atlas/atlas docker compose -f compose.https.yaml up -d
+ATLAS_DIR=/vol1/1000/docker/study-assets/atlas \
+AUDIO_DIR=/vol1/1000/docker/study-assets/audio \
+docker compose -f compose.https.yaml up -d
 ```
 
-Caddy 自动申请/续期证书；之后 `VITE_ASSET_BASE=https://cdn.example.com`。
+Caddy 自动申请/续期证书；之后
+`VITE_ASSET_BASE=https://cdn.example.com`、
+`TTS_ASSET_BASE_URL=https://cdn.example.com/static/audio`。
 
 ## 注意
 
-- 容器只读挂载图鉴，只暴露 `/static/atlas/`，其它路径 404。
-- 索引 `word-to-id.json` 缓存 10 分钟，图片缓存 7 天；更新图片后重新生成索引并同步。
+- 容器只读挂载图鉴和音频，只暴露 `/static/atlas/`、`/static/audio/`，其它路径 404。
+- 索引 `word-to-id.json`、`profiles.json`、`word-index.json` 缓存 10 分钟，
+  图片和音频缓存 7 天；更新资源后重新生成/同步。
 - 如果 H5 站点是 HTTPS，资产也必须是 HTTPS，否则浏览器按混合内容拦截。
 - 公网 HTTP 仅用于开发/内测，正式发布走 HTTPS 域名。

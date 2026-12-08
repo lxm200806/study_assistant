@@ -9,14 +9,17 @@
 | **Kokoro-82M** | 默认本地英文音色，CPU 可跑 | 2–4 核 CPU，约 300MB 权重 | Apache 2.0 |
 | **Qwen3-TTS**（0.6B/1.7B CustomVoice） | 更高音质、中英统一音色 | NVIDIA GPU，1.7B 约 6–8GB 显存 | Apache 2.0 |
 
-Node API 默认仍使用 `edge`（Edge TTS + 有道/HaiCi）；设置 `TTS_PROVIDER=local` 后，`/api/tts` 改为调用 sidecar。前端接口、鉴权、限流、缓存目录都不变。
+> **注意**：`/api/tts` 现在只提供预渲染资产：命中时 302 到 NAS/CDN（或本地开发时
+> 流式返回文件），没有资产直接 404，**不再在请求链路调用 sidecar 实时合成**。
+> 本目录的 sidecar 和 `TTS_PROVIDER` / `tts-cache` 说明保留给离线批量生成
+> （`tts:assets`、`tts:pregenerate`）；APPX 播放失败不会触发服务端补生成。
 
 ```
-浏览器/App → GET /api/tts?word=... → Express tts.service
-                                      ├─ TTS_PROVIDER=edge  → 有道/HaiCi/Edge（现状）
-                                      └─ TTS_PROVIDER=local → POST http://tts:8020/v1/audio/speech
-                                                                 → Kokoro / Qwen3-TTS
-                                      → 写入 server/data/tts-cache → 返回 audio/mpeg
+离线生成（tts:assets）：
+  批量脚本 → sidecar /v1/audio/speech → assets/audio/<profile>/...
+
+请求时（/api/tts）：
+  命中资产 → 302 NAS / 本地流式；未命中 → 404
 ```
 
 sidecar **只在内网暴露**，不经过 Nginx；生产 compose 使用 `--profile tts` 启动。
@@ -110,17 +113,14 @@ TTS_FALLBACK_TO_EDGE=false
 TTS_ASSET_LIBRARY=on
 ```
 
-- `/api/tts` 先查资产库；没命中用**同一个 voice** 实时合成并写 `tts-cache`。
-- `server/src/data/audio-profiles.json` 里的 `voice` 对对应 accent/gender 是权威值：
-  即使 `TTS_LOCAL_VOICE_*` 改错，资产库和实时合成都用 profile 的 voice。
-- H5 的短词、≤200 字符例句和按 ≤120 字符切块的短文/段落都已改为后端优先；
-  有道/浏览器 `speechSynthesis` 只在后端不可用时降级兜底（音色可能不同）。
-- 长文首次未命中会实时合成，可能有段间延迟；等 asset/cache 覆盖后会更快。
-- H5 现在会频繁请求 `/api/tts`，默认限流已调到 120 次/分钟、3000 次/小时/用户；
-  可用 `RATE_LIMIT_TTS_MINUTE_MAX` / `RATE_LIMIT_TTS_HOUR_MAX` 覆盖。
-- 目前资产库只配置了 us/female（af_heart）。前端保留英/美切换、去掉男/女切换：
-  美音命中资产库；英音故意走 tts-cache/实时合成（`bf_emma`），用于验证缓存。
-  以后新增 uk profile 后，英音也会优先命中资产。
+- `server/src/data/audio-profiles.json` 里的 `voice` 对对应 accent/gender 是权威值，
+  离线生成和请求命中都按 profile 的 voice 走。
+- 这些 `TTS_PROVIDER` / `TTS_LOCAL_*` 变量现在只影响离线生成脚本；
+  `/api/tts` 不再实时合成，未命中直接 404。
+- 目前资产库只配置了 us/female（af_heart）。新增 uk/male 需要新增 profile 并通过
+  `tts:assets` 生成资产；否则 `/api/tts` 返回 404。
+- `/api/tts` 限流仍保留，默认 120 次/分钟、3000 次/小时/用户；可用
+  `RATE_LIMIT_TTS_MINUTE_MAX` / `RATE_LIMIT_TTS_HOUR_MAX` 覆盖。
 
 ## 切换到 Qwen3-TTS（GPU）
 
@@ -215,17 +215,16 @@ npm run tts:pregenerate -- --source words --book pep-g3a-2024
 npm run tts:pregenerate -- --source all --accent us --gender female
 ```
 
-- `words`：直接调用 `/api/tts` 同一套服务，预热 `server/data/tts-cache`。
+- `words` 的 cache 预热路径已不再被 `/api/tts` 读取；新单词请用 `tts:assets` 生成正式资产。
 - `examples` / `articles`：调用 sidecar 生成 MP3，输出到 `server/data/tts-export/`
   （默认 gitignored），并写 `manifest.jsonl`（text/voice/backend/file/sha256）。
 - 需要 `TTS_PROVIDER=local` 且 sidecar 已启动；串行执行，`--limit` 可限制条数。
-- 大批量前请调大 `TTS_CACHE_MAX_FILES`（例如 20000），否则老文件会被 mtime 清理。
 
 ### 词典/例句资产库
 
-长期资产不要用 cache 预热；用 `npm run tts:assets` 生成到 `server/data/audio/<profile>/`，
-`/api/tts` 会优先读取。旧的 `tts:dict-audio` 已删除；未命中的请求在
-`TTS_PROVIDER=local` 下会实时合成并写 `tts-cache`。详见 `doc/audio-assets.md`。
+长期资产统一用 `npm run tts:assets` 生成到 `assets/audio/<profile>/`。
+`/api/tts` 只读预渲染资产，未命中直接 404，不再实时合成或读取 `tts-cache`。
+详见 `doc/audio-assets.md`。
 
 ## API（sidecar）
 
@@ -242,13 +241,13 @@ npm run tts:pregenerate -- --source all --accent us --gender female
 
 ## 已知限制
 
-- **H5 播放路径**：H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/tts`
-  （资产库 → 缓存 → 本地 TTS）；有道/浏览器 `speechSynthesis` 只在后端不可用时降级
-  兜底，音色可能不同。
-- **例句长度**：`/api/tts` 现在接受最长 200 字符（与查询 schema 一致），字典例句最长
-  约 156 字符；资产库命中和未命中的实时合成都不会被截断到 120。
-- `/api/tts` 现有文本清洗上限为 120 字符，本次未改；长文本能力通过 sidecar API 和
-  批量脚本提供。
+- **播放路径**：APPX 单词优先直连 NAS；句子走 `/api/tts` 查预渲染资产（302 到 NAS）。
+  没有资产就不播放；不再有服务端实时合成兜底。旧 `src/` H5 客户端仍保留自己的
+  有道/浏览器 TTS 降级。
+- **例句长度**：`/api/tts` 接受最长 200 字符（与查询 schema 一致），字典例句最长约
+  156 字符；命中资产不会截断到 120。
+- **离线生成**：`/api/tts` 不再合成；长文本/新内容通过 sidecar API 和批量脚本
+  （`tts:assets` / `tts:pregenerate`）离线生成后再同步。
 - sidecar 单进程单模型；切换 `kokoro`/`qwen3` 需要重启服务。
 - Qwen3 进程内加载要求 GPU；CPU 上可跑但非常慢。GPU Dockerfile 未在本机（无 NVIDIA）验证。
 - Kokoro / Qwen3-TTS 权重 Apache 2.0；espeak-ng 为 GPL-3.0 系统依赖，发行镜像时注意合规。

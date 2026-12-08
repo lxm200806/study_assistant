@@ -1,5 +1,6 @@
 <script setup>
 	import { initTheme } from '@/utils/theme'
+	import { preloadWordAudioIndex } from '@/platform/audioAssets'
 
 	// #ifdef APP-ANDROID || APP-HARMONY
 	let firstBackTime = 0
@@ -7,6 +8,7 @@
 
 	onLaunch(() => {
 		initTheme()
+		preloadWordAudioIndex()
 		console.log('App Launch')
 	})
 
