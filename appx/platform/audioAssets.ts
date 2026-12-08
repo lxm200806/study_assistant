@@ -13,8 +13,16 @@ interface WordAudioIndex {
   words: Record<string, string>
 }
 
+interface ExampleAudioIndex {
+  version: number
+  profile: string
+  shard: string
+  entries: Record<string, string>
+}
+
 let profilesPromise: Promise<AudioProfileEntry[] | null> | null = null
 const wordIndexPromises: Record<string, Promise<WordAudioIndex | null>> = {}
+const exampleIndexPromises: Record<string, Promise<ExampleAudioIndex | null>> = {}
 
 function loadProfiles(): Promise<AudioProfileEntry[] | null> {
   if (profilesPromise != null) return profilesPromise
@@ -45,8 +53,61 @@ function loadWordIndex(profileId: string): Promise<WordAudioIndex | null> {
   return promise
 }
 
+function loadExampleIndex(
+  profileId: string,
+  shard: string
+): Promise<ExampleAudioIndex | null> {
+  const cacheKey = `${profileId}:${shard}`
+  const existing = exampleIndexPromises[cacheKey]
+  if (existing != null) return existing
+
+  const promise = loadJsonAsset<ExampleAudioIndex>(
+    `static/audio/${profileId}/examples-index/${shard}.json`
+  )
+    .then(value =>
+      value != null && typeof value === 'object' && value.entries != null ? value : null
+    )
+    .catch(error => {
+      console.warn('[audio-assets] examples-index 加载失败，回退 API', error)
+      return null
+    })
+  exampleIndexPromises[cacheKey] = promise
+  return promise
+}
+
 function normalizeWordKey(word: string): string {
   return word.trim().toLowerCase().replace(/\s+/g, ' ')
+}
+
+const MAX_EXAMPLE_LENGTH = 200
+
+/** 与 server/src/utils/tts-text.ts 的 sanitizeForTts 保持一致（例句 key 用）。 */
+function sanitizeForTts(text: string): string {
+  return text
+    .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/[‘’‚′‵`´]/g, "'")
+    .replace(/[“”„″‶«»]/g, '"')
+    .replace(/[←-⇿➠-➿]/gu, ' ')
+    .replace(/[*_~#|\\[\]{}>]/g, ' ')
+    .replace(/[—–]/g, '-')
+    .replace(/[^\x20-\x7E]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, MAX_EXAMPLE_LENGTH)
+    .trim()
+}
+
+function normalizeExampleKey(text: string): string | null {
+  const sanitized = sanitizeForTts(text)
+  const letters = sanitized.match(/[a-zA-Z]/g)
+  if (!letters || letters.length < 2) return null
+  const key = sanitized.toLowerCase().replace(/\s+/g, ' ').trim()
+  return key.length > 0 ? key : null
+}
+
+function shardForExample(key: string): string {
+  return /^[a-z]/.test(key) ? key[0] : '_'
 }
 
 /**
@@ -77,6 +138,29 @@ export async function resolveWordAudioUrl(
   const index = await loadWordIndex(profile.id)
   if (index == null || typeof index.words !== 'object') return null
   const relative = index.words[normalizeWordKey(text)] ?? index.words[text.trim()]
+  if (typeof relative !== 'string' || relative.length === 0) return null
+
+  return `${getAssetBaseUrl()}/static/audio/${profile.id}/${relative}`
+}
+
+/** 解析例句直连 NAS 的 URL；未命中返回 null，由调用方回退 API。 */
+export async function resolveExampleAudioUrl(
+  text: string,
+  accent: 'us' | 'uk' = 'us'
+): Promise<string | null> {
+  const key = normalizeExampleKey(text)
+  if (key == null) return null
+
+  const profiles = await loadProfiles()
+  if (profiles == null) return null
+  const profile = profiles.find(item => item.accent === accent && item.gender === 'female')
+  if (profile == null || typeof profile.id !== 'string' || profile.id.length === 0) {
+    return null
+  }
+
+  const index = await loadExampleIndex(profile.id, shardForExample(key))
+  if (index == null || typeof index.entries !== 'object') return null
+  const relative = index.entries[key]
   if (typeof relative !== 'string' || relative.length === 0) return null
 
   return `${getAssetBaseUrl()}/static/audio/${profile.id}/${relative}`

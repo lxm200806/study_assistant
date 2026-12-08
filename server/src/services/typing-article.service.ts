@@ -13,8 +13,7 @@ import {
 import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { markSentenceContentWrong } from './typing.service'
 
-const ARTICLE_TEXT_LIMIT = 8000
-const NAME_LIMIT = 40
+/** 用户自建文章已移除；文章练习只服务内置教材短文。 */
 
 export interface ArticleSentenceView {
   index: number
@@ -26,11 +25,6 @@ export interface ArticleSentenceView {
   due: string | null
   fsrsState: string
   recentLapse: boolean
-}
-
-function cleanName(value: unknown, fallback: string): string {
-  const name = String(value || '').trim().slice(0, NAME_LIMIT)
-  return name || fallback
 }
 
 export function pairArticleSentences(body: string, translation: string): SentenceDraft[] {
@@ -139,7 +133,7 @@ function viewSentence(
   }
 }
 
-async function loadArticleBody(learnerId: string, id: string): Promise<{
+async function loadArticleBody(_learnerId: string, id: string): Promise<{
   key: string
   id: string
   title: string
@@ -149,45 +143,25 @@ async function loadArticleBody(learnerId: string, id: string): Promise<{
   translation: string
 } | null> {
   const parsed = articleKeyFor(id)
-  if (parsed.builtinKey) {
-    const article = findBuiltinArticle(parsed.builtinKey)
-    if (!article) return null
-    return {
-      key: parsed.key,
-      id: parsed.key,
-      title: article.title,
-      source: article.source,
-      builtin: true,
-      body: article.body,
-      translation: article.translation
-    }
-  }
-  const row = await prisma.practiceArticle.findFirst({
-    where: { id: parsed.userId || '', learnerId }
-  })
-  if (!row) return null
+  if (!parsed.builtinKey) return null
+  const article = findBuiltinArticle(parsed.builtinKey)
+  if (!article) return null
   return {
     key: parsed.key,
-    id: row.id,
-    title: row.title,
-    source: '',
-    builtin: false,
-    body: row.body,
-    translation: row.translation
+    id: parsed.key,
+    title: article.title,
+    source: article.source,
+    builtin: true,
+    body: article.body,
+    translation: article.translation
   }
 }
 
 export async function listPracticeArticles(learnerId: string) {
-  const [rows, cards] = await Promise.all([
-    prisma.practiceArticle.findMany({
-      where: { learnerId },
-      orderBy: { updatedAt: 'desc' }
-    }),
-    prisma.articleSentenceCard.findMany({
-      where: { learnerId, practiceCount: { gt: 0 } },
-      select: { articleKey: true, sentenceIndex: true, practiceCount: true, due: true, recentLapse: true }
-    })
-  ])
+  const cards = await prisma.articleSentenceCard.findMany({
+    where: { learnerId, practiceCount: { gt: 0 } },
+    select: { articleKey: true, sentenceIndex: true, practiceCount: true, due: true, recentLapse: true }
+  })
   const now = Date.now()
   const dueByKey = new Map<string, number>()
   for (const card of cards) {
@@ -195,7 +169,7 @@ export async function listPracticeArticles(learnerId: string) {
     dueByKey.set(card.articleKey, (dueByKey.get(card.articleKey) || 0) + 1)
   }
 
-  const samples = builtinArticles.map(article => {
+  return builtinArticles.map(article => {
     const key = `builtin:${article.key}`
     return {
       id: key,
@@ -207,39 +181,6 @@ export async function listPracticeArticles(learnerId: string) {
       dueCount: dueByKey.get(key) || 0
     }
   })
-  const mine = rows.map(row => ({
-    id: row.id,
-    title: row.title,
-    sentenceCount: splitSentences(row.body).length,
-    createdAt: row.createdAt,
-    builtin: false,
-    source: '',
-    dueCount: dueByKey.get(`user:${row.id}`) || 0
-  }))
-  return [...samples, ...mine]
-}
-
-export async function createPracticeArticle(
-  learnerId: string,
-  input: { title?: unknown; body?: unknown; translation?: unknown }
-) {
-  const body = String(input.body || '').trim()
-  const translation = String(input.translation || '').trim()
-  if (!body || body.length > ARTICLE_TEXT_LIMIT || translation.length > ARTICLE_TEXT_LIMIT) {
-    throw new Error('BAD_INPUT')
-  }
-  const sentences = pairArticleSentences(body, translation)
-  if (!sentences.length) throw new Error('BAD_INPUT')
-  const row = await prisma.practiceArticle.create({
-    data: {
-      learnerId,
-      title: cleanName(input.title, sentences[0].text.slice(0, NAME_LIMIT)),
-      body,
-      translation
-    }
-  })
-  await ensureSentenceCards(learnerId, `user:${row.id}`, sentences)
-  return { id: row.id, title: row.title, sentenceCount: sentences.length }
 }
 
 export async function getPracticeArticle(learnerId: string, id: string) {
@@ -267,39 +208,16 @@ export async function getPracticeArticle(learnerId: string, id: string) {
   }
 }
 
-export async function deletePracticeArticle(learnerId: string, id: string) {
-  const parsed = articleKeyFor(id)
-  if (parsed.builtinKey) throw new Error('BAD_INPUT')
-  const row = await prisma.practiceArticle.findFirst({ where: { id: parsed.userId || '', learnerId } })
-  if (!row) throw new Error('NOT_FOUND')
-  await prisma.articleSentenceCard.deleteMany({
-    where: { learnerId, articleKey: `user:${row.id}` }
-  })
-  await prisma.practiceArticle.delete({ where: { id: row.id } })
-}
-
 export async function getDueArticleSentences(learnerId: string, count: number) {
   const cards = await prisma.articleSentenceCard.findMany({
     where: { learnerId, practiceCount: { gt: 0 } }
   })
   const now = Date.now()
   const due = pickDueSentences(cards, now, cards.length)
-  const userIds = [...new Set(
-    due
-      .map(card => card.articleKey)
-      .filter(key => key.startsWith('user:'))
-      .map(key => key.slice('user:'.length))
-  )]
-  const articles = userIds.length
-    ? await prisma.practiceArticle.findMany({
-        where: { learnerId, id: { in: userIds } },
-        select: { id: true, title: true }
-      })
-    : []
-  const titles = new Map(articles.map(article => [`user:${article.id}`, article.title]))
-  for (const article of builtinArticles) titles.set(`builtin:${article.key}`, article.title)
+  const titles = new Map(builtinArticles.map(article => [`builtin:${article.key}`, article.title]))
 
-  const visible = due.filter(card => titles.has(card.articleKey))
+  // 用户自建文章已移除；历史卡片不再进入复习队列。
+  const visible = due.filter(card => card.articleKey.startsWith('builtin:') && titles.has(card.articleKey))
   const sentences = visible.slice(0, count).map(card => viewSentence(
     card.articleKey,
     titles.get(card.articleKey) || '短文',
@@ -320,14 +238,7 @@ export async function submitSentenceAnswer(
 ) {
   if (!articleKey || !Number.isInteger(sentenceIndex) || sentenceIndex < 0) throw new Error('BAD_INPUT')
   const parsed = articleKeyFor(articleKey)
-  if (parsed.builtinKey && !findBuiltinArticle(parsed.builtinKey)) throw new Error('NOT_FOUND')
-  if (parsed.userId) {
-    const article = await prisma.practiceArticle.findFirst({
-      where: { id: parsed.userId, learnerId },
-      select: { id: true }
-    })
-    if (!article) throw new Error('NOT_FOUND')
-  }
+  if (!parsed.builtinKey || !findBuiltinArticle(parsed.builtinKey)) throw new Error('NOT_FOUND')
   const row = await prisma.articleSentenceCard.findUnique({
     where: {
       learnerId_articleKey_sentenceIndex: {
@@ -391,84 +302,3 @@ export async function submitSentenceAnswer(
   }
 }
 
-function readArticleInput(input: { title?: unknown; body?: unknown; translation?: unknown }) {
-  const body = String(input.body || '').trim()
-  const translation = String(input.translation || '').trim()
-  if (!body || body.length > ARTICLE_TEXT_LIMIT || translation.length > ARTICLE_TEXT_LIMIT) {
-    throw new Error('BAD_INPUT')
-  }
-  const sentences = pairArticleSentences(body, translation)
-  if (!sentences.length) throw new Error('BAD_INPUT')
-  return { body, translation, sentences, title: cleanName(input.title, sentences[0].text.slice(0, NAME_LIMIT)) }
-}
-
-async function cardsForKey(learnerId: string, articleKey: string) {
-  return prisma.articleSentenceCard.findMany({ where: { learnerId, articleKey } })
-}
-
-export async function previewArticleEdit(
-  learnerId: string,
-  id: string,
-  input: { body?: unknown; translation?: unknown }
-) {
-  const article = await loadArticleBody(learnerId, id)
-  if (!article) throw new Error('NOT_FOUND')
-  const draft = readArticleInput({ ...input, title: article.title })
-  const cards = await cardsForKey(learnerId, article.key)
-  const plan = planSentenceEdit(cards, draft.sentences)
-  return {
-    kept: plan.kept.length,
-    reset: plan.reset.length,
-    retired: plan.retired.length
-  }
-}
-
-export async function updatePracticeArticle(
-  learnerId: string,
-  id: string,
-  input: { title?: unknown; body?: unknown; translation?: unknown }
-) {
-  const parsed = articleKeyFor(id)
-  const draft = readArticleInput(input)
-  if (parsed.builtinKey) {
-    if (!findBuiltinArticle(parsed.builtinKey)) throw new Error('NOT_FOUND')
-    const cards = await cardsForKey(learnerId, parsed.key)
-    const plan = planSentenceEdit(cards, draft.sentences)
-    const row = await prisma.practiceArticle.create({
-      data: {
-        learnerId,
-        title: draft.title,
-        body: draft.body,
-        translation: draft.translation
-      }
-    })
-    await writeSentencePlan(learnerId, `user:${row.id}`, plan)
-    return {
-      id: row.id,
-      title: row.title,
-      sentenceCount: draft.sentences.length,
-      copied: true,
-      kept: plan.kept.length,
-      reset: plan.reset.length,
-      retired: plan.retired.length
-    }
-  }
-  const row = await prisma.practiceArticle.findFirst({ where: { id: parsed.userId || '', learnerId } })
-  if (!row) throw new Error('NOT_FOUND')
-  const cards = await cardsForKey(learnerId, `user:${row.id}`)
-  const plan = planSentenceEdit(cards, draft.sentences)
-  await prisma.practiceArticle.update({
-    where: { id: row.id },
-    data: { title: draft.title, body: draft.body, translation: draft.translation }
-  })
-  await writeSentencePlan(learnerId, `user:${row.id}`, plan)
-  return {
-    id: row.id,
-    title: draft.title,
-    sentenceCount: draft.sentences.length,
-    copied: false,
-    kept: plan.kept.length,
-    reset: plan.reset.length,
-    retired: plan.retired.length
-  }
-}

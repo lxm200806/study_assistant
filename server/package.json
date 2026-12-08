@@ -68,6 +68,7 @@
     "tts:assets": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-assets.ts",
     "tts:audit": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-audit.ts",
     "tts:repair": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-repair.ts",
+    "tts:verify": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-verify.ts",
     "migrate:fsrs": "node ./node_modules/ts-node/dist/bin.js scripts/migrate-fsrs.ts",
     "seed:admin": "node ./node_modules/ts-node/dist/bin.js scripts/seed-admin.ts",
     "fill:meanings": "node ./node_modules/ts-node/dist/bin.js scripts/fill-missing-meanings.ts",

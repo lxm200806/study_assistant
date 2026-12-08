@@ -1965,118 +1965,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/typing/lists": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** 练习词表列表 */
-        get: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path?: never;
-                cookie?: never;
-            };
-            requestBody?: never;
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingListsResponse"];
-                    };
-                };
-            };
-        };
-        put?: never;
-        /** 创建练习词表 */
-        post: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path?: never;
-                cookie?: never;
-            };
-            requestBody?: {
-                content: {
-                    "application/json": components["schemas"]["TypingListBody"];
-                };
-            };
-            responses: {
-                /** @description 成功 */
-                201: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingCreateListResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/typing/lists/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        /** 删除练习词表 */
-        delete: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path: {
-                    id: string;
-                };
-                cookie?: never;
-            };
-            requestBody?: never;
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingDeleteListResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/api/typing/queue": {
         parameters: {
             query?: never;
@@ -2427,38 +2315,7 @@ export interface paths {
             };
         };
         put?: never;
-        /** 创建短文 */
-        post: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path?: never;
-                cookie?: never;
-            };
-            requestBody?: {
-                content: {
-                    "application/json": components["schemas"]["TypingArticleCreateBody"];
-                };
-            };
-            responses: {
-                /** @description 成功 */
-                201: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingArticleResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -2557,55 +2414,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/typing/articles/{id}/preview": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** 预览短文编辑影响 */
-        post: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path: {
-                    id: string;
-                };
-                cookie?: never;
-            };
-            requestBody?: {
-                content: {
-                    "application/json": components["schemas"]["TypingArticleUpdateBody"];
-                };
-            };
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingArticleResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/api/typing/articles/{id}": {
         parameters: {
             query?: never;
@@ -2643,71 +2451,9 @@ export interface paths {
                 };
             };
         };
-        /** 更新短文 */
-        put: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path: {
-                    id: string;
-                };
-                cookie?: never;
-            };
-            requestBody?: {
-                content: {
-                    "application/json": components["schemas"]["TypingArticleUpdateBody"];
-                };
-            };
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingArticleResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
+        put?: never;
         post?: never;
-        /** 删除短文 */
-        delete: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path: {
-                    id: string;
-                };
-                cookie?: never;
-            };
-            requestBody?: never;
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["TypingDeleteResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
+        delete?: never;
         options?: never;
         head?: never;
         patch?: never;
@@ -5099,10 +4845,6 @@ export interface components {
              */
             mode: "follow" | "dictation" | "self" | "recall";
         };
-        TypingListBody: {
-            name?: string;
-            text: string;
-        };
         TypingMarkBody: {
             wordId: string;
             favorite?: boolean;
@@ -5125,16 +4867,6 @@ export interface components {
             correctCount: number | null;
             /** @enum {string} */
             kind: "words" | "article";
-        };
-        TypingArticleCreateBody: {
-            title?: string;
-            body: string;
-            translation?: string;
-        };
-        TypingArticleUpdateBody: {
-            title?: string;
-            body?: string;
-            translation?: string;
         };
         TypingArticleAnswerBody: {
             articleKey: string;
@@ -6156,36 +5888,6 @@ export interface components {
                 favorite: number;
             };
         };
-        TypingListsResponse: {
-            /** @enum {boolean} */
-            success: true;
-            data: {
-                id: string;
-                name: string;
-                count: number;
-                createdAt: string;
-            }[];
-        };
-        TypingCreateListResponse: {
-            /** @enum {boolean} */
-            success: true;
-            data: {
-                id: string;
-                name: string;
-                count: number;
-                linked: number;
-                created: number;
-                matched: number;
-                missing: string[];
-                rejected: {
-                    [key: string]: unknown;
-                }[];
-            };
-        };
-        TypingDeleteListResponse: {
-            /** @enum {boolean} */
-            success: true;
-        };
         ChatSendResponse: {
             /** @enum {boolean} */
             success: true;
@@ -6285,10 +5987,6 @@ export interface components {
             data: {
                 [key: string]: unknown;
             };
-        };
-        TypingDeleteResponse: {
-            /** @enum {boolean} */
-            success: true;
         };
         ChineseObjectResponse: {
             [key: string]: unknown;

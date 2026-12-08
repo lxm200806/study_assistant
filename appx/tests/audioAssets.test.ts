@@ -3,7 +3,11 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 vi.mock('@/platform/assets', () => ({ loadJsonAsset: vi.fn() }))
 
 import { loadJsonAsset } from '@/platform/assets'
-import { isWordAudioCandidate, resolveWordAudioUrl } from '@/platform/audioAssets'
+import {
+  isWordAudioCandidate,
+  resolveExampleAudioUrl,
+  resolveWordAudioUrl
+} from '@/platform/audioAssets'
 
 const PROFILE = 'kokoro-us-female-af_heart'
 const BASE = 'http://nas.local:18090'
@@ -24,6 +28,17 @@ beforeEach(() => {
         words: {
           they: 'words/t/they.mp3',
           'table tennis': 'words/t/table_tennis.mp3'
+        }
+      } as never
+    }
+    if (path.endsWith('/examples-index/t.json')) {
+      return {
+        version: 1,
+        profile: PROFILE,
+        shard: 't',
+        entries: {
+          'the kingdom has a kind queen.':
+            'examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3'
         }
       } as never
     }
@@ -69,5 +84,27 @@ describe('resolveWordAudioUrl', () => {
     await expect(resolveWordAudioUrl('The kingdom has a kind queen.', 'us')).resolves.toBeNull()
     await expect(resolveWordAudioUrl('apple', 'us')).resolves.toBeNull()
     await expect(resolveWordAudioUrl('they', 'uk')).resolves.toBeNull()
+  })
+})
+
+describe('resolveExampleAudioUrl', () => {
+  it('maps a sentence to the NAS URL', async () => {
+    await expect(resolveExampleAudioUrl('The kingdom has a kind queen.', 'us')).resolves.toBe(
+      `${BASE}/static/audio/${PROFILE}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
+    )
+  })
+
+  it('normalizes case and whitespace', async () => {
+    await expect(
+      resolveExampleAudioUrl('  THE   kingdom has a kind queen. ', 'us')
+    ).resolves.toBe(
+      `${BASE}/static/audio/${PROFILE}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
+    )
+  })
+
+  it('returns null when the sentence or shard is missing', async () => {
+    await expect(resolveExampleAudioUrl('Another example sentence.', 'us')).resolves.toBeNull()
+    await expect(resolveExampleAudioUrl('ok', 'us')).resolves.toBeNull()
+    await expect(resolveExampleAudioUrl('The kingdom has a kind queen.', 'uk')).resolves.toBeNull()
   })
 })

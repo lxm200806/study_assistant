@@ -21,7 +21,7 @@
 | `word-to-id.json` | 同源 `fetch` 或 CDN | `uni.request`（需配置 request 合法域名） | `uni.request` |
 | 键盘音效 | 本地 `src/static/sound` + `Audio` 池 | 本地 `src/static/sound` + `uni.createInnerAudioContext` 池 | 同小程序 |
 | 单词音频 | APPX 读 NAS 的 `profiles.json` + `<profile>/word-index.json`，命中后直连 NAS；未命中才走 `/api/tts` | 同左 + `innerAudioContext`（需配置合法域名） | 同左 + `innerAudioContext` |
-| 例句音频 | 后端 `/api/tts`（命中预渲染资产时 302 到 NAS/CDN；没有则 404 不播放，不再实时合成） | 同左 | 同左 |
+| 例句音频 | APPX 读 `<profile>/examples-index/<首字母>.json`，命中后直连 NAS；未命中走 `/api/tts`（再没有则 404 不播放，不再实时合成） | 同左 | 同左 |
 | AI 流式聊天 | fetch SSE | `uni.request` chunked | 降级到 `/chat/send` |
 
 ## 环境变量

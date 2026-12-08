@@ -241,9 +241,9 @@ npm run tts:pregenerate -- --source all --accent us --gender female
 
 ## 已知限制
 
-- **播放路径**：APPX 单词优先直连 NAS；句子走 `/api/tts` 查预渲染资产（302 到 NAS）。
-  没有资产就不播放；不再有服务端实时合成兜底。旧 `src/` H5 客户端仍保留自己的
-  有道/浏览器 TTS 降级。
+- **播放路径**：APPX 单词查 `word-index.json`、例句查 `examples-index/`，命中后直接
+  连 NAS；未命中或直连失败才走 `/api/tts`。没有资产就不播放；不再有服务端实时合成兜底。
+  旧 `src/` H5 客户端仍保留自己的有道/浏览器 TTS 降级。
 - **例句长度**：`/api/tts` 接受最长 200 字符（与查询 schema 一致），字典例句最长约
   156 字符；命中资产不会截断到 120。
 - **离线生成**：`/api/tts` 不再合成；长文本/新内容通过 sidecar API 和批量脚本

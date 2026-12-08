@@ -679,22 +679,18 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(mark?.favorite).toBe(true)
 
-    const created = await authed(api.post('/api/typing/lists')).send({
+    // 用户自建词单已移除，接口不再存在。
+    const listCreate = await authed(api.post('/api/typing/lists')).send({
       name: '集成测试词表',
       text: 'zebra yellow'
     })
-    expect(created.status).toBe(201)
-    const listId = created.body.data.id
+    expect(listCreate.status).toBe(404)
 
     const lists = await authed(api.get('/api/typing/lists'))
-    expect(lists.status).toBe(200)
-    expect(lists.body.data.some((item: { id: string }) => item.id === listId)).toBe(true)
-
-    const deleted = await authed(api.delete(`/api/typing/lists/${listId}`))
-    expect(deleted.status).toBe(200)
+    expect(lists.status).toBe(404)
   })
 
-  it('runs the typing activity, history, session and article flow', async () => {
+  it('runs the typing activity, history, session and built-in article flow', async () => {
     const today = new Date().toISOString().slice(0, 10)
 
     const activity = await authed(api.post('/api/typing/activity')).send({ count: 1 })
@@ -718,33 +714,50 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(history.status).toBe(200)
 
-    const created = await authed(api.post('/api/typing/articles')).send({
-      title: '集成测试短文',
-      body: 'This is a test sentence.',
-      translation: ''
-    })
-    expect(created.status).toBe(201)
-    const articleId = String(created.body.data.id)
-
+    // 用户自建文章已移除：只保留内置短文列表、练习与复习。
     const articles = await authed(api.get('/api/typing/articles'))
     expect(articles.status).toBe(200)
-    expect(articles.body.data.some((item: { id: string }) => item.id === articleId)).toBe(true)
+    expect(articles.body.data.length).toBeGreaterThan(0)
+    expect(articles.body.data.every((item: { builtin?: boolean }) => item.builtin === true)).toBe(true)
+    const articleId = String(articles.body.data[0].id)
 
     const due = await authed(api.get('/api/typing/articles/due')).query({ count: 10 })
     expect(due.status).toBe(200)
 
-    const article = await authed(api.get(`/api/typing/articles/${articleId}`))
+    const article = await authed(api.get(`/api/typing/articles/${encodeURIComponent(articleId)}`))
     expect(article.status).toBe(200)
-    expect(article.body.data.body).toContain('test sentence')
+    expect(String(article.body.data.body).length).toBeGreaterThan(0)
 
-    const preview = await authed(api.post(`/api/typing/articles/${articleId}/preview`)).send({
+    const sentence = article.body.data.sentences[0]
+    const answeredArticle = await authed(api.post('/api/typing/articles/answer')).send({
+      articleKey: sentence.articleKey,
+      sentenceIndex: sentence.index,
+      isCorrect: true,
+      linear: true
+    })
+    expect(answeredArticle.status).toBe(200)
+
+    const createArticle = await authed(api.post('/api/typing/articles')).send({
+      title: '集成测试短文',
       body: 'This is a test sentence.',
       translation: ''
     })
-    expect(preview.status).toBe(200)
+    expect(createArticle.status).toBe(404)
 
-    const removed = await authed(api.delete(`/api/typing/articles/${articleId}`))
-    expect(removed.status).toBe(200)
+    const updateArticle = await authed(
+      api.put(`/api/typing/articles/${encodeURIComponent(articleId)}`)
+    ).send({ body: 'Changed sentence.', translation: '' })
+    expect(updateArticle.status).toBe(404)
+
+    const preview = await authed(
+      api.post(`/api/typing/articles/${encodeURIComponent(articleId)}/preview`)
+    ).send({ body: 'Changed sentence.', translation: '' })
+    expect(preview.status).toBe(404)
+
+    const removed = await authed(
+      api.delete(`/api/typing/articles/${encodeURIComponent(articleId)}`)
+    )
+    expect(removed.status).toBe(404)
   })
 
   it('runs the chat send, history, quota and SSE stream flow', async () => {

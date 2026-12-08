@@ -42,6 +42,7 @@ export interface ArticleRow {
   sentenceCount: number
   builtin?: boolean
   source?: string
+  dueCount?: number
 }
 
 export interface SentenceItem {

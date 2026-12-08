@@ -1,6 +1,9 @@
 import { getApiBaseUrl } from '@/config/env'
 import { getAuthToken } from '@/services/client'
-import { resolveWordAudioUrl } from '@/platform/audioAssets'
+import {
+  resolveExampleAudioUrl,
+  resolveWordAudioUrl
+} from '@/platform/audioAssets'
 
 let activeAudio: any = null
 let generation = 0
@@ -109,10 +112,14 @@ export async function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promis
 
   const token = ++generation
 
-  // 单词/短语优先直连 NAS，完全绕过 API；加载失败/未命中返回 null。
+  // 单词/短词优先查 word-index；句子查按首字母分片的 examples-index。
+  // 命中后都直连 NAS，完全绕过 API。
   let directUrl: string | null = null
   try {
     directUrl = await resolveWordAudioUrl(text, accent)
+    if (directUrl == null) {
+      directUrl = await resolveExampleAudioUrl(text, accent)
+    }
   } catch {
     directUrl = null
   }
@@ -121,15 +128,15 @@ export async function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promis
   if (directUrl != null) {
     try {
       await playTtsUrl(directUrl, token)
+      return
     } catch {
       if (token !== generation) return
-      // NAS 没命中或播放失败：直接不播放，不在服务端补生成。
-      console.warn('[tts] word audio unavailable, skip playback:', text)
+      // 直连失败（索引过期/文件缺失）：让 API 用 manifest 再解析一次。
+      // API 只返回 302 或 404，不会补生成。
     }
-    return
   }
 
-  // 句子或本地索引未命中：走 API 302（例句 hash 在服务端解析）。
+  // 索引未命中或直连失败：走 API 302（例句 hash 在服务端解析）。
   try {
     await playTtsUrl(buildTtsUrl(text, { accent }), token)
   } catch {

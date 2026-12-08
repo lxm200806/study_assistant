@@ -146,7 +146,9 @@ Caddy 自动申请/续期证书；之后
 ## 注意
 
 - 容器只读挂载图鉴和音频，只暴露 `/static/atlas/`、`/static/audio/`，其它路径 404。
-- 索引 `word-to-id.json`、`profiles.json`、`word-index.json` 缓存 10 分钟，
-  图片和音频缓存 7 天；更新资源后重新生成/同步。
+- 索引 `word-to-id.json`、`profiles.json`、`word-index.json`、`examples-index/*.json`
+  缓存 10 分钟，图片和音频缓存 7 天；更新资源后重新生成/同步。
+- 发布前可运行 `cd server && npm run tts:verify -- --remote <音频根地址>` 校验
+  本地索引/文件一致性，并对 NAS 做 HEAD 抽样。
 - 如果 H5 站点是 HTTPS，资产也必须是 HTTPS，否则浏览器按混合内容拦截。
 - 公网 HTTP 仅用于开发/内测，正式发布走 HTTPS 域名。
