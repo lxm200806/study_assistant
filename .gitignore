@@ -8,6 +8,11 @@
 # 词光插画：4 档 WebP 约 0.5GB，不入库；发布时上传 CDN/OSS（VITE_ASSET_BASE），
 # 索引用 npm run atlas:index 本地生成
 assets/atlas/
+assets/audio/
+# compress-atlas / compress-audio 的输出包
+assets/*.tar
+assets/*.tar.gz
+deploy/atlas/audio/
 deploy/atlas/atlas/
 **/__pycache__/
 .npm-cache/
@@ -46,6 +51,8 @@ server/data/tts-export/
 server/data/audio/
 # npm run publish:audio 的输出（tar.gz / sha256 / release.json）
 server/data/audio-releases/
+# npm run tts:audit 的质检报告
+server/data/audio-reports/
 # release.sh 的数据库备份
 backups/
 tts-service/.venv/

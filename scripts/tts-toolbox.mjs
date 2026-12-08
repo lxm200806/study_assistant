@@ -343,7 +343,7 @@ async function statusServer(port) {
 
   const profiles = listProfiles()
   if (!profiles.length) {
-    console.log('资产库：还没有音色包（server/data/audio）。')
+    console.log('资产库：还没有音色包（assets/audio）。')
     return
   }
   for (const profile of profiles) {

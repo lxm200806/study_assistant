@@ -1443,14 +1443,16 @@ registry.registerPath({
   method: 'get',
   path: '/api/tts',
   tags: ['tts'],
-  summary: '文本转语音',
+  summary: '预渲染音频',
   request: { query: ttsQuery },
   responses: {
     200: {
-      description: 'MP3 音频',
+      description: 'MP3 音频（未配置外部静态地址时本地流式返回）',
       content: { 'audio/mpeg': { schema: z.string().openapi({ format: 'binary' }) } }
     },
-    400: badRequest
+    302: { description: '命中外部静态音频（NAS/CDN）时重定向' },
+    400: badRequest,
+    404: { description: '没有预渲染音频（不播放，不再实时合成）' }
   }
 })
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 打包/发布预渲染音频资产库（server/data/audio）。
+ * 打包/发布预渲染音频资产库（assets/audio）。
  *
  * 默认只做本地发布包：tar.gz + sha256 + release.json，不改服务器。
  * 可选 --docker <container> 复制到容器的 /app/data/audio（compose 的 audio_assets 卷），
@@ -15,7 +15,7 @@ import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const DEFAULT_ASSET_DIR = path.join(REPO_ROOT, 'server', 'data', 'audio')
+const DEFAULT_ASSET_DIR = path.join(REPO_ROOT, 'assets', 'audio')
 const DEFAULT_OUT_DIR = path.join(REPO_ROOT, 'server', 'data', 'audio-releases')
 const REMOTE_DEST = /^[A-Za-z]:[\\/]/
 /**
@@ -33,14 +33,14 @@ const TAR_COMMAND = (() => {
 })()
 
 const USAGE = `
-预渲染音频资产发布（server/data/audio → 发布包 / 容器 / 目录）
+预渲染音频资产发布（assets/audio → 发布包 / 容器 / 目录）
 
 用法：
   npm run publish:audio -- [options]
 
 选项：
   --profile <id[,id]>   只发布指定音色包；默认发布 asset-dir 下所有带 manifest 的包
-  --asset-dir <dir>     资产根目录，默认 server/data/audio
+  --asset-dir <dir>     资产根目录，默认 assets/audio
   --out-dir <dir>       发布包输出目录，默认 server/data/audio-releases
   --dry-run             只校验并打印计划，不写包、不复制
   --no-pack             不生成 tar.gz（配合 --docker/--rsync）

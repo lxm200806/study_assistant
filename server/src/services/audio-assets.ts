@@ -12,6 +12,20 @@ import type { TtsAccent, TtsGender } from './tts-accent'
  */
 export const ASSET_EXAMPLE_MAX_CHARS = 200
 
+/**
+ * Kokoro 合成孤立小写词时偶尔会截断/读错：G2P 不给重音时，时长预测会把
+ * 单词读成很短的一段（they）；缩写也会按普通单词读（mm → “嗯”）。
+ * 这里只替换送去合成的文本，资产路径和查找 key 仍按原单词生成。
+ */
+const WORD_SYNTHESIS_OVERRIDES: Record<string, string> = {
+  they: 'They',
+  mm: 'M.M.'
+}
+
+export function wordSynthesisOverride(word: string): string | undefined {
+  return WORD_SYNTHESIS_OVERRIDES[word.trim().toLowerCase()]
+}
+
 export interface AudioProfile {
   id: string
   label: string
@@ -95,9 +109,19 @@ export function audioAssetsEnabled(): boolean {
   return value !== 'off' && value !== 'false' && value !== '0'
 }
 
+function defaultAudioAssetRoot(): string {
+  // 本地/仓库：assets/audio（和 assets/atlas 同级）；
+  // 旧目录与生产容器卷仍兼容：server/data/audio、/app/data/audio。
+  const candidates = [
+    path.join(__dirname, '../../../assets/audio'),
+    path.join(__dirname, '../../data/audio')
+  ]
+  return candidates.find(candidate => fs.existsSync(candidate)) ?? candidates[0]
+}
+
 export function audioAssetRoot(): string {
   const configured = process.env.TTS_ASSET_DIR?.trim()
-  return configured ? path.resolve(configured) : path.join(__dirname, '../../data/audio')
+  return configured ? path.resolve(configured) : defaultAudioAssetRoot()
 }
 
 export function audioProfileDir(profile: AudioProfile): string {
@@ -171,6 +195,88 @@ function existsNonEmpty(filePath: string): boolean {
   } catch {
     return false
   }
+}
+
+interface AssetManifestIndex {
+  mtimeMs: number
+  files: Set<string>
+}
+
+const manifestIndexes = new Map<string, AssetManifestIndex>()
+
+/**
+ * manifest.json 是“有哪些预渲染文件”的紧凑索引（约 7–8MB），
+ * 在 API 不持有 2GB 音频时也能判断是否该把请求重定向到 NAS/CDN。
+ */
+function loadManifestIndex(profile: AudioProfile): Set<string> | null {
+  const manifestPath = path.join(audioProfileDir(profile), 'manifest.json')
+  let stat: fs.Stats
+  try {
+    stat = fs.statSync(manifestPath)
+  } catch {
+    return null
+  }
+
+  const cached = manifestIndexes.get(manifestPath)
+  if (cached && cached.mtimeMs === stat.mtimeMs) return cached.files
+
+  try {
+    const raw = JSON.parse(fs.readFileSync(manifestPath, 'utf8')) as {
+      words?: Record<string, { file?: string }>
+      examples?: Record<string, { file?: string }>
+    }
+    const files = new Set<string>()
+    for (const item of Object.values(raw.words || {})) {
+      if (item?.file) files.add(item.file)
+    }
+    for (const item of Object.values(raw.examples || {})) {
+      if (item?.file) files.add(item.file)
+    }
+    manifestIndexes.set(manifestPath, { mtimeMs: stat.mtimeMs, files })
+    return files
+  } catch {
+    return cached?.files ?? null
+  }
+}
+
+function joinAssetUrl(base: string, profileId: string, relative: string): string {
+  return `${base.replace(/\/+$/, '')}/${profileId}/${relative}`
+}
+
+/**
+ * 配置 TTS_ASSET_BASE_URL 后，命中的预渲染音频不再由 API 传输，
+ * 而是返回外部静态地址（极空间 / CDN）。manifest 作为可用性索引；
+ * 若 API 本地有文件但 manifest 过期，也会回退到文件存在性检查。
+ */
+export function getExternalAudioUrl(
+  text: string,
+  accent: TtsAccent,
+  gender: TtsGender
+): string | null {
+  const base = process.env.TTS_ASSET_BASE_URL?.trim()
+  if (!base || !audioAssetsEnabled()) return null
+
+  const profile = profileForAccentGender(accent, gender)
+  if (!profile) return null
+
+  const profileDir = audioProfileDir(profile)
+  const files = loadManifestIndex(profile)
+  const exists = (relative: string) =>
+    files?.has(relative) || existsNonEmpty(path.join(profileDir, relative))
+
+  const word = prepareAssetText(text, 'word')
+  if (word) {
+    const relative = buildWordAssetRelativePath(word.key)
+    if (exists(relative)) return joinAssetUrl(base, profile.id, relative)
+  }
+
+  const example = prepareAssetText(text, 'example')
+  if (example) {
+    const relative = buildExampleAssetRelativePath(example.key)
+    if (exists(relative)) return joinAssetUrl(base, profile.id, relative)
+  }
+
+  return null
 }
 
 /**

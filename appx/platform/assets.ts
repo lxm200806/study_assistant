@@ -18,9 +18,20 @@ export async function loadJsonAsset<T>(path: string): Promise<T> {
   const url = assetUrl(path)
 
   if (typeof fetch === 'function') {
-    const response = await fetch(url)
-    if (!response.ok) throw new Error(`资源加载失败: ${response.status}`)
-    return (await response.json()) as T
+    const controller =
+      typeof AbortController !== 'undefined' ? new AbortController() : null
+    const timer =
+      controller != null ? setTimeout(() => controller.abort(), 8000) : null
+    try {
+      const response = await fetch(
+        url,
+        controller != null ? { signal: controller.signal } : undefined
+      )
+      if (!response.ok) throw new Error(`资源加载失败: ${response.status}`)
+      return (await response.json()) as T
+    } finally {
+      if (timer != null) clearTimeout(timer)
+    }
   }
 
   if (typeof uni === 'undefined' || typeof uni.request !== 'function') {

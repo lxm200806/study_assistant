@@ -7,23 +7,55 @@ import {
   buildExampleAssetRelativePath,
   buildWordAssetRelativePath,
   findPreRenderedAudio,
+  getExternalAudioUrl,
   prepareAssetText,
   profileForAccentGender
 } from './audio-assets'
 
+const PROFILE_ID = 'kokoro-us-female-af_heart'
+const BASE_URL = 'http://nas.local:18090/static/audio'
+
 let assetDir = ''
+let profileDir = ''
 
 beforeEach(async () => {
   vi.unstubAllEnvs()
   assetDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'sa-audio-assets-'))
+  profileDir = path.join(assetDir, PROFILE_ID)
   vi.stubEnv('TTS_ASSET_DIR', assetDir)
   vi.stubEnv('TTS_ASSET_LIBRARY', 'on')
+  vi.stubEnv('TTS_ASSET_BASE_URL', `${BASE_URL}/`)
 })
 
 afterEach(async () => {
   vi.unstubAllEnvs()
   await fs.promises.rm(assetDir, { recursive: true, force: true })
 })
+
+function wordPath(word: string): string {
+  return buildWordAssetRelativePath(prepareAssetText(word, 'word')!.key)
+}
+
+function examplePath(text: string): string {
+  return buildExampleAssetRelativePath(prepareAssetText(text, 'example')!.key)
+}
+
+function writeManifest(files: {
+  words?: Record<string, { file: string }>
+  examples?: Record<string, { file: string; text?: string }>
+}): void {
+  fs.mkdirSync(profileDir, { recursive: true })
+  fs.writeFileSync(
+    path.join(profileDir, 'manifest.json'),
+    JSON.stringify({ version: 1, words: files.words || {}, examples: files.examples || {} })
+  )
+}
+
+function writeAudio(relative: string): void {
+  const fullPath = path.join(profileDir, relative)
+  fs.mkdirSync(path.dirname(fullPath), { recursive: true })
+  fs.writeFileSync(fullPath, Buffer.alloc(512, 1))
+}
 
 describe('prepareAssetText', () => {
   it('normalizes lookup keys while keeping display text', () => {
@@ -110,5 +142,57 @@ describe('findPreRenderedAudio', () => {
 
     vi.stubEnv('TTS_ASSET_LIBRARY', 'on')
     expect(findPreRenderedAudio('banana', 'us', 'female')).toBeNull()
+  })
+})
+
+describe('getExternalAudioUrl', () => {
+  it('returns the NAS URL for a word in the manifest', () => {
+    const file = wordPath('they')
+    writeManifest({ words: { they: { file } } })
+
+    expect(getExternalAudioUrl('they', 'us', 'female')).toBe(
+      `${BASE_URL}/${PROFILE_ID}/${file}`
+    )
+  })
+
+  it('returns the NAS URL for an example in the manifest', () => {
+    const text = 'The kingdom has a kind queen.'
+    const file = examplePath(text)
+    writeManifest({ examples: { hash: { file, text } } })
+
+    expect(getExternalAudioUrl(text, 'us', 'female')).toBe(
+      `${BASE_URL}/${PROFILE_ID}/${file}`
+    )
+  })
+
+  it('falls back to the local file when the manifest is missing', () => {
+    const file = wordPath('they')
+    writeAudio(file)
+
+    expect(getExternalAudioUrl('they', 'us', 'female')).toBe(
+      `${BASE_URL}/${PROFILE_ID}/${file}`
+    )
+  })
+
+  it('returns null when the text is not in the library', () => {
+    const file = wordPath('they')
+    writeManifest({ words: { they: { file } } })
+
+    expect(getExternalAudioUrl('apple', 'us', 'female')).toBeNull()
+  })
+
+  it('returns null when no external base is configured', () => {
+    vi.stubEnv('TTS_ASSET_BASE_URL', '')
+    const file = wordPath('they')
+    writeManifest({ words: { they: { file } } })
+
+    expect(getExternalAudioUrl('they', 'us', 'female')).toBeNull()
+  })
+
+  it('returns null when the accent/gender has no profile', () => {
+    const file = wordPath('they')
+    writeManifest({ words: { they: { file } } })
+
+    expect(getExternalAudioUrl('they', 'uk', 'male')).toBeNull()
   })
 })
