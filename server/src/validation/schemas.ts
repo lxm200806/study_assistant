@@ -3,7 +3,7 @@ import { z } from 'zod'
 export const wordTypeSchema = z.enum(['listening', 'speaking', 'reading', 'writing'])
 export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit'])
 export const typingModeSchema = z.enum(['follow', 'dictation', 'self', 'recall'])
-export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list'])
+export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random'])
 
 export const credentialsBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
@@ -185,7 +185,6 @@ export const typingQueueQuerySchema = z.object({
   mode: typingModeSchema.default('follow'),
   count: z.coerce.number().int().min(1).max(50).default(20),
   bookCode: z.string().trim().min(1).max(64).optional(),
-  listId: z.string().trim().min(1).max(64).optional(),
   includeMastered: z.enum(['0', '1', 'true', 'false']).optional(),
   allBooks: z.enum(['0', '1', 'true', 'false']).optional()
 })

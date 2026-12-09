@@ -157,44 +157,42 @@ async function main(): Promise<void> {
     )
 
     const vocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM "Vocabulary" ORDER BY word ASC'
+      'SELECT id, word FROM zy_cf_vocabulary ORDER BY word ASC'
     )
     const books = await prisma.$queryRawUnsafe<BookRow[]>(
-      'SELECT id, code, name FROM "Book" ORDER BY code ASC'
+      'SELECT id, code, name FROM zy_cf_book ORDER BY code ASC'
     )
     const counts = await prisma.$queryRawUnsafe<CountRow[]>(`
-      SELECT 'VocabularyStat' AS table_name, count(*)::int AS rows FROM "VocabularyStat"
-      UNION ALL SELECT 'TrainingRecord', count(*)::int FROM "TrainingRecord"
-      UNION ALL SELECT 'DailyWordReview', count(*)::int FROM daily_word_reviews
-      UNION ALL SELECT 'TypingModeStat', count(*)::int FROM typing_mode_stats
-      UNION ALL SELECT 'LearnerWordMark', count(*)::int FROM learner_word_marks
-      UNION ALL SELECT 'PracticeListItem', count(*)::int FROM practice_list_items
-      UNION ALL SELECT 'BookVocabulary', count(*)::int FROM "BookVocabulary"
-      UNION ALL SELECT 'BookWordCheck', count(*)::int FROM book_word_checks
-      UNION ALL SELECT 'BookStudyProgress', count(*)::int FROM "BookStudyProgress"
-      UNION ALL SELECT 'UserBookUnlock', count(*)::int FROM "UserBookUnlock"
+      SELECT 'VocabularyStat' AS table_name, count(*)::int AS rows FROM zy_usr_vocabulary_stat
+      UNION ALL SELECT 'TrainingRecord', count(*)::int FROM zy_log_training_record
+      UNION ALL SELECT 'DailyWordReview', count(*)::int FROM zy_log_daily_word_review
+      UNION ALL SELECT 'TypingModeStat', count(*)::int FROM zy_usr_typing_mode_stat
+      UNION ALL SELECT 'LearnerWordMark', count(*)::int FROM zy_usr_learner_word_mark
+      UNION ALL SELECT 'BookVocabulary', count(*)::int FROM zy_cf_book_vocabulary
+      UNION ALL SELECT 'BookStudyProgress', count(*)::int FROM zy_usr_book_study_progress
+      UNION ALL SELECT 'UserBookUnlock', count(*)::int FROM zy_usr_user_book_unlock
     `)
     const arrayStats = await prisma.$queryRawUnsafe<ArrayStatsRow[]>(`
       SELECT
         count(*)::int AS rows,
-        COALESCE(sum(cardinality("practicedWordIds")), 0)::int AS elements,
-        count(*) FILTER (WHERE cardinality("practicedWordIds") = 0)::int AS empty_arrays
-      FROM "BookStudyProgress"
+        COALESCE(sum(cardinality(practiced_word_ids)), 0)::int AS elements,
+        count(*) FILTER (WHERE cardinality(practiced_word_ids) = 0)::int AS empty_arrays
+      FROM zy_usr_book_study_progress
     `)
     const unknownArrayIds = await prisma.$queryRawUnsafe<{ unknown: number }[]>(`
       SELECT count(*)::int AS unknown
       FROM (
-        SELECT DISTINCT unnest("practicedWordIds") AS word_id
-        FROM "BookStudyProgress"
+        SELECT DISTINCT unnest(practiced_word_ids) AS word_id
+        FROM zy_usr_book_study_progress
       ) ids
-      LEFT JOIN "Vocabulary" v ON v.id = ids.word_id
+      LEFT JOIN zy_cf_vocabulary v ON v.id = ids.word_id
       WHERE v.id IS NULL
     `)
     const duplicateArrayRows = await prisma.$queryRawUnsafe<{ rows: number }[]>(`
       SELECT count(*)::int AS rows
-      FROM "BookStudyProgress"
-      WHERE cardinality("practicedWordIds") >
-        cardinality(ARRAY(SELECT DISTINCT unnest("practicedWordIds")))
+      FROM zy_usr_book_study_progress
+      WHERE cardinality(practiced_word_ids) >
+        cardinality(ARRAY(SELECT DISTINCT unnest(practiced_word_ids)))
     `)
 
     const existingWordById = new Map(vocab.map(row => [row.id, row.word]))

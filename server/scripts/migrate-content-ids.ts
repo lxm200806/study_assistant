@@ -55,10 +55,10 @@ async function main(): Promise<void> {
 
   try {
     const vocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM "Vocabulary" ORDER BY word ASC'
+      'SELECT id, word FROM zy_cf_vocabulary ORDER BY word ASC'
     )
     const books = await prisma.$queryRawUnsafe<BookRow[]>(
-      'SELECT id, code FROM "Book" ORDER BY code ASC'
+      'SELECT id, code FROM zy_cf_book ORDER BY code ASC'
     )
 
     const vocabularyMap = vocab.map(row => ({
@@ -111,10 +111,10 @@ async function main(): Promise<void> {
     const unknownArrayIds = await prisma.$queryRawUnsafe<{ unknown: number }[]>(`
       SELECT count(*)::int AS unknown
       FROM (
-        SELECT DISTINCT unnest("practicedWordIds") AS word_id
-        FROM "BookStudyProgress"
+        SELECT DISTINCT unnest(practiced_word_ids) AS word_id
+        FROM zy_usr_book_study_progress
       ) ids
-      LEFT JOIN "Vocabulary" v ON v.id = ids.word_id
+      LEFT JOIN zy_cf_vocabulary v ON v.id = ids.word_id
       WHERE v.id IS NULL
     `)
     const unknown = unknownArrayIds[0]?.unknown ?? 0
@@ -191,10 +191,10 @@ async function main(): Promise<void> {
 
         // 数组字段不是外键，先单独映射，保留原有顺序。
         await tx.$executeRawUnsafe(`
-          UPDATE "BookStudyProgress" p
-          SET "practicedWordIds" = ARRAY(
+          UPDATE zy_usr_book_study_progress p
+          SET practiced_word_ids = ARRAY(
             SELECT COALESCE(m.new_id, t.word_id)
-            FROM unnest(p."practicedWordIds") WITH ORDINALITY AS t(word_id, ord)
+            FROM unnest(p.practiced_word_ids) WITH ORDINALITY AS t(word_id, ord)
             LEFT JOIN vocab_id_map m ON m.old_id = t.word_id
             ORDER BY t.ord
           )
@@ -202,31 +202,28 @@ async function main(): Promise<void> {
 
         // 父表 ID 更新；现有外键为 ON UPDATE CASCADE，子表会跟随更新。
         await tx.$executeRawUnsafe(`
-          UPDATE "Vocabulary" v
+          UPDATE zy_cf_vocabulary v
           SET id = m.new_id
           FROM vocab_id_map m
           WHERE v.id = m.old_id
         `)
         await tx.$executeRawUnsafe(`
-          UPDATE "Book" b
+          UPDATE zy_cf_book b
           SET id = m.new_id
           FROM book_id_map m
           WHERE b.id = m.old_id
         `)
 
         const orphanChecks = [
-          ['VocabularyStat', 'Vocabulary', 'wordId'],
-          ['TrainingRecord', 'Vocabulary', 'wordId'],
-          ['daily_word_reviews', 'Vocabulary', 'wordId'],
-          ['typing_mode_stats', 'Vocabulary', 'wordId'],
-          ['learner_word_marks', 'Vocabulary', 'wordId'],
-          ['practice_list_items', 'Vocabulary', 'wordId'],
-          ['BookVocabulary', 'Vocabulary', 'wordId'],
-          ['book_word_checks', 'Vocabulary', 'wordId'],
-          ['BookVocabulary', 'Book', 'bookId'],
-          ['BookStudyProgress', 'Book', 'bookId'],
-          ['UserBookUnlock', 'Book', 'bookId'],
-          ['book_word_checks', 'Book', 'bookId']
+          ['zy_usr_vocabulary_stat', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_log_training_record', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_log_daily_word_review', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_usr_typing_mode_stat', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_usr_learner_word_mark', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_cf_book_vocabulary', 'zy_cf_vocabulary', 'word_id'],
+          ['zy_cf_book_vocabulary', 'zy_cf_book', 'book_id'],
+          ['zy_usr_book_study_progress', 'zy_cf_book', 'book_id'],
+          ['zy_usr_user_book_unlock', 'zy_cf_book', 'book_id']
         ] as const
         for (const [child, parent, column] of orphanChecks) {
           const rows = await tx.$queryRawUnsafe<{ count: number }[]>(`
@@ -244,10 +241,10 @@ async function main(): Promise<void> {
         const arrayOrphans = await tx.$queryRawUnsafe<{ count: number }[]>(`
           SELECT count(*)::int AS count
           FROM (
-            SELECT DISTINCT unnest("practicedWordIds") AS word_id
-            FROM "BookStudyProgress"
+            SELECT DISTINCT unnest(practiced_word_ids) AS word_id
+            FROM zy_usr_book_study_progress
           ) ids
-          LEFT JOIN "Vocabulary" v ON v.id = ids.word_id
+          LEFT JOIN zy_cf_vocabulary v ON v.id = ids.word_id
           WHERE v.id IS NULL
         `)
         if ((arrayOrphans[0]?.count ?? 0) > 0) {
@@ -259,9 +256,9 @@ async function main(): Promise<void> {
 
     // 事务外复核所有内容 ID。
     const afterVocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM "Vocabulary"'
+      'SELECT id, word FROM zy_cf_vocabulary'
     )
-    const afterBooks = await prisma.$queryRawUnsafe<BookRow[]>('SELECT id, code FROM "Book"')
+    const afterBooks = await prisma.$queryRawUnsafe<BookRow[]>('SELECT id, code FROM zy_cf_book')
     const badVocab = afterVocab.filter(row => row.id !== vocabularyContentId(row.word))
     const badBooks = afterBooks.filter(row => row.id !== bookContentId(row.code))
     if (badVocab.length || badBooks.length) {

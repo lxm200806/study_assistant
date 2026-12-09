@@ -20,13 +20,13 @@ UsageCounter / CreditWallet（次数、AI 点数）
 
 | 表 | 作用 |
 |---|---|
-| `permissions` | 权限目录：`english.recognition`、`ai.chat.text` 等 |
-| `membership_plans` | 套餐：免费、英语核心、SVIP、语文、数学、AI 包、加购包 |
-| `plan_permissions` | 套餐包含哪些权限，可带次数/周期 |
-| `subscriptions` | 账号购买/赠送的套餐周期，含权限快照 |
-| `entitlement_grants` | 实际生效的权限授权，可来自订阅、试用、赠送、活动、管理员 |
-| `usage_counters` | 通用配额计数（每日/每月次数） |
-| `credit_wallets` / `credit_ledger` | AI 点数余额与流水 |
+| `zy_pay_permission` | 权限目录：`english.recognition`、`ai.chat.text` 等 |
+| `zy_pay_membership_plan` | 套餐：免费、英语核心、SVIP、语文、数学、AI 包、加购包 |
+| `zy_pay_plan_permission` | 套餐包含哪些权限，可带次数/周期 |
+| `zy_pay_subscription` | 账号购买/赠送的套餐周期，含权限快照 |
+| `zy_pay_entitlement_grant` | 实际生效的权限授权，可来自订阅、试用、赠送、活动、管理员 |
+| `zy_pay_usage_counter` | 通用配额计数（每日/每月次数） |
+| `zy_pay_credit_wallet` / `zy_pay_credit_ledger` | AI 点数余额与流水 |
 
 权限 key 定义在 `server/src/entitlements/permissions.ts`，前端镜像在 `src/utils/permissions.ts`。
 
@@ -52,7 +52,7 @@ UsageCounter / CreditWallet（次数、AI 点数）
 1. 管理员拥有全部权限。
 2. `free` 套餐的权限作为隐式基线，不落授权记录。
 3. 有效 `EntitlementGrant`（未过期）覆盖同名免费权限。
-4. 多条授权同名时，取最大配额/最晚到期；额度使用按 `usage_counters` 扣除。
+4. 多条授权同名时，取最大配额/最晚到期；额度使用按 `zy_pay_usage_counter` 扣除。
 5. 账号级授权由所有孩子共享。
 
 路由门禁使用 `requirePermission(key)`，例如：
@@ -93,11 +93,11 @@ UsageCounter / CreditWallet（次数、AI 点数）
 - 同 `groupKey` 的套餐续费从当前到期时间继续延长。
 - 已支付订单幂等，不重复授权。
 - 退款/撤销：全额退款成功后按 `sourceType/sourceId` 删除该订单的授权、取消对应订阅并扣回点数；操作入口为 `POST /api/admin/billing/orders/:id/refund`。只撤销该订单自身的订阅/授权；同一 `groupKey` 后续叠加购买的到期时间不做回拨，需要严格退款政策时人工调整。
-- AI 点数包：订单支付后写 `credit_wallets` + `credit_ledger`，并授予 `ai.chat.voice` 等权限。
+- AI 点数包：订单支付后写 `zy_pay_credit_wallet` + `zy_pay_credit_ledger`，并授予 `ai.chat.voice` 等权限。
 
 ## 如何启用语文/数学/SVIP/AI 包
 
-1. 用管理员接口或数据库把对应 `membership_plans.active` 改为 `true`。
+1. 用管理员接口或数据库把对应 `zy_pay_membership_plan.active` 改为 `true`。
 2. 需要时通过 `PATCH /api/admin/plans/:code` 改价。
 3. 语文/数学如果要从免费转收费，需要同时调整 `free` 套餐的权限映射（目前 `free` 包含语文基线），或给现有用户发限时 beta 授权；这部分是产品策略，不要只改价格。
 4. AI 语音包使用 `creditAmount` 发放点数；真实语音陪聊上线后按分钟/点数消费。

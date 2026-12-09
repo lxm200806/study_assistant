@@ -157,7 +157,7 @@ async function loadArticleBody(_learnerId: string, id: string): Promise<{
   }
 }
 
-export async function listPracticeArticles(learnerId: string) {
+export async function listArticles(learnerId: string) {
   const cards = await prisma.articleSentenceCard.findMany({
     where: { learnerId, practiceCount: { gt: 0 } },
     select: { articleKey: true, sentenceIndex: true, practiceCount: true, due: true, recentLapse: true }
@@ -183,7 +183,7 @@ export async function listPracticeArticles(learnerId: string) {
   })
 }
 
-export async function getPracticeArticle(learnerId: string, id: string) {
+export async function getArticle(learnerId: string, id: string) {
   const article = await loadArticleBody(learnerId, id)
   if (!article) throw new Error('NOT_FOUND')
   const sentences = pairArticleSentences(article.body, article.translation)

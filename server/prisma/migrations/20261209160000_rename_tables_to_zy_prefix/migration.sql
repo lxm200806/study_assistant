@@ -1,0 +1,47 @@
+-- 统一表名：zy_<类别>_<实体>
+-- cf/content, log, usr, pay; _prisma_migrations 保持 Prisma 内部名称不变。
+
+ALTER TABLE "User" RENAME TO zy_usr_user;
+ALTER TABLE admin_audit_logs RENAME TO zy_log_admin_audit_log;
+ALTER TABLE auth_sessions RENAME TO zy_log_auth_session;
+ALTER TABLE "Learner" RENAME TO zy_usr_learner;
+ALTER TABLE account_daily_actives RENAME TO zy_log_account_daily_active;
+ALTER TABLE "Book" RENAME TO zy_cf_book;
+ALTER TABLE "BookVocabulary" RENAME TO zy_cf_book_vocabulary;
+ALTER TABLE "Vocabulary" RENAME TO zy_cf_vocabulary;
+ALTER TABLE "BookStudyProgress" RENAME TO zy_usr_book_study_progress;
+ALTER TABLE "VocabularyStat" RENAME TO zy_usr_vocabulary_stat;
+ALTER TABLE book_word_checks RENAME TO zy_usr_book_word_check;
+ALTER TABLE "TrainingRecord" RENAME TO zy_log_training_record;
+ALTER TABLE "ChatRecord" RENAME TO zy_log_chat_record;
+ALTER TABLE "SpeechUsageLog" RENAME TO zy_log_speech_usage_log;
+ALTER TABLE "DailyStudyLog" RENAME TO zy_log_daily_study_log;
+ALTER TABLE daily_word_reviews RENAME TO zy_log_daily_word_review;
+ALTER TABLE "UserBookUnlock" RENAME TO zy_usr_user_book_unlock;
+ALTER TABLE chinese_resources RENAME TO zy_cf_chinese_resource;
+ALTER TABLE chinese_published RENAME TO zy_cf_chinese_published;
+ALTER TABLE chinese_entries RENAME TO zy_cf_chinese_entry;
+ALTER TABLE chinese_entry_grades RENAME TO zy_cf_chinese_entry_grade;
+ALTER TABLE chinese_entry_levels RENAME TO zy_cf_chinese_entry_level;
+ALTER TABLE chinese_courses RENAME TO zy_usr_chinese_course;
+ALTER TABLE chinese_course_items RENAME TO zy_usr_chinese_course_item;
+ALTER TABLE chinese_review_states RENAME TO zy_usr_chinese_review_state;
+ALTER TABLE chinese_review_logs RENAME TO zy_log_chinese_review_log;
+ALTER TABLE learner_word_marks RENAME TO zy_usr_learner_word_mark;
+ALTER TABLE practice_lists RENAME TO zy_usr_practice_list;
+ALTER TABLE practice_list_items RENAME TO zy_usr_practice_list_item;
+ALTER TABLE practice_articles RENAME TO zy_usr_practice_article;
+ALTER TABLE article_sentence_cards RENAME TO zy_usr_article_sentence_card;
+ALTER TABLE typing_mode_stats RENAME TO zy_usr_typing_mode_stat;
+ALTER TABLE typing_session_logs RENAME TO zy_log_typing_session_log;
+ALTER TABLE membership_plans RENAME TO zy_pay_membership_plan;
+ALTER TABLE permissions RENAME TO zy_pay_permission;
+ALTER TABLE plan_permissions RENAME TO zy_pay_plan_permission;
+ALTER TABLE subscriptions RENAME TO zy_pay_subscription;
+ALTER TABLE entitlement_grants RENAME TO zy_pay_entitlement_grant;
+ALTER TABLE credit_wallets RENAME TO zy_pay_credit_wallet;
+ALTER TABLE credit_ledger RENAME TO zy_pay_credit_ledger;
+ALTER TABLE usage_counters RENAME TO zy_pay_usage_counter;
+ALTER TABLE payment_orders RENAME TO zy_pay_payment_order;
+ALTER TABLE payment_refunds RENAME TO zy_pay_payment_refund;
+ALTER TABLE push_tokens RENAME TO zy_usr_push_token;

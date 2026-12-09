@@ -9,7 +9,7 @@ export async function getVocabularyListHandler(req: Request, res: Response) {
   try {
     const { page, limit } = validatedQuery<VocabListQuery>(res)
 
-    const words = await getVocabulary(page, limit, req.learnerId)
+    const words = await getVocabulary(page, limit)
     
     const formattedWords = words.map(word => ({
       id: word.id,
@@ -31,7 +31,7 @@ export async function getVocabularyDetailHandler(req: Request, res: Response) {
   try {
     const { id } = req.params
 
-    const word = await getVocabularyById(id, req.learnerId)
+    const word = await getVocabularyById(id)
     
     if (!word) {
       return res.status(404).json({ success: false, error: 'Word not found' })
@@ -57,7 +57,7 @@ export async function getRandomWordsHandler(req: Request, res: Response) {
   try {
     const { count } = validatedQuery<RandomCountQuery>(res)
 
-    const words = await getRandomVocabulary(count, req.learnerId)
+    const words = await getRandomVocabulary(count)
     
     const formattedWords = words.map(word => ({
       id: word.id,

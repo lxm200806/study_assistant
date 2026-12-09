@@ -1,18 +1,14 @@
 import { Request, Response } from 'express'
 import { studyUserId } from '../middleware/auth'
 import { signSessionToken } from '../services/session-token'
-import {
-  parseTypingMode,
-  REJECT_TEXT,
-  type RejectReason
-} from '../services/typing-logic'
+import { parseTypingMode } from '../services/typing-logic'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
 import type { TypingDueQuery, TypingHistoryQuery, TypingQueueQuery, TypingSummaryQuery } from '../validation/schemas'
 import {
   getDueArticleSentences,
-  getPracticeArticle,
-  listPracticeArticles,
+  getArticle,
+  listArticles,
   submitSentenceAnswer
 } from '../services/typing-article.service'
 import {
@@ -46,16 +42,8 @@ function sendTypingError(res: Response, error: unknown) {
   if (message === 'WORD_NOT_FOUND') {
     return res.status(404).json({ success: false, error: '单词不存在' })
   }
-  if (message === 'BOOK_REQUIRED' || message === 'LIST_REQUIRED' || message === 'BAD_INPUT') {
-    const rejected = (error as { rejected?: Array<{ token: string; reason: RejectReason }> }).rejected
-    const detail = rejected?.length
-      ? `：${rejected.slice(0, 6).map(item => `${item.token}（${REJECT_TEXT[item.reason] || item.reason}）`).join('、')}`
-      : ''
-    return res.status(400).json({
-      success: false,
-      error: `请检查练习内容${detail}`,
-      ...(rejected ? { rejected } : {})
-    })
+  if (message === 'BOOK_REQUIRED' || message === 'BAD_INPUT') {
+    return res.status(400).json({ success: false, error: '请检查练习内容' })
   }
   return internalError(res, error)
 }
@@ -82,7 +70,6 @@ export async function typingQueueHandler(req: Request, res: Response) {
       source: query.source,
       mode: query.mode,
       count: query.count,
-      listId: query.listId,
       includeMastered: query.includeMastered === '1' || query.includeMastered === 'true',
       allBooks: query.allBooks === '1' || query.allBooks === 'true'
     })
@@ -155,7 +142,7 @@ export async function typingArticlesHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
-    const data = await listPracticeArticles(learnerId)
+    const data = await listArticles(learnerId)
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)
@@ -166,7 +153,7 @@ export async function typingArticleHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
-    const data = await getPracticeArticle(learnerId, req.params.id)
+    const data = await getArticle(learnerId, req.params.id)
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)

@@ -7,13 +7,10 @@ import {
   liveMarks,
   mergeLexical,
   nextWrongBookState,
-  parseListDocument,
   parseWordTokens,
-  partitionKnownSpellings,
   pickDueSentences,
   pickQueueIds,
   planSentenceEdit,
-  presentListMeaning,
   sentenceIsDue,
   splitPieces,
   splitSentences,
@@ -54,10 +51,6 @@ describe('typing queue', () => {
     expect(pickQueueIds(candidates, 'favorite', 10)).toEqual(['star'])
     expect(pickQueueIds(candidates, 'wrong', 10, { includeMastered: true })).toEqual(['skip', 'wrong'])
     expect(pickQueueIds(candidates, 'favorite', 10, { includeMastered: true })).toEqual(['skip', 'star'])
-  })
-
-  it('follows imported list order and drops mastered spellings', () => {
-    expect(pickQueueIds(candidates, 'list', 10, { listIds: ['star', 'missing', 'skip', 'new'] })).toEqual(['star', 'new'])
   })
 
   it('shuffles random practice with the injected random source', () => {
@@ -131,35 +124,8 @@ describe('typing text', () => {
   })
 })
 
-describe('custom word lists', () => {
-  it('keeps unknown spellings and reports tokens that cannot be practiced', () => {
-    const { entries, rejected } = parseListDocument('apple\nzyzzx | 自造词 | syn: luck | uk: zyz | us: ziz\n12345\n')
-    expect(entries.map(entry => entry.spelling)).toEqual(['apple', 'zyzzx'])
-    expect(entries[1].gloss).toBe('自造词')
-    expect(entries[1].synonyms).toBe('luck')
-    expect(entries[1].phoneticUk).toBe('zyz')
-    expect(entries[1].phoneticUs).toBe('ziz')
-    expect(rejected).toEqual([{ token: '12345', reason: 'not_english' }])
-  })
-
-  it('does not drop unknown spellings when the catalog is missing them', () => {
-    const { linked, unknown } = partitionKnownSpellings(
-      [{ spelling: 'apple' }, { spelling: 'zyzzx' }],
-      new Map([['apple', 'id-apple']])
-    )
-    expect(linked).toEqual([{ spelling: 'apple', wordId: 'id-apple' }])
-    expect(unknown.map(entry => entry.spelling)).toEqual(['zyzzx'])
-  })
-
-  it('shows a learner gloss on a custom entry and keeps an official meaning', () => {
-    expect(presentListMeaning({ meaning: '', ownerLearnerId: 'learner-1' }, '自造词')).toEqual({
-      meaning: '自造词',
-      note: ''
-    })
-    expect(presentListMeaning({ meaning: '苹果', ownerLearnerId: null }, '我的注释')).toEqual({
-      meaning: '苹果',
-      note: '我的注释'
-    })
+describe('mergeLexical', () => {
+  it('keeps book values and fills missing fields from the extra source', () => {
     expect(mergeLexical(
       { phoneticUk: '', phoneticUs: 'old', synonyms: 'book-syn' },
       { phoneticUk: 'uk-only', synonyms: '' }
