@@ -190,19 +190,6 @@ async function main(): Promise<void> {
         text: article.body.trim()
       }))
 
-    const dbArticles = options.bookCode
-      ? []
-      : (
-          await prisma.practiceArticle.findMany({
-            select: { id: true, title: true, body: true }
-          })
-        )
-          .filter(article => article.body?.trim())
-          .map(article => ({
-            source: `article:${article.id}:${article.title || ''}`,
-            text: article.body.trim()
-          }))
-
     const cards = options.bookCode
       ? []
       : (
@@ -217,7 +204,7 @@ async function main(): Promise<void> {
           }))
 
     const seen = new Set<string>()
-    articles = [...builtin, ...dbArticles, ...cards].filter(item => {
+    articles = [...builtin, ...cards].filter(item => {
       const key = item.text.toLowerCase()
       if (seen.has(key)) return false
       seen.add(key)

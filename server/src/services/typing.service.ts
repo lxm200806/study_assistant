@@ -2,7 +2,6 @@ import prisma from '../prisma/client'
 import { Prisma } from '@prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
-import { ensureListItems } from './typing-list.service'
 import { getBookByCode } from './book.service'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
@@ -14,14 +13,11 @@ import {
   contentWords,
   parseHistoryDate,
   pickQueueIds,
-  presentListMeaning,
   recentDateKeys,
   nextWrongBookState,
   wordsForWrongBook,
   type LexicalBits,
-  type ListEntry,
   type QueueCandidate,
-  type RejectedToken,
   type TypingMode,
   type TypingSessionInput,
   type TypingSource
@@ -139,7 +135,6 @@ function candidateFrom(
 
 interface LexicalSource {
   meaning?: string | null
-  ownerLearnerId?: string | null
   phoneticUk?: string | null
   phoneticUs?: string | null
   synonyms?: string | null
@@ -163,17 +158,13 @@ function toTypingWord(
   formatted: ReturnType<typeof formatWordForClient>,
   flags: MarkFlags,
   word?: LexicalSource | null,
-  item?: Pick<ListEntry, 'gloss' | 'phoneticUk' | 'phoneticUs' | 'synonyms' | 'roots' | 'etymology' | 'phrases'> | null,
   meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean }
 ): TypingWord {
-  const meaning = presentListMeaning(
-    { meaning: formatted.meaning, ownerLearnerId: word?.ownerLearnerId },
-    item?.gloss || ''
-  )
+  const meaning = formatted.meaning || word?.meaning || ''
   return {
     id: formatted.id,
     word: formatted.word,
-    meaning: meaning.meaning,
+    meaning,
     phonetic: formatted.phonetic,
     englishMeaning: formatted.englishMeaning,
     example: formatted.example,
@@ -181,8 +172,7 @@ function toTypingWord(
     exampleItems: formatted.exampleItems,
     topic: formatted.topic,
     tags: formatted.tags,
-    note: meaning.note,
-    ...mergeLexical(lexicalFrom(word), item || undefined),
+    ...mergeLexical(lexicalFrom(word)),
     ...flags,
     ...(meta
       ? {
@@ -261,7 +251,6 @@ export async function getTypingQueue(
     bookCode?: string
     source: TypingSource
     count: number
-    listId?: string
     mode: TypingMode
     includeMastered?: boolean
     allBooks?: boolean
@@ -363,49 +352,13 @@ export async function getTypingQueue(
     const words = ids.map(id => {
       const link = linkById.get(id)!
       const stat = statById.get(id)
-      return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, null, {
+      return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
         recentLapse: !!stat?.recentLapse
       })
     })
-    return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] as RejectedToken[] }
-  }
-
-  if (source === 'list') {
-    if (!options.listId) throw new Error('LIST_REQUIRED')
-    const list = await prisma.practiceList.findFirst({
-      where: { id: options.listId, learnerId }
-    })
-    if (!list) throw new Error('NOT_FOUND')
-    const materialized = await ensureListItems(learnerId, list.id, list.source)
-    const ids = materialized.items.map(item => item.wordId)
-    const marks = ids.length
-      ? await prisma.learnerWordMark.findMany({ where: { learnerId, wordId: { in: ids } } })
-      : []
-    const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
-    const overlays = await overlayFromBook(bookCode, ids)
-    const candidates = materialized.items.map((item, index) =>
-      candidateFrom(item.wordId, index, undefined, markById.get(item.wordId) || emptyFlags(), Date.now())
-    )
-    const picked = pickQueueIds(candidates, 'list', count, { listIds: ids })
-    const itemById = new Map(materialized.items.map(item => [item.wordId, item]))
-    const words = picked.map(id => {
-      const item = itemById.get(id)!
-      const overlay = overlays.get(id)
-      const base = overlay || formatWordForClient(item.word)
-      const lexicalWord = overlay ? { ...item.word, ownerLearnerId: null } : item.word
-      return toTypingWord(base, markById.get(id) || emptyFlags(), lexicalWord, item)
-    })
-    return {
-      source,
-      mode,
-      scopedToBook: false,
-      bookCode: bookCode || null,
-      words,
-      missing: materialized.rejected.map(item => item.token),
-      rejected: materialized.rejected
-    }
+    return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] }
   }
 
   let scopedWordIds: Set<string> | undefined
@@ -442,7 +395,7 @@ export async function getTypingQueue(
       const overlay = overlays.get(mark.wordId)
       const base = overlay || formatWordForClient(mark.word)
       const stat = statById.get(mark.wordId)
-      return toTypingWord(base, flagsFrom(mark), mark.word, null, {
+      return toTypingWord(base, flagsFrom(mark), mark.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
         recentLapse: !!stat?.recentLapse
@@ -455,7 +408,7 @@ export async function getTypingQueue(
     bookCode: bookCode || null,
     words,
     missing: [] as string[],
-    rejected: [] as RejectedToken[]
+    rejected: []
   }
 }
 

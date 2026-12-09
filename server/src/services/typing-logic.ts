@@ -1,6 +1,6 @@
 import { stableUnit } from './smart-queue'
 
-export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
+export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random'
 
 export interface QueueCandidate {
   id: string
@@ -124,7 +124,7 @@ export function pickQueueIds(
   candidates: QueueCandidate[],
   source: TypingSource,
   count: number,
-  options?: { listIds?: string[]; random?: () => number; includeMastered?: boolean; dailySeed?: string }
+  options?: { random?: () => number; includeMastered?: boolean; dailySeed?: string }
 ): string[] {
   const limit = Math.max(0, Math.floor(count))
   if (limit === 0) return []
@@ -137,18 +137,6 @@ export function pickQueueIds(
     const pool = candidates.filter(row => row.favorite && (options?.includeMastered || !row.skipMastered))
     return takeIds(pool.sort(byOrder), limit)
   }
-  if (source === 'list') {
-    const byId = new Map(candidates.map(row => [row.id, row]))
-    const ids: string[] = []
-    for (const id of options?.listIds || []) {
-      const row = byId.get(id)
-      if (!row || row.skipMastered) continue
-      ids.push(id)
-      if (ids.length >= limit) break
-    }
-    return ids
-  }
-
   const pool = candidates.filter(row => !row.skipMastered)
   if (source === 'random') {
     const copy = [...pool]
@@ -193,8 +181,7 @@ export function parseTypingSource(raw: unknown): TypingSource | null {
     raw === 'smart' ||
     raw === 'wrong' ||
     raw === 'favorite' ||
-    raw === 'random' ||
-    raw === 'list'
+    raw === 'random'
   ) {
     return raw
   }
@@ -209,33 +196,6 @@ export function parseTypingMode(raw: unknown, fallback: TypingMode = 'follow'): 
   return null
 }
 
-export type RejectReason = 'not_english' | 'too_long' | 'empty' | 'limit' | 'save_failed' | 'not_in_book'
-
-export const REJECT_TEXT: Record<RejectReason, string> = {
-  not_english: '不是可用的英文拼写',
-  too_long: '超过长度限制',
-  empty: '是空的',
-  limit: '超过一次可导入的数量',
-  save_failed: '没能写入词库',
-  not_in_book: '不在词书/词典中'
-}
-
-export interface RejectedToken {
-  token: string
-  reason: RejectReason
-}
-
-export interface ListEntry {
-  spelling: string
-  gloss: string
-  synonyms: string
-  roots: string
-  etymology: string
-  phrases: string
-  phoneticUk: string
-  phoneticUs: string
-}
-
 export interface LexicalBits {
   phoneticUk: string
   phoneticUs: string
@@ -243,127 +203,6 @@ export interface LexicalBits {
   roots: string
   etymology: string
   phrases: string
-}
-
-const SPELLING = /^[a-z][a-z0-9'’-]{0,48}$/i
-const EXTRA_LABEL: Record<string, keyof ListEntry> = {
-  syn: 'synonyms',
-  synonym: 'synonyms',
-  synonyms: 'synonyms',
-  root: 'roots',
-  roots: 'roots',
-  ety: 'etymology',
-  etymology: 'etymology',
-  phrase: 'phrases',
-  phrases: 'phrases',
-  uk: 'phoneticUk',
-  us: 'phoneticUs'
-}
-
-function blankEntry(spelling: string): ListEntry {
-  return {
-    spelling,
-    gloss: '',
-    synonyms: '',
-    roots: '',
-    etymology: '',
-    phrases: '',
-    phoneticUk: '',
-    phoneticUs: ''
-  }
-}
-
-function normalizeSpelling(raw: string): { spelling: string } | { reject: RejectReason; token: string } {
-  const token = raw.trim().slice(0, 80)
-  if (!token) return { reject: 'empty', token: '' }
-  const stripped = token.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')
-  if (!stripped) return { reject: 'not_english', token }
-  if (stripped.length > 49) return { reject: 'too_long', token: stripped.slice(0, 80) }
-  if (!SPELLING.test(stripped)) return { reject: 'not_english', token: stripped.slice(0, 80) }
-  return { spelling: stripped.toLowerCase().replace(/’/g, "'") }
-}
-
-function applyExtra(entry: ListEntry, segment: string) {
-  const piece = segment.trim()
-  if (!piece) return
-  const labeled = piece.match(/^([A-Za-z]+)\s*:\s*(.+)$/)
-  if (labeled) {
-    const field = EXTRA_LABEL[labeled[1].toLowerCase()]
-    if (field && field !== 'spelling') {
-      entry[field] = labeled[2].trim().slice(0, field === 'phoneticUk' || field === 'phoneticUs' ? 80 : 300)
-      return
-    }
-  }
-  const gloss = piece.slice(0, 200)
-  entry.gloss = entry.gloss ? `${entry.gloss}；${gloss}`.slice(0, 200) : gloss
-}
-
-export function parseListDocument(
-  text: string,
-  limit = 400
-): { entries: ListEntry[]; rejected: RejectedToken[] } {
-  const entries: ListEntry[] = []
-  const rejected: RejectedToken[] = []
-  const seen = new Set<string>()
-
-  const pushSpelling = (raw: string, extras: string[]) => {
-    const parsed = normalizeSpelling(raw)
-    if ('reject' in parsed) {
-      if (parsed.reject !== 'empty' && parsed.token) rejected.push({ token: parsed.token, reason: parsed.reject })
-      return
-    }
-    if (seen.has(parsed.spelling)) return
-    if (entries.length >= limit) {
-      rejected.push({ token: parsed.spelling, reason: 'limit' })
-      return
-    }
-    seen.add(parsed.spelling)
-    const entry = blankEntry(parsed.spelling)
-    for (const extra of extras) applyExtra(entry, extra)
-    entries.push(entry)
-  }
-
-  for (const line of text.replace(/\r\n/g, '\n').split('\n')) {
-    const trimmed = line.trim()
-    if (!trimmed) continue
-    if (trimmed.includes('|') || trimmed.includes('\t')) {
-      const parts = trimmed.split(/\||\t/).map(part => part.trim())
-      pushSpelling(parts[0] || '', parts.slice(1))
-      continue
-    }
-    for (const chunk of trimmed.split(/[\s,;，；、]+/)) {
-      if (chunk) pushSpelling(chunk, [])
-    }
-  }
-
-  return { entries, rejected }
-}
-
-export function partitionKnownSpellings<T extends { spelling: string }>(
-  entries: T[],
-  knownIds: Map<string, string>
-): { linked: Array<T & { wordId: string }>; unknown: T[] } {
-  const linked: Array<T & { wordId: string }> = []
-  const unknown: T[] = []
-  for (const entry of entries) {
-    const wordId = knownIds.get(entry.spelling)
-    if (wordId) linked.push({ ...entry, wordId })
-    else unknown.push(entry)
-  }
-  return { linked, unknown }
-}
-
-export function presentListMeaning(
-  word: { meaning: string; ownerLearnerId?: string | null },
-  gloss: string
-): { meaning: string; note: string } {
-  const noteGloss = gloss.trim()
-  if (!noteGloss) return { meaning: word.meaning, note: '' }
-  if (word.ownerLearnerId || !word.meaning.trim()) {
-    return { meaning: noteGloss, note: '' }
-  }
-  if (noteGloss === word.meaning.trim()) return { meaning: word.meaning, note: '' }
-  return { meaning: word.meaning, note: noteGloss }
 }
 
 export function mergeLexical(base: Partial<LexicalBits>, extra?: Partial<LexicalBits>): LexicalBits {

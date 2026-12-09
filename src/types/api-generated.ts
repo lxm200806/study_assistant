@@ -1976,11 +1976,10 @@ export interface paths {
         get: {
             parameters: {
                 query?: {
-                    source?: "smart" | "wrong" | "favorite" | "random" | "list";
+                    source?: "smart" | "wrong" | "favorite" | "random";
                     mode?: "follow" | "dictation" | "self" | "recall";
                     count?: number;
                     bookCode?: string;
-                    listId?: string;
                     includeMastered?: "0" | "1" | "true" | "false";
                     allBooks?: "0" | "1" | "true" | "false";
                 };
@@ -4772,7 +4771,7 @@ export interface components {
              * @default smart
              * @enum {string}
              */
-            source: "smart" | "wrong" | "favorite" | "random" | "list";
+            source: "smart" | "wrong" | "favorite" | "random";
             /**
              * @default follow
              * @enum {string}
@@ -4781,7 +4780,6 @@ export interface components {
             /** @default 20 */
             count: number;
             bookCode?: string;
-            listId?: string;
             /** @enum {string} */
             includeMastered?: "0" | "1" | "true" | "false";
             /** @enum {string} */
