@@ -8,6 +8,7 @@ import { PrismaClient } from '@prisma/client'
 import { generateTotp } from '../utils/totp'
 import { hashPassword } from '../utils/password'
 import { todayKey } from '../utils/date-key'
+import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
 const TEST_BASE_URL = process.env.TEST_DATABASE_URL || process.env.DATABASE_URL || ''
 const DB_TESTS_ENABLED =
@@ -95,6 +96,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     bookCode = `it-book-${stamp}`
     const book = await prisma.book.create({
       data: {
+        id: bookContentId(bookCode),
         name: `集成测试词书 ${stamp}`,
         code: bookCode,
         level: 'test',
@@ -108,6 +110,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       ['apple', 'banana', 'cherry'].map((word, index) =>
         prisma.vocabulary.create({
           data: {
+            id: vocabularyContentId(`${word}-${stamp}`),
             word: `${word}-${stamp}`,
             meaning: `${word} 的测试释义 ${index + 1}`
           }
@@ -330,6 +333,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const reviewBookCode = `it-daily-${stamp}`
     const reviewBook = await prisma.book.create({
       data: {
+        id: bookContentId(reviewBookCode),
         name: `每日聚合测试书 ${stamp}`,
         code: reviewBookCode,
         level: 'test',
@@ -341,6 +345,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       ['alpha', 'bravo', 'charlie', 'delta'].map((word, index) =>
         prisma.vocabulary.create({
           data: {
+            id: vocabularyContentId(`${word}-${stamp}`),
             word: `${word}-${stamp}`,
             meaning: `${word} 的每日聚合释义 ${index + 1}`
           }
@@ -892,10 +897,12 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const missingBook = await authed(api.get('/api/books/not-a-real-book'))
     expect(missingBook.status).toBe(404)
 
+    const lockedCode = `locked-${Date.now()}`
     const locked = await prisma.book.create({
       data: {
+        id: bookContentId(lockedCode),
         name: `锁定测试书 ${Date.now()}`,
-        code: `locked-${Date.now()}`,
+        code: lockedCode,
         level: 'test',
         wordCount: 1,
         isFree: false
@@ -927,8 +934,13 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(v1Books.status).toBe(200)
     expect(v1Books.body.success).toBe(true)
 
+    const idemWord = `idem-${Date.now()}`
     const word = await prisma.vocabulary.create({
-      data: { word: `idem-${Date.now()}`, meaning: '幂等测试' }
+      data: {
+        id: vocabularyContentId(idemWord),
+        word: idemWord,
+        meaning: '幂等测试'
+      }
     })
     const key = `idem-${Date.now()}`
     const body = { wordId: word.id, type: 'reading', isCorrect: true }

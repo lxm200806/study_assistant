@@ -119,7 +119,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 词书 ID |
+| `id` | TEXT | 主键，UUID v5（`bookContentId(code)`） | 词书 ID |
 | `name` | TEXT | 唯一 | 词书名称 |
 | `code` | TEXT | 唯一 | 词书编码，接口常用这个查书 |
 | `description` | TEXT | 可空 | 简介 |
@@ -135,7 +135,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 单词 ID |
+| `id` | TEXT | 主键，UUID v5（`vocabularyContentId(word)`） | 单词 ID |
 | `word` | TEXT | 唯一，必填 | 英文写法 |
 | `meaning` | TEXT | 必填 | 中文释义 |
 | `phonetic` | TEXT | 可空 | 音标 |
@@ -706,4 +706,5 @@ chinese_resources ← chinese_published
 - 语文发布包同步时按 `pointKey` 更新 `chinese_published`，按 `entryKey` 更新 `chinese_entries`。
 - 成语词条的拼音、释义以 `server/data/chinese/raw/idioms/` 下的分卷 JSON 为准，数据库只存发布后的题卡。
 - 键盘拼读的复习状态写 `typing_mode_stats` / `article_sentence_cards`，不要写 `VocabularyStat.writing`。
+- `Book.id` / `Vocabulary.id` 是确定性 UUID v5，分别由 `bookContentId(code)`、`vocabularyContentId(word)` 生成；用户、学习者、支付等运行数据仍是随机 UUID。新增内容必须显式传入确定性 ID，不要恢复 `@default(uuid())`。
 - `Vocabulary.ownerLearnerId` 仅为历史自建词条；用户自建新词功能已移除，不再新建这类行。

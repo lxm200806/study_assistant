@@ -124,7 +124,8 @@ model AccountDailyActive {
 }
 
 model Book {
-  id          String   @id @default(uuid())
+  /// 确定性 UUID v5；由 bookContentId(code) 显式生成，不再随机。
+  id          String   @id
   name        String
   code        String   @unique
   description String?
@@ -163,7 +164,8 @@ model BookVocabulary {
 }
 
 model Vocabulary {
-  id              String   @id @default(uuid())
+  /// 确定性 UUID v5；由 vocabularyContentId(word) 显式生成，不再随机。
+  id              String   @id
   /// 词形唯一：多本书、多种词典意思共用一行，进度按词形记。
   word            String   @unique
   meaning         String

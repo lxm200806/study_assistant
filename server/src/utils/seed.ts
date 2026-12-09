@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { vocabularyContentId } from './content-id'
 
 const vocabularyData = [
   { word: 'apple', meaning: '苹果', phonetic: '/ˈæpl/', exampleSentence: 'I eat an apple every day.' },
@@ -36,7 +37,10 @@ export async function initVocabulary() {
       console.log('Initializing vocabulary data...')
       
       await prisma.vocabulary.createMany({
-        data: vocabularyData
+        data: vocabularyData.map(item => ({
+          ...item,
+          id: vocabularyContentId(item.word)
+        }))
       })
       
       console.log('Vocabulary initialized successfully!')
