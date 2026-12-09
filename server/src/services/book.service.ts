@@ -8,6 +8,7 @@ import { isWeakTopic, normalizeTopic } from '../data/taxonomy'
 import { resolveWordTaxonomy } from '../data/taxonomy/word-tags'
 import { formatBookWord, isPlaceholderExample } from '../utils/wordFormat'
 import { TtlCache } from '../utils/ttl-cache'
+import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
 /** 全局词行主题：强主题不被弱主题覆盖，避免多书同步互相冲掉。 */
 function preferTopic(existing: string | null | undefined, next: string | null | undefined): string {
@@ -155,6 +156,7 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
     console.log(`Creating book: ${bookData.name}`)
     book = await prisma.book.create({
       data: {
+        id: bookContentId(bookData.code),
         name: bookData.name,
         code: bookData.code,
         description: bookData.description,
@@ -223,7 +225,7 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
 
     if (!word) {
       word = await prisma.vocabulary.create({
-        data: { word: entry.word, ...wordFields }
+        data: { id: vocabularyContentId(entry.word), word: entry.word, ...wordFields }
       })
     } else {
       word = await prisma.vocabulary.update({

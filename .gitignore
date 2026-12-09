@@ -53,6 +53,8 @@ server/data/audio/
 server/data/audio-releases/
 # npm run tts:audit 的质检报告
 server/data/audio-reports/
+# content:id-preflight 生成的迁移预检报告（含 word/id 映射）
+server/data/migration-reports/
 # release.sh 的数据库备份
 backups/
 tts-service/.venv/

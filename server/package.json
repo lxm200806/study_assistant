@@ -64,6 +64,8 @@
     "prisma:generate": "node ./node_modules/prisma/build/index.js generate",
     "openapi:export": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/export-openapi.ts",
     "content:sync": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/sync-content.ts",
+    "content:id-preflight": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/content-id-preflight.ts",
+    "content:id-migrate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/migrate-content-ids.ts",
     "tts:pregenerate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-pregenerate.ts",
     "tts:assets": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-assets.ts",
     "tts:audit": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-audit.ts",
