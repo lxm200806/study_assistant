@@ -346,10 +346,14 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
   const dbRows = targetWords.length
     ? await prisma.vocabulary.findMany({
         where: { word: { in: targetWords } },
-        select: { id: true, word: true }
+        select: { id: true, word: true, senseKey: true }
       })
     : []
-  const idByWord = new Map(dbRows.map(row => [row.word.toLowerCase(), row.id]))
+  const idByWord = new Map<string, string>()
+  for (const row of dbRows) {
+    const key = row.word.toLowerCase()
+    if (!idByWord.has(key) || row.senseKey === '') idByWord.set(key, row.id)
+  }
   const dbIds = dbRows.map(row => row.id)
   const [statsMap, scoreMap] = await Promise.all([
     loadStatsMap(userId, dbIds),

@@ -50,6 +50,8 @@ const CATALOG = [
     entries: [
       ['test', '后端单元测试', ACTIVE],
       ['test:db', '后端单元 + 数据库集成测试（临时 schema）', ACTIVE],
+      ['test:vocabulary', '词汇多义项/月份覆盖审计（改词书后必跑）', ACTIVE],
+      ['content:normalize-senses', '把旧 senseKey 残留收编回默认义项（默认 dry-run，-- --apply 执行）', ACTIVE],
       ['lint:server', '后端 ESLint（零警告）', ACTIVE]
     ]
   },

@@ -43,6 +43,8 @@ export interface TypingWord {
   exampleItems?: WordExample[]
   topic?: string
   tags?: string[]
+  senseKey?: string
+  senseLabel?: string
   favorite: boolean
   skipMastered: boolean
   inWrongBook: boolean
@@ -173,6 +175,8 @@ function toTypingWord(
     exampleItems: formatted.exampleItems,
     topic: formatted.topic,
     tags: formatted.tags,
+    senseKey: formatted.senseKey,
+    senseLabel: formatted.senseLabel,
     ...mergeLexical(lexicalFrom(word)),
     ...flags,
     ...(meta
@@ -558,10 +562,15 @@ export async function markSentenceContentWrong(
   if (!tokens.length) return []
   const found = await prisma.vocabulary.findMany({
     where: { word: { in: tokens } },
-    select: { id: true, word: true }
+    select: { id: true, word: true, senseKey: true }
   })
-  const bySpelling = new Map(found.map(word => [word.word.toLowerCase(), word]))
-  const ids = found.map(word => word.id)
+  const bySpelling = new Map<string, (typeof found)[number]>()
+  for (const word of found) {
+    const key = word.word.toLowerCase()
+    if (!bySpelling.has(key) || word.senseKey === '') bySpelling.set(key, word)
+  }
+  const selected = [...bySpelling.values()]
+  const ids = selected.map(word => word.id)
   const marks = ids.length
     ? await prisma.learnerWordMark.findMany({
         where: { learnerId, wordId: { in: ids }, inWrongBook: true },

@@ -66,6 +66,7 @@
     "content:sync": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/sync-content.ts",
     "content:id-preflight": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/content-id-preflight.ts",
     "content:id-migrate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/migrate-content-ids.ts",
+    "content:normalize-senses": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/normalize-vocabulary-senses.ts",
     "tts:pregenerate": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-pregenerate.ts",
     "tts:assets": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-assets.ts",
     "tts:audit": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-audit.ts",
@@ -79,7 +80,8 @@
     "test": "node ./node_modules/vitest/vitest.mjs run",
     "test:db": "node ./scripts/run-db-tests.mjs",
     "test:watch": "node ./node_modules/vitest/vitest.mjs",
-    "backfill:word-scores": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/backfill-word-scores.ts"
+    "backfill:word-scores": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/backfill-word-scores.ts",
+    "test:vocabulary": "node ./node_modules/vitest/vitest.mjs run src/data/vocabulary/heteronym.test.ts"
   },
   "keywords": [
     "learning",

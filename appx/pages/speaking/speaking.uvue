@@ -39,7 +39,7 @@
       </view>
 
       <view class="word-card">
-        <text v-if="mode === 'word'" class="word-text">{{ current ? current.word : '' }}</text>
+        <text v-if="mode === 'word'" class="word-text">{{ current ? displayHeadword(current) : '' }}</text>
         <text v-else class="word-text example-text">{{ exampleText }}</text>
         <text v-if="mode === 'word' && current && current.phonetic" class="phonetic">{{ current.phonetic }}</text>
         <text class="meaning">{{ current ? current.meaning : '' }}</text>
@@ -100,6 +100,7 @@ import {
 import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
+import { displayHeadword } from '@/utils/headword'
 import type { SkillStat, Vocabulary } from '@/types/learning'
 
 type Stage = 'setup' | 'practice' | 'done'

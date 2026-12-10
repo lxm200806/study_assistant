@@ -23,6 +23,7 @@ import {
 interface VocabularyRow {
   id: string
   word: string
+  senseKey: string
 }
 
 interface BookRow {
@@ -157,7 +158,7 @@ async function main(): Promise<void> {
     )
 
     const vocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM zy_cf_vocabulary ORDER BY word ASC'
+      'SELECT id, word, sense_key AS "senseKey" FROM zy_cf_vocabulary ORDER BY word, sense_key ASC'
     )
     const books = await prisma.$queryRawUnsafe<BookRow[]>(
       'SELECT id, code, name FROM zy_cf_book ORDER BY code ASC'
@@ -195,7 +196,9 @@ async function main(): Promise<void> {
         cardinality(ARRAY(SELECT DISTINCT unnest(practiced_word_ids)))
     `)
 
-    const existingWordById = new Map(vocab.map(row => [row.id, row.word]))
+    const displayWord = (row: VocabularyRow) =>
+      row.senseKey ? `${row.word}#${row.senseKey}` : row.word
+    const existingWordById = new Map(vocab.map(row => [row.id, displayWord(row)]))
     const existingCodeById = new Map(books.map(row => [row.id, row.code]))
     const vocabularyNewIdUsage = new Map<string, string>()
     const bookNewIdUsage = new Map<string, string>()
@@ -203,22 +206,24 @@ async function main(): Promise<void> {
     const warnings: string[] = []
 
     const vocabularyMap = vocab.map(row => {
-      const newId = vocabularyContentId(row.word)
+      const display = row.senseKey ? `${row.word}#${row.senseKey}` : row.word
+      const newId = vocabularyContentId(row.word, row.senseKey)
       const previous = vocabularyNewIdUsage.get(newId)
-      if (previous != null && previous !== row.word) {
-        blockers.push(`word 哈希冲突：${previous} / ${row.word} → ${newId}`)
+      if (previous != null && previous !== display) {
+        blockers.push(`word 哈希冲突：${previous} / ${display} → ${newId}`)
       }
-      vocabularyNewIdUsage.set(newId, row.word)
+      vocabularyNewIdUsage.set(newId, display)
       const conflicting = existingWordById.get(newId)
-      if (conflicting != null && conflicting !== row.word) {
+      if (conflicting != null && conflicting !== display) {
         blockers.push(
-          `word 新 ID 与现有其他词冲突：${row.word} → ${newId}（已属于 ${conflicting}）`
+          `word 新 ID 与现有其他词冲突：${display} → ${newId}（已属于 ${conflicting}）`
         )
       }
       return {
         oldId: row.id,
         newId,
         word: row.word,
+        senseKey: row.senseKey,
         changed: row.id !== newId
       }
     })
@@ -254,7 +259,8 @@ async function main(): Promise<void> {
     for (const row of vocab) {
       const key = row.word.trim().toLowerCase()
       const list = caseGroups.get(key) || []
-      list.push(row.word)
+      // 同一拼写的多个义项不是大小写变体，只有不同写法才算。
+      if (!list.includes(row.word)) list.push(row.word)
       caseGroups.set(key, list)
     }
     const caseConflicts = [...caseGroups.entries()]

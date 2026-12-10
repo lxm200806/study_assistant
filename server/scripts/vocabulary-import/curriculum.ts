@@ -5,6 +5,11 @@
 import fs from 'fs'
 import path from 'path'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
+import {
+  identitySenseKey,
+  lookupHeteronymSense,
+  wordRef
+} from '../../src/data/vocabulary/heteronyms'
 import type { WordData } from '../../src/data/vocabulary/types'
 import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
@@ -100,11 +105,30 @@ export function curriculumToSlimWords(book: CurriculumBook): WordData[] {
     const o = overrides[w.word]
     const senseKey = o?.senseKey || w.senseKey
     const senseLabel = o?.senseLabel || w.senseLabel
+    const heteronym = lookupHeteronymSense(w.word, senseKey)
     const tags = [...w.tags.filter(t => !t.startsWith('src:list=') && !t.startsWith('sense:')), `src:list=${list}`]
     if (senseKey) tags.push(`sense:${senseKey}`)
     const row: WordData = { word: w.word, tags }
     if (senseKey) row.senseKey = senseKey
     if (senseLabel) row.senseLabel = senseLabel
+    if (heteronym) {
+      row.meaning = heteronym.meaning
+      row.englishMeaning = heteronym.englishMeaning
+      row.senseLabel = heteronym.senseLabel
+      if (heteronym.phonetic) row.phonetic = heteronym.phonetic
+      row.topic = heteronym.topic as WordData['topic']
+      row.contentType = heteronym.contentType as WordData['contentType']
+      row.cefr = heteronym.cefr as WordData['cefr']
+      row.examples = heteronym.examples.map(example => ({
+        en: example.en,
+        role: example.role || 'basic',
+        ...(example.zh ? { zh: example.zh } : {})
+      }))
+      row.exampleSentence = heteronym.examples[0]?.en
+    } else if (w.meaning || w.englishMeaning) {
+      if (w.meaning) row.meaning = w.meaning
+      if (w.englishMeaning) row.englishMeaning = w.englishMeaning
+    }
     return row
   })
 }
@@ -135,7 +159,6 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
   const words = book.words || []
   const hasUnitTags = words.some(w => unitIdFromTags(w.tags))
   const units: KewUnit[] = []
-  const senseOverrides: Record<string, SenseOverride> = {}
 
   if (hasUnitTags) {
     const order: string[] = []
@@ -149,10 +172,8 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
         order.push(id)
       }
       const list = map.get(id)!
-      if (!list.includes(word)) list.push(word)
-      if (item.senseKey) {
-        senseOverrides[word] = { senseKey: item.senseKey, senseLabel: item.senseLabel }
-      }
+      const ref = wordRef(word, identitySenseKey(word, item.senseKey))
+      if (!list.includes(ref)) list.push(ref)
     }
     for (const id of order) {
       units.push({ id, title: `Unit ${id}`, words: map.get(id)! })
@@ -164,11 +185,10 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
       const list: string[] = []
       for (const item of chunk) {
         const word = item.word.trim().toLowerCase()
-        if (!word || list.includes(word)) continue
-        list.push(word)
-        if (item.senseKey) {
-          senseOverrides[word] = { senseKey: item.senseKey, senseLabel: item.senseLabel }
-        }
+        if (!word) continue
+        const ref = wordRef(word, identitySenseKey(word, item.senseKey))
+        if (list.includes(ref)) continue
+        list.push(ref)
       }
       units.push({ id, title: `Unit ${Math.floor(i / unitSize) + 1}`, words: list })
     }
@@ -184,7 +204,6 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
     listSource: defaultListSource(code),
     units
   }
-  if (Object.keys(senseOverrides).length) out.senseOverrides = senseOverrides
   return out
 }
 

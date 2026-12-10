@@ -20,6 +20,8 @@ export interface TypingQueueWord {
   phonetic?: string
   englishMeaning?: string
   example?: string
+  senseKey?: string
+  senseLabel?: string
   favorite?: boolean
   skipMastered?: boolean
   inWrongBook?: boolean

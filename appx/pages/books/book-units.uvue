@@ -33,7 +33,7 @@
           <view v-else-if="wordsOf(unit.id).length > 0">
             <view v-for="word in wordsOf(unit.id)" :key="word.id" class="word-row">
               <view class="word-main">
-                <text class="word">{{ word.word }}</text>
+                <text class="word">{{ displayHeadword(word) }}</text>
                 <text v-if="word.phonetic" class="phonetic">{{ word.phonetic }}</text>
               </view>
               <text class="meaning">{{ word.meaning }}</text>
@@ -52,6 +52,7 @@ import { bookAPI } from '@/services/learning'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
+import { displayHeadword } from '@/utils/headword'
 import type { BookUnitData, BookUnitsData, Vocabulary } from '@/types/learning'
 
 const userStore = useUserStore()

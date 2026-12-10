@@ -30,7 +30,33 @@ describe('collectBookWordEntries', () => {
     vi.clearAllMocks()
   })
 
-  it('merges the same spelling and keeps both examples', () => {
+  it('splits identity only for registry heteronym senses', () => {
+    const rows = collectBookWordEntries([
+      {
+        word: 'may',
+        meaning: '可能，也许',
+        englishMeaning: 'used to say something is possible',
+        exampleSentence: 'It may rain today.'
+      },
+      {
+        word: 'may',
+        senseKey: 'month',
+        meaning: '五月',
+        exampleSentence: 'We will go on a trip in May.'
+      }
+    ])
+
+    expect(rows).toHaveLength(2)
+    const everyday = rows.find(row => row.senseKey === '')!
+    const month = rows.find(row => row.senseKey === 'month')!
+    expect(everyday.word).toBe('may')
+    expect(everyday.meaning).toBe('可能，也许')
+    expect(month.meaning).toBe('五月')
+    expect(month.senseLabel).toBe('月份')
+    expect(month.examples).toContain('We will go on a trip in May.')
+  })
+
+  it('keeps legacy senseKeys as gloss hints without splitting identity', () => {
     // 用总表里不存在的拼写，避免 hydrate 掺进真实 senses
     const rows = collectBookWordEntries([
       {
@@ -53,8 +79,8 @@ describe('collectBookWordEntries', () => {
 
     expect(rows).toHaveLength(1)
     expect(rows[0].word).toBe('zzflyx')
+    expect(rows[0].senseKey).toBe('')
     expect(rows[0].meaning).toBe('飞；苍蝇')
-    expect(rows[0].englishMeaning).toBe('to move through the air; a small insect')
     expect(rows[0].examples).toEqual([
       'Birds zzflyx over the school.',
       'A zzflyx sits on the window.'

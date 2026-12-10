@@ -26,4 +26,10 @@ describe('content id', () => {
   it('uses the fixed content namespace', () => {
     expect(CONTENT_ID_NAMESPACE).toBe('9f0e114c-71ce-4f62-a9b4-db4f9d43eadf')
   })
+
+  it('keeps the default sense ID stable and gives other senses their own IDs', () => {
+    expect(vocabularyContentId('may')).toBe(vocabularyContentId('may', ''))
+    expect(vocabularyContentId('may', 'month')).toBe(vocabularyContentId('may', 'month'))
+    expect(vocabularyContentId('may', 'month')).not.toBe(vocabularyContentId('may'))
+  })
 })

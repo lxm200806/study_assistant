@@ -39,7 +39,9 @@
         "appx:assets": "node scripts/appx-assets.mjs",
         "atlas:index": "node scripts/build-atlas-index.mjs",
         "compress:atlas": "node assets/compress-atlas.mjs",
-        "compress:audio": "node assets/compress-audio.mjs"
+        "compress:audio": "node assets/compress-audio.mjs",
+        "test:vocabulary": "npm --prefix server run test:vocabulary",
+        "content:normalize-senses": "npm --prefix server run content:normalize-senses"
     },
     "dependencies": {
         "@dcloudio/uni-app": "3.0.0-4020420240722001",

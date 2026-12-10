@@ -54,7 +54,7 @@
         <text class="kicker">初次见面</text>
         <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
         <view class="word-row">
-          <text class="big-word">{{ currentWord ? currentWord.word : '' }}</text>
+          <text class="big-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
           <text class="listen" @tap.stop="playCurrent">听</text>
         </view>
         <text v-if="currentWord && currentWord.phonetic" class="phonetic">{{ currentWord.phonetic }}</text>
@@ -87,7 +87,8 @@
       <view class="stage quiz-stage">
         <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
         <text class="quiz-hint">看英文，选中文</text>
-        <text class="quiz-word">{{ currentWord ? currentWord.word : '' }}</text>
+        <text class="quiz-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
+        <text v-if="currentWord && currentWord.senseLabel" class="sense-chip">{{ currentWord.senseLabel }}</text>
       </view>
 
       <view :class="isWide ? 'options-wide' : 'options'">
@@ -123,7 +124,7 @@
         </text>
         <image v-if="thumb.length > 0" class="review-art" :src="thumb" mode="aspectFill" />
         <view class="word-row">
-          <text class="big-word review-word">{{ currentWord ? currentWord.word : '' }}</text>
+          <text class="big-word review-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
           <text class="listen" @tap.stop="playCurrent">听</text>
         </view>
         <text v-if="currentWord && currentWord.phonetic" class="phonetic">{{ currentWord.phonetic }}</text>
@@ -190,6 +191,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
+import { displayHeadword } from '@/utils/headword'
 import {
   loadRecognitionSoundEnabled,
   saveRecognitionSoundEnabled
@@ -1093,6 +1095,16 @@ function errorMessage(error: unknown, fallback: string): string {
   font-weight: bold;
   line-height: 1.25;
   color: var(--appx-ink, #1f1a14);
+}
+
+.sense-chip {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
 }
 
 .options {
