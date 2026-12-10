@@ -3,7 +3,7 @@
 本文档依据 `server/prisma/schema.prisma` 整理，对应 PostgreSQL 库 `study_assistant`。  
 Prisma 模型名与真实表名不一致时，以表名为准。
 
-当前共 40 张业务表，全部使用 `zy_` 前缀：
+当前共 41 张业务表，全部使用 `zy_` 前缀：
 
 - `zy_cf_`：内容/配置，用户侧只读
 - `zy_log_`：每日/按次持续增长
@@ -24,6 +24,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | 英语 | `zy_cf_book_vocabulary` | 词书与单词的多对多关系 |
 | 英语 | `zy_usr_book_study_progress` | 某本词书本轮已练过的词 |
 | 英语 | `zy_usr_vocabulary_stat` | 单词掌握度与 FSRS 复习状态 |
+| 英语 | `zy_usr_word_score` | 词级综合掌握分缓存（0–99 + 今日分） |
 | 英语 | `zy_log_training_record` | 单次练习对错流水 |
 | 英语 | `zy_usr_user_book_unlock` | 账号已解锁的词书 |
 | 英语 | `zy_log_daily_study_log` | 每日英语学习量和连续天数 |
@@ -205,6 +206,10 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `correct_count` | INTEGER | 默认 0 | 正确次数（展示缓存） |
 | `last_practice` | TIMESTAMP | 可空 | 最近一次练习时间 |
 | `mastery` | INTEGER | 默认 0 | 掌握度分数（展示缓存） |
+| `score` | INTEGER | 默认 0 | 用户可理解的掌握分（0–99，按天结算） |
+| `score_successes` | INTEGER | 默认 0 | 历史成功次数；第一次成功建立 60 基础分 |
+| `wrong_streak` | INTEGER | 默认 0 | 连续失败次数 |
+| `wrong_streak_high` | BOOLEAN | 默认 `false` | 本轮连错是否从 90+ 开始（决定 2 次还是 3 次判定忘记） |
 | `due` | TIMESTAMP | 可空 | 下次应复习时间 |
 | `stability` | DOUBLE | 默认 0 | FSRS 记忆稳定度 |
 | `difficulty` | DOUBLE | 默认 0 | FSRS 难度 |
@@ -220,6 +225,29 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 唯一约束：`(learner_id, word_id, type)`。  
 索引：`(learner_id, type, due)`。
+
+### `zy_usr_word_score`
+
+词级综合掌握分缓存。由各技能分数合成，供图鉴、词表和总览快速读取；终身分每天随结算更新，今日分随作答更新。
+
+| 字段 | 类型 | 约束 | 含义 |
+| --- | --- | --- | --- |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
+| `score` | INTEGER | 默认 0 | 综合掌握分（0–99） |
+| `recognize_score` | INTEGER | 默认 0 | 认读分（可由拼读推算，封顶 85） |
+| `write_score` | INTEGER | 默认 0 | 拼写分（拼读综合或 writing） |
+| `typing_score` | INTEGER | 默认 0 | 拼读综合分 |
+| `today_score` | INTEGER | 默认 0 | 今日分（0–100） |
+| `today_date` | TEXT | 默认空 | 今日分所属日期 |
+| `practiced` | BOOLEAN | 默认 `false` | 是否练过 |
+| `updated_at` | TIMESTAMP | 自动更新 | 更新时间 |
+
+主键：`(learner_id, word_id)`。
+
+索引：`(learner_id, score)`、`(learner_id, today_date)`。
+
+综合分规则见 `doc/word-score.md`。
 
 ### `zy_log_daily_word_review`
 
@@ -245,6 +273,8 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `was_review` | BOOLEAN | 默认 `false` | 当天第一次作答前是否已有该技能练习 |
 | `mode_stats` | JSONB | 默认 `{}` | 拼读各模式的当天次数与正确数 |
 | `settled_at` | TIMESTAMP | 可空 | FSRS 已结算时间；非空表示当天不再结算 |
+| `daily_score` | INTEGER | 默认 0 | 当天实时分（0–100），隔天由 date 自然归零 |
+| `score_settled_at` | TIMESTAMP | 可空 | 终身掌握分已结算时间；非空后当天不再计分 |
 | `created_at` / `updated_at` | TIMESTAMP | 自动 | 创建/更新时间 |
 
 唯一约束：`(learner_id, word_id, skill, date)`。索引：`(learner_id, date, skill)`、`(learner_id, settled_at)`。
@@ -566,6 +596,10 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `correct_count` | INTEGER | 默认 0 | 正确次数（展示缓存） |
 | `last_practice` | TIMESTAMP | 可空 | 最近练习时间 |
 | `mastery` | INTEGER | 默认 0 | 掌握度（展示缓存） |
+| `score` | INTEGER | 默认 0 | 用户可理解的掌握分（0–99） |
+| `score_successes` | INTEGER | 默认 0 | 历史成功次数 |
+| `wrong_streak` | INTEGER | 默认 0 | 连续失败次数 |
+| `wrong_streak_high` | BOOLEAN | 默认 `false` | 本轮连错是否从 90+ 开始 |
 | `due` | TIMESTAMP | 可空 | 下次复习时间 |
 | `stability` | DOUBLE | 默认 0 | FSRS 稳定度 |
 | `difficulty` | DOUBLE | 默认 0 | FSRS 难度 |

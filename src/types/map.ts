@@ -80,6 +80,23 @@ export interface MapWordEntry {
   lastPractice: string | null
   byType: Record<string, number>
   typeStats?: WordTypeStats
+  /** 用户可理解的综合掌握分（0–99）。 */
+  score?: number
+  scoreLabel?: string
+  /** 今天练过才有值。 */
+  todayScore?: number | null
+  recognizeScore?: number
+  writeScore?: number
+  typingScore?: number
+  scorePracticed?: boolean
+}
+
+export interface MapScoreSummary {
+  totalScore: number
+  todayScore: number
+  practicedWords: number
+  todayWords: number
+  masteredWords: number
 }
 
 export interface VocabularyMapData {
@@ -94,6 +111,7 @@ export interface VocabularyMapData {
     totalUniqueWords?: number
     masteredWords?: number
   }
+  scoreSummary?: MapScoreSummary
   byContentType: CategoryStats[]
   byTopic: TopicStats[]
   words: MapWordEntry[]

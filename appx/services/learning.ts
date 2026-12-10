@@ -11,6 +11,7 @@ import type {
   SkillType
 } from '@/types/learning'
 import type { VocabularyMapData } from '@/types/map'
+import type { WordScoreListData } from '@/types/score'
 import type { ApiResponse } from '@/types/auth'
 import type { BookUnitData, BookUnitsData } from '@/types/learning'
 
@@ -21,6 +22,11 @@ export const vocabularyAPI = {
 
   stats(): Promise<ApiResponse<ServerStats>> {
     return request<ServerStats>('/vocab/stats', 'GET')
+  },
+
+  scores(limit = 1, offset = 0, search?: string): Promise<ApiResponse<WordScoreListData>> {
+    const query = buildQuery({ limit, offset, search })
+    return request<WordScoreListData>(`/vocab/scores${query.length > 0 ? `?${query}` : ''}`, 'GET')
   }
 }
 

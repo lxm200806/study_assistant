@@ -292,6 +292,12 @@ export const vocabListQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(50).default(20)
 })
 
+export const wordScoresQuerySchema = z.object({
+  limit: z.coerce.number().int().min(1).max(200).default(50),
+  offset: z.coerce.number().int().min(0).max(1_000_000).default(0),
+  search: z.string().trim().max(64).optional()
+})
+
 export const randomCountQuerySchema = z.object({
   count: z.coerce.number().int().min(1).max(50).default(10)
 })
@@ -522,6 +528,7 @@ export type OnboardBody = z.infer<typeof onboardBodySchema>
 export type SubjectBody = z.infer<typeof subjectBodySchema>
 export type RoleBody = z.infer<typeof roleBodySchema>
 export type VocabListQuery = z.infer<typeof vocabListQuerySchema>
+export type WordScoresQuery = z.infer<typeof wordScoresQuerySchema>
 export type RandomCountQuery = z.infer<typeof randomCountQuerySchema>
 export type GlobalMapQuery = z.infer<typeof globalMapQuerySchema>
 export type DueCountQuery = z.infer<typeof dueCountQuerySchema>

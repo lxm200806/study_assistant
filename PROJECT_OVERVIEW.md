@@ -139,7 +139,7 @@ server/
 
 - 账号与家庭：`User`、`Learner`、`AccountDailyActive`（`account_daily_actives`）。
 - 英语内容：`Book`、`Vocabulary`、`BookVocabulary`。
-- 英语学习：`VocabularyStat`、`TrainingRecord`、`BookStudyProgress`、`DailyStudyLog`、`UserBookUnlock`。
+- 英语学习：`VocabularyStat`、`WordScore`、`TrainingRecord`、`BookStudyProgress`、`DailyStudyLog`、`UserBookUnlock`。
 - 对话与用量：`ChatRecord`、`SpeechUsageLog`。
 - 语文：`ChineseResource`、`ChinesePublished`、`ChineseEntry`、`ChineseEntryGrade`、`ChineseEntryLevel`、`ChineseCourse`、`ChineseCourseItem`、`ChineseReviewState`、`ChineseReviewLog`。
 - 拼读/键盘练习：`TypingModeStat`、`TypingSessionLog`、`ArticleSentenceCard`、`LearnerWordMark`。

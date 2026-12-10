@@ -62,6 +62,20 @@
           </view>
         </view>
 
+        <view v-if="studentScore" class="score-card">
+          <view class="score-main">
+            <text class="score-big">{{ studentScore.totalScore }}</text>
+            <view class="score-copy">
+              <text class="score-title">单词综合能力</text>
+              <text class="score-sub">已学 {{ studentScore.practicedWords }} 词 · 掌握 {{ studentScore.masteredWords }} 词</text>
+            </view>
+          </view>
+          <view class="score-today">
+            <text class="score-today-value">{{ studentScore.todayScore }}</text>
+            <text class="score-today-label">今日分 · {{ studentScore.todayWords }} 词</text>
+          </view>
+        </view>
+
         <view class="filters">
           <text
             v-for="item in statusOptions"
@@ -72,6 +86,19 @@
           <text class="result-count">{{ resultLabel }}</text>
         </view>
 
+        <view class="filters score-filters">
+          <text
+            :class="['filter-chip', scoreBand === 'all' ? 'on' : '']"
+            @tap="scoreBand = 'all'"
+          >全部分数</text>
+          <text
+            v-for="b in bandOptions"
+            :key="'score-' + b.key"
+            :class="['filter-chip', scoreBand === b.key ? 'on' : '']"
+            @tap="scoreBand = scoreBand === b.key ? 'all' : b.key"
+          >{{ b.label }}</text>
+        </view>
+
         <view class="word-list">
           <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
             <view class="word-main">
@@ -80,8 +107,11 @@
               <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
             </view>
             <view class="word-side">
+              <view class="word-score-row">
+                <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
+                <text class="word-score-label">{{ word.scorePracticed ? (word.scoreLabel || '') : '未练' }}</text>
+              </view>
               <text :class="['status-tag', word.status]">{{ statusLabel(word) }}</text>
-              <text v-if="word.recognize != null" class="mastery">{{ word.recognize }}/5</text>
             </view>
           </view>
         </view>
@@ -104,11 +134,19 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
 import { STATUS_LABELS, type MapWordEntry, type VocabularyMapData } from '@/types/map'
+import {
+  SCORE_BAND_LABELS,
+  scoreBandOf,
+  type ScoreBand,
+  type WordScoreSummary
+} from '@/types/score'
 
 type Scope = 'book' | 'global'
 type StatusFilter = 'all' | 'new' | 'learning' | 'mastered'
+type ScoreFilter = 'all' | ScoreBand
 
 const PAGE_SIZE = 50
 const userStore = useUserStore()
@@ -118,6 +156,8 @@ const loading = ref(false)
 const loadError = ref('')
 const query = ref('')
 const status = ref<StatusFilter>('all')
+const scoreBand = ref<ScoreFilter>('all')
+const studentScore = ref<WordScoreSummary | null>(null)
 const page = ref(1)
 
 const statusOptions: Array<{ key: StatusFilter; label: string }> = [
@@ -126,6 +166,10 @@ const statusOptions: Array<{ key: StatusFilter; label: string }> = [
   { key: 'learning', label: '学习中' },
   { key: 'mastered', label: '已掌握' }
 ]
+
+const bandOptions: Array<{ key: ScoreBand; label: string }> =
+  (['mastered', 'proficient', 'familiar', 'understanding', 'weak'] as ScoreBand[])
+    .map(key => ({ key, label: SCORE_BAND_LABELS[key] }))
 
 const mapData = computed<VocabularyMapData | null>(() =>
   scope.value === 'global' ? vocabStore.globalMapData : vocabStore.bookMapData
@@ -145,6 +189,10 @@ const filteredWords = computed<MapWordEntry[]>(() => {
     if (status.value === 'new' && word.status !== 'unpracticed') return false
     if (status.value === 'learning' && word.status !== 'learning' && word.status !== 'unfamiliar') return false
     if (status.value === 'mastered' && word.status !== 'mastered') return false
+    if (scoreBand.value !== 'all') {
+      if (!word.scorePracticed) return false
+      if (scoreBandOf(word.score ?? 0) !== scoreBand.value) return false
+    }
     if (q.length > 0) {
       const hay = `${word.word} ${word.meaning}`.toLowerCase()
       if (hay.indexOf(q) < 0) return false
@@ -168,6 +216,29 @@ const resultLabel = computed(() => {
 
 function statusLabel(word: MapWordEntry): string {
   return STATUS_LABELS[word.status] ?? word.status
+}
+
+function scoreText(word: MapWordEntry): string {
+  return word.scorePracticed ? String(word.score ?? 0) : '—'
+}
+
+function scoreClass(word: MapWordEntry): string {
+  if (!word.scorePracticed) return 'is-empty'
+  const score = word.score ?? 0
+  if (score >= 90) return 'is-mastered'
+  if (score >= 80) return 'is-proficient'
+  if (score >= 70) return 'is-familiar'
+  if (score >= 60) return 'is-understanding'
+  return 'is-weak'
+}
+
+async function loadStudentScore(): Promise<void> {
+  try {
+    const result = await vocabularyAPI.scores(1)
+    studentScore.value = result.data?.summary ?? null
+  } catch {
+    studentScore.value = null
+  }
 }
 
 function goPage(next: number): void {
@@ -200,9 +271,14 @@ async function switchScope(next: Scope): Promise<void> {
 function showWord(word: MapWordEntry): void {
   const recognize = word.recognize == null ? '未练' : `${word.recognize}/5`
   const write = word.write == null ? '未练' : `${word.write}/5`
+  const scoreLine = word.scorePracticed
+    ? `综合 ${word.score ?? 0} 分（${word.scoreLabel || ''}）`
+    : '综合分未建立'
+  const todayLine = word.todayScore != null ? `今日 ${word.todayScore} 分` : '今天未练'
+  const parts = `认读 ${word.recognizeScore ?? 0} · 拼写 ${word.writeScore ?? 0} · 拼读 ${word.typingScore ?? 0}`
   uni.showModal({
     title: word.word,
-    content: `${word.meaning}\n\n认识 ${recognize}\n会写 ${write}\n${statusLabel(word)}`,
+    content: `${word.meaning}\n\n${scoreLine}\n${todayLine}\n${parts}\n\n认识 ${recognize}\n会写 ${write}\n${statusLabel(word)}`,
     showCancel: false
   })
 }
@@ -213,12 +289,16 @@ onShow(async () => {
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await loadMap()
+  await loadStudentScore()
 })
 
 watch(query, () => {
   page.value = 1
 })
 watch(status, () => {
+  page.value = 1
+})
+watch(scoreBand, () => {
   page.value = 1
 })
 
@@ -380,6 +460,70 @@ function errorMessage(error: unknown, fallback: string): string {
   color: #7a7d8a;
 }
 
+.score-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.1);
+}
+
+.score-main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.score-big {
+  font-size: 38px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.score-copy {
+  display: flex;
+  flex-direction: column;
+  margin-left: 12px;
+}
+
+.score-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.score-sub {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.score-today {
+  align-items: flex-end;
+}
+
+.score-today-value {
+  font-size: 26px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.score-today-label {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.score-filters {
+  margin-top: -2px;
+}
+
 .filters {
   display: flex;
   flex-direction: row;
@@ -486,6 +630,46 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 4px;
   font-size: 11px;
   color: #7a7d8a;
+}
+
+.word-score-row {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.word-score {
+  font-size: 18px;
+  font-weight: bold;
+  color: #7a7d8a;
+}
+
+.word-score-label {
+  margin-left: 3px;
+  font-size: 10px;
+  color: #7a7d8a;
+}
+
+.word-score.is-mastered {
+  color: #4f7a4a;
+}
+
+.word-score.is-proficient {
+  color: #0f6e6a;
+}
+
+.word-score.is-familiar {
+  color: #8a6a1f;
+}
+
+.word-score.is-understanding {
+  color: #8a5a3a;
+}
+
+.word-score.is-weak {
+  color: #a34a3a;
 }
 
 .pager {

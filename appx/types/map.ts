@@ -21,11 +21,27 @@ export interface MapWordEntry {
   write?: number | null
   skillLabel?: string
   lastPractice?: string | null
+  score?: number
+  scoreLabel?: string
+  todayScore?: number | null
+  recognizeScore?: number
+  writeScore?: number
+  typingScore?: number
+  scorePracticed?: boolean
+}
+
+export interface MapScoreSummary {
+  totalScore: number
+  todayScore: number
+  practicedWords: number
+  todayWords: number
+  masteredWords: number
 }
 
 export interface VocabularyMapData {
   book?: { code: string; name: string; wordCount: number }
   summary: MapSummary
+  scoreSummary?: MapScoreSummary
   words: MapWordEntry[]
   weakestTopics?: string[]
 }

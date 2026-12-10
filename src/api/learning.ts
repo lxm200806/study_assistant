@@ -18,6 +18,7 @@ import type {
   ReviewData,
   ReviewQuery
 } from '@/types/api-contract'
+import type { WordScoreListData } from '@/types/score'
 
 export const vocabularyAPI = {
   list: async (page: number = 1, limit: number = 20) => {
@@ -31,6 +32,10 @@ export const vocabularyAPI = {
   },
   stats: async () => {
     return request('/vocab/stats', 'GET')
+  },
+  scores: async (params: { limit?: number; offset?: number; search?: string } = {}) => {
+    const query = buildQuery(params)
+    return request<WordScoreListData>(`/vocab/scores${query ? `?${query}` : ''}`, 'GET')
   }
 }
 

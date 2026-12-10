@@ -1408,6 +1408,53 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/vocab/scores": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 单词掌握分总览 */
+        get: {
+            parameters: {
+                query?: {
+                    limit?: number;
+                    offset?: number | null;
+                    search?: string;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["WordScoresResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/vocab/maps/global": {
         parameters: {
             query?: never;
@@ -4736,6 +4783,13 @@ export interface components {
             /** @default 20 */
             limit: number;
         };
+        WordScoresQuery: {
+            /** @default 50 */
+            limit: number;
+            /** @default 0 */
+            offset: number | null;
+            search?: string;
+        };
         RandomCountQuery: {
             /** @default 10 */
             count: number;
@@ -5489,6 +5543,44 @@ export interface components {
             success: true;
             data: {
                 [key: string]: unknown;
+            };
+        };
+        WordScoresResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                summary: {
+                    totalScore: number;
+                    todayScore: number;
+                    practicedWords: number;
+                    todayWords: number;
+                    masteredWords: number;
+                    bands: {
+                        mastered: number;
+                        proficient: number;
+                        familiar: number;
+                        understanding: number;
+                        weak: number;
+                    };
+                };
+                words: {
+                    wordId: string;
+                    word: string;
+                    meaning: string;
+                    score: number;
+                    label: string;
+                    recognizeScore: number;
+                    writeScore: number;
+                    typingScore: number;
+                    todayScore: number;
+                    practiced: boolean;
+                    updatedAt: string;
+                }[];
+                pagination: {
+                    total: number;
+                    limit: number;
+                    offset: number;
+                };
             };
         };
         GlobalMapResponse: {

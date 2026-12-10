@@ -48,6 +48,33 @@
       <view v-if="loading" class="state">加载中…</view>
 
       <template v-else-if="mapData">
+        <view v-if="studentScore" class="score-hero">
+          <view class="score-hero-main">
+            <view class="score-hero-figure">
+              <text class="score-hero-num">{{ studentScore.totalScore }}</text>
+              <text class="score-hero-unit">分</text>
+            </view>
+            <view class="score-hero-copy">
+              <text class="score-hero-title">单词综合能力</text>
+              <text class="score-hero-sub">
+                已学 {{ studentScore.practicedWords }} 词 · 掌握 {{ studentScore.masteredWords }} 词 · 今天练过 {{ studentScore.todayWords }} 词
+              </text>
+              <view class="score-bands">
+                <text
+                  v-for="b in bandChips"
+                  :key="b.key"
+                  :class="['band-chip', b.key]"
+                >{{ b.label }} {{ studentScore.bands[b.key] }}</text>
+              </view>
+            </view>
+          </view>
+          <view class="score-hero-today">
+            <text class="score-hero-today-label">今日分</text>
+            <text class="score-hero-today-num">{{ studentScore.todayScore }}</text>
+            <text class="score-hero-today-sub">按今天练过的词计算</text>
+          </view>
+        </view>
+
         <view class="filters">
           <view class="chips">
             <text
@@ -70,6 +97,20 @@
             <text>两项都掌握 {{ scopeSummary.both }}（{{ scopeSummary.bothRate }}%）</text>
             <text>在学 {{ scopeSummary.learning }}</text>
             <text>未练 {{ scopeSummary.fresh }}</text>
+            <text>平均掌握分 {{ scopeSummary.avgScore }} · 今日 {{ scopeSummary.todayScore }}</text>
+          </view>
+
+          <view class="chips score-chips">
+            <text
+              :class="['chip-btn', scoreBand === 'all' ? 'is-on' : '']"
+              @tap="scoreBand = 'all'"
+            >全部分数</text>
+            <text
+              v-for="b in bandChips"
+              :key="`score-${b.key}`"
+              :class="['chip-btn', scoreBand === b.key ? 'is-on' : '']"
+              @tap="scoreBand = scoreBand === b.key ? 'all' : b.key"
+            >{{ b.label }}</text>
           </view>
 
           <view class="filters-row">
@@ -116,14 +157,16 @@ import { onLoad, onShow, onHide } from '@dcloudio/uni-app'
 import { consumeMapTabBook } from '@/utils/navigation'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { useUserStore } from '@/stores/user'
-import { chineseAPI } from '@/utils/api'
+import { chineseAPI, vocabularyAPI } from '@/utils/api'
 import { applyAppShell, requireReadySession } from '@/utils/subject'
 import type { MapWordEntry, MasteryStatus, VocabularyMapData } from '@/types/map'
 import { STATUS_LABELS, TOPIC_LABELS } from '@/types/map'
+import { SCORE_BAND_LABELS, scoreBandOf, type ScoreBand, type WordScoreSummary } from '@/types/score'
 import BookSwitcher from '@/components/BookSwitcher.vue'
 import WordMasteryList from '@/components/map/WordMasteryList.vue'
 
 type StatusFilter = 'all' | 'new' | 'learning' | 'mastered'
+type ScoreFilter = 'all' | ScoreBand
 
 const PAGE_SIZE = 50
 
@@ -137,7 +180,13 @@ const loadError = ref('')
 const query = ref('')
 const topic = ref('')
 const status = ref<StatusFilter>('all')
+const scoreBand = ref<ScoreFilter>('all')
+const studentScore = ref<WordScoreSummary | null>(null)
 const page = ref(1)
+
+const bandChips: Array<{ key: ScoreBand; label: string }> =
+  (['mastered', 'proficient', 'familiar', 'understanding', 'weak'] as ScoreBand[])
+    .map(key => ({ key, label: SCORE_BAND_LABELS[key] }))
 
 const statusOptions: Array<{ key: StatusFilter; label: string }> = [
   { key: 'all', label: '全部' },
@@ -197,7 +246,9 @@ const scopeSummary = computed(() => {
     fresh,
     recognizeRate: rate(recognize, total),
     writeRate: rate(write, total),
-    bothRate: rate(both, total)
+    bothRate: rate(both, total),
+    avgScore: mapData.value?.scoreSummary?.totalScore ?? 0,
+    todayScore: mapData.value?.scoreSummary?.todayScore ?? 0
   }
 })
 
@@ -209,6 +260,10 @@ const filteredWords = computed(() => {
     if (status.value === 'new' && w.status !== 'unpracticed') return false
     if (status.value === 'learning' && w.status !== 'learning' && w.status !== 'unfamiliar') return false
     if (status.value === 'mastered' && w.status !== 'mastered') return false
+    if (scoreBand.value !== 'all') {
+      if (!w.scorePracticed) return false
+      if (scoreBandOf(w.score ?? 0) !== scoreBand.value) return false
+    }
     if (q) {
       const hay = `${w.word} ${w.meaning}`.toLowerCase()
       if (!hay.includes(q)) return false
@@ -232,7 +287,7 @@ const resultLabel = computed(() => {
   return `${start.toLocaleString()}–${end.toLocaleString()} / 共 ${total.toLocaleString()} 词`
 })
 
-watch([query, topic, status, scope, selectedBook], () => {
+watch([query, topic, status, scoreBand, scope, selectedBook], () => {
   page.value = 1
 })
 
@@ -289,11 +344,26 @@ const onBookChange = async (code?: string) => {
 const showWord = (word: MapWordEntry) => {
   const recognize = word.recognize == null ? '未练' : `${word.recognize}/5`
   const write = word.write == null ? '未练' : `${word.write}/5`
+  const scoreLine = word.scorePracticed
+    ? `综合 ${word.score ?? 0} 分（${word.scoreLabel || ''}）`
+    : '综合分未建立'
+  const todayLine = word.todayScore != null ? `今日 ${word.todayScore} 分` : '今天未练'
+  const parts = `认读 ${word.recognizeScore ?? 0} · 拼写 ${word.writeScore ?? 0} · 拼读 ${word.typingScore ?? 0}`
   uni.showModal({
     title: word.word,
-    content: `${word.meaning}\n\n认识 ${recognize}\n会写 ${write}\n${word.skillLabel || STATUS_LABELS[word.status as MasteryStatus]}`,
+    content: `${word.meaning}\n\n${scoreLine}\n${todayLine}\n${parts}\n\n认识 ${recognize}\n会写 ${write}\n${word.skillLabel || STATUS_LABELS[word.status as MasteryStatus]}`,
     showCancel: false
   })
+}
+
+const loadStudentScore = async () => {
+  try {
+    const result = await vocabularyAPI.scores({ limit: 1 })
+    const data = result.data as unknown as { summary: WordScoreSummary } | undefined
+    studentScore.value = data?.summary ?? null
+  } catch {
+    studentScore.value = null
+  }
 }
 
 function enterDesktopChrome() {
@@ -333,6 +403,7 @@ onShow(async () => {
     vocabStore.setCurrentBook(bookFromTab)
   }
   await loadMap()
+  await loadStudentScore()
 })
 
 onHide(() => {
@@ -625,6 +696,146 @@ onMounted(async () => {
   background: var(--atlas-card);
   border: 1px solid var(--atlas-line);
   box-shadow: 0 1px 2px rgba(30, 38, 64, 0.05);
+}
+
+.score-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 14px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: var(--atlas-card);
+  border: 1px solid var(--atlas-line);
+  box-shadow: 0 1px 2px rgba(30, 38, 64, 0.05);
+}
+
+.score-hero-main {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.score-hero-figure {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.score-hero-num {
+  font-family: var(--atlas-serif);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-hero-unit {
+  font-size: 14px;
+  color: var(--atlas-ink-3);
+}
+
+.score-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.score-hero-title {
+  font-weight: 650;
+  font-size: 15px;
+}
+
+.score-hero-sub {
+  font-size: 12.5px;
+  color: var(--atlas-ink-3);
+}
+
+.score-bands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.band-chip {
+  font-size: 11px;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(26, 32, 53, 0.06);
+  color: var(--atlas-ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.band-chip.mastered {
+  color: #4f7a4a;
+  background: rgba(79, 122, 74, 0.13);
+}
+
+.band-chip.proficient {
+  color: #0f6e6a;
+  background: rgba(15, 110, 106, 0.12);
+}
+
+.band-chip.familiar {
+  color: #8a6a1f;
+  background: rgba(138, 106, 31, 0.12);
+}
+
+.band-chip.understanding {
+  color: #8a5a3a;
+  background: rgba(138, 90, 58, 0.12);
+}
+
+.band-chip.weak {
+  color: #a34a3a;
+  background: rgba(163, 74, 58, 0.12);
+}
+
+.score-hero-today {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  min-width: 96px;
+}
+
+.score-hero-today-label {
+  font-size: 12px;
+  color: var(--atlas-ink-3);
+}
+
+.score-hero-today-num {
+  font-family: var(--atlas-serif);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  color: #0f6e6a;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-hero-today-sub {
+  font-size: 10.5px;
+  color: var(--atlas-ink-3);
+  text-align: right;
+}
+
+.score-chips {
+  margin-top: 2px;
+}
+
+@media (max-width: 640px) {
+  .score-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .score-hero-today {
+    align-items: flex-start;
+  }
 }
 
 .state {
