@@ -9,6 +9,11 @@ import {
   type VocabularyStatInput
 } from './review-engine.service'
 import { gradeDailyReview } from './screening-logic'
+import { normalizeModeStats, type ModeAttempt, type ModeStats } from './mode-stats'
+import { nextDailyScore } from './word-score'
+import { applyScoreForDailyRowInTx, refreshWordScoreInTx } from './word-score.service'
+
+export type { ModeAttempt, ModeStats }
 
 /** 认读类技能沿用 VocabularyStat.type；拼读固定为 typing。 */
 export type DailyReviewSkill =
@@ -17,13 +22,6 @@ export type DailyReviewSkill =
   | 'speaking'
   | 'writing'
   | 'typing'
-
-export interface ModeAttempt {
-  attempts: number
-  correct: number
-}
-
-export type ModeStats = Record<string, ModeAttempt>
 
 export interface RecordDailyReviewParams {
   learnerId: string
@@ -49,21 +47,7 @@ export interface SettleDailyReviewsOptions {
 
 const TYPING_MODE_ORDER = ['follow', 'self', 'recall', 'dictation'] as const
 
-export function normalizeModeStats(raw: Prisma.JsonValue | null | undefined): ModeStats {
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {}
-  const out: ModeStats = {}
-  for (const [mode, value] of Object.entries(raw)) {
-    if (!value || typeof value !== 'object' || Array.isArray(value)) continue
-    const attempts = Number((value as { attempts?: unknown }).attempts)
-    const correct = Number((value as { correct?: unknown }).correct)
-    if (!Number.isFinite(attempts) || attempts <= 0) continue
-    out[mode] = {
-      attempts: Math.floor(attempts),
-      correct: Number.isFinite(correct) ? Math.max(0, Math.floor(correct)) : 0
-    }
-  }
-  return out
-}
+export { normalizeModeStats }
 
 function mergeModeStats(
   raw: Prisma.JsonValue | null | undefined,
@@ -104,18 +88,21 @@ export async function recordDailyReviewAttemptInTx(
     : undefined
 
   if (existing) {
-    return tx.dailyWordReview.update({
+    const updated = await tx.dailyWordReview.update({
       where: { id: existing.id },
       data: {
         attempts: { increment: 1 },
         ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
         lastCorrect: params.isCorrect,
+        dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
         ...(modeStats ? { modeStats } : {})
       }
     })
+    await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
+    return updated
   }
 
-  return tx.dailyWordReview.create({
+  const created = await tx.dailyWordReview.create({
     data: {
       learnerId: params.learnerId,
       wordId: params.wordId,
@@ -125,10 +112,13 @@ export async function recordDailyReviewAttemptInTx(
       correctCount: params.isCorrect ? 1 : 0,
       firstTryCorrect: params.isCorrect,
       lastCorrect: params.isCorrect,
+      dailyScore: nextDailyScore(0, params.isCorrect, 0),
       wasReview: params.hadPriorPractice,
       modeStats: modeStats ?? {}
     }
   })
+  await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
+  return created
 }
 
 /** 延迟结算期间返回给客户端的展示值：当前 FSRS 状态 + 当天未落库的计数。 */
@@ -334,6 +324,23 @@ export async function settleDailyReviewsInTx(
     })
     settled++
   }
+
+  // 终身掌握分每天也只结算一次；新词没有 FSRS 延迟结算，同样在这里落分。
+  const scoreRows = await tx.dailyWordReview.findMany({
+    where: {
+      learnerId,
+      scoreSettledAt: null,
+      ...(options.skill ? { skill: options.skill } : {}),
+      ...(options.wordIds?.length ? { wordId: { in: options.wordIds } } : {}),
+      date: includeToday ? { lte: today } : { lt: today }
+    },
+    orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
+  })
+  for (const row of scoreRows) {
+    if (row.date === today && settleOnlyFinished && !row.lastCorrect) continue
+    await applyScoreForDailyRowInTx(tx, row, now)
+  }
+
   return settled
 }
 

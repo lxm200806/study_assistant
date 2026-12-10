@@ -9,26 +9,26 @@ datasource db {
 
 // 能登录的家庭账号。用户数、付费、日活、留存都统计这张表。
 model User {
-  id               String         @id @default(uuid())
-  username         String         @unique
-  passwordHash     String @map("password_hash")
-  isAdmin          Boolean        @default(false) @map("is_admin")
-  plan             String         @default("free")
-  planExpiresAt    DateTime? @map("plan_expires_at")
+  id               String          @id @default(uuid())
+  username         String          @unique
+  passwordHash     String          @map("password_hash")
+  isAdmin          Boolean         @default(false) @map("is_admin")
+  plan             String          @default("free")
+  planExpiresAt    DateTime?       @map("plan_expires_at")
   paymentOrders    PaymentOrder[]
   paymentRefunds   PaymentRefund[]
   pushTokens       PushToken[]
-  wxOpenId         String?        @unique @map("wx_open_id")
-  hasOnboarded     Boolean        @default(false) @map("has_onboarded")
-  activeSubject    String         @default("english") @map("active_subject")
-  displayName      String? @map("display_name")
-  activeLearnerId  String?        @unique @map("active_learner_id")
-  activeRole       String         @default("parent") @map("active_role")
-  tokenVersion     Int            @default(0) @map("token_version")
-  twoFactorSecret  String? @map("two_factor_secret")
-  twoFactorEnabled Boolean        @default(false) @map("two_factor_enabled")
-  createdAt        DateTime       @default(now()) @map("created_at")
-  updatedAt        DateTime       @updatedAt @map("updated_at")
+  wxOpenId         String?         @unique @map("wx_open_id")
+  hasOnboarded     Boolean         @default(false) @map("has_onboarded")
+  activeSubject    String          @default("english") @map("active_subject")
+  displayName      String?         @map("display_name")
+  activeLearnerId  String?         @unique @map("active_learner_id")
+  activeRole       String          @default("parent") @map("active_role")
+  tokenVersion     Int             @default(0) @map("token_version")
+  twoFactorSecret  String?         @map("two_factor_secret")
+  twoFactorEnabled Boolean         @default(false) @map("two_factor_enabled")
+  createdAt        DateTime        @default(now()) @map("created_at")
+  updatedAt        DateTime        @updatedAt @map("updated_at")
 
   activeLearner     Learner?             @relation("ActiveLearner", fields: [activeLearnerId], references: [id], onDelete: SetNull)
   learners          Learner[]            @relation("AccountLearners")
@@ -50,7 +50,7 @@ model User {
 /// 管理端写操作审计。actor 删除后保留记录，actorId 置空。
 model AdminAuditLog {
   id        String   @id @default(uuid())
-  actorId   String? @map("actor_id")
+  actorId   String?  @map("actor_id")
   action    String
   target    String   @default("")
   detail    Json     @default("{}")
@@ -60,14 +60,13 @@ model AdminAuditLog {
   actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
 
   @@index([actorId, createdAt])
-
   @@map("zy_log_admin_audit_log")
 }
 
 /// 设备会话：每个 refresh token 对应一行，轮换时更新哈希，撤销后立即失效。
 model AuthSession {
   id         String    @id @default(uuid())
-  userId     String @map("user_id")
+  userId     String    @map("user_id")
   tokenHash  String    @unique @map("token_hash")
   userAgent  String    @default("") @map("user_agent")
   ip         String    @default("")
@@ -78,14 +77,13 @@ model AuthSession {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId, revokedAt])
-
   @@map("zy_log_auth_session")
 }
 
 // 学习者（孩子）。学习进度、课程、掌握度都挂在这里；一个账号下多个孩子仍在本表。
 model Learner {
   id            String    @id @default(uuid())
-  accountId     String @map("account_id")
+  accountId     String    @map("account_id")
   name          String
   activeSubject String    @default("english") @map("active_subject")
   archivedAt    DateTime? @map("archived_at")
@@ -108,21 +106,20 @@ model Learner {
   typingModeStats     TypingModeStat[]
   typingSessions      TypingSessionLog[]
   dailyWordReviews    DailyWordReview[]
+  wordScores          WordScore[]
 
   @@index([accountId])
-
   @@map("zy_usr_learner")
 }
 
 model AccountDailyActive {
-  userId     String @map("user_id")
+  userId     String   @map("user_id")
   date       String
   lastSeenAt DateTime @default(now()) @map("last_seen_at")
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@id([userId, date])
-
   @@map("zy_log_account_daily_active")
 }
 
@@ -136,7 +133,7 @@ model Book {
   wordCount   Int      @default(0) @map("word_count")
   isFree      Boolean  @default(false) @map("is_free")
   /// 词书 JSON 的内容指纹，用于判断是否需要重新同步。
-  contentHash String? @map("content_hash")
+  contentHash String?  @map("content_hash")
   createdAt   DateTime @default(now()) @map("created_at")
 
   vocabulary    BookVocabulary[]
@@ -148,8 +145,8 @@ model Book {
 
 model BookVocabulary {
   id               String   @id @default(uuid())
-  bookId           String @map("book_id")
-  wordId           String @map("word_id")
+  bookId           String   @map("book_id")
+  wordId           String   @map("word_id")
   sortOrder        Int      @default(0) @map("sort_order")
   /// 这本书里该词的中文意思。
   meaning          String   @default("")
@@ -158,14 +155,13 @@ model BookVocabulary {
   /// 这本书里该词的例句；多条时练习按天轮换。
   exampleSentences String[] @default([]) @map("example_sentences")
   /// 例句及其中文翻译（[{ en, zh, role }]）。
-  exampleItems     Json? @map("example_items")
+  exampleItems     Json?    @map("example_items")
 
   book Book       @relation(fields: [bookId], references: [id])
   word Vocabulary @relation(fields: [wordId], references: [id])
 
   @@unique([bookId, wordId])
   @@index([bookId, sortOrder])
-
   @@map("zy_cf_book_vocabulary")
 }
 
@@ -176,38 +172,38 @@ model Vocabulary {
   word            String   @unique
   meaning         String
   phonetic        String?
-  imageUrl        String? @map("image_url")
-  exampleSentence String? @map("example_sentence")
-  englishMeaning  String? @map("english_meaning")
-  contentType     String? @map("content_type")
+  imageUrl        String?  @map("image_url")
+  exampleSentence String?  @map("example_sentence")
+  englishMeaning  String?  @map("english_meaning")
+  contentType     String?  @map("content_type")
   topic           String?
   tags            String[] @default([])
   /// 已不再拆义项；保留空值以兼容旧数据。
   senseKey        String   @default("") @map("sense_key")
   senseLabel      String   @default("") @map("sense_label")
-  phoneticUk      String? @map("phonetic_uk")
-  phoneticUs      String? @map("phonetic_us")
+  phoneticUk      String?  @map("phonetic_uk")
+  phoneticUs      String?  @map("phonetic_us")
   synonyms        String   @default("")
   roots           String   @default("")
   etymology       String   @default("")
   phrases         String   @default("")
   createdAt       DateTime @default(now()) @map("created_at")
 
-  vocabularyStats VocabularyStat[]
-  trainingRecords TrainingRecord[]
-  bookVocabulary  BookVocabulary[]
-  wordMarks       LearnerWordMark[]
-  typingModeStats TypingModeStat[]
+  vocabularyStats  VocabularyStat[]
+  trainingRecords  TrainingRecord[]
+  bookVocabulary   BookVocabulary[]
+  wordMarks        LearnerWordMark[]
+  typingModeStats  TypingModeStat[]
   dailyWordReviews DailyWordReview[]
-
+  wordScores       WordScore[]
 
   @@map("zy_cf_vocabulary")
 }
 
 model BookStudyProgress {
   id               String   @id @default(uuid())
-  learnerId        String @map("learner_id")
-  bookId           String @map("book_id")
+  learnerId        String   @map("learner_id")
+  bookId           String   @map("book_id")
   cycleStartedAt   DateTime @default(now()) @map("cycle_started_at")
   practicedWordIds String[] @default([]) @map("practiced_word_ids")
 
@@ -215,40 +211,46 @@ model BookStudyProgress {
   book    Book    @relation(fields: [bookId], references: [id])
 
   @@unique([learnerId, bookId])
-
   @@map("zy_usr_book_study_progress")
 }
 
 // FSRS 状态；practiceCount/correctCount/mastery 是随练习更新的展示缓存，流水以 TrainingRecord 为准。
 model VocabularyStat {
-  id             String    @id @default(uuid())
-  learnerId      String @map("learner_id")
-  wordId         String @map("word_id")
-  type           String
-  practiceCount  Int       @default(0) @map("practice_count")
-  correctCount   Int       @default(0) @map("correct_count")
-  lastPractice   DateTime? @map("last_practice")
-  mastery        Int       @default(0)
-  due            DateTime?
-  stability      Float     @default(0)
-  difficulty     Float     @default(0)
-  reps           Int       @default(0)
-  lapses         Int       @default(0)
-  fsrsState      String    @default("New") @map("fsrs_state")
-  lastReview     DateTime? @map("last_review")
-  retrievability Float     @default(0)
-  recentLapse    Boolean   @default(false) @map("recent_lapse")
+  id              String    @id @default(uuid())
+  learnerId       String    @map("learner_id")
+  wordId          String    @map("word_id")
+  type            String
+  practiceCount   Int       @default(0) @map("practice_count")
+  correctCount    Int       @default(0) @map("correct_count")
+  lastPractice    DateTime? @map("last_practice")
+  mastery         Int       @default(0)
+  /// 用户可理解的掌握分（0–99），与 FSRS 分开计算。
+  score           Int       @default(0)
+  /// 历史成功结算次数；第一次成功建立 60 基础分。
+  scoreSuccesses  Int       @default(0) @map("score_successes")
+  /// 连续失败次数；达到阈值后判定忘记。
+  wrongStreak     Int       @default(0) @map("wrong_streak")
+  /// 本轮连错开始时是否处于 90+ 高分段（决定连错 2 次还是 3 次判定忘记）。
+  wrongStreakHigh Boolean   @default(false) @map("wrong_streak_high")
+  due             DateTime?
+  stability       Float     @default(0)
+  difficulty      Float     @default(0)
+  reps            Int       @default(0)
+  lapses          Int       @default(0)
+  fsrsState       String    @default("New") @map("fsrs_state")
+  lastReview      DateTime? @map("last_review")
+  retrievability  Float     @default(0)
+  recentLapse     Boolean   @default(false) @map("recent_lapse")
   /// 跨书核对未通过：仍然算练过，但掌握度按待复习处理。
-  needsReconfirm Boolean   @default(false) @map("needs_reconfirm")
-  learningSteps  Int       @default(0) @map("learning_steps")
-  scheduledDays  Int       @default(0) @map("scheduled_days")
+  needsReconfirm  Boolean   @default(false) @map("needs_reconfirm")
+  learningSteps   Int       @default(0) @map("learning_steps")
+  scheduledDays   Int       @default(0) @map("scheduled_days")
 
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id])
 
   @@unique([learnerId, wordId, type])
   @@index([learnerId, type, due])
-
   @@map("zy_usr_vocabulary_stat")
 }
 
@@ -256,23 +258,22 @@ model VocabularyStat {
 
 model TrainingRecord {
   id        String   @id @default(uuid())
-  learnerId String @map("learner_id")
-  wordId    String @map("word_id")
+  learnerId String   @map("learner_id")
+  wordId    String   @map("word_id")
   type      String
-  isCorrect Boolean @map("is_correct")
+  isCorrect Boolean  @map("is_correct")
   createdAt DateTime @default(now()) @map("created_at")
 
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id])
 
   @@index([learnerId, createdAt])
-
   @@map("zy_log_training_record")
 }
 
 model ChatRecord {
   id        String   @id @default(uuid())
-  learnerId String @map("learner_id")
+  learnerId String   @map("learner_id")
   role      String
   content   String
   mode      String?
@@ -281,26 +282,24 @@ model ChatRecord {
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@index([learnerId, createdAt])
-
   @@map("zy_log_chat_record")
 }
 
 model SpeechUsageLog {
   id        String   @id @default(uuid())
-  learnerId String @map("learner_id")
+  learnerId String   @map("learner_id")
   kind      String
   createdAt DateTime @default(now()) @map("created_at")
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@index([learnerId, createdAt])
-
   @@map("zy_log_speech_usage_log")
 }
 
 model DailyStudyLog {
   id        String   @id @default(uuid())
-  learnerId String @map("learner_id")
+  learnerId String   @map("learner_id")
   date      String
   wordCount Int      @default(0) @map("word_count")
   streak    Int      @default(0)
@@ -309,7 +308,6 @@ model DailyStudyLog {
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@unique([learnerId, date])
-
   @@map("zy_log_daily_study_log")
 }
 
@@ -317,25 +315,29 @@ model DailyStudyLog {
 /// 同一学习者、词、技能、日期只保留一行；Review 词的 FSRS 每天最多结算一次，
 /// 当天第一次没写对时保留为待补救，隔天按 Again 结算。
 model DailyWordReview {
-  id             String    @id @default(uuid())
-  learnerId      String @map("learner_id")
-  wordId         String @map("word_id")
+  id              String    @id @default(uuid())
+  learnerId       String    @map("learner_id")
+  wordId          String    @map("word_id")
   /// 认读类技能为 VocabularyStat.type（reading/listening/...），拼读固定 typing。
-  skill          String
+  skill           String
   /// 应用时区的 YYYY-MM-DD。
-  date           String
-  attempts       Int       @default(0)
-  correctCount   Int       @default(0) @map("correct_count")
-  firstTryCorrect Boolean  @default(false) @map("first_try_correct")
+  date            String
+  attempts        Int       @default(0)
+  correctCount    Int       @default(0) @map("correct_count")
+  firstTryCorrect Boolean   @default(false) @map("first_try_correct")
   /// 当天最后一次作答是否正确：决定隔天是否还需要补救。
-  lastCorrect    Boolean   @default(false) @map("last_correct")
+  lastCorrect     Boolean   @default(false) @map("last_correct")
   /// 当天第一次作答前已经有该技能的练习记录：只有 Review 词才延迟结算 FSRS。
-  wasReview      Boolean   @default(false) @map("was_review")
+  wasReview       Boolean   @default(false) @map("was_review")
   /// 拼读当天用过的模式及次数：{ follow: { attempts, correct } }。
-  modeStats      Json      @default("{}") @map("mode_stats")
-  settledAt      DateTime? @map("settled_at")
-  createdAt      DateTime  @default(now()) @map("created_at")
-  updatedAt      DateTime  @updatedAt @map("updated_at")
+  modeStats       Json      @default("{}") @map("mode_stats")
+  settledAt       DateTime? @map("settled_at")
+  /// 当天实时分数（0–100），隔天由 date 自然归零。
+  dailyScore      Int       @default(0) @map("daily_score")
+  /// 终身掌握分已按天结算的时间；非空后当天不再重复计分。
+  scoreSettledAt  DateTime? @map("score_settled_at")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
 
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
@@ -343,34 +345,56 @@ model DailyWordReview {
   @@unique([learnerId, wordId, skill, date])
   @@index([learnerId, date, skill])
   @@index([learnerId, settledAt])
-
+  @@index([learnerId, scoreSettledAt])
   @@map("zy_log_daily_word_review")
+}
+
+/// 学习者×单词的综合掌握分缓存：由各技能分数合成，供词表和总览快速读取。
+/// 终身分每天随结算更新，今日分随作答更新；它不是调度依据，FSRS 仍独立工作。
+model WordScore {
+  learnerId      String   @map("learner_id")
+  wordId         String   @map("word_id")
+  score          Int      @default(0)
+  recognizeScore Int      @default(0) @map("recognize_score")
+  writeScore     Int      @default(0) @map("write_score")
+  typingScore    Int      @default(0) @map("typing_score")
+  todayScore     Int      @default(0) @map("today_score")
+  todayDate      String   @default("") @map("today_date")
+  practiced      Boolean  @default(false)
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@id([learnerId, wordId])
+  @@index([learnerId, score])
+  @@index([learnerId, todayDate])
+  @@map("zy_usr_word_score")
 }
 
 model UserBookUnlock {
   id        String   @id @default(uuid())
-  userId    String @map("user_id")
-  bookId    String @map("book_id")
+  userId    String   @map("user_id")
+  bookId    String   @map("book_id")
   createdAt DateTime @default(now()) @map("created_at")
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
   book Book @relation(fields: [bookId], references: [id])
 
   @@unique([userId, bookId])
-
   @@map("zy_usr_user_book_unlock")
 }
 
 model ChineseResource {
   id            String   @id @default(uuid())
-  ownerType     String @map("owner_type")
-  ownerId       String? @map("owner_id")
+  ownerType     String   @map("owner_type")
+  ownerId       String?  @map("owner_id")
   path          String
   filename      String
   mime          String?
   slug          String   @default("")
   status        String   @default("stored")
-  uploadedBy    String? @map("uploaded_by")
+  uploadedBy    String?  @map("uploaded_by")
   syncedVersion Int      @default(0) @map("synced_version")
   syncedHash    String   @default("") @map("synced_hash")
   createdAt     DateTime @default(now()) @map("created_at")
@@ -379,7 +403,6 @@ model ChineseResource {
   published ChinesePublished[]
 
   @@index([ownerType, slug])
-
   @@map("zy_cf_chinese_resource")
 }
 
@@ -392,8 +415,8 @@ model ChinesePublished {
   answer           String
   tags             String    @default("")
   source           String    @default("")
-  sourceResourceId String? @map("source_resource_id")
-  draftId          String? @map("draft_id")
+  sourceResourceId String?   @map("source_resource_id")
+  draftId          String?   @map("draft_id")
   pointKey         String?   @unique @map("point_key")
   groupKey         String    @default("") @map("group_key")
   subGroupKey      String    @default("") @map("sub_group_key")
@@ -405,7 +428,7 @@ model ChinesePublished {
   isActive         Boolean   @default(true) @map("is_active")
   options          Json      @default("{}")
   status           String    @default("published")
-  createdBy        String? @map("created_by")
+  createdBy        String?   @map("created_by")
   createdAt        DateTime  @default(now()) @map("created_at")
   publishedAt      DateTime? @map("published_at")
 
@@ -422,7 +445,6 @@ model ChinesePublished {
   @@index([difficulty])
   @@index([isActive])
   @@index([status])
-
   @@map("zy_cf_chinese_published")
 }
 
@@ -442,29 +464,27 @@ model ChineseEntry {
 }
 
 model ChineseEntryGrade {
-  entryKey String @map("entry_key")
+  entryKey String       @map("entry_key")
   grade    String
   entry    ChineseEntry @relation(fields: [entryKey], references: [entryKey], onDelete: Cascade)
 
   @@id([entryKey, grade])
   @@index([grade])
-
   @@map("zy_cf_chinese_entry_grade")
 }
 
 model ChineseEntryLevel {
-  entryKey String @map("entry_key")
+  entryKey String       @map("entry_key")
   level    String
   entry    ChineseEntry @relation(fields: [entryKey], references: [entryKey], onDelete: Cascade)
 
   @@id([entryKey, level])
-
   @@map("zy_cf_chinese_entry_level")
 }
 
 model ChineseCourse {
   id                String   @id @default(uuid())
-  learnerId         String @map("learner_id")
+  learnerId         String   @map("learner_id")
   name              String
   note              String   @default("")
   kinds             String   @default("")
@@ -481,7 +501,6 @@ model ChineseCourse {
   reviewLogs   ChineseReviewLog[]
 
   @@index([learnerId])
-
   @@map("zy_usr_chinese_course")
 }
 
@@ -494,14 +513,13 @@ model ChineseCourseItem {
   point  ChinesePublished @relation(fields: [pointId], references: [id])
 
   @@id([courseId, pointId])
-
   @@map("zy_usr_chinese_course_item")
 }
 
 model ChineseReviewState {
-  learnerId String @map("learner_id")
-  courseId  String @map("course_id")
-  pointId   String @map("point_id")
+  learnerId String    @map("learner_id")
+  courseId  String    @map("course_id")
+  pointId   String    @map("point_id")
   n         Int       @default(0)
   ef        Float     @default(2.5)
   interval  Int       @default(0)
@@ -515,17 +533,16 @@ model ChineseReviewState {
 
   @@id([learnerId, courseId, pointId])
   @@index([learnerId, courseId, due])
-
   @@map("zy_usr_chinese_review_state")
 }
 
 model ChineseReviewLog {
   id        String   @id @default(uuid())
-  learnerId String @map("learner_id")
-  courseId  String @map("course_id")
-  pointId   String @map("point_id")
+  learnerId String   @map("learner_id")
+  courseId  String   @map("course_id")
+  pointId   String   @map("point_id")
   quality   Int
-  isNew     Boolean @map("is_new")
+  isNew     Boolean  @map("is_new")
   correct   Boolean
   createdAt DateTime @default(now()) @map("created_at")
 
@@ -534,15 +551,14 @@ model ChineseReviewLog {
   point   ChinesePublished @relation(fields: [pointId], references: [id])
 
   @@index([learnerId, courseId, createdAt])
-
   @@map("zy_log_chinese_review_log")
 }
 
 // 键盘练习：收藏、主动标记已掌握（之后跳过）、错词本。
 // 键盘复习记在 TypingModeStat 和 ArticleSentenceCard。小程序拼写仍用 VocabularyStat 的 writing。
 model LearnerWordMark {
-  learnerId    String @map("learner_id")
-  wordId       String @map("word_id")
+  learnerId    String   @map("learner_id")
+  wordId       String   @map("word_id")
   favorite     Boolean  @default(false)
   skipMastered Boolean  @default(false) @map("skip_mastered")
   inWrongBook  Boolean  @default(false) @map("in_wrong_book")
@@ -558,19 +574,16 @@ model LearnerWordMark {
   @@id([learnerId, wordId])
   @@index([learnerId, inWrongBook])
   @@index([learnerId, favorite])
-
   @@map("zy_usr_learner_word_mark")
 }
 
-
 // 词表里的每一条。词书里没有的拼写会先写成学习者自建词条，再挂到这里。
-
 
 // 短文句子的 FSRS 卡。articleKey 为 user:<文章 id> 或 builtin:<示例 id>，不写入单词的 writing 记录。
 model ArticleSentenceCard {
-  learnerId      String @map("learner_id")
-  articleKey     String @map("article_key")
-  sentenceIndex  Int @map("sentence_index")
+  learnerId      String    @map("learner_id")
+  articleKey     String    @map("article_key")
+  sentenceIndex  Int       @map("sentence_index")
   text           String
   translation    String    @default("")
   practiceCount  Int       @default(0) @map("practice_count")
@@ -593,58 +606,60 @@ model ArticleSentenceCard {
 
   @@id([learnerId, articleKey, sentenceIndex])
   @@index([learnerId, due])
-
   @@map("zy_usr_article_sentence_card")
 }
 
 // 键盘练习按方式分开记复习。跟写、听写、自测、默写不共用 writing 卡片。
 model TypingModeStat {
-  id             String    @id @default(uuid())
-  learnerId      String @map("learner_id")
-  wordId         String @map("word_id")
-  mode           String
-  practiceCount  Int       @default(0) @map("practice_count")
-  correctCount   Int       @default(0) @map("correct_count")
-  lastPractice   DateTime? @map("last_practice")
-  mastery        Int       @default(0)
-  due            DateTime?
-  stability      Float     @default(0)
-  difficulty     Float     @default(0)
-  reps           Int       @default(0)
-  lapses         Int       @default(0)
-  fsrsState      String    @default("New") @map("fsrs_state")
-  lastReview     DateTime? @map("last_review")
-  retrievability Float     @default(0)
-  recentLapse    Boolean   @default(false) @map("recent_lapse")
-  learningSteps  Int       @default(0) @map("learning_steps")
-  scheduledDays  Int       @default(0) @map("scheduled_days")
+  id              String    @id @default(uuid())
+  learnerId       String    @map("learner_id")
+  wordId          String    @map("word_id")
+  mode            String
+  practiceCount   Int       @default(0) @map("practice_count")
+  correctCount    Int       @default(0) @map("correct_count")
+  lastPractice    DateTime? @map("last_practice")
+  mastery         Int       @default(0)
+  /// 用户可理解的掌握分（0–99），与 FSRS 分开计算。
+  score           Int       @default(0)
+  scoreSuccesses  Int       @default(0) @map("score_successes")
+  wrongStreak     Int       @default(0) @map("wrong_streak")
+  wrongStreakHigh Boolean   @default(false) @map("wrong_streak_high")
+  due             DateTime?
+  stability       Float     @default(0)
+  difficulty      Float     @default(0)
+  reps            Int       @default(0)
+  lapses          Int       @default(0)
+  fsrsState       String    @default("New") @map("fsrs_state")
+  lastReview      DateTime? @map("last_review")
+  retrievability  Float     @default(0)
+  recentLapse     Boolean   @default(false) @map("recent_lapse")
+  learningSteps   Int       @default(0) @map("learning_steps")
+  scheduledDays   Int       @default(0) @map("scheduled_days")
 
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
 
   @@unique([learnerId, wordId, mode])
   @@index([learnerId, mode, due])
-
   @@map("zy_usr_typing_mode_stat")
 }
 
 // 一组键盘练习的用时和字数，只属于当前学习者。速度图和练习热力都读这张表。
 model TypingSessionLog {
   id           String   @id @default(uuid())
-  learnerId    String @map("learner_id")
+  learnerId    String   @map("learner_id")
   date         String
-  durationMs   Int @map("duration_ms")
-  typedChars   Int @map("typed_chars")
-  correctChars Int @map("correct_chars")
-  itemCount    Int @map("item_count")
-  correctCount Int @map("correct_count")
+  durationMs   Int      @map("duration_ms")
+  typedChars   Int      @map("typed_chars")
+  correctChars Int      @map("correct_chars")
+  itemCount    Int      @map("item_count")
+  correctCount Int      @map("correct_count")
   kind         String
   createdAt    DateTime @default(now()) @map("created_at")
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@index([learnerId, date])
-
   @@map("zy_log_typing_session_log")
 }
 
@@ -657,10 +672,10 @@ model MembershipPlan {
   /// english / chinese / math / ai / bundle / family
   subject       String           @default("english")
   /// 同一学科套餐组，用于升级/互斥（如 english.plan）
-  groupKey      String? @map("group_key")
+  groupKey      String?          @map("group_key")
   description   String           @default("")
   days          Int
-  priceCents    Int @map("price_cents")
+  priceCents    Int              @map("price_cents")
   creditAmount  Int              @default(0) @map("credit_amount")
   active        Boolean          @default(true)
   sortOrder     Int              @default(0) @map("sort_order")
@@ -670,7 +685,6 @@ model MembershipPlan {
   subscriptions Subscription[]
 
   @@index([subject, kind, active])
-
   @@map("zy_pay_membership_plan")
 }
 
@@ -691,15 +705,14 @@ model Permission {
   usage  UsageCounter[]
 
   @@index([subject, active])
-
   @@map("zy_pay_permission")
 }
 
 /// 套餐 → 权限映射；limitValue/period 用于次数/时长配额。
 model PlanPermission {
-  planCode      String @map("plan_code")
-  permissionKey String @map("permission_key")
-  limitValue    Int? @map("limit_value")
+  planCode      String  @map("plan_code")
+  permissionKey String  @map("permission_key")
+  limitValue    Int?    @map("limit_value")
   /// day / month / period / total
   period        String?
 
@@ -707,15 +720,14 @@ model PlanPermission {
   permission Permission     @relation(fields: [permissionKey], references: [key], onDelete: Cascade)
 
   @@id([planCode, permissionKey])
-
   @@map("zy_pay_plan_permission")
 }
 
 /// 账号购买的套餐周期。授权另行写入 EntitlementGrant。
 model Subscription {
   id        String   @id @default(uuid())
-  accountId String @map("account_id")
-  planCode  String @map("plan_code")
+  accountId String   @map("account_id")
+  planCode  String   @map("plan_code")
   /// active / expired / canceled
   status    String   @default("active")
   startsAt  DateTime @default(now()) @map("starts_at")
@@ -723,7 +735,7 @@ model Subscription {
   autoRenew Boolean  @default(false) @map("auto_renew")
   /// order / admin / gift / trial / beta
   source    String   @default("order")
-  orderId   String? @map("order_id")
+  orderId   String?  @map("order_id")
   snapshot  Json?
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
@@ -733,21 +745,20 @@ model Subscription {
 
   @@index([accountId, status, endsAt])
   @@index([planCode])
-
   @@map("zy_pay_subscription")
 }
 
 /// 实际生效的权限授权。可来自订阅、试用、赠送、活动或管理员。
 model EntitlementGrant {
   id            String    @id @default(uuid())
-  accountId     String @map("account_id")
-  permissionKey String @map("permission_key")
+  accountId     String    @map("account_id")
+  permissionKey String    @map("permission_key")
   /// baseline / subscription / trial / gift / promo / admin
-  sourceType    String @map("source_type")
-  sourceId      String? @map("source_id")
+  sourceType    String    @map("source_type")
+  sourceId      String?   @map("source_id")
   startsAt      DateTime  @default(now()) @map("starts_at")
   endsAt        DateTime? @map("ends_at")
-  limitValue    Int? @map("limit_value")
+  limitValue    Int?      @map("limit_value")
   period        String?
   metadata      Json?
   createdAt     DateTime  @default(now()) @map("created_at")
@@ -757,7 +768,6 @@ model EntitlementGrant {
 
   @@index([accountId, permissionKey, endsAt])
   @@index([sourceType, sourceId])
-
   @@map("zy_pay_entitlement_grant")
 }
 
@@ -774,32 +784,31 @@ model CreditWallet {
 
 model CreditLedger {
   id            String   @id @default(uuid())
-  accountId     String @map("account_id")
+  accountId     String   @map("account_id")
   delta         Int
   /// grant / consume / refund / expire / adjust
   reason        String
-  permissionKey String? @map("permission_key")
-  learnerId     String? @map("learner_id")
-  refId         String? @map("ref_id")
+  permissionKey String?  @map("permission_key")
+  learnerId     String?  @map("learner_id")
+  refId         String?  @map("ref_id")
   metadata      Json?
   createdAt     DateTime @default(now()) @map("created_at")
 
   account User @relation(fields: [accountId], references: [id], onDelete: Cascade)
 
   @@index([accountId, createdAt])
-
   @@map("zy_pay_credit_ledger")
 }
 
 /// 通用配额计数（每日/每月次数、语音分钟数等）。
 model UsageCounter {
   id            String   @id @default(uuid())
-  accountId     String @map("account_id")
+  accountId     String   @map("account_id")
   /// account 或 learnerId，用于账号级/孩子级配额
   scopeId       String   @default("account") @map("scope_id")
-  permissionKey String @map("permission_key")
+  permissionKey String   @map("permission_key")
   /// 如 2026-11-26 / 2026-11
-  periodKey     String @map("period_key")
+  periodKey     String   @map("period_key")
   used          Int      @default(0)
   updatedAt     DateTime @updatedAt @map("updated_at")
 
@@ -808,34 +817,33 @@ model UsageCounter {
 
   @@unique([accountId, scopeId, permissionKey, periodKey])
   @@index([accountId, permissionKey, periodKey])
-
   @@map("zy_pay_usage_counter")
 }
 
 // 支付订单。当前 mock 渠道用于开发/演示，真实渠道接入后沿用同一张表。
 model PaymentOrder {
   id              String    @id @default(uuid())
-  userId          String @map("user_id")
-  planCode        String @map("plan_code")
-  amountCents     Int @map("amount_cents")
+  userId          String    @map("user_id")
+  planCode        String    @map("plan_code")
+  amountCents     Int       @map("amount_cents")
   status          String    @default("pending")
   provider        String    @default("mock")
-  providerOrderId String? @map("provider_order_id")
+  providerOrderId String?   @map("provider_order_id")
   /// 微信支付 out_trade_no（<=32 位；内部订单仍用 UUID）
   outTradeNo      String?   @unique @map("out_trade_no")
   /// native / h5（网页版微信支付渠道）
   channel         String?
   /// 拉起支付使用的 appid（区别于登录 appid）
-  payAppId        String? @map("pay_app_id")
-  prepayId        String? @map("prepay_id")
-  codeUrl         String? @map("code_url")
-  h5Url           String? @map("h5_url")
+  payAppId        String?   @map("pay_app_id")
+  prepayId        String?   @map("prepay_id")
+  codeUrl         String?   @map("code_url")
+  h5Url           String?   @map("h5_url")
   payExpiresAt    DateTime? @map("pay_expires_at")
   closedAt        DateTime? @map("closed_at")
   /// 已退款/退款中金额（发起时预占，失败释放），达到 amountCents 视为全额退款
   refundedCents   Int       @default(0) @map("refunded_cents")
   /// 下单时的套餐与权限快照，避免后续改价/改权限影响已支付订单
-  planSnapshot    Json? @map("plan_snapshot")
+  planSnapshot    Json?     @map("plan_snapshot")
   createdAt       DateTime  @default(now()) @map("created_at")
   paidAt          DateTime? @map("paid_at")
 
@@ -845,21 +853,20 @@ model PaymentOrder {
 
   @@index([userId, createdAt])
   @@index([status, createdAt])
-
   @@map("zy_pay_payment_order")
 }
 
 /// 退款单。网页版微信支付先落 processing，回调成功后置 succeeded，失败/关闭置 failed。
 model PaymentRefund {
   id               String    @id @default(uuid())
-  orderId          String @map("order_id")
-  userId           String @map("user_id")
+  orderId          String    @map("order_id")
+  userId           String    @map("user_id")
   outRefundNo      String    @unique @map("out_refund_no")
-  amountCents      Int @map("amount_cents")
+  amountCents      Int       @map("amount_cents")
   /// processing / succeeded / failed
   status           String    @default("processing")
   provider         String    @default("wechat")
-  providerRefundId String? @map("provider_refund_id")
+  providerRefundId String?   @map("provider_refund_id")
   reason           String    @default("")
   failureReason    String    @default("") @map("failure_reason")
   createdAt        DateTime  @default(now()) @map("created_at")
@@ -870,14 +877,13 @@ model PaymentRefund {
 
   @@index([orderId])
   @@index([userId, createdAt])
-
   @@map("zy_pay_payment_refund")
 }
 
 // App/小程序推送 token；真实下发由 APNs/FCM/厂商服务完成。
 model PushToken {
   id         String   @id @default(uuid())
-  userId     String @map("user_id")
+  userId     String   @map("user_id")
   token      String   @unique
   platform   String   @default("unknown")
   provider   String   @default("unknown")
@@ -887,6 +893,5 @@ model PushToken {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
-
   @@map("zy_usr_push_token")
 }

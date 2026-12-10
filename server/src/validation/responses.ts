@@ -667,6 +667,46 @@ export const vocabStatsResponseSchema = z.object({
   data: anyObject
 })
 
+export const wordScoreEntrySchema = z.object({
+  wordId: z.string(),
+  word: z.string(),
+  meaning: z.string(),
+  score: z.number(),
+  label: z.string(),
+  recognizeScore: z.number(),
+  writeScore: z.number(),
+  typingScore: z.number(),
+  todayScore: z.number(),
+  practiced: z.boolean(),
+  updatedAt: z.string()
+})
+
+export const wordScoresResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    summary: z.object({
+      totalScore: z.number(),
+      todayScore: z.number(),
+      practicedWords: z.number(),
+      todayWords: z.number(),
+      masteredWords: z.number(),
+      bands: z.object({
+        mastered: z.number(),
+        proficient: z.number(),
+        familiar: z.number(),
+        understanding: z.number(),
+        weak: z.number()
+      })
+    }),
+    words: z.array(wordScoreEntrySchema),
+    pagination: z.object({
+      total: z.number(),
+      limit: z.number(),
+      offset: z.number()
+    })
+  })
+})
+
 export const globalMapResponseSchema = z.object({
   success: z.literal(true),
   data: anyObject

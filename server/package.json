@@ -78,7 +78,8 @@
     "audit:idioms": "node scripts/idiom-rebuild/audit-cards.js",
     "test": "node ./node_modules/vitest/vitest.mjs run",
     "test:db": "node ./scripts/run-db-tests.mjs",
-    "test:watch": "node ./node_modules/vitest/vitest.mjs"
+    "test:watch": "node ./node_modules/vitest/vitest.mjs",
+    "backfill:word-scores": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/backfill-word-scores.ts"
   },
   "keywords": [
     "learning",

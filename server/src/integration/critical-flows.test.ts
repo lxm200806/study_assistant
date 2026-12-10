@@ -261,6 +261,37 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       where: { learnerId_bookId: { learnerId, bookId } }
     })
     expect(progress?.practicedWordIds).toEqual(expect.arrayContaining(sessionWordIds))
+
+    // 第一次答对建立 60 基础分，并同步到词级综合分缓存。
+    const scoreStat = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: sessionWordIds[0],
+          type: 'reading'
+        }
+      }
+    })
+    expect(scoreStat?.score).toBe(60)
+    expect(scoreStat?.scoreSuccesses).toBe(1)
+
+    const wordScore = await prisma.wordScore.findUnique({
+      where: { learnerId_wordId: { learnerId, wordId: sessionWordIds[0] } }
+    })
+    expect(wordScore?.score).toBe(60)
+    expect(wordScore?.practiced).toBe(true)
+    expect(wordScore?.todayScore).toBe(60)
+
+    const scores = await authed(api.get('/api/vocab/scores'))
+    expect(scores.status).toBe(200)
+    expect(scores.body.data.summary.totalScore).toBe(60)
+    expect(scores.body.data.summary.practicedWords).toBe(1)
+    expect(scores.body.data.summary.todayWords).toBe(1)
+    expect(scores.body.data.words[0]).toMatchObject({
+      wordId: sessionWordIds[0],
+      score: 60,
+      label: '了解'
+    })
   })
 
   it('runs the fast screening queue and answer flow', async () => {
@@ -306,6 +337,20 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(screenDaily?.settledAt).not.toBeNull()
     expect(screenDaily?.lastCorrect).toBe(false)
+    // 筛选按 Hard 立即落分，且不会再被每日结算重复计分。
+    expect(screenDaily?.scoreSettledAt).not.toBeNull()
+
+    const screenScoreStat = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: words[0].id,
+          type: 'reading'
+        }
+      }
+    })
+    expect(screenScoreStat?.score).toBe(60)
+    expect(screenScoreStat?.scoreSuccesses).toBe(1)
 
     const smartAfterScreen = await authed(
       api.get(`/api/books/${bookCode}/session`).query({

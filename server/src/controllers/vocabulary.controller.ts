@@ -1,9 +1,10 @@
 import { Request, Response } from 'express'
 import { getVocabulary, getVocabularyById, getRandomVocabulary, getTrainingStats } from '../services/vocabulary.service'
+import { getWordScoreList, getWordScoreSummary } from '../services/word-score.service'
 import { getEmoji } from '../utils/emojiMap'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
-import type { RandomCountQuery, VocabListQuery } from '../validation/schemas'
+import type { RandomCountQuery, VocabListQuery, WordScoresQuery } from '../validation/schemas'
 
 export async function getVocabularyListHandler(req: Request, res: Response) {
   try {
@@ -79,9 +80,33 @@ export async function getStatsHandler(req: Request, res: Response) {
   try {
     const userId = req.learnerId
     if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
-    
+
     const stats = await getTrainingStats(userId)
     res.status(200).json({ success: true, data: stats })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function getWordScoresHandler(req: Request, res: Response) {
+  try {
+    const learnerId = req.learnerId
+    if (!learnerId) return res.status(409).json({ success: false, error: '请先添加学生' })
+
+    const { limit, offset, search } = validatedQuery<WordScoresQuery>(res)
+    const [summary, list] = await Promise.all([
+      getWordScoreSummary(learnerId),
+      getWordScoreList(learnerId, { limit, offset, search })
+    ])
+
+    res.status(200).json({
+      success: true,
+      data: {
+        summary,
+        words: list.words,
+        pagination: { total: list.total, limit, offset }
+      }
+    })
   } catch (error) {
     internalError(res, error)
   }

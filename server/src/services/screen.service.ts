@@ -5,6 +5,7 @@ import { getBookByCode } from './book.service'
 import { processPracticeWithRating } from './review-engine.service'
 import { gradeScreeningAnswer, type ScreenSkill } from './screening-logic'
 import { recordDailyReviewAttemptInTx } from './daily-review.service'
+import { applyScoreForDailyRowInTx } from './word-score.service'
 import { formatBookWord } from '../utils/wordFormat'
 import { todayKey } from '../utils/date-key'
 
@@ -241,6 +242,8 @@ export async function submitScreenAnswer(
         where: { id: daily.id },
         data: { settledAt: now }
       })
+      // 筛选的评级包含 Hard（改对），日聚合行只保存 firstTry，必须用筛选评级落分。
+      await applyScoreForDailyRowInTx(tx, daily, now, name)
       return { due: next.due, flags }
     }
 
@@ -292,6 +295,8 @@ export async function submitScreenAnswer(
       where: { id: daily.id },
       data: { settledAt: now }
     })
+    // 筛选已经按 Good/Hard/Again 落过一次 FSRS，分数用同一评级立即结算。
+    await applyScoreForDailyRowInTx(tx, daily, now, name)
     return { due: next.due, flags }
   })
 

@@ -15,6 +15,10 @@
         <text class="row-word">{{ word.word }}</text>
         <text class="row-ipa">{{ phoneticOf(word) }}</text>
         <text class="row-zh">{{ word.meaning || '—' }}</text>
+        <view :class="['row-score', scoreClass(word)]">
+          <text class="row-score-num">{{ scoreText(word) }}</text>
+          <text class="row-score-label">{{ word.scorePracticed ? (word.scoreLabel || '') : '未练' }}</text>
+        </view>
         <text class="row-skill">{{ word.skillLabel || '' }}</text>
         <view :class="['row-dot', statusClass(word.status)]" />
         <view
@@ -59,6 +63,20 @@ function statusClass(status: MasteryStatus) {
   return ''
 }
 
+function scoreText(word: MapWordEntry) {
+  return word.scorePracticed ? String(word.score ?? 0) : '—'
+}
+
+function scoreClass(word: MapWordEntry) {
+  if (!word.scorePracticed) return 'is-empty'
+  const score = word.score ?? 0
+  if (score >= 90) return 'is-mastered'
+  if (score >= 80) return 'is-proficient'
+  if (score >= 70) return 'is-familiar'
+  if (score >= 60) return 'is-understanding'
+  return 'is-weak'
+}
+
 function plateColor(word: MapWordEntry) {
   const seed = (word.word || word.wordId || '').length + (word.topic || '').length
   return PLATE_HUES[seed % PLATE_HUES.length]
@@ -87,7 +105,7 @@ async function playWord(word: MapWordEntry) {
 
 .row {
   display: grid;
-  grid-template-columns: 48px minmax(90px, 180px) minmax(0, 140px) 1fr auto 12px 36px;
+  grid-template-columns: 48px minmax(90px, 180px) minmax(0, 140px) 1fr 58px auto 12px 36px;
   align-items: center;
   gap: 14px;
   padding: 6px 10px;
@@ -148,6 +166,53 @@ async function playWord(word: MapWordEntry) {
   white-space: nowrap;
 }
 
+.row-score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.row-score-num {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--atlas-ink-3, #7a7d8a);
+}
+
+.row-score-label {
+  font-size: 10.5px;
+  line-height: 1.1;
+  color: var(--atlas-ink-3, #7a7d8a);
+  white-space: nowrap;
+}
+
+.row-score.is-mastered .row-score-num,
+.row-score.is-mastered .row-score-label {
+  color: #4f7a4a;
+}
+
+.row-score.is-proficient .row-score-num,
+.row-score.is-proficient .row-score-label {
+  color: #0f6e6a;
+}
+
+.row-score.is-familiar .row-score-num,
+.row-score.is-familiar .row-score-label {
+  color: #8a6a1f;
+}
+
+.row-score.is-understanding .row-score-num,
+.row-score.is-understanding .row-score-label {
+  color: #8a5a3a;
+}
+
+.row-score.is-weak .row-score-num,
+.row-score.is-weak .row-score-label {
+  color: #a34a3a;
+}
+
 .row-skill {
   font-size: 12px;
   color: #0f6e6a;
@@ -201,10 +266,11 @@ async function playWord(word: MapWordEntry) {
 
 @media (max-width: 720px) {
   .row {
-    grid-template-columns: 44px minmax(70px, 1fr) minmax(0, 1.2fr) auto 10px 34px;
+    grid-template-columns: 44px minmax(70px, 1fr) minmax(0, 1.1fr) 52px 10px 34px;
   }
 
-  .row-ipa {
+  .row-ipa,
+  .row-skill {
     display: none;
   }
 }

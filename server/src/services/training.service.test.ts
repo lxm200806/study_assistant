@@ -4,14 +4,18 @@ const prismaMock = vi.hoisted(() => {
   const tx = {
     vocabularyStat: {
       findUnique: vi.fn(),
+      findMany: vi.fn(),
       update: vi.fn(),
       create: vi.fn()
     },
+    typingModeStat: { findMany: vi.fn() },
     dailyWordReview: {
       findUnique: vi.fn(),
+      findMany: vi.fn(),
       update: vi.fn(),
       create: vi.fn()
     },
+    wordScore: { upsert: vi.fn() },
     trainingRecord: { create: vi.fn() }
   }
   return {
@@ -35,8 +39,12 @@ function runTransaction(
 beforeEach(() => {
   vi.clearAllMocks()
   prismaMock.tx.vocabularyStat.findUnique.mockResolvedValue(null)
+  prismaMock.tx.vocabularyStat.findMany.mockResolvedValue([])
   prismaMock.tx.vocabularyStat.create.mockResolvedValue({ wordId: 'w1' })
   prismaMock.tx.vocabularyStat.update.mockResolvedValue({ wordId: 'w1' })
+  prismaMock.tx.typingModeStat.findMany.mockResolvedValue([])
+  prismaMock.tx.dailyWordReview.findMany.mockResolvedValue([])
+  prismaMock.tx.wordScore.upsert.mockResolvedValue({ wordId: 'w1' })
   prismaMock.tx.trainingRecord.create.mockResolvedValue({ id: 'r1' })
   prismaMock.tx.dailyWordReview.findUnique.mockResolvedValue(null)
   prismaMock.tx.dailyWordReview.create.mockImplementation(async ({ data }) => ({

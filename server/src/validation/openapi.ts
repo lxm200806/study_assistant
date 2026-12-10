@@ -58,6 +58,7 @@ import {
   studentNameBodySchema,
   subjectBodySchema,
   transcribeBodySchema,
+  wordScoresQuerySchema,
   ttsQuerySchema,
   twoFactorCodeBodySchema,
   typingActivityBodySchema,
@@ -124,6 +125,7 @@ import {
   vocabDetailResponseSchema,
   vocabListResponseSchema,
   vocabStatsResponseSchema,
+  wordScoresResponseSchema,
   typingActivityResponseSchema,
   typingAnswerResponseSchema,
   typingArticleAnswerResponseSchema,
@@ -151,6 +153,7 @@ const subjectBody = registry.register('SubjectBody', subjectBodySchema)
 const studentNameBody = registry.register('StudentNameBody', studentNameBodySchema)
 const roleBody = registry.register('RoleBody', roleBodySchema)
 const vocabListQuery = registry.register('VocabListQuery', vocabListQuerySchema)
+const wordScoresQuery = registry.register('WordScoresQuery', wordScoresQuerySchema)
 const randomCountQuery = registry.register('RandomCountQuery', randomCountQuerySchema)
 const globalMapQuery = registry.register('GlobalMapQuery', globalMapQuerySchema)
 const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
@@ -325,6 +328,7 @@ const userMutationResponse = registry.register('UserMutationResponse', userMutat
 const vocabListResponse = registry.register('VocabListResponse', vocabListResponseSchema)
 const vocabDetailResponse = registry.register('VocabDetailResponse', vocabDetailResponseSchema)
 const vocabStatsResponse = registry.register('VocabStatsResponse', vocabStatsResponseSchema)
+const wordScoresResponse = registry.register('WordScoresResponse', wordScoresResponseSchema)
 const globalMapResponse = registry.register('GlobalMapResponse', globalMapResponseSchema)
 const bookProgressResponse = registry.register('BookProgressResponse', bookProgressResponseSchema)
 const dueCountResponse = registry.register('DueCountResponse', dueCountResponseSchema)
@@ -715,6 +719,16 @@ registry.registerPath({
   summary: '词汇统计',
   security: [{ bearerAuth: [] }],
   responses: { 200: success(vocabStatsResponse) }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/vocab/scores',
+  tags: ['vocab'],
+  summary: '单词掌握分总览',
+  security: [{ bearerAuth: [] }],
+  request: { query: wordScoresQuery },
+  responses: { 200: success(wordScoresResponse), 400: badRequest }
 })
 
 registry.registerPath({
