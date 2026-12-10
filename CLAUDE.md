@@ -9,7 +9,9 @@ Study Assistant (知语) is a Chinese-market learning app with two subjects:
 - **English**: vocabulary books (词书) and training/review, scheduled with FSRS.
 - **Chinese (语文)**: courses of dictation/recitation point cards (题卡), scheduled with SM-2.
 
-Frontend is UniApp 3 + Vue 3 + TypeScript + Pinia (H5 and WeChat mini-program). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `src/` frontend, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
+> **Active frontend:** `appx/` (uni-app x / UVue, built with HBuilderX) is the app under development (branch APPX). The legacy UniApp 3 frontend under `src/` (H5 + WeChat mini-program) is **abandoned** — do not add features or run it for development. Use `npm run dev` (API + APPX Web), `npm run appx:web`, `npm run appx:compile:web`, or `npm run appx:compile:mp-weixin`; the old H5 dev commands have been removed from the dev manager.
+
+Active frontend is `appx/` (uni-app x, UVue). Legacy frontend is UniApp 3 + Vue 3 + TypeScript + Pinia under `src/` (abandoned). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `appx/` active app, `src/` legacy app, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
 
 ## Commands
 
@@ -26,19 +28,19 @@ cp server/.env.example server/.env   # fill DATABASE_URL, JWT_SECRET, PORT
 ### Development
 
 ```bash
-npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, APPX Web 5273
 npm run dev:api            # API only, foreground
-npm run dev:h5             # H5 dev server, proxies /api -> 127.0.0.1:3005
-npm run dev:mp-weixin
-npm run dev:app
-npm run dev:app:lan      # App dev, auto-detect LAN IP for API/assets
-npm run build:h5
-npm run build:mp-weixin
-npm run check:mp-size    # after build:mp-weixin; main 2MB / total 20MB gate
-npm run build:app        # 产物在 dist/build/app，交给 HBuilderX 打包
-npm run build:app:lan    # App build with http://<LAN_IP>:3005/api + :5173 assets
-npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
-npm run dev:restart -- web   # restart H5 (after pages.json/vite.config/deps changes)
+npm run dev:appx           # APPX Web only, foreground (HBuilderX, 5273)
+npm run dev:status         # DB + API + APPX + atlas asset server
+npm run appx:web           # HBuilderX APPX Web dev server directly
+npm run appx:compile:web   # compile-only validation for APPX Web
+npm run appx:compile:mp-weixin
+npm run build:h5           # LEGACY H5 build (old app, CI only)
+npm run build:mp-weixin    # LEGACY mini-program build (CI only)
+npm run check:mp-size      # after build:mp-weixin; main 2MB / total 20MB gate
+npm run build:app          # LEGACY App build / build:app:lan
+npm run gen:api            # export OpenAPI + regenerate src/types/api-generated.ts
+npm run dev:restart -- appx   # restart APPX (also api / all)
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -46,7 +48,9 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/screening/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (104 paths / 114 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
+Command discovery: `npm run help` prints the curated command catalog (legacy H5/CI commands are hidden by default; `npm run help -- --all` shows everything, `-- --legacy` shows only legacy). When adding or removing a `package.json` script, update `scripts/help.mjs`; `npm run help:check` (also run in CI) fails on drift.
+
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/screening/quiz/typing/articles/chat/Chinese/admin/speech/tts/billing/wechat-pay/entitlements/push/stats paths (104 paths / 114 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/appx.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
@@ -57,19 +61,20 @@ Windows 10 + native Node 22, run from PowerShell or Git Bash. WSL is not require
 **Start / stop / restart** from the repo root:
 
 ```bash
-npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
-npm run dev:status          # ports + real PIDs
-npm run dev:restart -- api  # or web / all
-npm run dev:stop            # stop all; add -- api|web for one
+npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> APPX Web 5273
+npm run dev:status          # DB + API + APPX + atlas asset (5174)
+npm run dev:restart -- api  # or appx / all
+npm run dev:stop -- appx    # stop APPX only (api/all also valid)
+npm run dev:stop -- all     # stop everything — all must be explicit
 npm run dev:api             # API only, foreground
-npm run dev:h5              # H5 only, foreground
+npm run dev:appx            # APPX Web only, foreground
 node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 ```
 
 `scripts/dev.mjs` remains the underlying manager; it also accepts `--foreground`, `--no-db`,
 `--no-migrate`, `--no-generate` when invoked directly.
 
-`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/client.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
+`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/appx.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
 
 **Verify — all five must be 200** (PowerShell / `curl.exe`, or `curl -s -o /dev/null -w "%{http_code}"` in Git Bash):
 
@@ -77,17 +82,17 @@ node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 curl.exe -s -o NUL -w "health %{http_code}`n" http://127.0.0.1:3005/health
 curl.exe -s -o NUL -w "ready  %{http_code}`n" http://127.0.0.1:3005/ready
 curl.exe -s -o NUL -w "books  %{http_code}`n" http://127.0.0.1:3005/api/books
-curl.exe -s -o NUL -w "h5     %{http_code}`n" http://127.0.0.1:5173/
-curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5173/api/books
+curl.exe -s -o NUL -w "appx   %{http_code}`n" http://127.0.0.1:5273/
+curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5273/api/books
 ```
 
-`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the Vite `/api` proxy are all healthy; `:3005/api/books` and `:5173/api/books` must return the same byte count.
+`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the HBuilderX `/api` proxy are all healthy; `:3005/api/books` and `:5273/api/books` must return the same byte count. `npm run dev:status` prints DB/API/APPX/asset status in one shot.
 
 **Notes:**
 
-- `logs/server.pid` / `logs/client.pid` now contain the real launcher PID (nodemon for API, node for H5). `stop` kills the port listener *and* the recorded launcher, so nodemon cannot respawn the child behind your back. Do not kill pid files manually; use `stop`.
-- The Vite build needs `NODE_OPTIONS=--require scripts/patch-os-ni.cjs`; `dev.mjs` injects it with forward slashes (backslashes get eaten when Node re-parses `NODE_OPTIONS`).
-- Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches the H5 build at `http://<lan-ip>:5173/` (current Wi-Fi IP: `192.168.31.245`; run `npm run build:app:lan` to auto-detect and inject the LAN API/asset URLs for App testing).
+- `logs/server.pid` / `logs/appx.pid` contain the real launcher PID (nodemon for API, `appx-hx.mjs` for APPX). `stop` kills the port listeners *and* the recorded launcher, so nodemon cannot respawn the child behind your back. Do not kill pid files manually; use `stop`.
+- The legacy Vite build (only run by old CI build jobs) needs `NODE_OPTIONS=--require scripts/patch-os-ni.cjs`; the dev manager no longer starts the legacy Vite server. APPX runs through HBuilderX and does not use this patch.
+- The API and APPX dev server bind `0.0.0.0`, so a phone on the same Wi-Fi reaches APPX at `http://<lan-ip>:5273/` (current Wi-Fi IP: `192.168.31.245`). Run `npm run build:app:lan` only for the legacy App target.
 - `.sh` files must stay LF. `.gitattributes` enforces `*.sh text eol=lf`; with `core.autocrlf=true` a stale CRLF checkout makes bash fail with `$'\r': command not found`.
 
 ### Local TTS sidecar (optional)

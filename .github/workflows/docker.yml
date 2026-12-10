@@ -47,6 +47,9 @@ jobs:
       - name: Install frontend dependencies
         run: npm ci
 
+      - name: Command catalog
+        run: npm run help:check
+
       - name: Typecheck
         run: npm run typecheck
 
