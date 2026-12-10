@@ -31,6 +31,41 @@ export function buildWordOptions(
   return shuffle(picked).map((item: Vocabulary) => ({ id: item.id, label: item.word }))
 }
 
+/**
+ * 认读检测（英→中）：看英文单词，选中文释义。
+ * 正确项用当前词 ID，释义相同的干扰词会被跳过，避免多个“正确答案”。
+ */
+export function buildMeaningOptions(
+  current: Vocabulary,
+  pool: Vocabulary[],
+  count = 4
+): QuizOption[] {
+  const correct = current.meaning.trim()
+  if (!correct) return []
+
+  const picked: QuizOption[] = [{ id: current.id, label: correct }]
+  const used = new Set<string>([correct.toLowerCase()])
+  const others = shuffle(pool.filter((item: Vocabulary) => item.id !== current.id))
+
+  for (let i = 0; i < others.length && picked.length < count; i++) {
+    const label = others[i].meaning.trim()
+    if (!label) continue
+    const key = label.toLowerCase()
+    if (used.has(key)) continue
+    used.add(key)
+    picked.push({ id: others[i].id, label })
+  }
+
+  while (picked.length < count) {
+    const label = `（干扰项${picked.length}）`
+    if (used.has(label.toLowerCase())) break
+    used.add(label.toLowerCase())
+    picked.push({ id: `filler-${picked.length}`, label })
+  }
+
+  return shuffle(picked)
+}
+
 /** 确保选项释义互不重复，避免多个“正确答案”。 */
 export function buildUniqueMeanings(
   correctMeaning: string,

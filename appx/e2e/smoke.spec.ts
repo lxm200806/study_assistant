@@ -123,12 +123,13 @@ test('login → role selection → home → practice hub → books → nav', asy
     await page.waitForTimeout(200)
   }
   await page.getByText('开始检测', { exact: true }).click()
+  await expect(page.getByText('看英文，选中文', { exact: true })).toBeVisible()
 
   for (let i = 0; i < 5; i++) {
     await page.locator('.option').first().click()
     await page.waitForTimeout(250)
     if (i < 4) {
-      await page.getByText('继续', { exact: true }).last().click()
+      await page.getByText('下一题', { exact: true }).last().click()
       await expect(page.locator('.option.correct, .option.wrong')).toHaveCount(0)
     } else {
       await page.getByText('完成训练', { exact: true }).last().click()

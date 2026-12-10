@@ -4,7 +4,7 @@
       <BookSwitcher compact />
       <text class="start-icon">📝</text>
       <text class="start-title">阶段模拟小测</text>
-      <text class="start-desc">10 词四选一，检验掌握程度（不更新复习计划）</text>
+      <text class="start-desc">10 词四选一，看英文选中文，检验掌握程度（不更新复习计划）</text>
       <button class="primary" :disabled="busy" @tap="startQuiz">{{ busy ? '加载中…' : '开始测验' }}</button>
     </view>
 
@@ -16,8 +16,8 @@
       </view>
 
       <view class="question-card">
-        <text class="question-label">选择正确的英文单词</text>
-        <text class="question-hint">{{ currentWord ? currentWord.meaning : '' }}</text>
+        <text class="question-label">选择正确的中文解释</text>
+        <text class="question-hint">{{ currentWord ? currentWord.word : '' }}</text>
       </view>
 
       <view class="options">
@@ -53,7 +53,7 @@ import { computed, ref } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { quizAPI, type QuizAnswerItem, type QuizResult } from '@/services/quiz'
-import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
+import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
 import { requireEnglishStudent } from '@/utils/subject'
 import type { Vocabulary } from '@/types/learning'
 
@@ -88,7 +88,7 @@ function buildOptions(): void {
     options.value = []
     return
   }
-  options.value = buildWordOptions(current, words.value, 4)
+  options.value = buildMeaningOptions(current, words.value, 4)
 }
 
 function clearTimer(): void {
