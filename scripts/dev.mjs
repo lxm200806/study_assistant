@@ -6,12 +6,14 @@
  * 记录真实子进程 PID，停止时按进程树 / 进程组回收，端口查找做跨平台回退。
  *
  * 用法:
- *   node scripts/dev.mjs start  [all|api|web] [--foreground] [--no-db] [--no-migrate] [--no-generate]
- *   node scripts/dev.mjs stop   [all|api|web]
- *   node scripts/dev.mjs restart[all|api|web] [...start flags]
- *   node scripts/dev.mjs status [all|api|web]
+ *   node scripts/dev.mjs start  [all|api|appx] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+ *   node scripts/dev.mjs stop   [all|api|appx]
+ *   node scripts/dev.mjs restart[all|api|appx] [...start flags]
+ *   node scripts/dev.mjs status [all|api|appx]
  *   node scripts/dev.mjs migrate
  *   node scripts/dev.mjs kill-port <port> [label]
+ *
+ * `all` = API + APPX Web；旧版 H5 已放弃，不再支持启动或状态检查。
  */
 
 import { spawn, spawnSync } from 'node:child_process'
@@ -26,7 +28,6 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SERVER_DIR = join(ROOT, 'server')
 const LOGS_DIR = join(ROOT, 'logs')
 const IS_WIN = process.platform === 'win32'
-const PATCH_OS_NI = join(ROOT, 'scripts', 'patch-os-ni.cjs')
 
 function readEnvPort() {
   if (process.env.API_PORT && /^\d+$/.test(process.env.API_PORT.trim())) {
@@ -45,7 +46,8 @@ function readEnvPort() {
 }
 
 const API_PORT = readEnvPort()
-const WEB_PORT = Number(process.env.WEB_PORT || 5173)
+const APPX_WEB_PORT = Number(process.env.APPX_WEB_PORT || 5273)
+const APPX_ASSET_PORT = Number(process.env.APPX_ASSET_PORT || 5174)
 
 const TARGETS = {
   api: {
@@ -57,14 +59,15 @@ const TARGETS = {
     logFile: join(LOGS_DIR, 'server.log'),
     readyUrl: `http://127.0.0.1:${API_PORT}/api/books`
   },
-  web: {
-    key: 'web',
-    name: '前端 H5',
-    port: WEB_PORT,
+  appx: {
+    key: 'appx',
+    name: 'APPX Web',
+    port: APPX_WEB_PORT,
+    extraPorts: [APPX_ASSET_PORT],
     cwd: ROOT,
-    pidFile: join(LOGS_DIR, 'client.pid'),
-    logFile: join(LOGS_DIR, 'client.log'),
-    readyUrl: `http://127.0.0.1:${WEB_PORT}/`
+    pidFile: join(LOGS_DIR, 'appx.pid'),
+    logFile: join(LOGS_DIR, 'appx.log'),
+    readyUrl: `http://127.0.0.1:${APPX_WEB_PORT}/`
   }
 }
 
@@ -250,23 +253,6 @@ function forceKill(pid) {
 
 const sleep = ms => new Promise(done => setTimeout(done, ms))
 
-/** 端口不仅要空闲，还要稳定空闲一段时间，避免 watchdog 立刻重新绑定。 */
-async function waitForPortFreeStable(port, timeoutMs = 4000, stableMs = 1200) {
-  const deadline = Date.now() + timeoutMs
-  let freeSince = null
-  while (Date.now() < deadline) {
-    if (await isPortOpen(port)) {
-      freeSince = null
-    } else if (freeSince === null) {
-      freeSince = Date.now()
-    } else if (Date.now() - freeSince >= stableMs) {
-      return true
-    }
-    await sleep(150)
-  }
-  return !(await isPortOpen(port))
-}
-
 async function waitForReady(url, timeoutMs = 90000) {
   const deadline = Date.now() + timeoutMs
   while (Date.now() < deadline) {
@@ -304,6 +290,37 @@ function lanAddresses() {
   return addresses.sort((a, b) => Number(a.virtual) - Number(b.virtual))
 }
 
+function targetPorts(target) {
+  return [target.port, ...(target.extraPorts || [])]
+}
+
+function targetListeners(target) {
+  return [...new Set(targetPorts(target).flatMap(port => listListeningPids(port)))]
+}
+
+async function anyPortOpen(ports) {
+  for (const port of ports) {
+    if (await isPortOpen(port)) return true
+  }
+  return false
+}
+
+async function waitForPortsFreeStable(ports, timeoutMs = 4000, stableMs = 1200) {
+  const deadline = Date.now() + timeoutMs
+  let freeSince = null
+  while (Date.now() < deadline) {
+    if (await anyPortOpen(ports)) {
+      freeSince = null
+    } else if (freeSince === null) {
+      freeSince = Date.now()
+    } else if (Date.now() - freeSince >= stableMs) {
+      return true
+    }
+    await sleep(150)
+  }
+  return !(await anyPortOpen(ports))
+}
+
 function printUrls(target) {
   console.log('────────────────────────────────────')
   console.log(`  ${target.name}`)
@@ -312,8 +329,9 @@ function printUrls(target) {
   for (const { address, name, virtual } of lanAddresses()) {
     console.log(`  局域网: http://${address}:${target.port}${virtual ? `  (${name}，虚拟网卡)` : ''}`)
   }
-  if (target.key === 'web') {
+  if (target.key === 'appx') {
     console.log(`  API 代理: /api -> http://127.0.0.1:${API_PORT}`)
+    console.log(`  资源服务: http://127.0.0.1:${APPX_ASSET_PORT}/static/atlas/`)
   }
   console.log('────────────────────────────────────')
 }
@@ -326,16 +344,10 @@ function buildCommand(target) {
       env: process.env
     }
   }
-  const nodeOptions = process.env.NODE_OPTIONS ? `${process.env.NODE_OPTIONS} ` : ''
-  // NODE_OPTIONS 会被 Node 重新解析，Windows 反斜杠会被当作转义符吃掉。
-  const patchPath = PATCH_OS_NI.replace(/\\/g, '/')
   return {
     command: process.execPath,
-    args: [join(ROOT, 'node_modules', '@dcloudio', 'vite-plugin-uni', 'bin', 'uni.js')],
-    env: {
-      ...process.env,
-      NODE_OPTIONS: `${nodeOptions}--require "${patchPath}"`
-    }
+    args: [join(ROOT, 'scripts', 'appx-hx.mjs'), 'launch', 'web', '--project', 'appx'],
+    env: process.env
   }
 }
 
@@ -402,17 +414,19 @@ async function openLogFile(logFile) {
 }
 
 async function stopTarget(target) {
-  const listeners = listListeningPids(target.port)
+  const ports = targetPorts(target)
+  const listeners = targetListeners(target)
   const launcher = readPid(target.pidFile)
-  const portBusy = listeners.length > 0 || (await isPortOpen(target.port))
+  const portBusy = listeners.length > 0 || (await anyPortOpen(ports))
+  const portLabel = ports.join('/')
 
   if (!portBusy) {
-    console.log(`✓ ${target.name}（端口 ${target.port}）未在运行`)
+    console.log(`✓ ${target.name}（端口 ${portLabel}）未在运行`)
     rmSync(target.pidFile, { force: true })
     return true
   }
 
-  // 先杀端口监听者，再回收 pid 文件记录的启动器（nodemon）。
+  // 先杀端口监听者，再回收 pid 文件记录的启动器（nodemon/HBuilderX 包装进程）。
   // 只杀监听者时，nodemon 会在几秒后重新拉起子进程，把端口和日志文件继续占住。
   if (listeners.length > 0) {
     console.log(`→ 停止 ${target.name}（监听 PID ${listeners.join(', ')}）…`)
@@ -424,28 +438,28 @@ async function stopTarget(target) {
     killTree(launcher)
   }
 
-  if (await waitForPortFreeStable(target.port)) {
+  if (await waitForPortsFreeStable(ports)) {
     rmSync(target.pidFile, { force: true })
-    console.log(`✓ ${target.name} 已停止，端口 ${target.port} 已释放`)
+    console.log(`✓ ${target.name} 已停止，端口 ${portLabel} 已释放`)
     return true
   }
 
   // 兜底：端口被重新绑定（watchdog 重启）或无法读取监听 PID 时强制清理
-  for (const pid of listListeningPids(target.port)) forceKill(pid)
+  for (const pid of targetListeners(target)) forceKill(pid)
 
-  if (await waitForPortFreeStable(target.port, 4000, 800)) {
+  if (await waitForPortsFreeStable(ports, 4000, 800)) {
     rmSync(target.pidFile, { force: true })
-    console.log(`✓ ${target.name} 已强制停止，端口 ${target.port} 已释放`)
+    console.log(`✓ ${target.name} 已强制停止，端口 ${portLabel} 已释放`)
     return true
   }
 
-  console.error(`✗ ${target.name} 端口 ${target.port} 仍被占用：${listListeningPids(target.port).join(', ')}`)
+  console.error(`✗ ${target.name} 端口 ${portLabel} 仍被占用：${targetListeners(target).join(', ')}`)
   return false
 }
 
 async function startTarget(target, options) {
-  if (await isPortOpen(target.port)) {
-    console.log(`端口 ${target.port} 已被占用，先停止旧进程`)
+  if (await anyPortOpen(targetPorts(target))) {
+    console.log(`端口 ${targetPorts(target).join('/')} 已被占用，先停止旧进程`)
     if (!(await stopTarget(target))) return false
   }
 
@@ -517,34 +531,174 @@ async function startTarget(target, options) {
 }
 
 function resolveTargets(name) {
-  if (name === 'all' || !name) return [TARGETS.api, TARGETS.web]
+  if (name === 'all' || !name) return [TARGETS.api, TARGETS.appx]
   const target = TARGETS[name]
   if (!target) {
-    console.error(`未知目标: ${name}（可选 all|api|web）`)
+    console.error(`未知目标: ${name}（可选 all|api|appx）`)
     process.exit(2)
   }
   return [target]
 }
 
+function printDevHelp() {
+  console.log(`dev.mjs · API / APPX 进程管理
+
+用法:
+  node scripts/dev.mjs start   [all|api|appx] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+  node scripts/dev.mjs stop    [all|api|appx]
+  node scripts/dev.mjs restart [all|api|appx] [...start flags]
+  node scripts/dev.mjs status  [all|api|appx]
+  node scripts/dev.mjs migrate
+  node scripts/dev.mjs kill-port <port> [label]
+
+目标（只接受位置参数；不接受 --appx 这种写法）:
+  all       API + APPX Web（必须显式写 all 才会停止全部）
+  api       后端 API（3005）
+  appx      APPX Web（5273）+ 图鉴资源服务（5174）
+
+唯一用法:
+  npm run dev                      启动全部（内部等价于 start all）
+  npm run dev:status               查看全部状态（只读，默认 all）
+  npm run dev:restart -- appx      重启 APPX
+  npm run dev:stop -- appx         只停 APPX
+  npm run dev:stop -- api          只停 API
+  npm run dev:stop -- all          停止全部（必须显式写 all）
+
+注意:
+  - npm 的参数分隔符是 --，之后只写目标：appx / api / all。
+  - 参数缺失或拼错时不会执行，并会提示最接近的参数和所有支持项。
+  - 不支持 --appx、--api 等开关式写法，也不支持停止全部时省略 all。
+
+完整 npm 命令总览: npm run help
+维护命令目录:       npm run help:check`)
+}
+
+const VALID_TARGETS = ['all', 'api', 'appx']
+const OPTION_FLAGS = new Set(['--foreground', '--no-db', '--no-migrate', '--no-generate'])
+
+function levenshtein(a, b) {
+  const rows = Array.from({ length: a.length + 1 }, (_, i) => [i])
+  for (let j = 1; j <= b.length; j++) rows[0][j] = j
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      rows[i][j] = Math.min(
+        rows[i - 1][j] + 1,
+        rows[i][j - 1] + 1,
+        rows[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)
+      )
+    }
+  }
+  return rows[a.length][b.length]
+}
+
+function suggestTarget(raw) {
+  const value = String(raw || '').replace(/^-+/, '').toLowerCase()
+  if (!value) return null
+  const prefix = VALID_TARGETS.find(target => target === value || target.startsWith(value) || value.startsWith(target))
+  if (prefix) return prefix
+  let best = null
+  let bestDistance = Infinity
+  for (const target of VALID_TARGETS) {
+    const distance = levenshtein(value, target)
+    if (distance < bestDistance) {
+      bestDistance = distance
+      best = target
+    }
+  }
+  return bestDistance <= 2 ? best : null
+}
+
+function failTarget(command, raw) {
+  if (raw) {
+    console.error(`无效目标: ${raw}`)
+    const suggested = suggestTarget(raw)
+    if (suggested) console.error(`你是不是想输入: ${suggested}`)
+  } else {
+    console.error('缺少目标参数')
+  }
+  console.error('支持的参数: all | api | appx')
+  console.error('用法:')
+  console.error('  npm run dev:stop -- appx')
+  console.error('  npm run dev:stop -- api')
+  console.error('  npm run dev:stop -- all   # 停止全部必须显式写 all')
+  console.error(`当前命令: ${command}；为避免误操作，参数不正确时不会执行任何操作。`)
+  process.exit(2)
+}
+
 function parseArgs(argv) {
   const command = argv[0] || 'status'
-  const positional = argv.slice(1).filter(item => !item.startsWith('--'))
-  const flags = new Set(argv.filter(item => item.startsWith('--')))
+  const args = argv.slice(1)
+
+  if (command === 'kill-port') {
+    const positional = args.filter(item => !item.startsWith('-'))
+    return {
+      command,
+      targetName: positional[0] || 'all',
+      rest: positional.slice(1),
+      options: { foreground: false, noDb: false, noMigrate: false, noGenerate: false }
+    }
+  }
+
+  if (!['start', 'stop', 'restart', 'status'].includes(command)) {
+    const positional = args.filter(item => !item.startsWith('-'))
+    return {
+      command,
+      targetName: positional[0] || 'all',
+      rest: positional.slice(1),
+      options: { foreground: false, noDb: false, noMigrate: false, noGenerate: false }
+    }
+  }
+
+  const allowOptions = command === 'start' || command === 'restart'
+  const unknownFlags = args.filter(item =>
+    item.startsWith('-') && item !== '--' && !(allowOptions && OPTION_FLAGS.has(item))
+  )
+  if (unknownFlags.length > 0) {
+    failTarget(command, unknownFlags[0])
+  }
+
+  const positional = args.filter(item => !item.startsWith('-'))
+  if (positional.length > 1) {
+    console.error(`多余参数: ${positional.slice(1).join(' ')}`)
+    failTarget(command, positional[1])
+  }
+
+  const rawTarget = positional[0]
+  if (!rawTarget) {
+    if (command === 'status') {
+      return {
+        command,
+        targetName: 'all',
+        rest: [],
+        options: { foreground: false, noDb: false, noMigrate: false, noGenerate: false }
+      }
+    }
+    failTarget(command)
+  }
+  if (!VALID_TARGETS.includes(rawTarget)) {
+    failTarget(command, rawTarget)
+  }
+
   return {
     command,
-    targetName: positional[0] || 'all',
+    targetName: rawTarget,
     rest: positional.slice(1),
     options: {
-      foreground: flags.has('--foreground'),
-      noDb: flags.has('--no-db'),
-      noMigrate: flags.has('--no-migrate'),
-      noGenerate: flags.has('--no-generate')
+      foreground: args.includes('--foreground'),
+      noDb: args.includes('--no-db'),
+      noMigrate: args.includes('--no-migrate'),
+      noGenerate: args.includes('--no-generate')
     }
   }
 }
 
 async function main() {
-  const { command, targetName, rest, options } = parseArgs(process.argv.slice(2))
+  const rawArgs = process.argv.slice(2)
+  if (rawArgs[0] === 'help' || rawArgs.includes('--help') || rawArgs.includes('-h')) {
+    printDevHelp()
+    return
+  }
+  const { command, targetName, rest, options } = parseArgs(rawArgs)
 
   if (command === 'kill-port') {
     const port = Number(rest[0] ?? targetName)
@@ -568,12 +722,24 @@ async function main() {
   }
 
   if (command === 'status') {
+    const showAll = targetName === 'all' || !targetName
+    if (showAll) {
+      const db = databaseTarget()
+      const dbOpen = await isPortOpen(db.port, db.host)
+      console.log(`数据库: ${db.host}:${db.port} ${dbOpen ? '监听中' : '未监听'}`)
+    }
     for (const target of resolveTargets(targetName)) {
       const pid = readPid(target.pidFile)
-      const listeners = listListeningPids(target.port)
-      const open = await isPortOpen(target.port)
+      const ports = targetPorts(target)
+      const listeners = targetListeners(target)
+      const open = await anyPortOpen(ports)
+      const health = open && target.readyUrl && (await httpOk(target.readyUrl))
+      const portDetail = target.extraPorts
+        ? `端口 ${target.port} · 资源 ${target.extraPorts.join(',')}`
+        : `端口 ${target.port}`
       console.log(
-        `${target.name}: 端口 ${target.port} ${open ? '监听中' : '未监听'}` +
+        `${target.name}: ${portDetail} ${open ? '监听中' : '未监听'}` +
+          `${health ? ' | HTTP 200' : ''}` +
           ` | pid 文件 ${pid ?? '-'} | 监听 PID ${listeners.length ? listeners.join(',') : '-'}`
       )
     }
@@ -608,7 +774,7 @@ async function main() {
     return
   }
 
-  console.error(`未知命令: ${command}（可选 start|stop|restart|status|migrate|kill-port）`)
+  console.error(`未知命令: ${command}（可选 start|stop|restart|status|migrate|kill-port|help）`)
   process.exit(2)
 }
 

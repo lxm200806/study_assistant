@@ -9,7 +9,9 @@ Study Assistant (知语) is a Chinese-market learning app with two subjects:
 - **English**: vocabulary books (词书) and training/review, scheduled with FSRS.
 - **Chinese (语文)**: courses of dictation/recitation point cards (题卡), scheduled with SM-2.
 
-Frontend is UniApp 3 + Vue 3 + TypeScript + Pinia (H5 and WeChat mini-program). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `src/` frontend, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
+> **Active frontend:** `appx/` (uni-app x / UVue, built with HBuilderX) is the app under development (branch APPX). The legacy UniApp 3 frontend under `src/` (H5 + WeChat mini-program) is **abandoned** — do not add features or run it for development. Use `npm run dev` (API + APPX Web), `npm run appx:web`, `npm run appx:compile:web`, or `npm run appx:compile:mp-weixin`; the old H5 dev commands have been removed.
+
+Active frontend is `appx/` (uni-app x, UVue). Legacy frontend is UniApp 3 + Vue 3 + TypeScript + Pinia under `src/` (abandoned). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `appx/` active app, `src/` legacy app, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
 
 ## Commands
 
@@ -26,14 +28,14 @@ cp server/.env.example server/.env   # fill DATABASE_URL, JWT_SECRET, PORT
 ### Development
 
 ```bash
-npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, APPX Web 5273
 npm run dev:api            # API only, foreground
-npm run dev:h5             # H5 dev server, proxies /api -> 127.0.0.1:3005
-npm run dev:mp-weixin
+npm run dev:appx           # APPX Web only, foreground
+npm run dev:status         # DB + API + APPX + atlas asset status
 npm run build:h5
 npm run build:mp-weixin
 npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
-npm run dev:restart -- web   # restart H5 (after pages.json/vite.config/deps changes)
+npm run dev:restart -- appx  # restart APPX (also api / all)
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -41,7 +43,9 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
+Command discovery: `npm run help` prints the curated command catalog (legacy H5/CI commands hidden by default; `npm run help -- --all` shows everything, `-- --legacy` shows only legacy). When adding or removing a `package.json` script, update `scripts/help.mjs`; `npm run help:check` (also run in CI) fails on drift.
+
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/appx.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
@@ -52,19 +56,20 @@ Windows 10 + native Node 22, run from PowerShell or Git Bash. WSL is not require
 **Start / stop / restart** from the repo root:
 
 ```bash
-npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
-npm run dev:status          # ports + real PIDs
-npm run dev:restart -- api  # or web / all
-npm run dev:stop            # stop all; add -- api|web for one
+npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> APPX Web 5273
+npm run dev:status          # DB + API + APPX + atlas asset (5174)
+npm run dev:restart -- api  # or appx / all
+npm run dev:stop -- appx    # stop APPX only (api/all also valid)
+npm run dev:stop -- all     # stop everything — all must be explicit
 npm run dev:api             # API only, foreground
-npm run dev:h5              # H5 only, foreground
+npm run dev:appx            # APPX Web only, foreground
 node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 ```
 
 `scripts/dev.mjs` remains the underlying manager; it also accepts `--foreground`, `--no-db`,
 `--no-migrate`, `--no-generate` when invoked directly.
 
-`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/client.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
+`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/appx.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
 
 **Verify — all five must be 200** (PowerShell / `curl.exe`, or `curl -s -o /dev/null -w "%{http_code}"` in Git Bash):
 
