@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildUniqueMeanings, buildWordOptions } from '@/utils/quiz-options'
+import { buildMeaningOptions, buildUniqueMeanings, buildWordOptions } from '@/utils/quiz-options'
 import type { Vocabulary } from '@/types/learning'
 
 function word(id: string, text: string): Vocabulary {
@@ -20,5 +20,20 @@ describe('appx quiz options', () => {
     expect(options).toHaveLength(4)
     expect(options).toContain('apple')
     expect(options.filter(option => option.toLowerCase() === 'apple')).toHaveLength(1)
+  })
+
+  it('builds English prompt + Chinese options with unique meanings', () => {
+    const pool = [
+      { id: '1', word: 'apple', meaning: '苹果' },
+      { id: '2', word: 'banana', meaning: '香蕉' },
+      { id: '3', word: 'orange', meaning: '橘子' },
+      { id: '4', word: 'pear', meaning: '苹果' }
+    ] as Vocabulary[]
+    const options = buildMeaningOptions(pool[0], pool, 4)
+    expect(options).toHaveLength(4)
+    expect(options.filter(option => option.id === '1')).toHaveLength(1)
+    expect(options.map(option => option.label)).toEqual(
+      expect.arrayContaining(['苹果', '香蕉', '橘子'])
+    )
   })
 })

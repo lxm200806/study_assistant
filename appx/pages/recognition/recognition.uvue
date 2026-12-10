@@ -1,7 +1,10 @@
 <template>
   <view class="desk">
     <view v-if="phase === 'setup'" class="setup">
-      <text class="eyebrow">认读练习 · M4</text>
+      <view class="setup-head">
+        <text class="eyebrow">认读练习 · M4</text>
+        <text class="settings-link" @tap="openSettings">设置</text>
+      </view>
       <text class="lede">先学一遍认识单词，再检测一遍。答题会写入 FSRS，完成一组后结算每日复习。</text>
 
       <BookSwitcher />
@@ -18,8 +21,8 @@
         <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
       </view>
       <text class="hint">{{ sourceMode === 'screen'
-        ? '快速筛选只测不学：一次选择直接写筛选结果，不再学习一遍。'
-        : '智能推荐：优先到期、薄弱词；先学后测。' }}</text>
+        ? '快速筛选只测不学：看英文选中文，一次选择直接写筛选结果，不再学习一遍。'
+        : '智能推荐：优先到期、薄弱词；先学后测，检测为看英文选中文。' }}</text>
 
       <text class="label">本组词数</text>
       <view class="chips">
@@ -30,7 +33,7 @@
           @tap="setWordsPerGroup(count)"
         >{{ count }}</view>
       </view>
-      <text class="hint">智能推荐：优先到期、薄弱词；发音与更多检测模式会在后续模块接入。</text>
+      <text class="hint">智能推荐：优先到期、薄弱词；当前检测为看英文选中文，发音与更多检测模式会在后续模块接入。</text>
 
       <button class="start" :disabled="starting" @tap="startTraining">{{ starting ? '加载中…' : '开始' }}</button>
     </view>
@@ -41,7 +44,10 @@
       </view>
       <view class="topbar">
         <text class="top-meta">学习 · {{ studyIndex + 1 }}/{{ words.length }}</text>
-        <text class="top-link" @tap="endSession">结束</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+          <text class="top-link" @tap="endSession">结束</text>
+        </view>
       </view>
 
       <view class="stage">
@@ -72,20 +78,23 @@
       </view>
       <view class="topbar">
         <text class="top-meta">检测 · {{ quizIndex + 1 }}/{{ words.length }}</text>
-        <text class="top-link" @tap="endSession">结束</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+          <text class="top-link" @tap="endSession">结束</text>
+        </view>
       </view>
 
       <view class="stage quiz-stage">
-        <image v-if="thumb.length > 0" class="quiz-art" :src="thumb" mode="aspectFill" />
-        <text class="quiz-hint">看中文，选单词</text>
-        <text class="big-meaning">{{ currentWord ? currentWord.meaning : '' }}</text>
+        <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
+        <text class="quiz-hint">看英文，选中文</text>
+        <text class="quiz-word">{{ currentWord ? currentWord.word : '' }}</text>
       </view>
 
-      <view class="options">
+      <view :class="isWide ? 'options-wide' : 'options'">
         <view
           v-for="(option, index) in options"
           :key="quizIndex + '-' + option.id"
-          :class="['option', optionClass(index)]"
+          :class="['option', isWide ? 'option-wide' : '', optionClass(index)]"
           @tap="selectOption(index)"
         >
           <text class="kbd">{{ index + 1 }}</text>
@@ -102,7 +111,10 @@
       </view>
       <view class="topbar review-topbar">
         <text class="top-meta">回顾 · {{ quizIndex + 1 }}/{{ words.length }}</text>
-        <text class="top-link" @tap="endSession">结束</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+          <text class="top-link" @tap="endSession">结束</text>
+        </view>
       </view>
 
       <view class="stage review-stage">
@@ -149,16 +161,39 @@
       <button class="start" @tap="restart">再练一组</button>
       <button class="ghost" @tap="exitToHub">返回词汇练习</button>
     </view>
+
+    <view v-if="settingsOpen" class="settings-mask" @tap="closeSettings">
+      <view class="settings-panel" @tap.stop>
+        <view class="settings-head">
+          <text class="settings-title">认读设置</text>
+          <text class="settings-close" @tap="closeSettings">×</text>
+        </view>
+        <view class="settings-row" @tap="toggleSound">
+          <view class="settings-copy">
+            <text class="settings-name">播放音效</text>
+            <text class="settings-desc">答题时自动播放单词发音</text>
+          </view>
+          <view :class="['toggle', soundEnabled ? 'on' : '']">
+            <view :class="['toggle-thumb', soundEnabled ? 'on' : '']" />
+          </view>
+        </view>
+        <text class="settings-tip">后续会加入显示项、英→汉/汉→英等设置。</text>
+      </view>
+    </view>
   </view>
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
-import { buildWordOptions, type QuizOption } from '@/utils/quiz-options'
+import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
+import {
+  loadRecognitionSoundEnabled,
+  saveRecognitionSoundEnabled
+} from '@/utils/recognition-settings'
 import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import {
@@ -192,7 +227,50 @@ const speaking = ref(false)
 const thumb = ref('')
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
 const groupCounts = [5, 10, 15, 20]
+const windowWidth = ref(0)
+const isWide = computed(() => windowWidth.value >= 768)
+const soundEnabled = ref(loadRecognitionSoundEnabled())
+const settingsOpen = ref(false)
 let pendingPractice: Array<Promise<unknown>> = []
+
+function openSettings(): void {
+  settingsOpen.value = true
+}
+
+function closeSettings(): void {
+  settingsOpen.value = false
+}
+
+function toggleSound(): void {
+  soundEnabled.value = !soundEnabled.value
+  saveRecognitionSoundEnabled(soundEnabled.value)
+  if (soundEnabled.value) autoPlayCurrent()
+  else stopTts()
+}
+
+function readWindowWidth(): void {
+  try {
+    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
+    const info = uniAny.getWindowInfo?.()
+    const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
+    windowWidth.value = Number(width) || 0
+  } catch (_) {
+    windowWidth.value = 0
+  }
+}
+
+onMounted(() => {
+  readWindowWidth()
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', readWindowWidth)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('resize', readWindowWidth)
+  }
+})
 
 const currentWord = computed<Vocabulary | null>(() => {
   if (phase.value === 'study') return words.value[studyIndex.value] ?? null
@@ -296,8 +374,9 @@ function playCurrent(): void {
   })()
 }
 
-/** 学习卡自动发音：失败不打扰用户，听按钮仍可重试。 */
+/** 自动发音：受设置开关控制；失败不打扰用户，听按钮仍可重试。 */
 function autoPlayCurrent(): void {
+  if (!soundEnabled.value) return
   const word = currentWord.value
   if (word == null || !isTtsSupported()) return
   void speakTts(word.word).catch(() => undefined)
@@ -313,7 +392,8 @@ function prepareQuizCard(): void {
   isCorrect.value = false
   options.value = []
   const current = currentWord.value
-  options.value = current != null ? buildWordOptions(current, words.value, 4) : []
+  options.value = current != null ? buildMeaningOptions(current, words.value, 4) : []
+  autoPlayCurrent()
 }
 
 function startQuiz(): void {
@@ -513,6 +593,13 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 24px 20px 60px;
 }
 
+.setup-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .bridge {
   padding-top: 80px;
 }
@@ -648,6 +735,122 @@ function errorMessage(error: unknown, fallback: string): string {
   color: var(--appx-danger, #b91c1c);
 }
 
+.top-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.settings-link {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  margin-right: 14px;
+  padding: 4px 0;
+}
+
+.settings-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: rgba(20, 24, 36, 0.38);
+}
+
+.settings-panel {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 20px 20px 0 0;
+  padding: 20px 20px 28px;
+}
+
+.settings-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.settings-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.settings-close {
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--appx-text-3, #8a8175);
+  padding: 0 6px;
+}
+
+.settings-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.settings-copy {
+  flex: 1;
+  margin-right: 16px;
+}
+
+.settings-name {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.settings-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.toggle {
+  width: 46px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 13px;
+  background-color: #d8d0c4;
+  box-sizing: border-box;
+}
+
+.toggle.on {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.toggle-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background-color: #ffffff;
+}
+
+.toggle-thumb.on {
+  margin-left: 20px;
+}
+
+.settings-tip {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+}
+
 .stage {
   display: flex;
   flex-direction: column;
@@ -687,14 +890,6 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .quiz-stage {
   padding: 18px 16px;
-}
-
-.quiz-art {
-  width: 150px;
-  height: 150px;
-  border-radius: 16px;
-  margin-bottom: 8px;
-  background-color: var(--appx-surface, #fffdf8);
 }
 
 .review-page {
@@ -891,15 +1086,24 @@ function errorMessage(error: unknown, fallback: string): string {
   color: var(--appx-text-3, #8a8175);
 }
 
-.big-meaning {
+.quiz-word {
   display: block;
   margin-top: 16px;
-  font-size: 30px;
+  font-size: 38px;
   font-weight: bold;
+  line-height: 1.25;
   color: var(--appx-ink, #1f1a14);
 }
 
 .options {
+  margin-top: 14px;
+}
+
+.options-wide {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
   margin-top: 14px;
 }
 
@@ -914,6 +1118,11 @@ function errorMessage(error: unknown, fallback: string): string {
   border-width: 2px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
+}
+
+.option-wide {
+  width: 49%;
+  box-sizing: border-box;
 }
 
 .option.correct {
@@ -939,7 +1148,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .option-label {
+  flex: 1;
   font-size: 17px;
+  line-height: 1.4;
   color: var(--appx-ink, #1f1a14);
 }
 
