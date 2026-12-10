@@ -22,6 +22,7 @@ import { bookContentId, vocabularyContentId } from '../src/utils/content-id'
 interface VocabularyRow {
   id: string
   word: string
+  senseKey: string
 }
 
 interface BookRow {
@@ -55,7 +56,7 @@ async function main(): Promise<void> {
 
   try {
     const vocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM zy_cf_vocabulary ORDER BY word ASC'
+      'SELECT id, word, sense_key AS "senseKey" FROM zy_cf_vocabulary ORDER BY word, sense_key ASC'
     )
     const books = await prisma.$queryRawUnsafe<BookRow[]>(
       'SELECT id, code FROM zy_cf_book ORDER BY code ASC'
@@ -63,8 +64,8 @@ async function main(): Promise<void> {
 
     const vocabularyMap = vocab.map(row => ({
       oldId: row.id,
-      newId: vocabularyContentId(row.word),
-      word: row.word
+      newId: vocabularyContentId(row.word, row.senseKey),
+      word: row.senseKey ? `${row.word}#${row.senseKey}` : row.word
     }))
     const bookMap = books.map(row => ({
       oldId: row.id,
@@ -256,10 +257,10 @@ async function main(): Promise<void> {
 
     // 事务外复核所有内容 ID。
     const afterVocab = await prisma.$queryRawUnsafe<VocabularyRow[]>(
-      'SELECT id, word FROM zy_cf_vocabulary'
+      'SELECT id, word, sense_key AS "senseKey" FROM zy_cf_vocabulary'
     )
     const afterBooks = await prisma.$queryRawUnsafe<BookRow[]>('SELECT id, code FROM zy_cf_book')
-    const badVocab = afterVocab.filter(row => row.id !== vocabularyContentId(row.word))
+    const badVocab = afterVocab.filter(row => row.id !== vocabularyContentId(row.word, row.senseKey))
     const badBooks = afterBooks.filter(row => row.id !== bookContentId(row.code))
     if (badVocab.length || badBooks.length) {
       throw new Error(

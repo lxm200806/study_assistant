@@ -28,11 +28,15 @@ export function uuidv5(name: string, namespace = CONTENT_ID_NAMESPACE): string {
 }
 
 /**
- * 单词使用数据库中最终存储的 word 原文；不要在这里 trim/lower，
- * 否则会和 Vocabulary.word 的唯一性语义不一致。
+ * 单词使用数据库中最终存储的 word 原文；不要在这里 trim/lower。
+ *
+ * senseKey 为空表示默认义项：继续沿用历史 ID（只由 word 决定），
+ * 保证已有学习记录、WordScore 不受多义项改造影响。
+ * 非默认义项使用 `vocabulary:<word>:<senseKey>`，与默认义项隔离。
  */
-export function vocabularyContentId(word: string): string {
-  return uuidv5(`vocabulary:${word}`)
+export function vocabularyContentId(word: string, senseKey = ''): string {
+  const key = senseKey.trim()
+  return uuidv5(key ? `vocabulary:${word}:${key}` : `vocabulary:${word}`)
 }
 
 /** 词书使用稳定的 Book.code；code 变更需要单独的迁移映射。 */

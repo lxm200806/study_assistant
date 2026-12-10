@@ -3,6 +3,7 @@ import { Prisma } from '@prisma/client'
 import { createHash } from 'crypto'
 import { VOCABULARY_BOOK_CODES, isFreeBookCode, loadBook } from '../data/vocabulary'
 import { collectBookWordEntries } from '../data/vocabulary/book-entries'
+import { lookupHeteronymSense } from '../data/vocabulary/heteronyms'
 import { resolveSense } from '../data/vocabulary/senses'
 import { isWeakTopic, normalizeTopic } from '../data/taxonomy'
 import { resolveWordTaxonomy } from '../data/taxonomy/word-tags'
@@ -111,6 +112,19 @@ async function migrateLegacyBookCodes() {
   }
 }
 
+/**
+ * 兼容旧库：旧模型一个拼写只有一行，ID 是默认义项 ID，但 sense_key 可能残留
+ * 非注册表的选义标记（如 fly#v）。遇到这种行时直接收编为默认义项，
+ * 既保住历史学习记录，也避免新默认行与旧行主键冲突。
+ */
+async function adoptLegacyDefaultWord(word: string) {
+  const id = vocabularyContentId(word)
+  const row = await prisma.vocabulary.findUnique({ where: { id } })
+  if (!row || row.word.trim().toLowerCase() !== word) return null
+  if (!row.senseKey || lookupHeteronymSense(row.word, row.senseKey)) return null
+  return prisma.vocabulary.update({ where: { id }, data: { senseKey: '' } })
+}
+
 export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
   const bookData = loadBook(code)
   if (!bookData) {
@@ -186,7 +200,18 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
 
   for (let i = 0; i < entries.length; i++) {
     const entry = entries[i]
-    const sense = resolveSense(entry.word, entry)
+    // 非默认义项用词条自身/注册表数据，绝不回退到全局默认义项。
+    const sense = entry.senseKey
+      ? {
+          meaning: entry.meaning || '',
+          englishMeaning: entry.englishMeaning || '',
+          phonetic: entry.phonetic || '',
+          exampleSentence: entry.examples[0] || '',
+          examExample: entry.examples[1] || '',
+          topic: entry.topic,
+          contentType: entry.contentType
+        }
+      : resolveSense(entry.word, entry)
     const taxonomy = resolveWordTaxonomy(entry.word, {
       contentType: entry.contentType,
       topic: entry.topic,
@@ -209,7 +234,17 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
         : { en, role: index === 0 ? 'basic' : 'exam' }
     })
 
-    let word = await prisma.vocabulary.findUnique({ where: { word: entry.word } })
+    let word = await prisma.vocabulary.findUnique({
+      where: {
+        word_senseKey: {
+          word: entry.word,
+          senseKey: entry.senseKey || ''
+        }
+      }
+    })
+    if (!word && !entry.senseKey) {
+      word = await adoptLegacyDefaultWord(entry.word)
+    }
 
     // 书内释义/例句以 Vocabulary 为规范来源；后续书只写自己的差异覆盖。
     const bookMeaning = sense.meaning || entry.meaning
@@ -241,7 +276,11 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
 
     if (!word) {
       word = await prisma.vocabulary.create({
-        data: { id: vocabularyContentId(entry.word), word: entry.word, ...wordFields }
+        data: {
+          id: vocabularyContentId(entry.word, entry.senseKey),
+          word: entry.word,
+          ...wordFields
+        }
       })
     } else {
       word = await prisma.vocabulary.update({

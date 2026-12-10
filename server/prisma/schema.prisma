@@ -161,10 +161,10 @@ model BookVocabulary {
 }
 
 model Vocabulary {
-  /// 确定性 UUID v5；由 vocabularyContentId(word) 显式生成，不再随机。
+  /// 确定性 UUID v5；默认义项用 vocabularyContentId(word)，其它义项用 vocabularyContentId(word, senseKey)。
   id              String   @id
-  /// 词形唯一：多本书、多种词典意思共用一行，进度按词形记。
-  word            String   @unique
+  /// 拼写；同一个拼写可以按 senseKey 拆成多个义项行。
+  word            String
   meaning         String
   /// 课本里的规范释义（多本书共用；书级差异用 BookVocabulary.meaning 覆盖）。
   bookMeaning     String   @default("") @map("book_meaning")
@@ -196,6 +196,7 @@ model Vocabulary {
   dailyWordReviews DailyWordReview[]
   wordScores       WordScore[]
 
+  @@unique([word, senseKey])
   @@map("zy_cf_vocabulary")
 }
 

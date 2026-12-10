@@ -1,5 +1,6 @@
 import type { WordData, WordExample } from './types'
 import { asFlatSense, lookupSense, resolveSense, type GlobalSense } from './senses'
+import { identitySenseKey, lookupHeteronymSense } from './heteronyms'
 
 export interface BookWordEntry {
   word: string
@@ -14,8 +15,8 @@ export interface BookWordEntry {
   topic?: WordData['topic']
   tags: string[]
   sortOrder: number
-  senseKey?: string
-  senseLabel?: string
+  senseKey: string
+  senseLabel: string
 }
 
 function pushUnique(list: string[], value?: string) {
@@ -122,6 +123,39 @@ function pickMeaningIndex(entry: GlobalSense, item: WordData): number {
 
 /** 用总表补齐瘦身词条；书内非空字段仍可作兜底 */
 export function hydrateBookWord(item: WordData): WordData {
+  // 注册表中的非默认义项（如 May 的月份义）不能被全局默认义项污染；
+  // KEW 等旧 senseKey 没有注册表定义，仍走全局义项选择逻辑。
+  const heteronym = lookupHeteronymSense(item.word, item.senseKey)
+  if (item.senseKey && heteronym) {
+    const examples = collectExampleStrings(item)
+    const structured = [...(item.examples || [])]
+    for (const example of heteronym.examples) {
+      pushUnique(examples, example.en)
+      if (!structured.some(row => row.en === example.en)) {
+        structured.push({
+          en: example.en,
+          role: example.role || 'basic',
+          ...(example.zh ? { zh: example.zh } : {})
+        })
+      }
+    }
+    return {
+      ...item,
+      word: item.word.trim().toLowerCase(),
+      senseKey: item.senseKey,
+      senseLabel: item.senseLabel?.trim() || heteronym.senseLabel,
+      meaning: item.meaning?.trim() || heteronym.meaning,
+      phonetic: item.phonetic?.trim() || heteronym.phonetic || '',
+      englishMeaning: item.englishMeaning?.trim() || heteronym.englishMeaning,
+      exampleSentence: item.exampleSentence?.trim() || examples[0] || '',
+      exampleSentences: examples.length > 1 ? examples.slice(1) : item.exampleSentences,
+      examples: structured.length ? structured : item.examples,
+      topic: (item.topic || heteronym.topic) as WordData['topic'],
+      cefr: (item.cefr || heteronym.cefr) as WordData['cefr'],
+      contentType: (item.contentType || heteronym.contentType) as WordData['contentType']
+    }
+  }
+
   const flat = flatSenseForBookWord(item)
   const examples = collectExampleStrings(item)
   if (flat.exampleSentence) pushUnique(examples, flat.exampleSentence)
@@ -171,10 +205,14 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     const item = hydrateBookWord(words[i])
     const word = item.word.trim().toLowerCase()
     if (!word) continue
+    // hydrate 用原始 senseKey 选释义；身份只认注册表里的强异义项。
+    const senseKey = identitySenseKey(word, item.senseKey)
+    const senseLabel = senseKey ? item.senseLabel || '' : ''
+    const key = `${word}#${senseKey}`
 
-    const existing = map.get(word)
+    const existing = map.get(key)
     if (!existing) {
-      map.set(word, {
+      map.set(key, {
         word,
         meaning: item.meaning || word,
         phonetic: item.phonetic || '',
@@ -186,8 +224,8 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
         topic: item.topics?.[0] || item.topic,
         tags: mergeTags(item),
         sortOrder: i,
-        senseKey: item.senseKey,
-        senseLabel: item.senseLabel
+        senseKey,
+        senseLabel
       })
       continue
     }
@@ -207,8 +245,7 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     if (!existing.topic && (item.topics?.[0] || item.topic)) {
       existing.topic = item.topics?.[0] || item.topic
     }
-    if (!existing.senseKey && item.senseKey) existing.senseKey = item.senseKey
-    if (!existing.senseLabel && item.senseLabel) existing.senseLabel = item.senseLabel
+    if (senseKey && !existing.senseLabel) existing.senseLabel = senseLabel
   }
 
   return [...map.values()].sort((a, b) => a.sortOrder - b.sortOrder)

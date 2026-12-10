@@ -131,7 +131,7 @@
       <view class="stage">
         <text class="kicker">{{ screenMode ? '快速筛选' : practiceModeLabel }}</text>
         <view class="word-row">
-          <text v-if="!screenMode && practiceMode === 'follow'" class="target-word">{{ current ? current.word : '' }}</text>
+          <text v-if="!screenMode && practiceMode === 'follow'" class="target-word">{{ current ? displayHeadword(current) : '' }}</text>
           <text class="listen" @tap.stop="playCurrent">听</text>
         </view>
         <text v-if="current && current.phonetic && practiceMode !== 'dictation'" class="phonetic">{{ current.phonetic }}</text>
@@ -156,7 +156,7 @@
       <button v-if="!answered" class="start" @tap="submit">检查</button>
       <view v-else :class="['feedback', isCorrect ? 'good' : 'bad']">
         <text class="verdict">{{ isCorrect ? '正确' : '再记一次' }}</text>
-        <text class="feedback-line">答案：{{ current ? current.word : '' }}</text>
+        <text class="feedback-line">答案：{{ current ? displayHeadword(current) : '' }}</text>
         <button v-if="index < words.length - 1" class="next" @tap="nextWord">下一词</button>
         <button v-else class="next" :disabled="finishing" @tap="finish">
           {{ finishing ? '结算中…' : '完成训练' }}
@@ -192,6 +192,7 @@ import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { buildCharMarks } from '@/utils/typing-char-state'
+import { displayHeadword } from '@/utils/headword'
 
 type Stage = 'setup' | 'practice' | 'done'
 

@@ -4,7 +4,7 @@
   "description": "人教精通 六上。词表/课文整理自个人课本 Markdown（kb/md）。",
   "level": "小学六上",
   "targetWordCount": 152,
-  "wordCount": 152,
+  "wordCount": 140,
   "source": "jt-g6a-kb-md",
   "words": [
     {
@@ -596,20 +596,6 @@
       ]
     },
     {
-      "word": "the third month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the fourth month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "tree planting day",
       "tags": [
         "kew-unit:u4",
@@ -627,8 +613,29 @@
       "word": "march",
       "tags": [
         "kew-unit:u4",
-        "src:list=kb-md"
-      ]
+        "src:list=kb-md",
+        "sense:month"
+      ],
+      "senseKey": "month",
+      "meaning": "三月",
+      "englishMeaning": "the third month of the year, between February and April",
+      "senseLabel": "月份",
+      "topic": "daily",
+      "contentType": "non-fiction",
+      "cefr": "A1",
+      "examples": [
+        {
+          "en": "My birthday is in March.",
+          "role": "basic",
+          "zh": "我的生日在三月。"
+        },
+        {
+          "en": "The school term ends in March.",
+          "role": "exam",
+          "zh": "这个学期在三月结束。"
+        }
+      ],
+      "exampleSentence": "My birthday is in March."
     },
     {
       "word": "april",
@@ -659,20 +666,6 @@
       ]
     },
     {
-      "word": "the fifth month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the sixth month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "labour day",
       "tags": [
         "kew-unit:u4",
@@ -683,8 +676,29 @@
       "word": "may",
       "tags": [
         "kew-unit:u4",
-        "src:list=kb-md"
-      ]
+        "src:list=kb-md",
+        "sense:month"
+      ],
+      "senseKey": "month",
+      "meaning": "五月",
+      "englishMeaning": "the fifth month of the year, between April and June",
+      "senseLabel": "月份",
+      "topic": "daily",
+      "contentType": "non-fiction",
+      "cefr": "A1",
+      "examples": [
+        {
+          "en": "We will go on a trip in May.",
+          "role": "basic",
+          "zh": "我们将在五月去旅行。"
+        },
+        {
+          "en": "May comes after April.",
+          "role": "exam",
+          "zh": "五月在四月之后。"
+        }
+      ],
+      "exampleSentence": "We will go on a trip in May."
     },
     {
       "word": "june",
@@ -715,37 +729,9 @@
       ]
     },
     {
-      "word": "the first month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the second month of the year",
-      "tags": [
-        "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
       "word": "new year's day",
       "tags": [
         "kew-unit:u4",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the seventh month of the year",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the eighth month of the year",
-      "tags": [
-        "kew-unit:u5",
         "src:list=kb-md"
       ]
     },
@@ -774,8 +760,29 @@
       "word": "august",
       "tags": [
         "kew-unit:u5",
-        "src:list=kb-md"
-      ]
+        "src:list=kb-md",
+        "sense:month"
+      ],
+      "senseKey": "month",
+      "meaning": "八月",
+      "englishMeaning": "the eighth month of the year, between July and September",
+      "senseLabel": "月份",
+      "topic": "daily",
+      "contentType": "non-fiction",
+      "cefr": "A1",
+      "examples": [
+        {
+          "en": "It is very hot in August.",
+          "role": "basic",
+          "zh": "八月非常热。"
+        },
+        {
+          "en": "The summer holiday ends in August.",
+          "role": "exam",
+          "zh": "暑假在八月结束。"
+        }
+      ],
+      "exampleSentence": "It is very hot in August."
     },
     {
       "word": "month",
@@ -786,20 +793,6 @@
     },
     {
       "word": "year",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the ninth month of the year",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the tenth month of the year",
       "tags": [
         "kew-unit:u5",
         "src:list=kb-md"
@@ -828,20 +821,6 @@
     },
     {
       "word": "teachers' day",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the eleventh month of the year",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=kb-md"
-      ]
-    },
-    {
-      "word": "the twelfth month of the year",
       "tags": [
         "kew-unit:u5",
         "src:list=kb-md"

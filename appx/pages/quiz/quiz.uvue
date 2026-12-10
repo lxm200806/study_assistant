@@ -17,7 +17,7 @@
 
       <view class="question-card">
         <text class="question-label">选择正确的中文解释</text>
-        <text class="question-hint">{{ currentWord ? currentWord.word : '' }}</text>
+        <text class="question-hint">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
       </view>
 
       <view class="options">
@@ -54,6 +54,7 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { quizAPI, type QuizAnswerItem, type QuizResult } from '@/services/quiz'
 import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
+import { displayHeadword } from '@/utils/headword'
 import { requireEnglishStudent } from '@/utils/subject'
 import type { Vocabulary } from '@/types/learning'
 
