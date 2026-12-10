@@ -9,6 +9,7 @@ import {
 } from './mastery-aggregate.service'
 import { scoreLabel } from './word-score'
 import { loadWordScoreMap, type WordScoreSnapshot } from './word-score.service'
+import { computeDisplayMastery } from './review-engine.service'
 import { todayKey } from '../utils/date-key'
 import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
 import { asFlatSense, loadGlobalSenses } from '../data/vocabulary/senses'
@@ -100,7 +101,7 @@ function statToWordEntry(stat: any): WordStatEntry {
     type: stat.type as WordStatEntry['type'],
     practiceCount: stat.practiceCount,
     correctCount: stat.correctCount,
-    mastery: stat.mastery,
+    mastery: computeDisplayMastery(stat.reps ?? 0, stat.retrievability ?? 0),
     lastPractice: stat.lastPractice,
     due: stat.due,
     stability: stat.stability,
@@ -110,8 +111,7 @@ function statToWordEntry(stat: any): WordStatEntry {
     fsrsState: stat.fsrsState,
     lastReview: stat.lastReview,
     retrievability: stat.retrievability,
-    recentLapse: stat.recentLapse,
-    needsReconfirm: stat.needsReconfirm
+    recentLapse: stat.recentLapse
   }
 }
 
@@ -221,7 +221,6 @@ function emptyAggregated(wordId: string): NonNullable<ReturnType<typeof aggregat
     write: null,
     skill: 'none',
     skillLabel: '未练习',
-    needsReconfirm: false,
     lastPractice: null
   }
 }

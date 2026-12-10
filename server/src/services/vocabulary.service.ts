@@ -1,5 +1,6 @@
 import prisma from '../prisma/client'
 import { WordType } from '../types'
+import { computeDisplayMastery } from './review-engine.service'
 
 export async function getVocabulary(page: number = 1, limit: number = 20) {
   const skip = (page - 1) * limit
@@ -38,7 +39,7 @@ export async function getVocabularyStats(userId: string, type?: WordType) {
 export async function getTrainingStats(userId: string) {
   const stats = await prisma.vocabularyStat.findMany({
     where: { learnerId: userId },
-    select: { type: true, practiceCount: true, mastery: true }
+    select: { type: true, practiceCount: true, reps: true, retrievability: true }
   })
 
   const result: Record<string, { total: number; mastered: number; avgMastery: number }> = {
@@ -51,9 +52,11 @@ export async function getTrainingStats(userId: string) {
   for (const key of Object.keys(result)) {
     const typeStats = stats.filter(s => s.type === key)
     const total = typeStats.length
-    const mastered = typeStats.filter(s => s.mastery >= 4).length
+    const masteryOf = (stat: (typeof typeStats)[number]) =>
+      computeDisplayMastery(stat.reps, stat.retrievability)
+    const mastered = typeStats.filter(s => masteryOf(s) >= 4).length
     const avgMastery = total > 0
-      ? Math.round(typeStats.reduce((sum, s) => sum + s.mastery, 0) / total)
+      ? Math.round(typeStats.reduce((sum, s) => sum + masteryOf(s), 0) / total)
       : 0
     result[key] = { total, mastered, avgMastery }
   }

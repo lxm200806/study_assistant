@@ -41,23 +41,8 @@ function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
-/** Prefer real sentences; keep placeholders only if nothing else exists. */
-export function bookWordExamples(bv: {
-  exampleSentences?: string[] | null
-  word: { word?: string; exampleSentence?: string | null }
-}): string[] {
-  const spelling = bv.word.word || ''
-  const fromBook = (bv.exampleSentences || []).map(item => item.trim()).filter(Boolean)
-  const fallback = bv.word.exampleSentence?.trim()
-  const merged = [...fromBook]
-  if (fallback && !merged.includes(fallback)) merged.push(fallback)
-  const unique = [...new Set(merged)]
-  const real = unique.filter(item => !isPlaceholderExample(item, spelling))
-  return real.length ? real : unique
-}
-
-/** Validate the JSON column from BookVocabulary.exampleItems. */
-function asWordExampleItems(raw: unknown): WordExample[] {
+/** 解析并规整 Vocabulary / BookVocabulary 的 example_items JSON。 */
+export function asWordExampleItems(raw: unknown): WordExample[] {
   if (!Array.isArray(raw)) return []
   const out: WordExample[] = []
   for (const item of raw) {
@@ -70,6 +55,35 @@ function asWordExampleItems(raw: unknown): WordExample[] {
     out.push({ en, role, ...(zh ? { zh } : {}) })
   }
   return out
+}
+
+/** 比较两份例句 JSON 是否等价（只比较驱动展示的字段）。 */
+export function wordExamplesEqual(left: unknown, right: unknown): boolean {
+  const a = asWordExampleItems(left)
+  const b = asWordExampleItems(right)
+  if (a.length !== b.length) return false
+  return a.every((item, index) =>
+    item.en === b[index].en &&
+    item.role === b[index].role &&
+    (item.zh || '') === (b[index].zh || '')
+  )
+}
+
+/** Prefer real sentences; keep placeholders only if nothing else exists. */
+export function bookWordExamples(bv: {
+  exampleItems?: unknown
+  word: { word?: string; exampleSentence?: string | null; exampleItems?: unknown }
+}): string[] {
+  const spelling = bv.word.word || ''
+  const fromItems = asWordExampleItems(bv.exampleItems ?? bv.word.exampleItems)
+    .map(item => item.en.trim())
+    .filter(Boolean)
+  const fallback = bv.word.exampleSentence?.trim()
+  const merged = [...fromItems]
+  if (fallback && !merged.includes(fallback)) merged.push(fallback)
+  const unique = [...new Set(merged)]
+  const real = unique.filter(item => !isPlaceholderExample(item, spelling))
+  return real.length ? real : unique
 }
 
 function cefrFromTags(tags?: string[]): string | undefined {
@@ -87,7 +101,7 @@ export function formatWordForClient(word: {
   exampleSentence?: string | null
   example?: string
   examples?: string[]
-  exampleItems?: WordExample[]
+  exampleItems?: unknown
   contentType?: string | null
   topic?: string | null
   topics?: string[]
@@ -97,7 +111,8 @@ export function formatWordForClient(word: {
   senseLabel?: string | null
 }): Vocabulary {
   const image = word.imageUrl || undefined
-  const exampleItems = word.exampleItems
+  const parsedItems = asWordExampleItems(word.exampleItems)
+  const exampleItems = parsedItems.length ? parsedItems : undefined
   const examples = word.examples?.length
     ? word.examples
     : exampleItems?.length
@@ -131,13 +146,13 @@ export function formatWordForClient(word: {
 export function formatBookWord(
   bv: {
     meaning?: string | null
-    englishMeaning?: string | null
-    exampleSentences?: string[] | null
     exampleItems?: unknown
     word: {
       id: string
       word: string
       meaning: string
+      bookMeaning?: string | null
+      exampleItems?: unknown
       phonetic?: string | null
       englishMeaning?: string | null
       imageUrl?: string | null
@@ -155,7 +170,7 @@ export function formatBookWord(
   const example = options?.rotate && examples.length && options.seed
     ? pickRotatedItem(examples, options.seed)
     : examples[0]
-  const storedItems = asWordExampleItems(bv.exampleItems)
+  const storedItems = asWordExampleItems(bv.exampleItems ?? bv.word.exampleItems)
   const storedByEn = new Map(storedItems.map(item => [item.en, item]))
   const exampleItems =
     options?.exampleItems ||
@@ -170,8 +185,8 @@ export function formatBookWord(
     })
   return formatWordForClient({
     ...bv.word,
-    meaning: bv.meaning?.trim() || bv.word.meaning,
-    englishMeaning: bv.englishMeaning?.trim() || bv.word.englishMeaning,
+    meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
+    englishMeaning: bv.word.englishMeaning,
     example,
     examples,
     exampleItems,

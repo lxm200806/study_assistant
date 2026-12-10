@@ -4,6 +4,7 @@ import { runSerializable } from '../prisma/tx'
 import { todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
+  fsrsWriteFields,
   processPracticeWithRating,
   type FsrsStatFields,
   type VocabularyStatInput
@@ -89,7 +90,14 @@ export async function recordDailyReviewAttemptInTx(
 
   if (existing) {
     const updated = await tx.dailyWordReview.update({
-      where: { id: existing.id },
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: existing.learnerId,
+          wordId: existing.wordId,
+          skill: existing.skill,
+          date: existing.date
+        }
+      },
       data: {
         attempts: { increment: 1 },
         ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
@@ -170,12 +178,17 @@ async function settleVocabularyRowInTx(
   const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
   const fields = processPracticeWithRating(stat, grade, row.lastCorrect, now)
   await tx.vocabularyStat.update({
-    where: { id: stat.id },
+    where: {
+      learnerId_wordId_type: {
+        learnerId: stat.learnerId,
+        wordId: stat.wordId,
+        type: stat.type
+      }
+    },
     data: {
-      ...fields,
+      ...fsrsWriteFields(fields),
       practiceCount: stat.practiceCount + row.attempts,
-      correctCount: stat.correctCount + row.correctCount,
-      ...(row.lastCorrect ? { needsReconfirm: false } : {})
+      correctCount: stat.correctCount + row.correctCount
     }
   })
   return true
@@ -231,6 +244,7 @@ async function settleTypingRowInTx(
 
     const input = await typingStatInputForMode(tx, row.learnerId, row.wordId, mode)
     const fields = processPracticeWithRating(input, grade, row.lastCorrect, now)
+    const schedule = fsrsWriteFields(fields)
     const practiceCount = (input.practiceCount ?? 0) + attempt.attempts
     const correctCount = (input.correctCount ?? 0) + attempt.correct
 
@@ -246,16 +260,16 @@ async function settleTypingRowInTx(
         learnerId: row.learnerId,
         wordId: row.wordId,
         mode,
-        ...fields,
+        ...schedule,
         practiceCount,
         correctCount
       },
-      update: { ...fields, practiceCount, correctCount }
+      update: { ...schedule, practiceCount, correctCount }
     })
 
     // 和现有拼读逻辑一致：默写/听写同步到「会写」统计。
     if (mode === 'recall' || mode === 'dictation') {
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...schedule } = fields
+      const { practiceCount: _p, correctCount: _c, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
         where: {
           learnerId_wordId_type: {
@@ -270,12 +284,12 @@ async function settleTypingRowInTx(
           type: 'writing',
           practiceCount: attempt.attempts,
           correctCount: attempt.correct,
-          ...schedule
+          ...writingSchedule
         },
         update: {
           practiceCount: { increment: attempt.attempts },
           ...(attempt.correct ? { correctCount: { increment: attempt.correct } } : {}),
-          ...schedule
+          ...writingSchedule
         }
       })
     }
@@ -319,7 +333,14 @@ export async function settleDailyReviewsInTx(
         : await settleVocabularyRowInTx(tx, row, now)
     if (!applied) continue
     await tx.dailyWordReview.update({
-      where: { id: row.id },
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: row.learnerId,
+          wordId: row.wordId,
+          skill: row.skill,
+          date: row.date
+        }
+      },
       data: { settledAt: now }
     })
     settled++

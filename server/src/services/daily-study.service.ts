@@ -16,7 +16,7 @@ export async function recordDailyStudyInTx(
 
   if (existing) {
     return tx.dailyStudyLog.update({
-      where: { id: existing.id },
+      where: { learnerId_date: { learnerId: userId, date: today } },
       data: { wordCount: { increment: wordCount } }
     })
   }

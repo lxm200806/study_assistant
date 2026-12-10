@@ -59,7 +59,7 @@ export async function getLearnerChatContext(
   const wordDetailMap = new Map<string, { meaning: string; example?: string }>()
   for (const bv of book.vocabulary) {
     wordDetailMap.set(bv.word.word, {
-      meaning: bv.meaning?.trim() || bv.word.meaning,
+      meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
       example: bookWordExamples(bv)[0]
     })
   }

@@ -23,6 +23,7 @@ import {
   type TypingSource
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
+import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue } from './smart-queue'
 import {
   getTodayDailyReviews,
@@ -491,20 +492,21 @@ export async function submitTypingAnswer(
           : { practiceCount: 0, correctCount: 0 },
       isCorrect
     )
+    const schedule = fsrsWriteFields(review)
     if (existingStat) {
       await tx.typingModeStat.update({
-        where: { id: existingStat.id },
-        data: review
+        where: { learnerId_wordId_mode: { learnerId, wordId, mode } },
+        data: schedule
       })
     } else {
       await tx.typingModeStat.create({
-        data: { learnerId, wordId, mode, ...review }
+        data: { learnerId, wordId, mode, ...schedule }
       })
     }
     // 跟写、自测只记在拼读方式里。默写和听写同时把同一份调度写入「会写」统计，
     // 只镜像拼读算出的下次复习时间，不再单独跑一次 FSRS，避免两套到期时间互相打架。
     if (mode === 'recall' || mode === 'dictation') {
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...schedule } = review
+      const { practiceCount: _practiceCount, correctCount: _correctCount, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
         where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } },
         create: {
@@ -513,12 +515,12 @@ export async function submitTypingAnswer(
           type: 'writing',
           practiceCount: 1,
           correctCount: isCorrect ? 1 : 0,
-          ...schedule
+          ...writingSchedule
         },
         update: {
           practiceCount: { increment: 1 },
           ...(isCorrect ? { correctCount: { increment: 1 } } : {}),
-          ...schedule
+          ...writingSchedule
         }
       })
     }

@@ -84,7 +84,16 @@ export async function applyScoreForDailyRowInTx(
       })
       const data = nextScoreColumns(scoreStateOf(existing), outcome)
       if (existing) {
-        await tx.typingModeStat.update({ where: { id: existing.id }, data })
+        await tx.typingModeStat.update({
+          where: {
+            learnerId_wordId_mode: {
+              learnerId: existing.learnerId,
+              wordId: existing.wordId,
+              mode: existing.mode
+            }
+          },
+          data
+        })
       } else {
         await tx.typingModeStat.create({
           data: {
@@ -108,7 +117,16 @@ export async function applyScoreForDailyRowInTx(
     })
     const data = nextScoreColumns(scoreStateOf(existing), outcome)
     if (existing) {
-      await tx.vocabularyStat.update({ where: { id: existing.id }, data })
+      await tx.vocabularyStat.update({
+        where: {
+          learnerId_wordId_type: {
+            learnerId: existing.learnerId,
+            wordId: existing.wordId,
+            type: existing.type
+          }
+        },
+        data
+      })
     } else {
       await tx.vocabularyStat.create({
         data: {
@@ -122,7 +140,14 @@ export async function applyScoreForDailyRowInTx(
   }
 
   await tx.dailyWordReview.update({
-    where: { id: row.id },
+    where: {
+      learnerId_wordId_skill_date: {
+        learnerId: row.learnerId,
+        wordId: row.wordId,
+        skill: row.skill,
+        date: row.date
+      }
+    },
     data: { scoreSettledAt: now }
   })
   await refreshWordScoreInTx(tx, row.learnerId, row.wordId, now)

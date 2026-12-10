@@ -10,6 +10,7 @@ import {
 } from './mastery-aggregate.service'
 import {
   buildFsrsFieldsFromStat,
+  computeDisplayMastery,
   computeWeakPriorityScore,
   getWeakReason
 } from './review-engine.service'
@@ -80,7 +81,7 @@ async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map
       type: stat.type as WordStatEntry['type'],
       practiceCount: stat.practiceCount,
       correctCount: stat.correctCount,
-      mastery: stat.mastery,
+      mastery: computeDisplayMastery(stat.reps, stat.retrievability),
       lastPractice: stat.lastPractice,
       due: stat.due,
       stability: stat.stability,
@@ -90,8 +91,7 @@ async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map
       fsrsState: stat.fsrsState,
       lastReview: stat.lastReview,
       retrievability: stat.retrievability,
-      recentLapse: stat.recentLapse,
-      needsReconfirm: stat.needsReconfirm
+      recentLapse: stat.recentLapse
     })
     map.set(stat.wordId, list)
   }
@@ -588,7 +588,9 @@ async function applyPracticedWords(
 
   if (merged.length >= bookWordCount) {
     await tx.bookStudyProgress.update({
-      where: { id: progress.id },
+      where: {
+        learnerId_bookId: { learnerId: progress.learnerId, bookId: progress.bookId }
+      },
       data: {
         practicedWordIds: uniqueWordIds,
         cycleStartedAt: new Date()
@@ -598,7 +600,9 @@ async function applyPracticedWords(
   }
 
   await tx.bookStudyProgress.update({
-    where: { id: progress.id },
+    where: {
+      learnerId_bookId: { learnerId: progress.learnerId, bookId: progress.bookId }
+    },
     data: { practicedWordIds: merged }
   })
   return { newlyCovered, cycleReset: false }

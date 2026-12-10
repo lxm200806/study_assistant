@@ -69,17 +69,7 @@ describe('practice', () => {
     expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledWith({
       data: { learnerId: 'learner-1', wordId: 'w1', type: 'reading', isCorrect: true }
     })
-    expect(result.needsReconfirm).toBe(false)
-  })
-
-  it('答错时保留已有的待核对标记', async () => {
-    prismaMock.tx.vocabularyStat.findUnique.mockResolvedValue({ id: 's1', needsReconfirm: true })
-
-    const result = await practice('learner-1', { wordId: 'w1', type: 'reading', isCorrect: false })
-
-    const updateData = prismaMock.tx.vocabularyStat.update.mock.calls[0][0].data
-    expect(updateData.needsReconfirm).toBe(true)
-    expect(result.needsReconfirm).toBe(true)
+    expect(result.wordId).toBe('w1')
   })
 
   it('并发冲突时重试事务', async () => {
@@ -115,7 +105,7 @@ describe('isRetryableTransactionError', () => {
 })
 
 describe('getDueCount', () => {
-  it('按词去重统计到期待复习，且包含历史待核对标记的词', async () => {
+  it('按词去重统计到期待复习', async () => {
     prismaMock.book.findUnique.mockResolvedValue({
       vocabulary: [{ wordId: 'w1' }, { wordId: 'w2' }]
     })
@@ -125,10 +115,7 @@ describe('getDueCount', () => {
 
     const query = prismaMock.vocabularyStat.findMany.mock.calls[0][0]
     expect(query.distinct).toEqual(['wordId'])
-    expect(query.where.OR).toEqual([
-      { due: { lte: expect.any(Date) } },
-      { needsReconfirm: true }
-    ])
+    expect(query.where.due).toEqual({ lte: expect.any(Date) })
     expect(query.where.type).toBe('reading')
     expect(query.take).toBeUndefined()
     expect(result).toEqual({ dueCount: 2, overdueCount: 2 })

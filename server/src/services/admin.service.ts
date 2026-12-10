@@ -28,8 +28,8 @@ export async function getMissingMeaningSummary() {
   return books.map(book => {
     const words = book.vocabulary.map(bv => ({
       word: bv.word.word,
-      meaning: bv.meaning?.trim() || bv.word.meaning,
-      englishMeaning: bv.englishMeaning?.trim() || bv.word.englishMeaning
+      meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
+      englishMeaning: bv.word.englishMeaning
     }))
     const { missingCount, parseErrorCount } = countIssues(words)
     return {
@@ -68,8 +68,8 @@ export async function getMissingMeaningWords(
       .map(bv => ({
         id: bv.word.id,
         word: bv.word.word,
-        meaning: bv.meaning?.trim() || bv.word.meaning,
-        englishMeaning: bv.englishMeaning?.trim() || bv.word.englishMeaning,
+        meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
+        englishMeaning: bv.word.englishMeaning,
         phonetic: bv.word.phonetic
       }))
       .filter(filterWord)
@@ -107,12 +107,12 @@ export async function getMissingMeaningWords(
     book.vocabulary
       .filter(bv => filterWord({
         word: bv.word.word,
-        meaning: bv.meaning?.trim() || bv.word.meaning,
-        englishMeaning: bv.englishMeaning?.trim() || bv.word.englishMeaning
+        meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
+        englishMeaning: bv.word.englishMeaning
       }))
       .map(bv => {
-        const meaning = bv.meaning?.trim() || bv.word.meaning
-        const englishMeaning = bv.englishMeaning?.trim() || bv.word.englishMeaning
+        const meaning = bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning
+        const englishMeaning = bv.word.englishMeaning
         return {
         bookCode: book.code,
         bookName: book.name,

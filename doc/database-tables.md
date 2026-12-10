@@ -135,16 +135,18 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 ### `zy_cf_vocabulary`
 
-一条英语单词或短语。全库按拼写唯一：多本书共用一行，词书内的释义和例句放在 `zy_cf_book_vocabulary`。
+一条英语单词或短语。全库按拼写唯一：多本书共用一行；课本里的规范释义和例句也放在这里，`zy_cf_book_vocabulary` 只保留排序和可选的逐书覆盖。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
 | `id` | TEXT | 主键，UUID v5（`vocabularyContentId(word)`） | 单词 ID |
 | `word` | TEXT | 唯一，必填 | 英文写法 |
-| `meaning` | TEXT | 必填 | 中文释义 |
+| `meaning` | TEXT | 必填 | 全局中文释义 |
+| `book_meaning` | TEXT | 默认空 | 课本规范释义（多本书共用；书级差异用 BookVocabulary.meaning 覆盖） |
 | `phonetic` | TEXT | 可空 | 音标 |
 | `image_url` | TEXT | 可空 | 配图地址 |
-| `example_sentence` | TEXT | 可空 | 例句 |
+| `example_sentence` | TEXT | 可空 | 单词的单个例句（旧展示字段） |
+| `example_items` | JSONB | 可空 | 规范例句及翻译（`[{ en, zh, role }]`；书级差异用 BookVocabulary.example_items 覆盖） |
 | `english_meaning` | TEXT | 可空 | 英文释义 |
 | `content_type` | TEXT | 可空 | 内容分类，用于知识图谱筛选 |
 | `topic` | TEXT | 可空 | 主题分类 |
@@ -162,19 +164,18 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 ### `zy_cf_book_vocabulary`
 
-词书和单词的多对多关系，并记录该书中的顺序。
+词书和单词的多对多关系，记录该书中的顺序和可选的逐书覆盖。
+书内释义/例句默认从 `zy_cf_vocabulary.book_meaning` / `example_items` 读取；只有与规范值不同才写入本表的覆盖列。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 关系 ID |
-| `book_id` | TEXT | 外键 → `zy_cf_book.id` | 词书 |
-| `word_id` | TEXT | 外键 → `zy_cf_vocabulary.id` | 单词 |
+| `book_id` | TEXT | 联合主键，外键 → `zy_cf_book.id` | 词书 |
+| `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id` | 单词 |
 | `sort_order` | INTEGER | 默认 0 | 在该书中的排序。Prisma 字段名是 `sortOrder`，物理列是 `sort_order` |
-| `meaning` | TEXT | 默认空 | 这本书里的中文释义 |
-| `english_meaning` | TEXT | 默认空 | 这本书里的英文释义 |
-| `example_sentences` | TEXT[] | 默认空数组 | 这本书里的例句；多条时练习按天轮换 |
+| `meaning` | TEXT | 可空 | 本书独有的中文释义覆盖；NULL 时用 Vocabulary.book_meaning |
+| `example_items` | JSONB | 可空 | 本书独有的例句覆盖；NULL 时用 Vocabulary.example_items；API 的 exampleSentences 由 `example_items[].en` 派生 |
 
-唯一约束：`(book_id, word_id)`。  
+主键：`(book_id, word_id)`。  
 索引：`(book_id, sort_order)`。
 
 ### `zy_usr_book_study_progress`
@@ -183,29 +184,26 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 进度 ID |
-| `learner_id` | TEXT | 外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
-| `book_id` | TEXT | 外键 → `zy_cf_book.id` | 词书 |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `book_id` | TEXT | 联合主键，外键 → `zy_cf_book.id` | 词书 |
 | `cycle_started_at` | TIMESTAMP | 默认 now | 本轮开始时间 |
 | `practiced_word_ids` | TEXT[] | 默认空数组 | 本轮已练过的单词 ID |
 
-唯一约束：`(learner_id, book_id)`。
+主键：`(learner_id, book_id)`。
 
 ### `zy_usr_vocabulary_stat`
 
 某学习者对某单词、某种练习类型的 FSRS 复习状态。  
-`practice_count` / `correct_count` / `mastery` / `last_practice` 是随练习更新的展示缓存；正式次数和正确率以 `zy_log_training_record` 流水为准。这些缓存仍会参与 FSRS、图谱和覆盖率计算，不要删。
+`practice_count` / `correct_count` / `last_practice` 是随练习更新的展示缓存；正式次数和正确率以 `zy_log_training_record` 流水为准。`mastery` 不再落库，读取时由 `reps + retrievability` 计算；缓存仍会参与 FSRS、图谱和覆盖率计算，不要删。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 统计 ID |
-| `learner_id` | TEXT | 外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
-| `word_id` | TEXT | 外键 → `zy_cf_vocabulary.id` | 单词 |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id` | 单词 |
 | `type` | TEXT | 必填 | 练习类型：`listening` / `speaking` / `reading` / `writing` |
 | `practice_count` | INTEGER | 默认 0 | 练习次数（展示缓存） |
 | `correct_count` | INTEGER | 默认 0 | 正确次数（展示缓存） |
 | `last_practice` | TIMESTAMP | 可空 | 最近一次练习时间 |
-| `mastery` | INTEGER | 默认 0 | 掌握度分数（展示缓存） |
 | `score` | INTEGER | 默认 0 | 用户可理解的掌握分（0–99，按天结算） |
 | `score_successes` | INTEGER | 默认 0 | 历史成功次数；第一次成功建立 60 基础分 |
 | `wrong_streak` | INTEGER | 默认 0 | 连续失败次数 |
@@ -219,11 +217,10 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `last_review` | TIMESTAMP | 可空 | 最近一次复习时间 |
 | `retrievability` | DOUBLE | 默认 0 | 当前可提取概率 |
 | `recent_lapse` | BOOLEAN | 默认 `false` | 最近是否刚遗忘 |
-| `needs_reconfirm` | BOOLEAN | 默认 `false` | 历史待核对标记：仍算练过，但掌握度按待复习处理（当前不再写入） |
 | `learning_steps` | INTEGER | 默认 0 | FSRS 学习步进 |
 | `scheduled_days` | INTEGER | 默认 0 | FSRS 计划间隔天数 |
 
-唯一约束：`(learner_id, word_id, type)`。  
+主键：`(learner_id, word_id, type)`。  
 索引：`(learner_id, type, due)`。
 
 ### `zy_usr_word_score`
@@ -261,9 +258,8 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 聚合行 ID |
-| `learner_id` | TEXT | 外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
-| `word_id` | TEXT | 外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
 | `skill` | TEXT | 必填 | 认读技能或 `typing` |
 | `date` | TEXT | 必填，YYYY-MM-DD | 应用时区日期 |
 | `attempts` | INTEGER | 默认 0 | 当天作答次数 |
@@ -277,7 +273,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `score_settled_at` | TIMESTAMP | 可空 | 终身掌握分已结算时间；非空后当天不再计分 |
 | `created_at` / `updated_at` | TIMESTAMP | 自动 | 创建/更新时间 |
 
-唯一约束：`(learner_id, word_id, skill, date)`。索引：`(learner_id, date, skill)`、`(learner_id, settled_at)`。
+主键：`(learner_id, word_id, skill, date)`。索引：`(learner_id, date, skill)`、`(learner_id, settled_at)`、`(learner_id, score_settled_at)`。
 
 ### `zy_log_training_record`
 
@@ -311,14 +307,13 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 日志 ID |
-| `learner_id` | TEXT | 外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
-| `date` | TEXT | 必填 | 日期，通常为 `YYYY-MM-DD` |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `date` | TEXT | 联合主键 | 日期，通常为 `YYYY-MM-DD` |
 | `word_count` | INTEGER | 默认 0 | 当日学习词数 |
 | `streak` | INTEGER | 默认 0 | 截至当日的连续天数 |
 | `created_at` | TIMESTAMP | 默认 now | 创建时间 |
 
-唯一约束：`(learner_id, date)`。
+主键：`(learner_id, date)`。
 
 ---
 
@@ -566,7 +561,6 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `practice_count` | INTEGER | 默认 0 | 练习次数（展示缓存） |
 | `correct_count` | INTEGER | 默认 0 | 正确次数（展示缓存） |
 | `last_practice` | TIMESTAMP | 可空 | 最近练习时间 |
-| `mastery` | INTEGER | 默认 0 | 掌握度（展示缓存） |
 | `due` | TIMESTAMP | 可空 | 下次复习时间 |
 | `stability` | DOUBLE | 默认 0 | FSRS 稳定度 |
 | `difficulty` | DOUBLE | 默认 0 | FSRS 难度 |
@@ -588,14 +582,12 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 
 | 字段 | 类型 | 约束 | 含义 |
 | --- | --- | --- | --- |
-| `id` | TEXT | 主键，UUID | 状态 ID |
-| `learner_id` | TEXT | 外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
-| `word_id` | TEXT | 外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
-| `mode` | TEXT | 必填 | `follow` / `dictation` / `self` / `recall` |
+| `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
+| `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
+| `mode` | TEXT | 联合主键 | `follow` / `dictation` / `self` / `recall` |
 | `practice_count` | INTEGER | 默认 0 | 练习次数（展示缓存） |
 | `correct_count` | INTEGER | 默认 0 | 正确次数（展示缓存） |
 | `last_practice` | TIMESTAMP | 可空 | 最近练习时间 |
-| `mastery` | INTEGER | 默认 0 | 掌握度（展示缓存） |
 | `score` | INTEGER | 默认 0 | 用户可理解的掌握分（0–99） |
 | `score_successes` | INTEGER | 默认 0 | 历史成功次数 |
 | `wrong_streak` | INTEGER | 默认 0 | 连续失败次数 |
@@ -612,7 +604,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | `learning_steps` | INTEGER | 默认 0 | FSRS 学习步进 |
 | `scheduled_days` | INTEGER | 默认 0 | FSRS 计划间隔天数 |
 
-唯一约束：`(learner_id, word_id, mode)`。  
+主键：`(learner_id, word_id, mode)`。  
 索引：`(learner_id, mode, due)`。
 
 ### `zy_log_typing_session_log`

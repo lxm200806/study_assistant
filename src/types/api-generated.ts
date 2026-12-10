@@ -5684,7 +5684,6 @@ export interface components {
                 lastReview?: string | null;
                 retrievability?: number;
                 recentLapse?: boolean;
-                needsReconfirm?: boolean;
                 learningSteps?: number;
                 scheduledDays?: number;
                 status?: string;

@@ -5,6 +5,7 @@ import path from 'node:path'
 import prisma from '../src/prisma/client'
 import { listBuiltinArticles } from '../src/data/practice-articles'
 import { getWordAudioPath } from '../src/services/tts.service'
+import { bookWordExamples } from '../src/utils/wordFormat'
 import {
   getLocalBackend,
   getTtsProvider,
@@ -157,8 +158,8 @@ async function main(): Promise<void> {
     ? await prisma.bookVocabulary.findMany({
         where: options.bookCode ? { book: { code: options.bookCode } } : undefined,
         select: {
-          exampleSentences: true,
-          word: { select: { word: true, exampleSentence: true } }
+          exampleItems: true,
+          word: { select: { word: true, exampleSentence: true, exampleItems: true } }
         }
       })
     : []
@@ -171,12 +172,10 @@ async function main(): Promise<void> {
 
   const examples = new Map<string, string>()
   for (const row of rows) {
-    for (const sentence of row.exampleSentences || []) {
+    for (const sentence of bookWordExamples(row)) {
       const text = sentence?.trim()
       if (text) examples.set(text.toLowerCase(), text)
     }
-    const sentence = row.word?.exampleSentence?.trim()
-    if (sentence) examples.set(sentence.toLowerCase(), sentence)
   }
 
   let articles: { source: string; text: string }[] = []

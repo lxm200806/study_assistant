@@ -11,6 +11,7 @@ import {
   type SentenceDraft
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
+import { fsrsWriteFields } from './review-engine.service'
 import { markSentenceContentWrong } from './typing.service'
 
 /** 用户自建文章已移除；文章练习只服务内置教材短文。 */
@@ -46,7 +47,6 @@ async function writeSentencePlan(
     practiceCount: number
     correctCount: number
     lastPractice: Date | null
-    mastery: number
     due: Date | null
     stability: number
     difficulty: number
@@ -70,7 +70,6 @@ async function writeSentencePlan(
         practiceCount: item.card.practiceCount,
         correctCount: item.card.correctCount,
         lastPractice: item.card.lastPractice,
-        mastery: item.card.mastery,
         due: item.card.due,
         stability: item.card.stability,
         difficulty: item.card.difficulty,
@@ -288,7 +287,7 @@ export async function submitSentenceAnswer(
               sentenceIndex
             }
           },
-          data: scheduleCard(cardInputFrom(current), isCorrect)
+          data: fsrsWriteFields(scheduleCard(cardInputFrom(current), isCorrect))
         })
       })
   return {

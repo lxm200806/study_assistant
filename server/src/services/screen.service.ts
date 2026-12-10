@@ -2,7 +2,7 @@ import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
-import { processPracticeWithRating } from './review-engine.service'
+import { fsrsWriteFields, processPracticeWithRating } from './review-engine.service'
 import { gradeScreeningAnswer, type ScreenSkill } from './screening-logic'
 import { recordDailyReviewAttemptInTx } from './daily-review.service'
 import { applyScoreForDailyRowInTx } from './word-score.service'
@@ -187,6 +187,7 @@ export async function submitScreenAnswer(
         eventuallyCorrect,
         now
       )
+      const schedule = fsrsWriteFields(next)
       await tx.typingModeStat.upsert({
         where: {
           learnerId_wordId_mode: {
@@ -195,16 +196,16 @@ export async function submitScreenAnswer(
             mode: SCREEN_TYPING_MODE
           }
         },
-        update: next,
+        update: schedule,
         create: {
           learnerId,
           wordId: input.wordId,
           mode: SCREEN_TYPING_MODE,
-          ...next
+          ...schedule
         }
       })
       // 和默写/听写一致：拼读调度同步镜像到「会写」统计。
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...schedule } = next
+      const { practiceCount: _practiceCount, correctCount: _correctCount, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
         where: {
           learnerId_wordId_type: {
@@ -219,12 +220,12 @@ export async function submitScreenAnswer(
           type: 'writing',
           practiceCount: 1,
           correctCount: eventuallyCorrect ? 1 : 0,
-          ...schedule
+          ...writingSchedule
         },
         update: {
           practiceCount: { increment: 1 },
           ...(eventuallyCorrect ? { correctCount: { increment: 1 } } : {}),
-          ...schedule
+          ...writingSchedule
         }
       })
       // 筛选已经落过一次 FSRS，写一条当天已结算的聚合行：
@@ -239,7 +240,14 @@ export async function submitScreenAnswer(
         now
       })
       await tx.dailyWordReview.update({
-        where: { id: daily.id },
+        where: {
+          learnerId_wordId_skill_date: {
+            learnerId: daily.learnerId,
+            wordId: daily.wordId,
+            skill: daily.skill,
+            date: daily.date
+          }
+        },
         data: { settledAt: now }
       })
       // 筛选的评级包含 Hard（改对），日聚合行只保存 firstTry，必须用筛选评级落分。
@@ -270,15 +278,12 @@ export async function submitScreenAnswer(
           type: 'reading'
         }
       },
-      update: {
-        ...next,
-        ...(eventuallyCorrect ? { needsReconfirm: false } : {})
-      },
+      update: fsrsWriteFields(next),
       create: {
         learnerId,
         wordId: input.wordId,
         type: 'reading',
-        ...next
+        ...fsrsWriteFields(next)
       }
     })
     // 筛选已经落过一次 FSRS，写一条当天已结算的聚合行：
@@ -292,7 +297,14 @@ export async function submitScreenAnswer(
       now
     })
     await tx.dailyWordReview.update({
-      where: { id: daily.id },
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: daily.learnerId,
+          wordId: daily.wordId,
+          skill: daily.skill,
+          date: daily.date
+        }
+      },
       data: { settledAt: now }
     })
     // 筛选已经按 Good/Hard/Again 落过一次 FSRS，分数用同一评级立即结算。
