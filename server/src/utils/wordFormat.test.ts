@@ -7,17 +7,17 @@ describe('example rotation', () => {
     expect(pickRotatedItem(items, 'id:2026-09-14')).toBe(pickRotatedItem(items, 'id:2026-09-14'))
   })
 
-  it('prefers the book meaning over the global word meaning', () => {
+  it('prefers the book meaning override over the canonical book meaning', () => {
     const formatted = formatBookWord({
       meaning: '能够',
-      englishMeaning: 'having the skill to do something',
-      exampleSentences: ['She is able to ride a bike.'],
       word: {
         id: '1',
         word: 'able',
         meaning: '有能力的',
+        bookMeaning: '能干的',
         phonetic: '/ˈeɪbl/',
-        englishMeaning: 'a listed target word: able',
+        englishMeaning: 'having the skill to do something',
+        exampleItems: [{ en: 'She is able to ride a bike.', role: 'basic' }],
         exampleSentence: 'Students study the word able in this book.'
       }
     })
@@ -27,9 +27,12 @@ describe('example rotation', () => {
     expect(formatted.example).toBe('She is able to ride a bike.')
   })
 
-  it('uses the book example in catalog mode', () => {
+  it('uses the book example override in catalog mode', () => {
     const formatted = formatBookWord({
-      exampleSentences: ['Birds fly over the school.', 'A fly sits on the window.'],
+      exampleItems: [
+        { en: 'Birds fly over the school.', role: 'basic' },
+        { en: 'A fly sits on the window.', role: 'exam' }
+      ],
       word: {
         id: '1',
         word: 'fly',
@@ -45,12 +48,12 @@ describe('example rotation', () => {
 
   it('drops placeholder book lines when a real word example exists', () => {
     const formatted = formatBookWord({
-      exampleSentences: ['Students study the word across in this book.'],
       word: {
         id: '2',
         word: 'across',
         meaning: '穿过',
         phonetic: '/əˈkrɒs/',
+        exampleItems: [{ en: 'Students study the word across in this book.', role: 'basic' }],
         exampleSentence: 'We walk across the old bridge.'
       }
     })

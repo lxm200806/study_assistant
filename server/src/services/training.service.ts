@@ -20,7 +20,6 @@ export interface PracticeResult extends FsrsStatFields {
   type: WordType
   status: ReturnType<typeof getMasteryStatus>
   weakReason?: ReturnType<typeof getWeakReason>
-  needsReconfirm?: boolean
 }
 
 const TX_MAX_ATTEMPTS = 3
@@ -83,28 +82,30 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             }
           })
 
-          // needsReconfirm 是历史标记；答对时清除，不再由新流程写入。
-          const needsReconfirm = dto.isCorrect ? false : (existingStat?.needsReconfirm ?? false)
-
           // 当天已经结算过（例如快速筛选已落过一次 FSRS）：只累计展示计数。
           if (daily.settledAt && existingStat) {
             const fields = settledPracticeFields(existingStat, dto.isCorrect, now)
             await tx.vocabularyStat.update({
-              where: { id: existingStat.id },
+              where: {
+                learnerId_wordId_type: {
+                  learnerId: userId,
+                  wordId: dto.wordId,
+                  type: dto.type
+                }
+              },
               data: {
                 practiceCount: fields.practiceCount,
                 correctCount: fields.correctCount,
-                lastPractice: fields.lastPractice,
-                ...(dto.isCorrect ? { needsReconfirm: false } : {})
+                lastPractice: fields.lastPractice
               }
             })
-            return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
+            return toPracticeResult(dto.wordId, dto.type, fields)
           }
 
           // Review 词：当天不逐次推进 FSRS，等会话/队列结算时按当天表现落一次。
           if (daily.wasReview && existingStat) {
             const fields = deferredPracticeFields(existingStat, daily, now)
-            return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
+            return toPracticeResult(dto.wordId, dto.type, fields)
           }
 
           const input = existingStat ?? {
@@ -121,7 +122,6 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             practiceCount: fields.practiceCount,
             correctCount: fields.correctCount,
             lastPractice: fields.lastPractice,
-            mastery: fields.mastery,
             due: fields.due,
             stability: fields.stability,
             difficulty: fields.difficulty,
@@ -131,14 +131,19 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             lastReview: fields.lastReview,
             retrievability: fields.retrievability,
             recentLapse: fields.recentLapse,
-            needsReconfirm,
             learningSteps: fields.learningSteps,
             scheduledDays: fields.scheduledDays
           }
 
           if (existingStat) {
             await tx.vocabularyStat.update({
-              where: { id: existingStat.id },
+              where: {
+                learnerId_wordId_type: {
+                  learnerId: userId,
+                  wordId: dto.wordId,
+                  type: dto.type
+                }
+              },
               data: statData
             })
           } else {
@@ -152,7 +157,7 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             })
           }
 
-          return { ...toPracticeResult(dto.wordId, dto.type, fields), needsReconfirm }
+          return toPracticeResult(dto.wordId, dto.type, fields)
         },
         { isolationLevel: 'Serializable' }
       )
@@ -186,11 +191,11 @@ async function fetchDueStatsByType(
       learnerId: userId,
       practiceCount: { gt: 0 },
       type,
-      OR: [{ due: { lte: now } }, { needsReconfirm: true }],
+      due: { lte: now },
       ...(wordIds ? { wordId: { in: wordIds } } : {})
     },
     include: { word: true },
-    orderBy: [{ needsReconfirm: 'desc' }, { due: 'asc' }],
+    orderBy: { due: 'asc' },
     take: perTypeLimit
   })
 }
@@ -272,7 +277,7 @@ export async function getDueCount(userId: string, bookCode: string, trainingType
       learnerId: userId,
       wordId: { in: book.vocabulary.map(bv => bv.wordId) },
       practiceCount: { gt: 0 },
-      OR: [{ due: { lte: now } }, { needsReconfirm: true }],
+      due: { lte: now },
       ...(trainingType ? { type: trainingType } : {})
     },
     select: { wordId: true },

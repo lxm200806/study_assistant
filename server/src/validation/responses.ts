@@ -313,7 +313,6 @@ export const practiceDataSchema = z
     lastReview: z.string().nullable().optional(),
     retrievability: z.number().optional(),
     recentLapse: z.boolean().optional(),
-    needsReconfirm: z.boolean().optional(),
     learningSteps: z.number().optional(),
     scheduledDays: z.number().optional(),
     status: z.string().optional(),

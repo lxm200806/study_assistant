@@ -122,8 +122,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         bookId: book.id,
         wordId: word.id,
         sortOrder: index,
-        meaning: word.meaning,
-        exampleSentences: []
+        meaning: word.meaning
       }))
     })
 
@@ -402,8 +401,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         bookId: reviewBook.id,
         wordId: word.id,
         sortOrder: index,
-        meaning: word.meaning,
-        exampleSentences: []
+        meaning: word.meaning
       }))
     })
 
@@ -415,7 +413,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         type: 'reading',
         practiceCount: 3,
         correctCount: 3,
-        mastery: 3,
         due: yesterday,
         stability: 1,
         difficulty: 5,
@@ -498,7 +495,14 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(statAfter?.reps).toBe(3)
 
     const settledRow = await prisma.dailyWordReview.findUnique({
-      where: { id: dailyRow!.id }
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: dailyRow!.learnerId,
+          wordId: dailyRow!.wordId,
+          skill: dailyRow!.skill,
+          date: dailyRow!.date
+        }
+      }
     })
     expect(settledRow?.settledAt).not.toBeNull()
 
@@ -569,7 +573,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         mode: 'follow',
         practiceCount: 2,
         correctCount: 2,
-        mastery: 2,
         due: yesterday,
         stability: 1,
         difficulty: 5,

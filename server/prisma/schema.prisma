@@ -144,23 +144,18 @@ model Book {
 }
 
 model BookVocabulary {
-  id               String   @id @default(uuid())
-  bookId           String   @map("book_id")
-  wordId           String   @map("word_id")
-  sortOrder        Int      @default(0) @map("sort_order")
-  /// 这本书里该词的中文意思。
-  meaning          String   @default("")
-  /// 这本书里该词的英文释义。
-  englishMeaning   String   @default("") @map("english_meaning")
-  /// 这本书里该词的例句；多条时练习按天轮换。
-  exampleSentences String[] @default([]) @map("example_sentences")
-  /// 例句及其中文翻译（[{ en, zh, role }]）。
-  exampleItems     Json?    @map("example_items")
+  bookId       String  @map("book_id")
+  wordId       String  @map("word_id")
+  sortOrder    Int     @default(0) @map("sort_order")
+  /// 可选：本书对该词的释义覆盖；NULL 时用 Vocabulary.bookMeaning。
+  meaning      String?
+  /// 可选：本书对该词的例句覆盖；NULL 时用 Vocabulary.exampleItems。
+  exampleItems Json?   @map("example_items")
 
   book Book       @relation(fields: [bookId], references: [id])
   word Vocabulary @relation(fields: [wordId], references: [id])
 
-  @@unique([bookId, wordId])
+  @@id([bookId, wordId])
   @@index([bookId, sortOrder])
   @@map("zy_cf_book_vocabulary")
 }
@@ -171,9 +166,13 @@ model Vocabulary {
   /// 词形唯一：多本书、多种词典意思共用一行，进度按词形记。
   word            String   @unique
   meaning         String
+  /// 课本里的规范释义（多本书共用；书级差异用 BookVocabulary.meaning 覆盖）。
+  bookMeaning     String   @default("") @map("book_meaning")
   phonetic        String?
   imageUrl        String?  @map("image_url")
   exampleSentence String?  @map("example_sentence")
+  /// 规范例句（多本书共用；书级差异用 BookVocabulary.exampleItems 覆盖）。
+  exampleItems    Json?    @map("example_items")
   englishMeaning  String?  @map("english_meaning")
   contentType     String?  @map("content_type")
   topic           String?
@@ -201,7 +200,6 @@ model Vocabulary {
 }
 
 model BookStudyProgress {
-  id               String   @id @default(uuid())
   learnerId        String   @map("learner_id")
   bookId           String   @map("book_id")
   cycleStartedAt   DateTime @default(now()) @map("cycle_started_at")
@@ -210,20 +208,19 @@ model BookStudyProgress {
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   book    Book    @relation(fields: [bookId], references: [id])
 
-  @@unique([learnerId, bookId])
+  @@id([learnerId, bookId])
   @@map("zy_usr_book_study_progress")
 }
 
-// FSRS 状态；practiceCount/correctCount/mastery 是随练习更新的展示缓存，流水以 TrainingRecord 为准。
+// FSRS 状态；practiceCount/correctCount 是随练习更新的展示缓存，流水以 TrainingRecord 为准。
+// mastery 由 reps + retrievability 读取时计算，不再落库。
 model VocabularyStat {
-  id              String    @id @default(uuid())
   learnerId       String    @map("learner_id")
   wordId          String    @map("word_id")
   type            String
   practiceCount   Int       @default(0) @map("practice_count")
   correctCount    Int       @default(0) @map("correct_count")
   lastPractice    DateTime? @map("last_practice")
-  mastery         Int       @default(0)
   /// 用户可理解的掌握分（0–99），与 FSRS 分开计算。
   score           Int       @default(0)
   /// 历史成功结算次数；第一次成功建立 60 基础分。
@@ -241,21 +238,18 @@ model VocabularyStat {
   lastReview      DateTime? @map("last_review")
   retrievability  Float     @default(0)
   recentLapse     Boolean   @default(false) @map("recent_lapse")
-  /// 跨书核对未通过：仍然算练过，但掌握度按待复习处理。
-  needsReconfirm  Boolean   @default(false) @map("needs_reconfirm")
   learningSteps   Int       @default(0) @map("learning_steps")
   scheduledDays   Int       @default(0) @map("scheduled_days")
 
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id])
 
-  @@unique([learnerId, wordId, type])
+  @@id([learnerId, wordId, type])
   @@index([learnerId, type, due])
   @@map("zy_usr_vocabulary_stat")
 }
 
-/// 每本书、每个词、每个技能的跨书核对结果。通过后这本书不再把该词当作待确认。
-
+/// 单次英语练习流水，用于统计正确率和历史。
 model TrainingRecord {
   id        String   @id @default(uuid())
   learnerId String   @map("learner_id")
@@ -298,7 +292,6 @@ model SpeechUsageLog {
 }
 
 model DailyStudyLog {
-  id        String   @id @default(uuid())
   learnerId String   @map("learner_id")
   date      String
   wordCount Int      @default(0) @map("word_count")
@@ -307,7 +300,7 @@ model DailyStudyLog {
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
-  @@unique([learnerId, date])
+  @@id([learnerId, date])
   @@map("zy_log_daily_study_log")
 }
 
@@ -315,7 +308,6 @@ model DailyStudyLog {
 /// 同一学习者、词、技能、日期只保留一行；Review 词的 FSRS 每天最多结算一次，
 /// 当天第一次没写对时保留为待补救，隔天按 Again 结算。
 model DailyWordReview {
-  id              String    @id @default(uuid())
   learnerId       String    @map("learner_id")
   wordId          String    @map("word_id")
   /// 认读类技能为 VocabularyStat.type（reading/listening/...），拼读固定 typing。
@@ -342,7 +334,7 @@ model DailyWordReview {
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
 
-  @@unique([learnerId, wordId, skill, date])
+  @@id([learnerId, wordId, skill, date])
   @@index([learnerId, date, skill])
   @@index([learnerId, settledAt])
   @@index([learnerId, scoreSettledAt])
@@ -589,7 +581,6 @@ model ArticleSentenceCard {
   practiceCount  Int       @default(0) @map("practice_count")
   correctCount   Int       @default(0) @map("correct_count")
   lastPractice   DateTime? @map("last_practice")
-  mastery        Int       @default(0)
   due            DateTime?
   stability      Float     @default(0)
   difficulty     Float     @default(0)
@@ -611,14 +602,12 @@ model ArticleSentenceCard {
 
 // 键盘练习按方式分开记复习。跟写、听写、自测、默写不共用 writing 卡片。
 model TypingModeStat {
-  id              String    @id @default(uuid())
   learnerId       String    @map("learner_id")
   wordId          String    @map("word_id")
   mode            String
   practiceCount   Int       @default(0) @map("practice_count")
   correctCount    Int       @default(0) @map("correct_count")
   lastPractice    DateTime? @map("last_practice")
-  mastery         Int       @default(0)
   /// 用户可理解的掌握分（0–99），与 FSRS 分开计算。
   score           Int       @default(0)
   scoreSuccesses  Int       @default(0) @map("score_successes")
@@ -639,7 +628,7 @@ model TypingModeStat {
   learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
   word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
 
-  @@unique([learnerId, wordId, mode])
+  @@id([learnerId, wordId, mode])
   @@index([learnerId, mode, due])
   @@map("zy_usr_typing_mode_stat")
 }

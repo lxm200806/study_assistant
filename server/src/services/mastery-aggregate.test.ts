@@ -41,54 +41,50 @@ describe('practicedForType', () => {
   })
 })
 
-describe('needsReconfirm handling', () => {
-  it('zeroes mastery and labels the skill as pending confirmation', () => {
-    const snapshot = skillSnapshot([
-      stat({ type: 'reading', mastery: 5, needsReconfirm: true })
-    ])
-
-    expect(snapshot.needsReconfirm).toBe(true)
-    expect(snapshot.practiced).toBe(true)
-    expect(snapshot.mastery).toBe(0)
-    expect(snapshot.recognize).toBe(0)
-    expect(snapshot.skillLabel).toContain('待核对')
-  })
-
-  it('downgrades an otherwise mastered word to partial', () => {
+describe('skillSnapshot / aggregation', () => {
+  it('takes the weaker of recognition and writing', () => {
     const snapshot = skillSnapshot([
       stat({ type: 'reading', mastery: 5 }),
-      stat({ type: 'writing', mastery: 5 }),
-      stat({ type: 'listening', mastery: 4, needsReconfirm: true })
+      stat({ type: 'writing', mastery: 3 })
     ])
 
-    expect(snapshot.needsReconfirm).toBe(true)
+    expect(snapshot.mastery).toBe(3)
     expect(snapshot.skill).toBe('partial')
-    expect(snapshot.mastery).toBe(0)
+    expect(snapshot.practiced).toBe(true)
   })
 
-  it('keeps byType in sync and exposes the flag through aggregateWordMastery', () => {
+  it('labels recognition-only words', () => {
+    const snapshot = skillSnapshot([stat({ type: 'reading', mastery: 4 })])
+
+    expect(snapshot.skill).toBe('recognize')
+    expect(snapshot.mastery).toBe(4)
+  })
+
+  it('aggregates byType and overall mastery', () => {
     const aggregated = aggregateWordMastery([
       stat({ type: 'reading', mastery: 5 }),
-      stat({ type: 'writing', mastery: 5, needsReconfirm: true })
+      stat({ type: 'writing', mastery: 2 })
     ])
 
-    expect(aggregated?.needsReconfirm).toBe(true)
-    expect(aggregated?.mastery).toBe(0)
+    expect(aggregated?.mastery).toBe(2)
     expect(aggregated?.byType.reading).toBe(5)
-    expect(aggregated?.byType.writing).toBe(0)
+    expect(aggregated?.byType.writing).toBe(2)
   })
 
-  it('returns mastery 0 for a reconfirmation-pending type breakdown', () => {
+  it('returns zero mastery for an unpracticed type breakdown', () => {
     const breakdown = buildTypeStatsFromEntry(
-      stat({ type: 'writing', mastery: 5, needsReconfirm: true })
+      stat({ type: 'writing', practiceCount: 0 })
     )
 
     expect(breakdown.mastery).toBe(0)
+    expect(breakdown.practiceCount).toBe(0)
   })
 
-  it('defaults the flag to false for unpracticed words', () => {
+  it('returns an unpracticed entry for missing words', () => {
     const aggregated = aggregateBookWordStats(['missing'], new Map())
 
-    expect(aggregated.get('missing')?.needsReconfirm).toBe(false)
+    expect(aggregated.get('missing')?.practiced).toBe(false)
+    expect(aggregated.get('missing')?.skillLabel).toBe('未练习')
   })
 })
+

@@ -174,7 +174,7 @@ This is the most important cross-cutting concept:
 
 ### English learning domain
 
-- `Vocabulary` has one row per spelling globally; `BookVocabulary` holds per-book order, meaning, English meaning, and example sentences.
+- `Vocabulary` has one row per spelling globally and carries the canonical book meaning/examples (`bookMeaning`, `exampleItems`); `BookVocabulary` is the per-book link with sort order and only optional per-book overrides (`meaning` / `exampleItems`, NULL means inherit). API `exampleSentences` is derived from `exampleItems[].en`.
 - Session selection modes live in `server/src/services/book.service.ts` (with scoring in `coverage.service.ts`): `coverage`, `smart`, `weak`, `review`, `unit`. `unit` order comes from the curriculum `units.json`.
 - FSRS is in `server/src/services/review-engine.service.ts` (ts-fsrs, retention 0.9, learning steps `10m`/`1d`). State is per `(learnerId, wordId, type)` in `VocabularyStat`, where `type` ∈ `listening | speaking | reading | writing`. `/api/training/practice` updates FSRS and appends `TrainingRecord`; the stat counters are display caches, `TrainingRecord` is the source-of-truth stream.
 - `/api/training/session/complete` updates `BookStudyProgress` and `DailyStudyLog` (daily word count + streak).
