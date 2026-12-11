@@ -102,7 +102,7 @@
         <view class="word-list">
           <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
             <view class="word-main">
-              <text class="word-text">{{ word.word }}</text>
+              <text class="word-text">{{ displayHeadword(word) }}</text>
               <text class="word-meaning">{{ word.meaning }}</text>
               <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
             </view>
@@ -137,6 +137,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
 import { STATUS_LABELS, type MapWordEntry, type VocabularyMapData } from '@/types/map'
+import { displayHeadword } from '@/utils/headword'
 import {
   SCORE_BAND_LABELS,
   scoreBandOf,

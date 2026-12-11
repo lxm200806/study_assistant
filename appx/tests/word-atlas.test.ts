@@ -36,4 +36,17 @@ describe('appx word atlas', () => {
     expect(resolveAtlasIdSync('bestseller', map)).toBe('bestseller')
     expect(resolveAtlasIdSync('bm-unknown', map)).toBeNull()
   })
+
+  it('prefers a sense-specific alias before the spelling fallback', () => {
+    const map: Record<string, string> = {
+      march: 'marching',
+      'march#month': 'spring',
+      august: 'majestic',
+      'august#month': 'summer'
+    }
+    expect(resolveAtlasIdSync('March', map, 'month')).toBe('spring')
+    expect(resolveAtlasIdSync('August', map, 'month')).toBe('summer')
+    expect(resolveAtlasIdSync('March', map)).toBe('marching')
+    expect(resolveAtlasIdSync('March', map, 'other')).toBe('marching')
+  })
 })

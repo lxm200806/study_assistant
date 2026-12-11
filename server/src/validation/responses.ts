@@ -237,7 +237,11 @@ export const bookWordSchema = z
     example: z.string().optional(),
     examples: z.array(z.string()).optional(),
     topic: z.string().optional(),
-    tags: z.array(z.string()).optional()
+    tags: z.array(z.string()).optional(),
+    senseKey: z.string().optional(),
+    senseLabel: z.string().optional(),
+    display: z.string().optional(),
+    wordClass: z.string().optional()
   })
   .passthrough()
 
@@ -349,7 +353,11 @@ export const typingWordSchema = z
     inWrongBook: z.boolean().optional(),
     due: z.string().nullable().optional(),
     practiced: z.boolean().optional(),
-    recentLapse: z.boolean().optional()
+    recentLapse: z.boolean().optional(),
+    senseKey: z.string().optional(),
+    senseLabel: z.string().optional(),
+    display: z.string().optional(),
+    wordClass: z.string().optional()
   })
   .passthrough()
 

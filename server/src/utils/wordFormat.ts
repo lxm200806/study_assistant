@@ -109,6 +109,8 @@ export function formatWordForClient(word: {
   tags?: string[]
   senseKey?: string | null
   senseLabel?: string | null
+  displayWord?: string | null
+  wordClass?: string | null
 }): Vocabulary {
   const image = word.imageUrl || undefined
   const parsedItems = asWordExampleItems(word.exampleItems)
@@ -139,7 +141,9 @@ export function formatWordForClient(word: {
     cefr: word.cefr || cefrFromTags(word.tags) || undefined,
     tags: word.tags || [],
     senseKey: word.senseKey || undefined,
-    senseLabel: word.senseLabel || undefined
+    senseLabel: word.senseLabel || undefined,
+    display: word.displayWord || undefined,
+    wordClass: word.wordClass || undefined
   }
 }
 
@@ -162,6 +166,8 @@ export function formatBookWord(
       tags?: string[]
       senseKey?: string | null
       senseLabel?: string | null
+      displayWord?: string | null
+      wordClass?: string | null
     }
   },
   options?: { seed?: string; rotate?: boolean; exampleItems?: WordExample[]; topics?: string[]; cefr?: string }

@@ -2,6 +2,7 @@ import 'dotenv/config'
 import fs from 'node:fs'
 import path from 'node:path'
 import { loadGlobalSenses, sensesDirPath } from '../src/data/vocabulary/senses'
+import { loadHeteronyms } from '../src/data/vocabulary/heteronyms'
 import {
   ASSET_EXAMPLE_MAX_CHARS,
   audioAssetRoot,
@@ -346,6 +347,30 @@ function buildSources(): {
   const unsupportedExamples: Array<{ text: string; reason: string }> = []
   const unsupportedExampleKeys = new Set<string>()
 
+  const addExample = (rawText: string, sourceWord: string) => {
+    const raw = rawText.trim()
+    if (!raw) return
+    const example = prepareAssetText(raw, 'example')
+    if (!example) {
+      if (!unsupportedExampleKeys.has(raw.toLowerCase())) {
+        unsupportedExampleKeys.add(raw.toLowerCase())
+        unsupportedExamples.push({ text: raw, reason: unsupportedReason(raw) })
+      }
+      return
+    }
+    const existing = exampleMap.get(example.key)
+    if (existing) {
+      if (!existing.sources.includes(sourceWord)) existing.sources.push(sourceWord)
+      return
+    }
+    exampleMap.set(example.key, {
+      text: example.display,
+      key: example.key,
+      relative: buildExampleAssetRelativePath(example.key),
+      sources: [sourceWord]
+    })
+  }
+
   for (const word of Object.keys(senses).sort()) {
     const prepared = prepareAssetText(word, 'word')
     if (!prepared) {
@@ -362,28 +387,17 @@ function buildSources(): {
     const entry = senses[word]
     for (const meaning of entry.meanings || []) {
       for (const sentence of meaning.sentences || []) {
-        const raw = (sentence.en || '').trim()
-        if (!raw) continue
-        const example = prepareAssetText(raw, 'example')
-        if (!example) {
-          if (!unsupportedExampleKeys.has(raw.toLowerCase())) {
-            unsupportedExampleKeys.add(raw.toLowerCase())
-            unsupportedExamples.push({ text: raw, reason: unsupportedReason(raw) })
-          }
-          continue
-        }
-        const existing = exampleMap.get(example.key)
-        if (existing) {
-          if (!existing.sources.includes(word)) existing.sources.push(word)
-        } else {
-          exampleMap.set(example.key, {
-            text: example.display,
-            key: example.key,
-            relative: buildExampleAssetRelativePath(example.key),
-            sources: [word]
-          })
-        }
+        addExample(sentence.en || '', word)
       }
+    }
+  }
+
+  // 注册表中的强异义项例句（月份义、KEW 分义等）不一定在全局 senses 里，
+  // 也必须进入音频资产库，否则月份卡的例句会静默无音。
+  for (const sense of loadHeteronyms().values()) {
+    const sourceWord = sense.word.trim().toLowerCase()
+    for (const example of sense.examples || []) {
+      addExample(example.en || '', sourceWord)
     }
   }
 

@@ -271,7 +271,9 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
       topic: preferTopic(word?.topic, taxonomy.topic || sense.topic),
       tags: [...new Set([...(word?.tags || []), ...(taxonomy.tags || []), ...entry.tags])],
       senseKey: entry.senseKey || '',
-      senseLabel: entry.senseLabel || ''
+      senseLabel: entry.senseLabel || '',
+      displayWord: entry.display || '',
+      wordClass: entry.wordClass || ''
     }
 
     if (!word) {

@@ -1,6 +1,7 @@
 import type { WordData, WordExample } from './types'
 import { asFlatSense, lookupSense, resolveSense, type GlobalSense } from './senses'
 import { identitySenseKey, lookupHeteronymSense } from './heteronyms'
+import { resolveWordDisplay } from './display'
 
 export interface BookWordEntry {
   word: string
@@ -17,6 +18,10 @@ export interface BookWordEntry {
   sortOrder: number
   senseKey: string
   senseLabel: string
+  /** 展示词形（May / Monday / YouTube）；空表示直接用 word。 */
+  display: string
+  /** 专有名词/语义类别。 */
+  wordClass: string
 }
 
 function pushUnique(list: string[], value?: string) {
@@ -208,6 +213,9 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     // hydrate 用原始 senseKey 选释义；身份只认注册表里的强异义项。
     const senseKey = identitySenseKey(word, item.senseKey)
     const senseLabel = senseKey ? item.senseLabel || '' : ''
+    const resolvedDisplay = resolveWordDisplay(word, senseKey)
+    const display = item.display?.trim() || resolvedDisplay.display
+    const wordClass = item.wordClass?.trim() || resolvedDisplay.wordClass
     const key = `${word}#${senseKey}`
 
     const existing = map.get(key)
@@ -225,7 +233,9 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
         tags: mergeTags(item),
         sortOrder: i,
         senseKey,
-        senseLabel
+        senseLabel,
+        display,
+        wordClass
       })
       continue
     }
@@ -246,6 +256,8 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
       existing.topic = item.topics?.[0] || item.topic
     }
     if (senseKey && !existing.senseLabel) existing.senseLabel = senseLabel
+    if (!existing.display && display) existing.display = display
+    if (!existing.wordClass && wordClass) existing.wordClass = wordClass
   }
 
   return [...map.values()].sort((a, b) => a.sortOrder - b.sortOrder)

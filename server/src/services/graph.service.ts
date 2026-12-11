@@ -14,6 +14,7 @@ import { todayKey } from '../utils/date-key'
 import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
 import { asFlatSense, loadGlobalSenses } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
+import { resolveWordDisplay } from '../data/vocabulary/display'
 
 /* ═══════════════════════════════════════════
  *  Type Definitions
@@ -22,6 +23,9 @@ import type { ContentType, TopicCategory } from '../data/vocabulary/types'
 export interface MapWordEntry {
   wordId: string
   word: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  wordClass?: string
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -201,6 +205,8 @@ function buildTopicStats(words: MapWordEntry[]): TopicStats[] {
 interface WordRow {
   id: string
   word: string
+  displayWord?: string | null
+  wordClass?: string | null
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -235,6 +241,8 @@ function combinedStatus(aggregated: NonNullable<ReturnType<typeof aggregateWordM
 function toWordRow(word: {
   id: string
   word: string
+  displayWord?: string | null
+  wordClass?: string | null
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -246,6 +254,8 @@ function toWordRow(word: {
   return {
     id: word.id,
     word: word.word,
+    displayWord: word.displayWord || '',
+    wordClass: word.wordClass || '',
     meaning: word.meaning,
     phonetic: word.phonetic || null,
     phoneticUk: word.phoneticUk || null,
@@ -266,6 +276,8 @@ function toMapWord(
   return {
     wordId: word.id,
     word: word.word,
+    display: word.displayWord || undefined,
+    wordClass: word.wordClass || undefined,
     meaning: word.meaning,
     phonetic: word.phonetic || null,
     phoneticUk: word.phoneticUk || null,
@@ -364,9 +376,12 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
   const words: MapWordEntry[] = targetWords.map(word => {
     const flat = asFlatSense(senses[word])
     const id = idByWord.get(word) || `senses:${word}`
+    const display = resolveWordDisplay(word)
     const row: WordRow = {
       id,
       word,
+      displayWord: display.display || '',
+      wordClass: display.wordClass || '',
       meaning: flat.meaning,
       phonetic: flat.phonetic || null,
       phoneticUk: flat.phoneticUk || null,

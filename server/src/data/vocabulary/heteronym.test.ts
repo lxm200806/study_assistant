@@ -1,7 +1,12 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { identitySenseKey, loadHeteronyms, lookupHeteronymSense, splitWordRef } from './heteronyms'
+import {
+  identitySenseKey,
+  loadHeteronyms,
+  lookupHeteronymSense,
+  splitWordRef
+} from './heteronyms'
 import { vocabularyContentId } from '../../utils/content-id'
 
 const DATA_DIR = path.join(__dirname, '../../../data/vocabulary')
@@ -38,6 +43,8 @@ describe('heteronym registry', () => {
       expect(sense?.meaning).toMatch(/月/)
       expect(sense?.englishMeaning).toMatch(/month of the year/i)
       expect(sense?.phonetic).toBeTruthy()
+      expect(sense?.displayCase).toBe('title')
+      expect(sense?.wordClass).toBe('month')
       expect(sense?.examples.length).toBeGreaterThan(0)
     }
     expect(loadHeteronyms().size).toBeGreaterThanOrEqual(3)
@@ -141,6 +148,32 @@ describe('month content coverage', () => {
       const entries = book.words.filter(item => item.word.toLowerCase() === word)
       expect(entries.some(item => !item.senseKey), `${code}: ${word}`).toBe(true)
       expect(entries.some(item => item.senseKey === 'month'), `${code}: ${word} month`).toBe(false)
+    }
+  })
+
+  it('resolves every non-default book identity ref through the heteronym registry', () => {
+    const errors: string[] = []
+    const bookFiles = fs.readdirSync(BOOKS_DIR).filter(name => name.endsWith('.json'))
+    for (const file of bookFiles) {
+      const book = loadBook(file.replace(/\.json$/, ''))
+      for (const word of book.words || []) {
+        // 旧 KEW senseKey 只是选义提示，identitySenseKey 会归入默认义项；
+        // 真正拆身份的 ref 必须能在注册表里找到。
+        const identity = identitySenseKey(word.word, word.senseKey)
+        if (!identity) continue
+        if (!lookupHeteronymSense(word.word, identity)) {
+          errors.push(`${file}: ${word.word}#${identity}`)
+        }
+      }
+    }
+    expect(errors).toEqual([])
+  })
+
+  it('teaches China as a country where the book gloss says 中国', () => {
+    for (const code of ['pep-g3b-2025', 'jt-g4a-2025']) {
+      const entries = loadBook(code).words.filter(word => word.word.toLowerCase() === 'china')
+      expect(entries.some(word => word.senseKey === 'country'), code).toBe(true)
+      expect(entries.some(word => !word.senseKey), code).toBe(false)
     }
   })
 

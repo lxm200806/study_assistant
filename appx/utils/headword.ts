@@ -1,10 +1,10 @@
 import type { Vocabulary } from '@/types/learning'
 
-/** 月份等专有名词义项用首字母大写展示；身份仍以 senseKey 为准。 */
-export function displayHeadword(word: Pick<Vocabulary, 'word' | 'senseKey'>): string {
-  const base = word.word || ''
-  if (word.senseKey === 'month' && base.length > 0) {
-    return base.charAt(0).toUpperCase() + base.slice(1)
-  }
-  return base
+/**
+ * 词头展示：服务端按 proper-nouns / heteronyms 注册表算好 display
+ * （May、Monday、YouTube 等），前端只负责回退，不再硬编码月份。
+ */
+export function displayHeadword(word: Pick<Vocabulary, 'word' | 'display'>): string {
+  const display = word.display?.trim()
+  return display && display.length > 0 ? display : word.word || ''
 }
