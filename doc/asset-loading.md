@@ -74,7 +74,7 @@ npm run build:app:lan
 npm run dev:app:lan
 ```
 
-脚本会排除虚拟网卡，优先选择 `192.168.*` 地址；如果检测到多个地址，可用 `LAN_IP=192.168.x.x` 覆盖。手机和电脑需在同一 Wi-Fi，Windows 防火墙需放行 `3005` 和 `5173` 端口。
+脚本会排除虚拟网卡，优先选择 `192.168.*` 地址；如果检测到多个地址，可用 `LAN_IP=192.168.x.x` 覆盖。手机和电脑需在同一 Wi-Fi，Windows 防火墙需放行 `3005` 和 `5273` 端口。
 
 ## H5 / PC
 
@@ -82,7 +82,7 @@ npm run dev:app:lan
 - 档位选择：`src/utils/wordAtlas.ts` 的 `pickAtlasSize(cssPx)` 按「CSS 宽度 × DPR」取最近档位；认读大图用 512，列表/图标可用 64/128。
 - 索引重建：图片增删后运行 `node scripts/build-atlas-index.mjs` 重新生成 `word-to-id.json`（会校验 4 档文件集合一致）。
 - 开发：`vite.config.ts` 中的 `atlasAssetsPlugin` 把 `/static/atlas/*` 映射到 `assets/atlas`，不需要额外启动静态服务器。
-- 构建：默认**不拷贝**图鉴；设置 `VITE_ASSET_BASE` 后 H5 从 CDN/OSS 加载。确需自包含产物时执行 `ATLAS_COPY_TO_H5=1 npm run build:h5`，插件会把 `assets/atlas` 拷到 `dist/build/h5/static/atlas`。
+- 构建：图鉴不打进 APPX Web 包。设置资源根地址后从 CDN/OSS 加载；本地开发由 `npm run appx:assets` 在 5174 提供。
 - Docker：`deploy/web/Dockerfile` 不再 COPY `assets`；构建参数 `VITE_ASSET_BASE` 由 `docker-compose.prod.yml` 的 `build.args` 传入（读取 `.env.prod`）。
 - `.gitignore` / `.dockerignore` 均已排除 `assets/atlas/`，避免 0.5GB 图鉴进入仓库或镜像。
 

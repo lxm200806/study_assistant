@@ -53,7 +53,7 @@ Windows 下请直接运行 `npm run dev`（或 `node scripts/dev.mjs ...`），�
 
 | 模式 | 入口 | 说明 |
 |------|------|------|
-| 本地测试 | `npm run dev` / `node scripts/dev.mjs start all` | 启动本地后端 `3005` + 前端 `5173`，连接本机数据库 |
+| 本地测试 | `npm run dev` / `node scripts/dev.mjs start all` | 启动本地后端 `3005` + APPX Web `5273`，连接本机数据库 |
 | Docker 发布 | `docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build` | 启动 Docker 后端 `3004` + Web `80`，连接 Docker 内数据库 |
 
 1. 安装依赖：
@@ -89,9 +89,9 @@ npm run dev
 
 ```bash
 npm run dev:api      # 只启动后端（前台）
-npm run dev:h5       # 只启动前端（前台）
-npm run dev:stop     # 停止 API + H5；加 -- api|web 只停一个
-npm run dev:restart  # 重启 API + H5；加 -- api|web 只重启一个
+npm run dev:appx     # 只启动 APPX Web（前台）
+npm run dev:stop     # 停止时必须写 appx/api/all
+npm run dev:restart  # 重启时必须写 appx/api/all
 npm run dev:status   # 查看端口和 PID
 ```
 
@@ -99,7 +99,7 @@ npm run dev:status   # 查看端口和 PID
 
 | 服务 | 地址 |
 |------|------|
-| 前端 H5 | http://localhost:5173 |
+| APPX Web | http://localhost:5273 |
 | 后端 API | http://localhost:3005 |
 | API 文档 | http://localhost:3005/api-docs |
 | PostgreSQL | localhost:5432 |
@@ -120,15 +120,10 @@ node scripts/dev.mjs stop all      # 同时回收 nodemon 启动器与监听进�
 ### 前端
 
 ```bash
-npm run dev:h5
-npm run build:h5
-npm run dev:mp-weixin
-npm run build:mp-weixin
-npm run check:mp-size  # 小程序包体门禁：主包 2MB / 整包 20MB
-npm run dev:app
-npm run build:app      # 产物在 dist/build/app，交给 HBuilderX 打包
-npm run dev:app:lan    # 内网调试：自动检测 LAN IP 并注入 API/assets 地址
-npm run build:app:lan  # 内网调试构建（API 3005 + H5 5173）
+npm run dev:appx
+npm run appx:compile:web
+npm run appx:test
+npm run appx:compile:mp-weixin
 ```
 
 > 小程序/App 构建需要 `VITE_API_BASE`；图鉴等大资源通过 `VITE_ASSET_BASE` 指向 CDN/OSS。H5 默认同源，并自动把 `assets/atlas` 拷到 `/static/atlas`。详见 `doc/asset-loading.md`。
@@ -211,7 +206,7 @@ cp .env.prod.example .env.prod
 - 语文学习：部编教材与成语题卡、课程组课、今日计划、学习/测试/背诵/筛选模式。
 - 学习统计：每日学习、词书进度、词汇图谱、语文课程统计与薄弱项分析。
 - AI 能力：陪聊、场景对话、词汇匹配、语音识别和朗读。
-- 小学课文阅读：`src/pages/primary/*` 读取 `src/data/primary/` 内置课本 JSON。
+- 小学课文阅读：`appx/pages/primary/*` 读取 `appx/data/primary/` 内置课本 JSON。
 
 ## 验证建议
 
@@ -222,12 +217,8 @@ cd server
 npm run test
 npm run build
 cd ..
-npm run typecheck
-npm run lint
+npm run appx:test
 npm run lint:server
-npm run test:frontend
-npm run build:h5
-npm run test:e2e
 ```
 
 涉及数据库链路时再跑 `cd server && npm run test:db`；CI 会自动执行这套集成测试。

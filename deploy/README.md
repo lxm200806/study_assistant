@@ -184,8 +184,8 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 
 ## GitHub Actions 自动构建镜像（可选）
 
-推送 `main` 分支后，`.github/workflows/docker.yml` 会构建镜像并推到 GitHub Container Registry。
-PR 只做类型检查、测试和镜像构建，不推送；`main` 推送 `latest` 与 `sha-*` 标签。
+推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
+Web 镜像在装有 HBuilderX 的本机构建：先 `cli publish web --project appx`，产物在 `appx/unpackage/dist/build/web`，再 `docker build -f deploy/web/Dockerfile .`。`appx/manifest.json` 的 `appid` 为空时，这条 publish 会失败，目录不存在时 Docker 构建也会失败，不会回退到旧的 `src` 构建。
 
 服务器拉取预构建镜像（无需本地 build）：
 

@@ -396,6 +396,21 @@ export function senseWithExamples(
   })
 }
 
+/** 按字母分片顺序只读到够 limit 个词为止，再取字典序前 limit 个。 */
+export function loadSenseHeads(limit: number): Array<{ word: string; sense: GlobalSense }> {
+  const cap = Math.max(1, limit)
+  const files = listShardFiles().sort((left, right) => path.basename(left).localeCompare(path.basename(right)))
+  const collected: Record<string, GlobalSense> = {}
+  for (const file of files) {
+    Object.assign(collected, readShardFile(file))
+    if (Object.keys(collected).length >= cap) break
+  }
+  return Object.keys(collected)
+    .sort()
+    .slice(0, cap)
+    .map(word => ({ word, sense: collected[word] }))
+}
+
 export function loadGlobalSenses(): Record<string, GlobalSense> {
   if (cached) return cached
 
