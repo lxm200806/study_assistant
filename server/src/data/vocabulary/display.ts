@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { ENGLISH_RUNTIME } from '../paths'
 import { lookupHeteronymSense } from './heteronyms'
 
 export type DisplayCase = 'title' | 'upper' | 'lower'
@@ -17,7 +18,7 @@ export interface ResolvedDisplay {
   wordClass: string
 }
 
-const PROPER_NOUNS_FILE = path.join(__dirname, '../../../data/vocabulary/proper-nouns.json')
+const PROPER_NOUNS_FILE = path.join(ENGLISH_RUNTIME, 'proper-nouns.json')
 
 const TITLE_SMALL_WORDS = new Set([
   'a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'from',

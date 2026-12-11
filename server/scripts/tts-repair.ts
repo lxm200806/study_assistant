@@ -19,7 +19,7 @@ import { synthesizeLocalAudio } from '../src/services/tts-local'
  * 需要时加 --all-flags 或 --flags 显式选择。
  *
  * 用法：
- *   npm run tts:repair -- --report data/audio-reports/<report>.json
+ *   npm run tts:repair -- --report data/artifacts/english/audio-reports/<report>.json
  *
  * 选项：
  *   --report <file>     tts:audit 生成的报告（必填）

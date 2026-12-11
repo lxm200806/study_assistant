@@ -26,8 +26,9 @@ import {
   type MseBook
 } from './mse-layout'
 
-const ROOT = path.join(__dirname, '../..')
-const SOURCES = path.join(ROOT, 'data/sources')
+import { ENGLISH_BUILD, ENGLISH_DOWNLOADS } from '../../src/data/paths'
+
+const SOURCES = path.join(ENGLISH_BUILD, 'sources')
 const useApi = process.argv.includes('--api')
 
 function resolveBooks(argv: string[]): MseBook[] {
@@ -45,7 +46,7 @@ async function main() {
   fs.mkdirSync(TMP_DIR, { recursive: true })
   loadEnCache()
 
-  const ecdict = await loadEcdictCsv(path.join(SOURCES, 'ecdict.csv'))
+  const ecdict = await loadEcdictCsv(path.join(ENGLISH_DOWNLOADS, 'dictionary', 'ecdict.csv'))
   const cnLookup = new Map([
     ...ecdictToKyleBingMap(ecdict),
     ...loadCnexamMeaningLookup()

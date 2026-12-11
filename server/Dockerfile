@@ -38,7 +38,7 @@ RUN sed -i 's/\r$//' ./docker-entrypoint.sh \
   && chmod +x ./docker-entrypoint.sh \
   && groupadd --system app \
   && useradd --system --gid app --create-home --shell /usr/sbin/nologin app \
-  && mkdir -p /app/data/tts-cache \
+  && mkdir -p /app/data/artifacts/english/tts-cache \
   && chown -R app:app /app/data
 
 ENV HOME=/home/app

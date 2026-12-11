@@ -1,10 +1,11 @@
 /**
  * 统一课表原料：每本书一份 units.json。
- * 路径：data/vocabulary/units/<code>.json
+ * 路径：data/build/english/units/<code>.json
  */
 import fs from 'fs'
 import path from 'path'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
+import { ENGLISH_BUILD } from '../../src/data/paths'
 import {
   identitySenseKey,
   lookupHeteronymSense,
@@ -14,7 +15,7 @@ import type { WordData } from '../../src/data/vocabulary/types'
 import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
 
-export const UNITS_DIR = path.join(SERVER_ROOT, 'data/vocabulary/units')
+export const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
 export const BIANPAI_REPORT_DIR = path.join(TMP_DIR, 'bianpai')
 
 export interface SenseOverride {

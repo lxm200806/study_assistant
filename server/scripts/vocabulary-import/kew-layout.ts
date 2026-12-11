@@ -1,12 +1,13 @@
 import path from 'path'
+import { ENGLISH_BUILD, ENGLISH_RUNTIME } from '../../src/data/paths'
 
 export type KewSeries = 'kew1200' | 'kew4500' | 'kew7200'
 
 export const KEW_SERIES: KewSeries[] = ['kew1200', 'kew4500', 'kew7200']
 
 export const SERVER_ROOT = path.join(__dirname, '../..')
-export const KEW_ROOT = path.join(SERVER_ROOT, 'data/sources/kew')
-export const BOOKS_DIR = path.join(SERVER_ROOT, 'data/vocabulary/books')
+export const KEW_ROOT = path.join(ENGLISH_BUILD, 'sources', 'kew')
+export const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 export const TMP_DIR = path.join(SERVER_ROOT, 'tmp')
 export const REPORT_DIR = path.join(TMP_DIR, 'kew')
 

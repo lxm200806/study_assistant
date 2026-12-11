@@ -82,7 +82,7 @@ TTS_LOCAL_VOICE_UK_MALE=bm_george
 重启 API 后请求 `GET /api/tts?word=apple&token=<access token>`：
 
 - 返回 `audio/mpeg`；
-- 缓存文件为 `server/data/tts-cache/apple.local.kokoro-af_heart.mp3`；
+- 缓存文件为 `server/data/artifacts/english/tts-cache/apple.local.kokoro-af_heart.mp3`；
 - 第二次请求直接命中缓存。
 
 其他开关：
@@ -96,7 +96,7 @@ TTS_LOCAL_VOICE_UK_MALE=bm_george
 | `TTS_LOCAL_CACHE_TAG` | 换模型/音色后改这个值可强制生成新缓存 |
 | `TTS_FALLBACK_TO_EDGE` | 默认 false；true 时本地失败回退原 edge/词典链路（写入 edge 缓存命名） |
 | `TTS_CACHE_MAX_FILES` | 缓存文件上限，默认 3000；批量生成前调大 |
-| `TTS_CACHE_DIR` | 缓存目录，默认 `server/data/tts-cache` |
+| `TTS_CACHE_DIR` | 缓存目录，默认 `server/data/artifacts/english/tts-cache` |
 
 local 模式**跳过有道/HaiCi**，因此是完整离线链路。缓存命名带 `.local.<backend>-<voice>.mp3`，不会污染现有 edge/词典缓存。
 
@@ -216,7 +216,7 @@ npm run tts:pregenerate -- --source all --accent us --gender female
 ```
 
 - `words` 的 cache 预热路径已不再被 `/api/tts` 读取；新单词请用 `tts:assets` 生成正式资产。
-- `examples` / `articles`：调用 sidecar 生成 MP3，输出到 `server/data/tts-export/`
+- `examples` / `articles`：调用 sidecar 生成 MP3，输出到 `server/data/artifacts/english/tts-export/`
   （默认 gitignored），并写 `manifest.jsonl`（text/voice/backend/file/sha256）。
 - 需要 `TTS_PROVIDER=local` 且 sidecar 已启动；串行执行，`--limit` 可限制条数。
 

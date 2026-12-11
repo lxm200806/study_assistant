@@ -23,7 +23,7 @@ npm run kb:extract   # PDF → md/
 npm run kb:import    # md → units / textbook.local / primary
 
 # 仅从外部 md 目录拷入（可选）
-npm run kb:sync -- --from /Users/lxm/Documents/CCTest/data/kb/md
+npm run kb:sync -- --from /Users/lxm/Documents/CCTest/data/downloads/english/kb/md
 ```
 
 - `downloads/`：原始 PDF（gitignore）

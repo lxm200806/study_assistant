@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { spawn } from 'node:child_process'
+import { ENGLISH_ARTIFACTS } from '../src/data/paths'
 import {
   audioAssetRoot,
   defaultAudioProfile,
@@ -33,7 +34,7 @@ import {
  *   --max-speech <s>     单词语音上限，默认 1.2（例句默认 30）
  *   --long-lead <s>      开头静音上限，默认 0.8
  *   --top <n>            摘要里列出最可疑的 n 条，默认 20
- *   --report <file>      JSON 报告路径，默认 data/audio-reports/tts-audit-*.json
+ *   --report <file>      JSON 报告路径，默认 data/artifacts/english/audio-reports/tts-audit-*.json
  *   --quiet              只打印摘要
  *   --help               显示帮助
  */
@@ -391,9 +392,7 @@ function formatTop(results: FileResult[], top: number): string[] {
 function writeReport(summary: Summary, options: Options): string {
   const stamp = new Date().toISOString().replace(/[:.]/g, '-')
   const defaultPath = path.join(
-    __dirname,
-    '..',
-    'data',
+    ENGLISH_ARTIFACTS,
     'audio-reports',
     `tts-audit-${options.profile.id}-${options.kind}-${stamp}.json`
   )

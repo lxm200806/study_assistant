@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import { ENGLISH_RUNTIME } from '../paths'
 import type { CefrLevel, ContentType, TopicCategory } from './types'
 
 /** pending = 待校验；llm = 大模型已校验；verified = 人工已校验 */
@@ -78,9 +79,9 @@ export interface FlatSenseView {
 }
 
 /** 旧单文件（迁移后可删） */
-const LEGACY_SENSES_PATH = path.join(__dirname, '../../../data/sources/senses.json')
+const LEGACY_SENSES_PATH = path.join(ENGLISH_RUNTIME, 'senses.json')
 /** 字母分片目录：a.json … z.json + _.json（非字母开头） */
-const SENSES_DIR = path.join(__dirname, '../../../data/sources/senses')
+const SENSES_DIR = path.join(ENGLISH_RUNTIME, 'senses')
 
 let cached: Record<string, GlobalSense> | null = null
 

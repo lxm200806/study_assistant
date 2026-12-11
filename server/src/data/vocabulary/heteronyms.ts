@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { ENGLISH_RUNTIME } from '../paths'
 import type { DisplayCase } from './display'
 
 export interface HeteronymExample {
@@ -28,7 +29,7 @@ export interface HeteronymSense {
   examples: HeteronymExample[]
 }
 
-const HETERONYMS_FILE = path.join(__dirname, '../../../data/vocabulary/heteronyms.json')
+const HETERONYMS_FILE = path.join(ENGLISH_RUNTIME, 'heteronyms.json')
 
 let cache: Map<string, HeteronymSense> | null = null
 

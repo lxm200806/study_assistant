@@ -10,8 +10,8 @@
  *   npm run zhiyu:build -- --dry-run
  *
  * 产物：
- *   data/vocabulary/units/zhiyu-{a1..c2}.json   单元顺序（权威）
- *   data/vocabulary/books/zhiyu-{a1..c2}.json   成品课表（同步数据库用）
+ *   data/build/english/units/zhiyu-{a1..c2}.json   单元顺序（权威）
+ *   data/runtime/english/books/zhiyu-{a1..c2}.json 成品课表（同步数据库用）
  */
 import fs from 'fs'
 import path from 'path'

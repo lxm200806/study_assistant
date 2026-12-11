@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import { identitySenseKey } from '../../src/data/vocabulary/heteronyms'
+import { ENGLISH_BUILD } from '../../src/data/paths'
 
 export interface KewUnitEntry {
   word: string
@@ -55,7 +56,7 @@ export interface KewWordRef {
   tags: string[]
 }
 
-const SOURCE_PATH = path.join(__dirname, '../../data/sources/kew/kew1200/units.json')
+const SOURCE_PATH = path.join(ENGLISH_BUILD, 'sources', 'kew', 'kew1200', 'units.json')
 
 /** 教材明确分义项教的同形词。键：bookCode:unitId:word */
 export const KEW_SENSE_OVERRIDES: Record<string, KewSenseOverride> = {
