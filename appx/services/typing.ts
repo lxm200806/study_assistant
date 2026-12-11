@@ -22,6 +22,8 @@ export interface TypingQueueWord {
   example?: string
   senseKey?: string
   senseLabel?: string
+  display?: string
+  wordClass?: string
   favorite?: boolean
   skipMastered?: boolean
   inWrongBook?: boolean

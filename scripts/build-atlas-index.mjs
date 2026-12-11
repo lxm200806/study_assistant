@@ -93,13 +93,36 @@ function main() {
     if (key.length > 0 && !map.has(key)) map.set(key, id)
   }
 
+  // 第三轮：强异义项的专属图片别名（word#senseKey → atlas id）。
+  // 客户端先查 alias，再回退拼写图；来源是 heteronyms.json 的 atlasId。
+  const registryPath = path.join(repoRoot, 'server', 'data', 'vocabulary', 'heteronyms.json')
+  let senseAliasCount = 0
+  if (fs.existsSync(registryPath)) {
+    const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'))
+    for (const sense of Object.values(registry)) {
+      const word = typeof sense?.word === 'string' ? sense.word.trim().toLowerCase() : ''
+      const senseKey = typeof sense?.senseKey === 'string' ? sense.senseKey.trim().toLowerCase() : ''
+      const atlasId = typeof sense?.atlasId === 'string' ? sense.atlasId.trim() : ''
+      if (!word || !senseKey || !atlasId) continue
+      if (!canonical.has(atlasId)) {
+        console.warn(`[atlas-index] 义项图片不存在：${word}#${senseKey} → ${atlasId}`)
+        continue
+      }
+      const key = `${word}#${senseKey}`
+      if (!map.has(key)) {
+        map.set(key, atlasId)
+        senseAliasCount += 1
+      }
+    }
+  }
+
   const sorted = {}
   for (const key of [...map.keys()].sort()) sorted[key] = map.get(key)
 
   const target = path.join(atlasRoot, INDEX_NAME)
   fs.writeFileSync(target, `${JSON.stringify(sorted)}\n`, 'utf8')
   console.log(
-    `[atlas-index] ${ids.length} 张图 → ${Object.keys(sorted).length} 个键，已写入 ${path.relative(repoRoot, target)}`
+    `[atlas-index] ${ids.length} 张图 → ${Object.keys(sorted).length} 个键（义项别名 ${senseAliasCount}），已写入 ${path.relative(repoRoot, target)}`
   )
   console.log(`[atlas-index] 尺寸档：${SIZES.join(' / ')}（基准 ${canonicalSize}）`)
 }

@@ -5,7 +5,7 @@ import { getSessionWords, getBookProgress } from '../services/coverage.service'
 import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
 import { assertBookAccess } from '../services/book-access.service'
-import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
+import { formatBookWord } from '../utils/wordFormat'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
 import type { BookSessionQuery, DueCountQuery, RandomCountQuery } from '../validation/schemas'
@@ -125,10 +125,11 @@ export async function getRandomWordsFromBookHandler(req: Request, res: Response)
     }
     await assertBookAccess(accessUserId, code)
 
+    // getRandomWordsFromBook 已经按 formatBookWord 输出，不能再格式化一次，
+    // 否则 display / wordClass / 例句等已经展开的字段会被丢掉。
     const words = await getRandomWordsFromBook(code, count)
-    const formattedWords = words.map(word => formatWordForClient(word))
 
-    res.status(200).json({ success: true, data: formattedWords })
+    res.status(200).json({ success: true, data: words })
   } catch (error) {
     const message = (error as Error).message
     if (message === 'BOOK_LOCKED') {

@@ -43,22 +43,35 @@ export function preloadWordAtlasIndex(): void {
 
 export function resolveAtlasIdSync(
   word: string,
-  map: Record<string, string> | null = wordToId
+  map: Record<string, string> | null = wordToId,
+  senseKey?: string | null
 ): string | null {
   const raw = word.trim()
   if (raw.length === 0 || map == null) return null
   const lower = raw.toLowerCase()
-  if (map[lower] != null) return map[lower]
   const key = normalizeAtlasKey(raw)
-  if (key.length > 0 && map[key] != null) return map[key]
   const compact = key.replace(/-/g, '')
+  const sense = String(senseKey || '').trim().toLowerCase()
+  // 强异义项先查 word#senseKey（如 march#month → spring），再回退拼写图。
+  if (sense.length > 0) {
+    for (const base of [lower, key, compact]) {
+      if (base.length === 0) continue
+      const hit = map[`${base}#${sense}`]
+      if (hit != null) return hit
+    }
+  }
+  if (map[lower] != null) return map[lower]
+  if (key.length > 0 && map[key] != null) return map[key]
   if (compact.length > 0 && map[compact] != null) return map[compact]
   return null
 }
 
-export async function resolveAtlasId(word: string): Promise<string | null> {
+export async function resolveAtlasId(
+  word: string,
+  senseKey?: string | null
+): Promise<string | null> {
   const map = await loadWordToId()
-  return resolveAtlasIdSync(word, map)
+  return resolveAtlasIdSync(word, map, senseKey)
 }
 
 function readPixelRatio(): number {
@@ -102,7 +115,8 @@ export function atlasThumbUrl(
 
 export async function getAtlasThumbUrl(
   word: string,
-  size: AtlasSize = DEFAULT_ATLAS_SIZE
+  size: AtlasSize = DEFAULT_ATLAS_SIZE,
+  senseKey?: string | null
 ): Promise<string | null> {
-  return atlasThumbUrl(await resolveAtlasId(word), size)
+  return atlasThumbUrl(await resolveAtlasId(word, senseKey), size)
 }

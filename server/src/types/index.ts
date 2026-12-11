@@ -83,4 +83,8 @@ export interface Vocabulary {
   tags?: string[]
   senseKey?: string
   senseLabel?: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  /** 专有名词/语义类别：month | weekday | language | festival | country | place | brand | ... */
+  wordClass?: string
 }

@@ -20,7 +20,10 @@
         "role": "exam"
       }
     ],
-    "phonetic": "/meɪ/"
+    "phonetic": "/meɪ/",
+    "atlasId": "spring",
+    "displayCase": "title",
+    "wordClass": "month"
   },
   "march#month": {
     "word": "march",
@@ -43,7 +46,10 @@
         "role": "exam"
       }
     ],
-    "phonetic": "/mɑːtʃ/"
+    "phonetic": "/mɑːtʃ/",
+    "atlasId": "spring",
+    "displayCase": "title",
+    "wordClass": "month"
   },
   "august#month": {
     "word": "august",
@@ -66,7 +72,10 @@
         "role": "exam"
       }
     ],
-    "phonetic": "/ˈɔːɡəst/"
+    "phonetic": "/ˈɔːɡəst/",
+    "atlasId": "summer",
+    "displayCase": "title",
+    "wordClass": "month"
   },
   "fly#insect": {
     "word": "fly",
@@ -228,5 +237,31 @@
       }
     ],
     "phonetic": "/sens/"
+  },
+  "china#country": {
+    "word": "china",
+    "senseKey": "country",
+    "senseLabel": "中国",
+    "meaning": "中国",
+    "englishMeaning": "a country in East Asia",
+    "phonetic": "/ˈtʃaɪnə/",
+    "atlasId": "globe",
+    "displayCase": "title",
+    "wordClass": "country",
+    "topic": "society",
+    "contentType": "non-fiction",
+    "cefr": "A1",
+    "examples": [
+      {
+        "en": "China is a large country in Asia.",
+        "zh": "中国是亚洲的一个大国。",
+        "role": "basic"
+      },
+      {
+        "en": "We visited China last summer.",
+        "zh": "去年夏天我们去了中国。",
+        "role": "exam"
+      }
+    ]
   }
 }

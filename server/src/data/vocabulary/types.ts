@@ -88,6 +88,10 @@ export interface WordData {
   senseKey?: string
   /** 界面展示用短义项，如「飞」「苍蝇」 */
   senseLabel?: string
+  /** 显式展示词形；空则由 proper-nouns / heteronyms 注册表解析。 */
+  display?: string
+  /** 专有名词/语义类别：month | weekday | language | festival | country | place | brand | ... */
+  wordClass?: string
   /** 各字段最终校验来源 */
   sources?: WordSources
 }

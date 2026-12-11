@@ -81,7 +81,7 @@
     "test:db": "node ./scripts/run-db-tests.mjs",
     "test:watch": "node ./node_modules/vitest/vitest.mjs",
     "backfill:word-scores": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/backfill-word-scores.ts",
-    "test:vocabulary": "node ./node_modules/vitest/vitest.mjs run src/data/vocabulary/heteronym.test.ts"
+    "test:vocabulary": "node ./node_modules/vitest/vitest.mjs run src/data/vocabulary/heteronym.test.ts src/data/vocabulary/display.test.ts src/data/vocabulary/book-entries.test.ts"
   },
   "keywords": [
     "learning",

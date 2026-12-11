@@ -12,6 +12,9 @@ export interface MapSummary {
 export interface MapWordEntry {
   wordId: string
   word: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  wordClass?: string
   meaning: string
   phonetic?: string | null
   topic: string | null

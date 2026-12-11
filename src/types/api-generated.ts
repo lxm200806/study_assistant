@@ -5521,6 +5521,10 @@ export interface components {
                 examples?: string[];
                 topic?: string;
                 tags?: string[];
+                senseKey?: string;
+                senseLabel?: string;
+                display?: string;
+                wordClass?: string;
             }[];
         };
         VocabDetailResponse: {
@@ -5536,6 +5540,10 @@ export interface components {
                 examples?: string[];
                 topic?: string;
                 tags?: string[];
+                senseKey?: string;
+                senseLabel?: string;
+                display?: string;
+                wordClass?: string;
             };
         };
         VocabStatsResponse: {
@@ -5618,6 +5626,10 @@ export interface components {
                 examples?: string[];
                 topic?: string;
                 tags?: string[];
+                senseKey?: string;
+                senseLabel?: string;
+                display?: string;
+                wordClass?: string;
             }[];
         };
         BookSessionResponse: {
@@ -5634,6 +5646,10 @@ export interface components {
                     examples?: string[];
                     topic?: string;
                     tags?: string[];
+                    senseKey?: string;
+                    senseLabel?: string;
+                    display?: string;
+                    wordClass?: string;
                 }[];
                 progress?: {
                     [key: string]: unknown;
@@ -5720,6 +5736,10 @@ export interface components {
                     due?: string | null;
                     practiced?: boolean;
                     recentLapse?: boolean;
+                    senseKey?: string;
+                    senseLabel?: string;
+                    display?: string;
+                    wordClass?: string;
                 }[];
                 missing?: string[];
                 rejected?: {
@@ -5768,6 +5788,10 @@ export interface components {
                     examples?: string[];
                     topic?: string;
                     tags?: string[];
+                    senseKey?: string;
+                    senseLabel?: string;
+                    display?: string;
+                    wordClass?: string;
                 }[];
             };
         };
@@ -5848,6 +5872,10 @@ export interface components {
                     examples?: string[];
                     topic?: string;
                     tags?: string[];
+                    senseKey?: string;
+                    senseLabel?: string;
+                    display?: string;
+                    wordClass?: string;
                 }[];
             };
         };
@@ -5904,6 +5932,10 @@ export interface components {
                     examples?: string[];
                     topic?: string;
                     tags?: string[];
+                    senseKey?: string;
+                    senseLabel?: string;
+                    display?: string;
+                    wordClass?: string;
                 }[];
             };
         };
@@ -5950,6 +5982,10 @@ export interface components {
                 examples?: string[];
                 topic?: string;
                 tags?: string[];
+                senseKey?: string;
+                senseLabel?: string;
+                display?: string;
+                wordClass?: string;
             }[];
         };
         QuizSubmitResponse: {

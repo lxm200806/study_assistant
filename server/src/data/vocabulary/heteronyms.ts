@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import type { DisplayCase } from './display'
 
 export interface HeteronymExample {
   en: string
@@ -14,6 +15,13 @@ export interface HeteronymSense {
   meaning: string
   englishMeaning: string
   phonetic?: string
+  /** 词图图鉴里该义项复用的图片 id；空则回退到拼写对应图片。 */
+  atlasId?: string
+  /** 展示规则；专有名词义项用 title，品牌可用 display 显式覆盖。 */
+  displayCase?: DisplayCase
+  display?: string
+  /** 专有名词/语义类别，如 month、country、brand。 */
+  wordClass?: string
   topic?: string
   contentType?: string
   cefr?: string

@@ -158,8 +158,30 @@
       "word": "china",
       "tags": [
         "kew-unit:u1",
-        "src:list=pep-primary-ss-aihu"
-      ]
+        "src:list=pep-primary-ss-aihu",
+        "sense:country"
+      ],
+      "senseKey": "country",
+      "meaning": "中国",
+      "englishMeaning": "a country in East Asia",
+      "senseLabel": "中国",
+      "phonetic": "/ˈtʃaɪnə/",
+      "topic": "society",
+      "contentType": "non-fiction",
+      "cefr": "A1",
+      "examples": [
+        {
+          "en": "China is a large country in Asia.",
+          "role": "basic",
+          "zh": "中国是亚洲的一个大国。"
+        },
+        {
+          "en": "We visited China last summer.",
+          "role": "exam",
+          "zh": "去年夏天我们去了中国。"
+        }
+      ],
+      "exampleSentence": "China is a large country in Asia."
     },
     {
       "word": "canada",

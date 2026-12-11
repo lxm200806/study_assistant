@@ -177,9 +177,13 @@ model Vocabulary {
   contentType     String?  @map("content_type")
   topic           String?
   tags            String[] @default([])
-  /// 已不再拆义项；保留空值以兼容旧数据。
+  /// 强异义项的义项键；默认义项为空。身份由 (word, sense_key) 唯一键决定。
   senseKey        String   @default("") @map("sense_key")
   senseLabel      String   @default("") @map("sense_label")
+  /// 展示用词形（May / Monday / YouTube）；空串表示直接用 word。
+  displayWord     String   @default("") @map("display_word")
+  /// 专有名词/语义类别：month | weekday | language | festival | country | place | brand | ...
+  wordClass       String   @default("") @map("word_class")
   phoneticUk      String?  @map("phonetic_uk")
   phoneticUs      String?  @map("phonetic_us")
   synonyms        String   @default("")

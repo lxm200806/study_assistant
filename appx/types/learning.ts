@@ -73,6 +73,10 @@ export interface Vocabulary {
   visual?: boolean
   senseLabel?: string
   senseKey?: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  /** 专有名词/语义类别。 */
+  wordClass?: string
   cefr?: string
   topics?: string[]
   tags?: string[]

@@ -45,6 +45,8 @@ export interface TypingWord {
   tags?: string[]
   senseKey?: string
   senseLabel?: string
+  display?: string
+  wordClass?: string
   favorite: boolean
   skipMastered: boolean
   inWrongBook: boolean
@@ -177,6 +179,8 @@ function toTypingWord(
     tags: formatted.tags,
     senseKey: formatted.senseKey,
     senseLabel: formatted.senseLabel,
+    display: formatted.display,
+    wordClass: formatted.wordClass,
     ...mergeLexical(lexicalFrom(word)),
     ...flags,
     ...(meta

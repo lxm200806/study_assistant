@@ -51,8 +51,11 @@ describe('collectBookWordEntries', () => {
     const month = rows.find(row => row.senseKey === 'month')!
     expect(everyday.word).toBe('may')
     expect(everyday.meaning).toBe('可能，也许')
+    expect(everyday.display).toBe('')
     expect(month.meaning).toBe('五月')
     expect(month.senseLabel).toBe('月份')
+    expect(month.display).toBe('May')
+    expect(month.wordClass).toBe('month')
     expect(month.examples).toContain('We will go on a trip in May.')
   })
 
@@ -85,6 +88,22 @@ describe('collectBookWordEntries', () => {
       'Birds zzflyx over the school.',
       'A zzflyx sits on the window.'
     ])
+  })
+
+  it('resolves proper-noun display for default senses', () => {
+    const rows = collectBookWordEntries([{ word: 'monday' }])
+    expect(rows[0].display).toBe('Monday')
+    expect(rows[0].wordClass).toBe('weekday')
+  })
+
+  it('resolves country China without changing porcelain china', () => {
+    const country = collectBookWordEntries([{ word: 'china', senseKey: 'country' }])
+    expect(country[0].display).toBe('China')
+    expect(country[0].wordClass).toBe('country')
+
+    const porcelain = collectBookWordEntries([{ word: 'china' }])
+    expect(porcelain[0].display).toBe('')
+    expect(porcelain[0].wordClass).toBe('')
   })
 
   it('keeps different spellings apart', () => {
