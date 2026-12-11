@@ -32,9 +32,8 @@ npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005
 npm run dev:api            # API only, foreground
 npm run dev:appx           # APPX Web only, foreground
 npm run dev:status         # DB + API + APPX + atlas asset status
-npm run build:h5
-npm run build:mp-weixin
-npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
+npm run appx:test          # APPX unit tests
+npm run appx:compile:web   # compile-only validation for APPX Web
 npm run dev:restart -- appx  # restart APPX (also api / all)
 
 cd server
@@ -77,17 +76,17 @@ node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 curl.exe -s -o NUL -w "health %{http_code}`n" http://127.0.0.1:3005/health
 curl.exe -s -o NUL -w "ready  %{http_code}`n" http://127.0.0.1:3005/ready
 curl.exe -s -o NUL -w "books  %{http_code}`n" http://127.0.0.1:3005/api/books
-curl.exe -s -o NUL -w "h5     %{http_code}`n" http://127.0.0.1:5173/
-curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5173/api/books
+curl.exe -s -o NUL -w "appx   %{http_code}`n" http://127.0.0.1:5273/
+curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5273/api/books
 ```
 
-`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the Vite `/api` proxy are all healthy; `:3005/api/books` and `:5173/api/books` must return the same byte count.
+`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the APPX `/api` proxy are all healthy; `:3005/api/books` and `:5273/api/books` must return the same byte count.
 
 **Notes:**
 
 - `logs/server.pid` / `logs/client.pid` now contain the real launcher PID (nodemon for API, node for H5). `stop` kills the port listener *and* the recorded launcher, so nodemon cannot respawn the child behind your back. Do not kill pid files manually; use `stop`.
 - The Vite build needs `NODE_OPTIONS=--require scripts/patch-os-ni.cjs`; `dev.mjs` injects it with forward slashes (backslashes get eaten when Node re-parses `NODE_OPTIONS`).
-- Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches the H5 build at `http://<lan-ip>:5173/` (this machine: `192.168.1.30:5173`).
+- Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches APPX Web at `http://<lan-ip>:5273/`.
 - `.sh` files must stay LF. `.gitattributes` enforces `*.sh text eol=lf`; with `core.autocrlf=true` a stale CRLF checkout makes bash fail with `$'\r': command not found`.
 
 ### Local TTS sidecar (optional)
@@ -130,7 +129,7 @@ npm run test:e2e    # Playwright H5 smoke; starts or reuses the H5 dev server
 
 Frontend unit tests use Vitest + happy-dom + Vue plugin + a uni mock: `npm run test:frontend` runs 15 files / 55 tests covering `user`/`vocabulary` stores, `StateHint`, and pure utils (`storage`, `quiz-options`, `tts-text`, `speech-text`, `typing-engine/normalize-word`); config is `vitest.config.ts`. Playwright covers 15 H5 smoke cases in `e2e/smoke.spec.ts`: login form, API login error, unauthenticated redirect, mocked login → role page, quiz start + PC rail, authenticated book list, book switch confirmation, article textbook switch, unit-page book switch, rail article catalog escape, typing article catalog link, membership plans, recognition setup, Chinese drill card, and student typing setup → practice start. `e2e/real-api.spec.ts` is an opt-in real API + Postgres test (`E2E_REAL_API=1`), run by the `e2e-real` CI job. On Windows local runs use the system Edge channel (`PLAYWRIGHT_CHANNEL` overrides); CI installs Chromium. Root `npm run test` delegates to the backend. There are 47 Vitest files (46 unit + `src/integration/critical-flows.test.ts`). Without a test database: 291 tests pass and the 29 integration tests are skipped; `npm run test:db` creates a random `it_*` schema, runs `prisma migrate deploy`, executes all 320 tests, then drops the schema. The integration suite covers register/login/refresh → learner → book session → practice → session completion, quiz, Chinese course creation/today/review, typing queue/answer/mark/list/activity/history/session/articles, screening + daily review settlement, chat send/history/quota/SSE (forced deterministic fallback), profile/vocab/book helper endpoints, student create/rename/archive, Chinese/library/admin/speech/tts boundaries, 401/403/404/409 error paths, and `/api/v1` + idempotency replay.
 
-The README's pre-commit verification is: backend `npm run test` + `npm run build`, then root `npm run typecheck`, `npm run lint`, `npm run lint:server`, `npm run build:h5`, and optionally `npm run test:e2e`. Root `.eslintrc.cjs` covers `src/**` (Vue + TypeScript + Prettier); `server/.eslintrc.cjs` covers `server/src/**` and runs with `--max-warnings 0`. `npm run typecheck` runs `vue-tsc --noEmit`. CI sets `TEST_DATABASE_URL` against a PostgreSQL 16 service, so `npm test` runs the integration suite there too; it also builds H5 + mp-weixin, checks that `src/types/api-generated.ts` is up to date, and runs frontend unit + Playwright smoke suites. A separate `e2e-real` job starts the API against a PostgreSQL service and runs the real-backend Playwright test.
+The README's pre-commit verification is: backend `npm run test` + `npm run build`, then root `npm run appx:test` and `npm run lint:server`. `server/.eslintrc.cjs` covers `server/src/**` and runs with `--max-warnings 0`. CI sets `TEST_DATABASE_URL` against a PostgreSQL 16 service, so `npm test` runs the integration suite there too, and runs `npm run appx:test`. APPX Web compile stays on the machine that has HBuilderX (`npm run appx:compile:web`). The `e2e-real` job starts the API and checks `/ready`.
 
 ### Production
 
@@ -195,15 +194,15 @@ This is the most important cross-cutting concept:
 
 ### Frontend
 
-- `src/main.ts` creates the SSR-style UniApp app with Pinia and installs a global `errorHandler` (logs unhandled component errors). `src/pages.json` defines pages, tabBar, and the wide-screen `leftWindow`.
+- `appx/main.ts` creates the uni-app x app with Pinia. `appx/pages.json` defines pages and the tabBar.
 - **API client:** endpoint wrappers live in `src/api/` by domain (`client.ts` + `auth.ts`, `learning.ts`, `speech.ts`, `typing.ts`, `chinese.ts`); `src/utils/api.ts` is a compatibility re-export. Base URL is same-origin `/api` on H5 (Vite proxy in dev, Nginx in prod); non-H5 builds require `VITE_API_BASE`. The wrapper handles 401 refresh-and-retry, session-expired modal, 403 → `BOOK_LOCKED`, and a "backend not started" toast. Token storage goes through `src/platform/storage.ts`.
 - **Platform layer:** `src/platform/` is the cross-platform boundary: `runtime.ts` (H5 / mp-weixin / app detection), `storage.ts` (uni storage + token helpers), `audio.ts` (recorder / Web Audio), `stream.ts` (H5 SSE via fetch; WeChat mini-program via `uni.request` `enableChunked`; other non-H5 environments fall back to `/chat/send`). New code should import these adapters instead of calling `fetch`, `MediaRecorder`, `window`, or `uni.getSystemInfoSync` directly. `src/utils/audio-recording.ts` and `src/utils/chat-stream.ts` are compatibility re-exports. Layouts are still driven by `pages.json` + `App.vue` + `windows/left-window.vue`; extract `src/layouts/` only when a near-term App target is confirmed.
 - **Stores:** `src/stores/user.ts` (session, active learner, subject/role switching, `applyAppShell`) and `src/stores/vocabulary.ts` (current book, session loading, progress/due counts, maps).
-- Training pages share `src/composables/useTrainingFlow.ts`, `useTrainingStart.ts`, and `useDailySession.ts`; streaming audio is in `useStreamingAsr.ts` / `useStreamingTts.ts`. The large typing page keeps its styles in `src/pages/typing/typing.scss`, shared page types in `typing.types.ts`, and setup/history loading in `useTypingSetup.ts`; keep new pure logic out of the SFC where possible.
+- Training and typing pages live under `appx/pages/`. Keep new pure logic in `appx/utils/` when a page file is already large.
 - **Route guards:** `src/utils/subject.ts` exposes `requireReadySession()` / `requireSubject()`. Accounts without a chosen role or learners are redirected to `pages/family/students`. `activeSubject` switches English/Chinese UX (tab labels, landing pages) via `applyAppShell`.
-- **PC shell:** on wide screens the left rail (`src/windows/left-window.vue`) is the shell and only the right `uni-main` scrolls. Change only the task page's template and scoped styles; do not add global `html`/`body`/`uni-main`/`page` selectors in pages, and do not touch `App.vue` pc-shell rules or `pages.json` shell entries unless the task is about the shell. See `doc/pc-shell-layout.md`.
+- **PC shell:** on wide screens `appx/components/StudentNav.uvue` is the left rail and `appx/App.uvue` reserves 200px. Change only the task page unless the task is the shell. See `doc/pc-shell-layout.md`.
 - **Theming:** colors must come from `--pc-*` CSS variables (defaults in `App.vue`, applied by `src/utils/pc-theme.ts`). Do not hardcode `#fff`/`#000` or bypass layers; see `doc/theme-layers.md`.
-- Primary-school article pages (`src/pages/primary/*`) read bundled JSON from `src/data/primary/` (catalog + book JSON, overlaid by gitignored `local/*-textbook.json`); word training still goes through the API.
+- Primary-school article pages (`appx/pages/primary/*`) read bundled JSON from `appx/data/primary/`; word training still goes through the API.
 
 ### Content data pipelines
 

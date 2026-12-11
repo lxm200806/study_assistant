@@ -168,10 +168,10 @@ npm run dev
 ### 前端
 
 ```bash
-npm run dev:h5
-npm run build:h5
-npm run dev:mp-weixin
-npm run build:mp-weixin
+npm run dev:appx
+npm run appx:compile:web
+npm run appx:test
+npm run appx:compile:mp-weixin
 ```
 
 ### 后端
@@ -196,7 +196,7 @@ npm run gen:api
 
 | 项 | 默认值 |
 |----|--------|
-| 前端端口 | 5173 |
+| 前端端口 | 5273 |
 | 后端端口 | 3005（本地）/ 3004（Docker） |
 | API 基础地址 | `/api`，由 Vite 代理到 `http://127.0.0.1:3005` |
 | 数据库 | PostgreSQL `localhost:5432/study_assistant` |

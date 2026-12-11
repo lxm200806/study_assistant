@@ -3,9 +3,7 @@
  * 命令总览 / 维护检查。
  *
  * 用法:
- *   npm run help                  # 只看当前开发需要的命令
- *   npm run help -- --all         # 连旧版/CI 命令一起看
- *   npm run help -- --legacy      # 只看旧版/CI 命令
+ *   npm run help                  # 当前开发命令
  *   npm run help:check            # 检查 package.json 与命令目录是否同步
  *
  * 维护约定：新增/删除 package.json script 时同步修改本文件的 CATALOG；
@@ -20,7 +18,6 @@ const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'))
 const scripts = pkg.scripts || {}
 
 const ACTIVE = 'active'
-const LEGACY = 'legacy'
 
 const CATALOG = [
   {
@@ -52,7 +49,8 @@ const CATALOG = [
       ['test:db', '后端单元 + 数据库集成测试（临时 schema）', ACTIVE],
       ['test:vocabulary', '词汇多义项/专有名词展示审计（改词书后必跑）', ACTIVE],
       ['content:normalize-senses', '把旧 senseKey 残留收编回默认义项（默认 dry-run，-- --apply 执行）', ACTIVE],
-      ['lint:server', '后端 ESLint（零警告）', ACTIVE]
+      ['lint:server', '后端 ESLint（零警告）', ACTIVE],
+      ['gen:api', '导出 OpenAPI 并生成 appx/types/api-generated.ts', ACTIVE]
     ]
   },
   {
@@ -73,23 +71,6 @@ const CATALOG = [
     entries: [
       ['help', '显示本命令总览', ACTIVE],
       ['help:check', '检查 package.json 与本命令目录是否同步', ACTIVE]
-    ]
-  },
-  {
-    title: '旧版 H5 / CI 历史命令（已放弃，默认隐藏）',
-    entries: [
-      ['typecheck', '旧版 src 前端类型检查（CI 仍使用）', LEGACY],
-      ['lint', '旧版 src 前端 ESLint（CI 仍使用）', LEGACY],
-      ['test:frontend', '旧版 src 前端 Vitest（CI 仍使用）', LEGACY],
-      ['test:frontend:watch', '旧版 src 前端 Vitest watch', LEGACY],
-      ['test:e2e', '旧版 H5 Playwright smoke（CI 仍使用）', LEGACY],
-      ['gen:api', '生成旧版 src/types/api-generated.ts（CI 校验）', LEGACY],
-      ['build:h5', '旧版 H5 构建（CI 仍使用）', LEGACY],
-      ['build:mp-weixin', '旧版微信小程序构建（CI 仍使用）', LEGACY],
-      ['check:mp-size', '旧版小程序体积门禁', LEGACY],
-      ['build:app', '旧版 App 构建', LEGACY],
-      ['build:app:lan', '旧版 App 局域网构建', LEGACY],
-      ['fix:native', '旧版原生依赖修复脚本', LEGACY]
     ]
   }
 ]
@@ -123,39 +104,26 @@ function check() {
   return false
 }
 
-function print(mode) {
-  const showLegacy = mode === 'all' || mode === 'legacy'
-  const onlyLegacy = mode === 'legacy'
-
+function print() {
   console.log('知语 · 命令总览\n')
   for (const group of CATALOG) {
-    const isLegacyGroup = group.entries.every(entry => entry[2] === LEGACY)
-    if (!showLegacy && isLegacyGroup) continue
-    if (onlyLegacy && !isLegacyGroup) continue
-
     console.log(`${group.title}`)
     for (const [name, description] of group.entries) {
-      if (onlyLegacy && !isLegacyGroup) continue
-      if (!showLegacy && isLegacyGroup) continue
       console.log(`  npm run ${name.padEnd(24)} ${description}`)
     }
     console.log('')
   }
 
-  if (!onlyLegacy) {
-    console.log('底层进程管理器（需要更精细控制时使用）')
-    console.log('  node scripts/dev.mjs start|stop|restart|status [all|api|appx]')
-    console.log('  node scripts/dev.mjs migrate           # prisma generate + migrate deploy')
-    console.log('  node scripts/dev.mjs kill-port <端口> [名称]')
-    console.log('')
-    console.log('提示：旧版 H5 命令默认隐藏；使用 npm run help -- --all 查看全部。')
-    console.log('维护：新增或删除 npm script 后，同步更新 scripts/help.mjs 并运行 npm run help:check。')
-  }
+  console.log('底层进程管理器（需要更精细控制时使用）')
+  console.log('  node scripts/dev.mjs start|stop|restart|status [all|api|appx]')
+  console.log('  node scripts/dev.mjs migrate           # prisma generate + migrate deploy')
+  console.log('  node scripts/dev.mjs kill-port <端口> [名称]')
+  console.log('')
+  console.log('维护：新增或删除 npm script 后，同步更新 scripts/help.mjs 并运行 npm run help:check。')
 }
 
 const args = process.argv.slice(2)
 if (args.includes('--check')) {
   process.exit(check() ? 0 : 1)
 }
-const mode = args.includes('--all') ? 'all' : args.includes('--legacy') ? 'legacy' : 'default'
-print(mode)
+print()

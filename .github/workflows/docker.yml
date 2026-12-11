@@ -50,38 +50,11 @@ jobs:
       - name: Command catalog
         run: npm run help:check
 
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Lint
-        run: npm run lint
+      - name: APPX unit tests
+        run: npm run appx:test
 
       - name: Lint backend
         run: npm run lint:server
-
-      - name: Frontend unit tests
-        run: npm run test:frontend
-
-      - name: Build H5
-        run: npm run build:h5
-
-      - name: Build MP-Weixin
-        run: npm run build:mp-weixin
-
-      - name: Check mini-program package size
-        run: npm run check:mp-size
-
-      - name: Cache Playwright browsers
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
-
-      - name: E2E smoke
-        run: npm run test:e2e
 
       - name: Install backend dependencies
         working-directory: server
@@ -92,7 +65,7 @@ jobs:
         run: npm run prisma:generate
 
       - name: API contract types up to date
-        run: npm run gen:api && git diff --exit-code src/types/api-generated.ts
+        run: npm run gen:api && git diff --exit-code -- appx/types/api-generated.ts
 
       - name: Backend tests (unit + DB integration)
         working-directory: server
@@ -149,8 +122,6 @@ jobs:
       DATABASE_URL: "postgresql://study:study123@localhost:5432/study_assistant_e2e?schema=public"
       JWT_SECRET: "e2e_access_secret_at_least_32_characters_long"
       JWT_REFRESH_SECRET: "e2e_refresh_secret_at_least_32_characters_long"
-      E2E_REAL_API: "1"
-      E2E_API_BASE: "http://127.0.0.1:3005"
       NODE_ENV: test
 
     steps:
@@ -160,12 +131,7 @@ jobs:
         with:
           node-version: 20
           cache: npm
-          cache-dependency-path: |
-            package-lock.json
-            server/package-lock.json
-
-      - name: Install dependencies
-        run: npm ci
+          cache-dependency-path: server/package-lock.json
 
       - name: Install backend dependencies
         working-directory: server
@@ -183,21 +149,11 @@ jobs:
         working-directory: server
         run: npm run build
 
-      - name: Cache Playwright browsers
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
-
-      - name: Run real API E2E
+      - name: API ready
         run: |
           mkdir -p logs
           (cd server && node dist/server.js > ../logs/e2e-api.log 2>&1 &)
           curl --retry 60 --retry-delay 2 --retry-all-errors -fsS http://127.0.0.1:3005/ready
-          npm run test:e2e -- e2e/real-api.spec.ts
 
       - name: API log on failure
         if: failure()
@@ -230,15 +186,6 @@ jobs:
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha
 
-      - name: Extract Web metadata
-        id: meta-web
-        uses: docker/metadata-action@v5
-        with:
-          images: ${{ env.REGISTRY }}/${{ github.repository }}/web
-          tags: |
-            type=raw,value=latest,enable={{is_default_branch}}
-            type=sha
-
       - name: Build API image
         uses: docker/build-push-action@v6
         with:
@@ -249,14 +196,3 @@ jobs:
           labels: ${{ steps.meta-api.outputs.labels }}
           cache-from: type=gha,scope=api
           cache-to: type=gha,mode=max,scope=api
-
-      - name: Build Web image
-        uses: docker/build-push-action@v6
-        with:
-          context: .
-          file: deploy/web/Dockerfile
-          push: ${{ github.event_name != 'pull_request' }}
-          tags: ${{ steps.meta-web.outputs.tags }}
-          labels: ${{ steps.meta-web.outputs.labels }}
-          cache-from: type=gha,scope=web
-          cache-to: type=gha,mode=max,scope=web

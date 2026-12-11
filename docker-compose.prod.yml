@@ -135,8 +135,6 @@ services:
     build:
       context: .
       dockerfile: deploy/web/Dockerfile
-      args:
-        VITE_ASSET_BASE: ${VITE_ASSET_BASE:-}
     image: ${WEB_IMAGE:-ghcr.io/lxm200806/study_assistant/web:${IMAGE_TAG:-latest}}
     container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-web
     restart: unless-stopped

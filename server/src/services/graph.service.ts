@@ -12,7 +12,7 @@ import { loadWordScoreMap, type WordScoreSnapshot } from './word-score.service'
 import { computeDisplayMastery } from './review-engine.service'
 import { todayKey } from '../utils/date-key'
 import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
-import { asFlatSense, loadGlobalSenses } from '../data/vocabulary/senses'
+import { asFlatSense, loadSenseHeads } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
 import { resolveWordDisplay } from '../data/vocabulary/display'
 
@@ -351,9 +351,9 @@ export async function getBookMap(userId: string, bookCode: string) {
  * Mastery comes from learner stats when present; lexicon-only words are unpracticed.
  */
 export async function getGlobalMap(userId: string, limit = 20_000) {
-  const senses = loadGlobalSenses()
-  const lexiconWords = Object.keys(senses).sort()
-  const targetWords = lexiconWords.slice(0, Math.max(1, limit))
+  const heads = loadSenseHeads(limit)
+  const senseByWord = new Map(heads.map(item => [item.word, item.sense]))
+  const targetWords = heads.map(item => item.word)
 
   const dbRows = targetWords.length
     ? await prisma.vocabulary.findMany({
@@ -374,7 +374,7 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
   const aggregatedMap = aggregateBookWordStats(dbIds, statsMap)
 
   const words: MapWordEntry[] = targetWords.map(word => {
-    const flat = asFlatSense(senses[word])
+    const flat = asFlatSense(senseByWord.get(word))
     const id = idByWord.get(word) || `senses:${word}`
     const display = resolveWordDisplay(word)
     const row: WordRow = {

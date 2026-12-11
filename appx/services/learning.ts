@@ -1,7 +1,6 @@
 import { request } from '@/services/client'
 import { buildQuery } from '@/utils/query'
 import type {
-  Book,
   BookProgress,
   BookSessionData,
   DailyStats,
@@ -13,6 +12,7 @@ import type {
 import type { VocabularyMapData } from '@/types/map'
 import type { WordScoreListData } from '@/types/score'
 import type { ApiResponse } from '@/types/auth'
+import type { components } from '@/types/api-generated'
 import type { BookUnitData, BookUnitsData } from '@/types/learning'
 
 export const vocabularyAPI = {
@@ -31,8 +31,8 @@ export const vocabularyAPI = {
 }
 
 export const bookAPI = {
-  list(): Promise<ApiResponse<Book[]>> {
-    return request<Book[]>('/books', 'GET')
+  list(): Promise<components['schemas']['BookListResponse']> {
+    return request<components['schemas']['BookListResponse']>('/books', 'GET')
   },
 
   progress(code: string): Promise<ApiResponse<BookProgress>> {
