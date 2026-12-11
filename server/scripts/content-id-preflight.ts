@@ -2,6 +2,7 @@ import 'dotenv/config'
 import fs from 'node:fs'
 import path from 'node:path'
 import { PrismaClient } from '@prisma/client'
+import { ENGLISH_ARTIFACTS } from '../src/data/paths'
 import {
   CONTENT_ID_NAMESPACE,
   bookContentId,
@@ -17,7 +18,7 @@ import {
  * 用法：
  *   cd server
  *   npm run content:id-preflight
- *   npm run content:id-preflight -- --out data/migration-reports/dry-run --sample 50
+ *   npm run content:id-preflight -- --out data/artifacts/english/migration-reports/dry-run --sample 50
  */
 
 interface VocabularyRow {
@@ -58,7 +59,7 @@ function usage(): string {
   npm run content:id-preflight -- [options]
 
 选项：
-  --out <dir>   报告目录；默认 data/migration-reports/content-id-<时间戳>
+  --out <dir>   报告目录；默认 data/artifacts/english/migration-reports/content-id-<时间戳>
   --sample <n>  控制台列出的样本数，默认 ${DEFAULT_SAMPLE}
   --help        显示帮助
 
@@ -80,13 +81,7 @@ function optionValue(argv: string[], index: number): { value: string; next: numb
 
 function parseArgs(argv: string[]): Options {
   const stamp = new Date().toISOString().replace(/[:.]/g, '-')
-  let outDir = path.join(
-    __dirname,
-    '..',
-    'data',
-    'migration-reports',
-    `content-id-${stamp}`
-  )
+  let outDir = path.join(ENGLISH_ARTIFACTS, 'migration-reports', `content-id-${stamp}`)
   let sample = DEFAULT_SAMPLE
 
   for (let index = 0; index < argv.length; index += 1) {

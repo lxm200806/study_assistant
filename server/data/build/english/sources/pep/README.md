@@ -14,10 +14,10 @@
 
 ## 文件
 
-- 单元词表：`data/vocabulary/units/<code>.json`
-- 释义种子：`data/sources/pep/<code>-glosses.json`
-- 自编课文：`data/vocabulary/passages/<code>.json`
-- 原文槽位：`data/vocabulary/passages/<code>-textbook.json`
+- 单元词表：`data/build/english/units/<code>.json`
+- 释义种子：`data/build/english/sources/pep/<code>-glosses.json`
+- 自编课文：`data/runtime/english/passages/<code>.json`
+- 原文槽位：`data/runtime/english/passages/<code>-textbook.json`
 - 已授权原文：`<code>-textbook.local.json`（gitignore）
 
 ## 同步
@@ -30,7 +30,7 @@ npm run tongbu:cishu -- --force pep-g3a-2024 pep-g3b-2025 pep-g4a-2025 pep-g4b-2
 
 本仓库不收录教材课文原文。
 
-个人课本 Markdown（PEP + 精通）放在 `data/kb/md/`（gitignore）。对齐册次后：
+个人课本 Markdown（PEP + 精通）放在 `data/downloads/english/kb/md/`（gitignore）。对齐册次后：
 
 ```bash
 npm run kb:sync

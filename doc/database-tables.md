@@ -658,6 +658,6 @@ zy_cf_chinese_resource ← zy_cf_chinese_published
 - 改表结构请改 `server/prisma/schema.prisma` 并做迁移，然后同步更新本文档。
 - 用户数 / DAU / 留存只统计 `zy_usr_user` 和 `zy_log_account_daily_active`，不要把 `zy_usr_learner` 算进去。
 - 语文发布包同步时按 `point_key` 更新 `zy_cf_chinese_published`，按 `entry_key` 更新 `zy_cf_chinese_entry`。
-- 成语词条的拼音、释义以 `server/data/chinese/raw/idioms/` 下的分卷 JSON 为准，数据库只存发布后的题卡。
+- 成语词条的拼音、释义以 `server/data/build/chinese/idioms/` 下的分卷 JSON 为准，数据库只存发布后的题卡。
 - 键盘拼读的复习状态写 `zy_usr_typing_mode_stat` / `zy_usr_article_sentence_card`，不要写 `zy_usr_vocabulary_stat.writing`。
 - `zy_cf_book.id` / `zy_cf_vocabulary.id` 是确定性 UUID v5，分别由 `bookContentId(code)`、`vocabularyContentId(word)` 生成；用户、学习者、支付等运行数据仍是随机 UUID。新增内容必须显式传入确定性 ID，不要恢复 `@default(uuid())`。

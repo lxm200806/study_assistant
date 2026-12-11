@@ -88,7 +88,7 @@ npm run tts:assets -- --word apple,zebra
 npm run tts:assets -- --kind words --word apple --force
 ```
 
-- 词表来自 `server/data/sources/senses/*.json`（约 1.12 万词）；
+- 词表来自 `server/data/runtime/english/senses/*.json`（约 1.12 万词）；
   例句来自每条释义的 `sentences[].en`（去重后约 2.32 万条）。
 - 例句按清洗后的文本（最长 200 字符，与 `/api/tts` 查询上限一致）做 key；
   统一小写 + 折叠空白。应用请求的文本清洗后必须一致才会命中，否则 404（不播放）。
@@ -112,7 +112,7 @@ npm run tts:audit -- --kind examples --concurrency 12
 
 每个文件解码成 PCM 后检查：结尾是否还有能量（`truncated`，通常是合成被截断）、
 语音时长是否过短/过长、开头静音是否过长、是否空文件或无法解码、是否削波。
-报告默认写到 `server/data/audio-reports/`（gitignored），摘要会列出最可疑的条目；
+报告默认写到 `server/data/artifacts/english/audio-reports/`（gitignored），摘要会列出最可疑的条目；
 `--top N` 控制条数，`--limit N` 可先小样本试跑，`--since <ISO时间>` 只检查这次
 新生成的文件（增量复检，例如用 manifest 的 `lastRun.startedAt`）。
 
@@ -130,8 +130,8 @@ npm run tts:audit -- --kind words --top 10
 短语的正常特征，需要检查后加 `--all-flags` 或 `--flags` 显式选择：
 
 ```bash
-npm run tts:repair -- --report data/audio-reports/<report>.json --dry-run
-npm run tts:repair -- --report data/audio-reports/<report>.json
+npm run tts:repair -- --report data/artifacts/english/audio-reports/<report>.json --dry-run
+npm run tts:repair -- --report data/artifacts/english/audio-reports/<report>.json
 ```
 
 发布前校验本地 manifest / word-index / examples-index / mp3 是否一致，并可对
@@ -211,7 +211,7 @@ H5 的短词、≤200 字符例句和切块后的长文现在也优先走 `/api/
 # 只校验 + 打印计划，不写文件
 npm run publish:audio -- --dry-run
 
-# 生成发布包：server/data/audio-releases/<profile>-<ts>.tar.gz（源：assets/audio）
+# 生成发布包：server/data/artifacts/english/audio-releases/<profile>-<ts>.tar.gz（源：assets/audio）
 # 同时写 .sha256 和 .release.json
 npm run publish:audio
 

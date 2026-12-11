@@ -35,33 +35,23 @@ server/.env
 server/certs/
 *.pem
 server/openapi.json
-server/data/chinese/official/
-server/data/kb/downloads/
-server/data/kb/md/
-server/data/sources/downloads/
-server/data/sources/ecdict.csv
-server/data/sources/ecdict.mini.csv
-server/data/sources/en-dict-cache.json
-server/data/sources/senses.json.bak
-# 剑桥官方词表 PDF 提取文本，仅本地生成，勿提交
-server/data/sources/mse/*.txt
-server/data/tts-cache/
-server/data/tts-export/
+# 下载/本地私有原始文件：不进仓库、不进镜像
+server/data/downloads/english/kb/downloads/
+server/data/downloads/english/kb/md/
+server/data/downloads/english/dictionary/
+server/data/downloads/english/mse/*.txt
+server/data/downloads/chinese/
 # 词典/例句音频资产库（npm run tts:assets 生成，按音色包部署）
 server/data/audio/
-# npm run publish:audio 的输出（tar.gz / sha256 / release.json）
-server/data/audio-releases/
-# npm run tts:audit 的质检报告
-server/data/audio-reports/
-# content:id-preflight 生成的迁移预检报告（含 word/id 映射）
-server/data/migration-reports/
+# 工具输出 / 运行时生成物：报告、发布包、TTS 导出、官方语文包等
+server/data/artifacts/
 # release.sh 的数据库备份
 backups/
 tts-service/.venv/
 tts-service/.pytest_cache/
 tts-service/.ruff_cache/
 tts-service/models/
-server/data/vocabulary/passages/*.local.json
+server/data/runtime/english/passages/*.local.json
 server/dist/
 server/materials/
 server/prisma/dev.db

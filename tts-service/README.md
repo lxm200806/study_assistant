@@ -111,7 +111,7 @@ TTS_LOCAL_VOICE_UK_MALE=bm_george
 ```
 
 然后重启 API，请求 `GET /api/tts?word=apple&token=<access token>` 验证。
-词音频会缓存到 `server/data/tts-cache/`，文件名形如
+词音频会缓存到 `server/data/artifacts/english/tts-cache/`，文件名形如
 `apple.us.local.af_heart.mp3`（local 缓存与现有 edge/词典缓存分离）。
 
 批量生成：
@@ -123,7 +123,7 @@ npm run tts:pregenerate -- --source all
 ```
 
 - `words` 预热 `/api/tts` 缓存；
-- `examples` / `articles` 导出 MP3 到 `server/data/tts-export/` 并写 `manifest.jsonl`。
+- `examples` / `articles` 导出 MP3 到 `server/data/artifacts/english/tts-export/` 并写 `manifest.jsonl`。
 
 ## 已知限制
 

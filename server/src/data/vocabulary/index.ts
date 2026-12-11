@@ -1,9 +1,10 @@
 import fs from 'fs'
 import path from 'path'
 import type { BookData, WordData } from './types'
+import { ENGLISH_RUNTIME } from '../paths'
 
-// JSON 词库在 server/data/vocabulary/books（构建脚本输出）
-const BOOKS_DIR = path.join(__dirname, '../../../data/vocabulary/books')
+// JSON 词库在 server/data/runtime/english/books（构建脚本输出）
+const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 
 function loadBookJson(code: string): BookData | null {
   const file = path.join(BOOKS_DIR, `${code}.json`)

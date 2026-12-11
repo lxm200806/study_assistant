@@ -42,7 +42,7 @@ npm run content:id-preflight
 只执行 `SELECT`，不会修改数据库。默认输出到：
 
 ```text
-server/data/migration-reports/content-id-<时间戳>/
+server/data/artifacts/english/migration-reports/content-id-<时间戳>/
   summary.json
   vocabulary-map.preview.json
   book-map.preview.json

@@ -3,11 +3,11 @@ const fs = require('fs')
 const path = require('path')
 
 const root = path.join(__dirname, '../..')
-const idiomDir = path.join(root, 'data/chinese/raw/idioms')
+const idiomDir = path.join(root, 'data/build/chinese/idioms')
 const entryPath = path.join(idiomDir, '小学成语.json')
-const generatedDir = path.join(idiomDir, 'generated')
+const generatedDir = path.join(root, 'data/runtime/chinese/idioms/generated')
 const publishPath = path.join(generatedDir, '小学成语_发布包.json')
-const dictionaryPath = path.join(root, 'data/sources/idiom-xinhua.json')
+const dictionaryPath = path.join(root, 'data/downloads/chinese/idiom-xinhua.json')
 
 const CARD_FILES = {
   recite: '小学成语_题卡_背诵.json',

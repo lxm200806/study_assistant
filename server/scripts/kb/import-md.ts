@@ -1,5 +1,5 @@
 /**
- * 从 server/data/kb/md 同步全部课本：
+ * 从 server/data/downloads/english/kb/md 同步全部课本：
  * - units（新书；preserveUnits 的新教材不覆盖）
  * - textbook 槽位 + *.local.json + primary/local overlay
  * - src/data/primary/<code>.json + catalog.json
@@ -9,12 +9,13 @@
 import fs from 'fs'
 import path from 'path'
 import { KB_BOOKS, type KbBookMeta } from './book-map'
+import { ENGLISH_BUILD, ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../../src/data/paths'
 
 const ROOT = path.resolve(__dirname, '../..')
-const MD_ROOT = path.join(ROOT, 'data/kb/md')
-const UNITS_DIR = path.join(ROOT, 'data/vocabulary/units')
-const PASSAGES_DIR = path.join(ROOT, 'data/vocabulary/passages')
-const GLOSSES_DIR = path.join(ROOT, 'data/sources/pep')
+const MD_ROOT = path.join(ENGLISH_DOWNLOADS, 'kb', 'md')
+const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
+const PASSAGES_DIR = path.join(ENGLISH_RUNTIME, 'passages')
+const GLOSSES_DIR = path.join(ENGLISH_BUILD, 'sources', 'pep')
 const PRIMARY_DIR = path.join(ROOT, '../src/data/primary')
 const PRIMARY_LOCAL = path.join(PRIMARY_DIR, 'local')
 
@@ -443,7 +444,7 @@ function importOne(meta: KbBookMeta) {
   writeJson(path.join(PASSAGES_DIR, `${meta.code}-textbook.local.json`), {
     bookCode: meta.code,
     kind: 'textbook',
-    note: '由 server/data/kb/md 导入；gitignore，勿提交',
+    note: '由 server/data/downloads/english/kb/md 导入；gitignore，勿提交',
     passages: localPassages
   })
   writeJson(path.join(PRIMARY_LOCAL, `${meta.code}-textbook.json`), {

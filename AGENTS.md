@@ -188,10 +188,10 @@ This is the most important cross-cutting concept:
 
 ### Chinese (语文) domain
 
-- Content packs in `server/data/chinese/raw/*.json` are registered in `server/src/chinese/materials.ts` and synced into `zy_cf_chinese_resource` → `zy_cf_chinese_published` point cards; user imports go through a draft/publish flow (`drafts.ts`, statuses `draft | published | discarded`). Entries and grade/level links use `zy_cf_chinese_entry`, `zy_cf_chinese_entry_grade`, `zy_cf_chinese_entry_level`.
+- Content packs in `server/data/runtime/chinese/packs/*.json` are registered in `server/src/chinese/materials.ts` and synced into `zy_cf_chinese_resource` → `zy_cf_chinese_published` point cards; user imports go through a draft/publish flow (`drafts.ts`, statuses `draft | published | discarded`). Entries and grade/level links use `zy_cf_chinese_entry`, `zy_cf_chinese_entry_grade`, `zy_cf_chinese_entry_level`. Official bundles generated at startup live under `server/data/artifacts/chinese/official` (gitignored, not shipped).
 - Courses (`zy_usr_chinese_course`) filter published cards by kind/level/grade/difficulty. Daily planning/queue is in `course.service.ts` + `schedule.ts`; study modes `learn | test | recite | filter` are in `study-modes.ts` (test cannot reveal answers; recite does not update SM-2).
 - Scheduling uses SM-2 (`server/src/chinese/sm2.ts`), completely separate from English FSRS. Answer grading is Levenshtein-based in `grade.ts` (quality 1/3/5).
-- Idioms: `server/data/chinese/raw/idioms/` is the source of truth. Edit the split source files, run `cd server && npm run build:idioms`, then `npm run audit:idioms` (must be zero errors), then sync through `/api/chinese/resources/*` (`sync-all` / `sync-incremental` / `:id/sync`). `generated/小学成语_发布包.json` is generated — never hand-edit it.
+- Idioms: `server/data/build/chinese/idioms/` is the source of truth. Edit the split source files, run `cd server && npm run build:idioms`, then `npm run audit:idioms` (must be zero errors), then sync through `/api/chinese/resources/*` (`sync-all` / `sync-incremental` / `:id/sync`). The build writes the committed runtime release `server/data/runtime/chinese/idioms/generated/小学成语_发布包.json` — never hand-edit it.
 
 ### Frontend
 
@@ -207,20 +207,20 @@ This is the most important cross-cutting concept:
 
 ### Content data pipelines
 
-- **English vocabulary:** sources in `server/data/sources` (dictionary/senses shards; some large downloads are gitignored) → `server/scripts/vocabulary-import/*` → `server/data/vocabulary/books/<code>.json`, which the server syncs at startup. Book order authority is `server/data/vocabulary/units/<code>.json`; after editing units run `cd server && npm run cishu:bianpai -- <code>`, then `npm run tongbu:cishu -- --force <code>`. `npm run build:vocabulary` rebuilds everything (`:fast` skips the enrichment API).
-- **Textbooks:** `npm run kb:rebuild` (Python PDF extraction + import) updates unit/textbook overlays from local PDFs in gitignored directories. Never commit extracted copyrighted textbook text; see `.gitignore` and `server/data/kb/README.md`.
+- **English vocabulary:** build inputs live in `server/data/build/english/sources`, the global lexicon in `server/data/runtime/english/senses`, and downloads/private dictionary caches in `server/data/downloads/english`; `server/scripts/vocabulary-import/*` writes `server/data/runtime/english/books/<code>.json`, which the server syncs at startup. Book order authority is `server/data/build/english/units/<code>.json`; after editing units run `cd server && npm run cishu:bianpai -- <code>`, then `npm run tongbu:cishu -- --force <code>`. `npm run build:vocabulary` rebuilds everything (`:fast` skips the enrichment API).
+- **Textbooks:** `npm run kb:rebuild` (Python PDF extraction + import) updates unit/textbook overlays from local PDFs in gitignored directories. Never commit extracted copyrighted textbook text; see `.gitignore` and `server/data/downloads/english/kb/README.md`.
 
 ### AI, TTS, ASR
 
 - Chat: `/api/chat/send` and `/api/chat/stream` (SSE, not WebSocket). The LLM is OpenAI-compatible, configured by `OPENAI_API_KEY`/`DEEPSEEK_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`; without a key a deterministic fallback reply is used. Chat context injects learner/book vocabulary; challenge mode records matched words.
-- TTS: `GET /api/tts?word=...` returns MP3, cached under `server/data/tts-cache` (gitignored). `TTS_PROVIDER=edge` (default) uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`. See `doc/tts-local.md`.
+- TTS: `GET /api/tts?word=...` returns MP3, cached under `server/data/artifacts/english/tts-cache` (gitignored). `TTS_PROVIDER=edge` (default) uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`. See `doc/tts-local.md`.
 - ASR: streaming session API; uses iFlytek (讯飞) when `XFYUN_*` is configured, otherwise a Whisper-compatible endpoint. Speech assessment is gated by `SPEECH_PASS_THRESHOLD`.
 
 ## Repo-specific notes
 
 - All `server/src` sources, including `app.ts` and `server.ts`, are UTF-8 and editable normally. The old `app_new.ts` copy has been removed.
 - `doc/archive/PROJECT_PROGRESS*.md` are historical and stale (they describe a removed `mobile/` React Native app). Prefer `README.md`, `PROJECT_OVERVIEW.md`, and `doc/`.
-- Search exclusions: `.npm-cache/` (a local npm cache in the repo root), `node_modules`, `server/data/sources`, `server/data/kb/md|downloads`, and `logs`.
+- Search exclusions: `.npm-cache/` (a local npm cache in the repo root), `node_modules`, `server/data/build/english/sources`, `server/data/downloads/english/kb/md|downloads`, and `logs`.
 - Root `tsconfig.json` aliases `@/*` → `src/*`; `@vocab/*` also maps into `server/src/data/vocabulary/*` but is currently unused.
 - Vocabulary maps are served at `/api/vocab/maps/...`, not `/api/stats/...` (see `server/src/routes/vocab.routes.ts` and `statsAPI` in `src/utils/api.ts`).
 - Gitignored local data (textbook PDFs/Markdown, dictionary downloads, `.env*`, `tts-cache`) must stay out of commits.

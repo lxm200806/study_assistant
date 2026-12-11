@@ -29,13 +29,14 @@ logs
 assets/atlas
 assets/audio
 
-# Large local data not needed for image build
-server/data/sources/*
-# 全局词典分片（运行时起始同步需要补齐释义/例句中文）
-!server/data/sources/senses/
-!server/data/sources/senses/**
-server/data/tts-cache
-server/data/tts-export
+# 构建输入、下载原始文件、工具输出：都不进镜像
+server/data/build/
+server/data/downloads/
+server/data/artifacts/
+# 本地教材叠加文件
+server/data/runtime/english/passages/*.local.json
+# 旧本地音频库（生产走 audio_assets 卷，源在 assets/audio）
+server/data/audio/
 
 # Python TTS sidecar is built from its own ./tts-service context
 tts-service

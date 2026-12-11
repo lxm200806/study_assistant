@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url'
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DEFAULT_ASSET_DIR = path.join(REPO_ROOT, 'assets', 'audio')
-const DEFAULT_OUT_DIR = path.join(REPO_ROOT, 'server', 'data', 'audio-releases')
+const DEFAULT_OUT_DIR = path.join(REPO_ROOT, 'server', 'data', 'artifacts', 'english', 'audio-releases')
 const REMOTE_DEST = /^[A-Za-z]:[\\/]/
 /**
  * Git Bash's GNU tar treats "C:\..." as a remote host. Use Windows' bundled
@@ -41,7 +41,7 @@ const USAGE = `
 选项：
   --profile <id[,id]>   只发布指定音色包；默认发布 asset-dir 下所有带 manifest 的包
   --asset-dir <dir>     资产根目录，默认 assets/audio
-  --out-dir <dir>       发布包输出目录，默认 server/data/audio-releases
+  --out-dir <dir>       发布包输出目录，默认 server/data/artifacts/english/audio-releases
   --dry-run             只校验并打印计划，不写包、不复制
   --no-pack             不生成 tar.gz（配合 --docker/--rsync）
   --docker <container>  用 docker cp 复制到容器的 /app/data/audio

@@ -1,8 +1,9 @@
 import path from 'path'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
+import { ENGLISH_RUNTIME } from '../../src/data/paths'
 
 export const SERVER_ROOT = path.join(__dirname, '../..')
-export const BOOKS_DIR = path.join(SERVER_ROOT, 'data/vocabulary/books')
+export const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 export const TMP_DIR = path.join(SERVER_ROOT, 'tmp')
 
 /** 导出/合并时可接受的成品书 code */

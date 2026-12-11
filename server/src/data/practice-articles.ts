@@ -8,6 +8,7 @@
  */
 import fs from 'fs'
 import path from 'path'
+import { ENGLISH_RUNTIME } from './paths'
 
 export type PassageKind = 'authored' | 'textbook' | 'builtin'
 
@@ -99,7 +100,7 @@ function inferKind(file: string, passage: RawPassage): PassageKind {
 }
 
 function loadPassageBundles(): BuiltinArticle[] {
-  const dir = path.join(__dirname, '../../data/vocabulary/passages')
+  const dir = path.join(ENGLISH_RUNTIME, 'passages')
   if (!fs.existsSync(dir)) return []
 
   const byKey = new Map<string, BuiltinArticle>()

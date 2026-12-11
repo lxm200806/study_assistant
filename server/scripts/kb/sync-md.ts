@@ -1,5 +1,5 @@
 /**
- * Copy personal textbook Markdown tree into server/data/kb/md (gitignored).
+ * Copy personal textbook Markdown tree into server/data/downloads/english/kb/md (gitignored).
  *
  * Usage:
  *   npx ts-node --transpile-only scripts/kb/sync-md.ts --from /path/to/kb/md
@@ -7,10 +7,10 @@
 import fs from 'fs'
 import path from 'path'
 import { spawnSync } from 'child_process'
+import { ENGLISH_DOWNLOADS } from '../../src/data/paths'
 
-const ROOT = path.resolve(__dirname, '../..')
-const DEST = path.join(ROOT, 'data/kb/md')
-const DEFAULT_FROM = '/Users/lxm/Documents/CCTest/data/kb/md'
+const DEST = path.join(ENGLISH_DOWNLOADS, 'kb', 'md')
+const DEFAULT_FROM = '/Users/lxm/Documents/CCTest/data/downloads/english/kb/md'
 
 function argValue(flag: string): string | undefined {
   const i = process.argv.indexOf(flag)

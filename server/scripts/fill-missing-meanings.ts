@@ -9,9 +9,9 @@ import { loadCnexamMeaningLookup } from './vocabulary-import/cnexam-layout'
 
 dotenv.config()
 
-const ROOT = path.join(__dirname, '..')
-const BOOKS_DIR = path.join(ROOT, 'data/vocabulary/books')
-const SOURCES = path.join(ROOT, 'data/sources')
+import { ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../src/data/paths'
+
+const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 
 interface BookJson {
   code: string
@@ -29,7 +29,7 @@ interface BookJson {
 }
 
 async function buildCnLookup() {
-  const ecdict = await loadEcdictCsv(path.join(SOURCES, 'ecdict.csv'))
+  const ecdict = await loadEcdictCsv(path.join(ENGLISH_DOWNLOADS, 'dictionary', 'ecdict.csv'))
   return new Map([
     ...ecdictToKyleBingMap(ecdict),
     ...loadCnexamMeaningLookup()

@@ -1,0 +1,31 @@
+import path from 'node:path'
+
+/**
+ * server/data 的唯一路径入口。
+ *
+ * 记住四条生命周期：
+ *   runtime   —— 服务端运行时读取，提交并进镜像
+ *   build     —— 内容构建输入，提交但不进镜像
+ *   downloads —— 下载/本地私有原始文件，gitignore 且不进镜像
+ *   artifacts —— 工具输出/运行时生成物，gitignore 且不进镜像
+ */
+export const DATA_ROOT = path.resolve(__dirname, '../../data')
+export const RUNTIME_ROOT = path.join(DATA_ROOT, 'runtime')
+export const BUILD_ROOT = path.join(DATA_ROOT, 'build')
+export const DOWNLOADS_ROOT = path.join(DATA_ROOT, 'downloads')
+export const ARTIFACTS_ROOT = path.join(DATA_ROOT, 'artifacts')
+
+export const ENGLISH_RUNTIME = path.join(RUNTIME_ROOT, 'english')
+export const ENGLISH_BUILD = path.join(BUILD_ROOT, 'english')
+export const ENGLISH_DOWNLOADS = path.join(DOWNLOADS_ROOT, 'english')
+export const ENGLISH_ARTIFACTS = path.join(ARTIFACTS_ROOT, 'english')
+
+export const CHINESE_RUNTIME = path.join(RUNTIME_ROOT, 'chinese')
+export const CHINESE_BUILD = path.join(BUILD_ROOT, 'chinese')
+export const CHINESE_DOWNLOADS = path.join(DOWNLOADS_ROOT, 'chinese')
+export const CHINESE_ARTIFACTS = path.join(ARTIFACTS_ROOT, 'chinese')
+
+/** 把绝对路径转成相对 DATA_ROOT 的 posix 路径（存 DB/配置用）。 */
+export function dataRelative(absolutePath: string): string {
+  return path.relative(DATA_ROOT, absolutePath).split(path.sep).join('/')
+}

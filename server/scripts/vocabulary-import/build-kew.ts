@@ -18,9 +18,11 @@ import { BOOKS_DIR, REPORT_DIR, getKewLayout, resolveKewSeriesArgs, type KewSeri
 import { makeExampleSentence, exampleContainsWord, sourceTags } from './book-word'
 import { loadCnexamMeaningLookup } from './cnexam-layout'
 
+import { ENGLISH_BUILD, ENGLISH_DOWNLOADS } from '../../src/data/paths'
+
 const useApi = process.argv.includes('--api')
 const PDF_NOTE = 'kew-student-pdf-image-only'
-const SOURCES = path.join(__dirname, '../../data/sources')
+const SOURCES = path.join(ENGLISH_BUILD, 'sources')
 
 type CnLookup = Map<string, { word: string; meaning: string; phonetic: string; englishMeaning?: string }>
 
@@ -225,7 +227,7 @@ async function buildCatalog(layout: KewSeriesLayout, catalog: KewCatalog, cnLook
 }
 
 async function loadCnLookup(): Promise<CnLookup> {
-  const ecdict = await loadEcdictCsv(path.join(SOURCES, 'ecdict.csv'))
+  const ecdict = await loadEcdictCsv(path.join(ENGLISH_DOWNLOADS, 'dictionary', 'ecdict.csv'))
   return new Map([
     ...ecdictToKyleBingMap(ecdict),
     ...loadCnexamMeaningLookup()

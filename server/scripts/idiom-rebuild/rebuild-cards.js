@@ -118,7 +118,7 @@ function main() {
     ['context_choice', 'usage_judge'].includes(point.question_type)
   )
   const worksheet = readJson(path.join(workDir, 'worksheet.json'))
-  const dictionary = readJson(path.join(root, 'data/sources/idiom-xinhua.json'))
+  const dictionary = readJson(path.join(root, 'data/downloads/chinese/idiom-xinhua.json'))
   const dictionaryMap = new Map(dictionary.map(item => [item.word, item]))
   const sourceByWord = new Map()
   for (const point of pack.points) {
