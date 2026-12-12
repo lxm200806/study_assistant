@@ -223,7 +223,7 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
   await page.getByText('口语', { exact: true }).click()
   await page.waitForURL(/pages\/speaking\/speaking/, { timeout: 20_000 })
-  await expect(page.getByText('口语训练 · M11b', { exact: false })).toBeVisible()
+  await expect(page.getByText('口语训练', { exact: false })).toBeVisible()
   await page.goBack()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 

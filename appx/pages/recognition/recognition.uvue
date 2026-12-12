@@ -2,12 +2,10 @@
   <view class="desk">
     <view v-if="phase === 'setup'" class="setup">
       <view class="setup-head">
-        <text class="eyebrow">认读练习 · M4</text>
         <text class="settings-link" @tap="openSettings">设置</text>
       </view>
-      <text class="lede">先学一遍认识单词，再检测一遍。答题会写入 FSRS，完成一组后结算每日复习。</text>
 
-      <BookSwitcher />
+      <BookSwitcher compact />
 
       <view class="summary">
         <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
@@ -33,7 +31,6 @@
           @tap="setWordsPerGroup(count)"
         >{{ count }}</view>
       </view>
-      <text class="hint">智能推荐：优先到期、薄弱词；当前检测为看英文选中文，发音与更多检测模式会在后续模块接入。</text>
 
       <button class="start" :disabled="starting" @tap="startTraining">{{ starting ? '加载中…' : '开始' }}</button>
     </view>
@@ -178,7 +175,6 @@
             <view :class="['toggle-thumb', soundEnabled ? 'on' : '']" />
           </view>
         </view>
-        <text class="settings-tip">后续会加入显示项、英→汉/汉→英等设置。</text>
       </view>
     </view>
   </view>
@@ -592,14 +588,15 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .setup {
-  padding: 24px 20px 60px;
+  padding: 10px 16px 48px;
 }
 
 .setup-head {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
+  margin-bottom: 4px;
 }
 
 .bridge {
@@ -625,17 +622,19 @@ function errorMessage(error: unknown, fallback: string): string {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  margin: 14px 0 18px;
+  align-items: center;
+  margin: 4px 0 8px;
 }
 
 .summary-item {
-  font-size: 13px;
+  font-size: 12px;
+  line-height: 1.2;
   color: var(--appx-text-2, #6d645b);
   background-color: var(--appx-surface-2, #ffffff);
   border-radius: 999px;
-  padding: 5px 12px;
-  margin-right: 8px;
-  margin-bottom: 8px;
+  padding: 3px 10px;
+  margin-right: 6px;
+  margin-bottom: 4px;
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
@@ -643,7 +642,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .label {
   display: block;
-  margin: 14px 0 8px;
+  margin: 10px 0 6px;
   font-size: 13px;
   font-weight: bold;
 }
@@ -843,14 +842,6 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .toggle-thumb.on {
   margin-left: 20px;
-}
-
-.settings-tip {
-  display: block;
-  margin-top: 10px;
-  font-size: 11px;
-  line-height: 1.5;
-  color: var(--appx-text-3, #8a8175);
 }
 
 .stage {

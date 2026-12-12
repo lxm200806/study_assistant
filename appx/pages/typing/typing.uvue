@@ -7,8 +7,8 @@
     </view>
 
     <view v-else-if="stage === 'setup'" class="setup">
-      <text class="eyebrow">拼读练习 · M7</text>
-      <text class="lede">有键盘时先学后考。当前先迁入「跟写」单词模式：看词、输入、提交，正确与错误都会写入拼读 FSRS。</text>
+      <text class="eyebrow">拼读练习</text>
+      <text class="lede">有键盘时先学后考。选词源、练习方式和本组词数后开始。</text>
 
       <BookSwitcher training-type="writing" />
 
@@ -25,7 +25,7 @@
       </view>
       <text class="hint">{{ sourceMode === 'screen'
         ? '快速筛选只测不学：看中文输入英文，一次对错直接写筛选结果。'
-        : '智能推荐：优先到期、薄弱词，正确与错误写入拼读 FSRS。' }}</text>
+        : '智能推荐：优先到期、薄弱词。' }}</text>
 
       <template v-if="sourceMode === 'smart'">
         <text class="label">练习方式</text>
@@ -50,7 +50,7 @@
           @tap="groupSize = count"
         >{{ count }}</view>
       </view>
-      <text class="hint">跟写/默写/听写均已迁入；用户自建词单和自建文章已移除。</text>
+      <text class="hint">跟写、默写、听写可切换；练习记录会按天汇总。</text>
 
       <button class="start" :disabled="busy" @tap="startWords">{{ busy ? '加载中…' : '开始' }}</button>
 
