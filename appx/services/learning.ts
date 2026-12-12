@@ -106,6 +106,7 @@ export interface StudyHistoryDay {
   wordCount: number
   practiceScore: number
   minutes: number
+  zhiyuScore: number
 }
 
 export interface StudyHistory {

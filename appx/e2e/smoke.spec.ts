@@ -26,10 +26,10 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
   await expect(page.getByText('你好，小明', { exact: false })).toBeVisible()
   await expect(page.getByText('今日进度', { exact: true })).toBeVisible()
-  await expect(navItem(page, '词汇练习')).toBeVisible()
-  await expect(navItem(page, '词书')).toBeVisible()
-  const navLabelSize = await navItem(page, '词汇练习').evaluate(el => getComputedStyle(el).fontSize)
-  expect(navLabelSize).toBe('13px')
+  await expect(navItem(page, '练习')).toBeVisible()
+  await expect(navItem(page, '观己')).toBeVisible()
+  const navLabelSize = await navItem(page, '练习').evaluate(el => getComputedStyle(el).fontSize)
+  expect(navLabelSize).toBe('15px')
 
   await page.getByText('查看统计 →', { exact: true }).click()
   await page.waitForURL(/pages\/vocabulary\/vocabulary/, { timeout: 20_000 })
@@ -37,7 +37,7 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.goBack()
   await page.waitForURL(/pages\/home\/home/, { timeout: 20_000 })
 
-  await navItem(page, '词汇练习').click()
+  await navItem(page, '练习').click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
   await expect(page.getByText('第一次使用，先选一本词汇书', { exact: true })).toBeVisible()
 
@@ -62,52 +62,21 @@ test('login → role selection → home → practice hub → books → nav', asy
   await expect(page.getByText('人教 PEP 三上', { exact: true }).first()).toBeVisible()
   await expect(page.getByText('认读练习', { exact: true })).toBeVisible()
 
-  await navItem(page, '词汇').click()
+  await navItem(page, '知语').click()
   await page.waitForURL(/pages\/vocabulary-map\/vocabulary-map/, { timeout: 20_000 })
-  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词汇')
-  await expect(page.getByText('词汇地图', { exact: true }).last()).toBeVisible()
+  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('知语')
+  await expect(page.getByText('本书', { exact: true })).toBeVisible()
   await page.locator('.search-input input').fill('friend')
   await expect(page.getByText('friend', { exact: true }).first()).toBeVisible()
   await page.locator('.search-input input').fill('')
 
-  await navItem(page, '文章练习').click()
-  await page.waitForURL(/pages\/primary\/index/, { timeout: 20_000 })
-  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('文章练习')
-  await expect(page.getByText('选择文章课本', { exact: true })).toBeVisible()
-  await page.getByText('人教 PEP 三上', { exact: true }).first().click()
-  await page.waitForURL(/pages\/primary\/book/, { timeout: 20_000 })
-  await expect(page.getByText('课文来源', { exact: true })).toBeVisible()
-  await page.getByText('查看内容', { exact: true }).first().click()
-  await page.waitForURL(/pages\/primary\/unit/, { timeout: 20_000 })
-  await expect(page.getByText('单词', { exact: true }).last()).toBeVisible()
+  await expect(navItem(page, '文章练习')).toHaveCount(0)
 
-  await page.getByText('课文练习', { exact: true }).click()
-  await page.waitForURL(/pages\/typing\/typing/, { timeout: 20_000 })
-  await expect(page.locator('.article-sentence')).toBeVisible({ timeout: 20_000 })
-  for (let i = 0; i < 10; i++) {
-    const sentence = page.locator('.article-sentence')
-    if ((await sentence.count()) === 0) break
-    const text = (await sentence.innerText()).trim()
-    await page.locator('.type-input input').fill(text)
-    await page.getByText('检查', { exact: true }).click()
-    await page.waitForTimeout(250)
-    const next = page.getByText('下一句', { exact: true })
-    if ((await next.count()) > 0) {
-      await next.click()
-    } else {
-      await page.getByText('完成训练', { exact: true }).click()
-      break
-    }
-  }
-  await expect(page.getByText('文章练习 · 完成', { exact: false })).toBeVisible({ timeout: 20_000 })
-  await page.getByText('返回词汇练习', { exact: true }).click()
-  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
+  await navItem(page, '观己').click()
+  await page.waitForURL(/pages\/progress\/progress/, { timeout: 20_000 })
+  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('观己')
 
-  await navItem(page, '词书').click()
-  await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
-  await expect(page.locator('.student-nav .nav-item.is-on .nav-label')).toHaveText('词书')
-
-  await navItem(page, '词汇练习').click()
+  await navItem(page, '练习').click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
   await page.getByText('认读练习', { exact: true }).click()
   await page.waitForURL(/pages\/recognition\/recognition/, { timeout: 20_000 })
@@ -146,7 +115,7 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 
   // 换一本未刷完的免费词书，避免拼读智能队列被历史测试数据耗尽。
-  await navItem(page, '词书').click()
+  await page.getByText('换词书', { exact: true }).click()
   await page.waitForURL(/pages\/books\/books/, { timeout: 20_000 })
   await page.getByText('知语主题词汇 A1', { exact: true }).first().click()
   await expect(page.getByText('切换词汇练习词书？', { exact: true })).toBeVisible()
@@ -219,10 +188,10 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.setViewportSize({ width: 1280, height: 800 })
   await page.waitForTimeout(800)
   await expect(page.locator('.student-nav.is-wide')).toBeVisible()
-  await expect(navItem(page, '词书')).toBeVisible()
+  await expect(navItem(page, '观己')).toBeVisible()
   const railBox = await page.locator('.student-nav.is-wide').boundingBox()
   expect(railBox?.width).toBe(200)
-  const hubTitleBox = await page.locator('.hub .title').boundingBox()
+  const hubTitleBox = await page.locator('.hub .book-name').boundingBox()
   expect(hubTitleBox?.x ?? 0).toBeGreaterThanOrEqual(200)
 
   await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()

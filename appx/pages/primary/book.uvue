@@ -47,6 +47,7 @@ import { ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
+import { articlePracticeEnabled } from '@/utils/article-access'
 import { loadPepBook, type PepBook, type PepPassage, type PepUnit } from '@/data/primary/load'
 import {
   readPrimaryTextMode,
@@ -69,7 +70,10 @@ onLoad((query: any) => {
 })
 
 onShow(async () => {
-  await requireEnglishStudent()
+  if (!(await requireEnglishStudent())) return
+  if (!articlePracticeEnabled(userStore.isAdmin)) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+  }
 })
 
 function setMode(next: PepTextMode): void {

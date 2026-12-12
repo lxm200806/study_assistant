@@ -189,6 +189,8 @@ import {
 import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
+import { articlePracticeEnabled } from '@/utils/article-access'
+import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { buildCharMarks } from '@/utils/typing-char-state'
@@ -296,6 +298,10 @@ async function loadArticle(id: string): Promise<void> {
   articleError.value = ''
   try {
     if (!(await requireEnglishStudent())) return
+    if (!articlePracticeEnabled(useUserStore().isAdmin)) {
+      uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+      return
+    }
     const result = await typingAPI.article(id)
     if (result.data == null) {
       articleError.value = '短文不存在'

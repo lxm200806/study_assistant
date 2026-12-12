@@ -302,6 +302,7 @@ model DailyStudyLog {
   wordCount  Int      @default(0) @map("word_count")
   streak     Int      @default(0)
   durationMs Int      @default(0) @map("duration_ms")
+  zhiyuScore Int      @default(0) @map("zhiyu_score")
   createdAt  DateTime @default(now()) @map("created_at")
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)

@@ -291,7 +291,7 @@ export interface WordScoreSummary {
   }
 }
 
-/** 学生级单词分数汇总：总计分 = 已学单词平均综合分；今日分 = 今天练过的单词平均分。 */
+/** 知语分 = 已学单词综合分之和；今日分 = 今天各词当日得分之和。 */
 export async function getWordScoreSummary(
   learnerId: string,
   now: Date = new Date()
@@ -300,12 +300,12 @@ export async function getWordScoreSummary(
   const [total, todayAgg, mastered, proficient, familiar, understanding, weak] = await Promise.all([
     prisma.wordScore.aggregate({
       where: { learnerId, practiced: true },
-      _avg: { score: true },
+      _sum: { score: true },
       _count: { _all: true }
     }),
     prisma.wordScore.aggregate({
       where: { learnerId, todayDate: today },
-      _avg: { todayScore: true },
+      _sum: { todayScore: true },
       _count: { _all: true }
     }),
     prisma.wordScore.count({ where: { learnerId, practiced: true, score: { gte: 90 } } }),
@@ -316,8 +316,8 @@ export async function getWordScoreSummary(
   ])
 
   return {
-    totalScore: Math.round(total._avg.score ?? 0),
-    todayScore: Math.round(todayAgg._avg.todayScore ?? 0),
+    totalScore: total._sum.score ?? 0,
+    todayScore: todayAgg._sum.todayScore ?? 0,
     practicedWords: total._count._all,
     todayWords: todayAgg._count._all,
     masteredWords: mastered,

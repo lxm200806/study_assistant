@@ -55,6 +55,7 @@ import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
 import { listPepBooks, type PepCatalogBook } from '@/data/primary/load'
 import { rememberPrimaryBook } from '@/utils/primary'
+import { articlePracticeEnabled } from '@/utils/article-access'
 
 const books = listPepBooks()
 const userStore = useUserStore()
@@ -94,7 +95,10 @@ const filteredBooks = computed<PepCatalogBook[]>(() => {
 })
 
 onShow(async () => {
-  await requireEnglishStudent()
+  if (!(await requireEnglishStudent())) return
+  if (!articlePracticeEnabled(userStore.isAdmin)) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+  }
 })
 
 function openBook(code: string): void {

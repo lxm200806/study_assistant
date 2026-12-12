@@ -9,9 +9,16 @@
 
     <view v-else class="shell">
       <view class="head">
-        <view class="head-copy">
-          <text class="eyebrow">词汇 · {{ wordCountLabel }}</text>
-          <text class="title">词汇地图</text>
+        <view class="search">
+          <input
+            class="search-input"
+            v-model="query"
+            type="text"
+            confirm-type="search"
+            placeholder="搜索单词"
+            :adjust-position="false"
+          />
+          <text v-if="query.length > 0" class="clear" @tap="query = ''">×</text>
         </view>
         <view class="scope">
           <text :class="['scope-btn', scope === 'book' ? 'on' : '']" @tap="switchScope('book')">本书</text>
@@ -19,19 +26,7 @@
         </view>
       </view>
 
-      <BookSwitcher compact :show-due="false" />
-
-      <view class="search">
-        <input
-          class="search-input"
-          v-model="query"
-          type="text"
-          confirm-type="search"
-          placeholder="搜索单词或中文释义"
-          :adjust-position="false"
-        />
-        <text v-if="query.length > 0" class="clear" @tap="query = ''">×</text>
-      </view>
+      <BookSwitcher compact dense :show-due="false" />
 
       <view v-if="loading" class="state">加载中…</view>
       <view v-else-if="loadError.length > 0" class="state">
@@ -41,78 +36,53 @@
 
       <template v-else-if="mapData">
         <view class="summary-card">
-          <text class="summary-title">{{ mapData.book ? mapData.book.name : '全部词书' }}</text>
           <view class="summary-grid">
             <view class="summary-item">
-              <text class="summary-value">{{ mapData.summary.practiced || 0 }}</text>
+              <text class="summary-value">{{ tally.learning }}</text>
               <text class="summary-label">在学</text>
             </view>
             <view class="summary-item">
-              <text class="summary-value">{{ mapData.summary.mastered || 0 }}</text>
+              <text class="summary-value">{{ tally.mastered }}</text>
               <text class="summary-label">掌握</text>
             </view>
             <view class="summary-item">
-              <text class="summary-value">{{ mapData.summary.unpracticed || 0 }}</text>
-              <text class="summary-label">未练</text>
+              <text class="summary-value">{{ tally.fresh }}</text>
+              <text class="summary-label">未学</text>
             </view>
             <view class="summary-item">
-              <text class="summary-value">{{ mapData.summary.coverageRate || 0 }}%</text>
+              <text class="summary-value">{{ bookTotal }}</text>
+              <text class="summary-label">词数</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.coverage }}%</text>
               <text class="summary-label">覆盖</text>
             </view>
           </view>
         </view>
 
-        <view v-if="studentScore" class="score-card">
-          <view class="score-main">
-            <text class="score-big">{{ studentScore.totalScore }}</text>
-            <view class="score-copy">
-              <text class="score-title">单词综合能力</text>
-              <text class="score-sub">已学 {{ studentScore.practicedWords }} 词 · 掌握 {{ studentScore.masteredWords }} 词</text>
-            </view>
-          </view>
-          <view class="score-today">
-            <text class="score-today-value">{{ studentScore.todayScore }}</text>
-            <text class="score-today-label">今日分 · {{ studentScore.todayWords }} 词</text>
-          </view>
-        </view>
-
         <view class="filters">
           <text
-            v-for="item in statusOptions"
+            v-for="item in filterOptions"
             :key="item.key"
-            :class="['filter-chip', status === item.key ? 'on' : '']"
-            @tap="status = item.key"
+            :class="['filter-chip', wordFilter === item.key ? 'on' : '']"
+            @tap="wordFilter = item.key"
           >{{ item.label }}</text>
           <text class="result-count">{{ resultLabel }}</text>
         </view>
 
-        <view class="filters score-filters">
-          <text
-            :class="['filter-chip', scoreBand === 'all' ? 'on' : '']"
-            @tap="scoreBand = 'all'"
-          >全部分数</text>
-          <text
-            v-for="b in bandOptions"
-            :key="'score-' + b.key"
-            :class="['filter-chip', scoreBand === b.key ? 'on' : '']"
-            @tap="scoreBand = scoreBand === b.key ? 'all' : b.key"
-          >{{ b.label }}</text>
-        </view>
-
         <view class="word-list">
           <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
+            <image v-if="thumbOf(word.wordId).length > 0" class="word-icon" :src="thumbOf(word.wordId)" mode="aspectFill" />
+            <view v-else class="word-icon empty" />
             <view class="word-main">
-              <text class="word-text">{{ displayHeadword(word) }}</text>
-              <text class="word-meaning">{{ word.meaning }}</text>
-              <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
-            </view>
-            <view class="word-side">
-              <view class="word-score-row">
-                <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
-                <text class="word-score-label">{{ word.scorePracticed ? (word.scoreLabel || '') : '未练' }}</text>
+              <view class="word-line">
+                <text class="word-text">{{ displayHeadword(word) }}</text>
+                <text class="speaker" @tap.stop="playWord(word.word)">🔊</text>
               </view>
-              <text :class="['status-tag', word.status]">{{ statusLabel(word) }}</text>
+              <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
+              <text class="word-meaning">{{ word.meaning }}</text>
             </view>
+            <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
           </view>
         </view>
 
@@ -134,20 +104,14 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
-import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
-import { STATUS_LABELS, type MapWordEntry, type VocabularyMapData } from '@/types/map'
+import { type MapWordEntry, type VocabularyMapData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
-import {
-  SCORE_BAND_LABELS,
-  scoreBandOf,
-  type ScoreBand,
-  type WordScoreSummary
-} from '@/types/score'
+import { getAtlasThumbUrl } from '@/utils/wordAtlas'
+import { isTtsSupported, speakTts, unlockTtsPlayback } from '@/platform/tts'
 
 type Scope = 'book' | 'global'
-type StatusFilter = 'all' | 'new' | 'learning' | 'mastered'
-type ScoreFilter = 'all' | ScoreBand
+type WordFilter = 'all' | 'new' | 'learning' | 'mastered'
 
 const PAGE_SIZE = 50
 const userStore = useUserStore()
@@ -156,30 +120,50 @@ const scope = ref<Scope>('book')
 const loading = ref(false)
 const loadError = ref('')
 const query = ref('')
-const status = ref<StatusFilter>('all')
-const scoreBand = ref<ScoreFilter>('all')
-const studentScore = ref<WordScoreSummary | null>(null)
+const wordFilter = ref<WordFilter>('all')
 const page = ref(1)
+const thumbs = ref<Record<string, string>>({})
 
-const statusOptions: Array<{ key: StatusFilter; label: string }> = [
+const filterOptions: Array<{ key: WordFilter; label: string }> = [
   { key: 'all', label: '全部' },
   { key: 'new', label: '未学' },
-  { key: 'learning', label: '学习中' },
-  { key: 'mastered', label: '已掌握' }
+  { key: 'learning', label: '在学' },
+  { key: 'mastered', label: '掌握' }
 ]
-
-const bandOptions: Array<{ key: ScoreBand; label: string }> =
-  (['mastered', 'proficient', 'familiar', 'understanding', 'weak'] as ScoreBand[])
-    .map(key => ({ key, label: SCORE_BAND_LABELS[key] }))
 
 const mapData = computed<VocabularyMapData | null>(() =>
   scope.value === 'global' ? vocabStore.globalMapData : vocabStore.bookMapData
 )
-const wordCountLabel = computed(() => {
-  const data = mapData.value
-  if (data == null) return '0 词'
-  const total = data.words.length > 0 ? data.words.length : data.book?.wordCount ?? 0
-  return `${total} 词`
+function isPracticed(word: MapWordEntry): boolean {
+  if (word.scorePracticed === true) return true
+  return (word.score ?? 0) > 0
+}
+
+function isMastered(word: MapWordEntry): boolean {
+  return isPracticed(word) && (word.score ?? 0) >= 90
+}
+
+const bookTotal = computed(() => {
+  if (scope.value === 'book') {
+    const book = vocabStore.getCurrentBook
+    if (book != null && book.wordCount > 0) return book.wordCount
+  }
+  return mapData.value?.words.length ?? 0
+})
+
+const tally = computed(() => {
+  const words = mapData.value?.words ?? []
+  let learning = 0
+  let mastered = 0
+  let fresh = 0
+  for (let i = 0; i < words.length; i++) {
+    if (!isPracticed(words[i])) fresh++
+    else if (isMastered(words[i])) mastered++
+    else learning++
+  }
+  const total = words.length
+  const coverage = total === 0 ? 0 : Math.round(((learning + mastered) / total) * 100)
+  return { learning, mastered, fresh, coverage }
 })
 
 const filteredWords = computed<MapWordEntry[]>(() => {
@@ -187,13 +171,11 @@ const filteredWords = computed<MapWordEntry[]>(() => {
   if (data == null) return []
   const q = query.value.trim().toLowerCase()
   return data.words.filter((word: MapWordEntry) => {
-    if (status.value === 'new' && word.status !== 'unpracticed') return false
-    if (status.value === 'learning' && word.status !== 'learning' && word.status !== 'unfamiliar') return false
-    if (status.value === 'mastered' && word.status !== 'mastered') return false
-    if (scoreBand.value !== 'all') {
-      if (!word.scorePracticed) return false
-      if (scoreBandOf(word.score ?? 0) !== scoreBand.value) return false
-    }
+    const practiced = isPracticed(word)
+    const mastered = isMastered(word)
+    if (wordFilter.value === 'new' && practiced) return false
+    if (wordFilter.value === 'learning' && (!practiced || mastered)) return false
+    if (wordFilter.value === 'mastered' && !mastered) return false
     if (q.length > 0) {
       const hay = `${word.word} ${word.meaning}`.toLowerCase()
       if (hay.indexOf(q) < 0) return false
@@ -215,8 +197,29 @@ const resultLabel = computed(() => {
   return `${start}–${end} / 共 ${total} 词`
 })
 
-function statusLabel(word: MapWordEntry): string {
-  return STATUS_LABELS[word.status] ?? word.status
+function thumbOf(wordId: string): string {
+  return thumbs.value[wordId] ?? ''
+}
+
+async function fillThumbs(words: MapWordEntry[]): Promise<void> {
+  const next: Record<string, string> = { ...thumbs.value }
+  let changed = false
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i]
+    if (next[word.wordId] != null) continue
+    const url = await getAtlasThumbUrl(word.word, 64)
+    next[word.wordId] = url ?? ''
+    changed = true
+  }
+  if (changed) thumbs.value = next
+}
+
+function playWord(word: string): void {
+  void unlockTtsPlayback()
+  if (!isTtsSupported() || word.trim().length === 0) return
+  void speakTts(word).catch(() => {
+    uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+  })
 }
 
 function scoreText(word: MapWordEntry): string {
@@ -231,15 +234,6 @@ function scoreClass(word: MapWordEntry): string {
   if (score >= 70) return 'is-familiar'
   if (score >= 60) return 'is-understanding'
   return 'is-weak'
-}
-
-async function loadStudentScore(): Promise<void> {
-  try {
-    const result = await vocabularyAPI.scores(1)
-    studentScore.value = result.data?.summary ?? null
-  } catch {
-    studentScore.value = null
-  }
 }
 
 function goPage(next: number): void {
@@ -273,13 +267,13 @@ function showWord(word: MapWordEntry): void {
   const recognize = word.recognize == null ? '未练' : `${word.recognize}/5`
   const write = word.write == null ? '未练' : `${word.write}/5`
   const scoreLine = word.scorePracticed
-    ? `综合 ${word.score ?? 0} 分（${word.scoreLabel || ''}）`
-    : '综合分未建立'
+    ? `综合 ${word.score ?? 0} 分`
+    : '还没练过'
   const todayLine = word.todayScore != null ? `今日 ${word.todayScore} 分` : '今天未练'
   const parts = `认读 ${word.recognizeScore ?? 0} · 拼写 ${word.writeScore ?? 0} · 拼读 ${word.typingScore ?? 0}`
   uni.showModal({
     title: word.word,
-    content: `${word.meaning}\n\n${scoreLine}\n${todayLine}\n${parts}\n\n认识 ${recognize}\n会写 ${write}\n${statusLabel(word)}`,
+    content: `${word.meaning}\n\n${scoreLine}\n${todayLine}\n${parts}\n\n认识 ${recognize}\n会写 ${write}`,
     showCancel: false
   })
 }
@@ -290,17 +284,16 @@ onShow(async () => {
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await loadMap()
-  await loadStudentScore()
 })
 
 watch(query, () => {
   page.value = 1
 })
-watch(status, () => {
+watch(wordFilter, () => {
   page.value = 1
 })
-watch(scoreBand, () => {
-  page.value = 1
+watch(pagedWords, (words: MapWordEntry[]) => {
+  void fillThumbs(words)
 })
 
 function errorMessage(error: unknown, fallback: string): string {
@@ -321,34 +314,14 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .shell {
-  padding: 18px 18px 40px;
+  padding: 2px 16px 40px;
 }
 
 .head {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-bottom: 14px;
-}
-
-.head-copy {
-  flex: 1;
-}
-
-.eyebrow {
-  display: block;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  color: #7a7d8a;
-}
-
-.title {
-  display: block;
-  margin-top: 4px;
-  font-size: 30px;
-  font-weight: bold;
-  color: #1a2035;
+  align-items: center;
+  margin-bottom: 4px;
 }
 
 .desc {
@@ -362,13 +335,14 @@ function errorMessage(error: unknown, fallback: string): string {
 .scope {
   display: flex;
   flex-direction: row;
+  flex-shrink: 0;
   background-color: #eee7d9;
   border-radius: 999px;
   padding: 3px;
 }
 
 .scope-btn {
-  padding: 6px 12px;
+  padding: 4px 10px;
   border-radius: 999px;
   font-size: 13px;
   color: #7a7d8a;
@@ -384,20 +358,22 @@ function errorMessage(error: unknown, fallback: string): string {
   display: flex;
   flex-direction: row;
   align-items: center;
+  flex: 1;
+  min-width: 0;
   background-color: var(--appx-surface, #fffdf8);
   border-radius: 999px;
   border-width: 1px;
   border-style: solid;
   border-color: rgba(26, 32, 53, 0.15);
-  padding: 0 12px;
-  height: 38px;
-  margin-top: 12px;
+  padding: 0 10px;
+  height: 30px;
+  margin-right: 8px;
 }
 
 .search-input {
   flex: 1;
-  height: 34px;
-  font-size: 14px;
+  height: 30px;
+  font-size: 13px;
   color: #1a2035;
 }
 
@@ -422,19 +398,12 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .summary-card {
   background-color: var(--appx-surface, #fffdf8);
-  border-radius: 14px;
-  padding: 14px;
-  margin-top: 12px;
+  border-radius: 12px;
+  padding: 4px 8px;
+  margin-top: 4px;
   border-width: 1px;
   border-style: solid;
   border-color: rgba(26, 32, 53, 0.1);
-}
-
-.summary-title {
-  display: block;
-  font-size: 15px;
-  font-weight: bold;
-  margin-bottom: 10px;
 }
 
 .summary-grid {
@@ -450,7 +419,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .summary-value {
-  font-size: 20px;
+  font-size: 15px;
   font-weight: bold;
   color: #1a2035;
 }
@@ -461,86 +430,22 @@ function errorMessage(error: unknown, fallback: string): string {
   color: #7a7d8a;
 }
 
-.score-card {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  background-color: var(--appx-surface, #fffdf8);
-  border-radius: 14px;
-  padding: 14px;
-  margin-top: 10px;
-  border-width: 1px;
-  border-style: solid;
-  border-color: rgba(26, 32, 53, 0.1);
-}
-
-.score-main {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-.score-big {
-  font-size: 38px;
-  font-weight: bold;
-  color: #1a2035;
-}
-
-.score-copy {
-  display: flex;
-  flex-direction: column;
-  margin-left: 12px;
-}
-
-.score-title {
-  font-size: 14px;
-  font-weight: bold;
-  color: #1a2035;
-}
-
-.score-sub {
-  margin-top: 2px;
-  font-size: 11px;
-  color: #7a7d8a;
-}
-
-.score-today {
-  align-items: flex-end;
-}
-
-.score-today-value {
-  font-size: 26px;
-  font-weight: bold;
-  color: var(--appx-accent, #0f6e6a);
-}
-
-.score-today-label {
-  margin-top: 2px;
-  font-size: 11px;
-  color: #7a7d8a;
-}
-
-.score-filters {
-  margin-top: -2px;
-}
-
 .filters {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
-  margin: 12px 0;
+  margin: 4px 0 2px;
 }
 
 .filter-chip {
-  padding: 5px 12px;
+  padding: 3px 10px;
   border-radius: 999px;
   background-color: var(--appx-surface, #fffdf8);
   color: #434b65;
   font-size: 12px;
   margin-right: 6px;
-  margin-bottom: 6px;
+  margin-bottom: 2px;
   border-width: 1px;
   border-style: solid;
   border-color: rgba(26, 32, 53, 0.15);
@@ -571,11 +476,23 @@ function errorMessage(error: unknown, fallback: string): string {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
-  padding: 12px 14px;
+  padding: 2px 10px;
   border-bottom-width: 1px;
   border-bottom-style: solid;
   border-bottom-color: rgba(26, 32, 53, 0.08);
+}
+
+.word-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  margin-right: 8px;
+  background-color: #f0eee9;
+  flex-shrink: 0;
+}
+
+.word-icon.empty {
+  background-color: #f0eee9;
 }
 
 .word-main {
@@ -583,29 +500,44 @@ function errorMessage(error: unknown, fallback: string): string {
   min-width: 0;
 }
 
+.word-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
 .word-text {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: bold;
+  line-height: 1.2;
   color: #1a2035;
 }
 
-.word-meaning {
-  display: block;
-  margin-top: 2px;
+.speaker {
+  margin-left: 6px;
   font-size: 13px;
-  color: #434b65;
+  line-height: 1;
 }
 
 .word-phonetic {
   display: block;
-  margin-top: 1px;
+  margin-top: 0;
   font-size: 11px;
+  line-height: 1.2;
   color: #7a7d8a;
+}
+
+.word-meaning {
+  display: block;
+  margin-top: 0;
+  font-size: 12px;
+  line-height: 1.25;
+  color: #434b65;
 }
 
 .word-side {
   align-items: flex-end;
-  margin-left: 12px;
+  margin-left: 8px;
 }
 
 .status-tag {
@@ -642,9 +574,10 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .word-score {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: bold;
   color: #7a7d8a;
+  margin-left: 8px;
 }
 
 .word-score-label {

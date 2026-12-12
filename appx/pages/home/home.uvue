@@ -96,8 +96,8 @@
         <view class="quick-actions">
           <view class="action-card" @tap="goBooks">
             <text class="action-icon">📚</text>
-            <text class="action-title">词汇书</text>
-            <text class="action-desc">选择与切换词书</text>
+            <text class="action-title">换词书</text>
+            <text class="action-desc">切换正在练的词书</text>
           </view>
           <view class="action-card" @tap="switchRole">
             <text class="action-icon">👤</text>
