@@ -35,6 +35,7 @@
           <text class="mode-go">进入 ›</text>
         </view>
       </view>
+      <text class="progress-link" @tap="openProgress">我的进度</text>
     </template>
 
     <StudentNav active="vocab" />
@@ -104,6 +105,10 @@ function pickBook(): void {
 function changeBook(): void {
   uni.setStorageSync('pickVocabularyBook', '1')
   uni.navigateTo({ url: '/pages/books/books' })
+}
+
+function openProgress(): void {
+  uni.navigateTo({ url: '/pages/progress/progress' })
 }
 
 function start(mode: PracticeMode): void {
@@ -257,5 +262,12 @@ function start(mode: PracticeMode): void {
 .btn.primary {
   background-color: var(--appx-ink, #1f1a14);
   color: #f4f1ea;
+}
+
+.progress-link {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--appx-accent, #0f6e6a);
 }
 </style>

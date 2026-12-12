@@ -93,10 +93,13 @@ export async function getWordScoresHandler(req: Request, res: Response) {
     const learnerId = req.learnerId
     if (!learnerId) return res.status(409).json({ success: false, error: '请先添加学生' })
 
-    const { limit, offset, search } = validatedQuery<WordScoresQuery>(res)
+    const { limit, offset, search, ids } = validatedQuery<WordScoresQuery>(res)
+    const idList = [
+      ...new Set((ids ?? '').split(',').map(id => id.trim()).filter(id => id.length > 0))
+    ].slice(0, 50)
     const [summary, list] = await Promise.all([
       getWordScoreSummary(learnerId),
-      getWordScoreList(learnerId, { limit, offset, search })
+      getWordScoreList(learnerId, { limit, offset, search, ids: idList })
     ])
 
     res.status(200).json({

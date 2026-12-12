@@ -114,20 +114,25 @@ test('login → role selection → home → practice hub → books → nav', asy
 
   await page.locator('.chip').filter({ hasText: /^5$/ }).first().click()
   await page.getByText('开始', { exact: true }).last().click()
-  await expect(page.getByText('认识了', { exact: true })).toBeVisible({ timeout: 20_000 })
+  await expect(page.getByText('熟悉', { exact: true })).toBeVisible({ timeout: 20_000 })
 
   for (let i = 0; i < 10; i++) {
-    const know = page.getByText('认识了', { exact: true })
+    const know = page.getByText('熟悉', { exact: true })
     if ((await know.count()) === 0) break
     await know.last().click()
     await page.waitForTimeout(200)
   }
-  await page.getByText('开始检测', { exact: true }).click()
-  await expect(page.getByText('看英文，选中文', { exact: true })).toBeVisible()
+  await expect(page.locator('.option').first()).toBeVisible()
 
   for (let i = 0; i < 5; i++) {
-    await page.locator('.option').first().click()
-    await page.waitForTimeout(250)
+    const advanceLabel = i < 4 ? '下一题' : '完成训练'
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const choice = page.locator('.option').nth(attempt)
+      if ((await choice.count()) === 0) break
+      await choice.click()
+      await page.waitForTimeout(200)
+      if ((await page.getByText(advanceLabel, { exact: true }).count()) > 0) break
+    }
     if (i < 4) {
       await page.getByText('下一题', { exact: true }).last().click()
       await expect(page.locator('.option.correct, .option.wrong')).toHaveCount(0)

@@ -331,6 +331,7 @@ export const practiceResponseSchema = z.object({
 
 export const completeSessionDataSchema = z.object({
   newlyCovered: z.number(),
+  newWordIds: z.array(z.string()),
   cycleReset: z.boolean(),
   dailyWordCount: z.number().nullable(),
   streak: z.number().nullable()

@@ -24,8 +24,8 @@ export const vocabularyAPI = {
     return request<ServerStats>('/vocab/stats', 'GET')
   },
 
-  scores(limit = 1, offset = 0, search?: string): Promise<ApiResponse<WordScoreListData>> {
-    const query = buildQuery({ limit, offset, search })
+  scores(limit = 1, offset = 0, search?: string, ids?: string): Promise<ApiResponse<WordScoreListData>> {
+    const query = buildQuery({ limit, offset, search, ids })
     return request<WordScoreListData>(`/vocab/scores${query.length > 0 ? `?${query}` : ''}`, 'GET')
   }
 }
@@ -76,17 +76,24 @@ export const trainingAPI = {
   practice(
     wordId: string,
     type: SkillType,
-    isCorrect: boolean
+    isCorrect: boolean,
+    familiar?: boolean
   ): Promise<ApiResponse<PracticeResult>> {
-    return request<PracticeResult>('/training/practice', 'POST', { wordId, type, isCorrect })
+    const body: { wordId: string; type: SkillType; isCorrect: boolean; familiar?: boolean } = {
+      wordId,
+      type,
+      isCorrect
+    }
+    if (typeof familiar === 'boolean') body.familiar = familiar
+    return request<PracticeResult>('/training/practice', 'POST', body)
   },
 
   completeSession(
     bookCode: string,
     wordIds: string[],
     sessionTokens: string[]
-  ): Promise<ApiResponse<{ newlyCovered?: number }> & { newlyCovered?: number }> {
-    return request<{ newlyCovered?: number }>('/training/session/complete', 'POST', {
+  ): Promise<ApiResponse<{ newlyCovered?: number; newWordIds?: string[] }> & { newlyCovered?: number }> {
+    return request<{ newlyCovered?: number; newWordIds?: string[] }>('/training/session/complete', 'POST', {
       bookCode,
       wordIds,
       sessionTokens
@@ -94,9 +101,29 @@ export const trainingAPI = {
   }
 }
 
+export interface StudyHistoryDay {
+  date: string
+  wordCount: number
+  practiceScore: number
+  minutes: number
+}
+
+export interface StudyHistory {
+  streak: number
+  days: StudyHistoryDay[]
+}
+
 export const statsAPI = {
   daily(): Promise<ApiResponse<DailyStats>> {
     return request<DailyStats>('/stats/daily', 'GET')
+  },
+
+  history(days = 30): Promise<ApiResponse<StudyHistory>> {
+    return request<StudyHistory>(`/stats/history?days=${days}`, 'GET')
+  },
+
+  recordDuration(durationMs: number): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/stats/duration', 'POST', { durationMs })
   },
 
   bookMap(code: string, type?: string): Promise<ApiResponse<VocabularyMapData>> {

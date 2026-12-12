@@ -78,6 +78,71 @@ async function computeStreak(userId: string): Promise<number> {
   return streak
 }
 
+export interface StudyHistoryDay {
+  date: string
+  wordCount: number
+  practiceScore: number
+  minutes: number
+}
+
+const MAX_SESSION_MS = 2 * 60 * 60 * 1000
+
+/** 把一轮练习的用时累加到当天。超过两小时按两小时计。 */
+export async function addDailyStudyDuration(userId: string, durationMs: number) {
+  const safe = Math.max(0, Math.min(MAX_SESSION_MS, Math.floor(durationMs)))
+  if (safe === 0) return null
+  const today = todayKey()
+  const existing = await prisma.dailyStudyLog.findUnique({
+    where: { learnerId_date: { learnerId: userId, date: today } }
+  })
+  if (existing) {
+    return prisma.dailyStudyLog.update({
+      where: { learnerId_date: { learnerId: userId, date: today } },
+      data: { durationMs: { increment: safe } }
+    })
+  }
+  return prisma.dailyStudyLog.create({
+    data: { learnerId: userId, date: today, wordCount: 0, streak: 0, durationMs: safe }
+  })
+}
+
+/** 近若干天的新覆盖词数，以及当天作答的平均练习分。没有记录的日期补 0。 */
+export async function getStudyHistory(userId: string, days = 30): Promise<{
+  streak: number
+  days: StudyHistoryDay[]
+}> {
+  const span = Math.max(7, Math.min(60, Math.floor(days)))
+  const today = todayKey()
+  const since = addDaysToKey(today, -(span - 1))
+  const [logs, scoreRows, stats] = await Promise.all([
+    prisma.dailyStudyLog.findMany({
+      where: { learnerId: userId, date: { gte: since, lte: today } }
+    }),
+    prisma.dailyWordReview.groupBy({
+      by: ['date'],
+      where: { learnerId: userId, date: { gte: since, lte: today }, attempts: { gt: 0 } },
+      _avg: { dailyScore: true }
+    }),
+    getDailyStats(userId)
+  ])
+  const wordsByDate = new Map(logs.map(log => [log.date, log.wordCount]))
+  const scoreByDate = new Map(
+    scoreRows.map(row => [row.date, Math.round(row._avg.dailyScore ?? 0)])
+  )
+  const series: StudyHistoryDay[] = []
+  for (let i = span - 1; i >= 0; i--) {
+    const date = addDaysToKey(today, -i)
+    const durationMs = logs.find(log => log.date === date)?.durationMs ?? 0
+    series.push({
+      date,
+      wordCount: wordsByDate.get(date) ?? 0,
+      practiceScore: scoreByDate.get(date) ?? 0,
+      minutes: Math.round(durationMs / 60000)
+    })
+  }
+  return { streak: stats.streak, days: series }
+}
+
 export async function getWeeklyReport(userId: string) {
   const since = addDaysToKey(todayKey(), -7)
   const logs = await prisma.dailyStudyLog.findMany({

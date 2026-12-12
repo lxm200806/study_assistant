@@ -24,13 +24,18 @@ export async function practiceHandler(req: Request, res: Response) {
   try {
     const userId = studyOrReply(req, res)
     if (!userId) return
-    const { wordId, type, isCorrect } = req.body
+    const { wordId, type, isCorrect, familiar } = req.body
 
     if (!wordId || !type || typeof isCorrect !== 'boolean') {
       return res.status(400).json({ success: false, error: 'Invalid request body' })
     }
 
-    const result = await practice(userId, { wordId, type, isCorrect })
+    const result = await practice(userId, {
+      wordId,
+      type,
+      isCorrect,
+      ...(typeof familiar === 'boolean' ? { familiar } : {})
+    })
     res.status(200).json({ success: true, data: result })
   } catch (error) {
     internalError(res, error)

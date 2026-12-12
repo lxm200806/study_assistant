@@ -198,10 +198,11 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   async function practiceWord(
     wordId: string,
     type: SkillType,
-    isCorrect: boolean
+    isCorrect: boolean,
+    familiar?: boolean
   ): Promise<PracticeResult | null> {
     try {
-      const result = await trainingAPI.practice(wordId, type, isCorrect)
+      const result = await trainingAPI.practice(wordId, type, isCorrect, familiar)
       return result.data ?? null
     } catch (error) {
       console.error('Failed to sync practice:', error)
@@ -209,22 +210,25 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     }
   }
 
-  async function completeSession(wordIds: string[]): Promise<number> {
+  async function completeSession(wordIds: string[]): Promise<{ newlyCovered: number; newWordIds: string[] }> {
+    const empty = { newlyCovered: 0, newWordIds: [] as string[] }
     const code = currentBookCode.value
-    if (code.length === 0 || wordIds.length === 0) return 0
+    if (code.length === 0 || wordIds.length === 0) return empty
     if (sessionTokens.value.length === 0) {
       console.warn('Skipped session completion: no session token')
-      return 0
+      return empty
     }
     try {
       const result = await trainingAPI.completeSession(code, wordIds, sessionTokens.value)
       await loadBookProgress(code)
       await loadServerStats()
       await loadDailyStats()
-      return result.newlyCovered ?? result.data?.newlyCovered ?? 0
+      const newlyCovered = result.newlyCovered ?? result.data?.newlyCovered ?? 0
+      const newWordIds = result.data?.newWordIds ?? []
+      return { newlyCovered, newWordIds }
     } catch (error) {
       console.error('Failed to complete session:', error)
-      return 0
+      return empty
     }
   }
 

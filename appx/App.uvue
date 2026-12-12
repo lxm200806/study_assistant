@@ -55,6 +55,8 @@
 	}
 
 	page {
+		/* 页面画在标题栏下面。根节点若用 100vh，会把标题栏高度再算一遍，每页都多出一截可滑空间。 */
+		min-height: calc(100vh - var(--window-top, 0px));
 		--appx-main-bg: #f4f1ea;
 		--appx-surface: #fffdf8;
 		--appx-surface-2: #ffffff;
@@ -69,6 +71,11 @@
 		--appx-track: #efe7da;
 		--appx-line: #f0eee9;
 		--appx-border-strong: rgba(31, 26, 20, 0.1);
+	}
+
+	page > view {
+		min-height: calc(100vh - var(--window-top, 0px)) !important;
+		box-sizing: border-box;
 	}
 
 	/* 宽屏学生左栏；页面根节点带 appx-student-page 时让出 200px。 */

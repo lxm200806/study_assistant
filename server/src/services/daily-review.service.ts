@@ -33,7 +33,36 @@ export interface RecordDailyReviewParams {
   hadPriorPractice: boolean
   /** 拼读模式；认读类不传。 */
   mode?: string
+  /**
+   * 认读自评「不熟悉」且答对时为 true：当天可以再出现，但不强制。
+   * 不传则保持原标记。答错的「必须再出现」由 lastCorrect 决定，不靠这个标记。
+   */
+  allowRepeat?: boolean
   now?: Date
+}
+
+const ALLOW_REPEAT_KEY = '__allowRepeat'
+
+export function readAllowRepeat(raw: unknown): boolean {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false
+  return (raw as Record<string, unknown>)[ALLOW_REPEAT_KEY] === true
+}
+
+export function withAllowRepeat(raw: unknown, allow: boolean): Prisma.InputJsonValue {
+  const base: Record<string, unknown> =
+    raw && typeof raw === 'object' && !Array.isArray(raw) ? { ...(raw as Record<string, unknown>) } : {}
+  if (allow) base[ALLOW_REPEAT_KEY] = true
+  else delete base[ALLOW_REPEAT_KEY]
+  return base as Prisma.InputJsonValue
+}
+
+/** 答错必须再出现；熟悉且答对排除；不熟悉但答对可以再出现。 */
+export function sameDayRepeatRole(
+  lastCorrect: boolean,
+  allowRepeat: boolean
+): 'must' | 'eligible' | 'exclude' {
+  if (!lastCorrect) return 'must'
+  return allowRepeat ? 'eligible' : 'exclude'
 }
 
 export interface SettleDailyReviewsOptions {
@@ -84,9 +113,15 @@ export async function recordDailyReviewAttemptInTx(
       }
     }
   })
-  const modeStats = params.mode
-    ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
-    : undefined
+  const modeStats =
+    params.mode || params.allowRepeat !== undefined
+      ? withAllowRepeat(
+          params.mode
+            ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
+            : existing?.modeStats,
+          params.allowRepeat === true
+        )
+      : undefined
 
   if (existing) {
     const updated = await tx.dailyWordReview.update({
@@ -392,6 +427,7 @@ export async function getTodayDailyReviews(
       wordId: true,
       firstTryCorrect: true,
       lastCorrect: true,
+      modeStats: true,
       settledAt: true,
       attempts: true,
       correctCount: true,

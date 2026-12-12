@@ -20,6 +20,8 @@ import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
   getTodayDailyReviews,
+  readAllowRepeat,
+  sameDayRepeatRole,
   settleDailyReviews,
   settleDailyReviewsInTx,
   type DailyReviewSkill
@@ -336,7 +338,8 @@ export async function getSessionWords(
   if (mode === 'smart') {
     const dayKey = todayKey(now)
     const byId = new Map(bookWords.map(bv => [bv.wordId, bv]))
-    // 当天最后一次还没对的词优先补救；当天已写对的词不再重复出现。
+    // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
+    // 不熟悉但答对：可以再出现，不占必须名额。
     const dailyRows = trainingType
       ? await getTodayDailyReviews(
           userId,
@@ -345,15 +348,20 @@ export async function getSessionWords(
           now
         )
       : []
+    const repeatRole = (row: (typeof dailyRows)[number]) =>
+      sameDayRepeatRole(row.lastCorrect, readAllowRepeat(row.modeStats))
     const remedialWords = dailyRows
-      .filter(row => !row.lastCorrect)
+      .filter(row => repeatRole(row) === 'must')
       .map(row => byId.get(row.wordId))
       .filter((bv): bv is (typeof bookWords)[number] => !!bv)
       .sort((a, b) => a.sortOrder - b.sortOrder)
       .slice(0, count)
     const remedialIds = new Set(remedialWords.map(bv => bv.wordId))
     const finishedIds = new Set(
-      dailyRows.filter(row => row.lastCorrect).map(row => row.wordId)
+      dailyRows.filter(row => repeatRole(row) === 'exclude').map(row => row.wordId)
+    )
+    const eligibleRepeatIds = new Set(
+      dailyRows.filter(row => repeatRole(row) === 'eligible').map(row => row.wordId)
     )
 
     const candidates: SmartQueueCandidate[] = bookWords
@@ -379,7 +387,7 @@ export async function getSessionWords(
           ),
           isNew: !practicedByType(bv.wordId),
           due,
-          weak: due || (fsrs ? getWeakReason(fsrs, now) != null : false),
+          weak: due || eligibleRepeatIds.has(bv.wordId) || (fsrs ? getWeakReason(fsrs, now) != null : false),
           recentWrong: typeStat?.recentLapse === true,
           lapses: typeStat?.lapses ?? 0
         }
@@ -559,6 +567,7 @@ export async function getSessionWords(
 
 interface AppliedPractice {
   newlyCovered: number
+  newWordIds: string[]
   cycleReset: boolean
 }
 
@@ -574,13 +583,14 @@ async function applyPracticedWords(
     where: { learnerId_bookId: { learnerId: userId, bookId } }
   })
   const previous = new Set(progress?.practicedWordIds || [])
-  const newlyCovered = uniqueWordIds.filter(id => !previous.has(id)).length
+  const newWordIds = uniqueWordIds.filter(id => !previous.has(id))
+  const newlyCovered = newWordIds.length
 
   if (!progress) {
     await tx.bookStudyProgress.create({
       data: { learnerId: userId, bookId, practicedWordIds: uniqueWordIds }
     })
-    return { newlyCovered, cycleReset: false }
+    return { newlyCovered, newWordIds, cycleReset: false }
   }
 
   const bookWordCount = await tx.bookVocabulary.count({ where: { bookId } })
@@ -596,7 +606,7 @@ async function applyPracticedWords(
         cycleStartedAt: new Date()
       }
     })
-    return { newlyCovered, cycleReset: true }
+    return { newlyCovered, newWordIds, cycleReset: true }
   }
 
   await tx.bookStudyProgress.update({
@@ -605,7 +615,7 @@ async function applyPracticedWords(
     },
     data: { practicedWordIds: merged }
   })
-  return { newlyCovered, cycleReset: false }
+  return { newlyCovered, newWordIds, cycleReset: false }
 }
 
 /**
@@ -625,7 +635,7 @@ export async function completeBookSession(userId: string, bookCode: string, word
       settleOnlyFinished: true
     })
 
-    const { newlyCovered, cycleReset } = await applyPracticedWords(
+    const { newlyCovered, newWordIds, cycleReset } = await applyPracticedWords(
       tx,
       userId,
       book.id,
@@ -633,12 +643,13 @@ export async function completeBookSession(userId: string, bookCode: string, word
     )
 
     if (newlyCovered === 0) {
-      return { newlyCovered, cycleReset, dailyWordCount: null, streak: null }
+      return { newlyCovered, newWordIds, cycleReset, dailyWordCount: null, streak: null }
     }
 
     const log = await recordDailyStudyInTx(tx, userId, newlyCovered)
     return {
       newlyCovered,
+      newWordIds,
       cycleReset,
       dailyWordCount: log.wordCount,
       streak: log.streak

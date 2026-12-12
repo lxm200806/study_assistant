@@ -15,6 +15,8 @@ export interface PracticeDto {
   wordId: string
   type: WordType
   isCorrect: boolean
+  /** 认读学习阶段自评。不传则按原来的当天去重。 */
+  familiar?: boolean
 }
 
 export interface ChatMessageDto {

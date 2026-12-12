@@ -70,6 +70,8 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
             skill: dto.type,
             isCorrect: dto.isCorrect,
             hadPriorPractice: (existingStat?.practiceCount ?? 0) > 0,
+            allowRepeat:
+              typeof dto.familiar === 'boolean' ? dto.familiar === false && dto.isCorrect : undefined,
             now
           })
 

@@ -329,6 +329,7 @@ export interface WordScoreListOptions {
   limit?: number
   offset?: number
   search?: string
+  ids?: string[]
 }
 
 export async function getWordScoreList(
@@ -338,11 +339,12 @@ export async function getWordScoreList(
   const limit = Math.max(1, Math.min(200, options.limit ?? 50))
   const offset = Math.max(0, options.offset ?? 0)
   const search = options.search?.trim()
+  const ids = options.ids ?? []
 
   const where: Prisma.WordScoreWhereInput = {
     learnerId,
-    practiced: true,
-    ...(search
+    ...(ids.length > 0 ? { wordId: { in: ids } } : { practiced: true }),
+    ...(search && ids.length === 0
       ? {
           word: {
             OR: [

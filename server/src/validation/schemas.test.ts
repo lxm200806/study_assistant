@@ -39,6 +39,7 @@ describe('validation schemas', () => {
 
   it('validates practice and typing answers', () => {
     expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'reading', isCorrect: true }).success).toBe(true)
+    expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'reading', isCorrect: true, familiar: false }).success).toBe(true)
     expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'all', isCorrect: true }).success).toBe(false)
     expect(typingAnswerBodySchema.safeParse({ wordId: 'w1', isCorrect: true }).success).toBe(true)
     expect(typingAnswerBodySchema.safeParse({ wordId: 'w1', isCorrect: true, mode: 'x' }).success).toBe(false)

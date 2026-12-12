@@ -278,9 +278,10 @@ function finishTraining(): void {
     finishing.value = true
     try {
       await Promise.all(pendingPractice)
-      newlyCovered.value = await vocabStore.completeSession(
+      const done = await vocabStore.completeSession(
         words.value.map((word: Vocabulary) => word.id)
       )
+      newlyCovered.value = done.newlyCovered
       stage.value = 'done'
     } catch (error) {
       uni.showToast({ title: errorMessage(error, '结算失败'), icon: 'none' })

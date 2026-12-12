@@ -1,0 +1,179 @@
+<template>
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <text v-if="loading" class="state">正在读取记录…</text>
+    <template v-else>
+      <text class="streak">连续学习 {{ streak }} 天</text>
+      <text class="hint">近 30 天。新学的词是这天第一次记进词书的数量。当天练习分是这天做过的词的平均分。学习时间从这一局开始计到完成。</text>
+
+      <text class="section">新学的词</text>
+      <view class="chart">
+        <view v-for="day in days" :key="'w-' + day.date" class="col">
+          <view class="bar" :style="{ height: barPx(day.wordCount, maxWords) }" />
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">最多 {{ maxWords }} 词</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+
+      <text class="section">当天练习分</text>
+      <view class="chart">
+        <view v-for="day in days" :key="'s-' + day.date" class="col">
+          <view class="bar score" :style="{ height: barPx(day.practiceScore, 100) }" />
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">0–100</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+
+      <text class="section">学习时间</text>
+      <view class="chart">
+        <view v-for="day in days" :key="'m-' + day.date" class="col">
+          <view class="bar time" :style="{ height: barPx(day.minutes, maxMinutes) }" />
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">最多 {{ maxMinutes }} 分钟</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+    </template>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+import { statsAPI, type StudyHistoryDay } from '@/services/learning'
+import { requireEnglishStudent } from '@/utils/subject'
+
+const userStore = useUserStore()
+const loading = ref(true)
+const streak = ref(0)
+const days = ref<StudyHistoryDay[]>([])
+
+const maxMinutes = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].minutes > max) max = days.value[i].minutes
+  }
+  return max
+})
+const maxWords = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].wordCount > max) max = days.value[i].wordCount
+  }
+  return max
+})
+const startLabel = computed(() => shortDate(days.value[0]?.date ?? ''))
+const endLabel = computed(() => shortDate(days.value[days.value.length - 1]?.date ?? ''))
+
+function shortDate(value: string): string {
+  const parts = value.split('-')
+  if (parts.length < 3) return value
+  return `${Number(parts[1])}/${Number(parts[2])}`
+}
+
+function barPx(value: number, max: number): string {
+  const height = max <= 0 || value <= 0 ? 2 : Math.max(4, Math.round((value / max) * 72))
+  return `${height}px`
+}
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+  loading.value = true
+  try {
+    const result = await statsAPI.history(30)
+    streak.value = result.data?.streak ?? 0
+    days.value = result.data?.days ?? []
+  } catch (_) {
+    uni.showToast({ title: '进度没读出来', icon: 'none' })
+  } finally {
+    loading.value = false
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: calc(100vh - var(--window-top, 0px));
+  box-sizing: border-box;
+  padding: 18px 16px 32px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.state,
+.hint {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.streak {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.hint {
+  margin-bottom: 18px;
+}
+
+.section {
+  display: block;
+  margin: 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.chart {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  height: 72px;
+  padding: 0 2px;
+}
+
+.col {
+  flex: 1;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin: 0 1px;
+}
+
+.bar {
+  width: 100%;
+  border-radius: 2px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.bar.score {
+  background-color: var(--appx-ink, #1f1a14);
+}
+
+.bar.time {
+  background-color: var(--appx-text-2, #6d645b);
+}
+
+.axis {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 6px;
+  margin-bottom: 16px;
+}
+
+.axis-label {
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

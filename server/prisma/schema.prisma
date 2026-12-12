@@ -297,11 +297,12 @@ model SpeechUsageLog {
 }
 
 model DailyStudyLog {
-  learnerId String   @map("learner_id")
-  date      String
-  wordCount Int      @default(0) @map("word_count")
-  streak    Int      @default(0)
-  createdAt DateTime @default(now()) @map("created_at")
+  learnerId  String   @map("learner_id")
+  date       String
+  wordCount  Int      @default(0) @map("word_count")
+  streak     Int      @default(0)
+  durationMs Int      @default(0) @map("duration_ms")
+  createdAt  DateTime @default(now()) @map("created_at")
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 

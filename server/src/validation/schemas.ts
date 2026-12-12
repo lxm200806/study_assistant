@@ -236,7 +236,8 @@ export const quizSubmitBodySchema = z.object({
 export const practiceBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
   type: wordTypeSchema,
-  isCorrect: z.boolean()
+  isCorrect: z.boolean(),
+  familiar: z.boolean().optional()
 })
 
 export const completeSessionBodySchema = z
@@ -250,6 +251,10 @@ export const completeSessionBodySchema = z
     message: 'sessionToken is required',
     path: ['sessionToken']
   })
+
+export const studyDurationBodySchema = z.object({
+  durationMs: z.number().int().min(0).max(2 * 60 * 60 * 1000)
+})
 
 export const typingAnswerBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
@@ -295,7 +300,8 @@ export const vocabListQuerySchema = z.object({
 export const wordScoresQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(200).default(50),
   offset: z.coerce.number().int().min(0).max(1_000_000).default(0),
-  search: z.string().trim().max(64).optional()
+  search: z.string().trim().max(64).optional(),
+  ids: z.string().trim().max(4000).optional()
 })
 
 export const randomCountQuerySchema = z.object({
