@@ -10,6 +10,7 @@ import chatRoutes from './routes/chat.routes'
 import bookRoutes from './routes/book.routes'
 import statsRoutes from './routes/stats.routes'
 import adminRoutes from './routes/admin.routes'
+import opsRoutes from './routes/ops.routes'
 import ttsRoutes from './routes/tts.routes'
 import speechRoutes from './routes/speech.routes'
 import typingRoutes from './routes/typing.routes'
@@ -80,6 +81,7 @@ export function createApp() {
     app.use(`${base}/books`, bookRoutes)
     app.use(`${base}/stats`, statsRoutes)
     app.use(`${base}/admin`, adminRoutes)
+    app.use(`${base}/ops`, opsRoutes)
     app.use(`${base}/tts`, ttsRoutes)
     app.use(`${base}/speech`, speechRoutes)
     app.use(`${base}/typing`, typingRoutes)

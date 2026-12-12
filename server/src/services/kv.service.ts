@@ -152,7 +152,67 @@ export async function kvDelete(key: string): Promise<void> {
   memory.delete(key)
 }
 
+/** 近 5 分钟内有过鉴权活动的账号。同一账号 60 秒内只记一次。 */
+const PRESENCE_KEY = 'ops:presence'
+const PRESENCE_WINDOW_MS = 5 * 60 * 1000
+const PRESENCE_TOUCH_MS = 60 * 1000
+const presence = new Map<string, number>()
+const presenceTouched = new Map<string, number>()
+
+function prunePresence(now: number) {
+  for (const [id, seen] of presence) {
+    if (now - seen >= PRESENCE_WINDOW_MS) presence.delete(id)
+  }
+}
+
+export async function touchPresence(userId: string, now = Date.now()): Promise<void> {
+  const touched = presenceTouched.get(userId)
+  if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
+  presenceTouched.set(userId, now)
+
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      await redis.zadd(PRESENCE_KEY, now, userId)
+      await redis.zremrangebyscore(PRESENCE_KEY, 0, now - PRESENCE_WINDOW_MS)
+      return
+    } catch {
+      // 退回本进程内存
+    }
+  }
+  presence.set(userId, now)
+}
+
+export async function countPresence(now = Date.now()): Promise<number | null> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      await redis.zremrangebyscore(PRESENCE_KEY, 0, now - PRESENCE_WINDOW_MS)
+      return await redis.zcard(PRESENCE_KEY)
+    } catch {
+      return null
+    }
+  }
+  if (redisEnabled) return null
+  prunePresence(now)
+  return presence.size
+}
+
+export async function kvPing(): Promise<'ok' | 'down' | 'unconfigured'> {
+  if (!redisEnabled) return 'unconfigured'
+  const redis = await readyClient()
+  if (!redis) return 'down'
+  try {
+    const reply = await redis.ping()
+    return reply === 'PONG' ? 'ok' : 'down'
+  } catch {
+    return 'down'
+  }
+}
+
 /** 测试/运维使用。 */
 export function resetKvMemory(): void {
   memory.clear()
+  presence.clear()
+  presenceTouched.clear()
 }

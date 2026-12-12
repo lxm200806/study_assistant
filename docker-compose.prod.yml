@@ -106,6 +106,7 @@ services:
       PORT: "3004"
       NODE_ENV: production
       REDIS_URL: redis://redis:6379
+      OPS_WEB_URL: http://web/
       OBJECT_STORAGE_DIR: /app/data/object-store
       # TTS_PROVIDER=local 时使用；docker compose 内 sidecar 的服务名是 tts
       TTS_SERVICE_URL: ${TTS_SERVICE_URL:-http://tts:8020}

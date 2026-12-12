@@ -4,7 +4,7 @@ import { assertAuthConfig } from '../config/env'
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { apiErrorBody } from '../utils/api-response'
-import { kvIncrWindow } from '../services/kv.service'
+import { kvIncrWindow, touchPresence } from '../services/kv.service'
 import {
   isAuthCacheEnabled,
   readSessionCache,
@@ -50,6 +50,12 @@ async function recordAccountActiveThrottled(userId: string): Promise<void> {
 function recordAccountActive(userId: string): void {
   void recordAccountActiveThrottled(userId).catch(error =>
     log('warn', 'account_active_failed', {
+      userId,
+      error: (error as Error).message
+    })
+  )
+  void touchPresence(userId).catch(error =>
+    log('warn', 'presence_failed', {
       userId,
       error: (error as Error).message
     })

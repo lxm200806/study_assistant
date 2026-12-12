@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知语 · 机器状态</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 16px/1.5 "Segoe UI", "PingFang SC", sans-serif; background: #f4f6f8; color: #1c2430; }
+    main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+    h1 { font-size: 1.4rem; margin: 0 0 0.25rem; }
+    .muted { color: #5c6b7a; margin: 0 0 1rem; }
+    section { background: #fff; border-radius: 12px; padding: 1rem 1.1rem; margin: 0 0 0.8rem; box-shadow: 0 1px 2px rgba(20, 30, 40, 0.06); }
+    h2 { font-size: 0.95rem; margin: 0 0 0.6rem; }
+    .row, .nums { display: grid; grid-template-columns: 7rem 1fr; gap: 0.35rem 0.75rem; align-items: baseline; }
+    .nums { grid-template-columns: 1fr 1fr 1fr; text-align: center; }
+    .nums strong { display: block; font-size: 1.6rem; }
+    .ok { color: #0d7a45; }
+    .down { color: #b42318; }
+    .idle { color: #5c6b7a; }
+    label { display: block; margin: 0.4rem 0; }
+    [hidden] { display: none !important; }
+    input { width: 100%; box-sizing: border-box; padding: 0.45rem 0.6rem; border: 1px solid #c5d0da; border-radius: 8px; }
+    .actions { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
+    button { border: 0; border-radius: 8px; padding: 0.45rem 0.8rem; background: #1f6feb; color: #fff; cursor: pointer; }
+    button.ghost { background: #e8eef5; color: #1c2430; }
+    .error { color: #b42318; min-height: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>机器状态</h1>
+    <p class="muted" id="updated">尚未刷新</p>
+
+    <section id="login">
+      <h2>管理员登录</h2>
+      <form id="form">
+        <label>账号 <input id="username" autocomplete="username" required></label>
+        <label>密码 <input id="password" type="password" autocomplete="current-password" required></label>
+        <label id="code-label" hidden>两步验证码 <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></label>
+        <p class="error" id="login-error"></p>
+        <div class="actions">
+          <button type="submit">登录</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>服务</h2>
+      <div class="row">
+        <span>网页</span><strong id="web">—</strong>
+        <span>API</span><strong id="api">—</strong>
+        <span>数据库</span><strong id="database">—</strong>
+        <span>Redis</span><strong id="redis">—</strong>
+      </div>
+    </section>
+
+    <section>
+      <h2>近 5 分钟登录</h2>
+      <strong id="logins">登录后显示</strong>
+    </section>
+
+    <section>
+      <h2>正在练习</h2>
+      <div class="nums">
+        <div><strong id="english">—</strong><span>英语练习</span></div>
+        <div><strong id="typing">—</strong><span>拼读</span></div>
+        <div><strong id="chinese">—</strong><span>语文默写</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>接口启动</h2>
+      <strong id="starting">—</strong>
+      <div class="actions">
+        <button class="ghost" id="refresh" type="button">刷新</button>
+        <button class="ghost" id="logout" type="button" hidden>退出</button>
+      </div>
+    </section>
+  </main>
+  <script>
+    const TOKEN_KEY = 'opsToken'
+    const loginBox = document.getElementById('login')
+    const loginError = document.getElementById('login-error')
+    const codeLabel = document.getElementById('code-label')
+    const logoutButton = document.getElementById('logout')
+
+    function textOf(id, value, kind) {
+      const node = document.getElementById(id)
+      node.textContent = value
+      node.className = kind || ''
+    }
+
+    function probeText(probe) {
+      if (!probe) return ['无法确认', 'idle']
+      if (probe.state === 'ok') return ['正常', 'ok']
+      if (probe.state === 'unconfigured') return ['未配置', 'idle']
+      return ['异常', 'down']
+    }
+
+    function render(data, apiUp) {
+      const web = data && data.web
+      const api = apiUp ? (data && data.api) || { ok: true, state: 'ok' } : { ok: false, state: 'down' }
+      const [webText, webKind] = probeText(web)
+      const [apiText, apiKind] = probeText(api)
+      const [dbText, dbKind] = probeText(data && data.database)
+      const [redisText, redisKind] = probeText(data && data.redis)
+      textOf('web', webText, webKind)
+      textOf('api', apiText, apiKind)
+      textOf('database', dbText, dbKind)
+      textOf('redis', redisText, redisKind)
+      if (!data || data.starting == null) textOf('starting', apiUp ? '—' : '无法确认', 'idle')
+      else textOf('starting', data.starting ? '还在启动' : '已就绪', data.starting ? 'idle' : 'ok')
+
+      const signedIn = Boolean(sessionStorage.getItem(TOKEN_KEY))
+      if (!signedIn) {
+        textOf('logins', '登录后显示', 'idle')
+        textOf('english', '—', 'idle')
+        textOf('typing', '—', 'idle')
+        textOf('chinese', '—', 'idle')
+      } else if (data && data.activeLogins == null) {
+        textOf('logins', '暂时无法统计', 'idle')
+      } else if (data) {
+        textOf('logins', String(data.activeLogins), 'ok')
+      }
+      if (signedIn && data) {
+        if (!data.studying) {
+          textOf('english', '—', 'idle')
+          textOf('typing', '—', 'idle')
+          textOf('chinese', '—', 'idle')
+        } else {
+          textOf('english', String(data.studying.english), 'ok')
+          textOf('typing', String(data.studying.typing), 'ok')
+          textOf('chinese', String(data.studying.chinese), 'ok')
+        }
+      }
+      document.getElementById('updated').textContent = '更新于 ' + new Date().toLocaleTimeString()
+    }
+
+    async function browserWeb() {
+      try {
+        const res = await fetch('/', { cache: 'no-store' })
+        return res.ok ? { ok: true, state: 'ok' } : { ok: false, state: 'down' }
+      } catch {
+        return { ok: false, state: 'down' }
+      }
+    }
+
+    function showSession(on) {
+      loginBox.hidden = on
+      logoutButton.hidden = !on
+    }
+
+    async function refresh() {
+      const token = sessionStorage.getItem(TOKEN_KEY)
+      showSession(Boolean(token))
+      try {
+        const res = await fetch(token ? '/api/admin/ops' : '/api/ops/live', {
+          headers: token ? { Authorization: 'Bearer ' + token } : {}
+        })
+        if (token && (res.status === 401 || res.status === 403)) {
+          sessionStorage.removeItem(TOKEN_KEY)
+          loginError.textContent = res.status === 403 ? '需要管理员账号' : '登录已失效'
+          showSession(false)
+          return refresh()
+        }
+        const body = await res.json().catch(() => null)
+        if (!res.ok || !body || !body.data) {
+          const web = await browserWeb()
+          render({ web, database: null, redis: null, starting: null }, res.ok)
+          return
+        }
+        const data = body.data
+        if (data.web && data.web.state === 'unconfigured') data.web = await browserWeb()
+        render(data, true)
+      } catch {
+        render({ web: await browserWeb(), database: null, redis: null, starting: null }, false)
+      }
+    }
+
+    document.getElementById('form').addEventListener('submit', async (event) => {
+      event.preventDefault()
+      loginError.textContent = ''
+      const username = document.getElementById('username').value.trim()
+      const password = document.getElementById('password').value
+      const code = document.getElementById('code').value.trim()
+      const payload = { username, password }
+      if (/^\d{6}$/.test(code)) payload.code = code
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+        const data = await res.json().catch(() => ({}))
+        if (!res.ok) {
+          const message = data.error === 'Invalid credentials' ? '账号或密码不正确' : (data.error || '登录失败')
+          if (String(message).includes('两步验证')) codeLabel.hidden = false
+          loginError.textContent = message
+          return
+        }
+        if (!data.user || !data.user.isAdmin) {
+          loginError.textContent = '需要管理员账号'
+          return
+        }
+        sessionStorage.setItem(TOKEN_KEY, data.accessToken)
+        await refresh()
+      } catch {
+        loginError.textContent = '登录失败'
+      }
+    })
+
+    document.getElementById('refresh').addEventListener('click', refresh)
+    logoutButton.addEventListener('click', () => {
+      sessionStorage.removeItem(TOKEN_KEY)
+      refresh()
+    })
+
+    refresh()
+    setInterval(refresh, 15000)
+  </script>
+</body>
+</html>

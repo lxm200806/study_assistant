@@ -1,12 +1,14 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import {
+  countPresence,
   kvDelete,
   kvGet,
   kvIncrWindow,
   kvMget,
   kvSet,
   redisEnabled,
-  resetKvMemory
+  resetKvMemory,
+  touchPresence
 } from './kv.service'
 
 beforeEach(() => {
@@ -50,5 +52,25 @@ describe('kv service (memory fallback)', () => {
     vi.advanceTimersByTime(101)
     expect(await kvGet('expire:key')).toBeNull()
     vi.useRealTimers()
+  })
+})
+
+describe('presence', () => {
+  it('counts distinct accounts touched within 5 minutes', async () => {
+    await touchPresence('a', 1_000)
+    await touchPresence('b', 1_000)
+    expect(await countPresence(1_000)).toBe(2)
+  })
+
+  it('drops an account once the last touch is 5 minutes old', async () => {
+    await touchPresence('a', 0)
+    await touchPresence('b', 200_000)
+    expect(await countPresence(300_000)).toBe(1)
+  })
+
+  it('keeps the earlier stamp when the same account is touched again inside 60 seconds', async () => {
+    await touchPresence('a', 0)
+    await touchPresence('a', 30_000)
+    expect(await countPresence(300_000)).toBe(0)
   })
 })

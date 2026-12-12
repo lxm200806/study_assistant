@@ -14,7 +14,8 @@ const prismaMock = vi.hoisted(() => ({
 }))
 
 const kvMock = vi.hoisted(() => ({
-  kvIncrWindow: vi.fn()
+  kvIncrWindow: vi.fn(),
+  touchPresence: vi.fn(() => Promise.resolve())
 }))
 
 vi.mock('../prisma/client', () => ({ default: prismaMock }))
@@ -178,5 +179,17 @@ describe('authMiddleware', () => {
       expect.stringMatching(/^dau:u1:/),
       24 * 60 * 60 * 1000
     )
+  })
+
+  it('records a presence touch after a valid session', async () => {
+    prismaMock.authSession.findFirst.mockResolvedValue({
+      id: 's1',
+      user: userWithLearner()
+    })
+
+    const { next } = await invoke(request(generateAccessToken('u1', 'alice', 1, 's1')))
+
+    expect(next).toHaveBeenCalledTimes(1)
+    expect(kvMock.touchPresence).toHaveBeenCalledWith('u1')
   })
 })

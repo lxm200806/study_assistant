@@ -21,4 +21,25 @@ describe('createApp', () => {
     },
     15_000
   )
+
+  it('exposes machine status without login or study counts', async () => {
+    vi.stubEnv('JWT_SECRET', 'test_secret_at_least_32_characters_long')
+    const { createApp } = await import('./app')
+    const res = await request(createApp()).get('/api/ops/live')
+
+    expect(res.status).toBe(200)
+    expect(res.body.success).toBe(true)
+    expect(res.body.data.activeLogins).toBeUndefined()
+    expect(res.body.data.studying).toBeUndefined()
+    expect(typeof res.body.data.starting).toBe('boolean')
+  })
+
+  it('requires a login before returning ops board counts', async () => {
+    vi.stubEnv('JWT_SECRET', 'test_secret_at_least_32_characters_long')
+    const { createApp } = await import('./app')
+    const res = await request(createApp()).get('/api/admin/ops')
+
+    expect(res.status).toBe(401)
+    expect(res.body.code).toBe('UNAUTHORIZED')
+  })
 })

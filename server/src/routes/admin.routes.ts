@@ -13,6 +13,7 @@ import {
   refundOrderHandler,
   revokeEntitlementsHandler
 } from '../controllers/admin.controller'
+import { getOpsBoardHandler } from '../controllers/ops.controller'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   adminAccountQuerySchema,
@@ -30,6 +31,8 @@ import {
 const router = Router()
 
 router.use(authMiddleware, adminMiddleware)
+
+router.get('/ops', getOpsBoardHandler)
 
 router.get('/vocabulary/missing/summary', getMissingSummaryHandler)
 router.get('/vocabulary/missing', validateQuery(adminMissingWordsQuerySchema), getMissingWordsHandler)
