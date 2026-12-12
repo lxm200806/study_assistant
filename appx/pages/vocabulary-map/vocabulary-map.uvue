@@ -3,7 +3,7 @@
     <view v-if="userStore.isChinese" class="shell">
       <text class="eyebrow">覆盖</text>
       <text class="title">全库覆盖</text>
-      <text class="desc">语文覆盖统计会在 M9 随语文课程一起迁入。</text>
+      <text class="desc">语文覆盖请到课程侧的「全库覆盖」查看。</text>
       <StudentNav active="vocab-map" />
     </view>
 

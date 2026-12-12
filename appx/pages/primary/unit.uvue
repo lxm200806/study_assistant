@@ -25,7 +25,7 @@
         <text class="section-title">{{ mode === 'textbook' ? '教材原文' : '自编课文' }}</text>
         <text class="section-note">
           {{ mode === 'textbook'
-            ? 'APPX 暂不读取本机教材原文覆盖；有正文的槽位会在这里显示。'
+            ? '教材原文暂未开放；有正文的槽位会显示在这里。'
             : '自编口语短文，非教材原文' }}
         </text>
 

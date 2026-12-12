@@ -3,7 +3,7 @@
     <view class="head">
       <text class="eyebrow">语文</text>
       <text class="title">我的课程</text>
-      <text class="desc">按课程进入今日默写；组课与课程统计会在 M9b 继续迁入。</text>
+      <text class="desc">按课程进入今日默写。</text>
     </view>
 
     <view v-if="userStore.isParent" class="toolbar">

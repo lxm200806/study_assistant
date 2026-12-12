@@ -1,8 +1,8 @@
 <template>
   <view class="page">
     <view v-if="stage === 'setup'" class="setup">
-      <text class="eyebrow">口语训练 · M11b</text>
-      <text class="lede">听标准音，跟读并录音。配置了语音评估时会返回得分，否则用自评记录。</text>
+      <text class="eyebrow">口语训练</text>
+      <text class="lede">听标准音，跟读并录音。有语音评估时会给出得分，否则可自评。</text>
 
       <BookSwitcher training-type="speaking" />
 

@@ -18,7 +18,7 @@
           <view :class="['seg-item', mode === 'textbook' ? 'on' : '']" @tap="setMode('textbook')">原文</view>
         </view>
       </view>
-      <text v-if="mode === 'textbook'" class="mode-hint">APPX 暂不读取本机教材原文覆盖；原文训练会在后续迁移中处理。</text>
+      <text v-if="mode === 'textbook'" class="mode-hint">教材原文暂未开放，请先用自编课文。</text>
 
       <view v-for="unit in book.units" :key="unit.id" class="unit" @tap="openUnit(unit.id)">
         <view class="unit-head">

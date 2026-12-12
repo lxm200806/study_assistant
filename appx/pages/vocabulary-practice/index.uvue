@@ -1,11 +1,5 @@
 <template>
   <view :class="['hub', userStore.isStudentRole ? 'appx-student-page' : '']">
-    <view class="hero">
-      <text class="eyebrow">英语 · 词汇练习</text>
-      <text class="title">词汇练习</text>
-      <text class="lede">按记忆曲线安排复习。词汇书与文章练习各自独立，换书或练课文都不会改变这里的进度。</text>
-    </view>
-
     <view v-if="!hasChosen" class="first-card">
       <text class="first-title">第一次使用，先选一本词汇书</text>
       <text class="first-desc">选好后会记住这本书和进度，下次直接从这里继续。</text>
@@ -135,27 +129,6 @@ function start(mode: PracticeMode): void {
   color: var(--appx-ink, #1f1a14);
 }
 
-.hero {
-  margin-bottom: 18px;
-}
-
-.eyebrow {
-  display: block;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: var(--appx-text-3, #8a8175);
-  margin-bottom: 8px;
-}
-
-.title {
-  display: block;
-  font-size: 30px;
-  font-weight: bold;
-  line-height: 1.2;
-  margin-bottom: 8px;
-}
-
-.lede,
 .first-desc,
 .book-meta,
 .book-progress,

@@ -5,7 +5,7 @@
       <text class="title">{{ userStore.isChinese ? '语文掌握' : '词汇掌握' }}</text>
       <text class="desc">{{ userStore.isChinese
         ? '词条、卡片、学过与已掌握。详细内容在课程的「掌握」页。'
-        : '四类练习的累计掌握情况。数据来自服务端 FSRS 统计。' }}</text>
+        : '四类练习的累计掌握情况。' }}</text>
     </view>
 
     <view v-if="userStore.isChinese">

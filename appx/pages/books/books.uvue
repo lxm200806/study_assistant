@@ -279,7 +279,7 @@ onShow(async () => {
     return
   }
   if (userStore.isChinese) {
-    uni.showToast({ title: 'APPX 先迁移英语词书', icon: 'none' })
+    uni.showToast({ title: '词书页暂只支持英语', icon: 'none' })
   }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
