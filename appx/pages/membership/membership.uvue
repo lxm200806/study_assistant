@@ -6,28 +6,25 @@
       <text class="desc">按学科购买会员；开通后，这个账号下的角色都可以用。</text>
     </view>
 
-    <view class="card">
-      <text class="card-title">{{ currentPlanTitle }}</text>
+    <view v-if="entitlements.subscriptions.length > 0" class="card">
+      <text class="card-title">当前 · {{ currentPlanTitle }}</text>
       <text v-for="item in entitlements.subscriptions" :key="item.id" class="muted">
-        {{ item.planName }} · 到期 {{ formatDate(item.endsAt) }}
+        到期 {{ formatDate(item.endsAt) }} · 不消耗知豆。
       </text>
-      <text v-if="entitlements.subscriptions.length === 0" class="muted">免费词书 + 基础练习</text>
-      <text class="muted">AI 点数：{{ entitlements.credits }}</text>
-    </view>
-
-    <text v-if="loading" class="state">正在加载套餐…</text>
-    <view v-for="plan in plans" :key="plan.code" class="card plan">
-      <text class="card-title">{{ plan.name }} · {{ priceLabel(plan) }}</text>
-      <text class="muted">{{ plan.description || '开通后解锁对应权限' }}</text>
-      <text class="muted">{{ plan.days }} 天 · {{ subjectLabel(plan.subject) }}</text>
-      <button class="primary" :disabled="paying" @tap="subscribe(plan)">
-        {{ paying ? '处理中…' : entitlements.has('english.books.all') ? '续费' : '购买' }}
-      </button>
     </view>
 
     <view class="card">
       <text class="card-title">免费版</text>
-      <text class="muted">PEP/JT 小学及 KET 免费词书 · 认读/拼写/文章 · 文本 AI 5 条/天</text>
+      <text class="muted">所有功能可用。答错消耗知豆。</text>
+    </view>
+
+    <text v-if="loading" class="state">正在加载套餐…</text>
+    <view v-for="plan in vipPlans" :key="plan.code" class="card plan">
+      <text class="card-title">{{ vipTitle(plan.code) }} · {{ priceLabel(plan) }}</text>
+      <text class="muted">不消耗知豆。</text>
+      <button class="primary" :disabled="paying" @tap="subscribe(plan)">
+        {{ paying ? '处理中…' : entitlements.has('english.books.all') ? '续费' : '购买' }}
+      </button>
     </view>
 
     <button class="ghost" @tap="goHome">返回首页</button>
@@ -62,21 +59,31 @@ const qrPlanName = ref('')
 const qrAmount = ref('')
 let pollTimer: ReturnType<typeof setInterval> | null = null
 
+const VIP_ORDER = ['english_core_month', 'english_core_year', 'english_core_5y']
+const VIP_TITLES: Record<string, string> = {
+  english_core_month: 'VIP月卡',
+  english_core_year: 'VIP年卡',
+  english_core_5y: 'VIP五年卡'
+}
+
+const vipPlans = computed(() => {
+  const list = plans.value.filter(plan => VIP_ORDER.indexOf(plan.code) >= 0)
+  return list.sort((a, b) => VIP_ORDER.indexOf(a.code) - VIP_ORDER.indexOf(b.code))
+})
+
 const currentPlanTitle = computed(() => {
-  if (entitlements.has('english.books.all')) return '英语会员已开通'
-  if (entitlements.subscriptions.length > 0) return '会员已开通'
+  if (entitlements.subscriptions.length > 0) return entitlements.subscriptions[0].planName
   return '免费版'
 })
 
-function priceLabel(plan: BillingPlan): string {
-  return `¥${(plan.priceCents / 100).toFixed(0)}`
+function vipTitle(code: string): string {
+  return VIP_TITLES[code] || code
 }
 
-function subjectLabel(subject?: string): string {
-  if (subject === 'chinese') return '语文'
-  if (subject === 'math') return '数学'
-  if (subject === 'ai') return 'AI 加购'
-  return '英语'
+function priceLabel(plan: BillingPlan): string {
+  const yuan = plan.priceCents / 100
+  const text = yuan === Math.round(yuan) ? String(yuan) : yuan.toFixed(1)
+  return `${text}元`
 }
 
 function formatDate(value: string): string {

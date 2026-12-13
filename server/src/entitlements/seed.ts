@@ -50,6 +50,9 @@ export async function seedEntitlementCatalog(): Promise<void> {
         subject: plan.subject,
         groupKey: plan.groupKey ?? null,
         description: plan.description ?? '',
+        days: plan.days,
+        priceCents: plan.priceCents,
+        active: plan.active,
         sortOrder: plan.sortOrder
       }
     })

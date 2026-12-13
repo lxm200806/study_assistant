@@ -5,6 +5,8 @@ import { getSessionWords, getBookProgress } from '../services/coverage.service'
 import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
 import { assertBookAccess } from '../services/book-access.service'
+import { assertCanPlay } from '../services/zhidou.service'
+import { noteStudying } from '../services/kv.service'
 import { formatBookWord } from '../utils/wordFormat'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
@@ -159,7 +161,9 @@ export async function getBookSessionHandler(req: Request, res: Response) {
       .filter(Boolean)
 
     await assertBookAccess(userId, code)
+    await assertCanPlay(userId)
     const result = await getSessionWords(userId, code, count, mode, type, topic, { unitId, excludeIds })
+    noteStudying(userId, 'english')
     // 词表凭证：完成会话时只接受本次下发过的词，防止客户端伪造 wordIds。
     const sessionToken = signSessionToken(
       userId,
@@ -171,6 +175,9 @@ export async function getBookSessionHandler(req: Request, res: Response) {
     const message = (error as Error).message
     if (message === 'BOOK_LOCKED') {
       return res.status(403).json({ success: false, error: '当前词书需开通会员后使用' })
+    }
+    if (message === 'ZHI_DOU_EMPTY') {
+      return res.status(403).json({ success: false, error: '知豆用完了', code: 'ZHI_DOU_EMPTY' })
     }
     if (message === 'UNIT_REQUIRED') {
       return res.status(400).json({ success: false, error: '单元学习需指定 unit' })

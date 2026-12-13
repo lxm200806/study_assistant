@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildSpellCards, spellAnswerCorrect, spellModesForScore } from '@/utils/typing-session'
+import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore } from '@/utils/typing-session'
 
 describe('spell practice by score', () => {
   it('picks steps from the spelling score', () => {
@@ -18,6 +18,13 @@ describe('spell practice by score', () => {
     expect(spellAnswerCorrect(true, 1)).toBe(true)
     expect(spellAnswerCorrect(true, 2)).toBe(false)
     expect(spellAnswerCorrect(false, 0)).toBe(false)
+  })
+
+  it('marks a word wrong when dictation fails and ignores follow after that', () => {
+    const afterRecall = noteSpellWordResult(undefined, 'recall', true)
+    const afterDictation = noteSpellWordResult(afterRecall, 'dictation', false)
+    expect(afterDictation).toEqual({ correct: false, graded: true })
+    expect(noteSpellWordResult(afterDictation, 'follow', true)).toEqual(afterDictation)
   })
 
   it('gives a low word follow and a high word dictation only', () => {

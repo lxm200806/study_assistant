@@ -8,7 +8,9 @@ import {
   kvSet,
   redisEnabled,
   resetKvMemory,
-  touchPresence
+  countStudyingPresence,
+  touchPresence,
+  touchStudying
 } from './kv.service'
 
 beforeEach(() => {
@@ -72,5 +74,23 @@ describe('presence', () => {
     await touchPresence('a', 0)
     await touchPresence('a', 30_000)
     expect(await countPresence(300_000)).toBe(0)
+  })
+})
+
+describe('studying presence', () => {
+  it('counts a learner as soon as a practice session starts, before any answer', async () => {
+    await touchStudying('learner', 'english', 0)
+    expect(await countStudyingPresence(10_000)).toEqual({ english: 1, typing: 0, chinese: 0 })
+  })
+
+  it('drops the learner 5 minutes after the last practice request', async () => {
+    await touchStudying('learner', 'typing', 0)
+    expect(await countStudyingPresence(5 * 60 * 1000)).toEqual({ english: 0, typing: 0, chinese: 0 })
+  })
+
+  it('slides the window when practice continues after the throttle gap', async () => {
+    await touchStudying('learner', 'english', 0)
+    await touchStudying('learner', 'english', 70_000)
+    expect(await countStudyingPresence(5 * 60 * 1000).then(row => row && row.english)).toBe(1)
   })
 })

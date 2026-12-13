@@ -19,6 +19,10 @@
         <text class="row-label">会员</text>
         <text class="row-value">{{ planTitle }}</text>
       </view>
+      <view class="row" @tap="goLedger">
+        <text class="row-label">知豆</text>
+        <text class="row-value">{{ zhidouText }} ›</text>
+      </view>
     </view>
 
     <button class="primary" @tap="goMembership">会员与套餐</button>
@@ -29,19 +33,31 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
+import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import { useEntitlementsStore } from '@/stores/entitlements'
 import { PERMISSIONS } from '@/utils/permissions'
 
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()
+const zhidou = ref<ZhiDouStatus | null>(null)
+const zhidouText = computed(() => {
+  const data = zhidou.value
+  if (data == null) return '…'
+  if (data.member) return '会员不消耗'
+  return String(data.balance)
+})
 const planTitle = computed(() => {
   if (userStore.isAdmin) return '管理员'
   if (entitlements.has(PERMISSIONS.ENGLISH_BOOKS_ALL)) return '英语会员'
   if (entitlements.subscriptions.length > 0) return entitlements.subscriptions[0].planName
   return '免费版'
 })
+
+function goLedger(): void {
+  uni.navigateTo({ url: '/pages/mine/zhidou' })
+}
 
 function goMembership(): void {
   uni.navigateTo({ url: '/pages/membership/membership' })
@@ -72,6 +88,12 @@ onShow(async () => {
     return
   }
   await entitlements.load()
+  try {
+    const status = await zhidouAPI.status()
+    zhidou.value = status.data ?? null
+  } catch (_) {
+    zhidou.value = null
+  }
 })
 </script>
 

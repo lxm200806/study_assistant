@@ -218,6 +218,7 @@ import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
+import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
 import { displayHeadword } from '@/utils/headword'
@@ -255,6 +256,7 @@ const options = ref<QuizOption[]>([])
 const selectedIndex = ref(-1)
 const answered = ref(false)
 const isCorrect = ref(false)
+const zhidouEmpty = ref(false)
 const missed = ref(false)
 const wrongIndexes = ref<number[]>([])
 const correctCount = ref(0)
@@ -508,6 +510,8 @@ function startTraining(): void {
     starting.value = true
     try {
       if (!(await requireEnglishStudent())) return
+      const zhidou = await ensureCanPlay()
+      if (zhidou == null || !zhidou.canPlay) return
       if (!(await ensureAccessibleCurrentBook())) return
       await vocabStore.loadBookProgress()
       await vocabStore.loadDueCount(vocabStore.currentBookCode, 'reading')
@@ -601,6 +605,9 @@ function selectOption(index: number): void {
         firstTryCorrect: isCorrect.value,
         eventuallyCorrect: true
       })
+      .then(() => {
+        if (!isCorrect.value) return markZhidouAfterWrong()
+      })
       .catch(() => uni.showToast({ title: '这题的筛选结果没保存', icon: 'none' }))
     return
   }
@@ -612,7 +619,10 @@ function selectOption(index: number): void {
       'reading',
       isCorrect.value,
       typeof familiar === 'boolean' ? familiar : undefined
-    ).catch(() => {
+    ).then(() => {
+      if (!isCorrect.value) return markZhidouAfterWrong()
+      return null
+    }).catch(() => {
       uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
       return null
     })
@@ -626,8 +636,17 @@ function advanceQuiz(): void {
   prepareQuizCard()
 }
 
+async function markZhidouAfterWrong(): Promise<void> {
+  try {
+    const status = await zhidouAPI.status()
+    if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
+  } catch (_) {
+    // 余额没刷新不影响这题的对错。
+  }
+}
+
 function nextAfterReview(): void {
-  if (isLastQuiz.value) {
+  if (isLastQuiz.value || zhidouEmpty.value) {
     finishTraining()
     return
   }

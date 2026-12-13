@@ -43,6 +43,11 @@ model User {
   creditWallet      CreditWallet?
   creditLedgers     CreditLedger[]
   usageCounters     UsageCounter[]
+  zhidouLedgers     ZhiDouLedger[] @relation("ZhidouAccount")
+  zhidouAdjustments ZhiDouLedger[] @relation("ZhidouActor")
+  /// 练习货币。大于 0 或会员可练；答错扣 10，最低为 0。
+  zhidou            Int              @default(0)
+  zhidouGrantedOn   String           @default("") @map("zhidou_granted_on")
 
   @@map("zy_usr_user")
 }
@@ -765,6 +770,37 @@ model EntitlementGrant {
   @@index([accountId, permissionKey, endsAt])
   @@index([sourceType, sourceId])
   @@map("zy_pay_entitlement_grant")
+}
+
+/// 同一个词同一天的默写/听写只扣一次知豆。
+model ZhiDouCharge {
+  learnerId String @map("learner_id")
+  wordId    String @map("word_id")
+  day       String
+
+  @@id([learnerId, wordId, day])
+  @@map("zy_usr_zhidou_charge")
+}
+
+/// 管理员增减知豆的流水。余额变动必须带原因，不能只改数字。
+model ZhiDouLedger {
+  id           String   @id @default(uuid())
+  accountId    String   @map("account_id")
+  actorId      String?  @map("actor_id")
+  delta        Int
+  balanceAfter Int      @map("balance_after")
+  /// gift 活动赠送 / consume 消耗 / deduct 扣除 / daily 每日赠送 / wrong 答错
+  reason       String
+  note         String   @default("")
+  /// 答错时记下的单词；其它原因留空。
+  wordLabel    String   @default("") @map("word_label")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  account User  @relation("ZhidouAccount", fields: [accountId], references: [id], onDelete: Cascade)
+  actor   User? @relation("ZhidouActor", fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([accountId, createdAt])
+  @@map("zy_usr_zhidou_ledger")
 }
 
 /// AI 点数钱包；余额与流水分离，便于对账。

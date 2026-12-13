@@ -17,6 +17,7 @@ import {
   todayQueue
 } from './course.service'
 import { reviewPoint } from './review.service'
+import { noteStudying } from '../services/kv.service'
 import {
   importDrafts,
   listDrafts,
@@ -125,6 +126,7 @@ export const syncCourseHandler = wrap(async req => {
 export const todayHandler = wrap(async (req, res) => {
   const user = await withUser(req)
   const query = validatedQuery<ChineseTodayQuery>(res)
+  noteStudying(studyId(user), 'chinese')
   return todayQueue(
     req.params.courseId,
     studyId(user),
@@ -141,6 +143,7 @@ export const planHandler = wrap(async req => {
 
 export const reviewHandler = wrap(async req => {
   const user = await withUser(req)
+  noteStudying(studyId(user), 'chinese')
   return reviewPoint(req.params.courseId, studyId(user), req.body || {})
 })
 

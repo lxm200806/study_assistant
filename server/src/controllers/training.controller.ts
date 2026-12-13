@@ -6,6 +6,8 @@ import { verifySessionToken } from '../services/session-token'
 import prisma from '../prisma/client'
 import { studyUserId } from '../middleware/auth'
 import { internalError } from '../utils/http-errors'
+import { chargeZhidou } from '../services/zhidou.service'
+import { noteStudying } from '../services/kv.service'
 import { validatedQuery } from '../validation/validate'
 import type { HistoryQuery, ReviewQuery } from '../validation/schemas'
 
@@ -36,7 +38,11 @@ export async function practiceHandler(req: Request, res: Response) {
       isCorrect,
       ...(typeof familiar === 'boolean' ? { familiar } : {})
     })
-    res.status(200).json({ success: true, data: result })
+    noteStudying(userId, 'english')
+    const zhidou = type === 'reading' && !isCorrect
+      ? await chargeZhidou(userId, { kind: 'recognition', wordId, wrong: true })
+      : null
+    res.status(200).json({ success: true, data: { ...result, zhidou } })
   } catch (error) {
     internalError(res, error)
   }

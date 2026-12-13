@@ -23,6 +23,26 @@ export function spellAnswerCorrect(finishedCorrect: boolean, typos: number): boo
   return finishedCorrect && typos <= 1
 }
 
+export interface SpellWordResult {
+  correct: boolean
+  graded: boolean
+}
+
+/** 默写、听写决定这个词算不算答对。跟写、闪记不改已经判过的结果。 */
+export function noteSpellWordResult(
+  prev: SpellWordResult | undefined,
+  mode: SpellMode,
+  correct: boolean
+): SpellWordResult {
+  const graded = mode === 'recall' || mode === 'dictation'
+  if (graded) {
+    const soFar = prev != null && prev.graded ? prev.correct : true
+    return { correct: soFar && correct, graded: true }
+  }
+  if (prev != null && prev.graded) return prev
+  return { correct: prev == null || prev.correct ? correct : false, graded: false }
+}
+
 function shuffle<T>(list: T[], random: () => number): T[] {
   const copy = list.slice()
   for (let i = copy.length - 1; i > 0; i--) {

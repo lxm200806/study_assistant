@@ -211,8 +211,72 @@ export async function kvPing(): Promise<'ok' | 'down' | 'unconfigured'> {
 }
 
 /** 测试/运维使用。 */
+export type StudyKind = 'english' | 'typing' | 'chinese'
+
+const STUDY_KINDS: StudyKind[] = ['english', 'typing', 'chinese']
+const studyingSeen = new Map<string, number>()
+const studyingTouched = new Map<string, number>()
+
+function studyingKey(kind: StudyKind, learnerId: string) {
+  return `${kind}:${learnerId}`
+}
+
+/** 进入练习或交过题后记一笔。60 秒内不重复写，但下一次写入会把 5 分钟窗口往后推。 */
+export async function touchStudying(learnerId: string, kind: StudyKind, now = Date.now()): Promise<void> {
+  const key = studyingKey(kind, learnerId)
+  const touched = studyingTouched.get(key)
+  if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
+  studyingTouched.set(key, now)
+
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const redisKey = `ops:studying:${kind}`
+      await redis.zadd(redisKey, now, learnerId)
+      await redis.zremrangebyscore(redisKey, 0, now - PRESENCE_WINDOW_MS)
+      return
+    } catch {
+      // 退回本进程内存
+    }
+  }
+  studyingSeen.set(key, now)
+}
+
+export async function countStudyingPresence(now = Date.now()): Promise<{ english: number; typing: number; chinese: number } | null> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const counts = await Promise.all(STUDY_KINDS.map(async kind => {
+        const redisKey = `ops:studying:${kind}`
+        await redis.zremrangebyscore(redisKey, 0, now - PRESENCE_WINDOW_MS)
+        return redis.zcard(redisKey)
+      }))
+      return { english: counts[0], typing: counts[1], chinese: counts[2] }
+    } catch {
+      return null
+    }
+  }
+  if (redisEnabled) return null
+  const totals = { english: 0, typing: 0, chinese: 0 }
+  for (const [key, seen] of studyingSeen) {
+    if (now - seen >= PRESENCE_WINDOW_MS) {
+      studyingSeen.delete(key)
+      continue
+    }
+    const kind = key.slice(0, key.indexOf(':')) as StudyKind
+    totals[kind] += 1
+  }
+  return totals
+}
+
+export function noteStudying(learnerId: string, kind: StudyKind) {
+  void touchStudying(learnerId, kind).catch(() => undefined)
+}
+
 export function resetKvMemory(): void {
   memory.clear()
   presence.clear()
   presenceTouched.clear()
+  studyingSeen.clear()
+  studyingTouched.clear()
 }

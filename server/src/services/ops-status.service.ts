@@ -1,6 +1,6 @@
 import { getBootState } from '../bootstrap'
 import prisma from '../prisma/client'
-import { countPresence, kvPing } from './kv.service'
+import { countPresence, countStudyingPresence, kvPing } from './kv.service'
 
 export type OpsProbe = {
   ok: boolean
@@ -26,7 +26,6 @@ export type OpsBoard = OpsLive & {
   studying: OpsStudying | null
 }
 
-const ACTIVITY_WINDOW_MS = 5 * 60 * 1000
 const PROBE_TIMEOUT_MS = 2_000
 
 function probe(state: 'ok' | 'down' | 'unconfigured'): OpsProbe {
@@ -67,38 +66,8 @@ async function probeDatabase(): Promise<OpsProbe> {
   }
 }
 
-async function countStudying(now: number): Promise<OpsStudying | null> {
-  const since = new Date(now - ACTIVITY_WINDOW_MS)
-  try {
-    const [english, typingWords, typingArticles, chinese] = await Promise.all([
-      prisma.trainingRecord.groupBy({
-        by: ['learnerId'],
-        where: { createdAt: { gte: since } }
-      }),
-      prisma.dailyWordReview.groupBy({
-        by: ['learnerId'],
-        where: { skill: 'typing', updatedAt: { gte: since } }
-      }),
-      prisma.articleSentenceCard.groupBy({
-        by: ['learnerId'],
-        where: { lastPractice: { gte: since } }
-      }),
-      prisma.chineseReviewLog.groupBy({
-        by: ['learnerId'],
-        where: {
-          createdAt: { gte: since },
-          point: { questionType: 'dictation' }
-        }
-      })
-    ])
-    const typing = new Set([
-      ...typingWords.map(row => row.learnerId),
-      ...typingArticles.map(row => row.learnerId)
-    ]).size
-    return { english: english.length, typing, chinese: chinese.length }
-  } catch {
-    return null
-  }
+async function countStudying(): Promise<OpsStudying | null> {
+  return countStudyingPresence()
 }
 
 export async function getOpsLive(): Promise<OpsLive> {
@@ -116,7 +85,7 @@ export async function getOpsBoard(now = Date.now()): Promise<OpsBoard> {
   const [live, activeLogins, studying] = await Promise.all([
     getOpsLive(),
     countPresence(now),
-    countStudying(now)
+    countStudying()
   ])
   return { ...live, activeLogins, studying }
 }

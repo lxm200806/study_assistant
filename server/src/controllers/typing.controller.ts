@@ -21,6 +21,8 @@ import {
   updateTypingMark
 } from '../services/typing.service'
 import { settleDailyReviews } from '../services/daily-review.service'
+import { assertCanPlay, chargeZhidou } from '../services/zhidou.service'
+import { noteStudying } from '../services/kv.service'
 
 function studyOrReply(req: Request, res: Response) {
   try {
@@ -35,6 +37,9 @@ function sendTypingError(res: Response, error: unknown) {
   const message = (error as Error).message
   if (message === 'BOOK_LOCKED') {
     return res.status(403).json({ success: false, error: '当前词书需开通会员后使用' })
+  }
+  if (message === 'ZHI_DOU_EMPTY') {
+    return res.status(403).json({ success: false, error: '知豆用完了', code: 'ZHI_DOU_EMPTY' })
   }
   if (message === 'Book not found' || message === 'NOT_FOUND') {
     return res.status(404).json({ success: false, error: '没有找到内容' })
@@ -64,6 +69,7 @@ export async function typingQueueHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
+    await assertCanPlay(learnerId)
     const query = validatedQuery<TypingQueueQuery>(res)
     const data = await getTypingQueue(learnerId, {
       bookCode: query.bookCode,
@@ -82,6 +88,7 @@ export async function typingQueueHandler(req: Request, res: Response) {
             data.words.map(word => word.id)
           )
         : undefined
+    noteStudying(learnerId, 'typing')
     res.status(200).json({ success: true, data: { ...data, sessionToken } })
   } catch (error) {
     sendTypingError(res, error)
@@ -98,7 +105,9 @@ export async function typingAnswerHandler(req: Request, res: Response) {
       return res.status(400).json({ success: false, error: 'Invalid request body' })
     }
     const data = await submitTypingAnswer(learnerId, wordId, isCorrect, mode)
-    res.status(200).json({ success: true, data })
+    noteStudying(learnerId, 'typing')
+    const zhidou = await chargeZhidou(learnerId, { kind: 'spelling', wordId, mode, wrong: !isCorrect })
+    res.status(200).json({ success: true, data: { ...data, zhidou } })
   } catch (error) {
     sendTypingError(res, error)
   }
@@ -166,6 +175,7 @@ export async function typingDueArticlesHandler(req: Request, res: Response) {
     if (!learnerId) return
     const { count } = validatedQuery<TypingDueQuery>(res)
     const data = await getDueArticleSentences(learnerId, count)
+    noteStudying(learnerId, 'typing')
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)
@@ -224,6 +234,7 @@ export async function typingArticleAnswerHandler(req: Request, res: Response) {
       return res.status(400).json({ success: false, error: 'Invalid request body' })
     }
     const data = await submitSentenceAnswer(learnerId, articleKey, sentenceIndex, isCorrect, linear === true)
+    noteStudying(learnerId, 'typing')
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)

@@ -129,6 +129,20 @@ export const adminRefundOrderBodySchema = z.object({
   reason: z.string().trim().max(200).optional()
 })
 
+export const adminUserQuerySchema = z.object({
+  q: z.string().trim().max(64).optional().default('')
+})
+
+export const adminUserPatchBodySchema = z.object({
+  displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长')
+})
+
+export const adminZhidouAdjustBodySchema = z.object({
+  amount: z.number().int().min(1, '数量必须是正整数').max(100_000),
+  reason: z.enum(['gift', 'consume', 'deduct']),
+  note: z.string().trim().max(200).optional().default('')
+})
+
 export const adminGrantCreditsBodySchema = z
   .object({
     accountId: z.string().trim().min(1).optional(),
@@ -495,6 +509,9 @@ export type AdminAccountQuery = z.infer<typeof adminAccountQuerySchema>
 export type AdminGrantEntitlementBody = z.infer<typeof adminGrantEntitlementBodySchema>
 export type AdminRevokeEntitlementBody = z.infer<typeof adminRevokeEntitlementBodySchema>
 export type AdminPlanPatchBody = z.infer<typeof adminPlanPatchBodySchema>
+export type AdminUserQuery = z.infer<typeof adminUserQuerySchema>
+export type AdminUserPatchBody = z.infer<typeof adminUserPatchBodySchema>
+export type AdminZhidouAdjustBody = z.infer<typeof adminZhidouAdjustBodySchema>
 export type AdminGrantCreditsBody = z.infer<typeof adminGrantCreditsBodySchema>
 export type AdminRefundOrderBody = z.infer<typeof adminRefundOrderBodySchema>
 export type PlanCodeParams = z.infer<typeof planCodeParamsSchema>

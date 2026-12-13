@@ -1,0 +1,112 @@
+<template>
+  <view class="page">
+    <text v-if="error" class="empty">{{ error }}</text>
+    <text v-else-if="entries.length === 0" class="empty">还没有知豆记录</text>
+    <view v-for="item in entries" :key="item.id" class="row">
+      <view class="main">
+        <text class="title">{{ item.title }}</text>
+        <text class="time">{{ when(item.createdAt) }}</text>
+        <text v-if="item.note" class="note">{{ item.note }}</text>
+      </view>
+      <view class="side">
+        <text class="delta">{{ signed(item.delta) }}</text>
+        <text class="after">结余 {{ item.balanceAfter }}</text>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { zhidouAPI, type ZhiDouEntry } from '@/services/zhidou'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const entries = ref<ZhiDouEntry[]>([])
+const error = ref('')
+
+function signed(delta: number): string {
+  return delta > 0 ? `+${delta}` : String(delta)
+}
+
+function when(value: string): string {
+  const date = new Date(value)
+  const month = date.getMonth() + 1
+  const day = date.getDate()
+  const hour = String(date.getHours()).padStart(2, '0')
+  const minute = String(date.getMinutes()).padStart(2, '0')
+  return `${month}/${day} ${hour}:${minute}`
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  error.value = ''
+  try {
+    const result = await zhidouAPI.ledger()
+    entries.value = result.data ?? []
+  } catch (_) {
+    error.value = '暂时无法查看'
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 12px 18px 40px;
+  box-sizing: border-box;
+}
+
+.empty {
+  display: block;
+  margin-top: 24px;
+  color: var(--appx-text-3, #8a8175);
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.main {
+  flex: 1;
+}
+
+.title {
+  display: block;
+  font-size: 16px;
+}
+
+.time,
+.note,
+.after {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.side {
+  align-items: flex-end;
+}
+
+.delta {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+}
+</style>

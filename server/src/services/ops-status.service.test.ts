@@ -1,15 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 const prismaMock = vi.hoisted(() => ({
-  $queryRaw: vi.fn(),
-  trainingRecord: { groupBy: vi.fn() },
-  dailyWordReview: { groupBy: vi.fn() },
-  articleSentenceCard: { groupBy: vi.fn() },
-  chineseReviewLog: { groupBy: vi.fn() }
+  $queryRaw: vi.fn()
 }))
 
 const kvMock = vi.hoisted(() => ({
   countPresence: vi.fn(),
+  countStudyingPresence: vi.fn(),
   kvPing: vi.fn()
 }))
 
@@ -27,7 +24,6 @@ vi.mock('../bootstrap', () => ({ getBootState: () => boot }))
 import { getOpsBoard, getOpsLive } from './ops-status.service'
 
 const NOW = 1_700_000_000_000
-const WINDOW_MS = 5 * 60 * 1000
 
 beforeEach(() => {
   vi.clearAllMocks()
@@ -37,13 +33,7 @@ beforeEach(() => {
   prismaMock.$queryRaw.mockResolvedValue([1])
   kvMock.kvPing.mockResolvedValue('ok')
   kvMock.countPresence.mockResolvedValue(4)
-  prismaMock.trainingRecord.groupBy.mockResolvedValue([{ learnerId: 'l1' }])
-  prismaMock.dailyWordReview.groupBy.mockResolvedValue([
-    { learnerId: 'l1' },
-    { learnerId: 'l2' }
-  ])
-  prismaMock.articleSentenceCard.groupBy.mockResolvedValue([{ learnerId: 'l2' }])
-  prismaMock.chineseReviewLog.groupBy.mockResolvedValue([{ learnerId: 'l3' }])
+  kvMock.countStudyingPresence.mockResolvedValue({ english: 1, typing: 2, chinese: 1 })
 })
 
 describe('ops status', () => {
@@ -86,21 +76,14 @@ describe('ops status', () => {
     expect(live).not.toHaveProperty('studying')
   })
 
-  it('counts distinct learners practicing in the last 5 minutes', async () => {
+  it('counts learners who entered practice in the last 5 minutes', async () => {
     const board = await getOpsBoard(NOW)
     expect(board.activeLogins).toBe(4)
     expect(board.studying).toEqual({ english: 1, typing: 2, chinese: 1 })
-    expect(prismaMock.chineseReviewLog.groupBy).toHaveBeenCalledWith({
-      by: ['learnerId'],
-      where: {
-        createdAt: { gte: new Date(NOW - WINDOW_MS) },
-        point: { questionType: 'dictation' }
-      }
-    })
   })
 
-  it('returns null study counts when the queries fail', async () => {
-    prismaMock.trainingRecord.groupBy.mockRejectedValue(new Error('down'))
+  it('returns null study counts when the presence count fails', async () => {
+    kvMock.countStudyingPresence.mockResolvedValue(null)
     const board = await getOpsBoard(NOW)
     expect(board.studying).toBeNull()
   })

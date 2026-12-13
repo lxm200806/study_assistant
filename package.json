@@ -6,6 +6,7 @@
         "dev": "node scripts/dev.mjs start all",
         "dev:api": "node scripts/dev.mjs start api --foreground",
         "dev:appx": "node scripts/dev.mjs start appx --foreground",
+        "dev:admin": "vite --config admin/vite.config.ts",
         "dev:stop": "node scripts/dev.mjs stop",
         "dev:restart": "node scripts/dev.mjs restart",
         "dev:status": "node scripts/dev.mjs status",

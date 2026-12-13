@@ -129,10 +129,34 @@
     </view>
 
     <view v-else class="setup done">
-      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : '拼写练习 · 完成') }}</text>
-      <text class="score">{{ lane === 'article' ? articleAccuracy : accuracy }}%</text>
-      <text class="lede">{{ correctCount }}/{{ lane === 'article' ? articleSentences.length : roundTotal }} 正确</text>
+      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : '这一局') }}</text>
+      <text class="score">{{ lane === 'article' ? articleAccuracy : wordAccuracy }}%</text>
+      <text class="lede">{{ doneLede }}</text>
+      <view v-if="lane === 'words'" class="summary done-summary">
+        <text class="summary-item">综合 {{ roundAvgScore }}</text>
+        <text class="summary-item">今日 {{ roundAvgToday }}</text>
+      </view>
+      <view v-if="lane === 'words'" class="round-entry" @tap="reportOpen = !reportOpen">
+        <text class="round-entry-title">{{ roundEntryTitle }}</text>
+        <text class="round-entry-go">{{ reportOpen ? '收起' : '查看每个词' }}</text>
+      </view>
+      <view v-if="lane === 'words' && reportOpen" class="round-list">
+        <view v-for="item in roundReport" :key="item.id" class="round-row">
+          <view class="round-main">
+            <view class="round-name-line">
+              <text class="round-word">{{ item.word }}</text>
+              <text v-if="item.isNew" class="round-new">新</text>
+            </view>
+            <text class="round-meaning">{{ item.meaning }}</text>
+          </view>
+          <view class="round-side">
+            <text :class="['round-result', item.correct ? 'ok' : 'bad']">{{ item.correct ? '答对' : '答错' }}</text>
+            <text class="round-score">综合 {{ item.score }} · 今日 {{ item.todayScore }}</text>
+          </view>
+        </view>
+      </view>
       <button v-if="lane === 'words'" class="start" @tap="restart">再练一组</button>
+      <button v-if="lane === 'words'" class="ghost" @tap="openProgress">每天的进度</button>
       <button class="ghost" @tap="exitPractice">返回词汇练习</button>
     </view>
 
@@ -180,13 +204,15 @@ import {
 import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
+import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
 import { articlePracticeEnabled } from '@/utils/article-access'
 import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { displayHeadword } from '@/utils/headword'
 import { atlasThumbUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
-import { buildSpellCards, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode } from '@/utils/typing-session'
+import { vocabularyAPI } from '@/services/learning'
+import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
 import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
 
 type Stage = 'setup' | 'practice' | 'done'
@@ -215,6 +241,9 @@ const index = ref(0)
 const typed = ref('')
 const answered = ref(false)
 const isCorrect = ref(false)
+const zhidouEmpty = ref(false)
+const reportOpen = ref(false)
+const wordResults = ref<Record<string, SpellWordResult>>({})
 const correctCount = ref(0)
 const typedChars = ref(0)
 const correctChars = ref(0)
@@ -251,6 +280,39 @@ const roundTotal = computed(() => (screenMode.value ? words.value.length : cards
 const accuracy = computed(() =>
   roundTotal.value > 0 ? Math.round((correctCount.value / roundTotal.value) * 100) : 0
 )
+interface RoundRow {
+  id: string
+  word: string
+  meaning: string
+  correct: boolean
+  isNew: boolean
+  score: number
+  todayScore: number
+}
+
+const roundReport = ref<RoundRow[]>([])
+const wordCorrect = computed(() => roundReport.value.filter(item => item.correct).length)
+const wordAccuracy = computed(() =>
+  words.value.length > 0 ? Math.round((wordCorrect.value / words.value.length) * 100) : 0
+)
+const roundAvgScore = computed(() => averageScore(roundReport.value, 'score'))
+const roundAvgToday = computed(() => averageScore(roundReport.value, 'todayScore'))
+const roundEntryTitle = computed(() => {
+  const fresh = roundReport.value.filter(item => item.isNew).length
+  return `本组 ${words.value.length} 词 · 新 ${fresh}`
+})
+const doneLede = computed(() => {
+  if (lane.value === 'article') return `${correctCount.value}/${articleSentences.value.length} 正确`
+  return `答对 ${wordCorrect.value}/${words.value.length}`
+})
+
+function averageScore(rows: RoundRow[], key: 'score' | 'todayScore'): number {
+  if (rows.length === 0) return 0
+  let sum = 0
+  for (let i = 0; i < rows.length; i++) sum += rows[i][key]
+  return Math.round(sum / rows.length)
+}
+
 const articleAccuracy = computed(() =>
   articleSentences.value.length > 0
     ? Math.round((correctCount.value / articleSentences.value.length) * 100)
@@ -372,6 +434,8 @@ function startWords(): void {
     if (busy.value) return
     busy.value = true
     try {
+      const zhidou = await ensureCanPlay()
+      if (zhidou == null || !zhidou.canPlay) return
       if (!(await requireEnglishStudent())) return
       if (!(await ensureAccessibleCurrentBook())) return
       screenMode.value = sourceMode.value === 'screen'
@@ -498,6 +562,10 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
   const mode = activeMode.value
   const screening = screenMode.value
   isCorrect.value = correct
+  wordResults.value = {
+    ...wordResults.value,
+    [wordId]: noteSpellWordResult(wordResults.value[wordId], mode, correct)
+  }
   typedChars.value += payload.typed.length
   if (correct) {
     correctCount.value += 1
@@ -515,6 +583,10 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
         })
       } else {
         await typingAPI.answer(wordId, correct, mode)
+        if (!correct && (mode === 'recall' || mode === 'dictation')) {
+          const status = await zhidouAPI.status()
+          if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
+        }
       }
     } catch (_) {
       uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
@@ -615,6 +687,22 @@ function armSelf(): void {
 
 function nextStep(): void {
   if (!hasNextStep.value) return
+  if (zhidouEmpty.value && !screenMode.value) {
+    const currentCard = cards.value[cardIndex.value]
+    const nextSame = cards.value.findIndex((card, i) =>
+      i > cardIndex.value && card.wordIndex === currentCard?.wordIndex
+    )
+    if (nextSame < 0) {
+      finish()
+      return
+    }
+    cardIndex.value = nextSame
+    typed.value = ''
+    answered.value = false
+    isCorrect.value = false
+    armSelf()
+    return
+  }
   if (screenMode.value) index.value += 1
   else cardIndex.value += 1
   typed.value = ''
@@ -687,6 +775,12 @@ function finish(): void {
     finishing.value = true
     try {
       if (screenMode.value) {
+        try {
+          await typingAPI.flushReviews()
+        } catch (_) {
+          // 结算失败时仍展示这一局对错。
+        }
+        roundReport.value = await buildRoundReport()
         stage.value = 'done'
         return
       }
@@ -701,6 +795,7 @@ function finish(): void {
         kind: 'words'
       })
       await typingAPI.flushReviews()
+      roundReport.value = await buildRoundReport()
       stage.value = 'done'
     } catch (error) {
       uni.showToast({ title: errorMessage(error, '结算失败'), icon: 'none' })
@@ -708,6 +803,35 @@ function finish(): void {
       finishing.value = false
     }
   })()
+}
+
+async function buildRoundReport(): Promise<RoundRow[]> {
+  const ids = words.value.map(word => word.id)
+  const scoreById = new Map<string, { score: number; todayScore: number }>()
+  if (ids.length > 0) {
+    try {
+      const result = await vocabularyAPI.scores(ids.length, 0, undefined, ids.join(','))
+      const rows = result.data?.words ?? []
+      for (let i = 0; i < rows.length; i++) {
+        scoreById.set(rows[i].wordId, { score: rows[i].score, todayScore: rows[i].todayScore })
+      }
+    } catch (_) {
+      // 分数暂时读不到时，列表仍显示这一局对错。
+    }
+  }
+  return words.value.map(word => {
+    const score = scoreById.get(word.id)
+    const result = wordResults.value[word.id]
+    return {
+      id: word.id,
+      word: displayHeadword(word),
+      meaning: word.meaning,
+      correct: result != null && result.correct,
+      isNew: (word.writeScore ?? 0) === 0,
+      score: score?.score ?? 0,
+      todayScore: score?.todayScore ?? 0
+    }
+  })
 }
 
 function restart(): void {
@@ -718,6 +842,13 @@ function restart(): void {
   answered.value = false
   index.value = 0
   typed.value = ''
+  roundReport.value = []
+  reportOpen.value = false
+  wordResults.value = {}
+}
+
+function openProgress(): void {
+  uni.navigateTo({ url: '/pages/progress/progress' })
 }
 
 function exitPractice(): void {
@@ -1099,6 +1230,114 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 64px;
   font-weight: bold;
   color: var(--appx-accent, #0f6e6a);
+}
+
+.done-summary {
+  justify-content: center;
+}
+
+.round-entry {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.round-entry-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.round-entry-go {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.round-list {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.round-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.round-main {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.round-name-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.round-word {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.round-new {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.round-meaning {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.round-side {
+  align-items: flex-end;
+}
+
+.round-result {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.round-result.ok {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.round-result.bad {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.round-score {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  text-align: right;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .practice-rail {
