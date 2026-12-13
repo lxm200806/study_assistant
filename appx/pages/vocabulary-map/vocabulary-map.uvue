@@ -22,11 +22,11 @@
         </view>
         <view class="scope">
           <text :class="['scope-btn', scope === 'book' ? 'on' : '']" @tap="switchScope('book')">本书</text>
-          <text :class="['scope-btn', scope === 'global' ? 'on' : '']" @tap="switchScope('global')">全局</text>
+          <text :class="['scope-btn', scope === 'mine' ? 'on' : '']" @tap="switchScope('mine')">足迹</text>
         </view>
       </view>
 
-      <BookSwitcher compact dense :show-due="false" />
+      <BookSwitcher v-if="scope === 'book'" compact dense :show-due="false" />
 
       <view v-if="loading" class="state">加载中…</view>
       <view v-else-if="loadError.length > 0" class="state">
@@ -36,7 +36,7 @@
 
       <template v-else-if="mapData">
         <view class="summary-card">
-          <view class="summary-grid">
+          <view v-if="scope === 'book'" class="summary-grid">
             <view class="summary-item">
               <text class="summary-value">{{ tally.learning }}</text>
               <text class="summary-label">在学</text>
@@ -58,9 +58,35 @@
               <text class="summary-label">覆盖</text>
             </view>
           </view>
+          <view v-else class="summary-grid">
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.learning }}</text>
+              <text class="summary-label">在学</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.mastered }}</text>
+              <text class="summary-label">掌握</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.learned }}</text>
+              <text class="summary-label">学过</text>
+            </view>
+          </view>
         </view>
 
-        <view class="filters">
+        <view v-if="scope === 'mine' && mapData.words.length === 0" class="state">还没有学过的单词</view>
+
+        <view v-if="scope === 'mine' && themeOptions.length > 0" class="filters">
+          <text :class="['filter-chip', themeId === 'all' ? 'on' : '']" @tap="themeId = 'all'">全部</text>
+          <text
+            v-for="item in themeOptions"
+            :key="item.id"
+            :class="['filter-chip', themeId === item.id ? 'on' : '']"
+            @tap="themeId = item.id"
+          >{{ item.label }}</text>
+        </view>
+
+        <view v-if="scope === 'book' || mapData.words.length > 0" class="filters">
           <text
             v-for="item in filterOptions"
             :key="item.key"
@@ -70,7 +96,7 @@
           <text class="result-count">{{ resultLabel }}</text>
         </view>
 
-        <view class="word-list">
+        <view v-if="scope === 'book' || mapData.words.length > 0" class="word-list">
           <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
             <image v-if="thumbOf(word.wordId).length > 0" class="word-icon" :src="thumbOf(word.wordId)" mode="aspectFill" />
             <view v-else class="word-icon empty" />
@@ -147,7 +173,7 @@ import { displayHeadword } from '@/utils/headword'
 import { getAtlasThumbUrl } from '@/utils/wordAtlas'
 import { isTtsSupported, speakTts, unlockTtsPlayback } from '@/platform/tts'
 
-type Scope = 'book' | 'global'
+type Scope = 'book' | 'mine'
 type WordFilter = 'all' | 'new' | 'learning' | 'mastered'
 
 const PAGE_SIZE = 50
@@ -158,20 +184,30 @@ const loading = ref(false)
 const loadError = ref('')
 const query = ref('')
 const wordFilter = ref<WordFilter>('all')
+const themeId = ref('all')
 const page = ref(1)
 const thumbs = ref<Record<string, string>>({})
 const activeWord = ref<MapWordEntry | null>(null)
 
-const filterOptions: Array<{ key: WordFilter; label: string }> = [
-  { key: 'all', label: '全部' },
-  { key: 'new', label: '未学' },
-  { key: 'learning', label: '在学' },
-  { key: 'mastered', label: '掌握' }
-]
+const filterOptions = computed<Array<{ key: WordFilter; label: string }>>(() => {
+  const items: Array<{ key: WordFilter; label: string }> = [
+    { key: 'all', label: '全部' },
+    { key: 'learning', label: '在学' },
+    { key: 'mastered', label: '掌握' }
+  ]
+  if (scope.value === 'book') items.splice(1, 0, { key: 'new', label: '未学' })
+  return items
+})
 
 const mapData = computed<VocabularyMapData | null>(() =>
-  scope.value === 'global' ? vocabStore.globalMapData : vocabStore.bookMapData
+  scope.value === 'mine' ? vocabStore.mineMapData : vocabStore.bookMapData
 )
+const themeOptions = computed(() => mapData.value?.themes ?? [])
+const scopeWords = computed<MapWordEntry[]>(() => {
+  const words = mapData.value?.words ?? []
+  if (scope.value !== 'mine' || themeId.value === 'all') return words
+  return words.filter((word: MapWordEntry) => word.theme === themeId.value)
+})
 function isPracticed(word: MapWordEntry): boolean {
   if (word.scorePracticed === true) return true
   return (word.score ?? 0) > 0
@@ -190,7 +226,7 @@ const bookTotal = computed(() => {
 })
 
 const tally = computed(() => {
-  const words = mapData.value?.words ?? []
+  const words = scopeWords.value
   let learning = 0
   let mastered = 0
   let fresh = 0
@@ -201,14 +237,13 @@ const tally = computed(() => {
   }
   const total = words.length
   const coverage = total === 0 ? 0 : Math.round(((learning + mastered) / total) * 100)
-  return { learning, mastered, fresh, coverage }
+  return { learning, mastered, fresh, learned: learning + mastered, coverage }
 })
 
 const filteredWords = computed<MapWordEntry[]>(() => {
-  const data = mapData.value
-  if (data == null) return []
+  if (mapData.value == null) return []
   const q = query.value.trim().toLowerCase()
-  return data.words.filter((word: MapWordEntry) => {
+  return scopeWords.value.filter((word: MapWordEntry) => {
     const practiced = isPracticed(word)
     const mastered = isMastered(word)
     if (wordFilter.value === 'new' && practiced) return false
@@ -285,8 +320,11 @@ async function loadMap(): Promise<void> {
   loadError.value = ''
   page.value = 1
   try {
-    if (scope.value === 'global') await vocabStore.loadGlobalMap()
+    if (scope.value === 'mine') await vocabStore.loadMineMap()
     else await vocabStore.loadBookMap(vocabStore.currentBookCode)
+    if (themeId.value !== 'all' && !themeOptions.value.some(item => item.id === themeId.value)) {
+      themeId.value = 'all'
+    }
     if (mapData.value == null) loadError.value = '词汇数据加载失败，请确认已选择角色'
   } catch (error) {
     loadError.value = errorMessage(error, '词汇数据加载失败')
@@ -298,6 +336,8 @@ async function loadMap(): Promise<void> {
 async function switchScope(next: Scope): Promise<void> {
   if (scope.value === next) return
   scope.value = next
+  themeId.value = 'all'
+  if (next === 'mine' && wordFilter.value === 'new') wordFilter.value = 'all'
   await loadMap()
 }
 
@@ -331,6 +371,9 @@ watch(query, () => {
   page.value = 1
 })
 watch(wordFilter, () => {
+  page.value = 1
+})
+watch(themeId, () => {
   page.value = 1
 })
 watch(pagedWords, (words: MapWordEntry[]) => {

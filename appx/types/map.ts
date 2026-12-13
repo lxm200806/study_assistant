@@ -31,6 +31,9 @@ export interface MapWordEntry {
   writeScore?: number
   typingScore?: number
   scorePracticed?: boolean
+  /** 足迹粗主题 */
+  theme?: string
+  themeLabel?: string
 }
 
 export interface MapScoreSummary {
@@ -45,6 +48,7 @@ export interface VocabularyMapData {
   book?: { code: string; name: string; wordCount: number }
   summary: MapSummary
   scoreSummary?: MapScoreSummary
+  themes?: Array<{ id: string; label: string }>
   words: MapWordEntry[]
   weakestTopics?: string[]
 }

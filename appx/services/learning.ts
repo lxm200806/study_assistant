@@ -135,6 +135,10 @@ export const statsAPI = {
     )
   },
 
+  mineMap(): Promise<ApiResponse<VocabularyMapData>> {
+    return request<VocabularyMapData>('/vocab/maps/mine', 'GET')
+  },
+
   globalMap(): Promise<ApiResponse<VocabularyMapData>> {
     return request<VocabularyMapData>('/vocab/maps/global?limit=20000', 'GET')
   }

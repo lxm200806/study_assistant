@@ -11,7 +11,7 @@ import { scoreLabel } from './word-score'
 import { loadWordScoreMap, type WordScoreSnapshot } from './word-score.service'
 import { computeDisplayMastery } from './review-engine.service'
 import { todayKey } from '../utils/date-key'
-import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
+import { coarseTheme, getContentTypeLabel, normalizeTopic, presentCoarseThemes, TOPIC_CATEGORIES } from '../data/taxonomy'
 import { asFlatSense, loadSenseHeads } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
 import { resolveWordDisplay } from '../data/vocabulary/display'
@@ -49,6 +49,9 @@ export interface MapWordEntry {
   writeScore: number
   typingScore: number
   scorePracticed: boolean
+  /** 足迹粗主题；本书词表不填。 */
+  theme?: string
+  themeLabel?: string
   typeStats?: {
     practiceCount: number
     correctCount: number
@@ -411,6 +414,56 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
     byTopic,
     words,
     weakestTopics
+  }
+}
+
+/** 当前学生学过的词，按粗主题归类。不扫全库。 */
+export async function getMineMap(learnerId: string) {
+  const rows = await prisma.wordScore.findMany({
+    where: { learnerId, practiced: true },
+    include: {
+      word: {
+        select: {
+          id: true,
+          word: true,
+          displayWord: true,
+          wordClass: true,
+          meaning: true,
+          phonetic: true,
+          phoneticUk: true,
+          phoneticUs: true,
+          contentType: true,
+          topic: true,
+          tags: true
+        }
+      }
+    }
+  })
+
+  const words: MapWordEntry[] = rows.map(row => {
+    const theme = coarseTheme(row.word.topic)
+    const entry = toMapWord(toWordRow(row.word), emptyAggregated(row.word.id), {
+      wordId: row.wordId,
+      score: row.score,
+      recognizeScore: row.recognizeScore,
+      writeScore: row.writeScore,
+      typingScore: row.typingScore,
+      todayScore: row.todayScore,
+      todayDate: row.todayDate,
+      practiced: true
+    })
+    entry.status = entry.score >= 90 ? 'mastered' : 'learning'
+    entry.theme = theme.id
+    entry.themeLabel = theme.label
+    return entry
+  })
+  words.sort((a, b) => b.score - a.score || a.word.localeCompare(b.word))
+
+  return {
+    summary: buildSummary(words),
+    scoreSummary: buildScoreSummary(words),
+    themes: presentCoarseThemes(rows.map(row => row.word.topic)),
+    words
   }
 }
 

@@ -1,5 +1,5 @@
 ﻿import { Request, Response } from 'express'
-import { getBookMap, getGlobalMap, getBookWordStats } from '../services/graph.service'
+import { getBookMap, getGlobalMap, getBookWordStats, getMineMap } from '../services/graph.service'
 import { getBookMetaByCode } from '../services/book.service'
 import { assertBookAccess } from '../services/book-access.service'
 import { internalError } from '../utils/http-errors'
@@ -30,6 +30,17 @@ export async function getBookMapHandler(req: Request, res: Response) {
     if (message === 'Book not found') {
       return res.status(404).json({ success: false, error: message })
     }
+    internalError(res, error)
+  }
+}
+
+export async function getMineMapHandler(req: Request, res: Response) {
+  try {
+    const userId = req.learnerId
+    if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
+    const data = await getMineMap(userId)
+    res.status(200).json({ success: true, data })
+  } catch (error) {
     internalError(res, error)
   }
 }

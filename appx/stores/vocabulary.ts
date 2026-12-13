@@ -71,6 +71,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const sessionTokens = ref<string[]>([])
   const lastSessionUnit = ref<SessionUnitMeta | null>(null)
   const bookMapData = ref<VocabularyMapData | null>(null)
+  const mineMapData = ref<VocabularyMapData | null>(null)
   const globalMapData = ref<VocabularyMapData | null>(null)
 
   const getCurrentBook = computed<Book | null>(() => {
@@ -252,6 +253,11 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     bookMapData.value = result.data ?? null
   }
 
+  async function loadMineMap(): Promise<void> {
+    const result = await statsAPI.mineMap()
+    mineMapData.value = result.data ?? null
+  }
+
   async function loadGlobalMap(): Promise<void> {
     const result = await statsAPI.globalMap()
     globalMapData.value = result.data ?? null
@@ -290,6 +296,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     sessionTokens.value = []
     lastSessionUnit.value = null
     bookMapData.value = null
+    mineMapData.value = null
     globalMapData.value = null
   }
 
@@ -307,6 +314,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     sessionTokens,
     lastSessionUnit,
     bookMapData,
+    mineMapData,
     globalMapData,
     getCurrentBook,
     loadBooks,
@@ -326,6 +334,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     practiceWord,
     completeSession,
     loadBookMap,
+    loadMineMap,
     loadGlobalMap,
     getTypeStats,
     resetLearnerState

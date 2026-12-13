@@ -79,3 +79,45 @@ export function getTopicLabel(id: TopicCategory | string): string {
   const normalized = normalizeTopic(id)
   return TOPIC_CATEGORIES.find(t => t.id === normalized)?.label || id
 }
+
+/** 足迹页的粗主题。细主题合并后再展示，顺序固定。 */
+export const COARSE_THEMES: Array<{ id: string; label: string }> = [
+  { id: 'life', label: '生活' },
+  { id: 'study', label: '学习' },
+  { id: 'nature', label: '自然' },
+  { id: 'mind', label: '身心' },
+  { id: 'society', label: '社会' },
+  { id: 'culture', label: '文体' },
+  { id: 'other', label: '其他' }
+]
+
+const COARSE_THEME_BY_TOPIC: Record<string, { id: string; label: string }> = {
+  daily: COARSE_THEMES[0],
+  city: COARSE_THEMES[0],
+  travel: COARSE_THEMES[0],
+  education: COARSE_THEMES[1],
+  work: COARSE_THEMES[1],
+  nature: COARSE_THEMES[2],
+  science: COARSE_THEMES[2],
+  technology: COARSE_THEMES[2],
+  environment: COARSE_THEMES[2],
+  health: COARSE_THEMES[3],
+  emotion: COARSE_THEMES[3],
+  thinking: COARSE_THEMES[3],
+  society: COARSE_THEMES[4],
+  government: COARSE_THEMES[4],
+  economy: COARSE_THEMES[4],
+  history: COARSE_THEMES[4],
+  media: COARSE_THEMES[4],
+  arts: COARSE_THEMES[5],
+  sport: COARSE_THEMES[5]
+}
+
+export function coarseTheme(topic: string | null | undefined): { id: string; label: string } {
+  return COARSE_THEME_BY_TOPIC[normalizeTopic(topic)] ?? COARSE_THEMES[6]
+}
+
+export function presentCoarseThemes(topics: Array<string | null | undefined>): Array<{ id: string; label: string }> {
+  const ids = new Set(topics.map(topic => coarseTheme(topic).id))
+  return COARSE_THEMES.filter(item => ids.has(item.id))
+}
