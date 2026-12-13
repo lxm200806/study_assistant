@@ -1,5 +1,5 @@
 <template>
-  <view :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
+  <view v-if="showHome" :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="header" @tap="switchRole">
       <view class="user-info">
         <view class="avatar">
@@ -45,67 +45,6 @@
         </view>
       </template>
 
-      <template v-else>
-        <BookSwitcher />
-
-        <view class="stats-card">
-          <view class="stats-header">
-            <text class="stats-title">今日进度</text>
-            <text class="stats-subtitle">{{ vocabStore.dailyStats.wordCount }}/{{ vocabStore.dailyStats.goal }} 词 · 🔥 {{ vocabStore.dailyStats.streak }} 天</text>
-          </view>
-          <view class="progress-bar">
-            <view class="progress-fill" :style="{ width: vocabStore.dailyStats.progress + '%' }" />
-          </view>
-          <text class="rail-hint">
-            {{ vocabStore.bookProgress
-              ? '已学 ' + vocabStore.bookProgress.practicedCount + '/' + vocabStore.bookProgress.wordCount
-              : '还没有学习进度' }}
-            <text v-if="vocabStore.dueCount.dueCount > 0"> · 到期 {{ vocabStore.dueCount.dueCount }}</text>
-          </text>
-        </view>
-
-        <view class="skills-card">
-          <view class="section-header">
-            <text class="section-title">词汇掌握</text>
-            <text class="section-link" @tap="goMastery">查看统计 →</text>
-          </view>
-          <view class="skill-grid">
-            <view class="skill-item">
-              <text class="skill-icon">🎧</text>
-              <text class="skill-label">听力词汇</text>
-              <text class="skill-value">{{ listeningStats.total }} 词</text>
-            </view>
-            <view class="skill-item">
-              <text class="skill-icon">👄</text>
-              <text class="skill-label">口语词汇</text>
-              <text class="skill-value">{{ speakingStats.total }} 词</text>
-            </view>
-            <view class="skill-item">
-              <text class="skill-icon">📖</text>
-              <text class="skill-label">认读词汇</text>
-              <text class="skill-value">{{ readingStats.total }} 词</text>
-            </view>
-            <view class="skill-item">
-              <text class="skill-icon">✏️</text>
-              <text class="skill-label">拼写词汇</text>
-              <text class="skill-value">{{ writingStats.total }} 词</text>
-            </view>
-          </view>
-        </view>
-
-        <view class="quick-actions">
-          <view class="action-card" @tap="goBooks">
-            <text class="action-icon">📚</text>
-            <text class="action-title">换词书</text>
-            <text class="action-desc">切换正在练的词书</text>
-          </view>
-          <view class="action-card" @tap="switchRole">
-            <text class="action-icon">👤</text>
-            <text class="action-title">切换角色</text>
-            <text class="action-desc">回到角色列表</text>
-          </view>
-        </view>
-      </template>
     </template>
 
     <template v-else>
@@ -134,16 +73,12 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
-import { useVocabularyStore } from '@/stores/vocabulary'
 import { chineseAPI, type ChineseCourse } from '@/services/chinese'
-import { isBookAccessible } from '@/utils/book-access'
-import type { SkillStat } from '@/types/learning'
 
 const userStore = useUserStore()
-const vocabStore = useVocabularyStore()
+const showHome = computed(() => !(userStore.isStudentRole && !userStore.isChinese))
 const dateText = ref('')
 const chineseCourses = ref<ChineseCourse[]>([])
 
@@ -152,30 +87,10 @@ const headerName = computed(() =>
 )
 const roleLabel = computed(() => (userStore.isStudentRole ? '学生' : '家长'))
 
-const listeningStats = computed<SkillStat>(() => vocabStore.getTypeStats('listening'))
-const speakingStats = computed<SkillStat>(() => vocabStore.getTypeStats('speaking'))
-const readingStats = computed<SkillStat>(() => vocabStore.getTypeStats('reading'))
-const writingStats = computed<SkillStat>(() => vocabStore.getTypeStats('writing'))
-
 function updateDate(): void {
   const now = new Date()
   const week = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
   dateText.value = `${now.getMonth() + 1}月${now.getDate()}日 ${week[now.getDay()]}`
-}
-
-async function loadEnglishHome(): Promise<void> {
-  vocabStore.loadSettings()
-  await vocabStore.loadBooks()
-  const current = vocabStore.getCurrentBook
-  if (current != null && !isBookAccessible(current.code, current.isFree)) {
-    vocabStore.setCurrentBook('mse-ket')
-  }
-  await Promise.all([
-    vocabStore.loadBookProgress(),
-    vocabStore.loadDueCount(undefined, 'reading'),
-    vocabStore.loadServerStats(),
-    vocabStore.loadDailyStats()
-  ])
 }
 
 onShow(async () => {
@@ -190,8 +105,10 @@ onShow(async () => {
     return
   }
   if (userStore.isStudentRole && !userStore.isChinese) {
-    await loadEnglishHome()
-  } else if (userStore.isStudentRole && userStore.isChinese) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+    return
+  }
+  if (userStore.isStudentRole && userStore.isChinese) {
     await loadChineseHome()
   }
 })
@@ -217,20 +134,10 @@ function switchRole(): void {
   userStore.goRoles()
 }
 
-function goBooks(): void {
-  uni.navigateTo({ url: '/pages/books/books' })
-}
-
-function goMastery(): void {
-  uni.navigateTo({ url: '/pages/vocabulary/vocabulary' })
-}
-
 async function enterChild(id: string): Promise<void> {
   try {
     await userStore.chooseStudentRole(id)
-    updateDate()
-    if (userStore.isChinese) await loadChineseHome()
-    else await loadEnglishHome()
+    userStore.goHome()
   } catch (error) {
     uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
   }

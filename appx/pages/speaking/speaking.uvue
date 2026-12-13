@@ -88,6 +88,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
+import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { speechAPI, type SpeechAssessResult } from '@/services/speech'
 import {
@@ -106,6 +107,7 @@ import type { SkillStat, Vocabulary } from '@/types/learning'
 type Stage = 'setup' | 'practice' | 'done'
 type PracticeMode = 'word' | 'example'
 
+const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const busy = ref(false)
@@ -313,6 +315,10 @@ onUnload(() => {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
+  if (!userStore.isAdmin) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+    return
+  }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await vocabStore.loadServerStats()

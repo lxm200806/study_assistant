@@ -122,6 +122,17 @@ describe('appx user store', () => {
     expect(storage.get('roleChosen')).toBe('1')
   })
 
+  it('keeps a normal account on English even if the profile says Chinese', async () => {
+    storage.set('accessToken', 'access-1')
+    storage.set('user', { ...demoUser, activeSubject: 'chinese', isAdmin: false })
+    authMocks.setSubject.mockResolvedValue({ user: { ...demoUser, activeSubject: 'english' } })
+
+    const store = useUserStore()
+    expect(await store.checkLogin()).toBe(true)
+    expect(store.isChinese).toBe(false)
+    expect(authMocks.setSubject).toHaveBeenCalledWith('english')
+  })
+
   it('clears tokens and returns to login on logout', () => {
     storage.set('accessToken', 'access-1')
     storage.set('refreshToken', 'refresh-1')

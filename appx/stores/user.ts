@@ -4,6 +4,7 @@ import { authAPI } from '@/services/auth'
 import { clearTokenPair, getAuthToken, saveTokenPair } from '@/services/client'
 import { unwrapStorage } from '@/platform/storage'
 import { useEntitlementsStore } from '@/stores/entitlements'
+import { subjectForAccount } from '@/utils/account-access'
 import type { ActiveRole, AuthUser, LearnerInfo, Subject } from '@/types/auth'
 
 const ROLE_CHOSEN_KEY = 'roleChosen'
@@ -47,7 +48,9 @@ export const useUserStore = defineStore('user', () => {
     isAdmin.value = user.isAdmin === true
     hasOnboarded.value = user.hasOnboarded !== false
     plan.value = user.plan != null && user.plan.length > 0 ? user.plan : 'free'
-    activeSubject.value = user.activeSubject === 'chinese' ? 'chinese' : 'english'
+    const nextSubject = subjectForAccount(isAdmin.value, user.activeSubject)
+    const resetChinese = nextSubject === 'english' && user.activeSubject === 'chinese'
+    activeSubject.value = nextSubject
     activeRole.value = user.activeRole === 'student' ? 'student' : 'parent'
     displayName.value =
       user.displayName != null && user.displayName.length > 0 ? user.displayName : user.username
@@ -65,6 +68,9 @@ export const useUserStore = defineStore('user', () => {
       learner: learner.value,
       children: children.value
     })
+    if (resetChinese) {
+      void authAPI.setSubject('english').catch(() => undefined)
+    }
   }
 
   function applyProfile(user: AuthUser): void {
@@ -95,6 +101,7 @@ export const useUserStore = defineStore('user', () => {
   }
 
   async function setSubject(subject: Subject, persistRemote = true): Promise<void> {
+    subject = subjectForAccount(isAdmin.value, subject)
     activeSubject.value = subject
     const user = readStoredUser()
     if (user != null) persistUser({ ...user, activeSubject: subject })
@@ -172,8 +179,9 @@ export const useUserStore = defineStore('user', () => {
   }
 
   function goHome(): void {
-    // M1 暂时落到迁移用首页；M2/M3 会改成语文今日 / 词汇练习入口。
-    uni.reLaunch({ url: '/pages/home/home' })
+    uni.reLaunch({
+      url: isChinese.value ? '/pages/home/home' : '/pages/vocabulary-practice/index'
+    })
   }
 
   async function ensureAccountReady(): Promise<void> {

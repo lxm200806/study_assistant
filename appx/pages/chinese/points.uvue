@@ -157,6 +157,10 @@ onShow(async () => {
     uni.reLaunch({ url: '/pages/login/login' })
     return
   }
+  if (!userStore.isAdmin) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+    return
+  }
   if (!userStore.isChinese) {
     uni.showToast({ title: '请先切换到语文', icon: 'none' })
     uni.reLaunch({ url: '/pages/home/home' })

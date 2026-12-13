@@ -39,7 +39,11 @@ export async function requireChineseStudent(): Promise<boolean> {
     uni.reLaunch({ url: '/pages/family/students' })
     return false
   }
-  if (!userStore.isChinese) {
+  if (!userStore.isAdmin || !userStore.isChinese) {
+    if (!userStore.isAdmin) {
+      uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+      return false
+    }
     uni.showToast({ title: '请先切换到语文', icon: 'none' })
     uni.reLaunch({ url: '/pages/home/home' })
     return false

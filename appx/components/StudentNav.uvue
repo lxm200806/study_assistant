@@ -109,29 +109,33 @@ function openMore(): void {
   if (!userStore.isChinese && articlePracticeEnabled(userStore.isAdmin)) {
     items.push({ label: '文章练习', run: () => openArticle() })
   }
+  if (userStore.isAdmin) {
+    items.push(
+      { label: '口语', run: () => uni.navigateTo({ url: '/pages/speaking/speaking' }) },
+      {
+        label: subjectLabel,
+        run: () => {
+          const nextSubject = userStore.isChinese ? 'english' : 'chinese'
+          void (async () => {
+            try {
+              await userStore.setSubject(nextSubject)
+              uni.reLaunch({
+                url: nextSubject === 'chinese' ? '/pages/home/home' : '/pages/vocabulary-practice/index'
+              })
+            } catch (error) {
+              const message = error != null && typeof error === 'object' && 'message' in error
+                ? String((error as { message: unknown }).message)
+                : '切换学科失败'
+              uni.showToast({ title: message, icon: 'none' })
+            }
+          })()
+        }
+      }
+    )
+  }
   items.push(
-    { label: '口语', run: () => uni.navigateTo({ url: '/pages/speaking/speaking' }) },
     { label: '阶段小测', run: () => uni.navigateTo({ url: '/pages/quiz/quiz' }) },
     { label: '主题', run: () => uni.navigateTo({ url: '/pages/theme/theme' }) },
-    {
-      label: subjectLabel,
-      run: () => {
-        const nextSubject = userStore.isChinese ? 'english' : 'chinese'
-        void (async () => {
-          try {
-            await userStore.setSubject(nextSubject)
-            uni.reLaunch({
-              url: nextSubject === 'chinese' ? '/pages/home/home' : '/pages/vocabulary-practice/index'
-            })
-          } catch (error) {
-            const message = error != null && typeof error === 'object' && 'message' in error
-              ? String((error as { message: unknown }).message)
-              : '切换学科失败'
-            uni.showToast({ title: message, icon: 'none' })
-          }
-        })()
-      }
-    },
     { label: '账号', run: () => uni.navigateTo({ url: '/pages/mine/mine' }) },
     { label: '切换角色', run: () => uni.reLaunch({ url: '/pages/family/students' }) }
   )

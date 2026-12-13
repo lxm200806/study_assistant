@@ -183,7 +183,7 @@ function goMap(): void {
 }
 
 function goHome(): void {
-  uni.reLaunch({ url: '/pages/home/home' })
+  uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
 }
 
 onUnmounted(() => {

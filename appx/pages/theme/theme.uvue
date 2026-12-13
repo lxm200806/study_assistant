@@ -45,7 +45,7 @@ function pick(theme: AppxTheme): void {
 
 function goBack(): void {
   uni.navigateBack({
-    fail: () => uni.reLaunch({ url: '/pages/home/home' })
+    fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
   })
 }
 </script>

@@ -2,8 +2,9 @@
   <view class="desk">
     <view class="setup">
       <text class="eyebrow">账号</text>
-      <text class="title">角色</text>
-      <text class="lede">点一个名字就进入这个角色。改名和移除留在这里。</text>
+      <text class="title">{{ accountName }}</text>
+      <text class="section">角色</text>
+      <text class="lede">点一个名字就进入这个角色。需要改名可以在这里改。</text>
 
       <view
         v-for="item in userStore.children"
@@ -17,7 +18,6 @@
         </view>
         <view class="actions">
           <text class="link" @tap.stop="rename(item)">改名</text>
-          <text class="link danger" @tap.stop="remove(item)">移除</text>
         </view>
       </view>
 
@@ -35,11 +35,12 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
 import type { LearnerInfo } from '@/types/auth'
 
 const userStore = useUserStore()
+const accountName = computed(() => userStore.displayName || userStore.username || '未命名账号')
 const name = ref('')
 const busy = ref(false)
 
@@ -113,21 +114,6 @@ function rename(item: LearnerInfo): void {
   })
 }
 
-function remove(item: LearnerInfo): void {
-  uni.showModal({
-    title: '移除角色',
-    content: `确定移除 ${item.name}？学习记录会保留，只是不再显示。`,
-    success: async (res: any) => {
-      if (!res.confirm) return
-      try {
-        await userStore.removeStudent(item.id)
-      } catch (error) {
-        uni.showToast({ title: errorMessage(error, '移除失败'), icon: 'none' })
-      }
-    }
-  })
-}
-
 function logout(): void {
   uni.showModal({
     title: '确认退出',
@@ -184,8 +170,16 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 1.6;
 }
 
+.section {
+  display: block;
+  margin-top: 22px;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
 .lede {
-  margin: 10px 0 22px;
+  margin: 6px 0 16px;
 }
 
 .card {
@@ -236,10 +230,6 @@ function errorMessage(error: unknown, fallback: string): string {
   color: var(--appx-accent, #0f6e6a);
   font-size: 14px;
   margin-right: 16px;
-}
-
-.link.danger {
-  color: var(--appx-danger, #b91c1c);
 }
 
 .input {

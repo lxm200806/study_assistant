@@ -337,7 +337,7 @@ function selectBook(book: Book): void {
       vocabStore.setCurrentBook(book.code)
       uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
       setTimeout(() => {
-        uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/home/home' }) })
+        uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }) })
       }, 400)
     }
   })

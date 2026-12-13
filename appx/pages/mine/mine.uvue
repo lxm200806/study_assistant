@@ -16,22 +16,12 @@
         <text class="row-value">{{ userStore.learnerName }}</text>
       </view>
       <view class="row">
-        <text class="row-label">当前学科</text>
-        <text class="row-value">{{ userStore.isChinese ? '语文' : '英语' }}</text>
-      </view>
-      <view class="row">
         <text class="row-label">会员</text>
         <text class="row-value">{{ planTitle }}</text>
-      </view>
-      <view class="row">
-        <text class="row-label">AI 点数</text>
-        <text class="row-value">{{ entitlements.credits }}</text>
       </view>
     </view>
 
     <button class="primary" @tap="goMembership">会员与套餐</button>
-    <button class="ghost" @tap="goChat">AI 陪聊</button>
-    <button class="ghost" @tap="goSubjectHome">{{ userStore.isChinese ? '语文课程' : '词汇书' }}</button>
     <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
     <button class="ghost" @tap="switchRole">切换角色</button>
     <button class="danger" @tap="logout">退出登录</button>
@@ -57,18 +47,8 @@ function goMembership(): void {
   uni.navigateTo({ url: '/pages/membership/membership' })
 }
 
-function goChat(): void {
-  uni.navigateTo({ url: '/pages/chat/chat' })
-}
-
 function goAdmin(): void {
   uni.navigateTo({ url: '/pages/admin/admin' })
-}
-
-function goSubjectHome(): void {
-  uni.reLaunch({
-    url: userStore.isChinese ? '/pages/chinese/courses' : '/pages/books/books'
-  })
 }
 
 function switchRole(): void {
