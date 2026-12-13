@@ -3,6 +3,7 @@ import { Prisma } from '@prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
+import { dropSpellingScoreInTx } from './word-score.service'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
@@ -61,6 +62,8 @@ export interface TypingWord {
   due?: string | null
   practiced?: boolean
   recentLapse?: boolean
+  /** 拼写分，用来决定跟写 / 闪记 / 默写 / 听写。 */
+  writeScore?: number
 }
 
 interface MarkFlags {
@@ -73,6 +76,15 @@ interface MarkFlags {
 
 function emptyFlags(): MarkFlags {
   return { favorite: false, skipMastered: false, inWrongBook: false, wrongSource: '', wrongStreak: 0 }
+}
+
+async function writeScoreByWord(learnerId: string, wordIds: string[]): Promise<Map<string, number>> {
+  if (wordIds.length === 0) return new Map()
+  const rows = await prisma.wordScore.findMany({
+    where: { learnerId, wordId: { in: wordIds }, practiced: true },
+    select: { wordId: true, writeScore: true }
+  })
+  return new Map(rows.map(row => [row.wordId, row.writeScore]))
 }
 
 function flagsFrom(mark?: {
@@ -163,7 +175,7 @@ function toTypingWord(
   formatted: ReturnType<typeof formatWordForClient>,
   flags: MarkFlags,
   word?: LexicalSource | null,
-  meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean }
+  meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean; writeScore?: number }
 ): TypingWord {
   const meaning = formatted.meaning || word?.meaning || ''
   return {
@@ -187,7 +199,8 @@ function toTypingWord(
       ? {
           due: meta.due ? meta.due.toISOString() : null,
           practiced: meta.practiced ?? false,
-          recentLapse: meta.recentLapse ?? false
+          recentLapse: meta.recentLapse ?? false,
+          writeScore: meta.writeScore ?? 0
         }
       : {})
   }
@@ -358,13 +371,15 @@ export async function getTypingQueue(
       ids = pickQueueIds(candidates, source, count)
     }
 
+    const writeScores = await writeScoreByWord(learnerId, ids)
     const words = ids.map(id => {
       const link = linkById.get(id)!
       const stat = statById.get(id)
       return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
-        recentLapse: !!stat?.recentLapse
+        recentLapse: !!stat?.recentLapse,
+        writeScore: writeScores.get(id) ?? 0
       })
     })
     return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] }
@@ -398,6 +413,7 @@ export async function getTypingQueue(
     candidateFrom(mark.wordId, index, statById.get(mark.wordId), flagsFrom(mark), now)
   )
   const picked = new Set(pickQueueIds(candidates, source, count, { includeMastered: options.includeMastered }))
+  const writeScores = await writeScoreByWord(learnerId, ids)
   const words = marks
     .filter(mark => picked.has(mark.wordId))
     .map(mark => {
@@ -407,7 +423,8 @@ export async function getTypingQueue(
       return toTypingWord(base, flagsFrom(mark), mark.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
-        recentLapse: !!stat?.recentLapse
+        recentLapse: !!stat?.recentLapse,
+        writeScore: writeScores.get(mark.wordId) ?? 0
       })
     })
   return {
@@ -471,6 +488,10 @@ export async function submitTypingAnswer(
         : '',
       wrongStreak: wrongState.wrongStreak
     })
+
+    if (mode === 'self' && !isCorrect) {
+      await dropSpellingScoreInTx(tx, learnerId, wordId)
+    }
 
     // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
     // 当天已经结算过（例如快速筛选）也不再改 FSRS。

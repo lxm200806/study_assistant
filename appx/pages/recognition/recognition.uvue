@@ -5,12 +5,13 @@
         <text class="settings-link" @tap="openSettings">设置</text>
       </view>
 
-      <BookSwitcher compact />
+      <BookSwitcher compact dense />
 
       <view class="summary">
-        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
+        <text class="summary-item">总计 {{ bookWordCount }}</text>
         <text class="summary-item">已学 {{ readingStats.total }}</text>
         <text class="summary-item">掌握 {{ readingStats.mastered }}</text>
+        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
       <text class="label">词从哪来</text>
@@ -276,7 +277,8 @@ const roundReport = ref<RoundRow[]>([])
 const speaking = ref(false)
 const thumb = ref('')
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
-const groupCounts = [5, 10, 15, 20]
+const bookWordCount = computed(() => vocabStore.getCurrentBook?.wordCount ?? 0)
+const groupCounts = [5, 10, 20, 40]
 const windowWidth = ref(0)
 const isWide = computed(() => windowWidth.value >= 768)
 const soundEnabled = ref(loadRecognitionSoundEnabled())
@@ -725,7 +727,7 @@ onShow(async () => {
   await vocabStore.loadBooks()
   await vocabStore.loadServerStats()
   readingStats.value = vocabStore.getTypeStats('reading')
-  if (vocabStore.studySettings.wordsPerGroup > 20) {
+  if (groupCounts.indexOf(vocabStore.studySettings.wordsPerGroup) < 0) {
     vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
   }
 })

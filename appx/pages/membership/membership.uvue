@@ -27,7 +27,7 @@
 
     <view class="card">
       <text class="card-title">免费版</text>
-      <text class="muted">PEP/JT 小学及 KET 免费词书 · 认读/拼读/文章/测验 · 文本 AI 5 条/天</text>
+      <text class="muted">PEP/JT 小学及 KET 免费词书 · 认读/拼写/文章/测验 · 文本 AI 5 条/天</text>
     </view>
 
     <button class="ghost" @tap="goHome">返回首页</button>

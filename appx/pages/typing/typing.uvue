@@ -7,15 +7,17 @@
     </view>
 
     <view v-else-if="stage === 'setup'" class="setup">
-      <text class="eyebrow">拼读练习</text>
-      <text class="lede">有键盘时先学后考。选词源、练习方式和本组词数后开始。</text>
+      <view class="setup-head">
+        <text class="settings-link" @tap="openSettings">设置</text>
+      </view>
 
-      <BookSwitcher training-type="writing" />
+      <BookSwitcher compact dense training-type="writing" />
 
-      <view v-if="summary" class="summary">
-        <text class="summary-item">到期 {{ summary.due }}</text>
-        <text class="summary-item">新词 {{ summary.unseen }}</text>
-        <text class="summary-item">错词 {{ summary.wrong }}</text>
+      <view class="summary">
+        <text class="summary-item">总计 {{ bookWordCount }}</text>
+        <text class="summary-item">已学 {{ writingStats.total }}</text>
+        <text class="summary-item">掌握 {{ writingStats.mastered }}</text>
+        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
       <text class="label">词从哪来</text>
@@ -24,59 +26,20 @@
         <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
       </view>
       <text class="hint">{{ sourceMode === 'screen'
-        ? '快速筛选只测不学：看中文输入英文，一次对错直接写筛选结果。'
-        : '智能推荐：优先到期、薄弱词。' }}</text>
-
-      <template v-if="sourceMode === 'smart'">
-        <text class="label">练习方式</text>
-        <view class="chips">
-          <view :class="['chip', practiceMode === 'follow' ? 'on' : '']" @tap="practiceMode = 'follow'">跟写</view>
-          <view :class="['chip', practiceMode === 'recall' ? 'on' : '']" @tap="practiceMode = 'recall'">默写</view>
-          <view :class="['chip', practiceMode === 'dictation' ? 'on' : '']" @tap="practiceMode = 'dictation'">听写</view>
-        </view>
-        <text class="hint">{{ practiceMode === 'follow'
-          ? '跟写：看着单词输入。Enter 提交/继续，Alt+R 重听。'
-          : practiceMode === 'recall'
-            ? '默写：隐藏单词，看中文释义输入。Enter 提交/继续，Alt+R 重听。'
-            : '听写：隐藏单词和释义，点「听」后输入。Enter 提交/继续，Alt+R 重听。' }}</text>
-      </template>
+        ? '快速筛选只测不学：看中文，用键盘写出英文。'
+        : '智能推荐：优先到期、薄弱词。按拼写分安排跟写、闪记、默写、听写。' }}</text>
 
       <text class="label">本组词数</text>
       <view class="chips">
         <view
-          v-for="count in counts"
+          v-for="count in groupCounts"
           :key="count"
-          :class="['chip', groupSize === count ? 'on' : '']"
-          @tap="groupSize = count"
+          :class="['chip', vocabStore.studySettings.wordsPerGroup === count ? 'on' : '']"
+          @tap="setWordsPerGroup(count)"
         >{{ count }}</view>
       </view>
-      <text class="hint">跟写、默写、听写可切换；练习记录会按天汇总。</text>
 
       <button class="start" :disabled="busy" @tap="startWords">{{ busy ? '加载中…' : '开始' }}</button>
-
-      <view class="panel">
-        <text class="panel-title">练习记录</text>
-        <text v-if="historyDays.length === 0" class="hint">完成一组后，这里会显示每天练习热力图。</text>
-        <template v-else>
-          <view class="heat">
-            <view
-              v-for="day in historyDays"
-              :key="day.date"
-              :class="['heat-cell', 'lv-' + day.level]"
-            />
-          </view>
-          <text class="hint">最近 {{ historyDays.length }} 天 · 今天 {{ todayItems }} 词/句</text>
-          <template v-if="historySpeed.length > 0">
-            <text class="label">速度 · 每分钟正确字符</text>
-            <view class="speed-chart">
-              <view v-for="(point, index) in historySpeed" :key="index" class="speed-col">
-                <view class="speed-bar" :style="{ height: speedHeight(point.charsPerMinute) }" />
-              </view>
-            </view>
-            <text class="hint">最近 {{ historySpeed.length }} 组 · 最高 {{ maxSpeed }}</text>
-          </template>
-        </template>
-      </view>
     </view>
 
     <view v-else-if="stage === 'practice' && lane === 'article'" class="practice">
@@ -124,77 +87,107 @@
         <view class="progress-fill" :style="{ width: progressPct + '%' }" />
       </view>
       <view class="topbar">
-        <text class="top-meta">跟写 · {{ index + 1 }}/{{ words.length }}</text>
-        <text class="top-link" @tap="exitPractice">结束</text>
+        <text class="top-meta">{{ modeLabel }} · {{ stepLabel }}</text>
+        <text class="settings-link" @tap="openSettings">设置</text>
       </view>
 
-      <view class="stage">
-        <text class="kicker">{{ screenMode ? '快速筛选' : practiceModeLabel }}</text>
-        <view class="word-row">
-          <text v-if="!screenMode && practiceMode === 'follow'" class="target-word">{{ current ? displayHeadword(current) : '' }}</text>
-          <text class="listen" @tap.stop="playCurrent">听</text>
-        </view>
-        <text v-if="current && current.phonetic && practiceMode !== 'dictation'" class="phonetic">{{ current.phonetic }}</text>
-        <text v-if="practiceMode !== 'dictation' || screenMode" class="meaning">{{ current ? current.meaning : '' }}</text>
-        <text v-if="current && current.englishMeaning && practiceMode !== 'dictation'" class="english-meaning">{{ current.englishMeaning }}</text>
-        <view v-if="!screenMode && practiceMode === 'follow' && typed.length > 0 && !answered" class="char-strip">
-          <text v-for="(mark, i) in charMarks" :key="i" :class="['char', mark.state]">{{ mark.char }}</text>
-        </view>
+      <view v-if="!screenMode" class="practice-rail">
+        <text :class="['rail-tab', activeMode === 'follow' ? 'is-current' : 'is-on']">跟写</text>
+        <text :class="['rail-tab', activeMode === 'self' ? 'is-current' : 'is-on']">闪记</text>
+        <text class="rail-gap">|</text>
+        <text :class="railClass('recall')" @tap="toggleExam('recall')">默写</text>
+        <text :class="railClass('dictation')" @tap="toggleExam('dictation')">听写</text>
       </view>
 
-      <input
-        class="type-input"
-        v-model="typed"
-        type="text"
-        :disabled="answered"
-        placeholder="输入单词"
-        confirm-type="done"
-        :adjust-position="true"
-        @confirm="submit"
-      />
-
-      <button v-if="!answered" class="start" @tap="submit">检查</button>
-      <view v-else :class="['feedback', isCorrect ? 'good' : 'bad']">
-        <text class="verdict">{{ isCorrect ? '正确' : '再记一次' }}</text>
-        <text class="feedback-line">答案：{{ current ? displayHeadword(current) : '' }}</text>
-        <button v-if="index < words.length - 1" class="next" @tap="nextWord">下一词</button>
-        <button v-else class="next" :disabled="finishing" @tap="finish">
-          {{ finishing ? '结算中…' : '完成训练' }}
-        </button>
+      <view class="word-prompt">
+        <image v-if="thumb.length > 0" class="spell-art" :src="thumb" mode="aspectFill" />
+        <view class="prompt-slot prompt-meaning">
+          <text v-if="showMeaning" class="meaning-line">{{ current ? current.meaning : '' }}</text>
+          <text v-if="showSpeaker" class="speaker" @tap.stop="playCurrent">🔊</text>
+        </view>
+        <view class="prompt-slot prompt-english">
+          <text v-if="showEnglish && current && current.englishMeaning" class="prompt-english-text">{{ current.englishMeaning }}</text>
+        </view>
+        <view class="prompt-slot prompt-phonetic">
+          <text v-if="showPhonetic && current && current.phonetic" class="phonetic">{{ current.phonetic }}</text>
+        </view>
+        <view class="prompt-slot prompt-word">
+          <TypingWordCore
+            :key="coreKey"
+            :target="targetText"
+            :is-word-masked="wordMasked"
+            :active="stage === 'practice' && !committing"
+            :font-size="52"
+            @complete="onTypingComplete"
+          />
+        </view>
+        <view v-if="activeMode === 'dictation' && soundEnabled" class="listen-mark" @tap="playCurrent">
+          <text class="listen-copy">听发音，再键盘输入</text>
+        </view>
+        <text v-if="activeMode !== 'follow'" class="esc-hint">按 Esc 显示单词</text>
       </view>
     </view>
 
     <view v-else class="setup done">
-      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : practiceModeLabel + ' · 完成') }}</text>
+      <text class="eyebrow">{{ lane === 'article' ? '文章练习 · 完成' : (screenMode ? '快速筛选 · 完成' : '拼写练习 · 完成') }}</text>
       <text class="score">{{ lane === 'article' ? articleAccuracy : accuracy }}%</text>
-      <text class="lede">{{ correctCount }}/{{ lane === 'article' ? articleSentences.length : words.length }} 正确</text>
+      <text class="lede">{{ correctCount }}/{{ lane === 'article' ? articleSentences.length : roundTotal }} 正确</text>
       <button v-if="lane === 'words'" class="start" @tap="restart">再练一组</button>
       <button class="ghost" @tap="exitPractice">返回词汇练习</button>
+    </view>
+
+    <view v-if="settingsOpen" class="settings-mask" @tap="closeSettings">
+      <view class="settings-panel" @tap.stop>
+        <view class="settings-head">
+          <text class="settings-title">拼写设置</text>
+          <text class="settings-close" @tap="closeSettings">×</text>
+        </view>
+        <view class="settings-row" @tap="toggleSound">
+          <view class="settings-copy">
+            <text class="settings-name">播放音频</text>
+            <text class="settings-desc">跟写、闪记、默写、听写自动读单词。关掉后听写不可用。</text>
+          </view>
+          <view :class="['toggle', soundEnabled ? 'on' : '']">
+            <view :class="['toggle-thumb', soundEnabled ? 'on' : '']" />
+          </view>
+        </view>
+        <view class="settings-row" @tap="toggleEnglish">
+          <view class="settings-copy">
+            <text class="settings-name">英文解释</text>
+            <text class="settings-desc">在汉语下面显示英文解释</text>
+          </view>
+          <view :class="['toggle', englishEnabled ? 'on' : '']">
+            <view :class="['toggle-thumb', englishEnabled ? 'on' : '']" />
+          </view>
+        </view>
+      </view>
     </view>
   </view>
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
+import TypingWordCore from '@/components/typing/TypingWordCore.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import {
   typingAPI,
   type TypingArticleData,
   type TypingArticleSentence,
-  type TypingHistoryDay,
   type TypingQueueWord,
   type TypingSummary
 } from '@/services/typing'
 import { screeningAPI } from '@/services/screening'
-import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
+import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { articlePracticeEnabled } from '@/utils/article-access'
 import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
-import { buildCharMarks } from '@/utils/typing-char-state'
 import { displayHeadword } from '@/utils/headword'
+import { atlasThumbUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
+import { buildSpellCards, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode } from '@/utils/typing-session'
+import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
 
 type Stage = 'setup' | 'practice' | 'done'
 
@@ -202,7 +195,8 @@ const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const lane = ref<'words' | 'article'>('words')
 const sourceMode = ref<'smart' | 'screen'>('smart')
-const practiceMode = ref<'follow' | 'recall' | 'dictation'>('follow')
+const examRecall = ref(true)
+const examDictation = ref(true)
 const screenMode = ref(false)
 const article = ref<TypingArticleData | null>(null)
 const articleLoading = ref(false)
@@ -210,12 +204,13 @@ const articleError = ref('')
 const articleIndex = ref(0)
 const busy = ref(false)
 const finishing = ref(false)
-const groupSize = ref(5)
-const counts = [5, 10, 15, 20]
+const writingStats = ref({ total: 0, mastered: 0, avgMastery: 0 })
+const bookWordCount = computed(() => vocabStore.getCurrentBook?.wordCount ?? 0)
+const groupCounts = [5, 10, 20, 40]
 const words = ref<TypingQueueWord[]>([])
+const cards = ref<SpellCard[]>([])
+const cardIndex = ref(0)
 const summary = ref<TypingSummary | null>(null)
-const historyDays = ref<TypingHistoryDay[]>([])
-const historySpeed = ref<Array<{ at: string; charsPerMinute: number }>>([])
 const index = ref(0)
 const typed = ref('')
 const answered = ref(false)
@@ -224,14 +219,37 @@ const correctCount = ref(0)
 const typedChars = ref(0)
 const correctChars = ref(0)
 let startedAt = 0
+let selfTimer: ReturnType<typeof setTimeout> | null = null
+const selfVisible = ref(false)
+const revealed = ref(false)
 
-const current = computed<TypingQueueWord | null>(() => words.value[index.value] ?? null)
+const current = computed<TypingQueueWord | null>(() => {
+  if (screenMode.value) return words.value[index.value] ?? null
+  const card = cards.value[cardIndex.value]
+  if (card == null) return null
+  return words.value[card.wordIndex] ?? null
+})
+watch(current, (word: TypingQueueWord | null) => {
+  thumb.value = ''
+  if (word == null || word.word.length === 0) return
+  const wordId = word.id
+  void (async () => {
+    const atlasId = await resolveAtlasId(word.word, word.senseKey)
+    if (current.value?.id !== wordId) return
+    thumb.value = atlasThumbUrl(atlasId, pickAtlasSize(240)) ?? ''
+  })()
+})
+const activeMode = computed<SpellMode>(() => {
+  if (screenMode.value) return 'recall'
+  return cards.value[cardIndex.value]?.mode ?? 'follow'
+})
 const articleSentences = computed<TypingArticleSentence[]>(() => article.value?.sentences ?? [])
 const articleSentence = computed<TypingArticleSentence | null>(() => {
   return articleSentences.value[articleIndex.value] ?? null
 })
+const roundTotal = computed(() => (screenMode.value ? words.value.length : cards.value.length))
 const accuracy = computed(() =>
-  words.value.length > 0 ? Math.round((correctCount.value / words.value.length) * 100) : 0
+  roundTotal.value > 0 ? Math.round((correctCount.value / roundTotal.value) * 100) : 0
 )
 const articleAccuracy = computed(() =>
   articleSentences.value.length > 0
@@ -239,49 +257,49 @@ const articleAccuracy = computed(() =>
     : 0
 )
 const progressPct = computed(() => {
-  const total = Math.max(1, words.value.length)
-  return Math.min(100, Math.round(((index.value + (answered.value ? 1 : 0)) / total) * 100))
+  const total = Math.max(1, roundTotal.value)
+  const step = screenMode.value ? index.value : cardIndex.value
+  return Math.min(100, Math.round(((step + (answered.value ? 1 : 0)) / total) * 100))
 })
 const articleProgressPct = computed(() => {
   const total = Math.max(1, articleSentences.value.length)
   return Math.min(100, Math.round(((articleIndex.value + (answered.value ? 1 : 0)) / total) * 100))
 })
-const practiceModeLabel = computed(() =>
-  practiceMode.value === 'recall' ? '默写' : practiceMode.value === 'dictation' ? '听写' : '跟写'
-)
-const charMarks = computed(() => buildCharMarks(current.value?.word ?? '', typed.value))
-const maxSpeed = computed(() => {
-  let max = 0
-  for (let i = 0; i < historySpeed.value.length; i++) {
-    const value = Number(historySpeed.value[i].charsPerMinute) || 0
-    if (value > max) max = value
-  }
-  return max
+const modeLabel = computed(() => {
+  const mode = activeMode.value
+  if (mode === 'self') return '闪记'
+  if (mode === 'recall') return '默写'
+  if (mode === 'dictation') return '听写'
+  return '跟写'
 })
-
-function speedHeight(value: number): string {
-  if (maxSpeed.value <= 0) return '4px'
-  const pct = Math.max(8, Math.round((Number(value) / maxSpeed.value) * 100))
-  return `${pct}%`
-}
-const todayItems = computed(() => {
-  const key = todayKey()
-  for (let i = 0; i < historyDays.value.length; i++) {
-    if (historyDays.value[i].date === key) return historyDays.value[i].items
-  }
-  return 0
+const stepLabel = computed(() => {
+  const step = screenMode.value ? index.value : cardIndex.value
+  const total = screenMode.value ? words.value.length : cards.value.length
+  return `${step + 1}/${Math.max(1, total)}`
 })
-
-async function loadHistoryTools(): Promise<void> {
-  try {
-    const history = await typingAPI.history(todayKey())
-    historyDays.value = history.data?.days ?? []
-    historySpeed.value = history.data?.speed ?? []
-  } catch (_) {
-    historyDays.value = []
-    historySpeed.value = []
-  }
-}
+const wordMasked = computed(() => {
+  if (revealed.value) return false
+  if (screenMode.value) return true
+  const mode = activeMode.value
+  if (mode === 'follow') return false
+  if (mode === 'self') return !selfVisible.value
+  return true
+})
+const showMeaning = computed(() => activeMode.value !== 'dictation' || screenMode.value)
+const showPhonetic = computed(() => !wordMasked.value && activeMode.value !== 'dictation')
+const showEnglish = computed(() => englishEnabled.value && !screenMode.value && activeMode.value !== 'dictation')
+const showSpeaker = computed(() => soundEnabled.value && activeMode.value !== 'dictation')
+const targetText = computed(() => (current.value ? displayHeadword(current.value) : ''))
+const coreKey = computed(() => {
+  if (screenMode.value) return `s${index.value}`
+  const card = cards.value[cardIndex.value]
+  return card ? `${cardIndex.value}-${card.mode}-${card.wordIndex}` : '0'
+})
+const committing = ref(false)
+const thumb = ref('')
+const settingsOpen = ref(false)
+const soundEnabled = ref(loadSpellingSoundEnabled())
+const englishEnabled = ref(loadSpellingEnglishEnabled())
 
 onLoad((query: any) => {
   const requestedLane = String(query?.lane || '')
@@ -325,6 +343,10 @@ async function loadArticle(id: string): Promise<void> {
   }
 }
 
+function setWordsPerGroup(count: number): void {
+  vocabStore.setStudySettings({ wordsPerGroup: count, groupCount: 1 })
+}
+
 async function loadSummary(): Promise<void> {
   try {
     const result = await typingAPI.summary(vocabStore.currentBookCode, 'follow')
@@ -357,7 +379,7 @@ function startWords(): void {
         const screened = await screeningAPI.queue(
           vocabStore.currentBookCode,
           'typing',
-          groupSize.value
+          vocabStore.studySettings.wordsPerGroup
         )
         words.value = (screened.data?.words ?? []) as unknown as TypingQueueWord[]
         if (words.value.length === 0) {
@@ -370,15 +392,22 @@ function startWords(): void {
       } else {
         const result = await typingAPI.queue({
           source: 'smart',
-          count: groupSize.value,
+          count: vocabStore.studySettings.wordsPerGroup,
           bookCode: vocabStore.currentBookCode,
-          mode: practiceMode.value
+          mode: 'follow'
         })
         words.value = result.data?.words ?? []
         if (words.value.length === 0) {
-          uni.showToast({ title: '暂无拼读词，请换一本词书', icon: 'none' })
+          uni.showToast({ title: '暂无拼写词，请换一本词书', icon: 'none' })
           return
         }
+        cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
+        if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
+        if (cards.value.length === 0) {
+          uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
+          return
+        }
+        cardIndex.value = 0
       }
       index.value = 0
       typed.value = ''
@@ -389,6 +418,7 @@ function startWords(): void {
       correctChars.value = 0
       startedAt = Date.now()
       stage.value = 'practice'
+      armSelf()
     } catch (error) {
       uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
     } finally {
@@ -398,6 +428,7 @@ function startWords(): void {
 }
 
 function playCurrent(): void {
+  void unlockTtsPlayback()
   const word = current.value
   if (word == null) return
   void playTtsText(word.word)
@@ -426,32 +457,32 @@ onUnload(() => {
 })
 
 function submit(): void {
+  if (answered.value || current.value == null) return
+  const value = typed.value
+  if (value.trim().length === 0) return
+  const wordId = current.value.id
+  const correct = isTypingMatch(value, targetText.value)
+  const mode = activeMode.value
+  const screening = screenMode.value
+  isCorrect.value = correct
+  answered.value = true
+  typedChars.value += value.length
+  if (correct) {
+    correctCount.value += 1
+    correctChars.value += targetText.value.length
+  }
   void (async () => {
-    if (answered.value || current.value == null) return
-    const value = typed.value
-    if (value.trim().length === 0) {
-      uni.showToast({ title: '请输入单词', icon: 'none' })
-      return
-    }
-    const correct = isTypingMatch(value, current.value.word)
-    isCorrect.value = correct
-    answered.value = true
-    typedChars.value += value.length
-    if (correct) {
-      correctCount.value += 1
-      correctChars.value += current.value.word.length
-    }
     try {
-      if (screenMode.value) {
+      if (screening) {
         await screeningAPI.answer({
           bookCode: vocabStore.currentBookCode,
-          wordId: current.value.id,
+          wordId,
           skill: 'typing',
           firstTryCorrect: correct,
           eventuallyCorrect: correct
         })
       } else {
-        await typingAPI.answer(current.value.id, correct, practiceMode.value)
+        await typingAPI.answer(wordId, correct, mode)
       }
     } catch (_) {
       uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
@@ -459,12 +490,137 @@ function submit(): void {
   })()
 }
 
-function nextWord(): void {
-  if (index.value >= words.value.length - 1) return
-  index.value += 1
+function onTypingComplete(payload: { typed: string; correct: boolean; typos: number }): void {
+  if (committing.value || current.value == null) return
+  committing.value = true
+  const wordId = current.value.id
+  const correct = spellAnswerCorrect(payload.correct, payload.typos ?? 0) && !revealed.value
+  const mode = activeMode.value
+  const screening = screenMode.value
+  isCorrect.value = correct
+  typedChars.value += payload.typed.length
+  if (correct) {
+    correctCount.value += 1
+    correctChars.value += targetText.value.length
+  }
+  void (async () => {
+    try {
+      if (screening) {
+        await screeningAPI.answer({
+          bookCode: vocabStore.currentBookCode,
+          wordId,
+          skill: 'typing',
+          firstTryCorrect: correct,
+          eventuallyCorrect: correct
+        })
+      } else {
+        await typingAPI.answer(wordId, correct, mode)
+      }
+    } catch (_) {
+      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+    }
+    committing.value = false
+    if (hasNextStep.value) nextStep()
+    else finish()
+  })()
+}
+
+function railClass(mode: 'recall' | 'dictation'): string {
+  const disabled = mode === 'dictation' && !soundEnabled.value
+  const on = mode === 'recall' ? examRecall.value : examDictation.value && soundEnabled.value
+  const currentOn = activeMode.value === mode
+  return ['rail-tab', disabled ? 'is-disabled' : (on ? 'is-on' : 'is-off'), currentOn ? 'is-current' : ''].join(' ')
+}
+
+function dropDictationCards(): void {
+  if (screenMode.value || stage.value !== 'practice') return
+  const future = cards.value.slice(cardIndex.value + 1).filter(card => card.mode !== 'dictation')
+  const currentCard = cards.value[cardIndex.value]
+  if (currentCard != null && currentCard.mode === 'dictation') {
+    cards.value = cards.value.slice(0, cardIndex.value).concat(future)
+    if (cardIndex.value >= cards.value.length) {
+      finish()
+      return
+    }
+    armSelf()
+    return
+  }
+  cards.value = cards.value.slice(0, cardIndex.value + 1).concat(future)
+}
+
+function openSettings(): void {
+  settingsOpen.value = true
+}
+
+function closeSettings(): void {
+  settingsOpen.value = false
+}
+
+function toggleSound(): void {
+  soundEnabled.value = !soundEnabled.value
+  saveSpellingSoundEnabled(soundEnabled.value)
+  if (!soundEnabled.value) {
+    stopTts()
+    dropDictationCards()
+    return
+  }
+  if (stage.value === 'practice' && !screenMode.value) playCurrent()
+}
+
+function toggleEnglish(): void {
+  englishEnabled.value = !englishEnabled.value
+  saveSpellingEnglishEnabled(englishEnabled.value)
+}
+
+function toggleExam(mode: 'recall' | 'dictation'): void {
+  if (mode === 'dictation' && !soundEnabled.value) return
+  const turningOff = mode === 'recall' ? examRecall.value : examDictation.value
+  if (turningOff && examRecall.value !== examDictation.value) return
+  if (mode === 'recall') examRecall.value = !examRecall.value
+  else examDictation.value = !examDictation.value
+  if (screenMode.value || stage.value !== 'practice') return
+  const done = cards.value.slice(0, cardIndex.value + 1)
+  let future = cards.value.slice(cardIndex.value + 1).filter(card => {
+    if (card.mode === 'recall') return examRecall.value
+    if (card.mode === 'dictation') return examDictation.value
+    return true
+  })
+  const enabled = mode === 'recall' ? examRecall.value : examDictation.value
+  if (enabled && !future.some(card => card.mode === mode) && activeMode.value !== mode) {
+    const extra = words.value
+      .map((word, wordIndex) => ({ wordIndex, mode, score: word.writeScore ?? 0 }))
+      .filter(card => spellModesForScore(card.score).indexOf(mode) >= 0)
+      .map(card => ({ wordIndex: card.wordIndex, mode: card.mode }))
+    future = future.concat(extra)
+  }
+  cards.value = done.concat(future)
+}
+
+const hasNextStep = computed(() => {
+  if (screenMode.value) return index.value < words.value.length - 1
+  return cardIndex.value < cards.value.length - 1
+})
+
+function armSelf(): void {
+  if (selfTimer != null) clearTimeout(selfTimer)
+  revealed.value = false
+  selfVisible.value = !screenMode.value && activeMode.value === 'self'
+  if (selfVisible.value) {
+    selfTimer = setTimeout(() => {
+      selfVisible.value = false
+    }, 850)
+  }
+  if (!screenMode.value && soundEnabled.value) playCurrent()
+}
+
+function nextStep(): void {
+  if (!hasNextStep.value) return
+  if (screenMode.value) index.value += 1
+  else cardIndex.value += 1
   typed.value = ''
   answered.value = false
   isCorrect.value = false
+  armSelf()
 }
 
 function submitArticle(): void {
@@ -540,7 +696,7 @@ function finish(): void {
         durationMs: duration,
         typedChars: typedChars.value,
         correctChars: correctChars.value,
-        itemCount: words.value.length,
+        itemCount: roundTotal.value,
         correctCount: correctCount.value,
         kind: 'words'
       })
@@ -557,6 +713,8 @@ function finish(): void {
 function restart(): void {
   stage.value = 'setup'
   words.value = []
+  cards.value = []
+  cardIndex.value = 0
   answered.value = false
   index.value = 0
   typed.value = ''
@@ -574,19 +732,13 @@ function onKeyDown(event: KeyboardEvent): void {
     playCurrent()
     return
   }
-  if (event.altKey && stage.value === 'setup' && lane.value === 'words') {
-    if (key === '1') practiceMode.value = 'follow'
-    else if (key === '2') practiceMode.value = 'recall'
-    else if (key === '3') practiceMode.value = 'dictation'
+  if (event.key === 'Escape' && stage.value === 'practice' && lane.value === 'words') {
+    event.preventDefault()
+    if (activeMode.value !== 'follow') revealed.value = true
     return
   }
+  if (event.altKey && stage.value === 'setup' && lane.value === 'words') return
   if (stage.value !== 'practice' || lane.value !== 'words') return
-  if (event.key === 'Enter') {
-    event.preventDefault()
-    if (!answered.value) submit()
-    else if (index.value < words.value.length - 1) nextWord()
-    else finish()
-  }
 }
 
 onMounted(() => {
@@ -596,6 +748,7 @@ onMounted(() => {
 })
 
 onUnmounted(() => {
+  if (selfTimer != null) clearTimeout(selfTimer)
   if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
     window.removeEventListener('keydown', onKeyDown)
   }
@@ -603,11 +756,16 @@ onUnmounted(() => {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
+  preloadWordAtlasIndex()
   if (lane.value === 'article') return
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
+  await vocabStore.loadServerStats()
+  writingStats.value = vocabStore.getTypeStats('writing')
+  if (groupCounts.indexOf(vocabStore.studySettings.wordsPerGroup) < 0) {
+    vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
+  }
   await loadSummary()
-  await loadHistoryTools()
 })
 
 function errorMessage(error: unknown, fallback: string): string {
@@ -621,14 +779,28 @@ function errorMessage(error: unknown, fallback: string): string {
 
 <style>
 .desk {
-  min-height: 100vh;
+  min-height: calc(100vh - var(--window-top, 0px));
   background-color: var(--appx-main-bg, #f4f1ea);
   color: var(--appx-ink, #1f1a14);
   box-sizing: border-box;
 }
 
 .setup {
-  padding: 24px 20px 60px;
+  padding: 10px 16px 48px;
+}
+
+.setup-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.settings-link {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 4px 0;
 }
 
 .eyebrow {
@@ -650,17 +822,19 @@ function errorMessage(error: unknown, fallback: string): string {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  margin: 14px 0;
+  align-items: center;
+  margin: 4px 0 8px;
 }
 
 .summary-item {
-  font-size: 13px;
+  font-size: 12px;
+  line-height: 1.2;
   color: var(--appx-text-2, #6d645b);
   background-color: var(--appx-surface-2, #ffffff);
   border-radius: 999px;
-  padding: 5px 12px;
-  margin-right: 8px;
-  margin-bottom: 8px;
+  padding: 3px 10px;
+  margin-right: 6px;
+  margin-bottom: 4px;
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
@@ -668,7 +842,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .label {
   display: block;
-  margin: 14px 0 8px;
+  margin: 10px 0 6px;
   font-size: 13px;
   font-weight: bold;
 }
@@ -705,55 +879,6 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 12px;
   line-height: 1.5;
   color: var(--appx-text-3, #8a8175);
-}
-
-.panel {
-  background-color: var(--appx-surface, #fffdf8);
-  border-radius: 14px;
-  padding: 14px;
-  margin-top: 16px;
-  border-width: 1px;
-  border-style: solid;
-  border-color: var(--appx-border, #e0d7cb);
-}
-
-.panel-title {
-  display: block;
-  font-size: 16px;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-
-.heat {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  margin-top: 8px;
-}
-
-.heat-cell {
-  width: 14px;
-  height: 14px;
-  border-radius: 3px;
-  background-color: #f0eee9;
-  margin-right: 3px;
-  margin-bottom: 3px;
-}
-
-.heat-cell.lv-1 {
-  background-color: #d7ece6;
-}
-
-.heat-cell.lv-2 {
-  background-color: #a8d8cc;
-}
-
-.heat-cell.lv-3 {
-  background-color: #5bae9d;
-}
-
-.heat-cell.lv-4 {
-  background-color: var(--appx-accent, #0f6e6a);
 }
 
 .start,
@@ -868,11 +993,11 @@ function errorMessage(error: unknown, fallback: string): string {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  margin-top: 12px;
+  flex: 1;
 }
 
 .char {
-  font-size: 22px;
+  font-size: 36px;
   font-weight: bold;
   margin-right: 2px;
   color: var(--appx-text-3, #8a8175);
@@ -885,31 +1010,6 @@ function errorMessage(error: unknown, fallback: string): string {
 .char.wrong {
   color: var(--appx-danger, #b91c1c);
   text-decoration: line-through;
-}
-
-.speed-chart {
-  display: flex;
-  flex-direction: row;
-  align-items: flex-end;
-  height: 70px;
-  margin-top: 8px;
-}
-
-.speed-col {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  height: 70px;
-  margin-right: 3px;
-}
-
-.speed-bar {
-  width: 100%;
-  min-height: 3px;
-  background-color: var(--appx-accent, #0f6e6a);
-  border-radius: 3px 3px 0 0;
 }
 
 .word-row {
@@ -999,5 +1099,210 @@ function errorMessage(error: unknown, fallback: string): string {
   font-size: 64px;
   font-weight: bold;
   color: var(--appx-accent, #0f6e6a);
+}
+
+.practice-rail {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 4px 0 8px;
+}
+
+.rail-tab {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #8a8175;
+}
+
+.rail-tab.is-on {
+  color: #1f1a14;
+}
+
+.rail-tab.is-current {
+  color: #0f6e6a;
+  font-weight: bold;
+}
+
+.rail-tab.is-disabled {
+  color: #c8c0b6;
+}
+
+.rail-gap {
+  padding: 0 4px;
+  color: #d0c8bc;
+}
+
+.word-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.spell-art {
+  width: 148px;
+  height: 148px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+  background-color: var(--appx-surface, #fffdf8);
+}
+
+.speaker {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  margin-left: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.prompt-slot {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.prompt-meaning {
+  height: 46px;
+}
+
+.meaning-line {
+  font-size: 16px;
+  line-height: 1.35;
+  color: #0f6e6a;
+  text-align: center;
+}
+
+.prompt-english {
+  height: 34px;
+}
+
+.prompt-english-text {
+  font-size: 13px;
+  color: #6d645b;
+  text-align: center;
+}
+
+.prompt-phonetic {
+  height: 30px;
+}
+
+.prompt-word {
+  width: 100%;
+  min-height: 96px;
+}
+
+.listen-mark {
+  margin-top: 8px;
+}
+
+.listen-copy {
+  font-size: 14px;
+  color: #0f6e6a;
+}
+
+.esc-hint {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #8a8175;
+  text-align: center;
+}
+
+.settings-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: rgba(20, 24, 36, 0.38);
+}
+
+.settings-panel {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 20px 20px 0 0;
+  padding: 20px 20px 28px;
+}
+
+.settings-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.settings-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.settings-close {
+  font-size: 24px;
+  line-height: 24px;
+  color: #8a8175;
+  padding: 0 6px;
+}
+
+.settings-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.settings-copy {
+  flex: 1;
+  margin-right: 16px;
+}
+
+.settings-name {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1f1a14;
+}
+
+.settings-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #8a8175;
+}
+
+.toggle {
+  width: 46px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 13px;
+  background-color: #d8d0c4;
+}
+
+.toggle.on {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.toggle-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background-color: #ffffff;
+}
+
+.toggle-thumb.on {
+  margin-left: 20px;
 }
 </style>

@@ -1,39 +1,68 @@
 <template>
-  <view :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
+  <view :class="['container', isNarrow ? 'is-narrow' : '', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view v-if="currentBook" class="current-bar">
       <text class="current-label">当前</text>
       <text class="current-name">{{ currentBook.name }}</text>
       <text class="current-meta">{{ currentBook.level }} · {{ currentBook.wordCount }} 词</text>
     </view>
 
-    <view class="filters">
-      <view class="filter-row">
-        <text class="filter-label">分类</text>
-        <view class="chips">
-          <text
-            v-for="opt in categoryOptions"
-            :key="opt.key"
-            :class="['chip', category === opt.key ? 'on' : '']"
-            @tap="category = opt.key"
-          >{{ opt.label }}</text>
-        </view>
+    <scroll-view v-if="isNarrow" class="grade-scroll" scroll-x enable-flex :show-scrollbar="false">
+      <view class="chips chips-line">
+        <text
+          v-for="opt in gradeOptions"
+          :key="opt"
+          :class="['chip', grade === opt ? 'on' : '']"
+          @tap="grade = opt"
+        >{{ opt }}</text>
       </view>
-      <view class="filter-row">
-        <text class="filter-label">年级</text>
-        <view class="chips">
-          <text
-            v-for="opt in gradeOptions"
-            :key="opt"
-            :class="['chip', grade === opt ? 'on' : '']"
-            @tap="grade = opt"
-          >{{ opt }}</text>
-        </view>
-      </view>
-    </view>
+    </scroll-view>
 
+    <view class="workspace">
+      <scroll-view v-if="isNarrow" class="cat-rail" scroll-y :style="{ height: splitHeight + 'px' }">
+        <view
+          v-for="opt in categoryOptions"
+          :key="opt.key"
+          :class="['cat-item', category === opt.key ? 'on' : '']"
+          @tap="category = opt.key"
+        >
+          <text class="cat-text">{{ opt.label }}</text>
+        </view>
+      </scroll-view>
+
+      <view class="workspace-main">
+        <view v-if="!isNarrow" class="filters">
+          <view class="filter-row">
+            <text class="filter-label">分类</text>
+            <view class="chips">
+              <text
+                v-for="opt in categoryOptions"
+                :key="opt.key"
+                :class="['chip', category === opt.key ? 'on' : '']"
+                @tap="category = opt.key"
+              >{{ opt.label }}</text>
+            </view>
+          </view>
+          <view class="filter-row">
+            <text class="filter-label">年级</text>
+            <view class="chips">
+              <text
+                v-for="opt in gradeOptions"
+                :key="opt"
+                :class="['chip', grade === opt ? 'on' : '']"
+                @tap="grade = opt"
+              >{{ opt }}</text>
+            </view>
+          </view>
+        </view>
+
+        <scroll-view
+          class="book-pane"
+          :scroll-y="isNarrow"
+          :style="isNarrow ? { height: bookScrollHeight + 'px' } : {}"
+        >
     <view v-if="bookGroups.length === 0" class="empty">没有匹配的词书</view>
     <view v-for="group in bookGroups" :key="group.key" class="group">
-      <text class="group-title">{{ group.title }}</text>
+      <text v-if="!isNarrow || category === '全部'" class="group-title">{{ group.title }}</text>
       <view class="books-grid">
         <view
           v-for="book in group.books"
@@ -55,8 +84,30 @@
         </view>
       </view>
     </view>
+          <view v-if="isNarrow" class="section section-narrow">
+            <text class="section-title">解释方式</text>
+            <view class="options-group">
+              <view
+                :class="['option-item', vocabStore.meaningType === 'chinese' ? 'selected' : '']"
+                @tap="setMeaningType('chinese')"
+              >
+                <text class="option-label">中文解释</text>
+                <text v-if="vocabStore.meaningType === 'chinese'" class="check-mark">✓</text>
+              </view>
+              <view
+                :class="['option-item', vocabStore.meaningType === 'english' ? 'selected' : '']"
+                @tap="setMeaningType('english')"
+              >
+                <text class="option-label">英文解释</text>
+                <text v-if="vocabStore.meaningType === 'english'" class="check-mark">✓</text>
+              </view>
+            </view>
+          </view>
+        </scroll-view>
+      </view>
+    </view>
 
-    <view class="section">
+    <view v-if="!isNarrow" class="section">
       <text class="section-title">解释方式</text>
       <view class="options-group">
         <view
@@ -82,7 +133,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
@@ -150,10 +201,38 @@ const GROUP_CODES: Record<string, string[]> = {
 
 const GRADE_ORDER = ['三年级', '四年级', '五年级', '六年级']
 
+const NARROW_MAX = 768
+
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
 const category = ref('全部')
 const grade = ref('全部')
+const windowWidth = ref(0)
+const windowHeight = ref(0)
+
+function readWindow(): void {
+  try {
+    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number; windowHeight?: number } }
+    const info = uniAny.getWindowInfo?.()
+    const sys = uni.getSystemInfoSync()
+    const width = info?.windowWidth != null ? info.windowWidth : sys.windowWidth
+    const height = info?.windowHeight != null ? info.windowHeight : sys.windowHeight
+    windowWidth.value = Number(width) || 0
+    windowHeight.value = Number(height) || 0
+  } catch (_) {
+    windowWidth.value = 0
+    windowHeight.value = 0
+  }
+}
+
+readWindow()
+
+const isNarrow = computed(() => windowWidth.value > 0 && windowWidth.value < NARROW_MAX)
+const splitHeight = computed(() => {
+  const height = windowHeight.value > 0 ? windowHeight.value : 640
+  return Math.max(220, height - 196)
+})
+const bookScrollHeight = computed(() => splitHeight.value)
 
 const categoryOptions = computed(() => {
   const options: Array<{ key: string; label: string }> = [{ key: '全部', label: '全部' }]
@@ -272,7 +351,21 @@ function setMeaningType(type: MeaningType): void {
   })
 }
 
+onMounted(() => {
+  readWindow()
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', readWindow)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('resize', readWindow)
+  }
+})
+
 onShow(async () => {
+  readWindow()
   const loggedIn = await userStore.checkLogin()
   if (!loggedIn) {
     uni.reLaunch({ url: '/pages/login/login' })
@@ -554,5 +647,142 @@ onShow(async () => {
   border-radius: 11px;
   color: #ffffff;
   font-size: 12px;
+}
+
+.workspace {
+  display: flex;
+  flex-direction: column;
+}
+
+.workspace-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.container.is-narrow .workspace-main {
+  width: 0;
+  overflow: hidden;
+}
+
+.container.is-narrow .cat-rail {
+  flex-shrink: 0;
+}
+
+.container.is-narrow .book-pane {
+  width: 100%;
+}
+
+.container.is-narrow .book-name {
+  white-space: normal;
+}
+
+.cat-rail {
+  width: 32%;
+  margin-right: 8px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.cat-item {
+  padding: 8px 6px;
+  margin-bottom: 2px;
+  border-radius: 8px;
+}
+
+.cat-item.on {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.cat-text {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.cat-item.on .cat-text {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.grade-scroll {
+  height: 34px;
+  margin-bottom: 6px;
+  white-space: nowrap;
+}
+
+.chips-line {
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+.chips-line .chip {
+  margin-bottom: 0;
+  margin-right: 6px;
+  padding: 4px 8px;
+}
+
+.container.is-narrow {
+  padding: 8px 8px 0;
+  overflow: hidden;
+}
+
+.container.is-narrow .current-bar {
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+}
+
+.container.is-narrow .current-name {
+  font-size: 15px;
+}
+
+.container.is-narrow .workspace {
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 0;
+}
+
+.container.is-narrow .book-card,
+.container.is-narrow .book-card:nth-child(odd),
+.container.is-narrow .book-card:nth-child(even) {
+  width: 100%;
+  margin-right: 0;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+.container.is-narrow .book-desc {
+  display: none;
+}
+
+.container.is-narrow .book-count {
+  margin-bottom: 0;
+}
+
+.container.is-narrow .group {
+  margin-bottom: 8px;
+}
+
+.container.is-narrow .group-title {
+  margin-bottom: 6px;
+}
+
+.section-narrow {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  padding: 10px;
+}
+
+.section-narrow .section-title {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.section-narrow .option-item {
+  padding: 8px 10px;
+  margin-bottom: 6px;
 }
 </style>

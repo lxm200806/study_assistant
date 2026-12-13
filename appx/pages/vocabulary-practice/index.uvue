@@ -28,10 +28,10 @@
 
         <view :class="['mode-card', lastMode === 'typing' ? 'is-last' : '']" @tap="start('typing')">
           <view class="mode-top">
-            <text class="mode-name">拼读练习</text>
+            <text class="mode-name">拼写练习</text>
             <text v-if="lastMode === 'typing'" class="last-tag">上次</text>
           </view>
-          <text class="mode-desc">键盘拼写，先跟写再自测，练手写与听写，同样按记忆曲线复习。</text>
+          <text class="mode-desc">键盘拼写。按拼写分走跟写、闪记、默写或听写。</text>
           <text class="mode-go">进入 ›</text>
         </view>
       </view>

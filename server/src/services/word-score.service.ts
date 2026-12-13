@@ -227,6 +227,35 @@ export async function refreshWordScoreInTx(
   return { breakdown, todayScore }
 }
 
+/** 闪记没过：把拼写相关分数压到 60 分以下，下次从跟写开始。 */
+const SPELL_FAIL_SCORE = 50
+
+export async function dropSpellingScoreInTx(
+  tx: Tx,
+  learnerId: string,
+  wordId: string
+): Promise<void> {
+  const modes = await tx.typingModeStat.findMany({ where: { learnerId, wordId } })
+  for (let i = 0; i < modes.length; i++) {
+    const row = modes[i]
+    if (row.score <= SPELL_FAIL_SCORE) continue
+    await tx.typingModeStat.update({
+      where: { learnerId_wordId_mode: { learnerId, wordId, mode: row.mode } },
+      data: { score: SPELL_FAIL_SCORE }
+    })
+  }
+  const writing = await tx.vocabularyStat.findUnique({
+    where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } }
+  })
+  if (writing != null && writing.score > SPELL_FAIL_SCORE) {
+    await tx.vocabularyStat.update({
+      where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } },
+      data: { score: SPELL_FAIL_SCORE }
+    })
+  }
+  await refreshWordScoreInTx(tx, learnerId, wordId)
+}
+
 export interface WordScoreSnapshot {
   wordId: string
   score: number

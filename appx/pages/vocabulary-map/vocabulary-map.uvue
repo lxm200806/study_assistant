@@ -95,6 +95,43 @@
     </view>
 
     <StudentNav v-if="!userStore.isChinese" active="vocab-map" />
+
+    <view v-if="activeWord != null" class="word-mask" @tap="closeWord">
+      <view class="word-sheet" @tap.stop>
+        <view class="sheet-head">
+          <image v-if="thumbOf(activeWord.wordId).length > 0" class="sheet-icon" :src="thumbOf(activeWord.wordId)" mode="aspectFill" />
+          <view v-else class="sheet-icon empty" />
+          <view class="sheet-title">
+            <view class="word-line">
+              <text class="sheet-word">{{ displayHeadword(activeWord) }}</text>
+              <text class="speaker" @tap.stop="playWord(activeWord.word)">🔊</text>
+            </view>
+            <text v-if="activeWord.phonetic" class="sheet-phonetic">{{ activeWord.phonetic }}</text>
+            <text class="sheet-meaning">{{ activeWord.meaning }}</text>
+          </view>
+        </view>
+        <view class="sheet-scores">
+          <view class="sheet-score">
+            <text :class="['sheet-score-num', scoreClass(activeWord)]">{{ scoreText(activeWord) }}</text>
+            <text class="sheet-score-label">分数</text>
+          </view>
+          <view class="sheet-score">
+            <text class="sheet-score-num">{{ todayText(activeWord) }}</text>
+            <text class="sheet-score-label">今日</text>
+          </view>
+        </view>
+        <view class="sheet-skills">
+          <view class="sheet-skill">
+            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.recognizeScore) }}</text>
+            <text class="sheet-skill-label">认读</text>
+          </view>
+          <view class="sheet-skill">
+            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.writeScore) }}</text>
+            <text class="sheet-skill-label">拼写</text>
+          </view>
+        </view>
+      </view>
+    </view>
   </view>
 </template>
 
@@ -123,6 +160,7 @@ const query = ref('')
 const wordFilter = ref<WordFilter>('all')
 const page = ref(1)
 const thumbs = ref<Record<string, string>>({})
+const activeWord = ref<MapWordEntry | null>(null)
 
 const filterOptions: Array<{ key: WordFilter; label: string }> = [
   { key: 'all', label: '全部' },
@@ -264,18 +302,21 @@ async function switchScope(next: Scope): Promise<void> {
 }
 
 function showWord(word: MapWordEntry): void {
-  const recognize = word.recognize == null ? '未练' : `${word.recognize}/5`
-  const write = word.write == null ? '未练' : `${word.write}/5`
-  const scoreLine = word.scorePracticed
-    ? `综合 ${word.score ?? 0} 分`
-    : '还没练过'
-  const todayLine = word.todayScore != null ? `今日 ${word.todayScore} 分` : '今天未练'
-  const parts = `认读 ${word.recognizeScore ?? 0} · 拼写 ${word.writeScore ?? 0} · 拼读 ${word.typingScore ?? 0}`
-  uni.showModal({
-    title: word.word,
-    content: `${word.meaning}\n\n${scoreLine}\n${todayLine}\n${parts}\n\n认识 ${recognize}\n会写 ${write}`,
-    showCancel: false
-  })
+  activeWord.value = word
+}
+
+function closeWord(): void {
+  activeWord.value = null
+}
+
+function skillText(word: MapWordEntry, value: number | null | undefined): string {
+  if (!word.scorePracticed) return '—'
+  return String(value ?? 0)
+}
+
+function todayText(word: MapWordEntry): string {
+  if (word.todayScore == null) return '—'
+  return String(word.todayScore)
 }
 
 onShow(async () => {
@@ -625,6 +666,149 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .pager-info {
+  font-size: 12px;
+  color: #7a7d8a;
+}
+
+.word-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(26, 32, 53, 0.35);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 20;
+}
+
+.word-sheet {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.sheet-head {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.sheet-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  margin-right: 12px;
+  background-color: #f0eee9;
+  flex-shrink: 0;
+}
+
+.sheet-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.sheet-word {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #1a2035;
+}
+
+.sheet-phonetic {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: #7a7d8a;
+}
+
+.sheet-meaning {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #434b65;
+}
+
+.sheet-scores {
+  display: flex;
+  flex-direction: row;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(26, 32, 53, 0.08);
+}
+
+.sheet-score {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sheet-score-num {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: #7a7d8a;
+}
+
+.sheet-score-num.is-mastered {
+  color: #4f7a4a;
+}
+
+.sheet-score-num.is-proficient {
+  color: #0f6e6a;
+}
+
+.sheet-score-num.is-familiar {
+  color: #8a6a1f;
+}
+
+.sheet-score-num.is-understanding {
+  color: #8a5a3a;
+}
+
+.sheet-score-num.is-weak {
+  color: #a34a3a;
+}
+
+.sheet-score-label {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #7a7d8a;
+}
+
+.sheet-skills {
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  background-color: #f6f3ec;
+  border-radius: 12px;
+  padding: 10px 0;
+}
+
+.sheet-skill {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sheet-skill-num {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.sheet-skill-label {
+  margin-top: 2px;
   font-size: 12px;
   color: #7a7d8a;
 }

@@ -125,7 +125,7 @@ test('login → role selection → home → practice hub → books → nav', asy
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
   await expect(page.getByText('知语主题词汇 A1', { exact: true }).first()).toBeVisible()
 
-  await page.getByText('拼读练习', { exact: true }).first().click()
+  await page.getByText('拼写练习', { exact: true }).first().click()
   await page.waitForURL(/pages\/typing\/typing/, { timeout: 20_000 })
   await page.locator('.chip').filter({ hasText: /^5$/ }).first().click()
   await page.getByText('开始', { exact: true }).last().click()

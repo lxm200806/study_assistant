@@ -27,6 +27,7 @@ export interface TypingQueueWord {
   favorite?: boolean
   skipMastered?: boolean
   inWrongBook?: boolean
+  writeScore?: number
   practiced?: boolean
 }
 
