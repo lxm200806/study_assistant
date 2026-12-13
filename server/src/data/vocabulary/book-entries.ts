@@ -7,6 +7,8 @@ export interface BookWordEntry {
   word: string
   meaning: string
   phonetic: string
+  phoneticUk: string
+  phoneticUs: string
   englishMeaning: string
   examples: string[]
   /** 与 examples 对齐的例句条目，含中文翻译 */
@@ -187,6 +189,8 @@ export function hydrateBookWord(item: WordData): WordData {
     word: item.word.trim().toLowerCase(),
     meaning: item.meaning?.trim() || flat.meaning || item.word,
     phonetic: item.phonetic?.trim() || flat.phonetic || '',
+    phoneticUk: item.phoneticUk?.trim() || flat.phoneticUk || '',
+    phoneticUs: item.phoneticUs?.trim() || flat.phoneticUs || '',
     englishMeaning: item.englishMeaning?.trim() || flat.englishMeaning || '',
     exampleSentence: item.exampleSentence?.trim() || flat.exampleSentence || examples[0] || '',
     exampleSentences: examples.length > 1 ? examples.slice(1) : item.exampleSentences,
@@ -224,6 +228,8 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
         word,
         meaning: item.meaning || word,
         phonetic: item.phonetic || '',
+        phoneticUk: item.phoneticUk || '',
+        phoneticUs: item.phoneticUs || '',
         englishMeaning: item.englishMeaning || '',
         examples: collectExampleStrings(item),
         exampleItems: collectExampleItems(item),
@@ -251,6 +257,8 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     }
     existing.meaning = joinUnique(existing.meaning, item.meaning)
     existing.englishMeaning = joinUnique(existing.englishMeaning, item.englishMeaning, '; ')
+    if (!existing.phoneticUk && item.phoneticUk) existing.phoneticUk = item.phoneticUk
+    if (!existing.phoneticUs && item.phoneticUs) existing.phoneticUs = item.phoneticUs
     existing.tags = mergeTags(item, existing.tags)
     if (!existing.topic && (item.topics?.[0] || item.topic)) {
       existing.topic = item.topics?.[0] || item.topic

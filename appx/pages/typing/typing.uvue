@@ -109,7 +109,7 @@
           <text v-if="showEnglish && current && current.englishMeaning" class="prompt-english-text">{{ current.englishMeaning }}</text>
         </view>
         <view class="prompt-slot prompt-phonetic">
-          <text v-if="showPhonetic && current && current.phonetic" class="phonetic">{{ current.phonetic }}</text>
+          <text v-if="showPhonetic && hasPhonetics(current)" class="phonetic">{{ formatPhonetics(current) }}</text>
         </view>
         <view class="prompt-slot prompt-word">
           <TypingWordCore
@@ -210,6 +210,7 @@ import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { displayHeadword } from '@/utils/headword'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { atlasThumbUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
 import { vocabularyAPI } from '@/services/learning'
 import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'

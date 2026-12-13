@@ -67,6 +67,9 @@ export interface WordData {
   /** 可缺：瘦身后由总表 hydrate */
   meaning?: string
   phonetic?: string
+  /** 英式/美式音标；总表有拆分音标时由 hydrate 回填。 */
+  phoneticUk?: string
+  phoneticUs?: string
   englishMeaning?: string
   /** 例句。与 examples[basic] 同步；可缺，由总表补。 */
   exampleSentence?: string

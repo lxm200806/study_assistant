@@ -17,6 +17,8 @@ export interface MapWordEntry {
   wordClass?: string
   meaning: string
   phonetic?: string | null
+  phoneticUk?: string | null
+  phoneticUs?: string | null
   topic: string | null
   mastery: number
   status: MasteryStatus

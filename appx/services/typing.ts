@@ -18,6 +18,8 @@ export interface TypingQueueWord {
   word: string
   meaning: string
   phonetic?: string
+  phoneticUk?: string
+  phoneticUs?: string
   englishMeaning?: string
   example?: string
   senseKey?: string

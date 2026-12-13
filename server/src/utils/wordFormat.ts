@@ -96,6 +96,8 @@ export function formatWordForClient(word: {
   word: string
   meaning: string
   phonetic?: string | null
+  phoneticUk?: string | null
+  phoneticUs?: string | null
   englishMeaning?: string | null
   imageUrl?: string | null
   exampleSentence?: string | null
@@ -129,6 +131,8 @@ export function formatWordForClient(word: {
     word: word.word,
     meaning: word.meaning,
     phonetic: word.phonetic || '',
+    phoneticUk: word.phoneticUk || undefined,
+    phoneticUs: word.phoneticUs || undefined,
     englishMeaning: word.englishMeaning || undefined,
     image,
     visual: !!image,
@@ -168,6 +172,8 @@ export function formatBookWord(
       senseLabel?: string | null
       displayWord?: string | null
       wordClass?: string | null
+      phoneticUk?: string | null
+      phoneticUs?: string | null
     }
   },
   options?: { seed?: string; rotate?: boolean; exampleItems?: WordExample[]; topics?: string[]; cefr?: string }

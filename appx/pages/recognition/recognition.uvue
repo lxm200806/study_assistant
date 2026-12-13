@@ -53,7 +53,7 @@
           <text class="big-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
           <text class="speaker" @tap.stop="playCurrent">🔊</text>
         </view>
-        <text v-if="currentWord && currentWord.phonetic" class="phonetic">{{ currentWord.phonetic }}</text>
+        <text v-if="hasPhonetics(currentWord)" class="phonetic">{{ formatPhonetics(currentWord) }}</text>
         <text class="intro-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
         <text v-if="currentWord && currentWord.englishMeaning" class="intro-en">{{ currentWord.englishMeaning }}</text>
         <view v-if="exampleList.length > 0" class="example-list">
@@ -123,7 +123,7 @@
           <text class="big-word review-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
           <text class="speaker" @tap.stop="playCurrent">🔊</text>
         </view>
-        <text v-if="currentWord && currentWord.phonetic" class="phonetic">{{ currentWord.phonetic }}</text>
+        <text v-if="hasPhonetics(currentWord)" class="phonetic">{{ formatPhonetics(currentWord) }}</text>
         <text class="review-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
         <text v-if="currentWord && currentWord.englishMeaning" class="review-en">
           {{ currentWord.englishMeaning }}
@@ -230,6 +230,7 @@ import {
 } from '@/utils/recognition-settings'
 import { screeningAPI } from '@/services/screening'
 import { statsAPI, vocabularyAPI } from '@/services/learning'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import {
   atlasThumbUrl,

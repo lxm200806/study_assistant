@@ -121,6 +121,8 @@ type ExistingWord = {
   exampleItems: Prisma.JsonValue
   exampleSentence: string | null
   phonetic: string | null
+  phoneticUk: string | null
+  phoneticUs: string | null
   englishMeaning: string | null
   imageUrl: string | null
   contentType: string | null
@@ -180,6 +182,8 @@ function buildWordWrite(entry: BookWordEntry, word?: ExistingWord) {
     bookMeaning: canonicalBookMeaning,
     exampleItems: canonicalExampleItems as Prisma.InputJsonValue,
     phonetic: sense.phonetic || entry.phonetic,
+    phoneticUk: entry.phoneticUk || word?.phoneticUk || null,
+    phoneticUs: entry.phoneticUs || word?.phoneticUs || null,
     englishMeaning: sense.englishMeaning || entry.englishMeaning,
     exampleSentence: preferExample(entry.word, word?.exampleSentence, [
       sense.exampleSentence || '',
@@ -254,6 +258,8 @@ async function replaceBookWords(bookId: string, code: string, entries: BookWordE
         meaning: row.meaning,
         book_meaning: row.bookMeaning,
         phonetic: row.phonetic,
+        phonetic_uk: row.phoneticUk,
+        phonetic_us: row.phoneticUs,
         image_url: row.imageUrl,
         example_sentence: row.exampleSentence,
         example_items: row.exampleItems ?? null,
@@ -272,6 +278,8 @@ async function replaceBookWords(bookId: string, code: string, entries: BookWordE
          meaning = x.meaning,
          book_meaning = x.book_meaning,
          phonetic = x.phonetic,
+         phonetic_uk = x.phonetic_uk,
+         phonetic_us = x.phonetic_us,
          image_url = x.image_url,
          example_sentence = x.example_sentence,
          example_items = x.example_items,
@@ -288,6 +296,8 @@ async function replaceBookWords(bookId: string, code: string, entries: BookWordE
          meaning text,
          book_meaning text,
          phonetic text,
+         phonetic_uk text,
+         phonetic_us text,
          image_url text,
          example_sentence text,
          example_items jsonb,

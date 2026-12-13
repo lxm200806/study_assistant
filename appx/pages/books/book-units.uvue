@@ -34,7 +34,7 @@
             <view v-for="word in wordsOf(unit.id)" :key="word.id" class="word-row">
               <view class="word-main">
                 <text class="word">{{ displayHeadword(word) }}</text>
-                <text v-if="word.phonetic" class="phonetic">{{ word.phonetic }}</text>
+                <text v-if="hasPhonetics(word)" class="phonetic">{{ formatPhonetics(word) }}</text>
               </view>
               <text class="meaning">{{ word.meaning }}</text>
             </view>
@@ -53,6 +53,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
 import { displayHeadword } from '@/utils/headword'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import type { BookUnitData, BookUnitsData, Vocabulary } from '@/types/learning'
 
 const userStore = useUserStore()

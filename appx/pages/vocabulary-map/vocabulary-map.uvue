@@ -105,7 +105,7 @@
                 <text class="word-text">{{ displayHeadword(word) }}</text>
                 <text class="speaker" @tap.stop="playWord(word.word)">🔊</text>
               </view>
-              <text v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</text>
+              <text v-if="hasPhonetics(word)" class="word-phonetic">{{ formatPhonetics(word) }}</text>
               <text class="word-meaning">{{ word.meaning }}</text>
             </view>
             <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
@@ -132,7 +132,7 @@
               <text class="sheet-word">{{ displayHeadword(activeWord) }}</text>
               <text class="speaker" @tap.stop="playWord(activeWord.word)">🔊</text>
             </view>
-            <text v-if="activeWord.phonetic" class="sheet-phonetic">{{ activeWord.phonetic }}</text>
+            <text v-if="hasPhonetics(activeWord)" class="sheet-phonetic">{{ formatPhonetics(activeWord) }}</text>
             <text class="sheet-meaning">{{ activeWord.meaning }}</text>
           </view>
         </view>
@@ -170,6 +170,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { type MapWordEntry, type VocabularyMapData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { getAtlasThumbUrl } from '@/utils/wordAtlas'
 import { isTtsSupported, speakTts, unlockTtsPlayback } from '@/platform/tts'
 

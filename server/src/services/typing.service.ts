@@ -193,7 +193,10 @@ function toTypingWord(
     senseLabel: formatted.senseLabel,
     display: formatted.display,
     wordClass: formatted.wordClass,
-    ...mergeLexical(lexicalFrom(word)),
+    ...mergeLexical(lexicalFrom(word), {
+      phoneticUk: formatted.phoneticUk,
+      phoneticUs: formatted.phoneticUs
+    }),
     ...flags,
     ...(meta
       ? {

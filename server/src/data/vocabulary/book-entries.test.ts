@@ -17,11 +17,31 @@ const appleSense: GlobalSense = {
   origin: 'test'
 }
 
+const pairSense: GlobalSense = {
+  meanings: [
+    {
+      pos: 'adv.',
+      meaning: { zh: '不', en: 'used to give a negative answer' },
+      sentences: [{ en: 'No, I am not hungry.', zh: '不，我不饿。', role: 'basic' }]
+    }
+  ],
+  phonetic: { uk: '/nəʊ/', us: '/noʊ/' },
+  topic: 'daily',
+  level: 'A1',
+  status: 'llm',
+  origin: 'test'
+}
+
 vi.mock('./senses', async importOriginal => {
   const actual = await importOriginal<typeof import('./senses')>()
   return {
     ...actual,
-    lookupSense: (word: string) => (word.trim().toLowerCase() === 'apple' ? appleSense : undefined)
+    lookupSense: (word: string) => {
+      const key = word.trim().toLowerCase()
+      if (key === 'apple') return appleSense
+      if (key === 'zzno') return pairSense
+      return undefined
+    }
   }
 })
 
@@ -104,6 +124,13 @@ describe('collectBookWordEntries', () => {
     const porcelain = collectBookWordEntries([{ word: 'china' }])
     expect(porcelain[0].display).toBe('')
     expect(porcelain[0].wordClass).toBe('')
+  })
+
+  it('carries UK/US phonetics from the lexicon into book entries', () => {
+    const rows = collectBookWordEntries([{ word: 'zzno' }])
+    expect(rows[0].phonetic).toBe('/nəʊ/')
+    expect(rows[0].phoneticUk).toBe('/nəʊ/')
+    expect(rows[0].phoneticUs).toBe('/noʊ/')
   })
 
   it('keeps different spellings apart', () => {

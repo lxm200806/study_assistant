@@ -65,6 +65,8 @@ export interface Vocabulary {
   word: string
   meaning: string
   phonetic?: string
+  phoneticUk?: string
+  phoneticUs?: string
   englishMeaning?: string
   example?: string
   examples?: string[]

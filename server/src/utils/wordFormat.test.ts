@@ -27,6 +27,22 @@ describe('example rotation', () => {
     expect(formatted.example).toBe('She is able to ride a bike.')
   })
 
+  it('exposes British and American phonetics', () => {
+    const formatted = formatBookWord({
+      word: {
+        id: '3',
+        word: 'no',
+        meaning: '不',
+        phonetic: '/nəʊ/',
+        phoneticUk: '/nəʊ/',
+        phoneticUs: '/noʊ/'
+      }
+    })
+    expect(formatted.phonetic).toBe('/nəʊ/')
+    expect(formatted.phoneticUk).toBe('/nəʊ/')
+    expect(formatted.phoneticUs).toBe('/noʊ/')
+  })
+
   it('uses the book example override in catalog mode', () => {
     const formatted = formatBookWord({
       exampleItems: [
