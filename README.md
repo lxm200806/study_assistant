@@ -174,14 +174,7 @@ npm run gen:api   # 根目录执行：导出 OpenAPI，生成 src/types/api-gene
 cp .env.prod.example .env.prod
 ```
 
-启动生产栈（首次部署建议 `SKIP_BACKUP=1 ./release.sh`）：
-
-```bash
-./release.sh
-```
-
-日常发布用 `./release.sh`（备份 → 拉代码 → 构建/拉镜像 → 重启 → 健康检查）；
-没有 git 的快照部署用 `SKIP_GIT=1 ./release.sh`，本地打包上传用 `./release_zip_scp.sh`。
+开发机发布到服务器：先 `cli publish web --project appx`，再 `./publish_remote.sh`（默认 `192.168.31.42`）。镜像在开发机打好后传到服务器启动，服务器不需要源码。
 详见 [deploy/README.md](deploy/README.md)。
 
 测试/本地环境使用 `docker-compose.test.yml`（独立 project `study_assistant_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `study_assistant_prod`、Web 80），两套容器、volume 和端口互不共享。

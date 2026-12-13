@@ -225,7 +225,7 @@ npm run gen:api
 
 ```bash
 cp .env.prod.example .env.prod
-SKIP_BACKUP=1 ./release.sh
+./publish_remote.sh
 ```
 
 容器包括 Nginx Web、Express API 和 PostgreSQL。详细说明见 `deploy/README.md`。

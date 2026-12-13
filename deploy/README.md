@@ -8,17 +8,13 @@
 ## 快速开始
 
 ```bash
-# 1. 把项目放到服务器（git clone 或 scp 整个目录均可）
-git clone https://github.com/lxm200806/study_assistant.git
-cd study_assistant
+# 1. 服务器只放环境文件（已有则不要覆盖）
+#    mkdir -p /home/lixm/study_assistant
+#    cp .env.prod.example /home/lixm/study_assistant/.env.prod
 
-# 2. 配置环境变量
-cp .env.prod.example .env.prod
-nano .env.prod   # 改密码、JWT、百炼 Key、讯飞 Key 等
-
-# 3. 首次部署（构建在 Docker 内完成；后续发布用 ./release.sh）
-chmod +x release.sh
-SKIP_BACKUP=1 ./release.sh
+# 2. 开发机打网页包并发布镜像
+cli publish web --project appx
+./publish_remote.sh
 ```
 
 浏览器访问：`http://服务器IP`（默认 80 端口）
@@ -27,67 +23,29 @@ SKIP_BACKUP=1 ./release.sh
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
 > 否则 Prisma 会把连接串解析错。
 
-## 一键发布（推荐）
+## 发布
 
-首次部署完成后，日常发布只需在服务器执行：
-
-```bash
-./release.sh
-```
-
-如果服务器上的项目是代码快照（没有 `.git`），用：
+只在开发机执行 `./publish_remote.sh`。它会在本机打出 API 镜像和网页镜像，传到服务器后 `docker load` 并启动。服务器不拉代码、不编译。
 
 ```bash
-SKIP_GIT=1 ./release.sh
+cli publish web --project appx
+./publish_remote.sh
 ```
 
-它会依次：备份数据库（`backups/`，默认保留最近 10 份）→ `git pull --ff-only` →
-构建并重启容器 → 等待 API `/ready` 和 Web 健康检查通过。失败时打印容器状态与日志。
+数据库容器已在运行时，脚本会先在服务器上做一份 `pg_dump`。网页包不存在时脚本会停住。首次启动 API 仍要等词书初始化，可能 10–30 分钟。
 
-常用参数：
-
-| 变量 | 说明 |
-| --- | --- |
-| `SKIP_GIT=1` | 代码已手动更新 / 当前目录不是 git 仓库 |
-| `SKIP_BACKUP=1` | 跳过数据库备份 |
-| `RELEASE_MODE=pull` | 拉 CI 预构建镜像而不是本地构建（需先 `docker login ghcr.io`） |
-| `HEALTH_TIMEOUT=1800` | 等待 `/ready` 的秒数；首次部署词书初始化/重同步可能 20–30 分钟 |
-| `BACKUP_KEEP=10` | 保留的备份份数 |
-
-示例：
-
-```bash
-RELEASE_MODE=pull ./release.sh
-SKIP_BACKUP=1 ./release.sh
-# 服务器不能访问 GitHub 时：只用 CI 镜像发布
-SKIP_GIT=1 RELEASE_MODE=pull ./release.sh
-```
-
-> 首次部署也可以直接用 `./release.sh`，但 `/ready` 需要等词书初始化（约 10–30 分钟，视服务器性能）才会通过。
-
-## 本地打包上传（无 git 快照）
-
-如果服务器上只有代码快照，没有 `.git`，可以在**本地仓库根目录**打包并上传：
-
-```bash
-./release_zip_scp.sh                     # 打包 + 上传 + 远程解压
-RUN_RELEASE=1 ./release_zip_scp.sh       # 解压后继续执行 SKIP_GIT=1 ./release.sh
-PACKAGE_ONLY=1 ./release_zip_scp.sh      # 只打包，不上传（包在 logs/）
-```
-
-脚本顶部/环境变量可配置：
+可用环境变量覆盖目标：
 
 ```bash
 REMOTE_HOST=192.168.31.42
 REMOTE_USER=lixm
 REMOTE_DIR=/home/lixm/study_assistant
-REMOTE_TMP=/home/lixm
+SSH_PORT=22
 ```
 
 - `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
-- 上传包不包含 `.env.prod`、`server/.env`、`logs`、`node_modules`、`backups`；远程解压不会覆盖服务器上的 `.env.prod` 和数据库 volume。
-- 解压会覆盖同名文件，但不会删除仓库中已删除的旧文件；需要严格同步时使用 git/rsync。
-- 默认上传后删除本地和远程临时包；`KEEP_LOCAL_ARCHIVE=1` / `KEEP_REMOTE_ARCHIVE=1` 可保留。
+- 上传的是 API 镜像、网页镜像和 `docker-compose.prod.yml`。不上传源码、`.env.prod`、图鉴和音频。
+- 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
 ## 架构
 
@@ -108,11 +66,11 @@ REMOTE_TMP=/home/lixm
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
 | 其他端口 | API `3005`、H5 `5173`（宿主机进程） | Web `80`（`HTTP_PORT`）；API `3004`、Redis `6379` 仅内网 |
 | 数据库 volume | 自动前缀 `study_assistant_test_postgres_data` | 显式固定沿用现有 `study_assistant_postgres_data` 等 |
-| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | `./release.sh` / `docker compose -f docker-compose.prod.yml ...` |
+| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | 开发机 `./publish_remote.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
 - 线上 volume 用 `name:` 固定为旧名称，切换 project 时不会创建空库；测试环境 volume 自动带 `study_assistant_test_` 前缀
-- 首次从旧版无前缀容器升级时，`release.sh` 会先备份，再移除旧容器（**保留数据卷**），然后启动 `prod-*` 新容器
+- 线上容器名使用 `prod-` 前缀。数据卷名称固定，换发布方式不会清空数据库。
 - 两套 YAML 现在使用不同的 project/network/volume，端口也不重叠，可以在同一台机器并存
 - 测试环境不需要 Docker API/Web，API/H5 仍由 `scripts/dev.mjs` 在宿主机启动
 
@@ -169,23 +127,17 @@ Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础�
 
 ## 更新版本
 
-推荐：
+在开发机执行：
 
 ```bash
-./release.sh
-```
-
-手动方式（不使用 release 脚本）：
-
-```bash
-git pull
-docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+cli publish web --project appx
+./publish_remote.sh
 ```
 
 ## GitHub Actions 自动构建镜像（可选）
 
 推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
-Web 镜像在装有 HBuilderX 的本机构建：先 `cli publish web --project appx`，产物在 `appx/unpackage/dist/build/web`，再 `docker build -f deploy/web/Dockerfile .`。`appx/manifest.json` 的 `appid` 为空时，这条 publish 会失败，目录不存在时 Docker 构建也会失败，不会回退到旧的 `src` 构建。
+开发机先 `cli publish web --project appx`，再 `./publish_remote.sh`。脚本在本机打出 API 镜像和网页镜像，传到服务器后只加载并启动。
 
 服务器拉取预构建镜像（无需本地 build）：
 

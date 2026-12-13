@@ -135,9 +135,7 @@ The README's pre-commit verification is: backend `npm run test` + `npm run build
 
 ```bash
 cp .env.prod.example .env.prod
-SKIP_BACKUP=1 ./release.sh   # first deploy; subsequent releases: ./release.sh
-# equivalent:
-docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+./publish_remote.sh   # dev machine: build images, ship to the server, start containers
 docker compose -f docker-compose.prod.yml logs -f
 ```
 
