@@ -164,6 +164,12 @@ export const bookMapQuerySchema = z.object({
   type: wordTypeSchema.optional()
 })
 
+export const bookMapPageQuerySchema = z.object({
+  page: z.coerce.number().int().min(1).max(10_000).default(1),
+  filter: z.enum(['all', 'new', 'learning', 'mastered']).default('all'),
+  q: z.string().trim().max(64).optional()
+})
+
 export const screeningSkillSchema = z.enum(['reading', 'typing'])
 
 export const screeningQueueQuerySchema = z.object({
@@ -514,6 +520,7 @@ export type RefreshBody = z.infer<typeof refreshBodySchema>
 export type SetActiveStudentBody = z.infer<typeof setActiveStudentBodySchema>
 export type BookSessionQuery = z.infer<typeof bookSessionQuerySchema>
 export type BookMapQuery = z.infer<typeof bookMapQuerySchema>
+export type BookMapPageQuery = z.infer<typeof bookMapPageQuerySchema>
 export type TypingQueueQuery = z.infer<typeof typingQueueQuerySchema>
 export type ScreeningQueueQuery = z.infer<typeof screeningQueueQuerySchema>
 export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>

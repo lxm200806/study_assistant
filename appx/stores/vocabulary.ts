@@ -246,10 +246,16 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     return true
   }
 
-  async function loadBookMap(bookCode?: string, trainingType?: string): Promise<void> {
+  async function loadBookMap(
+    bookCode?: string,
+    trainingType?: string,
+    list?: { page: number; filter: string; q: string }
+  ): Promise<void> {
     const code = bookCode != null && bookCode.length > 0 ? bookCode : currentBookCode.value
     if (code.length === 0) return
-    const result = await statsAPI.bookMap(code, trainingType)
+    const result = list
+      ? await statsAPI.bookMapPage(code, list)
+      : await statsAPI.bookMap(code, trainingType)
     bookMapData.value = result.data ?? null
   }
 

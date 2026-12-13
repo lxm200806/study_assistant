@@ -6,10 +6,11 @@ import {
   getStatsHandler,
   getWordScoresHandler
 } from '../controllers/vocabulary.controller'
-import { getBookMapHandler, getGlobalMapHandler, getMineMapHandler } from '../controllers/stats.controller'
+import { getBookMapHandler, getBookMapPageHandler, getGlobalMapHandler, getMineMapHandler } from '../controllers/stats.controller'
 import { authMiddleware } from '../middleware/auth'
 import { validateParams, validateQuery } from '../validation/validate'
 import {
+  bookMapPageQuerySchema,
   bookMapQuerySchema,
   globalMapQuerySchema,
   idParamsSchema,
@@ -25,6 +26,7 @@ router.get('/', authMiddleware, validateQuery(vocabListQuerySchema), getVocabula
 router.get('/random', authMiddleware, validateQuery(randomCountQuerySchema), getRandomWordsHandler)
 router.get('/stats', authMiddleware, getStatsHandler)
 router.get('/scores', authMiddleware, validateQuery(wordScoresQuerySchema), getWordScoresHandler)
+router.get('/maps/book/:code/page', authMiddleware, validateQuery(bookMapPageQuerySchema), getBookMapPageHandler)
 router.get('/maps/book/:code', authMiddleware, validateQuery(bookMapQuerySchema), getBookMapHandler)
 router.get('/maps/mine', authMiddleware, getMineMapHandler)
 router.get('/maps/global', authMiddleware, validateQuery(globalMapQuerySchema), getGlobalMapHandler)

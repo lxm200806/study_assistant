@@ -186,6 +186,8 @@ const query = ref('')
 const wordFilter = ref<WordFilter>('all')
 const themeId = ref('all')
 const page = ref(1)
+let bookSeq = 0
+let searchTimer: ReturnType<typeof setTimeout> | null = null
 const thumbs = ref<Record<string, string>>({})
 const activeWord = ref<MapWordEntry | null>(null)
 
@@ -226,6 +228,19 @@ const bookTotal = computed(() => {
 })
 
 const tally = computed(() => {
+  if (scope.value === 'book') {
+    const summary = mapData.value?.summary
+    const learning = summary?.learning ?? 0
+    const mastered = summary?.mastered ?? 0
+    const fresh = summary?.unpracticed ?? 0
+    return {
+      learning,
+      mastered,
+      fresh,
+      learned: learning + mastered,
+      coverage: summary?.coverageRate ?? 0
+    }
+  }
   const words = scopeWords.value
   let learning = 0
   let mastered = 0
@@ -242,6 +257,7 @@ const tally = computed(() => {
 
 const filteredWords = computed<MapWordEntry[]>(() => {
   if (mapData.value == null) return []
+  if (scope.value === 'book') return mapData.value.words
   const q = query.value.trim().toLowerCase()
   return scopeWords.value.filter((word: MapWordEntry) => {
     const practiced = isPracticed(word)
@@ -257,13 +273,17 @@ const filteredWords = computed<MapWordEntry[]>(() => {
   })
 })
 
-const pageCount = computed(() => Math.max(1, Math.ceil(filteredWords.value.length / PAGE_SIZE)))
+const pageCount = computed(() => {
+  const total = scope.value === 'book' ? (mapData.value?.matchCount ?? 0) : filteredWords.value.length
+  return Math.max(1, Math.ceil(total / PAGE_SIZE))
+})
 const pagedWords = computed(() => {
+  if (scope.value === 'book') return filteredWords.value
   const start = (page.value - 1) * PAGE_SIZE
   return filteredWords.value.slice(start, start + PAGE_SIZE)
 })
 const resultLabel = computed(() => {
-  const total = filteredWords.value.length
+  const total = scope.value === 'book' ? (mapData.value?.matchCount ?? 0) : filteredWords.value.length
   if (total === 0) return '0 个结果'
   const start = (page.value - 1) * PAGE_SIZE + 1
   const end = Math.min(page.value * PAGE_SIZE, total)
@@ -309,19 +329,49 @@ function scoreClass(word: MapWordEntry): string {
   return 'is-weak'
 }
 
-function goPage(next: number): void {
+async function goPage(next: number): Promise<void> {
   if (next < 1 || next > pageCount.value) return
   page.value = next
+  if (scope.value === 'book') await loadBookSlice(false)
   uni.pageScrollTo({ scrollTop: 0, duration: 200 })
 }
 
+async function loadBookSlice(reset: boolean): Promise<void> {
+  if (scope.value !== 'book') return
+  if (reset) page.value = 1
+  const seq = ++bookSeq
+  const blocking = vocabStore.bookMapData == null
+  if (blocking) {
+    loading.value = true
+    loadError.value = ''
+  }
+  try {
+    await vocabStore.loadBookMap(vocabStore.currentBookCode, undefined, {
+      page: page.value,
+      filter: wordFilter.value,
+      q: query.value.trim()
+    })
+    if (seq !== bookSeq) return
+    if (vocabStore.bookMapData == null) loadError.value = '词汇数据加载失败，请确认已选择角色'
+    else loadError.value = ''
+  } catch (error) {
+    if (seq !== bookSeq) return
+    loadError.value = errorMessage(error, '词汇数据加载失败')
+  } finally {
+    if (seq === bookSeq) loading.value = false
+  }
+}
+
 async function loadMap(): Promise<void> {
+  if (scope.value === 'book') {
+    await loadBookSlice(true)
+    return
+  }
   loading.value = true
   loadError.value = ''
   page.value = 1
   try {
-    if (scope.value === 'mine') await vocabStore.loadMineMap()
-    else await vocabStore.loadBookMap(vocabStore.currentBookCode)
+    await vocabStore.loadMineMap()
     if (themeId.value !== 'all' && !themeOptions.value.some(item => item.id === themeId.value)) {
       themeId.value = 'all'
     }
@@ -337,6 +387,10 @@ async function switchScope(next: Scope): Promise<void> {
   if (scope.value === next) return
   scope.value = next
   themeId.value = 'all'
+  if (searchTimer != null) {
+    clearTimeout(searchTimer)
+    searchTimer = null
+  }
   if (next === 'mine' && wordFilter.value === 'new') wordFilter.value = 'all'
   await loadMap()
 }
@@ -368,9 +422,18 @@ onShow(async () => {
 })
 
 watch(query, () => {
-  page.value = 1
+  if (scope.value !== 'book') {
+    page.value = 1
+    return
+  }
+  if (searchTimer != null) clearTimeout(searchTimer)
+  searchTimer = setTimeout(() => { void loadBookSlice(true) }, 300)
 })
 watch(wordFilter, () => {
+  if (scope.value === 'book') {
+    void loadBookSlice(true)
+    return
+  }
   page.value = 1
 })
 watch(themeId, () => {

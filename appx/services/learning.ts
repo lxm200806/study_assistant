@@ -135,6 +135,14 @@ export const statsAPI = {
     )
   },
 
+  bookMapPage(code: string, opts: { page: number; filter: string; q: string }): Promise<ApiResponse<VocabularyMapData>> {
+    const query = buildQuery({ page: opts.page, filter: opts.filter, q: opts.q })
+    return request<VocabularyMapData>(
+      `/vocab/maps/book/${encodeURIComponent(code)}/page${query.length > 0 ? `?${query}` : ''}`,
+      'GET'
+    )
+  },
+
   mineMap(): Promise<ApiResponse<VocabularyMapData>> {
     return request<VocabularyMapData>('/vocab/maps/mine', 'GET')
   },

@@ -49,6 +49,8 @@ export interface VocabularyMapData {
   summary: MapSummary
   scoreSummary?: MapScoreSummary
   themes?: Array<{ id: string; label: string }>
+  /** 本书当前筛选命中的词数；足迹不返回。 */
+  matchCount?: number
   words: MapWordEntry[]
   weakestTopics?: string[]
 }
