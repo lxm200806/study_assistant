@@ -41,9 +41,21 @@ export const disableTwoFactorBodySchema = z.object({
   password: z.string().min(1, '请输入密码').max(200)
 })
 
+const mainlandPhoneSchema = z.string().trim().regex(/^1[3-9]\d{9}$/, '请输入正确的手机号')
+
+export const smsSendBodySchema = z.object({
+  phone: mainlandPhoneSchema
+})
+
+export const usernameCheckBodySchema = z.object({
+  username: z.string().trim().min(1, '请输入用户名').max(64, '用户名过长')
+})
+
 export const registerBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
-  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长')
+  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
 })
 
 export const changePasswordBodySchema = z.object({

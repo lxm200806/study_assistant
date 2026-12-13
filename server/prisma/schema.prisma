@@ -19,6 +19,7 @@ model User {
   paymentRefunds   PaymentRefund[]
   pushTokens       PushToken[]
   wxOpenId         String?         @unique @map("wx_open_id")
+  phone            String?         @unique
   hasOnboarded     Boolean         @default(false) @map("has_onboarded")
   activeSubject    String          @default("english") @map("active_subject")
   displayName      String?         @map("display_name")

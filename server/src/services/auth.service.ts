@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { hashPassword, comparePassword } from '../utils/password'
 import { LoginDto, RegisterDto, TokenResponse } from '../types'
+import { assertRegisterSms } from './sms.service'
 import { ensureActiveLearner, setActiveLearner, type LearnerSummary } from './family.service'
 import { isProduction } from '../config/env'
 import {
@@ -73,12 +74,20 @@ export async function register(
     throw new Error('Username already exists')
   }
 
+  const phoneTaken = await prisma.user.findUnique({
+    where: { phone: dto.phone },
+    select: { id: true }
+  })
+  if (phoneTaken) throw new Error('这个手机号已经注册')
+
+  const phone = await assertRegisterSms(dto.phone, dto.code)
   const passwordHash = await hashPassword(dto.password)
 
   const user = await prisma.user.create({
     data: {
       username: dto.username,
       passwordHash,
+      phone,
       isAdmin: false,
       activeRole: 'parent',
       displayName: dto.username

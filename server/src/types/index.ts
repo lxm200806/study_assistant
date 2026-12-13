@@ -9,6 +9,8 @@ export interface LoginDto {
 export interface RegisterDto {
   username: string
   password: string
+  phone: string
+  code: string
 }
 
 export interface PracticeDto {
@@ -72,6 +74,8 @@ export interface Vocabulary {
   word: string
   meaning: string
   phonetic: string
+  phoneticUk?: string
+  phoneticUs?: string
   image?: string
   visual?: boolean
   example?: string

@@ -1,5 +1,7 @@
 import { Request, Response } from 'express'
 import { register, login, refreshToken, getProfile, completeOnboarding, wechatLoginStub, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { checkRegisterUsername, sendRegisterSms } from '../services/sms.service'
+import { RegisterWaitError } from '../services/register-throttle'
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
 import { listSessions, revokeAllSessions, revokeSession, type SessionContext } from '../services/auth-session.service'
 import { deleteAccount, exportAccount } from '../services/account.service'
@@ -17,15 +19,33 @@ async function invalidateLearnerCache(req: Request): Promise<void> {
   await Promise.all([dropSessionCache(req.sessionId), dropUserCache(req.userId)])
 }
 
+function waitBody(error: unknown) {
+  if (!(error instanceof RegisterWaitError)) return {}
+  return { waitMs: error.waitMs, tomorrow: error.tomorrow }
+}
+
+export async function checkUsernameHandler(req: Request, res: Response) {
+  try {
+    const data = await checkRegisterUsername(req.body.username, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
+export async function sendSmsHandler(req: Request, res: Response) {
+  try {
+    const data = await sendRegisterSms(req.body.phone, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
 export async function registerHandler(req: Request, res: Response) {
   try {
-    const { username, password } = req.body
-
-    if (!username || !password) {
-      return res.status(400).json({ error: 'Username and password are required' })
-    }
-
-    const result = await register({ username, password }, sessionContext(req))
+    const { username, password, phone, code } = req.body
+    const result = await register({ username, password, phone, code }, sessionContext(req))
     res.status(201).json(result)
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })

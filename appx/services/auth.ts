@@ -19,8 +19,16 @@ export const authAPI = {
     return requestDirect<TokenResponse>('/auth/login', 'POST', body)
   },
 
-  register(username: string, password: string): Promise<TokenResponse> {
-    return requestDirect<TokenResponse>('/auth/register', 'POST', { username, password })
+  checkUsername(username: string): Promise<ApiResponse<{ available: boolean; cooldownMs: number; tomorrow: boolean }>> {
+    return requestDirect('/auth/username/check', 'POST', { username })
+  },
+
+  sendSms(phone: string): Promise<ApiResponse<{ cooldownMs: number; tomorrow: boolean }>> {
+    return requestDirect('/auth/sms/send', 'POST', { phone })
+  },
+
+  register(username: string, password: string, phone: string, code: string): Promise<TokenResponse> {
+    return requestDirect<TokenResponse>('/auth/register', 'POST', { username, password, phone, code })
   },
 
   profile(): Promise<ApiResponse<AuthUser>> {

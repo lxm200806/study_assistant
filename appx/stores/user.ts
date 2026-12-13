@@ -230,9 +230,9 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
-  async function register(user: string, password: string): Promise<void> {
+  async function register(user: string, password: string, phone: string, code: string): Promise<void> {
     try {
-      const result = await authAPI.register(user, password)
+      const result = await authAPI.register(user, password, phone, code)
       if (result.accessToken != null && result.accessToken.length > 0) {
         saveTokenPair(result.accessToken, result.refreshToken)
         clearRoleChosen()

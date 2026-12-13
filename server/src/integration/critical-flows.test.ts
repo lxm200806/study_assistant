@@ -153,15 +153,25 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     }
   }, 60_000)
 
+  async function registerAccount(username: string, password = 'TestPass123!') {
+    const phone = `138${String(Math.floor(Math.random() * 1e8)).padStart(8, '0')}`
+    const sent = await api.post('/api/auth/sms/send').send({ phone })
+    expect(sent.status).toBe(200)
+    return api.post('/api/auth/register').send({
+      username,
+      password,
+      phone,
+      code: sent.body.data.debugCode
+    })
+  }
+
   function authed(req: request.Test) {
     return req.set('Authorization', `Bearer ${accessToken}`)
   }
 
   it('registers, logs in and refreshes tokens', async () => {
     const username = `it_user_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
     expect(registered.body.accessToken).toBeTruthy()
     expect(registered.body.refreshToken).toBeTruthy()
@@ -937,9 +947,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(lockedSession.status).toBe(403)
 
     const username = `no_learner_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     const noLearner = await api
       .get(`/api/books/${bookCode}/session`)
       .set('Authorization', `Bearer ${registered.body.accessToken}`)
@@ -990,9 +998,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
   it('rotates refresh tokens and revokes device sessions', async () => {
     const username = `session_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
 
     const rotated = await api.post('/api/auth/refresh').send({
@@ -1158,9 +1164,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
   it('exports and deletes an account', async () => {
     const username = `delete_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
     const token = registered.body.accessToken as string
 

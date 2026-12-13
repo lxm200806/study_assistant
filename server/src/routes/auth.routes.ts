@@ -1,6 +1,8 @@
 import { Router } from 'express'
 import {
   registerHandler,
+  sendSmsHandler,
+  checkUsernameHandler,
   loginHandler,
   refreshHandler,
   profileHandler,
@@ -36,6 +38,8 @@ import {
   onboardBodySchema,
   refreshBodySchema,
   registerBodySchema,
+  smsSendBodySchema,
+  usernameCheckBodySchema,
   roleBodySchema,
   setActiveStudentBodySchema,
   studentNameBodySchema,
@@ -56,6 +60,10 @@ const loginLimit = rateLimit({
 const refreshLimit = rateLimit({ ...RATE_LIMITS.authRefresh, keyPrefix: 'auth-refresh' })
 const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-password' })
 
+const smsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-sms' })
+
+router.post('/username/check', validateBody(usernameCheckBodySchema), checkUsernameHandler)
+router.post('/sms/send', smsLimit, validateBody(smsSendBodySchema), sendSmsHandler)
 router.post('/register', registerLimit, validateBody(registerBodySchema), registerHandler)
 router.post('/login', loginLimit, validateBody(credentialsBodySchema), loginHandler)
 router.post('/refresh', refreshLimit, validateBody(refreshBodySchema), refreshHandler)
