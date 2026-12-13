@@ -535,22 +535,6 @@ export const historyResponseSchema = z.object({
   data: z.array(trainingHistoryItemSchema)
 })
 
-export const quizWordsResponseSchema = z.object({
-  success: z.literal(true),
-  data: z.array(bookWordSchema)
-})
-
-export const quizSubmitResponseSchema = z.object({
-  success: z.literal(true),
-  data: z.object({
-    bookCode: z.string(),
-    total: z.number(),
-    correct: z.number(),
-    accuracy: z.number(),
-    wrongCount: z.number()
-  })
-})
-
 export const typingSummaryResponseSchema = z.object({
   success: z.literal(true),
   data: z.object({

@@ -135,17 +135,6 @@ test('login → role selection → home → practice hub → books → nav', asy
 
   await page.getByText('返回词汇练习', { exact: true }).click()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
-  await page.locator('.student-nav .nav-label').filter({ hasText: /^更多$/ }).click()
-  await page.getByText('阶段小测', { exact: true }).click()
-  await page.waitForURL(/pages\/quiz\/quiz/, { timeout: 20_000 })
-  await page.getByText('开始测验', { exact: true }).click()
-  await expect(page.locator('.option').first()).toBeVisible({ timeout: 20_000 })
-  await page.locator('.option').first().click()
-  await page.getByText('结束', { exact: true }).click()
-  await expect(page.getByText('测验完成', { exact: true })).toBeVisible({ timeout: 20_000 })
-
-  await page.getByText('返回首页', { exact: true }).click()
-  await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 
   await page.setViewportSize({ width: 1280, height: 800 })
   await page.waitForTimeout(800)

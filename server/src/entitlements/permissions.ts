@@ -6,7 +6,6 @@ export const PERMISSIONS = {
   ENGLISH_WRITING: 'english.writing',
   ENGLISH_TYPING: 'english.typing',
   ENGLISH_ARTICLE: 'english.article',
-  ENGLISH_QUIZ: 'english.quiz',
   ENGLISH_GAMES: 'english.games',
   CHINESE_COURSES: 'chinese.courses',
   CHINESE_DICTATION: 'chinese.dictation',
@@ -91,14 +90,6 @@ export const PERMISSIONS_CATALOG: PermissionDefinition[] = [
     groupKey: 'english.features',
     kind: 'access',
     description: '短文/文章逐句练习'
-  },
-  {
-    key: PERMISSIONS.ENGLISH_QUIZ,
-    name: '英语阶段小测',
-    subject: 'english',
-    groupKey: 'english.features',
-    kind: 'access',
-    description: '阶段测验与结果'
   },
   {
     key: PERMISSIONS.ENGLISH_GAMES,
@@ -245,8 +236,7 @@ const FREE_ENGLISH_PERMISSIONS: PlanPermissionSeed[] = [
   { key: PERMISSIONS.ENGLISH_RECOGNITION },
   { key: PERMISSIONS.ENGLISH_WRITING },
   { key: PERMISSIONS.ENGLISH_TYPING },
-  { key: PERMISSIONS.ENGLISH_ARTICLE },
-  { key: PERMISSIONS.ENGLISH_QUIZ }
+  { key: PERMISSIONS.ENGLISH_ARTICLE }
 ]
 
 const CHINESE_PERMISSIONS: PlanPermissionSeed[] = [

@@ -1422,6 +1422,7 @@ export interface paths {
                     limit?: number;
                     offset?: number | null;
                     search?: string;
+                    ids?: string;
                 };
                 header?: never;
                 path?: never;
@@ -1773,99 +1774,6 @@ export interface paths {
         };
         put?: never;
         post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/training/quiz/words": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** 测验题目 */
-        get: {
-            parameters: {
-                query: {
-                    bookCode: string;
-                    count?: number;
-                };
-                header?: never;
-                path?: never;
-                cookie?: never;
-            };
-            requestBody?: never;
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["QuizWordsResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/training/quiz/submit": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** 提交测验 */
-        post: {
-            parameters: {
-                query?: never;
-                header?: never;
-                path?: never;
-                cookie?: never;
-            };
-            requestBody?: {
-                content: {
-                    "application/json": components["schemas"]["QuizSubmitBody"];
-                };
-            };
-            responses: {
-                /** @description 成功 */
-                200: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content: {
-                        "application/json": components["schemas"]["QuizSubmitResponse"];
-                    };
-                };
-                /** @description 请求参数不正确 */
-                400: {
-                    headers: {
-                        [name: string]: unknown;
-                    };
-                    content?: never;
-                };
-            };
-        };
         delete?: never;
         options?: never;
         head?: never;
@@ -4789,6 +4697,7 @@ export interface components {
             /** @default 0 */
             offset: number | null;
             search?: string;
+            ids?: string;
         };
         RandomCountQuery: {
             /** @default 10 */
@@ -4876,18 +4785,6 @@ export interface components {
             page: number;
             /** @default 20 */
             limit: number;
-        };
-        QuizWordsQuery: {
-            bookCode: string;
-            /** @default 30 */
-            count: number;
-        };
-        QuizSubmitBody: {
-            bookCode: string;
-            items: {
-                wordId: string;
-                isCorrect: boolean;
-            }[];
         };
         TypingSummaryQuery: {
             bookCode: string;
@@ -5092,6 +4989,7 @@ export interface components {
             /** @enum {string} */
             type: "listening" | "speaking" | "reading" | "writing";
             isCorrect: boolean;
+            familiar?: boolean;
         };
         CompleteSessionBody: {
             bookCode: string;
@@ -5711,6 +5609,7 @@ export interface components {
             success: true;
             data: {
                 newlyCovered: number;
+                newWordIds: string[];
                 cycleReset: boolean;
                 dailyWordCount: number | null;
                 streak: number | null;
@@ -5968,36 +5867,6 @@ export interface components {
                     [key: string]: unknown;
                 };
             }[];
-        };
-        QuizWordsResponse: {
-            /** @enum {boolean} */
-            success: true;
-            data: {
-                id: string;
-                word: string;
-                meaning: string;
-                phonetic?: string;
-                englishMeaning?: string;
-                example?: string;
-                examples?: string[];
-                topic?: string;
-                tags?: string[];
-                senseKey?: string;
-                senseLabel?: string;
-                display?: string;
-                wordClass?: string;
-            }[];
-        };
-        QuizSubmitResponse: {
-            /** @enum {boolean} */
-            success: true;
-            data: {
-                bookCode: string;
-                total: number;
-                correct: number;
-                accuracy: number;
-                wrongCount: number;
-            };
         };
         TypingSummaryResponse: {
             /** @enum {boolean} */

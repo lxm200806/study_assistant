@@ -221,24 +221,6 @@ export const historyQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(20)
 })
 
-export const quizWordsQuerySchema = z.object({
-  bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
-  count: z.coerce.number().int().min(1).max(200).default(30)
-})
-
-export const quizSubmitBodySchema = z.object({
-  bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
-  items: z
-    .array(
-      z.object({
-        wordId: z.string().min(1),
-        isCorrect: z.boolean()
-      })
-    )
-    .min(1, 'items 不能为空')
-    .max(200)
-})
-
 export const practiceBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
   type: wordTypeSchema,
@@ -529,8 +511,6 @@ export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
 export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>
 export type HistoryQuery = z.infer<typeof historyQuerySchema>
-export type QuizWordsQuery = z.infer<typeof quizWordsQuerySchema>
-export type QuizSubmitBody = z.infer<typeof quizSubmitBodySchema>
 export type PracticeBody = z.infer<typeof practiceBodySchema>
 export type CompleteSessionBody = z.infer<typeof completeSessionBodySchema>
 export type TypingAnswerBody = z.infer<typeof typingAnswerBodySchema>

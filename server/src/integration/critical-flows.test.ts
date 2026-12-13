@@ -642,29 +642,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(typingLater?.reps).toBe(2)
   })
 
-  it('runs the quiz flow', async () => {
-    const quiz = await authed(api.get('/api/training/quiz/words')).query({
-      bookCode,
-      count: 2
-    })
-    expect(quiz.status).toBe(200)
-    const words = quiz.body.data as Array<{ id: string }>
-    expect(words.length).toBeGreaterThan(0)
-
-    const answers = words.map((word, index) => ({
-      wordId: word.id,
-      isCorrect: index === 0
-    }))
-    const submitted = await authed(api.post('/api/training/quiz/submit')).send({
-      bookCode,
-      items: answers
-    })
-    expect(submitted.status).toBe(200)
-    expect(submitted.body.data.total).toBe(words.length)
-    expect(submitted.body.data.correct).toBe(1)
-    expect(submitted.body.data.accuracy).toBe(Math.round((1 / words.length) * 100))
-  })
-
   it('creates a Chinese course through the API and runs today/review', async () => {
     const created = await authed(api.post('/api/chinese/courses')).send({
       name: '集成测试语文课',

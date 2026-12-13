@@ -44,8 +44,6 @@ import {
   wechatPayBodySchema,
   pointIdParamsSchema,
   practiceBodySchema,
-  quizSubmitBodySchema,
-  quizWordsQuerySchema,
   randomCountQuerySchema,
   refreshBodySchema,
   registerPushTokenBodySchema,
@@ -103,9 +101,7 @@ import {
   profileResponseSchema,
   pushTokenRegistrationResponseSchema,
   pushTokenRemovalResponseSchema,
-  quizSubmitResponseSchema,
   wechatPaymentResponseSchema,
-  quizWordsResponseSchema,
   refreshResponseSchema,
   reloginRequiredResponseSchema,
   reviewResponseSchema,
@@ -168,8 +164,6 @@ const screeningAnswerBody = registry.register(
 const chineseTodayQuery = registry.register('ChineseTodayQuery', chineseTodayQuerySchema)
 const reviewQuery = registry.register('ReviewQuery', reviewQuerySchema)
 const historyQuery = registry.register('HistoryQuery', historyQuerySchema)
-const quizWordsQuery = registry.register('QuizWordsQuery', quizWordsQuerySchema)
-const quizSubmitBody = registry.register('QuizSubmitBody', quizSubmitBodySchema)
 const typingSummaryQuery = registry.register('TypingSummaryQuery', typingSummaryQuerySchema)
 const typingMarkBody = registry.register('TypingMarkBody', typingMarkBodySchema)
 const typingActivityBody = registry.register('TypingActivityBody', typingActivityBodySchema)
@@ -362,8 +356,6 @@ const bookUnitsResponse = registry.register('BookUnitsResponse', bookUnitsRespon
 const bookUnitResponse = registry.register('BookUnitResponse', bookUnitResponseSchema)
 const reviewResponse = registry.register('ReviewResponse', reviewResponseSchema)
 const historyResponse = registry.register('HistoryResponse', historyResponseSchema)
-const quizWordsResponse = registry.register('QuizWordsResponse', quizWordsResponseSchema)
-const quizSubmitResponse = registry.register('QuizSubmitResponse', quizSubmitResponseSchema)
 const typingSummaryResponse = registry.register('TypingSummaryResponse', typingSummaryResponseSchema)
 const chatSendResponse = registry.register('ChatSendResponse', chatSendResponseSchema)
 const chatHistoryResponse = registry.register('ChatHistoryResponse', chatHistoryResponseSchema)
@@ -799,26 +791,6 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { query: historyQuery },
   responses: { 200: success(historyResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'get',
-  path: '/api/training/quiz/words',
-  tags: ['training'],
-  summary: '测验题目',
-  security: [{ bearerAuth: [] }],
-  request: { query: quizWordsQuery },
-  responses: { 200: success(quizWordsResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'post',
-  path: '/api/training/quiz/submit',
-  tags: ['training'],
-  summary: '提交测验',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: quizSubmitBody } } } },
-  responses: { 200: success(quizSubmitResponse), 400: badRequest }
 })
 
 registry.registerPath({

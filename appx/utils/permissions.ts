@@ -7,7 +7,6 @@ export const PERMISSIONS = {
   ENGLISH_WRITING: 'english.writing',
   ENGLISH_TYPING: 'english.typing',
   ENGLISH_ARTICLE: 'english.article',
-  ENGLISH_QUIZ: 'english.quiz',
   CHINESE_COURSES: 'chinese.courses',
   AI_CHAT_TEXT: 'ai.chat.text',
   AI_SPEECH_ASSESS: 'ai.speech.assess',
