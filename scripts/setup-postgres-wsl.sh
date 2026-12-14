@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 
 PG_USER="study"
 PG_PASSWORD="study123"
-PG_DB="study_assistant"
+PG_DB="zhiyu"
 
 echo "📦 安装 PostgreSQL（WSL 原生）..."
 sudo apt-get update

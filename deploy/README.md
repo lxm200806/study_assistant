@@ -9,8 +9,8 @@
 
 ```bash
 # 1. 服务器只放环境文件（已有则不要覆盖）
-#    mkdir -p /home/lixm/study_assistant
-#    cp .env.prod.example /home/lixm/study_assistant/.env.prod
+#    mkdir -p /home/lixm/zhiyu
+#    cp .env.prod.example /home/lixm/zhiyu/.env.prod
 
 # 2. 开发机打网页包并发布镜像
 cli publish web --project appx
@@ -25,7 +25,7 @@ cli publish web --project appx
 
 ## 发布
 
-只在开发机执行 `./publish_remote.sh`。它会在本机打出 API 镜像和网页镜像，传到服务器后 `docker load` 并启动。服务器不拉代码、不编译。
+只在开发机执行 `./publish_remote.sh`。它会在本机打出 API、网页镜像，并带上 `postgres:16-alpine`、`redis:7-alpine`，传到服务器后 `docker load` 并启动。服务器不拉代码、不编译、不访问外网拉镜像。
 
 ```bash
 cli publish web --project appx
@@ -39,37 +39,38 @@ cli publish web --project appx
 ```bash
 REMOTE_HOST=192.168.31.42
 REMOTE_USER=lixm
-REMOTE_DIR=/home/lixm/study_assistant
+REMOTE_DIR=/home/lixm/zhiyu
 SSH_PORT=22
 ```
 
 - `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
-- 上传的是 API 镜像、网页镜像和 `docker-compose.prod.yml`。不上传源码、`.env.prod`、图鉴和音频。
+- 上传的是 API、网页、Postgres、Redis 镜像和 `docker-compose.prod.yml`。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
+- 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
 - 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
 ## 架构
 
 | 容器 | 说明 |
 |------|------|
-| `prod-study-assistant-web` | Nginx，托管 H5 静态页，反代 `/api` |
-| `prod-study-assistant-api` | Express 后端，启动时自动 `prisma migrate deploy` |
-| `prod-study-assistant-db` | PostgreSQL 16，数据持久化在 volume |
-| `prod-study-assistant-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
+| `prod-zhiyu-web` | Nginx，托管 H5 静态页，反代 `/api` |
+| `prod-zhiyu-api` | Express 后端，启动时自动 `prisma migrate deploy` |
+| `prod-zhiyu-db` | PostgreSQL 16，数据持久化在 volume |
+| `prod-zhiyu-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
 
 ### 测试 / 线上两套环境
 
 | | 测试/本地 | 线上 |
 |---|---|---|
 | Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
-| Compose project | `study_assistant_test` | `study_assistant_prod` |
-| 容器名 | `test-study-assistant-db` | `prod-study-assistant-{db,redis,api,web,tts}` |
+| Compose project | `zhiyu_test` | `zhiyu_prod` |
+| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{db,redis,api,web,tts}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
 | 其他端口 | API `3005`、H5 `5173`（宿主机进程） | Web `80`（`HTTP_PORT`）；API `3004`、Redis `6379` 仅内网 |
-| 数据库 volume | 自动前缀 `study_assistant_test_postgres_data` | 显式固定沿用现有 `study_assistant_postgres_data` 等 |
+| 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data` 等 |
 | 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | 开发机 `./publish_remote.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
-- 线上 volume 用 `name:` 固定为旧名称，切换 project 时不会创建空库；测试环境 volume 自动带 `study_assistant_test_` 前缀
+- 线上 volume 用 `name:` 固定为 zhiyu_*；测试环境 volume 自动带 `zhiyu_test_` 前缀
 - 线上容器名使用 `prod-` 前缀。数据卷名称固定，换发布方式不会清空数据库。
 - 两套 YAML 现在使用不同的 project/network/volume，端口也不重叠，可以在同一台机器并存
 - 测试环境不需要 Docker API/Web，API/H5 仍由 `scripts/dev.mjs` 在宿主机启动
@@ -114,7 +115,7 @@ CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建�
 ## HTTPS
 
 生产环境语音功能（麦克风）需要 HTTPS。API 容器不再映射宿主机端口，外部只能经
-`prod-study-assistant-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
+`prod-zhiyu-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
 可在宿主机 Nginx/Caddy 前再加一层，或使用 certbot：
 
 ```bash
@@ -137,7 +138,7 @@ cli publish web --project appx
 ## GitHub Actions 自动构建镜像（可选）
 
 推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
-开发机先 `cli publish web --project appx`，再 `./publish_remote.sh`。脚本在本机打出 API 镜像和网页镜像，传到服务器后只加载并启动。
+开发机先 `cli publish web --project appx`，再 `./publish_remote.sh`。脚本在本机打出 API、网页，并带上 Postgres、Redis，传到服务器后只加载并启动。
 
 服务器拉取预构建镜像（无需本地 build）：
 
@@ -149,8 +150,8 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod up -d
 ```
 
 compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构建，
-`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `WEB_IMAGE` 覆盖，默认是
-`ghcr.io/lxm200806/study_assistant/{api,web}:${IMAGE_TAG:-latest}`。
+`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `WEB_IMAGE` 覆盖；
+本地发布默认是 `zhiyu-api:publish` / `zhiyu-web:publish`，CI 仍按 GitHub 仓库路径推 GHCR。
 若服务器只允许使用预构建镜像，可把 compose 里的 `build:` 段删掉，避免误触发本地构建。
 
 ## 备份与恢复
@@ -158,14 +159,14 @@ compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构�
 发布前先备份数据库：
 
 ```bash
-docker exec prod-study-assistant-db pg_dump -U study -d study_assistant -Fc > backup-$(date +%F).dump
+docker exec prod-zhiyu-db pg_dump -U study -d zhiyu -Fc > backup-$(date +%F).dump
 ```
 
 恢复（会覆盖现有数据，先停 API）：
 
 ```bash
 docker compose -f docker-compose.prod.yml stop api
-cat backup-YYYY-MM-DD.dump | docker exec -i prod-study-assistant-db pg_restore -U study -d study_assistant --clean --if-exists
+cat backup-YYYY-MM-DD.dump | docker exec -i prod-zhiyu-db pg_restore -U study -d zhiyu --clean --if-exists
 docker compose -f docker-compose.prod.yml start api
 ```
 

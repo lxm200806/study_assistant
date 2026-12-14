@@ -1,6 +1,6 @@
 # 数据库表说明
 
-本文档依据 `server/prisma/schema.prisma` 整理，对应 PostgreSQL 库 `study_assistant`。  
+本文档依据 `server/prisma/schema.prisma` 整理，对应 PostgreSQL 库 `zhiyu`。  
 Prisma 模型名与真实表名不一致时，以表名为准。
 
 当前共 41 张业务表，全部使用 `zy_` 前缀：

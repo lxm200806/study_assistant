@@ -429,7 +429,7 @@ export class WechatPayClient {
         Authorization: authorization,
         Accept: 'application/json',
         'Content-Type': 'application/json',
-        'User-Agent': 'study-assistant-wechat-pay'
+        'User-Agent': 'zhiyu-wechat-pay'
       },
       body: bodyText || undefined,
       signal: AbortSignal.timeout(15_000)

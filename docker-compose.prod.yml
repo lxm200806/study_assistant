@@ -3,21 +3,21 @@
 #   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 
 # 线上环境：独立 project / volume / 容器名；与测试环境互不共享
-name: ${COMPOSE_PROJECT_NAME:-study_assistant_prod}
+name: ${COMPOSE_PROJECT_NAME:-zhiyu_prod}
 
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-db
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-study}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env.prod}
-      POSTGRES_DB: ${POSTGRES_DB:-study_assistant}
+      POSTGRES_DB: ${POSTGRES_DB:-zhiyu}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-study} -d ${POSTGRES_DB:-study_assistant}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-study} -d ${POSTGRES_DB:-zhiyu}"]
       interval: 5s
       timeout: 5s
       retries: 10
@@ -31,7 +31,7 @@ services:
 
   redis:
     image: redis:7-alpine
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-redis
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-redis
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
@@ -59,8 +59,8 @@ services:
       args:
         # Kokoro 的 spaCy 模型在构建期预装；国内网络可改成镜像/代理 URL
         SPACY_MODEL_URL: ${SPACY_MODEL_URL:-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl}
-    image: ${TTS_IMAGE:-study-assistant/tts:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-tts
+    image: ${TTS_IMAGE:-zhiyu/tts:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-tts
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -95,8 +95,8 @@ services:
     build:
       context: .
       dockerfile: server/Dockerfile
-    image: ${API_IMAGE:-ghcr.io/lxm200806/study_assistant/api:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-api
+    image: ${API_IMAGE:-zhiyu-api:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-api
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -136,11 +136,14 @@ services:
     build:
       context: .
       dockerfile: deploy/web/Dockerfile
-    image: ${WEB_IMAGE:-ghcr.io/lxm200806/study_assistant/web:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-web
+    image: ${WEB_IMAGE:-zhiyu-web:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-web
     restart: unless-stopped
     ports:
       - "${HTTP_PORT:-80}:80"
+    volumes:
+      # 服务器上改此文件即可换图鉴/音频根地址，不必重打网页镜像
+      - ./config.json:/usr/share/nginx/html/config.json:ro
     depends_on:
       api:
         condition: service_started
@@ -158,20 +161,19 @@ services:
       - internal
 
 volumes:
-  # 线上沿用现有数据卷名称，切换 project name 时不会创建空库
   postgres_data:
-    name: ${PROD_POSTGRES_VOLUME:-study_assistant_postgres_data}
+    name: ${PROD_POSTGRES_VOLUME:-zhiyu_postgres_data}
   tts_cache:
-    name: ${PROD_TTS_CACHE_VOLUME:-study_assistant_tts_cache}
+    name: ${PROD_TTS_CACHE_VOLUME:-zhiyu_tts_cache}
   # 预渲染词典/例句资产；本地生成后用 docker cp 灌入这个卷
   audio_assets:
-    name: ${PROD_AUDIO_ASSETS_VOLUME:-study_assistant_audio_assets}
+    name: ${PROD_AUDIO_ASSETS_VOLUME:-zhiyu_audio_assets}
   tts_models:
-    name: ${PROD_TTS_MODELS_VOLUME:-study_assistant_tts_models}
+    name: ${PROD_TTS_MODELS_VOLUME:-zhiyu_tts_models}
   object_store:
-    name: ${PROD_OBJECT_STORE_VOLUME:-study_assistant_object_store}
+    name: ${PROD_OBJECT_STORE_VOLUME:-zhiyu_object_store}
   redis_data:
-    name: ${PROD_REDIS_VOLUME:-study_assistant_redis_data}
+    name: ${PROD_REDIS_VOLUME:-zhiyu_redis_data}
 
 networks:
   internal:

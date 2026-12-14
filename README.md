@@ -74,7 +74,7 @@ cp server/.env.example server/.env
 至少需要在 `server/.env` 中配置：
 
 ```env
-DATABASE_URL="postgresql://study:study123@localhost:5432/study_assistant?schema=public"
+DATABASE_URL="postgresql://study:study123@localhost:5432/zhiyu?schema=public"
 PORT=3005
 JWT_SECRET="change_me_at_least_32_characters_long"
 ```
@@ -174,18 +174,18 @@ npm run gen:api   # 根目录执行：导出 OpenAPI，生成 src/types/api-gene
 cp .env.prod.example .env.prod
 ```
 
-开发机发布到服务器：先 `cli publish web --project appx`，再 `./publish_remote.sh`（默认 `192.168.31.42`）。镜像在开发机打好后传到服务器启动，服务器不需要源码。
+开发机发布到服务器：先 `cli publish web --project appx`，再 `./publish_remote.sh`（默认 `192.168.31.42`）。API、网页、Postgres、Redis 镜像在开发机打好/备齐后传到服务器启动，服务器不需要源码，也不依赖外网拉镜像。
 详见 [deploy/README.md](deploy/README.md)。
 
-测试/本地环境使用 `docker-compose.test.yml`（独立 project `study_assistant_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `study_assistant_prod`、Web 80），两套容器、volume 和端口互不共享。
+测试/本地环境使用 `docker-compose.test.yml`（独立 project `zhiyu_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `zhiyu_prod`、Web 80），两套容器、volume 和端口互不共享。
 
 生产环境包含：
 
 | 容器 | 说明 |
 |------|------|
-| prod-study-assistant-web | Nginx，托管 H5 静态页并反代 `/api` |
-| prod-study-assistant-api | Express API，启动时执行 Prisma 迁移 |
-| prod-study-assistant-db | PostgreSQL 16 |
+| prod-zhiyu-web | Nginx，托管 H5 静态页并反代 `/api` |
+| prod-zhiyu-api | Express API，启动时执行 Prisma 迁移 |
+| prod-zhiyu-db | PostgreSQL 16 |
 
 更多部署说明见 [deploy/README.md](deploy/README.md)。
 

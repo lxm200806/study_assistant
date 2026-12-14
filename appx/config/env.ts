@@ -1,16 +1,61 @@
 /**
  * APPX 环境配置。
  *
- * 这是迁移期的显式配置：H5 开发走同机 3005，真机 / 小程序走当前局域网。
- * 后续发布模块（M12）会把它换成构建期配置，避免把局域网地址带进生产包。
+ * H5 生产 API 走同源 /api。图鉴/音频根地址优先：本地覆盖 → /config.json → 内置默认。
+ * 发布后改服务器上的 config.json 即可，不必重打网页包。
  */
 const LAN_API_BASE = 'http://192.168.31.245:3005/api'
-// 图鉴静态资源：极空间 NAS（Nginx 容器，局域网内可直接访问）
+// 内置默认（/config.json 缺失或字段为空时使用）
 const LAN_ASSET_BASE = 'http://192.168.31.184:18090'
 const API_BASE_STORAGE_KEY = 'appxApiBase'
 const ASSET_BASE_STORAGE_KEY = 'appxAssetBase'
+const RUNTIME_CONFIG_URL = '/config.json'
 
 export const REQUEST_TIMEOUT = 30000
+
+export interface RuntimeConfig {
+  assetBase?: string
+}
+
+let runtimeAssetBase = ''
+
+export function parseRuntimeConfig(raw: unknown): RuntimeConfig {
+  if (raw == null || typeof raw !== 'object' || Array.isArray(raw)) return {}
+  const assetBase = (raw as { assetBase?: unknown }).assetBase
+  if (typeof assetBase !== 'string') return {}
+  const normalized = trimTrailingSlash(assetBase.trim())
+  return normalized.length > 0 ? { assetBase: normalized } : {}
+}
+
+export function applyRuntimeConfig(config: RuntimeConfig): void {
+  runtimeAssetBase = typeof config.assetBase === 'string' ? trimTrailingSlash(config.assetBase) : ''
+}
+
+export function resetRuntimeConfigForTests(): void {
+  runtimeAssetBase = ''
+}
+
+/** 拉取同源 /config.json；失败时保持内置默认，不抛错。 */
+export function loadRuntimeConfig(): Promise<void> {
+  return new Promise(resolve => {
+    try {
+      uni.request({
+        url: RUNTIME_CONFIG_URL,
+        method: 'GET',
+        timeout: 5000,
+        success: res => {
+          if (res.statusCode >= 200 && res.statusCode < 300) {
+            applyRuntimeConfig(parseRuntimeConfig(res.data))
+          }
+          resolve()
+        },
+        fail: () => resolve()
+      })
+    } catch (_) {
+      resolve()
+    }
+  })
+}
 
 export function getApiBaseUrl(): string {
   const stored = uni.getStorageSync(API_BASE_STORAGE_KEY)
@@ -41,8 +86,9 @@ export function getAssetBaseUrl(): string {
   if (typeof stored === 'string' && stored.length > 0) {
     return trimTrailingSlash(stored)
   }
-
-  // 图鉴统一走极空间 NAS；本地 5174 可用 setAssetBaseUrl 覆盖
+  if (runtimeAssetBase.length > 0) {
+    return runtimeAssetBase
+  }
   return trimTrailingSlash(LAN_ASSET_BASE)
 }
 

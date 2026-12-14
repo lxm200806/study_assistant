@@ -4,7 +4,7 @@
 
 | 属性 | 值 |
 |------|------|
-| 项目名称 | study-assistant |
+| 项目名称 | zhiyu（知语） |
 | 项目类型 | UniApp 跨平台英语 + 语文学习应用 |
 | 支持平台 | H5、微信小程序 |
 | 主要功能 | 英语词汇训练/FSRS 复习、语文题卡课程/SM-2 复习、键盘拼读、AI 陪聊、口语识别、学习统计 |
@@ -199,7 +199,7 @@ npm run gen:api
 | 前端端口 | 5273 |
 | 后端端口 | 3005（本地）/ 3004（Docker） |
 | API 基础地址 | `/api`，由 Vite 代理到 `http://127.0.0.1:3005` |
-| 数据库 | PostgreSQL `localhost:5432/study_assistant` |
+| 数据库 | PostgreSQL `localhost:5432/zhiyu` |
 
 ## 环境变量
 

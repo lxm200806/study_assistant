@@ -1,4 +1,5 @@
 <script setup>
+	import { loadRuntimeConfig } from '@/config/env'
 	import { initTheme } from '@/utils/theme'
 	import { preloadWordAudioIndex } from '@/platform/audioAssets'
 
@@ -8,7 +9,10 @@
 
 	onLaunch(() => {
 		initTheme()
-		preloadWordAudioIndex()
+		// 先读 /config.json（可改资源根地址），再预热音频索引。
+		void loadRuntimeConfig().finally(() => {
+			preloadWordAudioIndex()
+		})
 		console.log('App Launch')
 	})
 

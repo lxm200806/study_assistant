@@ -112,7 +112,7 @@ cd server && npm run prisma:generate
 cd server && npm run db:studio
 ```
 
-`bash scripts/start-db.sh` starts PostgreSQL via Docker or WSL. Dev DB default: `localhost:5432/study_assistant`.
+`bash scripts/start-db.sh` starts PostgreSQL via Docker or WSL. Dev DB default: `localhost:5432/zhiyu`.
 
 ### Tests
 

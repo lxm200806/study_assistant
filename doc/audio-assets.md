@@ -216,11 +216,11 @@ npm run publish:audio -- --dry-run
 npm run publish:audio
 
 # 发布到运行中的 API 容器（compose 的 audio_assets 卷挂在 /app/data/audio）
-npm run publish:audio -- --docker prod-study-assistant-api
+npm run publish:audio -- --docker prod-zhiyu-api
 
 # 发布到宿主目录（用于 bind mount 部署）或远程服务器
-npm run publish:audio -- --rsync /srv/study-assistant/audio
-npm run publish:audio -- --rsync user@host:/srv/study-assistant/audio
+npm run publish:audio -- --rsync /srv/zhiyu/audio
+npm run publish:audio -- --rsync user@host:/srv/zhiyu/audio
 ```
 
 - 脚本会对照 `manifest.json` 检查每个条目的文件和字节数；生成任务没跑完或文件被删会直接失败。

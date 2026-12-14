@@ -11,9 +11,9 @@
 #
 # 注意：
 # - HBuilderX 需要先启动，否则 CLI publish 会失败。
-# - APPX 的图鉴/音频地址目前硬编码在 appx/config/env.ts（默认局域网 NAS）；
-#   外网或 HTTPS 发布前，需要先改成公网 HTTPS 地址再重新构建。
-# - 发布阶段复用 publish_remote.sh，会同时构建 API 和 Web 镜像。
+# - 图鉴/音频根地址：生产读服务器 config.json 的 assetBase（可发布后修改）；
+#   内置默认仍在 appx/config/env.ts，仅作 config.json 缺失时的兜底。
+# - 发布阶段复用 publish_remote.sh：构建 API/Web，并带上 Postgres、Redis 镜像。
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -39,7 +39,7 @@ usage() {
   --allow-stale       允许 index.html 时间戳未更新（默认会报错）
   --host HOST         覆盖 REMOTE_HOST（默认 192.168.31.42）
   --user USER         覆盖 REMOTE_USER（默认 lixm）
-  --dir DIR           覆盖 REMOTE_DIR（默认 /home/lixm/study_assistant）
+  --dir DIR           覆盖 REMOTE_DIR（默认 /home/lixm/zhiyu）
   --ssh-port PORT     覆盖 SSH_PORT（默认 22）
   -h, --help          显示帮助
 
