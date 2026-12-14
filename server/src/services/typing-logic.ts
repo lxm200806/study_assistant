@@ -17,6 +17,19 @@ export interface QueueCandidate {
 /** 错词本连续答对多少次后自动毕业。 */
 export const WRONG_GRADUATE_STREAK = 3
 
+export interface TypingDayFlags {
+  must: boolean
+  exclude: boolean
+  weak: boolean
+}
+
+/** 和认读同一套：答错必须再出现；先错后对可以再出现；一次选对当天排除。 */
+export function typingDayFlags(lastCorrect: boolean, allowRepeat: boolean): TypingDayFlags {
+  if (!lastCorrect) return { must: true, exclude: false, weak: false }
+  if (allowRepeat) return { must: false, exclude: false, weak: true }
+  return { must: false, exclude: true, weak: false }
+}
+
 export interface WrongBookState {
   inWrongBook: boolean
   wrongStreak: number

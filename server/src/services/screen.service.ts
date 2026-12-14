@@ -3,7 +3,7 @@ import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
 import { fsrsWriteFields, processPracticeWithRating } from './review-engine.service'
-import { gradeScreeningAnswer, type ScreenSkill } from './screening-logic'
+import { gradeScreeningAnswer, placeScreeningAnswer, type ScreenSkill } from './screening-logic'
 import { recordDailyReviewAttemptInTx } from './daily-review.service'
 import { applyScoreForDailyRowInTx } from './word-score.service'
 import { formatBookWord } from '../utils/wordFormat'
@@ -134,7 +134,8 @@ export async function submitScreenAnswer(
 ) {
   const firstTryCorrect = !!input.firstTryCorrect
   const eventuallyCorrect = firstTryCorrect || !!input.eventuallyCorrect
-  const { grade, name } = gradeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
+  const { name } = gradeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
+  const placement = placeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
   const now = new Date()
 
   await assertBookAccess(learnerId, input.bookCode)
@@ -147,8 +148,7 @@ export async function submitScreenAnswer(
     const existingMark = await tx.learnerWordMark.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: input.wordId } }
     })
-    // 一次全对才算掌握；改对只算 Hard，保留原有的错词状态。
-    // 最终没对进入错词本，交给智能推荐优先复习。
+    // 一次选对不永久跳过，到期后再复习。最终没对进入错词本。
     const inWrongBook = eventuallyCorrect
       ? firstTryCorrect
         ? false
@@ -156,7 +156,7 @@ export async function submitScreenAnswer(
       : true
     const flags = {
       favorite: existingMark?.favorite ?? false,
-      skipMastered: firstTryCorrect || (existingMark?.skipMastered ?? false),
+      skipMastered: existingMark?.skipMastered ?? false,
       inWrongBook,
       wrongSource: inWrongBook
         ? eventuallyCorrect
@@ -183,7 +183,7 @@ export async function submitScreenAnswer(
       })
       const next = processPracticeWithRating(
         existing ?? emptyStat(),
-        grade,
+        placement.schedule,
         eventuallyCorrect,
         now
       )
@@ -234,7 +234,9 @@ export async function submitScreenAnswer(
         learnerId,
         wordId: input.wordId,
         skill: 'typing',
-        isCorrect: firstTryCorrect,
+        isCorrect: placement.lastCorrect,
+        firstTryCorrect,
+        allowRepeat: placement.allowRepeat,
         hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
         mode: SCREEN_TYPING_MODE,
         now
@@ -266,7 +268,7 @@ export async function submitScreenAnswer(
     })
     const next = processPracticeWithRating(
       existing ?? emptyStat(),
-      grade,
+      placement.schedule,
       eventuallyCorrect,
       now
     )
@@ -292,7 +294,9 @@ export async function submitScreenAnswer(
       learnerId,
       wordId: input.wordId,
       skill: 'reading',
-      isCorrect: firstTryCorrect,
+      isCorrect: placement.lastCorrect,
+      firstTryCorrect,
+      allowRepeat: placement.allowRepeat,
       hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
       now
     })

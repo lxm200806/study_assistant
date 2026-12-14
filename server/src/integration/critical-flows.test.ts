@@ -311,7 +311,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(queue.status).toBe(200)
     const words = queue.body.data.words as Array<{ id: string }>
-    expect(words.length).toBeGreaterThan(0)
+    expect(words.length).toBeGreaterThan(1)
     // Already practiced in reading, so screening must skip it.
     expect(words.every(word => word.id !== sessionWordIds[0])).toBe(true)
 
@@ -332,8 +332,8 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(mark?.skipMastered).toBe(false)
     expect(mark?.inWrongBook).toBe(false)
 
-    // 筛选已落过一次 FSRS：当天聚合行直接标记已结算；
-    // Hard/Again 仍留在智能队列里当天补救。
+    // 先错后对：分数按 Hard 记 60，调度走大约一天后的 Good。
+    // 当天可以再出现，但不强制；一次选对的词到期前不进智能推荐。
     const screenDaily = await prisma.dailyWordReview.findUnique({
       where: {
         learnerId_wordId_skill_date: {
@@ -345,7 +345,8 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       }
     })
     expect(screenDaily?.settledAt).not.toBeNull()
-    expect(screenDaily?.lastCorrect).toBe(false)
+    expect(screenDaily?.firstTryCorrect).toBe(false)
+    expect(screenDaily?.lastCorrect).toBe(true)
     // 筛选按 Hard 立即落分，且不会再被每日结算重复计分。
     expect(screenDaily?.scoreSettledAt).not.toBeNull()
 
@@ -360,6 +361,19 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(screenScoreStat?.score).toBe(60)
     expect(screenScoreStat?.scoreSuccesses).toBe(1)
+    expect(screenScoreStat?.due).not.toBeNull()
+    expect((screenScoreStat?.due?.getTime() ?? 0) - Date.now()).toBeGreaterThan(60 * 60 * 1000)
+
+    const clean = await authed(api.post('/api/screening/answer')).send({
+      bookCode,
+      wordId: words[1].id,
+      skill: 'reading',
+      firstTryCorrect: true,
+      eventuallyCorrect: true
+    })
+    expect(clean.status).toBe(200)
+    expect(clean.body.data.grade).toBe('good')
+    expect(clean.body.data.skipMastered).toBe(false)
 
     const smartAfterScreen = await authed(
       api.get(`/api/books/${bookCode}/session`).query({
@@ -369,9 +383,9 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       })
     )
     expect(smartAfterScreen.status).toBe(200)
-    expect(
-      (smartAfterScreen.body.data.words as Array<{ id: string }>).map(word => word.id)
-    ).toContain(words[0].id)
+    const smartIds = (smartAfterScreen.body.data.words as Array<{ id: string }>).map(word => word.id)
+    expect(smartIds).toContain(words[0].id)
+    expect(smartIds).not.toContain(words[1].id)
 
     const typingQueue = await authed(api.get('/api/screening/queue')).query({
       bookCode,

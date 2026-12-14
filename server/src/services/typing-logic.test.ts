@@ -7,6 +7,7 @@ import {
   liveMarks,
   mergeLexical,
   nextWrongBookState,
+  typingDayFlags,
   parseWordTokens,
   pickDueSentences,
   pickQueueIds,
@@ -58,6 +59,14 @@ describe('typing queue', () => {
     expect(pickQueueIds(candidates.filter(item => !item.skipMastered), 'random', 2, {
       random: () => values.shift() ?? 0
     })).toEqual(['due', 'lapse'])
+  })
+})
+
+describe('typing same-day role', () => {
+  it('先错后对可以再出现，一次选对要排除，答错必须再出现', () => {
+    expect(typingDayFlags(true, true)).toEqual({ must: false, exclude: false, weak: true })
+    expect(typingDayFlags(true, false)).toEqual({ must: false, exclude: true, weak: false })
+    expect(typingDayFlags(false, true)).toEqual({ must: true, exclude: false, weak: false })
   })
 })
 

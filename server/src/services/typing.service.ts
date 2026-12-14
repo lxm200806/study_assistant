@@ -16,6 +16,7 @@ import {
   pickQueueIds,
   recentDateKeys,
   nextWrongBookState,
+  typingDayFlags,
   wordsForWrongBook,
   type LexicalBits,
   type QueueCandidate,
@@ -28,6 +29,7 @@ import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue } from './smart-queue'
 import {
   getTodayDailyReviews,
+  readAllowRepeat,
   recordDailyReviewAttemptInTx,
   settleDailyReviews
 } from './daily-review.service'
@@ -322,9 +324,12 @@ export async function getTypingQueue(
     let ids: string[]
     if (source === 'smart') {
       const dailyRows = await getTodayDailyReviews(learnerId, wordIds, 'typing', new Date(now))
+      const dayFlags = new Map(
+        dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
+      )
       const eligible = book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered)
       const remedialLinks = dailyRows
-        .filter(row => !row.lastCorrect)
+        .filter(row => dayFlags.get(row.wordId)?.must)
         .map(row => linkById.get(row.wordId))
         .filter((link): link is (typeof book.vocabulary)[number] => !!link)
         .filter(link => !markById.get(link.wordId)?.skipMastered)
@@ -332,7 +337,7 @@ export async function getTypingQueue(
         .slice(0, count)
       const remedialIds = new Set(remedialLinks.map(link => link.wordId))
       const finishedIds = new Set(
-        dailyRows.filter(row => row.lastCorrect).map(row => row.wordId)
+        dailyRows.filter(row => dayFlags.get(row.wordId)?.exclude).map(row => row.wordId)
       )
       const remaining = Math.max(0, count - remedialLinks.length)
       const picked = remaining
@@ -361,7 +366,7 @@ export async function getTypingQueue(
                           : 0,
                   isNew: !candidate.practiced,
                   due: candidate.dueMs != null,
-                  weak: candidate.recentLapse,
+                  weak: candidate.recentLapse || !!dayFlags.get(link.wordId)?.weak,
                   recentWrong: candidate.inWrongBook,
                   lapses: 0
                 }

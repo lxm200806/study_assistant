@@ -392,8 +392,7 @@ export async function getSessionWords(
           lapses: typeStat?.lapses ?? 0
         }
       })
-    // No hard daily new-word cap: 30% is the per-group target, and new words
-    // may fill the group when review/weak candidates are insufficient.
+    // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词。
     const remaining = Math.max(0, count - remedialWords.length)
     const selectedIds = remaining
       ? pickSmartQueue(candidates, {

@@ -31,3 +31,25 @@ export function gradeScreeningAnswer(
 ): ScreenGrade {
   return gradeDailyReview(firstTryCorrect, eventuallyCorrect)
 }
+
+export interface ScreenPlacement {
+  schedule: Grade
+  allowRepeat: boolean
+  lastCorrect: boolean
+}
+
+/**
+ * 筛选之后怎么排。分数仍用 gradeScreeningAnswer。
+ * 最终做对走 Good（新词大约一天后再到期），不落在 10 分钟学习步骤。
+ * 先错后对当天可以再出现，但不强制；一次选对要到期才再出现；没做对必须再出现。
+ */
+export function placeScreeningAnswer(
+  firstTryCorrect: boolean,
+  eventuallyCorrect: boolean
+): ScreenPlacement {
+  return {
+    schedule: eventuallyCorrect ? Rating.Good : Rating.Again,
+    allowRepeat: eventuallyCorrect && !firstTryCorrect,
+    lastCorrect: eventuallyCorrect
+  }
+}

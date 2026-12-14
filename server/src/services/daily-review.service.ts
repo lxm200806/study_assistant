@@ -34,10 +34,12 @@ export interface RecordDailyReviewParams {
   /** 拼读模式；认读类不传。 */
   mode?: string
   /**
-   * 认读自评「不熟悉」且答对时为 true：当天可以再出现，但不强制。
+   * 认读自评「不熟悉」且答对、或筛选先错后对时为 true：当天可以再出现，但不强制。
    * 不传则保持原标记。答错的「必须再出现」由 lastCorrect 决定，不靠这个标记。
    */
   allowRepeat?: boolean
+  /** 当天第一次是否做对。不传则与 isCorrect 相同。 */
+  firstTryCorrect?: boolean
   now?: Date
 }
 
@@ -153,7 +155,7 @@ export async function recordDailyReviewAttemptInTx(
       date,
       attempts: 1,
       correctCount: params.isCorrect ? 1 : 0,
-      firstTryCorrect: params.isCorrect,
+      firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
       lastCorrect: params.isCorrect,
       dailyScore: nextDailyScore(0, params.isCorrect, 0),
       wasReview: params.hadPriorPractice,
