@@ -1,5 +1,5 @@
 import { Request, Response } from 'express'
-import { register, login, refreshToken, getProfile, completeOnboarding, wechatLoginStub, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { register, login, refreshToken, getProfile, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
 import { checkRegisterUsername, sendRegisterSms } from '../services/sms.service'
 import { RegisterWaitError } from '../services/register-throttle'
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
@@ -266,10 +266,19 @@ export async function setRoleHandler(req: Request, res: Response) {
   }
 }
 
+export async function bindGuestPhoneHandler(req: Request, res: Response) {
+  try {
+    const user = await bindGuestPhone(req.userId!, String(req.body?.phone || ''), String(req.body?.code || ''))
+    res.status(200).json({ success: true, user })
+  } catch (error) {
+    res.status(400).json({ error: (error as Error).message })
+  }
+}
+
 export async function wechatLoginHandler(req: Request, res: Response) {
   try {
     const { code } = req.body
-    const result = await wechatLoginStub(code, sessionContext(req))
+    const result = await wechatGuestLogin(code, sessionContext(req))
     res.status(200).json(result)
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })

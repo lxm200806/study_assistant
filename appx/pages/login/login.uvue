@@ -1,4 +1,10 @@
 <template>
+  <!-- #ifdef MP-WEIXIN -->
+  <view class="desk">
+    <text class="hint">{{ guestHint.length > 0 ? guestHint : '正在进入…' }}</text>
+  </view>
+  <!-- #endif -->
+  <!-- #ifndef MP-WEIXIN -->
   <view class="desk">
     <view class="panel">
       <view class="form">
@@ -27,18 +33,33 @@
       </view>
     </view>
   </view>
+  <!-- #endif -->
 </template>
 
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useUserStore } from '@/stores/user'
+import { enterAsGuest } from '@/utils/guest'
 
 const userStore = useUserStore()
 const username = ref('')
 const password = ref('')
 const busy = ref(false)
+const guestHint = ref('')
 
 onShow(async () => {
+  // #ifdef MP-WEIXIN
+  guestHint.value = ''
+  try {
+    await enterAsGuest()
+  } catch (error) {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '进入失败'
+    guestHint.value = message
+  }
+  return
+  // #endif
   const loggedIn = await userStore.checkLogin()
   if (loggedIn) userStore.goRoles()
 })
@@ -124,6 +145,12 @@ function showRegister(): void {
   margin-top: 12px;
   background-color: var(--appx-accent, #0f6e6a);
   color: #ffffff;
+}
+
+.hint {
+  margin-top: 48px;
+  font-size: 16px;
+  color: var(--appx-text-2, #6d645b);
 }
 
 .ghost {

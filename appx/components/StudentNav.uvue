@@ -10,8 +10,8 @@
       >
         <text class="nav-label">{{ item.label }}</text>
       </view>
-      <view class="nav-item" @tap="openMore">
-        <text class="nav-label">更多</text>
+      <view :class="['nav-item', !isWide && active === 'mine' ? 'is-on' : '']" @tap="openTail">
+        <text class="nav-label">{{ isWide ? '更多' : '我的' }}</text>
       </view>
     </view>
     <view :class="['student-nav-space', isWide ? 'is-wide' : '']" />
@@ -21,8 +21,7 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
-import { lastPrimaryBookCode, lastPrimaryUnitId } from '@/utils/primary'
-import { articlePracticeEnabled } from '@/utils/article-access'
+import { openMoreMenu } from '@/utils/more-menu'
 
 interface NavItem {
   key: string
@@ -84,68 +83,18 @@ onUnmounted(() => {
   }
 })
 
-function openArticle(): void {
-  const code = lastPrimaryBookCode()
-  if (code.length === 0) {
-    uni.reLaunch({ url: '/pages/primary/index' })
-    return
-  }
-  const unit = lastPrimaryUnitId(code)
-  uni.reLaunch({
-    url: unit.length > 0
-      ? `/pages/primary/unit?code=${encodeURIComponent(code)}&id=${encodeURIComponent(unit)}`
-      : `/pages/primary/book?code=${encodeURIComponent(code)}`
-  })
-}
-
 function goPrimary(item: NavItem): void {
   if (props.active === item.key) return
   uni.reLaunch({ url: item.url })
 }
 
-function openMore(): void {
-  const subjectLabel = userStore.isChinese ? '切换到英语' : '切换到语文'
-  const items: Array<{ label: string; run: () => void }> = []
-  if (!userStore.isChinese && articlePracticeEnabled(userStore.isAdmin)) {
-    items.push({ label: '文章练习', run: () => openArticle() })
+function openTail(): void {
+  if (!isWide.value) {
+    if (props.active === 'mine') return
+    uni.reLaunch({ url: '/pages/mine/mine' })
+    return
   }
-  if (userStore.isAdmin) {
-    items.push(
-      { label: '口语', run: () => uni.navigateTo({ url: '/pages/speaking/speaking' }) },
-      {
-        label: subjectLabel,
-        run: () => {
-          const nextSubject = userStore.isChinese ? 'english' : 'chinese'
-          void (async () => {
-            try {
-              await userStore.setSubject(nextSubject)
-              uni.reLaunch({
-                url: nextSubject === 'chinese' ? '/pages/home/home' : '/pages/vocabulary-practice/index'
-              })
-            } catch (error) {
-              const message = error != null && typeof error === 'object' && 'message' in error
-                ? String((error as { message: unknown }).message)
-                : '切换学科失败'
-              uni.showToast({ title: message, icon: 'none' })
-            }
-          })()
-        }
-      }
-    )
-  }
-  items.push(
-    { label: '主题', run: () => uni.navigateTo({ url: '/pages/theme/theme' }) },
-    { label: '账号', run: () => uni.navigateTo({ url: '/pages/mine/mine' }) },
-    { label: '切换角色', run: () => uni.reLaunch({ url: '/pages/family/students' }) }
-  )
-  uni.showActionSheet({
-    itemList: items.map(item => item.label),
-    success: (res: any) => {
-      const picked = items[res.tapIndex]
-      if (picked != null) picked.run()
-    },
-    fail: () => {}
-  })
+  openMoreMenu(true)
 }
 </script>
 

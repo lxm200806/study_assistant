@@ -1,4 +1,5 @@
 import { loadJsonAsset, tryAssetUrl } from '@/platform/assets'
+import { isMiniProgram } from '@/platform/runtime'
 
 const ATLAS_INDEX_PATH = 'static/atlas/word-to-id.json'
 const ATLAS_ROOT = 'static/atlas'
@@ -111,6 +112,34 @@ export function atlasThumbUrl(
 ): string | null {
   if (id == null || id.length === 0) return null
   return tryAssetUrl(atlasImagePath(id, size))
+}
+
+const localImageCache = new Map<string, string>()
+
+function downloadAtlas(url: string): Promise<string | null> {
+  return new Promise(resolve => {
+    uni.downloadFile({
+      url,
+      success: (res: { statusCode?: number; tempFilePath?: string }) => {
+        const path = res.tempFilePath
+        if (res.statusCode === 200 && path != null && path.length > 0) resolve(path)
+        else resolve(null)
+      },
+      fail: () => resolve(null)
+    })
+  })
+}
+
+/** 小程序图片组件不直接显示局域网 HTTP 图，先落到本地临时文件。 */
+export async function displayAtlasUrl(url: string | null): Promise<string> {
+  if (url == null || url.length === 0) return ''
+  if (!isMiniProgram()) return url
+  const cached = localImageCache.get(url)
+  if (cached != null) return cached
+  const local = await downloadAtlas(url)
+  if (local == null) return ''
+  localImageCache.set(url, local)
+  return local
 }
 
 export async function getAtlasThumbUrl(

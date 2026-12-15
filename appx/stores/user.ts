@@ -31,6 +31,7 @@ export const useUserStore = defineStore('user', () => {
   const learner = ref<LearnerInfo | null>(null)
   const children = ref<LearnerInfo[]>([])
   const roleChosen = ref(false)
+  const isGuest = ref(false)
 
   const isChinese = computed(() => activeSubject.value === 'chinese')
   const isParent = computed(() => activeRole.value === 'parent')
@@ -46,6 +47,7 @@ export const useUserStore = defineStore('user', () => {
     username.value = user.username
     userId.value = user.id
     isAdmin.value = user.isAdmin === true
+    isGuest.value = user.isGuest === true
     hasOnboarded.value = user.hasOnboarded !== false
     plan.value = user.plan != null && user.plan.length > 0 ? user.plan : 'free'
     const nextSubject = subjectForAccount(isAdmin.value, user.activeSubject)
@@ -212,6 +214,16 @@ export const useUserStore = defineStore('user', () => {
     }, 400)
   }
 
+  function adoptSession(result: { accessToken?: string; refreshToken?: string; user?: AuthUser }): void {
+    if (result.accessToken == null || result.accessToken.length === 0) {
+      throw new Error('登录失败')
+    }
+    saveTokenPair(result.accessToken, result.refreshToken)
+    if (result.user != null) persistUser(result.user)
+    markRoleChosen()
+    isLoggedIn.value = true
+  }
+
   async function login(user: string, password: string, code?: string): Promise<void> {
     try {
       const result = await authAPI.login(user, password, code)
@@ -256,6 +268,7 @@ export const useUserStore = defineStore('user', () => {
     username.value = ''
     userId.value = ''
     isAdmin.value = false
+    isGuest.value = false
     hasOnboarded.value = true
     plan.value = 'free'
     activeSubject.value = 'english'
@@ -319,6 +332,8 @@ export const useUserStore = defineStore('user', () => {
     children,
     learnerName,
     roleChosen,
+    isGuest,
+    adoptSession,
     login,
     register,
     logout,

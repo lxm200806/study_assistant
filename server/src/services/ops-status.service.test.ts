@@ -70,6 +70,33 @@ describe('ops status', () => {
     expect(live.api).toEqual({ ok: true, state: 'ok' })
   })
 
+  it('reads student API readiness from OPS_API_URL instead of this process', async () => {
+    vi.stubEnv('OPS_API_URL', 'http://api:3004/ready')
+    boot.ready = true
+    const fetchMock = vi.fn().mockResolvedValue({
+      ok: false,
+      status: 503,
+      json: async () => ({ error: 'starting' })
+    })
+    vi.stubGlobal('fetch', fetchMock)
+
+    const live = await getOpsLive()
+
+    expect(fetchMock).toHaveBeenCalledWith('http://api:3004/ready', expect.any(Object))
+    expect(live.api).toEqual({ ok: true, state: 'ok' })
+    expect(live.starting).toBe(true)
+  })
+
+  it('reports the student API down when OPS_API_URL cannot be reached', async () => {
+    vi.stubEnv('OPS_API_URL', 'http://api:3004/ready')
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('down')))
+
+    const live = await getOpsLive()
+
+    expect(live.api).toEqual({ ok: false, state: 'down' })
+    expect(live.starting).toBe(false)
+  })
+
   it('does not include login or study counts on the public probe', async () => {
     const live = await getOpsLive()
     expect(live).not.toHaveProperty('activeLogins')

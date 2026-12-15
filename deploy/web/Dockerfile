@@ -6,7 +6,6 @@ FROM nginx:1.27-alpine
 COPY deploy/nginx/nginx.conf /etc/nginx/conf.d/default.conf
 COPY deploy/nginx/security-headers.conf /etc/nginx/security-headers.conf
 COPY appx/unpackage/dist/build/web /usr/share/nginx/html
-COPY deploy/ops/ /usr/share/nginx/html/ops/
 # 默认资源根地址；线上可用卷挂载覆盖，改完刷新即可，不必重打镜像
 COPY deploy/web/config.json /usr/share/nginx/html/config.json
 

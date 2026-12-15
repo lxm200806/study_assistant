@@ -51,6 +51,15 @@ export const usernameCheckBodySchema = z.object({
   username: z.string().trim().min(1, '请输入用户名').max(64, '用户名过长')
 })
 
+export const wechatCodeBodySchema = z.object({
+  code: z.string().trim().min(1, '缺少微信 code').max(128)
+})
+
+export const guestPhoneBodySchema = z.object({
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
+})
+
 export const registerBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
   password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),

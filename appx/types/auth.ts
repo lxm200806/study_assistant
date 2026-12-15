@@ -12,6 +12,7 @@ export interface AuthUser {
   id: string
   username: string
   isAdmin?: boolean
+  isGuest?: boolean
   hasOnboarded?: boolean
   plan?: string
   activeSubject?: Subject

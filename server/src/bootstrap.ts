@@ -37,6 +37,13 @@ async function runStep(name: string, task: () => Promise<unknown>): Promise<void
  * 启动后的内容同步。各步骤相互独立，单步失败不会阻断其余内容，
  * 失败信息会通过 /ready 暴露出来。
  */
+/** 管理接口不跑词书同步。学员接口仍走 bootstrap()。 */
+export async function bootstrapAdmin(): Promise<void> {
+  await runStep('admin', () => ensureAdminUser())
+  state.ready = true
+  state.finishedAt = new Date().toISOString()
+}
+
 export async function bootstrap(): Promise<void> {
   await runStep('admin', () => ensureAdminUser())
   await runStep('vocabulary', () => initVocabulary())

@@ -46,6 +46,20 @@ async function withTimeout<T>(task: Promise<T>, ms: number): Promise<T> {
   }
 }
 
+async function probeStudentApi(): Promise<{ api: OpsProbe; starting: boolean }> {
+  const url = process.env.OPS_API_URL?.trim()
+  if (!url) return { api: probe('ok'), starting: !getBootState().ready }
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) })
+    if (res.ok) return { api: probe('ok'), starting: false }
+    const body = (await res.json().catch(() => null)) as { error?: string } | null
+    if (res.status === 503 && body?.error === 'starting') return { api: probe('ok'), starting: true }
+    return { api: probe('down'), starting: false }
+  } catch {
+    return { api: probe('down'), starting: false }
+  }
+}
+
 async function probeWeb(): Promise<OpsProbe> {
   const url = process.env.OPS_WEB_URL?.trim()
   if (!url) return probe('unconfigured')
@@ -71,13 +85,18 @@ async function countStudying(): Promise<OpsStudying | null> {
 }
 
 export async function getOpsLive(): Promise<OpsLive> {
-  const [web, database, redis] = await Promise.all([probeWeb(), probeDatabase(), kvPing()])
+  const [web, database, redis, studentApi] = await Promise.all([
+    probeWeb(),
+    probeDatabase(),
+    kvPing(),
+    probeStudentApi()
+  ])
   return {
     web,
-    api: probe('ok'),
+    api: studentApi.api,
     database,
     redis: probe(redis),
-    starting: !getBootState().ready
+    starting: studentApi.starting
   }
 }
 

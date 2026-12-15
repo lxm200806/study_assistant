@@ -1,9 +1,9 @@
 <template>
-  <view class="page">
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="head">
-      <text class="eyebrow">账号</text>
+      <text class="eyebrow">我的</text>
       <text class="title">{{ userStore.displayName || userStore.username }}</text>
-      <text class="desc">{{ userStore.isStudentRole ? '当前学习角色：' + userStore.learnerName : '家长账号' }}</text>
+      <text class="desc">{{ userStore.isGuest ? '游客，学习记录记在这个账号上' : (userStore.isStudentRole ? '当前学习角色：' + userStore.learnerName : '家长账号') }}</text>
     </view>
 
     <view class="card">
@@ -25,16 +25,28 @@
       </view>
     </view>
 
+    <view v-if="userStore.isGuest" class="card">
+      <text class="row-label">绑定手机号后不再是游客，练习记录仍在这个账号。游客不参与签到和活动赠送，知豆用完不再每天补充。</text>
+      <input class="field" type="number" v-model="phone" placeholder="手机号" />
+      <input class="field" type="number" v-model="smsCode" placeholder="验证码" />
+      <button class="ghost" @tap="sendCode">获取验证码</button>
+      <button class="primary" @tap="bindPhone">绑定手机号</button>
+    </view>
+
     <button class="primary" @tap="goMembership">会员与套餐</button>
+    <button class="ghost" @tap="goTheme">主题</button>
     <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
     <button class="ghost" @tap="switchRole">切换角色</button>
     <button class="danger" @tap="logout">退出登录</button>
+    <StudentNav active="mine" />
   </view>
 </template>
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
+import { authAPI } from '@/services/auth'
 import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import { useEntitlementsStore } from '@/stores/entitlements'
 import { PERMISSIONS } from '@/utils/permissions'
@@ -42,6 +54,8 @@ import { PERMISSIONS } from '@/utils/permissions'
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()
 const zhidou = ref<ZhiDouStatus | null>(null)
+const phone = ref('')
+const smsCode = ref('')
 const zhidouText = computed(() => {
   const data = zhidou.value
   if (data == null) return '…'
@@ -54,6 +68,33 @@ const planTitle = computed(() => {
   if (entitlements.subscriptions.length > 0) return entitlements.subscriptions[0].planName
   return '免费版'
 })
+
+function sendCode(): void {
+  void authAPI.sendSms(phone.value.trim()).then(() => {
+    uni.showToast({ title: '验证码已发送', icon: 'none' })
+  }).catch((error: unknown) => {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '发送失败'
+    uni.showToast({ title: message, icon: 'none' })
+  })
+}
+
+function bindPhone(): void {
+  void authAPI.bindPhone(phone.value.trim(), smsCode.value.trim()).then(result => {
+    if (result.user != null) userStore.applyProfile(result.user)
+    uni.showToast({ title: '已绑定', icon: 'none' })
+  }).catch((error: unknown) => {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '绑定失败'
+    uni.showToast({ title: message, icon: 'none' })
+  })
+}
+
+function goTheme(): void {
+  uni.navigateTo({ url: '/pages/theme/theme' })
+}
 
 function goLedger(): void {
   uni.navigateTo({ url: '/pages/mine/zhidou' })
@@ -102,7 +143,7 @@ onShow(async () => {
   min-height: 100vh;
   background-color: var(--appx-main-bg, #f4f1ea);
   color: var(--appx-ink, #1f1a14);
-  padding: 22px 18px 60px;
+  padding: 22px 18px 96px;
   box-sizing: border-box;
 }
 
@@ -183,6 +224,20 @@ onShow(async () => {
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
+}
+
+.field {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  font-size: 16px;
 }
 
 .danger {

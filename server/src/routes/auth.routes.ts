@@ -8,6 +8,7 @@ import {
   profileHandler,
   onboardHandler,
   wechatLoginHandler,
+  bindGuestPhoneHandler,
   setSubjectHandler,
   listStudentsHandler,
   createStudentHandler,
@@ -40,13 +41,14 @@ import {
   registerBodySchema,
   smsSendBodySchema,
   usernameCheckBodySchema,
+  wechatCodeBodySchema,
+  guestPhoneBodySchema,
   roleBodySchema,
   setActiveStudentBodySchema,
   studentNameBodySchema,
   subjectBodySchema,
   twoFactorCodeBodySchema
 } from '../validation/schemas'
-import { isProduction } from '../config/env'
 import { RATE_LIMITS } from '../config/rate-limits'
 
 const router = Router()
@@ -86,12 +88,18 @@ router.put('/role', authMiddleware, validateBody(roleBodySchema), setRoleHandler
 router.put('/students/active', authMiddleware, validateBody(setActiveStudentBodySchema), setActiveStudentHandler)
 router.put('/students/:id', authMiddleware, validateParams(idParamsSchema), validateBody(studentNameBodySchema), renameStudentHandler)
 router.delete('/students/:id', authMiddleware, validateParams(idParamsSchema), archiveStudentHandler)
-if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {
-  router.post(
-    '/wechat',
-    rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
-    wechatLoginHandler
-  )
-}
+router.post(
+  '/wechat',
+  rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
+  validateBody(wechatCodeBodySchema),
+  wechatLoginHandler
+)
+router.post(
+  '/guest/phone',
+  authMiddleware,
+  smsLimit,
+  validateBody(guestPhoneBodySchema),
+  bindGuestPhoneHandler
+)
 
 export default router

@@ -171,7 +171,7 @@ import { requireEnglishStudent } from '@/utils/subject'
 import { type MapWordEntry, type VocabularyMapData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
-import { getAtlasThumbUrl } from '@/utils/wordAtlas'
+import { displayAtlasUrl, getAtlasThumbUrl } from '@/utils/wordAtlas'
 import { isTtsSupported, speakTts, unlockTtsPlayback } from '@/platform/tts'
 
 type Scope = 'book' | 'mine'
@@ -301,8 +301,8 @@ async function fillThumbs(words: MapWordEntry[]): Promise<void> {
   for (let i = 0; i < words.length; i++) {
     const word = words[i]
     if (next[word.wordId] != null) continue
-    const url = await getAtlasThumbUrl(word.word, 64)
-    next[word.wordId] = url ?? ''
+    const url = await displayAtlasUrl(await getAtlasThumbUrl(word.word, 64))
+    next[word.wordId] = url
     changed = true
   }
   if (changed) thumbs.value = next

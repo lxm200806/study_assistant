@@ -1,6 +1,6 @@
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
-import { applyDailyGrant, applyPenalty, spellingShouldCharge } from './zhidou-logic'
+import { applyDailyGrant, applyGuestGrant, applyPenalty, spellingShouldCharge } from './zhidou-logic'
 import { zhidouEntryTitle } from './zhidou-ledger'
 
 const MEMBER_PLANS = ['english_core_month', 'english_core_year', 'english_core_5y']
@@ -45,10 +45,12 @@ export async function getZhidouStatus(userOrLearnerId: string): Promise<ZhiDouSt
   const today = todayKey(now)
   const user = await prisma.user.findUnique({
     where: { id: accountId },
-    select: { zhidou: true, zhidouGrantedOn: true }
+    select: { zhidou: true, zhidouGrantedOn: true, isGuest: true }
   })
   if (!user) return { balance: 0, member: false, canPlay: false }
-  const grant = applyDailyGrant(user.zhidou, user.zhidouGrantedOn, today)
+  const grant = user.isGuest
+    ? applyGuestGrant(user.zhidou, user.zhidouGrantedOn)
+    : applyDailyGrant(user.zhidou, user.zhidouGrantedOn, today)
   if (grant.granted) {
     await prisma.$transaction([
       prisma.user.update({

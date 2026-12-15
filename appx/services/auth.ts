@@ -13,6 +13,14 @@ export interface SetActiveStudentResponse extends ApiResponse<unknown> {
 }
 
 export const authAPI = {
+  wechat(code: string): Promise<TokenResponse> {
+    return requestDirect<TokenResponse>('/auth/wechat', 'POST', { code })
+  },
+
+  bindPhone(phone: string, code: string): Promise<TokenResponse> {
+    return request<TokenResponse>('/auth/guest/phone', 'POST', { phone, code })
+  },
+
   login(username: string, password: string, code?: string): Promise<TokenResponse> {
     const body: Record<string, string> = { username, password }
     if (code != null && code.length > 0) body.code = code

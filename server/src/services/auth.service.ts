@@ -1,8 +1,10 @@
+import { randomBytes } from 'crypto'
 import prisma from '../prisma/client'
 import { hashPassword, comparePassword } from '../utils/password'
 import { LoginDto, RegisterDto, TokenResponse } from '../types'
 import { assertRegisterSms } from './sms.service'
-import { ensureActiveLearner, setActiveLearner, type LearnerSummary } from './family.service'
+import { createChild, ensureActiveLearner, listChildren, setActiveLearner, type LearnerSummary } from './family.service'
+import { todayKey } from '../utils/date-key'
 import { isProduction } from '../config/env'
 import {
   issueSessionTokens,
@@ -30,11 +32,13 @@ function toUserResponse(user: {
   displayName?: string | null
   activeLearnerId?: string | null
   activeRole?: string | null
+  isGuest?: boolean
 }, extras?: { children?: LearnerSummary[]; learner?: LearnerSummary | null }) {
   return {
     id: user.id,
     username: user.username,
     isAdmin: user.isAdmin,
+    isGuest: user.isGuest === true,
     hasOnboarded: user.hasOnboarded ?? false,
     plan: user.plan ?? 'free',
     activeSubject: normalizeSubject(user.activeSubject),
@@ -57,6 +61,7 @@ async function withFamily(user: {
   displayName?: string | null
   activeLearnerId?: string | null
   activeRole?: string | null
+  isGuest?: boolean
 }) {
   const family = await ensureActiveLearner(user.id, user.activeLearnerId)
   return toUserResponse({ ...user, activeLearnerId: family.activeLearnerId }, family)
@@ -207,25 +212,78 @@ export async function setActiveRole(userId: string, role?: string, studentId?: s
   throw new Error('请选择家长或学生角色')
 }
 
-export async function wechatLoginStub(code: string, context?: SessionContext) {
-  if (isProduction() || process.env.WECHAT_LOGIN_STUB !== 'true') {
-    throw new Error('Wechat login is not configured')
+async function exchangeWechatCode(code: string): Promise<string> {
+  const trimmed = code.trim()
+  if (trimmed.length === 0) throw new Error('Invalid wechat code')
+  const appid = process.env.WECHAT_MP_APPID || 'wx32e635c32f59a0d1'
+  const secret = process.env.WECHAT_MP_SECRET || ''
+  if (secret.length === 0) {
+    if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {
+      return `wx_${trimmed.slice(0, 16)}`
+    }
+    throw new Error('微信登录未配置')
   }
-  if (!code) throw new Error('Invalid wechat code')
-  const openId = `wx_${code.slice(0, 16)}`
+  const url = new URL('https://api.weixin.qq.com/sns/jscode2session')
+  url.searchParams.set('appid', appid)
+  url.searchParams.set('secret', secret)
+  url.searchParams.set('js_code', trimmed)
+  url.searchParams.set('grant_type', 'authorization_code')
+  const response = await fetch(url)
+  const body = (await response.json()) as { openid?: string; errmsg?: string }
+  if (body.openid == null || body.openid.length === 0) {
+    throw new Error(body.errmsg || '微信登录失败')
+  }
+  return body.openid
+}
+
+function guestUsername(openId: string): string {
+  const tail = openId.replace(/[^a-zA-Z0-9]/g, '').slice(-12)
+  return `guest_${tail.length > 0 ? tail : 'user'}`
+}
+
+/** 用小程序 code 换 OpenID。同一个 OpenID 始终回到同一个游客，不另开账号。 */
+export async function wechatGuestLogin(code: string, context?: SessionContext) {
+  const openId = await exchangeWechatCode(code)
   let user = await prisma.user.findUnique({ where: { wxOpenId: openId } })
   if (!user) {
+    let username = guestUsername(openId)
+    const taken = await prisma.user.findUnique({ where: { username }, select: { id: true } })
+    if (taken) username = `${username}_${randomBytes(2).toString('hex')}`
     user = await prisma.user.create({
       data: {
-        username: `wx_${openId.slice(-8)}`,
-        passwordHash: await hashPassword(openId),
+        username,
+        passwordHash: await hashPassword(randomBytes(24).toString('hex')),
         wxOpenId: openId,
-        activeRole: 'parent'
+        isGuest: true,
+        hasOnboarded: true,
+        activeRole: 'student',
+        activeSubject: 'english',
+        displayName: '游客'
       }
     })
+    await createChild(user.id, '我')
+    user = await prisma.user.findUniqueOrThrow({ where: { id: user.id } })
+  } else {
+    const kids = await listChildren(user.id)
+    if (kids.length === 0) await createChild(user.id, '我')
+    user = await prisma.user.findUniqueOrThrow({ where: { id: user.id } })
   }
   const tokens = await issueSessionTokens(user, context)
   return { ...tokens, user: await withFamily(user) }
+}
+
+export async function bindGuestPhone(userId: string, phone: string, code: string) {
+  const user = await prisma.user.findUnique({ where: { id: userId } })
+  if (!user) throw new Error('User not found')
+  if (!user.isGuest) throw new Error('当前账号已绑定')
+  const normalized = await assertRegisterSms(phone, code)
+  const taken = await prisma.user.findUnique({ where: { phone: normalized }, select: { id: true } })
+  if (taken && taken.id !== userId) throw new Error('这个手机号已经注册')
+  const updated = await prisma.user.update({
+    where: { id: userId },
+    data: { phone: normalized, isGuest: false, zhidouGrantedOn: todayKey() }
+  })
+  return withFamily(updated)
 }
 
 export async function getTwoFactorStatus(userId: string) {

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 发布 APPX Web 版：
 #   1. HBuilderX 生成生产 Web 包（appx/unpackage/dist/build/web）
-#   2. publish_remote.sh 打包并发布镜像
+#   2. publish_app.sh 只发布学员网页和学员接口
 #
 # 用法：
 #   ./publish_appx_web.sh                 # 构建 + 发布
@@ -13,7 +13,7 @@
 # - HBuilderX 需要先启动，否则 CLI publish 会失败。
 # - 图鉴/音频根地址：生产读服务器 config.json 的 assetBase（可发布后修改）；
 #   内置默认仍在 appx/config/env.ts，仅作 config.json 缺失时的兜底。
-# - 发布阶段复用 publish_remote.sh：构建 API/Web，并带上 Postgres、Redis 镜像。
+# - 发布阶段调用 publish_app.sh，只换学员网页和学员接口。
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -46,7 +46,7 @@ usage() {
 环境变量：
   HBUILDERX_CLI       HBuilderX CLI 路径（默认 scripts/appx-hx.mjs 内置路径）
   APPX_WEB_DIR        Web 产物目录（默认 appx/unpackage/dist/build/web）
-  REMOTE_HOST / REMOTE_USER / REMOTE_DIR / SSH_PORT   传给 publish_remote.sh
+  REMOTE_HOST / REMOTE_USER / REMOTE_DIR / SSH_PORT   传给 publish_app.sh
 
 示例：
   ./publish_appx_web.sh
@@ -140,15 +140,15 @@ fi
 if [ "$DO_DEPLOY" -eq 1 ]; then
   command -v docker >/dev/null 2>&1 || die "未找到 docker"
   docker info >/dev/null 2>&1 || die "Docker 未运行，请先启动 Docker Desktop"
-  [ -f "$ROOT/publish_remote.sh" ] || die "缺少 publish_remote.sh"
+  [ -f "$ROOT/publish_app.sh" ] || die "缺少 publish_app.sh"
 
   if [ -n "$REMOTE_HOST_ARG" ]; then export REMOTE_HOST="$REMOTE_HOST_ARG"; fi
   if [ -n "$REMOTE_USER_ARG" ]; then export REMOTE_USER="$REMOTE_USER_ARG"; fi
   if [ -n "$REMOTE_DIR_ARG" ]; then export REMOTE_DIR="$REMOTE_DIR_ARG"; fi
   if [ -n "$SSH_PORT_ARG" ]; then export SSH_PORT="$SSH_PORT_ARG"; fi
 
-  log "发布到服务器（会同时构建 API 和 Web 镜像）"
-  ( cd "$ROOT" && bash ./publish_remote.sh )
+  log "发布学员网页和学员接口"
+  ( cd "$ROOT" && bash ./publish_app.sh )
 
   HOST="${REMOTE_HOST:-192.168.31.42}"
   log "发布完成：http://$HOST/"

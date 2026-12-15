@@ -48,7 +48,9 @@
       </view>
 
       <view class="stage">
-        <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
+        <view class="intro-art">
+          <image v-if="thumb.length > 0" class="intro-art-img" :src="thumb" mode="aspectFill" />
+        </view>
         <view class="word-row">
           <text class="big-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
           <text class="speaker" @tap.stop="playCurrent">🔊</text>
@@ -84,7 +86,9 @@
       </view>
 
       <view class="stage quiz-stage">
-        <image v-if="thumb.length > 0" class="intro-art" :src="thumb" mode="aspectFill" />
+        <view class="intro-art">
+          <image v-if="thumb.length > 0" class="intro-art-img" :src="thumb" mode="aspectFill" />
+        </view>
         <text class="quiz-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
         <text v-if="currentWord && currentWord.senseLabel" class="sense-chip">{{ currentWord.senseLabel }}</text>
       </view>
@@ -234,6 +238,7 @@ import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import {
   atlasThumbUrl,
+  displayAtlasUrl,
   pickAtlasSize,
   preloadWordAtlasIndex,
   resolveAtlasId
@@ -344,13 +349,20 @@ const currentWord = computed<Vocabulary | null>(() => {
 })
 
 watch(currentWord, (word: Vocabulary | null) => {
-  thumb.value = ''
-  if (word == null || word.word.length === 0) return
+  if (word == null || word.word.length === 0) {
+    thumb.value = ''
+    return
+  }
+  const token = word.id
   void (async () => {
     const id = await resolveAtlasId(word.word, word.senseKey)
-    if (currentWord.value?.word === word.word) {
-      thumb.value = atlasThumbUrl(id, pickAtlasSize(360)) ?? ''
-    }
+    const local = await displayAtlasUrl(atlasThumbUrl(id, pickAtlasSize(360)))
+    if (currentWord.value?.id !== token) return
+    thumb.value = local
+    const next = phase.value === 'study' ? words.value[studyIndex.value + 1] : null
+    if (next == null) return
+    const nextId = await resolveAtlasId(next.word, next.senseKey)
+    await displayAtlasUrl(atlasThumbUrl(nextId, pickAtlasSize(360)))
   })()
 })
 
@@ -1036,6 +1048,12 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 14px;
   margin-bottom: 8px;
   background-color: var(--appx-surface, #fffdf8);
+  overflow: hidden;
+}
+
+.intro-art-img {
+  width: 148px;
+  height: 148px;
 }
 
 .feedback-art {

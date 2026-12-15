@@ -25,14 +25,20 @@ cli publish web --project appx
 
 ## 发布
 
-只在开发机执行 `./publish_remote.sh`。它会在本机打出 API、网页镜像，并带上 `postgres:16-alpine`、`redis:7-alpine`，传到服务器后 `docker load` 并启动。服务器不拉代码、不编译、不访问外网拉镜像。
+在开发机执行，服务器不拉代码、不编译、不访问外网拉镜像。分组发布只换这一组容器。
 
 ```bash
-cli publish web --project appx
-./publish_remote.sh
+./publish_appx_web.sh      # 打学员网页包，并发布学员网页 + 学员接口
+./publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
+./publish_admin.sh         # 客户端后台 + 管理接口
+./publish_ops.sh           # 运维后台
+./publish_www.sh           # 官网
+./publish_gateway.sh       # 入口
+./publish_data.sh          # 数据库 + Redis（很少需要）
+./publish_remote.sh        # 以上全部
 ```
 
-数据库容器已在运行时，脚本会先在服务器上做一份 `pg_dump`。网页包不存在时脚本会停住。首次启动 API 仍要等词书初始化，可能 10–30 分钟。
+第一次部署用 `./publish_remote.sh`。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
 
 可用环境变量覆盖目标：
 
@@ -44,7 +50,7 @@ SSH_PORT=22
 ```
 
 - `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
-- 上传的是 API、网页、Postgres、Redis 镜像和 `docker-compose.prod.yml`。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
+- 分组脚本只上传这一组的镜像，并只重启对应容器。`./publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
 - 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
 - 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
@@ -52,10 +58,18 @@ SSH_PORT=22
 
 | 容器 | 说明 |
 |------|------|
-| `prod-zhiyu-web` | Nginx，托管 H5 静态页，反代 `/api` |
-| `prod-zhiyu-api` | Express 后端，启动时自动 `prisma migrate deploy` |
-| `prod-zhiyu-db` | PostgreSQL 16，数据持久化在 volume |
-| `prod-zhiyu-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
+| `prod-zhiyu-gateway` | 入口。80 端口按域名转发，本身不存放页面 |
+| `prod-zhiyu-web` | 学员 App 静态页，反代 `/api` 到学员接口。不对外映射端口 |
+| `prod-zhiyu-api` | 学员接口。启动时迁移数据库并同步词书 |
+| `prod-zhiyu-admin-api` | 管理接口（同一镜像的另一个进程）。登录、用户、知豆、机器状态。不跑词书同步 |
+| `prod-zhiyu-admin-web` | 客户端后台。域名 `admin.muxizhiyu.cn`，也可走 `5280` |
+| `prod-zhiyu-ops-web` | 运维后台。域名 `ops.muxizhiyu.cn`，也可走 `5281` |
+| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。域名 `muxizhiyu.cn`、`www.muxizhiyu.cn`，也可走 `5282` |
+| `prod-zhiyu-db` | PostgreSQL 16 |
+| `prod-zhiyu-redis` | Redis |
+| `prod-zhiyu-tts` | 可选语音合成，仅 `--profile tts`，不暴露公网 |
+
+域名 `muxizhiyu.cn`：根域名和 `www` 是天津沐兮科技有限公司官网，`/zhiyu/` 是知语观己宣传页；`app` 学员 App，`admin` 客户端后台，`ops` 运维后台。用 IP 打开 80 端口时仍是学员 App；官网也可走 `http://IP:5282/`。`cdn` 图鉴在另一台机器。
 
 ### 测试 / 线上两套环境
 
@@ -63,9 +77,9 @@ SSH_PORT=22
 |---|---|---|
 | Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
 | Compose project | `zhiyu_test` | `zhiyu_prod` |
-| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{db,redis,api,web,tts}` |
+| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis,tts}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
-| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | Web `80`（`HTTP_PORT`）；API `3004`、Redis `6379` 仅内网 |
+| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | 入口 `80`（`HTTP_PORT`）；后台 `5280`/`5281`，官网 `5282`；API `3004`、Redis `6379` 仅内网 |
 | 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data` 等 |
 | 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | 开发机 `./publish_remote.sh` |
 
@@ -114,8 +128,8 @@ CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建�
 
 ## HTTPS
 
-生产环境语音功能（麦克风）需要 HTTPS。API 容器不再映射宿主机端口，外部只能经
-`prod-zhiyu-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
+生产环境语音功能（麦克风）需要 HTTPS。API 容器不映射宿主机端口，外部经
+`prod-zhiyu-gateway` 按域名进入。证书加在入口容器上，不要加到学员网页容器。
 可在宿主机 Nginx/Caddy 前再加一层，或使用 certbot：
 
 ```bash
@@ -138,7 +152,7 @@ cli publish web --project appx
 ## GitHub Actions 自动构建镜像（可选）
 
 推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
-开发机先 `cli publish web --project appx`，再 `./publish_remote.sh`。脚本在本机打出 API、网页，并带上 Postgres、Redis，传到服务器后只加载并启动。
+开发机先 `cli publish web --project appx`。只更新学员端用 `./publish_app.sh`；全部容器用 `./publish_remote.sh`。
 
 服务器拉取预构建镜像（无需本地 build）：
 

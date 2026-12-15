@@ -211,7 +211,7 @@ import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
-import { atlasThumbUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
+import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
 import { vocabularyAPI } from '@/services/learning'
 import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
 import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
@@ -265,8 +265,9 @@ watch(current, (word: TypingQueueWord | null) => {
   const wordId = word.id
   void (async () => {
     const atlasId = await resolveAtlasId(word.word, word.senseKey)
+    const local = await displayAtlasUrl(atlasThumbUrl(atlasId, pickAtlasSize(240)))
     if (current.value?.id !== wordId) return
-    thumb.value = atlasThumbUrl(atlasId, pickAtlasSize(240)) ?? ''
+    thumb.value = local
   })()
 })
 const activeMode = computed<SpellMode>(() => {
