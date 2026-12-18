@@ -69,3 +69,15 @@ appx/node_modules/
 
 # 自然拼读音频（本地生成，不入库）
 appx/static/phonics/
+
+# 本地实验工具、试听页与中间产物（不入库）
+.cursor/settings.json
+dic/
+tools/phonics-review/
+appx/data/phonics/test-unit-cards.json
+appx/data/phonics/test-unit-cmu.json
+appx/data/phonics/test-unit-cmu-cues.json
+scripts/build-cmu-syllables.py
+scripts/build-phonics-test-unit.py
+scripts/gen-lesson1-syllable-audio.mjs
+scripts/gen-lesson1-syllable-audio.py
