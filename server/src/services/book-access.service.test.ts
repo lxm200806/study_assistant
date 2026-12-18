@@ -1,8 +1,11 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { todayKey } from '../utils/date-key'
 
 const prismaMock = vi.hoisted(() => ({
   learner: { findUnique: vi.fn() },
-  user: { findUnique: vi.fn() },
+  user: { findUnique: vi.fn(), update: vi.fn() },
+  subscription: { findFirst: vi.fn() },
+  classMember: { findMany: vi.fn() },
   book: { findUnique: vi.fn(), findMany: vi.fn() },
   userBookUnlock: { findUnique: vi.fn(), findMany: vi.fn() }
 }))
@@ -25,6 +28,11 @@ function account(overrides: Partial<AccountOverrides> = {}) {
   return {
     id: 'acc-1',
     isAdmin: false,
+    plan: 'free',
+    planExpiresAt: null,
+    zhidou: 0,
+    zhidouGrantedOn: todayKey(),
+    isGuest: false,
     ...overrides
   }
 }
@@ -34,6 +42,9 @@ describe('book access', () => {
     vi.clearAllMocks()
     prismaMock.learner.findUnique.mockResolvedValue(null)
     prismaMock.user.findUnique.mockResolvedValue(account())
+    prismaMock.subscription.findFirst.mockResolvedValue(null)
+    prismaMock.classMember.findMany.mockResolvedValue([])
+    prismaMock.user.update.mockImplementation(async ({ data }: { data: { zhidou: number } }) => ({ zhidou: data.zhidou }))
     prismaMock.book.findUnique.mockResolvedValue(null)
     prismaMock.book.findMany.mockResolvedValue([])
     prismaMock.userBookUnlock.findUnique.mockResolvedValue(null)

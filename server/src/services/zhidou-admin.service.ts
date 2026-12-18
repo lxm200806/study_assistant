@@ -8,7 +8,8 @@ const userSelect = {
   displayName: true,
   zhidou: true,
   plan: true,
-  isAdmin: true
+  isAdmin: true,
+  classOwnerEnabled: true
 } as const
 
 export async function searchAdminUsers(q: string) {
@@ -95,6 +96,16 @@ export async function renameAdminUser(id: string, displayName: string) {
   return prisma.user.update({
     where: { id },
     data: { displayName },
+    select: userSelect
+  })
+}
+
+export async function setUserClassOwner(id: string, enabled: boolean) {
+  const existing = await prisma.user.findUnique({ where: { id }, select: { id: true } })
+  if (!existing) throw new Error('USER_NOT_FOUND')
+  return prisma.user.update({
+    where: { id },
+    data: { classOwnerEnabled: enabled },
     select: userSelect
   })
 }

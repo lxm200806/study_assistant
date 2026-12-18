@@ -20,6 +20,7 @@ import billingRoutes from './routes/billing.routes'
 import pushRoutes from './routes/push.routes'
 import entitlementRoutes from './routes/entitlement.routes'
 import zhidouRoutes from './routes/zhidou.routes'
+import classRoutes from './routes/class.routes'
 import { errorMiddleware } from './middleware/error'
 import { requestContext } from './middleware/request-context'
 import { accessLog } from './middleware/access-log'
@@ -92,6 +93,7 @@ export function createApp() {
     app.use(`${base}/push`, pushRoutes)
     app.use(`${base}/entitlements`, entitlementRoutes)
     app.use(`${base}/zhidou`, zhidouRoutes)
+    app.use(`${base}/class`, classRoutes)
   }
   mountApi('/api')
   mountApi('/api/v1')

@@ -23,14 +23,14 @@ const CATALOG = [
   {
     title: '日常开发（API + APPX Web）',
     entries: [
-      ['dev', '一键启动：DB 检查 + Prisma + API 3005 + APPX Web 5273', ACTIVE],
-      ['dev:status', '查看数据库、API、APPX Web、图鉴资源状态', ACTIVE],
+      ['dev', '一键启动：DB 检查 + Prisma + API 3005 + APPX Web 5273 + 管理后台 5280', ACTIVE],
+      ['dev:status', '查看数据库、API、APPX Web、图鉴资源、管理后台状态', ACTIVE],
       ['dev:api', '只启动后端 API（前台）', ACTIVE],
       ['dev:appx', '只启动 APPX Web（前台，走 dev.mjs 管理）', ACTIVE],
       ['dev:admin', '启动后台管理网页（5280，代理到 API 3005）', ACTIVE],
       ['build:admin', '构建客户端后台静态页（admin/dist，供发布镜像）', ACTIVE],
-      ['dev:stop', '停止指定目标；必须显式写 appx/api/all，例如 npm run dev:stop -- appx', ACTIVE],
-      ['dev:restart', '重启指定目标；必须显式写 appx/api/all，例如 npm run dev:restart -- appx', ACTIVE]
+      ['dev:stop', '停止指定目标；必须显式写 appx/api/admin/all，例如 npm run dev:stop -- appx', ACTIVE],
+      ['dev:restart', '重启指定目标；必须显式写 appx/api/admin/all，例如 npm run dev:restart -- appx', ACTIVE]
     ]
   },
   {

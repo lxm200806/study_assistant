@@ -1012,7 +1012,28 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         isFree: false
       }
     })
-    const lockedSession = await authed(api.get(`/api/books/${locked.code}/session`))
+    // 有知豆或会员的账号可进入任意词书；403 用无知豆的非会员账号验证词书锁定
+    const lockedUsername = `locked_${Date.now()}`
+    const lockedUser = await prisma.user.create({
+      data: {
+        username: lockedUsername,
+        passwordHash: await hashPassword('TestPass123!'),
+        plan: 'free',
+        zhidou: 0,
+        zhidouGrantedOn: todayKey()
+      }
+    })
+    await prisma.learner.create({
+      data: { accountId: lockedUser.id, name: '锁定测试学生' }
+    })
+    const lockedLogin = await api.post('/api/auth/login').send({
+      username: lockedUsername,
+      password: 'TestPass123!'
+    })
+    expect(lockedLogin.status).toBe(200)
+    const lockedSession = await api
+      .get(`/api/books/${locked.code}/session`)
+      .set('Authorization', `Bearer ${lockedLogin.body.accessToken}`)
     expect(lockedSession.status).toBe(403)
 
     const username = `no_learner_${Date.now()}`
@@ -1208,6 +1229,331 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const final = await userAuth(api.get('/api/entitlements'))
     expect(final.body.data.permissions['english.books.all']).toBeUndefined()
     expect(final.body.data.permissions['english.games']).toMatchObject({ active: true })
+  })
+
+  it('runs the class group, invite join, VIP code and daily zhidou flow', async () => {
+    const settings = await authed(api.get('/api/admin/settings'))
+    expect(settings.status).toBe(200)
+    expect(typeof settings.body.data.classDailyZhidou).toBe('number')
+    const putSettings = await authed(api.put('/api/admin/settings')).send({
+      classDailyZhidou: 222
+    })
+    expect(putSettings.status).toBe(200)
+    expect(putSettings.body.data.classDailyZhidou).toBe(222)
+
+    const stamp = Date.now()
+    async function createUser(username: string) {
+      const created = await prisma.user.create({
+        data: { username, passwordHash: await hashPassword('TestPass123!') }
+      })
+      const login = await api.post('/api/auth/login').send({
+        username,
+        password: 'TestPass123!'
+      })
+      expect(login.status).toBe(200)
+      return { userId: created.id, token: String(login.body.accessToken) }
+    }
+    const ownerUsername = `cls_owner_${stamp}`
+    const owner = await createUser(ownerUsername)
+    const ownerToken = owner.token
+    const ownerUserId = owner.userId
+    const ownerAuth = (req: request.Test) => req.set('Authorization', `Bearer ${ownerToken}`)
+
+    const toggle = await authed(api.patch(`/api/admin/users/${ownerUserId}`)).send({
+      classOwnerEnabled: true
+    })
+    expect(toggle.status).toBe(200)
+    expect(toggle.body.data.classOwnerEnabled).toBe(true)
+
+    const created = await ownerAuth(api.post('/api/class/groups')).send({ name: '测试班级' })
+    expect(created.status).toBe(201)
+    const groupId = String(created.body.data.id)
+    const inviteCode = String(created.body.data.inviteCode)
+    expect(inviteCode).toBeTruthy()
+    expect(created.body.data.capacity).toBe(10)
+
+    const patched = await authed(api.patch(`/api/admin/classes/${groupId}`)).send({
+      capacity: 2,
+      vipCodeQuota: 1
+    })
+    expect(patched.status).toBe(200)
+    expect(patched.body.data).toMatchObject({ capacity: 2, vipCodeQuota: 1, memberCount: 0 })
+
+    const list = await authed(api.get('/api/admin/classes')).query({ q: ownerUsername })
+    expect(list.status).toBe(200)
+    expect(
+      list.body.data.items.some((item: { id: string }) => item.id === groupId)
+    ).toBe(true)
+
+    const memberUsername = `cls_member_${stamp}`
+    const member = await createUser(memberUsername)
+    const memberToken = member.token
+    const memberUserId = member.userId
+    const memberAuth = (req: request.Test) =>
+      req.set('Authorization', `Bearer ${memberToken}`)
+    const student = await memberAuth(api.post('/api/auth/students')).send({ name: '班级学生' })
+    expect(student.status).toBe(201)
+
+    const ownerJoin = await ownerAuth(api.post('/api/class/join')).send({ inviteCode })
+    expect(ownerJoin.status).toBe(400)
+    const badInvite = await memberAuth(api.post('/api/class/join')).send({
+      inviteCode: 'ZZZZZZ'
+    })
+    expect(badInvite.status).toBe(400)
+
+    const joined = await memberAuth(api.post('/api/class/join')).send({ inviteCode })
+    expect(joined.status).toBe(200)
+    const memberId = String(joined.body.data.id)
+    expect(joined.body.data.vipActive).toBe(false)
+
+    const again = await memberAuth(api.post('/api/class/join')).send({ inviteCode })
+    expect(again.status).toBe(409)
+
+    const status = await memberAuth(api.get('/api/zhidou'))
+    expect(status.status).toBe(200)
+    expect(status.body.data).toMatchObject({ balance: 272, member: false, canPlay: true })
+
+    const notOwner = await memberAuth(api.post('/api/class/groups')).send({ name: '无权班级' })
+    expect(notOwner.status).toBe(403)
+
+    const codeRes = await ownerAuth(api.post(`/api/class/groups/${groupId}/vip-codes`)).send({
+      memberId,
+      days: 30
+    })
+    expect(codeRes.status).toBe(201)
+    const vipCode = String(codeRes.body.data.code)
+    expect(vipCode).toBeTruthy()
+
+    const noQuota = await ownerAuth(api.post(`/api/class/groups/${groupId}/vip-codes`)).send({
+      memberId,
+      days: 30
+    })
+    expect(noQuota.status).toBe(409)
+
+    const other = await createUser(`cls_other_${stamp}`)
+    const otherToken = other.token
+    const otherAuth = (req: request.Test) => req.set('Authorization', `Bearer ${otherToken}`)
+    const forbidden = await otherAuth(api.post('/api/class/vip-codes/redeem')).send({
+      code: vipCode
+    })
+    expect(forbidden.status).toBe(403)
+
+    const redeem = await memberAuth(api.post('/api/class/vip-codes/redeem')).send({
+      code: vipCode
+    })
+    expect(redeem.status).toBe(200)
+    const expiresAt = new Date(String(redeem.body.data.vipExpiresAt)).getTime()
+    expect(expiresAt).toBeGreaterThan(Date.now() + 29 * 86_400_000)
+
+    const usedAgain = await memberAuth(api.post('/api/class/vip-codes/redeem')).send({
+      code: vipCode
+    })
+    expect(usedAgain.status).toBe(409)
+
+    const ent = await memberAuth(api.get('/api/entitlements'))
+    expect(ent.status).toBe(200)
+    expect(ent.body.data.permissions['english.books.all']).toMatchObject({ active: true })
+    const vipStatus = await memberAuth(api.get('/api/zhidou'))
+    expect(vipStatus.body.data).toMatchObject({ member: true, canPlay: true })
+
+    const detail = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
+    expect(detail.status).toBe(200)
+    expect(detail.body.data.members.length).toBe(1)
+    expect(detail.body.data.members[0].vipActive).toBe(true)
+
+    const removeVip = await ownerAuth(api.delete(`/api/class/groups/${groupId}/members/${memberId}`))
+    expect(removeVip.status).toBe(409)
+
+    const leave = await memberAuth(api.post('/api/class/leave')).send({ groupId })
+    expect(leave.status).toBe(200)
+    const me = await memberAuth(api.get('/api/class/me'))
+    expect(me.status).toBe(200)
+    expect(me.body.data.memberships.length).toBe(0)
+
+    const afterLeaveZhidou = await memberAuth(api.get('/api/zhidou'))
+    expect(afterLeaveZhidou.body.data.member).toBe(true)
+    const entAfterLeave = await memberAuth(api.get('/api/entitlements'))
+    expect(entAfterLeave.body.data.permissions['english.books.all']).toMatchObject({ active: true })
+
+    await prisma.classMember.update({
+      where: { id: memberId },
+      data: { vipExpiresAt: new Date(Date.now() - 1000) }
+    })
+    await prisma.user.update({
+      where: { id: memberUserId },
+      data: { zhidou: 0, zhidouGrantedOn: '' }
+    })
+    const shrink = await authed(api.patch(`/api/admin/classes/${groupId}`)).send({ capacity: 1 })
+    expect(shrink.status).toBe(200)
+
+    const rejoined = await memberAuth(api.post('/api/class/join')).send({ inviteCode })
+    expect(rejoined.status).toBe(200)
+    const full = await otherAuth(api.post('/api/class/join')).send({ inviteCode })
+    expect(full.status).toBe(409)
+
+    const resumed = await memberAuth(api.get('/api/zhidou'))
+    expect(resumed.body.data).toMatchObject({ balance: 272, member: false })
+
+    const removeOk = await ownerAuth(api.delete(`/api/class/groups/${groupId}/members/${memberId}`))
+    expect(removeOk.status).toBe(200)
+
+    const restore = await authed(api.put('/api/admin/settings')).send({ classDailyZhidou: 200 })
+    expect(restore.status).toBe(200)
+  })
+
+  it('sells class capacity expansion packages with orders and refund records', async () => {
+    const initialSettings = await authed(api.get('/api/admin/settings'))
+    expect(initialSettings.status).toBe(200)
+    expect(initialSettings.body.data.classDefaultCapacity).toBe(10)
+    expect(initialSettings.body.data.classCapacityPrices).toEqual([
+      { members: 50, priceCents: 280 },
+      { members: 100, priceCents: 980 },
+      { members: 200, priceCents: 1980 },
+      { members: 500, priceCents: 4980 },
+      { members: 1000, priceCents: 8800 }
+    ])
+
+    const putCapacity = await authed(api.put('/api/admin/settings')).send({
+      classDefaultCapacity: 60
+    })
+    expect(putCapacity.status).toBe(200)
+    expect(putCapacity.body.data.classDefaultCapacity).toBe(60)
+
+    const putPrice = await authed(api.put('/api/admin/settings')).send({
+      classCapacityPrices: [{ members: 100, priceCents: 150 }]
+    })
+    expect(putPrice.status).toBe(200)
+
+    const badTier = await authed(api.put('/api/admin/settings')).send({
+      classCapacityPrices: [{ members: 123, priceCents: 150 }]
+    })
+    expect(badTier.status).toBe(400)
+
+    const plans = await api.get('/api/billing/plans')
+    expect(plans.status).toBe(200)
+    expect(
+      plans.body.data.some((plan: { code: string }) => plan.code.startsWith('class_capacity_'))
+    ).toBe(false)
+    const capacityPlans = await authed(api.get('/api/class/capacity-plans'))
+    expect(capacityPlans.status).toBe(200)
+    const plan100 = capacityPlans.body.data.find(
+      (plan: { code: string }) => plan.code === 'class_capacity_100'
+    )
+    expect(plan100).toMatchObject({
+      kind: 'class_capacity',
+      members: 100,
+      priceCents: 150
+    })
+
+    const stamp = Date.now()
+    async function createUser(username: string) {
+      const created = await prisma.user.create({
+        data: { username, passwordHash: await hashPassword('TestPass123!') }
+      })
+      const login = await api.post('/api/auth/login').send({
+        username,
+        password: 'TestPass123!'
+      })
+      expect(login.status).toBe(200)
+      return { userId: created.id, token: String(login.body.accessToken) }
+    }
+    const owner = await createUser(`cap_owner_${stamp}`)
+    const ownerAuth = (req: request.Test) => req.set('Authorization', `Bearer ${owner.token}`)
+    const other = await createUser(`cap_other_${stamp}`)
+    const otherAuth = (req: request.Test) => req.set('Authorization', `Bearer ${other.token}`)
+
+    const toggle = await authed(api.patch(`/api/admin/users/${owner.userId}`)).send({
+      classOwnerEnabled: true
+    })
+    expect(toggle.status).toBe(200)
+    const createdGroup = await ownerAuth(api.post('/api/class/groups')).send({ name: '扩容班' })
+    expect(createdGroup.status).toBe(201)
+    expect(createdGroup.body.data.capacity).toBe(60)
+    const groupId = String(createdGroup.body.data.id)
+
+    const noGroup = await ownerAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_capacity_100'
+    })
+    expect(noGroup.status).toBe(400)
+    expect(noGroup.body.error).toBe('CLASS_GROUP_REQUIRED')
+
+    const foreign = await otherAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_capacity_100',
+      groupId
+    })
+    expect(foreign.status).toBe(403)
+    expect(foreign.body.error).toBe('CLASS_GROUP_FORBIDDEN')
+
+    const order = await ownerAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_capacity_100',
+      groupId
+    })
+    expect(order.status).toBe(201)
+    expect(order.body.data.amountCents).toBe(150)
+    expect(order.body.data.classGroupId).toBe(groupId)
+    const orderId = String(order.body.data.id)
+    const paid = await ownerAuth(api.post(`/api/billing/orders/${orderId}/pay`)).send({
+      provider: 'mock'
+    })
+    expect(paid.status).toBe(200)
+    expect(paid.body.data.status).toBe('paid')
+
+    const afterBuy = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
+    expect(afterBuy.status).toBe(200)
+    expect(afterBuy.body.data.group.capacity).toBe(160)
+    expect(afterBuy.body.data.capacityOrders.length).toBe(1)
+    expect(afterBuy.body.data.capacityOrders[0]).toMatchObject({
+      id: orderId,
+      members: 100,
+      amountCents: 150,
+      status: 'paid'
+    })
+
+    const adminDetail = await authed(api.get(`/api/admin/classes/${groupId}`))
+    expect(adminDetail.status).toBe(200)
+    expect(adminDetail.body.data.capacityOrders[0].id).toBe(orderId)
+
+    const duplicate = await ownerAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_capacity_100',
+      groupId
+    })
+    expect(duplicate.status).toBe(409)
+    expect(duplicate.body.error).toBe('CLASS_CAPACITY_ALREADY_PURCHASED')
+
+    const second = await ownerAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_capacity_200',
+      groupId
+    })
+    expect(second.status).toBe(201)
+    expect(second.body.data.amountCents).toBe(1980)
+    const secondPaid = await ownerAuth(api.post(`/api/billing/orders/${second.body.data.id}/pay`)).send({
+      provider: 'mock'
+    })
+    expect(secondPaid.status).toBe(200)
+    const afterSecond = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
+    expect(afterSecond.body.data.group.capacity).toBe(360)
+    expect(afterSecond.body.data.purchasedCapacityMembers).toEqual([100, 200])
+
+    const refund = await authed(api.post(`/api/admin/billing/orders/${orderId}/refund`)).send({
+      reason: '测试退款'
+    })
+    expect(refund.status).toBe(200)
+    const afterRefund = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
+    expect(afterRefund.status).toBe(200)
+    expect(afterRefund.body.data.group.capacity).toBe(260)
+    expect(afterRefund.body.data.purchasedCapacityMembers).toEqual([200])
+
+    const restore = await authed(api.put('/api/admin/settings')).send({
+      classDefaultCapacity: 10,
+      classCapacityPrices: [
+        { members: 50, priceCents: 280 },
+        { members: 100, priceCents: 980 },
+        { members: 200, priceCents: 1980 },
+        { members: 500, priceCents: 4980 },
+        { members: 1000, priceCents: 8800 }
+      ]
+    })
+    expect(restore.status).toBe(200)
   })
 
   it('lists and updates plans through the admin API', async () => {

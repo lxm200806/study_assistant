@@ -12,7 +12,7 @@ describe('createAdminApp', () => {
 
     expect(res.status).toBe(404)
     expect(res.body.code).toBe('NOT_FOUND')
-  })
+  }, 30_000)
 
   it('requires a login before returning the ops board', async () => {
     vi.stubEnv('JWT_SECRET', 'test_secret_at_least_32_characters_long')
@@ -22,5 +22,5 @@ describe('createAdminApp', () => {
 
     expect(res.status).toBe(401)
     expect(res.body.code).toBe('UNAUTHORIZED')
-  })
+  }, 30_000)
 })

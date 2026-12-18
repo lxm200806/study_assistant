@@ -47,9 +47,14 @@ model User {
   usageCounters     UsageCounter[]
   zhidouLedgers     ZhiDouLedger[] @relation("ZhidouAccount")
   zhidouAdjustments ZhiDouLedger[] @relation("ZhidouActor")
+  ownedClassGroups  ClassGroup[]   @relation("ClassGroupOwner")
+  classMemberships  ClassMember[]  @relation("ClassMemberAccount")
+  classVipCodes     ClassVipCode[] @relation("ClassVipCodeAccount")
   /// 练习货币。大于 0 或会员可练；答错扣 10，最低为 0。
   zhidou            Int              @default(0)
   zhidouGrantedOn   String           @default("") @map("zhidou_granted_on")
+  /// 商务合作开通的班级群主资格，可创建班级群
+  classOwnerEnabled Boolean          @default(false) @map("class_owner_enabled")
 
   @@map("zy_usr_user")
 }
@@ -863,6 +868,8 @@ model PaymentOrder {
   id              String    @id @default(uuid())
   userId          String    @map("user_id")
   planCode        String    @map("plan_code")
+  /// 班级容量扩容订单目标班级群；普通套餐为空
+  classGroupId    String?   @map("class_group_id")
   amountCents     Int       @map("amount_cents")
   status          String    @default("pending")
   provider        String    @default("mock")
@@ -891,6 +898,7 @@ model PaymentOrder {
 
   @@index([userId, createdAt])
   @@index([status, createdAt])
+  @@index([classGroupId])
   @@map("zy_pay_payment_order")
 }
 
@@ -932,4 +940,76 @@ model PushToken {
 
   @@index([userId])
   @@map("zy_usr_push_token")
+}
+
+/// 系统运行期配置键值。目前存班级每日额外知豆等运维可在后台调整的参数。
+model SystemSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("zy_sys_setting")
+}
+
+/// 班级群。群主账号由运维开通 classOwnerEnabled 后可创建多个班级群。
+model ClassGroup {
+  id           String   @id @default(uuid())
+  ownerId      String   @map("owner_id")
+  name         String
+  inviteCode   String   @unique @map("invite_code")
+  /// 成员容量上限（活跃成员数，不含群主），由运维后台调整
+  capacity     Int      @default(0)
+  /// 剩余可生成的 VIP 激活码数量，由运维后台调整
+  vipCodeQuota Int      @default(0) @map("vip_code_quota")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  owner   User          @relation("ClassGroupOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+  members ClassMember[]
+  codes   ClassVipCode[]
+
+  @@index([ownerId])
+  @@map("zy_grp_class_group")
+}
+
+/// 班级成员。退出/移出用 removedAt 软删除，保留 vipExpiresAt 供班级 VIP 会员判定。
+model ClassMember {
+  id           String    @id @default(uuid())
+  groupId      String    @map("group_id")
+  accountId    String    @map("account_id")
+  joinedAt     DateTime  @default(now()) @map("joined_at")
+  removedAt    DateTime? @map("removed_at")
+  vipStartedAt DateTime? @map("vip_started_at")
+  vipExpiresAt DateTime? @map("vip_expires_at")
+
+  group   ClassGroup    @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  account User          @relation("ClassMemberAccount", fields: [accountId], references: [id], onDelete: Cascade)
+  codes   ClassVipCode[]
+
+  @@unique([groupId, accountId])
+  @@index([accountId])
+  @@map("zy_grp_class_member")
+}
+
+/// 班级 VIP 激活码：绑定到某位成员，群主生成时扣减配额，成员兑换后开通/续期 VIP。
+model ClassVipCode {
+  id         String    @id @default(uuid())
+  code       String    @unique
+  groupId    String    @map("group_id")
+  memberId   String    @map("member_id")
+  accountId  String    @map("account_id")
+  days       Int
+  /// unused / redeemed / revoked
+  status     String    @default("unused")
+  createdBy  String    @map("created_by")
+  createdAt  DateTime  @default(now()) @map("created_at")
+  redeemedAt DateTime? @map("redeemed_at")
+
+  group   ClassGroup  @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  member  ClassMember @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  account User        @relation("ClassVipCodeAccount", fields: [accountId], references: [id], onDelete: Cascade)
+
+  @@index([groupId])
+  @@index([memberId])
+  @@map("zy_grp_vip_code")
 }

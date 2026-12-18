@@ -10,6 +10,8 @@ import {
   type PlanActivation
 } from '../entitlements/entitlement.service'
 import { TtlCache } from '../utils/ttl-cache'
+import { ensureClassCapacityPlans } from './class-capacity-plans.service'
+import { CLASS_CAPACITY_KIND, parseClassCapacityMembers } from './class-packages'
 import {
   WechatPayError,
   getWechatPayClient,
@@ -49,12 +51,23 @@ export interface RefundOrderInput {
   reason?: string
 }
 
+let billingCatalogReady: Promise<void> | null = null
+
 export async function ensureBillingPlans(): Promise<void> {
-  await seedEntitlementCatalogOnce()
+  await ensureBillingPlansOnce()
 }
 
 export function ensureBillingPlansOnce(): Promise<void> {
-  return seedEntitlementCatalogOnce()
+  if (!billingCatalogReady) {
+    billingCatalogReady = (async () => {
+      await seedEntitlementCatalogOnce()
+      await ensureClassCapacityPlans()
+    })().catch(error => {
+      billingCatalogReady = null
+      throw error
+    })
+  }
+  return billingCatalogReady
 }
 
 type BillingPlanRow = Prisma.MembershipPlanGetPayload<{ include: { permissions: true } }>
@@ -70,7 +83,8 @@ export async function listBillingPlans() {
   const cached = billingPlansCache.get('active')
   if (cached) return cached
   const plans = await prisma.membershipPlan.findMany({
-    where: { active: true, kind: { not: 'free' } },
+    // 班级扩容套餐走 /api/class/capacity-plans，不混在会员套餐列表里
+    where: { active: true, kind: { notIn: ['free', CLASS_CAPACITY_KIND] } },
     orderBy: [{ subject: 'asc' }, { sortOrder: 'asc' }, { priceCents: 'asc' }],
     include: { permissions: { orderBy: { permissionKey: 'asc' } } }
   })
@@ -100,7 +114,7 @@ export function resolvePaymentProvider(): string {
   return provider
 }
 
-export async function createPaymentOrder(userId: string, planCode: string) {
+export async function createPaymentOrder(userId: string, planCode: string, groupId?: string) {
   const provider = resolvePaymentProvider()
   const plan = await prisma.membershipPlan.findFirst({
     where: { code: planCode, active: true },
@@ -111,6 +125,30 @@ export async function createPaymentOrder(userId: string, planCode: string) {
     throw new Error('PLAN_NOT_PURCHASABLE')
   }
 
+  // 班级容量扩容套餐必须指定自己的班级群；普通会员套餐不带 groupId。
+  let classGroupId: string | null = null
+  const isCapacityPlan =
+    plan.kind === CLASS_CAPACITY_KIND || parseClassCapacityMembers(plan.code) != null
+  if (isCapacityPlan) {
+    const targetId = (groupId || '').trim()
+    if (targetId.length === 0) throw new Error('CLASS_GROUP_REQUIRED')
+    const group = await prisma.classGroup.findUnique({
+      where: { id: targetId },
+      select: { id: true, ownerId: true }
+    })
+    if (!group) throw new Error('CLASS_GROUP_NOT_FOUND')
+    if (group.ownerId !== userId) throw new Error('CLASS_GROUP_FORBIDDEN')
+    classGroupId = group.id
+    // 每个班级每个档位只能购买一次（全额退款后可再次购买）
+    const purchased = await prisma.paymentOrder.findMany({
+      where: { classGroupId, planCode: plan.code, status: 'paid' },
+      select: { amountCents: true, refundedCents: true }
+    })
+    if (purchased.some(order => order.refundedCents < order.amountCents)) {
+      throw new Error('CLASS_CAPACITY_ALREADY_PURCHASED')
+    }
+  }
+
   const now = new Date()
   // 过期 pending 单不再复用，顺手落库为 closed；微信侧订单默认 2 小时后也会失效。
   await prisma.paymentOrder.updateMany({
@@ -118,6 +156,7 @@ export async function createPaymentOrder(userId: string, planCode: string) {
       userId,
       planCode: plan.code,
       provider,
+      classGroupId,
       status: 'pending',
       payExpiresAt: { not: null, lte: now }
     },
@@ -129,6 +168,7 @@ export async function createPaymentOrder(userId: string, planCode: string) {
       userId,
       planCode: plan.code,
       provider,
+      classGroupId,
       status: 'pending',
       OR: [{ payExpiresAt: null }, { payExpiresAt: { gt: now } }]
     },
@@ -140,6 +180,7 @@ export async function createPaymentOrder(userId: string, planCode: string) {
     data: {
       userId,
       planCode: plan.code,
+      classGroupId,
       amountCents: plan.priceCents,
       provider,
       outTradeNo: provider === 'wechat' ? randomWechatNo() : null,
@@ -435,10 +476,32 @@ async function markRefundFailed(refundId: string, reason: string): Promise<void>
  */
 async function revokeOrderEntitlementsInTx(
   tx: Prisma.TransactionClient,
-  order: { id: string; userId: string },
+  order: { id: string; userId: string; planCode?: string; classGroupId?: string | null },
   refundId: string
 ): Promise<void> {
   const now = new Date()
+  // 班级扩容订单整单退款：回收对应名额，但不让容量低于当前在班成员数。
+  if (order.planCode && order.classGroupId) {
+    const members = parseClassCapacityMembers(order.planCode)
+    if (members != null) {
+      const group = await tx.classGroup.findUnique({
+        where: { id: order.classGroupId },
+        select: { id: true, capacity: true }
+      })
+      if (group) {
+        const activeCount = await tx.classMember.count({
+          where: { groupId: group.id, removedAt: null }
+        })
+        const nextCapacity = Math.max(activeCount, group.capacity - members)
+        if (nextCapacity !== group.capacity) {
+          await tx.classGroup.update({
+            where: { id: group.id },
+            data: { capacity: nextCapacity }
+          })
+        }
+      }
+    }
+  }
   const subscriptions = await tx.subscription.findMany({
     where: { orderId: order.id, status: 'active' },
     select: { id: true }
@@ -543,11 +606,38 @@ export async function fulfillPaymentOrder(
       })
     }
 
-    await activatePlanInTx(tx, order.userId, activationForOrder(order), {
-      source: 'order',
-      orderId,
-      now
-    })
+    const activation = activationForOrder(order)
+    if (activation.kind === CLASS_CAPACITY_KIND) {
+      const members = parseClassCapacityMembers(activation.code)
+      if (members == null || !order.classGroupId) throw new Error('CLASS_GROUP_REQUIRED')
+      const group = await tx.classGroup.findUnique({
+        where: { id: order.classGroupId },
+        select: { id: true, ownerId: true }
+      })
+      if (!group || group.ownerId !== order.userId) throw new Error('CLASS_GROUP_FORBIDDEN')
+      const paidOthers = await tx.paymentOrder.findMany({
+        where: {
+          classGroupId: order.classGroupId,
+          planCode: order.planCode,
+          status: 'paid',
+          id: { not: order.id }
+        },
+        select: { amountCents: true, refundedCents: true }
+      })
+      if (paidOthers.some(other => other.refundedCents < other.amountCents)) {
+        throw new Error('CLASS_CAPACITY_ALREADY_PURCHASED')
+      }
+      await tx.classGroup.update({
+        where: { id: group.id },
+        data: { capacity: { increment: members } }
+      })
+    } else {
+      await activatePlanInTx(tx, order.userId, activation, {
+        source: 'order',
+        orderId,
+        now
+      })
+    }
     return tx.paymentOrder.findUniqueOrThrow({
       where: { id: orderId },
       include: { plan: { include: { permissions: true } } }

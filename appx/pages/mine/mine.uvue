@@ -23,6 +23,10 @@
         <text class="row-label">知豆</text>
         <text class="row-value">{{ zhidouText }} ›</text>
       </view>
+      <view class="row" @tap="goClass">
+        <text class="row-label">我的班级</text>
+        <text class="row-value">加入班级 / 班级管理 ›</text>
+      </view>
     </view>
 
     <view v-if="userStore.isGuest" class="card">
@@ -106,6 +110,10 @@ function goMembership(): void {
 
 function goAdmin(): void {
   uni.navigateTo({ url: '/pages/admin/admin' })
+}
+
+function goClass(): void {
+  uni.navigateTo({ url: '/pages/mine/class' })
 }
 
 function switchRole(): void {

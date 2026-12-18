@@ -16,7 +16,9 @@ export const twoFactorCodeBodySchema = z.object({
 })
 
 export const createPaymentOrderBodySchema = z.object({
-  planCode: z.string().trim().min(1, '请选择套餐').max(64)
+  planCode: z.string().trim().min(1, '请选择套餐').max(64),
+  /** 班级扩容套餐必填：目标班级群 id */
+  groupId: z.string().trim().min(1).max(64).optional()
 })
 
 export const payOrderBodySchema = z.object({
@@ -154,9 +156,74 @@ export const adminUserQuerySchema = z.object({
   q: z.string().trim().max(64).optional().default('')
 })
 
-export const adminUserPatchBodySchema = z.object({
-  displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长')
+export const adminUserPatchBodySchema = z
+  .object({
+    displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长').optional(),
+    classOwnerEnabled: z.boolean().optional()
+  })
+  .refine(value => value.displayName !== undefined || value.classOwnerEnabled !== undefined, {
+    message: 'displayName or classOwnerEnabled is required',
+    path: ['displayName']
+  })
+
+export const createClassGroupBodySchema = z.object({
+  name: z.string().trim().min(1, '请填写班级名称').max(30, '班级名称过长')
 })
+
+export const classJoinBodySchema = z.object({
+  inviteCode: z.string().trim().min(1, '请输入邀请码').max(32)
+})
+
+export const classLeaveBodySchema = z.object({
+  groupId: z.string().trim().min(1, '缺少班级 ID').max(64)
+})
+
+export const classGroupParamsSchema = z.object({
+  id: z.string().trim().min(1, '缺少班级 ID').max(64)
+})
+
+export const classGroupMemberParamsSchema = z.object({
+  id: z.string().trim().min(1, '缺少班级 ID').max(64),
+  memberId: z.string().trim().min(1, '缺少成员 ID').max(64)
+})
+
+export const classVipCodeCreateBodySchema = z.object({
+  memberId: z.string().trim().min(1, '缺少成员 ID').max(64),
+  days: z.number().int().min(1, '有效天数至少 1 天').max(3650, '有效天数过长').default(30)
+})
+
+export const classVipCodeRedeemBodySchema = z.object({
+  code: z.string().trim().min(1, '请输入激活码').max(64)
+})
+
+export const classCapacityPriceBodySchema = z.object({
+  members: z.number().int().min(1).max(100_000),
+  priceCents: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
+})
+
+export const adminSettingsPutBodySchema = z
+  .object({
+    classDailyZhidou: z.number().int().min(0).max(100_000).optional(),
+    classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
+    classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional()
+  })
+  .refine(
+    value =>
+      value.classDailyZhidou !== undefined ||
+      value.classDefaultCapacity !== undefined ||
+      value.classCapacityPrices !== undefined,
+    { message: 'at least one setting is required', path: ['classDailyZhidou'] }
+  )
+
+export const adminClassPatchBodySchema = z
+  .object({
+    capacity: z.number().int().min(0).max(1_000_000).optional(),
+    vipCodeQuota: z.number().int().min(0).max(1_000_000).optional()
+  })
+  .refine(value => value.capacity !== undefined || value.vipCodeQuota !== undefined, {
+    message: 'capacity or vipCodeQuota is required',
+    path: ['capacity']
+  })
 
 export const adminZhidouAdjustBodySchema = z.object({
   amount: z.number().int().min(1, '数量必须是正整数').max(100_000),
@@ -542,6 +609,15 @@ export type AdminRevokeEntitlementBody = z.infer<typeof adminRevokeEntitlementBo
 export type AdminPlanPatchBody = z.infer<typeof adminPlanPatchBodySchema>
 export type AdminUserQuery = z.infer<typeof adminUserQuerySchema>
 export type AdminUserPatchBody = z.infer<typeof adminUserPatchBodySchema>
+export type CreateClassGroupBody = z.infer<typeof createClassGroupBodySchema>
+export type ClassJoinBody = z.infer<typeof classJoinBodySchema>
+export type ClassLeaveBody = z.infer<typeof classLeaveBodySchema>
+export type ClassGroupParams = z.infer<typeof classGroupParamsSchema>
+export type ClassGroupMemberParams = z.infer<typeof classGroupMemberParamsSchema>
+export type ClassVipCodeCreateBody = z.infer<typeof classVipCodeCreateBodySchema>
+export type ClassVipCodeRedeemBody = z.infer<typeof classVipCodeRedeemBodySchema>
+export type AdminSettingsPutBody = z.infer<typeof adminSettingsPutBodySchema>
+export type AdminClassPatchBody = z.infer<typeof adminClassPatchBodySchema>
 export type AdminZhidouAdjustBody = z.infer<typeof adminZhidouAdjustBodySchema>
 export type AdminGrantCreditsBody = z.infer<typeof adminGrantCreditsBodySchema>
 export type AdminRefundOrderBody = z.infer<typeof adminRefundOrderBodySchema>

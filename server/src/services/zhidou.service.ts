@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
-import { applyDailyGrant, applyGuestGrant, applyPenalty, spellingShouldCharge } from './zhidou-logic'
+import { applyPenalty, planDailyGrant, spellingShouldCharge } from './zhidou-logic'
+import { getClassDailyZhidou } from './settings.service'
 import { zhidouEntryTitle } from './zhidou-ledger'
 
 const MEMBER_PLANS = ['english_core_month', 'english_core_year', 'english_core_5y']
@@ -19,14 +20,7 @@ async function accountOf(userOrLearnerId: string) {
   return learner?.accountId ?? userOrLearnerId
 }
 
-async function isMember(accountId: string, now: Date) {
-  const user = await prisma.user.findUnique({
-    where: { id: accountId },
-    select: { isAdmin: true, plan: true, planExpiresAt: true }
-  })
-  if (!user) return false
-  if (user.isAdmin) return true
-  if (user.plan !== 'free' && (user.planExpiresAt == null || user.planExpiresAt > now)) return true
+async function hasActiveMemberPlan(accountId: string, now: Date): Promise<boolean> {
   const sub = await prisma.subscription.findFirst({
     where: {
       accountId,
@@ -43,34 +37,65 @@ export async function getZhidouStatus(userOrLearnerId: string): Promise<ZhiDouSt
   const accountId = await accountOf(userOrLearnerId)
   const now = new Date()
   const today = todayKey(now)
-  const user = await prisma.user.findUnique({
-    where: { id: accountId },
-    select: { zhidou: true, zhidouGrantedOn: true, isGuest: true }
-  })
+  const [user, memberships] = await Promise.all([
+    prisma.user.findUnique({
+      where: { id: accountId },
+      select: {
+        zhidou: true,
+        zhidouGrantedOn: true,
+        isGuest: true,
+        isAdmin: true,
+        plan: true,
+        planExpiresAt: true
+      }
+    }),
+    prisma.classMember.findMany({
+      where: { accountId },
+      select: { removedAt: true, vipExpiresAt: true }
+    })
+  ])
   if (!user) return { balance: 0, member: false, canPlay: false }
-  const grant = user.isGuest
-    ? applyGuestGrant(user.zhidou, user.zhidouGrantedOn)
-    : applyDailyGrant(user.zhidou, user.zhidouGrantedOn, today)
-  if (grant.granted) {
+
+  const inClass = memberships.some(member => member.removedAt == null)
+  const classVipActive = memberships.some(
+    member => member.vipExpiresAt != null && member.vipExpiresAt > now
+  )
+  let member =
+    user.isAdmin ||
+    (user.plan !== 'free' && (user.planExpiresAt == null || user.planExpiresAt > now)) ||
+    classVipActive
+  if (!member) member = await hasActiveMemberPlan(accountId, now)
+
+  const classDailyZhidou = inClass && !member ? await getClassDailyZhidou() : 0
+  const plan = planDailyGrant({
+    balance: user.zhidou,
+    grantedOn: user.zhidouGrantedOn,
+    today,
+    isGuest: user.isGuest,
+    isMember: member,
+    inClass,
+    classDailyZhidou
+  })
+  if (plan.granted) {
+    const note = plan.classBonus > 0 ? `班级加成 +${plan.classBonus}` : ''
     await prisma.$transaction([
       prisma.user.update({
         where: { id: accountId },
-        data: { zhidou: grant.balance, zhidouGrantedOn: grant.grantedOn }
+        data: { zhidou: plan.balance, zhidouGrantedOn: plan.grantedOn }
       }),
       prisma.zhiDouLedger.create({
         data: {
           accountId,
-          delta: grant.balance - user.zhidou,
-          balanceAfter: grant.balance,
+          delta: plan.balance - user.zhidou,
+          balanceAfter: plan.balance,
           reason: 'daily',
-          note: '',
+          note,
           wordLabel: ''
         }
       })
     ])
   }
-  const member = await isMember(accountId, now)
-  return { balance: grant.balance, member, canPlay: member || grant.balance > 0 }
+  return { balance: plan.balance, member, canPlay: member || plan.balance > 0 }
 }
 
 export async function assertCanPlay(userOrLearnerId: string) {
@@ -78,7 +103,7 @@ export async function assertCanPlay(userOrLearnerId: string) {
   if (!status.canPlay) throw new Error('ZHI_DOU_EMPTY')
 }
 
-/** 认读每道错题扣一次。拼写同一个词同一天的默写/听写只扣一次。会员不扣。 */
+/** 认读每道错题扣一次。拼写同一个词同一天的默写/听写只扣一次。会员（含班级 VIP）不扣。 */
 export async function chargeZhidou(
   userOrLearnerId: string,
   input: { kind: 'recognition' | 'spelling'; wordId: string; mode?: string; wrong: boolean }

@@ -6,7 +6,10 @@ import {
 import { z } from 'zod'
 import {
   adminAuditQuerySchema,
+  adminClassPatchBodySchema,
   adminMissingWordsQuerySchema,
+  adminSettingsPutBodySchema,
+  adminUserQuerySchema,
   asrChunkBodySchema,
   asrEndBodySchema,
   asrStartBodySchema,
@@ -15,6 +18,13 @@ import {
   bookPreferencesBodySchema,
   bookSessionQuerySchema,
   bookUnitParamsSchema,
+  classGroupMemberParamsSchema,
+  classGroupParamsSchema,
+  classJoinBodySchema,
+  classLeaveBodySchema,
+  classVipCodeCreateBodySchema,
+  classVipCodeRedeemBodySchema,
+  createClassGroupBodySchema,
   chatHistoryQuerySchema,
   chatSendBodySchema,
   changePasswordBodySchema,
@@ -157,6 +167,25 @@ const globalMapQuery = registry.register('GlobalMapQuery', globalMapQuerySchema)
 const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
 const bookSessionQuery = registry.register('BookSessionQuery', bookSessionQuerySchema)
 const bookPreferencesBody = registry.register('BookPreferencesBody', bookPreferencesBodySchema)
+const createClassGroupBody = registry.register('CreateClassGroupBody', createClassGroupBodySchema)
+const classJoinBody = registry.register('ClassJoinBody', classJoinBodySchema)
+const classLeaveBody = registry.register('ClassLeaveBody', classLeaveBodySchema)
+const classGroupParams = registry.register('ClassGroupParams', classGroupParamsSchema)
+const classGroupMemberParams = registry.register(
+  'ClassGroupMemberParams',
+  classGroupMemberParamsSchema
+)
+const classVipCodeCreateBody = registry.register(
+  'ClassVipCodeCreateBody',
+  classVipCodeCreateBodySchema
+)
+const classVipCodeRedeemBody = registry.register(
+  'ClassVipCodeRedeemBody',
+  classVipCodeRedeemBodySchema
+)
+const adminSettingsPutBody = registry.register('AdminSettingsPutBody', adminSettingsPutBodySchema)
+const adminClassPatchBody = registry.register('AdminClassPatchBody', adminClassPatchBodySchema)
+const adminClassQuery = registry.register('AdminClassQuery', adminUserQuerySchema)
 const bookMapQuery = registry.register('BookMapQuery', bookMapQuerySchema)
 const typingQueueQuery = registry.register('TypingQueueQuery', typingQueueQuerySchema)
 const screeningQueueQuery = registry.register('ScreeningQueueQuery', screeningQueueQuerySchema)
@@ -1509,6 +1538,149 @@ registry.registerPath({
   summary: '近 7 天学习报告',
   security: [{ bearerAuth: [] }],
   responses: { 200: success(weeklyReportResponse) }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/class/capacity-plans',
+  tags: ['class'],
+  summary: '班级扩容套餐列表',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(anyDataResponse) }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/class/me',
+  tags: ['class'],
+  summary: '我的班级信息',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(anyDataResponse) }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/class/groups',
+  tags: ['class'],
+  summary: '创建班级群',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: createClassGroupBody } } } },
+  responses: { 201: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/class/groups/{id}',
+  tags: ['class'],
+  summary: '群主的班级详情',
+  security: [{ bearerAuth: [] }],
+  request: { params: classGroupParams },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/class/groups/{id}/vip-codes',
+  tags: ['class'],
+  summary: '生成绑定成员的 VIP 激活码',
+  security: [{ bearerAuth: [] }],
+  request: {
+    params: classGroupParams,
+    body: { content: { 'application/json': { schema: classVipCodeCreateBody } } }
+  },
+  responses: { 201: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'delete',
+  path: '/api/class/groups/{id}/members/{memberId}',
+  tags: ['class'],
+  summary: '移出班级成员（VIP 未到期不可移出）',
+  security: [{ bearerAuth: [] }],
+  request: { params: classGroupMemberParams },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/class/join',
+  tags: ['class'],
+  summary: '通过邀请码加入班级',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: classJoinBody } } } },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/class/leave',
+  tags: ['class'],
+  summary: '退出班级',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: classLeaveBody } } } },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/class/vip-codes/redeem',
+  tags: ['class'],
+  summary: '兑换班级 VIP 激活码',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: classVipCodeRedeemBody } } } },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/admin/settings',
+  tags: ['admin'],
+  summary: '读取系统配置',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(anyDataResponse) }
+})
+
+registry.registerPath({
+  method: 'put',
+  path: '/api/admin/settings',
+  tags: ['admin'],
+  summary: '更新系统配置',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: adminSettingsPutBody } } } },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/admin/classes',
+  tags: ['admin'],
+  summary: '班级群列表',
+  security: [{ bearerAuth: [] }],
+  request: { query: adminClassQuery },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/admin/classes/{id}',
+  tags: ['admin'],
+  summary: '班级群详情',
+  security: [{ bearerAuth: [] }],
+  request: { params: idParams },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'patch',
+  path: '/api/admin/classes/{id}',
+  tags: ['admin'],
+  summary: '调整班级容量与激活码配额',
+  security: [{ bearerAuth: [] }],
+  request: {
+    params: idParams,
+    body: { content: { 'application/json': { schema: adminClassPatchBody } } }
+  },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
 })
 
 const generator = new OpenApiGeneratorV3(registry.definitions)

@@ -14,14 +14,16 @@ import { validatedParams } from '../validation/validate'
 import type { PaymentOrderParams, WechatPayBody } from '../validation/schemas'
 
 function errorStatus(message: string): number {
-  if (message === 'ORDER_NOT_FOUND') return 404
+  if (message === 'ORDER_NOT_FOUND' || message === 'CLASS_GROUP_NOT_FOUND') return 404
+  if (message === 'CLASS_GROUP_FORBIDDEN') return 403
   if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' || message === 'WECHAT_PAY_NOT_CONFIGURED') {
     return 503
   }
   if (
     message === 'ORDER_ALREADY_PAID' ||
     message === 'ORDER_EXPIRED' ||
-    message === 'ORDER_NOT_PAYABLE'
+    message === 'ORDER_NOT_PAYABLE' ||
+    message === 'CLASS_CAPACITY_ALREADY_PURCHASED'
   ) {
     return 409
   }
@@ -41,7 +43,9 @@ export async function listOrdersHandler(req: Request, res: Response) {
 
 export async function createOrderHandler(req: Request, res: Response) {
   try {
-    const order = await createPaymentOrder(req.userId!, String(req.body?.planCode || ''))
+    const groupId =
+      req.body != null && req.body.groupId != null ? String(req.body.groupId) : undefined
+    const order = await createPaymentOrder(req.userId!, String(req.body?.planCode || ''), groupId)
     res.status(201).json({ success: true, data: order })
   } catch (error) {
     const message = (error as Error).message

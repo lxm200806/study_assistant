@@ -1,8 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import {
+  adminClassPatchBodySchema,
+  adminSettingsPutBodySchema,
+  adminUserPatchBodySchema,
   bookPreferencesBodySchema,
   bookSessionQuerySchema,
   chineseReviewBodySchema,
+  classVipCodeCreateBodySchema,
+  createClassGroupBodySchema,
   completeSessionBodySchema,
   credentialsBodySchema,
   practiceBodySchema,
@@ -57,5 +62,27 @@ describe('validation schemas', () => {
     expect(bookPreferencesBodySchema.safeParse({ unitBookCode: '' }).success).toBe(true)
     expect(bookPreferencesBodySchema.safeParse({ activeBookCode: '' }).success).toBe(false)
     expect(bookPreferencesBodySchema.safeParse({}).success).toBe(false)
+  })
+
+  it('validates class group payloads and admin patches', () => {
+    expect(createClassGroupBodySchema.safeParse({ name: '三年级一班' }).success).toBe(true)
+    expect(createClassGroupBodySchema.safeParse({ name: '   ' }).success).toBe(false)
+    const vip = classVipCodeCreateBodySchema.parse({ memberId: 'm1' })
+    expect(vip.days).toBe(30)
+    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1', days: 0 }).success).toBe(false)
+    expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: 200 }).success).toBe(true)
+    expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: -1 }).success).toBe(false)
+    expect(adminSettingsPutBodySchema.safeParse({ classDefaultCapacity: 50 }).success).toBe(true)
+    expect(
+      adminSettingsPutBodySchema.safeParse({
+        classCapacityPrices: [{ members: 100, priceCents: 150 }]
+      }).success
+    ).toBe(true)
+    expect(adminSettingsPutBodySchema.safeParse({}).success).toBe(false)
+    expect(adminClassPatchBodySchema.safeParse({ capacity: 50 }).success).toBe(true)
+    expect(adminClassPatchBodySchema.safeParse({}).success).toBe(false)
+    expect(adminUserPatchBodySchema.safeParse({ classOwnerEnabled: true }).success).toBe(true)
+    expect(adminUserPatchBodySchema.safeParse({ displayName: '小明' }).success).toBe(true)
+    expect(adminUserPatchBodySchema.safeParse({}).success).toBe(false)
   })
 })

@@ -1,6 +1,6 @@
 import { Request, Response } from 'express'
 import { auditAdminAction } from '../services/audit.service'
-import { adjustUserZhidou, getAdminUser, renameAdminUser, searchAdminUsers } from '../services/zhidou-admin.service'
+import { adjustUserZhidou, getAdminUser, renameAdminUser, searchAdminUsers, setUserClassOwner } from '../services/zhidou-admin.service'
 import { internalError } from '../utils/http-errors'
 import { validatedParams, validatedQuery } from '../validation/validate'
 import type { AdminUserPatchBody, AdminUserQuery, AdminZhidouAdjustBody, IdParams } from '../validation/schemas'
@@ -39,14 +39,27 @@ export async function patchAdminUserHandler(req: Request, res: Response) {
   try {
     const { id } = validatedParams<IdParams>(res)
     const body = req.body as AdminUserPatchBody
-    const data = await renameAdminUser(id, body.displayName)
-    await auditAdminAction({
-      actorId: req.userId,
-      action: 'user.rename',
-      target: id,
-      detail: { displayName: body.displayName },
-      ip: req.ip
-    })
+    let data: Awaited<ReturnType<typeof renameAdminUser>> | null = null
+    if (body.displayName !== undefined) {
+      data = await renameAdminUser(id, body.displayName)
+      await auditAdminAction({
+        actorId: req.userId,
+        action: 'user.rename',
+        target: id,
+        detail: { displayName: body.displayName },
+        ip: req.ip
+      })
+    }
+    if (body.classOwnerEnabled !== undefined) {
+      data = await setUserClassOwner(id, body.classOwnerEnabled)
+      await auditAdminAction({
+        actorId: req.userId,
+        action: 'user.class_owner',
+        target: id,
+        detail: { classOwnerEnabled: body.classOwnerEnabled },
+        ip: req.ip
+      })
+    }
     res.status(200).json({ success: true, data })
   } catch (error) {
     sendUserError(res, error)

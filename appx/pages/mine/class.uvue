@@ -1,0 +1,378 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">班级</text>
+      <text class="title">我的班级</text>
+      <text class="desc">输入邀请码加入班级，每天额外领取班级知豆；兑换群主发放的 VIP 激活码可开通会员权益。</text>
+    </view>
+
+    <text v-if="error.length > 0" class="error">{{ error }}</text>
+
+    <view class="card">
+      <text class="card-title">加入班级</text>
+      <input class="field" v-model="inviteCode" placeholder="输入班级邀请码" maxlength="16" />
+      <button class="primary" :disabled="busy" @tap="joinClass">加入班级</button>
+    </view>
+
+    <view class="card">
+      <text class="card-title">兑换 VIP 激活码</text>
+      <input class="field" v-model="vipCode" placeholder="输入群主发放的 VIP 激活码" maxlength="32" />
+      <button class="primary" :disabled="busy" @tap="redeemVip">兑换 VIP</button>
+    </view>
+
+    <view class="card">
+      <text class="card-title">我加入的班级</text>
+      <text v-if="memberships.length === 0" class="muted">还没有加入班级</text>
+      <view v-for="item in memberships" :key="item.id" class="item">
+        <view class="item-head">
+          <text class="item-name">{{ item.groupName }}</text>
+          <text :class="['vip-tag', item.vipActive ? 'on' : '']">{{ item.vipActive ? '班级VIP' : '未开通VIP' }}</text>
+        </view>
+        <text class="item-meta">群主：{{ item.ownerDisplayName }}</text>
+        <text v-if="item.vipActive && item.vipExpiresAt" class="item-vip">班级 VIP 有效期至 {{ dateText(item.vipExpiresAt) }}，有效期内不扣知豆</text>
+        <view class="item-foot">
+          <text class="item-meta">加入于 {{ dateText(item.joinedAt) }}</text>
+          <text class="danger-link" @tap="leaveClass(item)">退出班级</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="card">
+      <text class="card-title">我创建的班级</text>
+      <text v-if="!ownerEnabled" class="muted">班级群主资格由官方商务合作开通，请联系官方开启。</text>
+      <template v-else>
+        <text v-if="ownedGroups.length === 0" class="muted">还没有创建班级</text>
+        <view v-for="group in ownedGroups" :key="group.id" class="item" @tap="openGroup(group.id)">
+          <view class="item-head">
+            <text class="item-name">{{ group.name }}</text>
+            <text class="chevron">›</text>
+          </view>
+          <text class="item-meta">邀请码 {{ group.inviteCode }} · 成员 {{ group.memberCount }} / {{ group.capacity }}</text>
+          <text class="item-meta">VIP 激活码剩余 {{ group.vipCodeQuota }} 个</text>
+        </view>
+        <view class="create-box">
+          <input class="field" v-model="groupName" placeholder="新班级名称" maxlength="30" />
+          <button class="primary" :disabled="busy" @tap="createGroup">创建班级</button>
+        </view>
+      </template>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { classAPI, type ClassGroupSummary, type ClassMembershipSummary } from '@/services/class'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const ownerEnabled = ref(false)
+const ownedGroups = ref<ClassGroupSummary[]>([])
+const memberships = ref<ClassMembershipSummary[]>([])
+const inviteCode = ref('')
+const vipCode = ref('')
+const groupName = ref('')
+const busy = ref(false)
+const error = ref('')
+
+function errorMessage(err: unknown, fallback: string): string {
+  if (err != null && typeof err === 'object' && 'message' in err) {
+    const message = String((err as { message: unknown }).message)
+    if (message.length > 0) return message
+  }
+  return fallback
+}
+
+function dateText(value: string | null): string {
+  if (value == null || value.length === 0) return ''
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return ''
+  const month = String(date.getMonth() + 1).padStart(2, '0')
+  const day = String(date.getDate()).padStart(2, '0')
+  return `${date.getFullYear()}-${month}-${day}`
+}
+
+async function load(): Promise<void> {
+  error.value = ''
+  try {
+    const result = await classAPI.me()
+    const data = result.data
+    if (data == null) return
+    ownerEnabled.value = data.ownerEnabled
+    ownedGroups.value = data.ownedGroups ?? []
+    memberships.value = data.memberships ?? []
+  } catch (err) {
+    error.value = errorMessage(err, '加载班级信息失败')
+  }
+}
+
+function joinClass(): void {
+  const code = inviteCode.value.trim()
+  if (code.length === 0) {
+    uni.showToast({ title: '请输入邀请码', icon: 'none' })
+    return
+  }
+  void (async () => {
+    busy.value = true
+    try {
+      await classAPI.join(code)
+      inviteCode.value = ''
+      uni.showToast({ title: '已加入班级', icon: 'success' })
+      await load()
+    } catch (err) {
+      uni.showToast({ title: errorMessage(err, '加入失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function redeemVip(): void {
+  const code = vipCode.value.trim()
+  if (code.length === 0) {
+    uni.showToast({ title: '请输入激活码', icon: 'none' })
+    return
+  }
+  void (async () => {
+    busy.value = true
+    try {
+      const result = await classAPI.redeem(code)
+      vipCode.value = ''
+      const expiresAt = result.data != null ? result.data.vipExpiresAt : ''
+      const until = dateText(expiresAt)
+      uni.showToast({
+        title: until.length > 0 ? `VIP 已生效至 ${until}` : 'VIP 已生效',
+        icon: 'none'
+      })
+      await load()
+    } catch (err) {
+      uni.showToast({ title: errorMessage(err, '兑换失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function leaveClass(item: ClassMembershipSummary): void {
+  const content =
+    item.vipActive && item.vipExpiresAt != null
+      ? `班级 VIP 保留到 ${dateText(item.vipExpiresAt)}，退出后不再领取班级每日知豆，未使用的激活码将作废。`
+      : '退出后不再领取班级每日知豆，未使用的激活码将作废。'
+  uni.showModal({
+    title: `退出「${item.groupName}」？`,
+    content,
+    confirmText: '退出',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      void (async () => {
+        busy.value = true
+        try {
+          await classAPI.leave(item.groupId)
+          uni.showToast({ title: '已退出班级', icon: 'none' })
+          await load()
+        } catch (err) {
+          uni.showToast({ title: errorMessage(err, '退出失败'), icon: 'none' })
+        } finally {
+          busy.value = false
+        }
+      })()
+    }
+  })
+}
+
+function createGroup(): void {
+  const name = groupName.value.trim()
+  if (name.length === 0) {
+    uni.showToast({ title: '请输入班级名称', icon: 'none' })
+    return
+  }
+  void (async () => {
+    busy.value = true
+    try {
+      await classAPI.createGroup(name)
+      groupName.value = ''
+      uni.showToast({ title: '班级已创建', icon: 'success' })
+      await load()
+    } catch (err) {
+      uni.showToast({ title: errorMessage(err, '创建失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function openGroup(id: string): void {
+  uni.navigateTo({ url: `/pages/mine/class-group?id=${encodeURIComponent(id)}` })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await load()
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 56px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.error {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--appx-danger, #b91c1c);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.muted {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.field {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  font-size: 16px;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 40px;
+  border-radius: 999px;
+  font-size: 15px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.item {
+  padding: 12px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.item-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.item-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.item-meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.item-vip {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.item-foot {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+.vip-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--appx-line, #f0eee9);
+  color: var(--appx-text-3, #8a8175);
+}
+
+.vip-tag.on {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  font-weight: bold;
+}
+
+.danger-link {
+  font-size: 13px;
+  color: var(--appx-danger, #b91c1c);
+  padding: 4px 0;
+}
+
+.chevron {
+  font-size: 20px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.create-box {
+  margin-top: 6px;
+}
+</style>

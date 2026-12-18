@@ -20,16 +20,25 @@ import {
   patchAdminUserHandler,
   searchAdminUsersHandler
 } from '../controllers/admin-users.controller'
+import {
+  getAdminSettingsHandler,
+  getClassGroupAdminHandler,
+  listClassGroupsHandler,
+  patchClassGroupAdminHandler,
+  putAdminSettingsHandler
+} from '../controllers/class-admin.controller'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   adminAccountQuerySchema,
   adminAuditQuerySchema,
+  adminClassPatchBodySchema,
   adminGrantCreditsBodySchema,
   adminGrantEntitlementBodySchema,
   adminMissingWordsQuerySchema,
   adminPlanPatchBodySchema,
   adminRefundOrderBodySchema,
   adminRevokeEntitlementBodySchema,
+  adminSettingsPutBodySchema,
   adminUserPatchBodySchema,
   adminUserQuerySchema,
   adminZhidouAdjustBodySchema,
@@ -51,6 +60,17 @@ router.post(
   validateParams(idParamsSchema),
   validateBody(adminZhidouAdjustBodySchema),
   adjustAdminZhidouHandler
+)
+
+router.get('/settings', getAdminSettingsHandler)
+router.put('/settings', validateBody(adminSettingsPutBodySchema), putAdminSettingsHandler)
+router.get('/classes', validateQuery(adminUserQuerySchema), listClassGroupsHandler)
+router.get('/classes/:id', validateParams(idParamsSchema), getClassGroupAdminHandler)
+router.patch(
+  '/classes/:id',
+  validateParams(idParamsSchema),
+  validateBody(adminClassPatchBodySchema),
+  patchClassGroupAdminHandler
 )
 
 router.get('/vocabulary/missing/summary', getMissingSummaryHandler)

@@ -11,6 +11,7 @@ type UserRow = {
   zhidou: number
   plan: string
   isAdmin: boolean
+  classOwnerEnabled: boolean
 }
 
 type Entry = {
@@ -119,6 +120,23 @@ async function adjust() {
     busy.value = false
   }
 }
+
+async function toggleClassOwner() {
+  if (!user.value) return
+  busy.value = true
+  error.value = ''
+  try {
+    await api(`/api/admin/users/${user.value.id}`, {
+      method: 'PATCH',
+      body: JSON.stringify({ classOwnerEnabled: !user.value.classOwnerEnabled })
+    })
+    await openUser(user.value.id)
+  } catch (err) {
+    fail(err)
+  } finally {
+    busy.value = false
+  }
+}
 </script>
 
 <template>
@@ -146,6 +164,15 @@ async function adjust() {
     <h2>{{ user.username }}</h2>
     <p class="muted">套餐 {{ user.plan }}<span v-if="user.isAdmin"> · 管理员</span></p>
     <p>知豆 <strong class="online">{{ user.zhidou }}</strong></p>
+    <p>
+      班级群主资格
+      <strong>{{ user.classOwnerEnabled ? '已开通' : '未开通' }}</strong>
+    </p>
+    <div class="actions">
+      <button type="button" :disabled="busy" @click="toggleClassOwner">
+        {{ user.classOwnerEnabled ? '关闭班级群主资格' : '开通班级群主资格' }}
+      </button>
+    </div>
     <label>显示名 <input v-model="displayName" maxlength="32" /></label>
     <div class="actions"><button class="ghost" type="button" :disabled="busy" @click="saveName">保存显示名</button></div>
 

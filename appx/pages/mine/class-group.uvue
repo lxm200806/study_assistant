@@ -1,0 +1,721 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">班级管理</text>
+      <text class="title">{{ group ? group.name : '班级' }}</text>
+      <text v-if="error.length > 0" class="error">{{ error }}</text>
+    </view>
+
+    <template v-if="group">
+      <view class="card">
+        <view class="row">
+          <text class="row-label">邀请码</text>
+          <text class="row-value strong" @tap="copyInvite">{{ group.inviteCode }} · 复制</text>
+        </view>
+        <view class="row">
+          <text class="row-label">成员</text>
+          <text class="row-value">{{ group.memberCount }} / {{ group.capacity }}</text>
+        </view>
+        <view class="row">
+          <text class="row-label">VIP 激活码剩余</text>
+          <text class="row-value">{{ group.vipCodeQuota }} 个</text>
+        </view>
+        <text class="muted">容量可通过购买扩容，也可由官方后台调整；生成 1 个激活码占用 1 个名额。</text>
+      </view>
+
+      <view class="card">
+        <text class="card-title">扩容班级</text>
+        <text class="muted">当前成员 {{ group.memberCount }} / 容量 {{ group.capacity }}，购买后立即增加成员名额。</text>
+        <text v-if="capacityPlans.length === 0" class="muted">暂无可购买的扩容套餐</text>
+        <view v-for="plan in capacityPlans" :key="plan.code" class="plan-row">
+          <view class="plan-main">
+            <text class="plan-name">{{ plan.name }}</text>
+            <text class="item-meta">{{ plan.description }}</text>
+          </view>
+          <text v-if="purchasedMembers.indexOf(plan.members) >= 0" class="purchased-tag">已购买</text>
+          <text v-else class="buy-link" @tap="buyCapacity(plan)">{{ priceLabel(plan) }} · 购买</text>
+        </view>
+      </view>
+
+      <view v-if="capacityOrders.length > 0" class="card">
+        <text class="card-title">扩容记录</text>
+        <view v-for="order in capacityOrders" :key="order.id" class="code-row">
+          <view class="code-main">
+            <text class="code-value">+{{ order.members }} 人</text>
+            <text class="item-meta">{{ priceText(order.amountCents) }} · {{ orderStatus(order.status) }}</text>
+          </view>
+          <text class="item-meta">{{ dateText(order.paidAt || order.createdAt) }}</text>
+        </view>
+      </view>
+
+      <view class="card">
+        <text class="card-title">成员（{{ members.length }}）</text>
+        <text v-if="members.length === 0" class="muted">还没有成员，把邀请码发给学生加入。</text>
+        <view v-for="member in members" :key="member.id" class="item">
+          <view class="item-head">
+            <text class="item-name">{{ member.displayName }}</text>
+            <text :class="['vip-tag', member.vipActive ? 'on' : '']">{{ member.vipActive ? 'VIP 至 ' + dateText(member.vipExpiresAt) : '未开通VIP' }}</text>
+          </view>
+          <text class="item-meta">账号 {{ member.username }} · 加入于 {{ dateText(member.joinedAt) }}</text>
+          <view class="item-actions">
+            <text class="action-link" @tap="openVipDialog(member)">生成VIP码</text>
+            <text v-if="member.vipActive" class="action-note">VIP 未到期不可移出</text>
+            <text v-else class="danger-link" @tap="removeMember(member)">移出班级</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="card">
+        <text class="card-title">激活码记录</text>
+        <text v-if="codes.length === 0" class="muted">还没有生成激活码</text>
+        <view v-for="code in codes" :key="code.id" class="code-row">
+          <view class="code-main">
+            <text class="code-value" @tap="copyCode(code.code)">{{ code.code }} · 复制</text>
+            <text class="item-meta">{{ code.memberUsername }} · {{ code.days }} 天 · {{ codeStatus(code.status) }}</text>
+          </view>
+          <text class="item-meta">{{ dateText(code.createdAt) }}</text>
+        </view>
+      </view>
+    </template>
+
+    <view v-if="dialogMember" class="mask">
+      <view class="dialog" @tap.stop>
+        <text class="dialog-title">为 {{ dialogMember.displayName }} 生成 VIP 激活码</text>
+        <text class="muted">有效天数（1-3650），兑换后从当期到期时间起累加</text>
+        <input class="field" type="number" v-model="daysInput" />
+        <button class="primary" :disabled="busy" @tap="confirmCreateVip">生成激活码</button>
+        <button class="ghost" @tap="closeDialog">取消</button>
+      </view>
+    </view>
+
+    <view v-if="createdCode.length > 0" class="mask">
+      <view class="dialog" @tap.stop>
+        <text class="dialog-title">VIP 激活码已生成</text>
+        <text class="code-big" @tap="copyCode(createdCode)">{{ createdCode }}</text>
+        <text class="muted">把激活码发给 {{ createdFor }}，对方在「我的班级」输入兑换，VIP 有效期 {{ createdDays }} 天。</text>
+        <button class="primary" @tap="copyCode(createdCode)">复制激活码</button>
+        <button class="ghost" @tap="closeCreated">关闭</button>
+      </view>
+    </view>
+
+    <view v-if="qrVisible" class="mask" @tap="closeQr">
+      <view class="dialog" @tap.stop>
+        <text class="dialog-title">微信扫码支付</text>
+        <text class="muted">{{ qrPlanName }} · {{ qrAmount }}</text>
+        <image v-if="qrCodeDataUrl.length > 0" class="pay-qr" :src="qrCodeDataUrl" mode="aspectFit" />
+        <text class="muted">请使用微信扫一扫完成支付，支付成功后自动扩容。</text>
+        <button class="ghost" @tap="closeQr">稍后支付</button>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { onUnmounted, ref } from 'vue'
+import {
+  classAPI,
+  type ClassCapacityOrder,
+  type ClassCapacityPackage,
+  type ClassGroupSummary,
+  type ClassMemberView,
+  type ClassVipCodeView
+} from '@/services/class'
+import { billingAPI, type PaymentOrder } from '@/services/billing'
+import { isBrowserH5 } from '@/platform/runtime'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const groupId = ref('')
+const group = ref<ClassGroupSummary | null>(null)
+const members = ref<ClassMemberView[]>([])
+const codes = ref<ClassVipCodeView[]>([])
+const capacityPlans = ref<ClassCapacityPackage[]>([])
+const capacityOrders = ref<ClassCapacityOrder[]>([])
+const purchasedMembers = ref<number[]>([])
+const error = ref('')
+const busy = ref(false)
+const paying = ref(false)
+const dialogMember = ref<ClassMemberView | null>(null)
+const daysInput = ref('30')
+const createdCode = ref('')
+const createdFor = ref('')
+const createdDays = ref(0)
+const qrVisible = ref(false)
+const qrCodeDataUrl = ref('')
+const qrPlanName = ref('')
+const qrAmount = ref('')
+let pollTimer: ReturnType<typeof setInterval> | null = null
+
+function errorMessage(err: unknown, fallback: string): string {
+  if (err != null && typeof err === 'object' && 'message' in err) {
+    const message = String((err as { message: unknown }).message)
+    if (message.length > 0) {
+      if (
+        message === 'CLASS_GROUP_REQUIRED' ||
+        message === 'CLASS_GROUP_NOT_FOUND' ||
+        message === 'CLASS_GROUP_FORBIDDEN'
+      ) {
+        return '班级不存在或无权操作'
+      }
+      if (message === 'PLAN_NOT_FOUND' || message === 'PLAN_NOT_PURCHASABLE') {
+        return '该扩容套餐暂不可购买'
+      }
+      if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED') return '支付暂未配置'
+      if (message === 'CLASS_CAPACITY_ALREADY_PURCHASED') return '该档位已购买过，每个档位只能买一次'
+      return message
+    }
+  }
+  return fallback
+}
+
+function priceText(cents: number): string {
+  const yuan = cents / 100
+  return `${yuan === Math.round(yuan) ? String(yuan) : yuan.toFixed(2)}元`
+}
+
+function priceLabel(plan: ClassCapacityPackage): string {
+  return priceText(plan.priceCents)
+}
+
+function orderStatus(status: string): string {
+  if (status === 'paid') return '已支付'
+  if (status === 'pending') return '待支付'
+  if (status === 'closed') return '已关闭'
+  return status
+}
+
+function dateText(value: string | null): string {
+  if (value == null || value.length === 0) return ''
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return ''
+  const month = String(date.getMonth() + 1).padStart(2, '0')
+  const day = String(date.getDate()).padStart(2, '0')
+  return `${date.getFullYear()}-${month}-${day}`
+}
+
+function codeStatus(status: string): string {
+  if (status === 'redeemed') return '已兑换'
+  if (status === 'revoked') return '已作废'
+  return '未使用'
+}
+
+function copyText(value: string): void {
+  uni.setClipboardData({
+    data: value,
+    success: () => {
+      uni.showToast({ title: '已复制', icon: 'none' })
+    }
+  })
+}
+
+function copyInvite(): void {
+  if (group.value != null) copyText(group.value.inviteCode)
+}
+
+function copyCode(code: string): void {
+  copyText(code)
+}
+
+async function load(): Promise<void> {
+  if (groupId.value.length === 0) {
+    error.value = '缺少班级 ID'
+    return
+  }
+  error.value = ''
+  try {
+    const result = await classAPI.ownedGroup(groupId.value)
+    const data = result.data
+    if (data == null) return
+    group.value = data.group
+    members.value = data.members ?? []
+    codes.value = data.codes ?? []
+    capacityOrders.value = data.capacityOrders ?? []
+    purchasedMembers.value = data.purchasedCapacityMembers ?? []
+  } catch (err) {
+    error.value = errorMessage(err, '加载班级失败')
+  }
+}
+
+async function loadCapacityPlans(): Promise<void> {
+  try {
+    const result = await classAPI.capacityPlans()
+    capacityPlans.value = result.data ?? []
+  } catch (_) {
+    capacityPlans.value = []
+  }
+}
+
+function stopPolling(): void {
+  if (pollTimer != null) {
+    clearInterval(pollTimer)
+    pollTimer = null
+  }
+}
+
+function startPolling(orderId: string): void {
+  stopPolling()
+  const startedAt = Date.now()
+  pollTimer = setInterval(() => {
+    void (async () => {
+      if (Date.now() - startedAt > 5 * 60 * 1000) {
+        stopPolling()
+        uni.showToast({ title: '支付确认超时，请稍后查看订单', icon: 'none' })
+        return
+      }
+      try {
+        const result = await billingAPI.order(orderId)
+        if (result.data?.status === 'paid') {
+          stopPolling()
+          qrVisible.value = false
+          await load()
+          uni.showToast({ title: '扩容成功', icon: 'success' })
+        }
+      } catch (_) {
+        // 下一轮继续
+      }
+    })()
+  }, 2000)
+}
+
+async function startWechatPay(order: PaymentOrder, plan: ClassCapacityPackage): Promise<void> {
+  if (!isBrowserH5()) {
+    uni.showToast({ title: '小程序微信支付需要 JSAPI 商户配置，当前暂不可用', icon: 'none' })
+    return
+  }
+  const mobile = typeof window !== 'undefined' && window.innerWidth < 768
+  const result = await billingAPI.wechatPay(order.id, mobile ? 'h5' : 'native')
+  const data = result.data
+  if (data == null) throw new Error('微信支付下单失败')
+  if (data.channel === 'h5') {
+    if (data.h5Url != null && data.h5Url.length > 0 && typeof window !== 'undefined') {
+      uni.showToast({ title: '正在跳转微信支付', icon: 'none' })
+      window.location.href = data.h5Url
+      return
+    }
+    throw new Error('微信支付链接缺失')
+  }
+  if (data.qrCodeDataUrl == null || data.qrCodeDataUrl.length === 0) {
+    throw new Error('二维码生成失败')
+  }
+  qrCodeDataUrl.value = data.qrCodeDataUrl
+  qrPlanName.value = plan.name
+  qrAmount.value = priceLabel(plan)
+  qrVisible.value = true
+  startPolling(order.id)
+}
+
+function closeQr(): void {
+  qrVisible.value = false
+  stopPolling()
+}
+
+function buyCapacity(plan: ClassCapacityPackage): void {
+  uni.showModal({
+    title: '扩容班级',
+    content: `${plan.name} · ${priceLabel(plan)}`,
+    confirmText: '购买',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      void (async () => {
+        paying.value = true
+        try {
+          const order = await billingAPI.createOrder(plan.code, groupId.value)
+          const data = order.data
+          if (data == null) throw new Error('订单创建失败')
+          if (data.provider === 'mock') {
+            await billingAPI.payOrder(data.id)
+            await load()
+            uni.showToast({ title: '扩容成功', icon: 'success' })
+          } else if (data.provider === 'wechat') {
+            await startWechatPay(data, plan)
+          } else {
+            uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
+          }
+        } catch (err) {
+          uni.showToast({ title: errorMessage(err, '支付失败'), icon: 'none' })
+        } finally {
+          paying.value = false
+        }
+      })()
+    }
+  })
+}
+
+onUnmounted(stopPolling)
+
+function openVipDialog(member: ClassMemberView): void {
+  dialogMember.value = member
+  daysInput.value = '30'
+}
+
+function closeDialog(): void {
+  dialogMember.value = null
+}
+
+function closeCreated(): void {
+  createdCode.value = ''
+  createdFor.value = ''
+  createdDays.value = 0
+}
+
+function confirmCreateVip(): void {
+  if (dialogMember.value == null) return
+  const days = Number(daysInput.value)
+  if (!Number.isFinite(days) || days < 1 || days > 3650) {
+    uni.showToast({ title: '有效天数需在 1-3650 之间', icon: 'none' })
+    return
+  }
+  void (async () => {
+    busy.value = true
+    try {
+      const member = dialogMember.value
+      if (member == null) return
+      const result = await classAPI.createVipCode(groupId.value, member.id, Math.floor(days))
+      const created = result.data
+      dialogMember.value = null
+      createdCode.value = created != null ? created.code : ''
+      createdFor.value = member.displayName
+      createdDays.value = Math.floor(days)
+      await load()
+    } catch (err) {
+      uni.showToast({ title: errorMessage(err, '生成失败'), icon: 'none' })
+    } finally {
+      busy.value = false
+    }
+  })()
+}
+
+function removeMember(member: ClassMemberView): void {
+  uni.showModal({
+    title: '移出班级',
+    content: `确定把「${member.displayName}」移出班级吗？`,
+    confirmText: '移出',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      void (async () => {
+        busy.value = true
+        try {
+          await classAPI.removeMember(groupId.value, member.id)
+          uni.showToast({ title: '已移出', icon: 'none' })
+          await load()
+        } catch (err) {
+          uni.showToast({ title: errorMessage(err, '移出失败'), icon: 'none' })
+        } finally {
+          busy.value = false
+        }
+      })()
+    }
+  })
+}
+
+onLoad((query: any) => {
+  groupId.value = String(query?.id || '').trim()
+})
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await load()
+  await loadCapacityPlans()
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 56px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.error {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--appx-danger, #b91c1c);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.row-label {
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.row-value {
+  font-size: 14px;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.row-value.strong {
+  color: var(--appx-accent, #0f6e6a);
+  font-weight: bold;
+}
+
+.muted {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.field {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  font-size: 16px;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 40px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.item {
+  padding: 12px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.item-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.item-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.item-meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.item-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.action-link {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  margin-right: 16px;
+}
+
+.action-note {
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.danger-link {
+  font-size: 13px;
+  color: var(--appx-danger, #b91c1c);
+}
+
+.vip-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--appx-line, #f0eee9);
+  color: var(--appx-text-3, #8a8175);
+}
+
+.vip-tag.on {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  font-weight: bold;
+}
+
+.code-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.code-main {
+  flex: 1;
+}
+
+.code-value {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.code-big {
+  display: block;
+  margin-top: 14px;
+  padding: 12px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  border-radius: 10px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 0 24px;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 336px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 16px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.dialog-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.plan-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.plan-main {
+  flex: 1;
+}
+
+.plan-name {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.buy-link {
+  flex-shrink: 0;
+  margin-left: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 4px 0;
+}
+
+.purchased-tag {
+  flex-shrink: 0;
+  margin-left: 12px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+  padding: 4px 0;
+}
+
+.pay-qr {
+  width: 220px;
+  height: 220px;
+  margin: 12px 0;
+}
+</style>

@@ -6,14 +6,14 @@
  * 记录真实子进程 PID，停止时按进程树 / 进程组回收，端口查找做跨平台回退。
  *
  * 用法:
- *   node scripts/dev.mjs start  [all|api|appx] [--foreground] [--no-db] [--no-migrate] [--no-generate]
- *   node scripts/dev.mjs stop   [all|api|appx]
- *   node scripts/dev.mjs restart[all|api|appx] [...start flags]
- *   node scripts/dev.mjs status [all|api|appx]
+ *   node scripts/dev.mjs start  [all|api|appx|admin] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+ *   node scripts/dev.mjs stop   [all|api|appx|admin]
+ *   node scripts/dev.mjs restart[all|api|appx|admin] [...start flags]
+ *   node scripts/dev.mjs status [all|api|appx|admin]
  *   node scripts/dev.mjs migrate
  *   node scripts/dev.mjs kill-port <port> [label]
  *
- * `all` = API + APPX Web；旧版 H5 已放弃，不再支持启动或状态检查。
+ * `all` = API + APPX Web + Admin Web；旧版 H5 已放弃，不再支持启动或状态检查。
  */
 
 import { spawn, spawnSync } from 'node:child_process'
@@ -48,6 +48,7 @@ function readEnvPort() {
 const API_PORT = readEnvPort()
 const APPX_WEB_PORT = Number(process.env.APPX_WEB_PORT || 5273)
 const APPX_ASSET_PORT = Number(process.env.APPX_ASSET_PORT || 5174)
+const ADMIN_WEB_PORT = Number(process.env.ADMIN_WEB_PORT || 5280)
 
 const TARGETS = {
   api: {
@@ -68,6 +69,15 @@ const TARGETS = {
     pidFile: join(LOGS_DIR, 'appx.pid'),
     logFile: join(LOGS_DIR, 'appx.log'),
     readyUrl: `http://127.0.0.1:${APPX_WEB_PORT}/`
+  },
+  admin: {
+    key: 'admin',
+    name: '管理后台',
+    port: ADMIN_WEB_PORT,
+    cwd: ROOT,
+    pidFile: join(LOGS_DIR, 'admin.pid'),
+    logFile: join(LOGS_DIR, 'admin.log'),
+    readyUrl: `http://127.0.0.1:${ADMIN_WEB_PORT}/`
   }
 }
 
@@ -333,6 +343,9 @@ function printUrls(target) {
     console.log(`  API 代理: /api -> http://127.0.0.1:${API_PORT}`)
     console.log(`  资源服务: http://127.0.0.1:${APPX_ASSET_PORT}/static/atlas/`)
   }
+  if (target.key === 'admin') {
+    console.log(`  API 代理: /api -> http://127.0.0.1:${API_PORT}`)
+  }
   console.log('────────────────────────────────────')
 }
 
@@ -342,6 +355,13 @@ function buildCommand(target) {
       command: process.execPath,
       args: [join(SERVER_DIR, 'node_modules', 'nodemon', 'bin', 'nodemon.js')],
       env: process.env
+    }
+  }
+  if (target.key === 'admin') {
+    return {
+      command: process.execPath,
+      args: [join(ROOT, 'node_modules', 'vite', 'bin', 'vite.js'), '--config', 'admin/vite.config.ts'],
+      env: { ...process.env, ADMIN_WEB_PORT: String(target.port) }
     }
   }
   return {
@@ -531,30 +551,31 @@ async function startTarget(target, options) {
 }
 
 function resolveTargets(name) {
-  if (name === 'all' || !name) return [TARGETS.api, TARGETS.appx]
+  if (name === 'all' || !name) return [TARGETS.api, TARGETS.appx, TARGETS.admin]
   const target = TARGETS[name]
   if (!target) {
-    console.error(`未知目标: ${name}（可选 all|api|appx）`)
+    console.error(`未知目标: ${name}（可选 all|api|appx|admin）`)
     process.exit(2)
   }
   return [target]
 }
 
 function printDevHelp() {
-  console.log(`dev.mjs · API / APPX 进程管理
+  console.log(`dev.mjs · API / APPX / 管理后台进程管理
 
 用法:
-  node scripts/dev.mjs start   [all|api|appx] [--foreground] [--no-db] [--no-migrate] [--no-generate]
-  node scripts/dev.mjs stop    [all|api|appx]
-  node scripts/dev.mjs restart [all|api|appx] [...start flags]
-  node scripts/dev.mjs status  [all|api|appx]
+  node scripts/dev.mjs start   [all|api|appx|admin] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+  node scripts/dev.mjs stop    [all|api|appx|admin]
+  node scripts/dev.mjs restart [all|api|appx|admin] [...start flags]
+  node scripts/dev.mjs status  [all|api|appx|admin]
   node scripts/dev.mjs migrate
   node scripts/dev.mjs kill-port <port> [label]
 
 目标（只接受位置参数；不接受 --appx 这种写法）:
-  all       API + APPX Web（必须显式写 all 才会停止全部）
+  all       API + APPX Web + 管理后台（必须显式写 all 才会停止全部）
   api       后端 API（3005）
   appx      APPX Web（5273）+ 图鉴资源服务（5174）
+  admin     管理后台网页（5280）
 
 唯一用法:
   npm run dev                      启动全部（内部等价于 start all）
@@ -573,7 +594,7 @@ function printDevHelp() {
 维护命令目录:       npm run help:check`)
 }
 
-const VALID_TARGETS = ['all', 'api', 'appx']
+const VALID_TARGETS = ['all', 'api', 'appx', 'admin']
 const OPTION_FLAGS = new Set(['--foreground', '--no-db', '--no-migrate', '--no-generate'])
 
 function levenshtein(a, b) {
@@ -616,7 +637,7 @@ function failTarget(command, raw) {
   } else {
     console.error('缺少目标参数')
   }
-  console.error('支持的参数: all | api | appx')
+  console.error('支持的参数: all | api | appx | admin')
   console.error('用法:')
   console.error('  npm run dev:stop -- appx')
   console.error('  npm run dev:stop -- api')
@@ -738,7 +759,7 @@ async function main() {
         ? `端口 ${target.port} · 资源 ${target.extraPorts.join(',')}`
         : `端口 ${target.port}`
       console.log(
-        `${target.name}: ${portDetail} ${open ? '监听中' : '未监听'}` +
+        `${target.name}: ${portDetail} (http://localhost:${target.port}) ${open ? '监听中' : '未监听'}` +
           `${health ? ' | HTTP 200' : ''}` +
           ` | pid 文件 ${pid ?? '-'} | 监听 PID ${listeners.length ? listeners.join(',') : '-'}`
       )
