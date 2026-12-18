@@ -26,6 +26,11 @@ export interface TypingQueueWord {
   senseLabel?: string
   display?: string
   wordClass?: string
+  syllables?: {
+    spelling?: string
+    uk?: string
+    us?: string
+  }
   favorite?: boolean
   skipMastered?: boolean
   inWrongBook?: boolean

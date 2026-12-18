@@ -31,6 +31,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "yangtze river": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长江（中国最长的河流）"
+        },
+        "sentences": [
+          {
+            "en": "I have never seen the Yangtze River before.",
+            "role": "basic",
+            "zh": "我以前从未见过长江。"
+          },
+          {
+            "en": "The Yangtze River is very long.",
+            "role": "ext",
+            "zh": "长江非常长。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈjæŋtsi ˈrɪvər/",
+      "us": "/ˈjæŋtsi ˈrɪvɚ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yangtze river dolphin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白鳍豚；白鱀豚"
+        },
+        "sentences": [
+          {
+            "en": "I heard that the Yangtze River dolphin is very precious.",
+            "role": "basic",
+            "zh": "我听说长江江豚非常珍贵。"
+          },
+          {
+            "en": "The Yangtze River dolphin used to swim freely in the Yangtze River.",
+            "role": "ext",
+            "zh": "曾经长江江豚在长江里自由地游弋。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈjæŋzi ˈrɪvə ˈdɒlfɪn/",
+      "us": "/ˈjæŋzi ˈrɪvər ˈdɑːlfɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "yard": {
     "meanings": [
       {
@@ -87,7 +143,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/jɑːn/"
+      "uk": "/jɑːn/",
+      "us": "/jɑːrn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -261,7 +318,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/jɜːn/"
+      "uk": "/jɜːn/",
+      "us": "/jɜːrn/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -445,7 +503,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈjestədeɪ/"
+      "uk": "/ˈjestədeɪ/",
+      "us": "/ˈjestərdeɪ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -745,6 +804,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/jʊə ˈwelkəm/",
+      "us": "/jʊr ˈwelkəm/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -779,6 +842,22 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "young and old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老老少少"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/jʌŋ ənd əʊld/",
+      "us": "/jʌŋ ənd oʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "younger": {
     "meanings": [
@@ -1117,5 +1196,32 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yuri gagarin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤里·加加林；尤里 加加林（俄国飞行员）"
+        },
+        "sentences": [
+          {
+            "en": "I know Yuri Gagarin was the first man in space.",
+            "role": "basic",
+            "zh": "我知道尤里·加加林是第一位进入太空的人。"
+          },
+          {
+            "en": "Yuri Gagarin is a great hero.",
+            "role": "ext",
+            "zh": "尤里·加加林是一位伟大的英雄。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈjuːri ɡəˈɡɑːrɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   }
 }

@@ -9,7 +9,7 @@ import type {
   ServerStats,
   SkillType
 } from '@/types/learning'
-import type { VocabularyMapData } from '@/types/map'
+import type { VocabularyMapData, WordEnrichmentData } from '@/types/map'
 import type { WordScoreListData } from '@/types/score'
 import type { ApiResponse } from '@/types/auth'
 import type { components } from '@/types/api-generated'
@@ -27,6 +27,13 @@ export const vocabularyAPI = {
   scores(limit = 1, offset = 0, search?: string, ids?: string): Promise<ApiResponse<WordScoreListData>> {
     const query = buildQuery({ limit, offset, search, ids })
     return request<WordScoreListData>(`/vocab/scores${query.length > 0 ? `?${query}` : ''}`, 'GET')
+  },
+
+  enrichment(word: string): Promise<ApiResponse<WordEnrichmentData | null>> {
+    return request<WordEnrichmentData | null>(
+      `/vocab/enrichment/${encodeURIComponent(word)}`,
+      'GET'
+    )
   }
 }
 
@@ -62,9 +69,10 @@ export const bookAPI = {
     code: string,
     count: number,
     mode: string,
-    type?: string
+    type?: string,
+    unit?: string
   ): Promise<ApiResponse<BookSessionData>> {
-    const query = buildQuery({ count, mode, type })
+    const query = buildQuery({ count, mode, type, unit })
     return request<BookSessionData>(
       `/books/${encodeURIComponent(code)}/session?${query}`,
       'GET'

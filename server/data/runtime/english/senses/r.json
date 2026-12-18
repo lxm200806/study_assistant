@@ -93,7 +93,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈreɪʃl/"
+      "uk": "/ˈreɪʃ(ə)l/",
+      "us": "/ˈreɪʃl/"
     },
     "topic": "society",
     "level": "B1",
@@ -298,7 +299,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈreɪdiəl/"
+      "uk": "/ˈreɪdiəl/",
+      "us": "/ˈrediəl/"
     },
     "topic": "city",
     "level": "C1",
@@ -441,7 +443,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌreɪdiˈeɪʃən/"
+      "uk": "/ˌreɪdiˈeɪʃ(ə)n/",
+      "us": "/ˌreɪdiˈeɪʃn/"
     },
     "topic": "science",
     "level": "B2",
@@ -504,7 +507,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrædɪkəl/"
+      "uk": "/ˈrædɪk(ə)l/",
+      "us": "/ˈrædɪkl/"
     },
     "topic": "society",
     "level": "C1",
@@ -745,7 +749,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɑːft/"
+      "uk": "/rɑːft/",
+      "us": "/ræft/"
     },
     "topic": "travel",
     "level": "A2",
@@ -1051,6 +1056,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "rain or shine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不论是雨或是晴；不管发生什么事"
+        },
+        "sentences": [
+          {
+            "en": "I'll be there rain or shine.",
+            "role": "basic",
+            "zh": "无论晴雨我都会在那里。"
+          },
+          {
+            "en": "He goes jogging every day, rain or shine.",
+            "role": "ext",
+            "zh": "他每天都去慢跑，无论天气如何。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/reɪn ɔː ʃaɪn/",
+      "us": "/reɪn ɔr ʃaɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "rainbow": {
     "meanings": [
       {
@@ -1177,6 +1209,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "rainstorm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "暴风雨；大暴雨",
+          "en": "A rainstorm is a fall of very heavy rain."
+        },
+        "sentences": [
+          {
+            "en": "The rainstorm is coming.",
+            "role": "basic",
+            "zh": "暴风雨就要来了。"
+          },
+          {
+            "en": "I don't like to go out during a rainstorm.",
+            "role": "ext",
+            "zh": "我不喜欢在暴风雨期间外出。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈreɪnstɔːm/",
+      "us": "/ˈreɪnstɔːrm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "rainy": {
     "meanings": [
@@ -1451,7 +1512,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌræmɪfɪˈkeɪʃn/"
+      "uk": "/ˌræmɪfɪˈkeɪʃn/",
+      "us": "/ˌræməfɪˈkeɪʃən/"
     },
     "topic": "society",
     "level": "C1",
@@ -1575,7 +1637,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ræntʃ/"
+      "uk": "/rɑːntʃ/",
+      "us": "/ræntʃ/"
     },
     "topic": "nature",
     "level": "B1",
@@ -1643,6 +1706,34 @@
     "level": "B1",
     "origin": "book:cet6"
   },
+  "rang": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸣，响；“ring”的过去式",
+          "en": "Rang is the past tense of ring."
+        },
+        "sentences": [
+          {
+            "en": "I rang the bell just now.",
+            "role": "basic",
+            "zh": "我刚才按了门铃。"
+          },
+          {
+            "en": "He rang his mother this morning.",
+            "role": "ext",
+            "zh": "他今天上午给他妈妈打了电话。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ræŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "range": {
     "meanings": [
       {
@@ -1673,6 +1764,18 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "range from to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "包括从……到……之间"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
   },
   "ranger": {
     "meanings": [
@@ -1868,6 +1971,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "rapa river": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉帕河；拉伯河"
+        },
+        "sentences": [
+          {
+            "en": "I once went fishing near the Rapa River.",
+            "role": "basic",
+            "zh": "我曾经在拉帕河附近钓鱼。"
+          },
+          {
+            "en": "The Rapa River is very beautiful in spring.",
+            "role": "ext",
+            "zh": "拉帕河在春天非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɑːpɑː ˈrɪvə(r)/",
+      "us": "/ˈrɑːpɑː ˈrɪvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "rape": {
     "meanings": [
       {
@@ -1916,6 +2047,33 @@
     "topic": "society",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "raphael": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉斐尔（意大利画家）；拉斐尔（姓氏）"
+        },
+        "sentences": [
+          {
+            "en": "I know a guy named Raphael.",
+            "role": "basic",
+            "zh": "我认识一个叫拉斐尔的人。"
+          },
+          {
+            "en": "Raphael is really talented.",
+            "role": "ext",
+            "zh": "拉斐尔真的很有才华。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈræfeɪəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "rapid": {
     "meanings": [
@@ -2033,7 +2191,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈræptʃə/"
+      "uk": "/ˈræptʃə(r)/",
+      "us": "/ˈræptʃər/"
     },
     "topic": "emotion",
     "level": "C2",
@@ -2285,12 +2444,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrɑːðə/"
+      "uk": "/ˈrɑːðə(r)/",
+      "us": "/ˈræðər/"
     },
     "topic": "daily",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "rather than": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宁可 ... 也不愿；与其 ... 倒不如"
+        },
+        "sentences": [
+          {
+            "en": "I would like to have tea rather than coffee.",
+            "role": "basic",
+            "zh": "我想要茶而不是咖啡。"
+          },
+          {
+            "en": "He chose to walk rather than take a bus.",
+            "role": "ext",
+            "zh": "他选择步行而不是坐公交车。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈræðər ðæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ratify": {
     "meanings": [
@@ -2565,7 +2752,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrɔːkəs/"
+      "uk": "/ˈrɔ:kəs/",
+      "us": "/ˈrɔkəs/"
     },
     "topic": "daily",
     "level": "C2",
@@ -2759,6 +2947,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "re": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(用于回复电子邮件) 关于；事由。"
+        },
+        "sentences": [
+          {
+            "en": "I repeat what you said.",
+            "role": "basic",
+            "zh": "我重复你说过的话。"
+          },
+          {
+            "en": "You should reconsider your decision.",
+            "role": "ext",
+            "zh": "你应该重新考虑你的决定。"
+          }
+        ],
+        "pos": "prep"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/riː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reach": {
     "meanings": [
       {
@@ -2789,6 +3004,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "reach for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伸出…以触及；伸手去拿：将手伸出以取得或触摸（某人或某物）"
+        },
+        "sentences": [
+          {
+            "en": "When you are thirsty, reach for a glass of water.",
+            "role": "basic",
+            "zh": "当你口渴的时候，伸手去拿一杯水。"
+          },
+          {
+            "en": "I often reach for my phone as soon as I wake up.",
+            "role": "ext",
+            "zh": "我经常一醒来就伸手去拿我的手机。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/riːtʃ fɔː(r)/",
+      "us": "/riːtʃ fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "react": {
     "meanings": [
@@ -3015,6 +3258,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/riːd ˈɪŋɡlɪʃ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -3059,6 +3305,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/riːd ˈstɔːriz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3211,7 +3460,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːəˈdʒʌst/"
+      "uk": "/ˌri:əˈdʒʌst/",
+      "us": "/ˌriəˈdʒʌst/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3247,6 +3497,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "ready to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "准备好做某事；准备做某事"
+        },
+        "sentences": [
+          {
+            "en": "I'm ready to go to the park.",
+            "role": "basic",
+            "zh": "我准备好去公园了。"
+          },
+          {
+            "en": "He is ready to start his new job.",
+            "role": "ext",
+            "zh": "他准备好开始他的新工作了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈredi tuː duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "reaffirm": {
     "meanings": [
@@ -3342,6 +3619,68 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "realism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "现实主义；现实态度",
+          "en": "When people show realism in their behaviour, they recognize and accept the true nature of a situation and try to deal with it in a practical way."
+        },
+        "sentences": [
+          {
+            "en": "I like realism in art.",
+            "role": "basic",
+            "zh": "我喜欢艺术中的现实主义。"
+          },
+          {
+            "en": "His work shows realism.",
+            "role": "ext",
+            "zh": "他的作品展现出现实主义。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈriːəlɪzəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "realist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "现实主义者；实在论者"
+        },
+        "sentences": [
+          {
+            "en": "I'm a realist. I know we can't always get what we want.",
+            "role": "basic",
+            "zh": "我是一个现实主义者。我知道我们不可能总是得到我们想要的东西。"
+          },
+          {
+            "en": "He is such a realist that he doesn't believe in fairy tales.",
+            "role": "ext",
+            "zh": "他是如此一个现实主义者，以至于他不相信童话故事。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "现实主义的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈriːəlɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "realistic": {
     "meanings": [
@@ -3625,7 +3964,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːəˈpreɪzəl/"
+      "uk": "/ˌri:əˈpreɪzl/",
+      "us": "/ˌriəˈprezəl/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -3898,7 +4238,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈriːbeɪt/"
+      "uk": "/ˈri:beɪt/",
+      "us": "/ˈriˌbeɪt/"
     },
     "topic": "economy",
     "level": "C1",
@@ -4290,7 +4631,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈsiːvə/"
+      "uk": "/rɪˈsiːvə(r)/",
+      "us": "/rɪˈsiːvər/"
     },
     "topic": "technology",
     "level": "B2",
@@ -4321,7 +4663,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈsiːvəʃɪp/"
+      "uk": "/rɪˈsi:vəʃɪp/",
+      "us": "/rɪˈsivərʃɪp/"
     },
     "topic": "economy",
     "level": "C1",
@@ -5087,7 +5430,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrekəmpens/"
+      "uk": "/ˈrekəmpens/",
+      "us": "/ˈrekəmˌpens/"
     },
     "topic": "work",
     "level": "C2",
@@ -5229,7 +5573,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈkɔːdə/"
+      "uk": "/rɪˈkɔːdə(r)/",
+      "us": "/rɪˈkɔːrdər/"
     },
     "topic": "technology",
     "level": "A2",
@@ -5292,7 +5637,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈkɔːs/"
+      "uk": "/rɪˈkɔ:s/",
+      "us": "/ˈrikɔrs/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -5361,6 +5707,48 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "recreate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再创造；使再现",
+          "en": "If you recreate something, you succeed in making it exist or seem to exist in a different time or place to its original time or place."
+        },
+        "sentences": [
+          {
+            "en": "I want to recreate that amazing moment.",
+            "role": "basic",
+            "zh": "我想要重现那个美妙的时刻。"
+          },
+          {
+            "en": "Let's recreate the scene from the movie.",
+            "role": "ext",
+            "zh": "让我们重现电影中的场景。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "娱乐；消遣"
+        },
+        "sentences": [],
+        "pos": "vi"
+      },
+      {
+        "meaning": {
+          "zh": "再创造；使得到娱乐/消遣"
+        },
+        "sentences": [],
+        "pos": "vt"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌriːkriˈeɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "recreation": {
     "meanings": [
@@ -5603,7 +5991,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌrektɪfɪˈkeɪʃn/"
+      "uk": "/ˌrektɪfɪ'keɪʃn/",
+      "us": "/ˌrektəfəˈkeɪʃən/"
     },
     "topic": "work",
     "level": "C2",
@@ -5909,6 +6298,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "red braised pork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红烧肉；红烧肉：通常以猪肉与酱油为主原料制做而来的一种华人家常食品"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat red braised pork.",
+            "role": "basic",
+            "zh": "我喜欢吃红烧肉。"
+          },
+          {
+            "en": "Red braised pork is very delicious.",
+            "role": "ext",
+            "zh": "红烧肉非常美味。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/red breɪzd pɔːk/",
+      "us": "/red breɪzd pɔːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "red panda": {
     "meanings": [
       {
@@ -5938,6 +6355,38 @@
     "topic": "nature",
     "level": "B1",
     "origin": "seed:pep-g3a-2024"
+  },
+  "red square": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红场"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/red skweə(r)/",
+      "us": "/red skwer/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "red star over china": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《红星照耀中国》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/red stɑː(r) ˈəʊvə(r) ˈtʃaɪnə/",
+      "us": "/red stɑːr ˈoʊvər ˈtʃaɪnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "redeem": {
     "meanings": [
@@ -6024,7 +6473,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈdempʃn/"
+      "uk": "/rɪˈdempʃn/",
+      "us": "/rɪˈdempʃən/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -6117,7 +6567,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːdɪˈstrɪbjuːt/"
+      "uk": "/ˌri:dɪˈstrɪbju:t/",
+      "us": "/ˌridɪˈstrɪbjut/"
     },
     "topic": "economy",
     "level": "C1",
@@ -6333,6 +6784,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "redwood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红杉；红木树",
+          "en": "A redwood is an extremely tall tree which grows in California."
+        },
+        "sentences": [
+          {
+            "en": "I saw a redwood in the forest.",
+            "role": "basic",
+            "zh": "我在森林里看到一棵红杉。"
+          },
+          {
+            "en": "The redwood is very tall.",
+            "role": "ext",
+            "zh": "这棵红杉非常高。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈredwʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reed": {
     "meanings": [
       {
@@ -6502,6 +6981,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "refer to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "查阅；提到"
+        },
+        "sentences": [
+          {
+            "en": "I don't understand this term. Refer to the dictionary.",
+            "role": "basic",
+            "zh": "我不理解这个术语。参考字典。"
+          },
+          {
+            "en": "If you have any questions, refer to the instruction manual.",
+            "role": "ext",
+            "zh": "如果你有任何问题，参考使用说明书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈfɜː tuː/",
+      "us": "/rɪˈfɜːr tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "referee": {
     "meanings": [
       {
@@ -6588,7 +7095,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌrefəˈrendəm/"
+      "uk": "/ˌrefə'rendəm/",
+      "us": "/ˌrefəˈrendəm/"
     },
     "topic": "government",
     "level": "B2",
@@ -6961,12 +7469,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈfɔːm/"
+      "uk": "/rɪˈfɔːm/",
+      "us": "/rɪˈfɔːrm/"
     },
     "topic": "government",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "reform and opening-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改革开放；改革开放：指中国在20世纪70年代末开始实行的一系列经济、政治和社会制度的改革和对外开放政策"
+        },
+        "sentences": [
+          {
+            "en": "Since reform and opening - up, our living standards have improved a great deal.",
+            "role": "basic",
+            "zh": "自从改革开放以来，我们的生活水平有了很大的提高。"
+          },
+          {
+            "en": "Reform and opening - up has brought many opportunities to China.",
+            "role": "ext",
+            "zh": "改革开放给中国带来了许多机遇。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈfɔːm ænd ˈəʊpənɪŋ ʌp/",
+      "us": "/rɪˈfɔːrm ænd ˈoʊpənɪŋ ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "refrain": {
     "meanings": [
@@ -7512,7 +8049,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈɡɑːd/"
+      "uk": "/rɪˈɡɑːd/",
+      "us": "/rɪˈɡɑːrd/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -7543,7 +8081,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈɡɑːdɪŋ/"
+      "uk": "/rɪˈɡɑːdɪŋ/",
+      "us": "/rɪˈɡɑːrdɪŋ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -7582,6 +8121,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "regardless of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不管；不顾"
+        },
+        "sentences": [
+          {
+            "en": "I like to go for a walk regardless of the weather.",
+            "role": "basic",
+            "zh": "我喜欢去散步，不管天气如何。"
+          },
+          {
+            "en": "He will pursue his dream regardless of the difficulties.",
+            "role": "ext",
+            "zh": "他将不顾困难追求自己的梦想。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈɡɑːdləs əv/",
+      "us": "/rɪˈɡɑːrdləs əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "regards": {
     "meanings": [
       {
@@ -7606,7 +8173,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈɡɑːdz/"
+      "uk": "/rɪˈɡɑːdz/",
+      "us": "/rɪˈɡɑːrdz/"
     },
     "topic": "daily",
     "level": "B1",
@@ -7673,7 +8241,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˌdʒenəˈreɪʃən/"
+      "uk": "/rɪˌdʒenə'reɪʃn/",
+      "us": "/rɪˌdʒenəˈreʃən/"
     },
     "topic": "city",
     "level": "C1",
@@ -7826,7 +8395,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈriːdʒənəl/"
+      "uk": "/ˈriːdʒənl/",
+      "us": "/ˈridʒənl/"
     },
     "topic": "society",
     "level": "B2",
@@ -8073,7 +8643,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈɡretfəli/"
+      "uk": "/rɪˈgretfəli/",
+      "us": "/rɪˈɡretfəlɪ/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -8166,7 +8737,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈreɡjələli/"
+      "uk": "/ˈreɡjələli/",
+      "us": "/ˈreɡjələrli/"
     },
     "topic": "daily",
     "level": "B1",
@@ -8344,6 +8916,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "reid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里德；里德（等于 Read"
+        },
+        "sentences": [
+          {
+            "en": "I saw Reid at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到里德了。"
+          },
+          {
+            "en": "Reid is a very nice person.",
+            "role": "ext",
+            "zh": "里德是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/riːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reign": {
     "meanings": [
       {
@@ -8470,6 +9069,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "reindeer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驯鹿",
+          "en": "A reindeer is a deer with large horns called antlers that lives in northern areas of Europe, Asia, and America."
+        },
+        "sentences": [
+          {
+            "en": "I saw a reindeer in the zoo yesterday.",
+            "role": "basic",
+            "zh": "我昨天在动物园看到了一只驯鹿。"
+          },
+          {
+            "en": "The reindeer is very cute.",
+            "role": "ext",
+            "zh": "这只驯鹿非常可爱。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈreɪndɪə(r)/",
+      "us": "/ˈreɪndɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reinforce": {
     "meanings": [
       {
@@ -8494,7 +9122,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːɪnˈfɔːs/"
+      "uk": "/ˌriːɪnˈfɔːs/",
+      "us": "/ˌriːɪnˈfɔːrs/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -8556,7 +9185,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːɪnˈsteɪt/"
+      "uk": "/ˌri:ɪnˈsteɪt/",
+      "us": "/ˌriɪnˈsteɪt/"
     },
     "topic": "work",
     "level": "B2",
@@ -8718,6 +9348,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "relate to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有关；涉及"
+        },
+        "sentences": [
+          {
+            "en": "I don't know how this story relates to our life.",
+            "role": "basic",
+            "zh": "我不知道这个故事如何与我们的生活相关。"
+          },
+          {
+            "en": "Some of his ideas relate to environmental protection.",
+            "role": "ext",
+            "zh": "他的一些想法与环境保护有关。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/rɪˈleɪt tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "related": {
     "meanings": [
       {
@@ -8800,7 +9457,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈleɪʃn/"
+      "uk": "/rɪˈleɪʃ(ə)n/",
+      "us": "/rɪˈleɪʃn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -8942,7 +9600,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrelətɪvɪzəm/"
+      "uk": "/ˈrelətɪvɪzəm/",
+      "us": "/ˈrelətɪˌvɪzəm/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -9152,6 +9811,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "relay to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "传达；转播"
+        },
+        "sentences": [
+          {
+            "en": "I will relay to him what you said.",
+            "role": "basic",
+            "zh": "我会把你说的话转告给他。"
+          },
+          {
+            "en": "Please relay to your parents my best wishes.",
+            "role": "ext",
+            "zh": "请向你的父母转达我最美好的祝愿。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/riːˈleɪ tuː/",
+      "us": "/rɪˈleɪ tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "release": {
     "meanings": [
       {
@@ -9207,7 +9894,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrelɪɡeɪt/"
+      "uk": "/'relɪgeɪt/",
+      "us": "/ˈreləˌgeɪt/"
     },
     "topic": "work",
     "level": "B2",
@@ -9294,7 +9982,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈreləvəns/"
+      "uk": "/'reləvəns/",
+      "us": "/ˈreləvəns/"
     },
     "topic": "education",
     "level": "B2",
@@ -9795,6 +10484,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "rely on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "依赖；依靠"
+        },
+        "sentences": [
+          {
+            "en": "We rely on our parents when we are young.",
+            "role": "basic",
+            "zh": "我们年轻时依赖我们的父母。"
+          },
+          {
+            "en": "I rely on my friends for help sometimes.",
+            "role": "ext",
+            "zh": "我有时候依靠我的朋友们帮忙。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈlaɪ ɒn/",
+      "us": "/rɪˈlaɪ ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "remain": {
     "meanings": [
       {
@@ -9960,6 +10677,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "rembrandt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伦勃朗；伦布兰特（姓氏）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Rembrandt's paintings.",
+            "role": "basic",
+            "zh": "我真的很喜欢伦勃朗的画作。"
+          },
+          {
+            "en": "Have you ever seen any works by Rembrandt?",
+            "role": "ext",
+            "zh": "你见过伦勃朗的任何作品吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈrembrænt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "remedy": {
     "meanings": [
       {
@@ -10085,6 +10829,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "remind sb of sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人想起(类似的人或物)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈmaɪnd ˈsʌmbədi ɒv ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/rɪˈmaɪnd ˈsʌmbədi ʌv ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reminisce": {
     "meanings": [
       {
@@ -10140,7 +10900,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌremɪˈnɪsənt/"
+      "uk": "/ˌremɪ'nɪsənt/",
+      "us": "/ˌreməˈnɪsənt/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -10170,7 +10931,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈmɪʃən/"
+      "uk": "/rɪˈmɪʃn/",
+      "us": "/rɪˈmɪʃən/"
     },
     "topic": "health",
     "level": "C2",
@@ -10262,7 +11024,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈmɔːrs/"
+      "uk": "/rɪˈmɔːs/",
+      "us": "/rɪˈmɔːrs/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -10356,7 +11119,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈmuːvəl/"
+      "uk": "/rɪˈmuːv(ə)l/",
+      "us": "/rɪˈmuːvl/"
     },
     "topic": "daily",
     "level": "B2",
@@ -10418,7 +11182,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˌmjuːnəˈreɪʃən/"
+      "uk": "/rɪˌmju:nəˈreɪʃn/",
+      "us": "/rɪˌmjunəˈreɪʃən/"
     },
     "topic": "work",
     "level": "C1",
@@ -10582,6 +11347,34 @@
     "topic": "daily",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "renoir": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雷诺阿；雷诺阿（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Renoir's paintings.",
+            "role": "basic",
+            "zh": "我真的很喜欢雷诺阿的画作。"
+          },
+          {
+            "en": "Have you seen any works by Renoir?",
+            "role": "ext",
+            "zh": "你看过雷诺阿的任何作品吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrenwɑː/",
+      "us": "/renˈwɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "renounce": {
     "meanings": [
@@ -10843,7 +11636,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌrepəˈreɪʃn/"
+      "uk": "/ˌrepəˈreɪʃn/",
+      "us": "/ˌrepəˈreɪʃən/"
     },
     "topic": "society",
     "level": "B2",
@@ -11338,7 +12132,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈpɔːt/"
+      "uk": "/rɪˈpɔːt/",
+      "us": "/rɪˈpɔːrt/"
     },
     "topic": "education",
     "level": "A2",
@@ -11369,7 +12164,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈpɔːtɪdʒ/"
+      "uk": "/rɪˈpɔːtɪdʒ/",
+      "us": "/rɪˈpɔːrtɪdʒ/"
     },
     "topic": "media",
     "level": "C2",
@@ -12497,7 +13293,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌriːˈset/"
+      "uk": "/ˌri:ˈset/",
+      "us": "/riˈset/"
     },
     "topic": "technology",
     "level": "B1",
@@ -12597,6 +13394,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "resident physician": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住院医师；住院医师：指在医院接受专业培训的医学毕业生"
+        },
+        "sentences": [
+          {
+            "en": "The resident physician is very responsible.",
+            "role": "basic",
+            "zh": "住院医师非常负责任。"
+          },
+          {
+            "en": "I saw the resident physician in the hospital corridor.",
+            "role": "ext",
+            "zh": "我在医院走廊看到了住院医师。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈrezɪdənt fɪˈzɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "residential": {
     "meanings": [
       {
@@ -12651,7 +13475,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈzɪdʒuəl/"
+      "uk": "/rɪˈzɪdjuəl/",
+      "us": "/rɪˈzɪdʒuəl/"
     },
     "topic": "environment",
     "level": "C1",
@@ -13096,7 +13921,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈzɔːt/"
+      "uk": "/rɪˈzɔːt/",
+      "us": "/rɪˈzɔːrt/"
     },
     "topic": "travel",
     "level": "B2",
@@ -13215,7 +14041,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˌspektəˈbɪləti/"
+      "uk": "/rɪˌspektəˈbɪləti/",
+      "us": "/rɪˌspektəˈbɪlɪti/"
     },
     "topic": "society",
     "level": "B2",
@@ -13533,6 +14360,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "responsible for sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引起某事"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rɪˈspɒnsəbl fɔː(r) ˈsʌmθɪŋ/",
+      "us": "/rɪˈspɑːnsəbl fɔːr ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "responsive": {
     "meanings": [
       {
@@ -13594,6 +14437,22 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "rest area": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休息区"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rest ˈeəriə/",
+      "us": "/rest ˈeriə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "restate": {
     "meanings": [
@@ -14081,6 +14940,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "result in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "导致；导致：使某事发生"
+        },
+        "sentences": [
+          {
+            "en": "Lack of sleep result in bad mood.",
+            "role": "basic",
+            "zh": "睡眠不足会导致心情不佳。"
+          },
+          {
+            "en": "Eating too much junk food result in health problems.",
+            "role": "ext",
+            "zh": "吃太多垃圾食品会导致健康问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/rɪˈzʌlt ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "resultant": {
     "meanings": [
       {
@@ -14446,7 +15332,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rɪˈtaɪə/"
+      "uk": "/rɪˈtaɪə(r)/",
+      "us": "/rɪˈtaɪər/"
     },
     "topic": "work",
     "level": "B1",
@@ -14789,6 +15676,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "reunite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再结合；再统一",
+          "en": "If people are reunited, or if they reunite, they meet each other again after they have been separated for some time."
+        },
+        "sentences": [
+          {
+            "en": "I hope we can reunite with our old friends soon.",
+            "role": "basic",
+            "zh": "我希望我们能很快与我们的老朋友重聚。"
+          },
+          {
+            "en": "They will reunite after a long separation.",
+            "role": "ext",
+            "zh": "他们在长时间的分离后将会重聚。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌriːjuˈnaɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "reuse": {
     "meanings": [
       {
@@ -15031,7 +15946,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrevərənd/"
+      "uk": "/'revərənd/",
+      "us": "/ˈrevərənd/"
     },
     "topic": "society",
     "level": "B2",
@@ -15991,6 +16907,21 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "rick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扭伤，拉伤（脖子）,干草堆；草垛"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/rɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "rid": {
     "meanings": [
       {
@@ -16097,6 +17028,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "ride a bike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑自行车"
+        },
+        "sentences": [
+          {
+            "en": "I like to ride a bike in the park.",
+            "role": "basic",
+            "zh": "我喜欢在公园里骑自行车。"
+          },
+          {
+            "en": "He often rides a bike to school.",
+            "role": "ext",
+            "zh": "他经常骑自行车去上学。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/raɪd ə baɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "rider": {
     "meanings": [
@@ -16448,6 +17406,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "right away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立即；马上"
+        },
+        "sentences": [
+          {
+            "en": "I need to call my mom right away.",
+            "role": "basic",
+            "zh": "我需要马上给我妈妈打电话。"
+          },
+          {
+            "en": "You should go to the hospital right away.",
+            "role": "ext",
+            "zh": "你应该立刻去医院。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/raɪt əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "right hand": {
     "meanings": [
       {
@@ -16477,6 +17462,33 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "right now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "现在"
+        },
+        "sentences": [
+          {
+            "en": "I'm very hungry right now.",
+            "role": "basic",
+            "zh": "我现在非常饿。"
+          },
+          {
+            "en": "He is at home right now.",
+            "role": "ext",
+            "zh": "他现在在家。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/raɪt naʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "right-hand": {
     "meanings": [
@@ -16594,7 +17606,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈrɪɡə/"
+      "uk": "/'rɪgə/",
+      "us": "/ˈrɪɡɚ/"
     },
     "topic": "education",
     "level": "B2",
@@ -16814,6 +17827,62 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "rio": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里约；里约（巴西共和国的旧首都）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Rio.",
+            "role": "basic",
+            "zh": "我想要去里约（热内卢）。"
+          },
+          {
+            "en": "Rio is a beautiful place.",
+            "role": "ext",
+            "zh": "里约（热内卢）是一个美丽的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈriːəʊ/",
+      "us": "/ˈriːoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rio de janeiro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里约热内卢（巴西一座城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Rio de Janeiro.",
+            "role": "basic",
+            "zh": "我真的很想去里约热内卢旅游。"
+          },
+          {
+            "en": "Have you ever been to Rio de Janeiro?",
+            "role": "ext",
+            "zh": "你去过里约热内卢吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈriːəʊ diː dʒəˈnɪərəʊ/",
+      "us": "/ˈriːoʊ diː dʒəˈnɪəroʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "riot": {
     "meanings": [
@@ -17256,6 +18325,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "riverbank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "河岸"
+        },
+        "sentences": [
+          {
+            "en": "I saw a beautiful flower on the riverbank.",
+            "role": "basic",
+            "zh": "我在河岸上看到一朵美丽的花。"
+          },
+          {
+            "en": "There are many pebbles on the riverbank.",
+            "role": "ext",
+            "zh": "河岸上有很多鹅卵石。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɪvəbæŋk/",
+      "us": "/ˈrɪvərbæŋk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "riverside": {
     "meanings": [
       {
@@ -17465,6 +18562,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "roast turkey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤火鸡"
+        },
+        "sentences": [
+          {
+            "en": "I love to eat roast turkey on Thanksgiving.",
+            "role": "basic",
+            "zh": "我喜欢在感恩节吃烤火鸡。"
+          },
+          {
+            "en": "My mom made a delicious roast turkey for dinner.",
+            "role": "ext",
+            "zh": "我妈妈做了一只美味的烤火鸡当晚餐。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rəʊst ˈtɜːki/",
+      "us": "/roʊst ˈtɜːrki/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "rob": {
     "meanings": [
       {
@@ -17561,6 +18686,134 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "robert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗伯特（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Robert at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到罗伯特了。"
+          },
+          {
+            "en": "Robert is a very nice guy.",
+            "role": "ext",
+            "zh": "罗伯特是个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒbət/",
+      "us": "/ˈrɑːbərt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "robert browning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗伯特·勃朗宁；罗伯特·勃朗宁：19世纪英国著名诗人"
+        },
+        "sentences": [
+          {
+            "en": "I like reading poems by Robert Browning.",
+            "role": "basic",
+            "zh": "我喜欢读罗伯特·勃朗宁写的诗。"
+          },
+          {
+            "en": "Have you heard of Robert Browning?",
+            "role": "ext",
+            "zh": "你听说过罗伯特·勃朗宁吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒbət ˈbraʊnɪŋ/",
+      "us": "/ˈrɑːbərt ˈbraʊnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "robert louis stevenson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗伯特·路易斯·斯蒂文森；罗伯特·路易斯·史蒂文森（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I really like the works of Robert Louis Stevenson.",
+            "role": "basic",
+            "zh": "我真的很喜欢罗伯特·路易斯·史蒂文森的作品。"
+          },
+          {
+            "en": "Robert Louis Stevenson is a great writer.",
+            "role": "ext",
+            "zh": "罗伯特·路易斯·史蒂文森是一位伟大的作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒbət ˈluːɪs ˈstiːvənsən/",
+      "us": "/ˈrɑːbərt ˈluːɪs ˈstiːvənsən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "robert schumann": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗伯特·舒曼"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒbət ˈʃuːmən/",
+      "us": "/ˈrɑːbərt ˈʃuːmɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "robin lee graham": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗宾·李·格雷厄姆"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Robin Lee Graham is a very interesting person.",
+            "role": "basic",
+            "zh": "我听说罗宾·李·格雷厄姆是一个非常有趣的人。"
+          },
+          {
+            "en": "Robin Lee Graham once had an amazing adventure.",
+            "role": "ext",
+            "zh": "罗宾·李·格雷厄姆曾经有过一次惊人的冒险。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒbɪn liː ˈɡreɪəm/",
+      "us": "/ˈrɑːbɪn liː ˈɡreɪəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "robot": {
     "meanings": [
       {
@@ -17592,6 +18845,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "robotics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "机器人技术"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in robotics.",
+            "role": "basic",
+            "zh": "我对机器人学感兴趣。"
+          },
+          {
+            "en": "He studies robotics at university.",
+            "role": "ext",
+            "zh": "他在大学学习机器人学。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rəʊˈbɒtɪks/",
+      "us": "/roʊˈbɑːtɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "robust": {
     "meanings": [
@@ -17802,6 +19083,34 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "roderick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罗德里克（男子名）；罗德里克（男子名"
+        },
+        "sentences": [
+          {
+            "en": "I met Roderick at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园遇到了罗德里克。"
+          },
+          {
+            "en": "Roderick is a very nice guy.",
+            "role": "ext",
+            "zh": "罗德里克是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrɒdrɪk/",
+      "us": "/ˈrɑːdərɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "roe": {
     "meanings": [
       {
@@ -17858,7 +19167,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rəʊɡ/"
+      "uk": "/rəʊg/",
+      "us": "/roʊg/"
     },
     "topic": "society",
     "level": "B2",
@@ -17960,6 +19270,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "roller coaster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过山车"
+        },
+        "sentences": [
+          {
+            "en": "I went on a roller coaster yesterday. It was so exciting.",
+            "role": "basic",
+            "zh": "我昨天坐了过山车。太刺激了。"
+          },
+          {
+            "en": "The roller coaster in this amusement park is very popular.",
+            "role": "ext",
+            "zh": "这个游乐园里的过山车很受欢迎。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrəʊlə kəʊstə(r)/",
+      "us": "/ˈroʊlər koʊstər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "roman": {
     "meanings": [
@@ -18822,12 +20160,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/rəʊv/"
+      "uk": "/rəʊv/",
+      "us": "/roʊv/"
     },
     "topic": "daily",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "rover": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漫游者"
+        },
+        "sentences": [
+          {
+            "en": "I saw a rover on the street.",
+            "role": "basic",
+            "zh": "我在街上看到一辆漫游者（车）。"
+          },
+          {
+            "en": "The rover looks very cool.",
+            "role": "ext",
+            "zh": "这个漫游者（车）看起来非常酷。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrəʊvə/",
+      "us": "/ˈroʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "row": {
     "meanings": [
@@ -19171,7 +20537,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈruːbrɪk/"
+      "uk": "/ˈru:brɪk/",
+      "us": "/ˈrubrɪk/"
     },
     "topic": "education",
     "level": "B2",
@@ -19324,7 +20691,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈruːfl/"
+      "uk": "/ˈru:fl/",
+      "us": "/ˈrufəl/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -19773,6 +21141,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "run after": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "追赶；追逐",
+          "en": "If you are running after someone, you are trying to start a relationship with them, usually a sexual relationship."
+        },
+        "sentences": [
+          {
+            "en": "The dog likes to run after the cat.",
+            "role": "basic",
+            "zh": "狗喜欢追逐猫。"
+          },
+          {
+            "en": "Don't run after that bus, it's too dangerous.",
+            "role": "ext",
+            "zh": "不要追那辆公共汽车，太危险了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rʌn ˈɑːftə(r)/",
+      "us": "/rʌn ˈæftər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "run fast": {
     "meanings": [
       {
@@ -19804,6 +21201,22 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "run low": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即将用尽；快用完"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/rʌn ləʊ/",
+      "us": "/rʌn loʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "run out": {
     "meanings": [
       {
@@ -19833,6 +21246,40 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "rung": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梯级；等级"
+        },
+        "sentences": [
+          {
+            "en": "I rung the bell just now.",
+            "role": "basic",
+            "zh": "我刚刚按了门铃。"
+          },
+          {
+            "en": "He rung the alarm by mistake.",
+            "role": "ext",
+            "zh": "他误拉响了警报。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "环绕；响铃"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/rʌŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "runner": {
     "meanings": [
@@ -19896,6 +21343,61 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "runny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流鼻涕的"
+        },
+        "sentences": [
+          {
+            "en": "My nose is runny.",
+            "role": "basic",
+            "zh": "我的鼻子在流鼻涕。"
+          },
+          {
+            "en": "The paint is too runny.",
+            "role": "ext",
+            "zh": "这油漆太稀了。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈrʌni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "runny nose": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流鼻涕的"
+        },
+        "sentences": [
+          {
+            "en": "I have a runny nose because of the cold.",
+            "role": "basic",
+            "zh": "我因为感冒而流鼻涕。"
+          },
+          {
+            "en": "His runny nose makes him feel uncomfortable.",
+            "role": "ext",
+            "zh": "他流鼻涕让他感觉不舒服。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrʌni nəʊz/",
+      "us": "/ˈrʌni noʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "runway": {
     "meanings": [
@@ -20040,6 +21542,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "rush hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（上下班时的）交通高峰期",
+          "en": "The rush hour is one of the periods of the day when most people are travelling to or from work."
+        },
+        "sentences": [
+          {
+            "en": "I don't like to drive during rush hour.",
+            "role": "basic",
+            "zh": "我不喜欢在交通高峰期开车。"
+          },
+          {
+            "en": "The traffic is always bad in rush hour.",
+            "role": "ext",
+            "zh": "交通高峰期的交通总是很糟糕。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈrʌʃ aʊə(r)/",
+      "us": "/ˈrʌʃ aʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "rusia": {
     "meanings": [

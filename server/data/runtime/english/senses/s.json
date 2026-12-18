@@ -447,6 +447,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sahara desert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撒哈拉大沙漠"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Sahara Desert one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去参观撒哈拉沙漠。"
+          },
+          {
+            "en": "The Sahara Desert is very large.",
+            "role": "ext",
+            "zh": "撒哈拉沙漠非常大。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səˈhɑːrə ˈdezət/",
+      "us": "/səˈherə ˈdezərt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sail": {
     "meanings": [
       {
@@ -508,6 +536,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sailing boat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆船；帆船：一种使用帆来驱动的船只",
+          "en": "A sailing boat is a boat with sails."
+        },
+        "sentences": [
+          {
+            "en": "I saw a sailing boat on the sea yesterday.",
+            "role": "basic",
+            "zh": "我昨天在海上看到一艘帆船。"
+          },
+          {
+            "en": "The sailing boat looks so beautiful in the sunlight.",
+            "role": "ext",
+            "zh": "这艘帆船在阳光下看起来如此美丽。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈseɪlɪŋ bəʊt/",
+      "us": "/ˈseɪlɪŋ boʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sailor": {
     "meanings": [
@@ -571,6 +628,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "saint basil's cathedral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓦西里升天教堂；圣瓦西里大教堂"
+        },
+        "sentences": [
+          {
+            "en": "I visited Saint Basil's Cathedral last year.",
+            "role": "basic",
+            "zh": "我去年参观了圣巴西尔大教堂。"
+          },
+          {
+            "en": "Have you ever been to Saint Basil's Cathedral?",
+            "role": "ext",
+            "zh": "你去过圣巴西尔大教堂吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/seɪnt ˈbæz(ə)l kəˈθiːdrəl/",
+      "us": "/seɪnt ˈbæzəl kəˈθiːdrəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sake": {
     "meanings": [
@@ -750,7 +835,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈseɪləbl/"
+      "uk": "/ˈseɪləbl/",
+      "us": "/ˈseləbəl/"
     },
     "topic": "economy",
     "level": "B2",
@@ -935,11 +1021,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈseɪlaɪn/"
+      "uk": "/ˈseɪlaɪn/",
+      "us": "/ˈseɪliːn/"
     },
     "topic": "health",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "sally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俏皮话；妙语；隽语,突然冲出；奋身前往；大胆迈入"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/'sæli/",
+      "us": "/ˈsæli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "salmon": {
     "meanings": [
@@ -1189,6 +1292,74 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨姆"
+        },
+        "sentences": [
+          {
+            "en": "I saw Sam at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到山姆了。"
+          },
+          {
+            "en": "Sam is my good friend.",
+            "role": "ext",
+            "zh": "山姆是我的好朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "samba": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桑巴舞；桑巴舞曲"
+        },
+        "sentences": [
+          {
+            "en": "I like to samba.",
+            "role": "basic",
+            "zh": "我喜欢跳桑巴舞。"
+          },
+          {
+            "en": "He can samba very well.",
+            "role": "ext",
+            "zh": "他桑巴舞跳得很好。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "跳桑巴舞"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "跳桑巴舞"
+        },
+        "sentences": [],
+        "pos": "vi"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsæmbə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "same": {
     "meanings": [
       {
@@ -1219,6 +1390,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sami": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨米人；萨米（等于 Lapp）"
+        },
+        "sentences": [
+          {
+            "en": "I met Sami yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了萨米。"
+          },
+          {
+            "en": "Sami is a very nice person.",
+            "role": "ext",
+            "zh": "萨米是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsæmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sample": {
     "meanings": [
@@ -1282,6 +1480,34 @@
     "topic": "science",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "san francisco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旧金山（美国城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit San Francisco.",
+            "role": "basic",
+            "zh": "我真的很想去旧金山游玩。"
+          },
+          {
+            "en": "My friend lives in San Francisco.",
+            "role": "ext",
+            "zh": "我的朋友住在旧金山。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsæn frənˈsɪskəʊ/",
+      "us": "/ˌsæn frənˈsɪskoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sanction": {
     "meanings": [
@@ -1352,7 +1578,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsæŋktʃuəri/"
+      "uk": "/ˈsæŋktʃuəri/",
+      "us": "/ˈsæŋktʃueri/"
     },
     "topic": "nature",
     "level": "B1",
@@ -1490,12 +1717,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsændkɑːsəl/"
+      "uk": "/ˈsændkɑːs(ə)l/",
+      "us": "/ˈsændkæs(ə)l/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "sandstorm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙暴",
+          "en": "A sandstorm is a strong wind in a desert area, which carries sand through the air."
+        },
+        "sentences": [
+          {
+            "en": "We had to hide when the sandstorm came.",
+            "role": "basic",
+            "zh": "当沙尘暴来临时，我们不得不躲起来。"
+          },
+          {
+            "en": "The sandstorm made the sky dark.",
+            "role": "ext",
+            "zh": "沙尘暴让天空变得昏暗。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsændstɔːm/",
+      "us": "/ˈsændstɔːrm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sandwich": {
     "meanings": [
@@ -1700,6 +1957,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sarah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨拉（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Sarah at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到莎拉了。"
+          },
+          {
+            "en": "Sarah likes to read books.",
+            "role": "ext",
+            "zh": "莎拉喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈseərə/",
+      "us": "/ˈserə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sarcasm": {
     "meanings": [
       {
@@ -1756,7 +2041,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɑːˈkæstɪk/"
+      "uk": "/sɑːˈkæstɪk/",
+      "us": "/sɑːrˈkæstɪk/"
     },
     "topic": "society",
     "level": "C1",
@@ -1827,6 +2113,63 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sarek national park": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨勒克国家公园；萨勒克国家公园：瑞典的一处国家公园"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Sarek National Park.",
+            "role": "basic",
+            "zh": "我真的很想去参观萨勒克国家公园。"
+          },
+          {
+            "en": "Have you ever been to Sarek National Park?",
+            "role": "ext",
+            "zh": "你去过萨勒克国家公园吗？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsærek ˈnæʃnəl pɑːk/",
+      "us": "/ˈsærek ˈnæʃnəl pɑːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非典型性肺炎；“Severe Acute Respiratory Syndrome”的缩写",
+          "en": "SARS is a serious disease which affects your ability to breathe. SARS is an abbreviation for （缩略=） 'severe acute respiratory syndrome'."
+        },
+        "sentences": [
+          {
+            "en": "I remember when SARS broke out many years ago.",
+            "role": "basic",
+            "zh": "我记得很多年前SARS爆发的时候。"
+          },
+          {
+            "en": "People were very worried during the SARS period.",
+            "role": "ext",
+            "zh": "在SARS期间人们非常担忧。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sɑːz/",
+      "us": "/sɑːrz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "satellite": {
     "meanings": [
       {
@@ -1882,7 +2225,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsætɪn/"
+      "uk": "/ˈsætɪn/",
+      "us": "/ˈsætn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1913,7 +2257,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsætaɪə/"
+      "uk": "/ˈsætaɪə(r)/",
+      "us": "/ˈsætaɪər/"
     },
     "topic": "arts",
     "level": "B2",
@@ -2160,7 +2505,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsætədeɪ/"
+      "uk": "/ˈsætədeɪ/",
+      "us": "/ˈsætərdeɪ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -2191,7 +2537,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsætən/"
+      "uk": "/ˈsæt(ə)n/",
+      "us": "/ˈsætɜːrn/"
     },
     "topic": "science",
     "level": "B2",
@@ -2385,6 +2732,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "save up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "储蓄；贮存",
+          "en": "If you save, you gradually collect money by spending less than you get, usually in order to buy something that you want."
+        },
+        "sentences": [
+          {
+            "en": "I'm trying to save up for a new phone.",
+            "role": "basic",
+            "zh": "我正在努力存钱买一部新手机。"
+          },
+          {
+            "en": "He wants to save up to travel around the world.",
+            "role": "ext",
+            "zh": "他想要存钱去环游世界。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/seɪv ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "saving": {
     "meanings": [
@@ -2668,7 +3043,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskæfəldɪŋ/"
+      "uk": "/ˈskæfəldɪŋ/",
+      "us": "/ˈskæfəldɪŋ, ˈskæfˌol-/"
     },
     "topic": "city",
     "level": "B2",
@@ -2760,7 +3136,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskælpəl/"
+      "uk": "/ˈskælpəl/",
+      "us": "/'skælpəl/"
     },
     "topic": "health",
     "level": "C1",
@@ -3082,6 +3459,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "scared of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "害怕"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/skeəd ɒv/",
+      "us": "/skɛrd ʌv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "scarf": {
     "meanings": [
       {
@@ -3271,6 +3664,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "scenario": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "设想；可能发生的情况",
+          "en": "If you talk about a likely or possible scenario, you are talking about the way in which a situation may develop."
+        },
+        "sentences": [
+          {
+            "en": "I can't imagine scenario like that.",
+            "role": "basic",
+            "zh": "我无法想象那样的情景。"
+          },
+          {
+            "en": "This scenario is really strange.",
+            "role": "ext",
+            "zh": "这个情景真的很奇怪。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səˈnɑːriəʊ/",
+      "us": "/səˈnærioʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "scene": {
     "meanings": [
@@ -3609,6 +4031,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/skuːl bɪˈɡɪnz/"
+    },
     "topic": "education",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3623,6 +4048,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/skuːl ɪz ˈəʊvə(r)/",
+      "us": "/skuːl ɪz ˈoʊvər/"
+    },
     "topic": "education",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3651,7 +4080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskuːlbæɡ/"
+      "uk": "/ˈskuːlbæɡ/",
+      "us": "/ˈskuːlˌbæɡ/"
     },
     "topic": "education",
     "level": "A2",
@@ -3687,6 +4117,34 @@
     "topic": "education",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "schoolgirl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女学生"
+        },
+        "sentences": [
+          {
+            "en": "The schoolgirl is reading a book.",
+            "role": "basic",
+            "zh": "这个女学生正在读书。"
+          },
+          {
+            "en": "I saw a schoolgirl on the bus.",
+            "role": "ext",
+            "zh": "我在公交车上看到一个女学生。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈskuːlɡɜːl/",
+      "us": "/ˈskuːlɡɜːrl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "schooling": {
     "meanings": [
@@ -3773,12 +4231,48 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskuːlwɜːk/"
+      "uk": "/ˈskuːlwɜːk/",
+      "us": "/ˈskuːlwɜːrk/"
     },
     "topic": "education",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "sci-fi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科幻小说；科幻小说（science fiction 的非正式说法）",
+          "en": "Sci-fi is short for science fiction."
+        },
+        "sentences": [
+          {
+            "en": "I really like sci - fi movies.",
+            "role": "basic",
+            "zh": "我真的很喜欢科幻电影。"
+          },
+          {
+            "en": "He is a big fan of sci - fi novels.",
+            "role": "ext",
+            "zh": "他是科幻小说的超级粉丝。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "科幻小说的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsaɪ faɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "science": {
     "meanings": [
@@ -3895,7 +4389,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsaɪəns ˌlesn/"
+      "uk": "/ˈsaɪəns ˈles(ə)n/",
+      "us": "/ˈsaɪəns ˈlesən/"
     },
     "topic": "education",
     "level": "A2",
@@ -4241,7 +4736,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskɔːtʃɪŋ/"
+      "uk": "/ˈskɔːtʃɪŋ/",
+      "us": "/ˈskɔrtʃɪŋ/"
     },
     "topic": "environment",
     "level": "B2",
@@ -4416,7 +4912,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskɔːpiən/"
+      "uk": "/ˈskɔːpiən/",
+      "us": "/ˈskɔːrpiən/"
     },
     "topic": "nature",
     "level": "B1",
@@ -5147,6 +5644,35 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sculptor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雕刻家；雕塑家",
+          "en": "A sculptor is someone who creates sculptures."
+        },
+        "sentences": [
+          {
+            "en": "The sculptor is making a statue.",
+            "role": "basic",
+            "zh": "这位雕塑家正在制作一座雕像。"
+          },
+          {
+            "en": "I know a sculptor who works with marble.",
+            "role": "ext",
+            "zh": "我认识一位用大理石创作的雕塑家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈskʌlptə(r)/",
+      "us": "/ˈskʌlptər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sculpture": {
     "meanings": [
       {
@@ -5233,7 +5759,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskʌri/"
+      "uk": "/ˈskʌri/",
+      "us": "/ˈskɜːri/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5270,6 +5797,50 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sea level": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海平面",
+          "en": "Sea level is the average level of the sea with respect to the land. The height of mountains or other areas is calculated in relation to sea level."
+        },
+        "sentences": [
+          {
+            "en": "The sea level is rising due to global warming.",
+            "role": "basic",
+            "zh": "由于全球变暖，海平面正在上升。"
+          },
+          {
+            "en": "Many islands will be affected when the sea level goes up.",
+            "role": "ext",
+            "zh": "当海平面上升时，许多岛屿将受到影响。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsiː lev(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sea of clouds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "云海"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/siː əv klaʊdz/",
+      "us": "/si əv klaʊdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "seafood": {
     "meanings": [
@@ -5357,7 +5928,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsiːhɔːs/"
+      "uk": "/ˈsiːhɔːs/",
+      "us": "/ˈsiːhɔːrs/"
     },
     "topic": "nature",
     "level": "A2",
@@ -5563,12 +6135,70 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɜːtʃ/"
+      "uk": "/sɜːtʃ/",
+      "us": "/sɜːrtʃ/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "search engine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搜索引擎；搜索引擎：用于搜索数据的计算机软件",
+          "en": "A search engine is a computer program that searches for documents containing a particular word or words on the Internet."
+        },
+        "sentences": [
+          {
+            "en": "I use the search engine to find information.",
+            "role": "basic",
+            "zh": "我使用搜索引擎来查找信息。"
+          },
+          {
+            "en": "The search engine is very useful for students.",
+            "role": "ext",
+            "zh": "搜索引擎对学生非常有用。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɜːtʃ endʒɪn/",
+      "us": "/ˈsɜːrtʃ endʒɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "search for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搜索；查找"
+        },
+        "sentences": [
+          {
+            "en": "I search for my keys everywhere.",
+            "role": "basic",
+            "zh": "我到处找我的钥匙。"
+          },
+          {
+            "en": "He will search for a new job next month.",
+            "role": "ext",
+            "zh": "他下个月将寻找一份新工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sɜːtʃ fɔː(r)/",
+      "us": "/sɜːrt͡ʃ fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "seashell": {
     "meanings": [
@@ -5785,6 +6415,33 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "seattle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西雅图（美国城市）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Seattle next year.",
+            "role": "basic",
+            "zh": "我想明年去西雅图。"
+          },
+          {
+            "en": "My friend lives in Seattle.",
+            "role": "ext",
+            "zh": "我的朋友住在西雅图。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/siˈæt(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "seaweed": {
     "meanings": [
       {
@@ -5906,6 +6563,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "second floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二楼"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the second floor.",
+            "role": "basic",
+            "zh": "图书馆在二楼。"
+          },
+          {
+            "en": "My office is on the second floor.",
+            "role": "ext",
+            "zh": "我的办公室在二楼。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsekənd flɔː(r)/",
+      "us": "/ˈsekənd flɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "second-hand": {
     "meanings": [
@@ -6156,6 +6840,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "secretly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘密地；暗自感觉地"
+        },
+        "sentences": [
+          {
+            "en": "I secretly ate the last piece of cake.",
+            "role": "basic",
+            "zh": "我偷偷地吃了最后一块蛋糕。"
+          },
+          {
+            "en": "He secretly likes her.",
+            "role": "ext",
+            "zh": "他暗地里喜欢她。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsiːkrətli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "section": {
     "meanings": [
       {
@@ -6225,7 +6936,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsekʃənəl/"
+      "uk": "/ˈsekʃənl/",
+      "us": "/ˈsekʃənəl/"
     },
     "topic": "daily",
     "level": "B2",
@@ -6370,7 +7082,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɪˈkjʊərəti/"
+      "uk": "/sɪˈkjʊərəti/",
+      "us": "/sɪˈkjʊrəti/"
     },
     "topic": "daily",
     "level": "B1",
@@ -6625,6 +7338,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "seek one's fortune": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寻出路；谋求出路"
+        },
+        "sentences": [
+          {
+            "en": "Many young people seek their fortune in big cities.",
+            "role": "basic",
+            "zh": "许多年轻人在大城市寻求发展。"
+          },
+          {
+            "en": "He decided to seek his fortune abroad.",
+            "role": "ext",
+            "zh": "他决定到国外去寻找出路。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/siːk wʌnz ˈfɔːtʃuːn/",
+      "us": "/siːk wʌnz ˈfɔːrtʃən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "seem": {
     "meanings": [
       {
@@ -6853,7 +7594,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsiːʒə/"
+      "uk": "/ˈsiːʒə(r)/",
+      "us": "/ˈsiːʒər/"
     },
     "topic": "health",
     "level": "C1",
@@ -7147,6 +7889,33 @@
     "topic": "work",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "self-improvement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自我改善；自我修养"
+        },
+        "sentences": [
+          {
+            "en": "I'm always interested in self-improvement.",
+            "role": "basic",
+            "zh": "我总是对自我提升感兴趣。"
+          },
+          {
+            "en": "He focuses on self-improvement every day.",
+            "role": "ext",
+            "zh": "他每天都专注于自我提升。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌself ɪmˈpruːvmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "self-service": {
     "meanings": [
@@ -7651,6 +8420,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "senior high school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高中；高中：指提供高中教育的学校"
+        },
+        "sentences": [
+          {
+            "en": "I will go to senior high school next year.",
+            "role": "basic",
+            "zh": "我明年将上高中。"
+          },
+          {
+            "en": "Senior high school life is very interesting.",
+            "role": "ext",
+            "zh": "高中生活非常有趣。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsiːniə ˈhaɪ skuːl/",
+      "us": "/ˌsiːniər ˈhaɪ skuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "seniority": {
     "meanings": [
       {
@@ -7774,6 +8571,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sense of touch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "触觉；触觉：指生物感知触觉的能力"
+        },
+        "sentences": [
+          {
+            "en": "The sense of touch is very important for blind people.",
+            "role": "basic",
+            "zh": "触觉对于盲人来说非常重要。"
+          },
+          {
+            "en": "Babies explore the world with their sense of touch first.",
+            "role": "ext",
+            "zh": "婴儿首先用他们的触觉探索世界。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sens əv tʌtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "senseless": {
     "meanings": [
@@ -7927,6 +8751,34 @@
     "topic": "technology",
     "level": "B1",
     "origin": "book:cet6"
+  },
+  "sensory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感觉的；感官的",
+          "en": "Sensory means relating to the physical senses."
+        },
+        "sentences": [
+          {
+            "en": "I have a sensory experience when I touch the soft fabric.",
+            "role": "basic",
+            "zh": "当我触摸柔软的织物时，我有一种感官体验。"
+          },
+          {
+            "en": "The sensory input from my eyes is amazing.",
+            "role": "ext",
+            "zh": "来自我眼睛的感官输入很奇妙。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsensəri/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sensual": {
     "meanings": [
@@ -8101,6 +8953,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "seoul": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉城；首尔（韩国的首都和最大城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Seoul.",
+            "role": "basic",
+            "zh": "我真的很想去首尔游玩。"
+          },
+          {
+            "en": "Seoul is a very modern city.",
+            "role": "ext",
+            "zh": "首尔是一个非常现代化的城市。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səʊl/",
+      "us": "/soʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "separate": {
     "meanings": [
@@ -8482,12 +9362,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɪəriːz/"
+      "uk": "/ˈsɪəriːz/",
+      "us": "/ˈsɪriːz/"
     },
     "topic": "media",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "series of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一系列；一连串"
+        },
+        "sentences": [
+          {
+            "en": "I watched series of movies last weekend.",
+            "role": "basic",
+            "zh": "我上周末看了一系列电影。"
+          },
+          {
+            "en": "There is series of problems we need to solve.",
+            "role": "ext",
+            "zh": "有一系列我们需要解决的问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɪəriːz əv/",
+      "us": "/ˈsɪriːz əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "serious": {
     "meanings": [
@@ -8735,7 +9644,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɜːvɪs/"
+      "uk": "/ˈsɜːvɪs/",
+      "us": "/ˈsɜːrvɪs/"
     },
     "topic": "daily",
     "level": "A2",
@@ -8772,6 +9682,22 @@
     "topic": "daily",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "serving chopsticks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公筷"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɜːvɪŋ ˈtʃɒpstɪks/",
+      "us": "/ˈsɜːrvɪŋ ˈtʃɑːpstɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "session": {
     "meanings": [
@@ -8835,6 +9761,133 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "set a record": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创下纪录"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sɛt ə ˈrɛkɔːd/",
+      "us": "/sɛt ə ˈrɛkɔːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "set an example": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为...树立榜样；树立榜样：以自己的行为方式来示范给他人看"
+        },
+        "sentences": [
+          {
+            "en": "Parents should set an example for their children.",
+            "role": "basic",
+            "zh": "父母应该为他们的孩子树立榜样。"
+          },
+          {
+            "en": "Teachers set an example by arriving at school early.",
+            "role": "ext",
+            "zh": "老师们通过早到学校来树立榜样。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/set æn ɪɡˈzɑːmp(ə)l/",
+      "us": "/set æn ɪɡˈzæmp(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "set apart from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使与众不同；与……区别开来：将某物或某人与其他事物或人区分开来"
+        },
+        "sentences": [
+          {
+            "en": "His unique style sets him apart from other artists.",
+            "role": "basic",
+            "zh": "他独特的风格使他有别于其他艺术家。"
+          },
+          {
+            "en": "Her intelligence sets her apart from the rest of the class.",
+            "role": "ext",
+            "zh": "她的智慧使她在班上与众不同。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/set əˈpɑːt frɒm/",
+      "us": "/set əˈpɑːrt frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "set foot on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "踏上；进入"
+        },
+        "sentences": [
+          {
+            "en": "I'm so excited to set foot on this beautiful island.",
+            "role": "basic",
+            "zh": "我很兴奋踏上这个美丽的岛屿。"
+          },
+          {
+            "en": "He was the first one to set foot on the new land.",
+            "role": "ext",
+            "zh": "他是第一个踏上新土地的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/set fʊt ɒn/",
+      "us": "/set fʊt ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "set free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "释放"
+        },
+        "sentences": [
+          {
+            "en": "They set free the caged birds.",
+            "role": "basic",
+            "zh": "他们把笼中的鸟放了。"
+          },
+          {
+            "en": "The police set free the innocent man.",
+            "role": "ext",
+            "zh": "警察释放了那个无辜的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/set ˈfriː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "set off": {
     "meanings": [
       {
@@ -8895,6 +9948,48 @@
     "topic": "travel",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "set sail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "启航；扬帆"
+        },
+        "sentences": [
+          {
+            "en": "We set sail early in the morning.",
+            "role": "basic",
+            "zh": "我们清晨启航。"
+          },
+          {
+            "en": "They will set sail tomorrow for a long journey.",
+            "role": "ext",
+            "zh": "他们明天将启航进行一次长途旅行。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/set seɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "set sth up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安装好(设备或机器)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/set ˈsʌmθɪŋ ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "set the table": {
     "meanings": [
@@ -9912,6 +11007,75 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "shaken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受惊吓的"
+        },
+        "sentences": [
+          {
+            "en": "The earthquake shakes the building.",
+            "role": "basic",
+            "zh": "地震使建筑物摇晃。"
+          },
+          {
+            "en": "Don't shake the bottle so hard.",
+            "role": "ext",
+            "zh": "别这么用力摇晃瓶子。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "摇动；颤抖"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "（Shaken）人名；（俄）沙肯"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈʃeɪkən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shakespeare": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莎士比亚；莎士比亚（1564-1616"
+        },
+        "sentences": [
+          {
+            "en": "I like reading Shakespeare.",
+            "role": "basic",
+            "zh": "我喜欢阅读莎士比亚（的作品）。"
+          },
+          {
+            "en": "He often mentions Shakespeare in his speech.",
+            "role": "ext",
+            "zh": "他在演讲中经常提到莎士比亚。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʃeɪkspɪə(r)/",
+      "us": "/ˈʃeɪkspɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shall": {
     "meanings": [
       {
@@ -9942,6 +11106,18 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "shall i / we": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……好吗？要不要……？（用于提出或征求意见）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
   },
   "shallow": {
     "meanings": [
@@ -10006,6 +11182,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sham ei-nessim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(埃及)闻风节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌʃæm el ˈnesɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shamble": {
     "meanings": [
       {
@@ -10030,7 +11221,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃæm.bəl/"
+      "uk": "/ˈʃæmbl/",
+      "us": "/ˈʃæmbəl/"
     },
     "topic": "daily",
     "level": "C2",
@@ -10214,7 +11406,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃeɪpləs/"
+      "uk": "/ˈʃeɪpləs/",
+      "us": "/ˈʃeplɪs/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -10251,6 +11444,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "share sth with sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与某人分享某物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʃeə ˈsʌmθɪŋ wɪð ˈsʌmbədi/",
+      "us": "/ʃɛr ˈsʌmθɪŋ wɪð ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "shared": {
     "meanings": [
@@ -10339,7 +11548,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʃɑːk/"
+      "uk": "/ʃɑːk/",
+      "us": "/ʃɑːrk/"
     },
     "topic": "nature",
     "level": "A2",
@@ -10535,6 +11745,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "shave off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刮掉；剃掉"
+        },
+        "sentences": [
+          {
+            "en": "I want to shave off my beard.",
+            "role": "basic",
+            "zh": "我想要刮掉我的胡子。"
+          },
+          {
+            "en": "He tries to shave off some money for the new phone.",
+            "role": "ext",
+            "zh": "他试图为新手机省些钱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʃeɪv ɒf/",
+      "us": "/ʃeɪv ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "shaver": {
     "meanings": [
@@ -10767,7 +12005,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃiːpɪʃ/"
+      "uk": "/ˈʃi:pɪʃ/",
+      "us": "/ˈʃipɪʃ/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -11035,6 +12274,61 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "sherlock holmes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏洛克·福尔摩斯；福尔摩斯：英国小说家阿瑟·柯南·道尔创作的侦探小说中的主人公"
+        },
+        "sentences": [
+          {
+            "en": "I'm reading a book about Sherlock Holmes.",
+            "role": "basic",
+            "zh": "我正在读一本关于夏洛克·福尔摩斯的书。"
+          },
+          {
+            "en": "Sherlock Holmes is a famous detective.",
+            "role": "ext",
+            "zh": "夏洛克·福尔摩斯是一位著名的侦探。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʃɜːlɒk həʊlmz/",
+      "us": "/ˈʃɜːrlɑːk hoʊmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘘"
+        },
+        "sentences": [
+          {
+            "en": "I'm trying to focus, shh.",
+            "role": "basic",
+            "zh": "我正在努力集中精力，嘘。"
+          },
+          {
+            "en": "The baby is sleeping, shh.",
+            "role": "ext",
+            "zh": "宝宝在睡觉，嘘。"
+          }
+        ],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shield": {
     "meanings": [
       {
@@ -11215,7 +12509,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃɪŋɡl/"
+      "uk": "/ˈʃɪŋgl/",
+      "us": "/ˈʃɪŋɡəl/"
     },
     "topic": "city",
     "level": "B1",
@@ -11322,7 +12617,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃɪpˌbɪldɪŋ/"
+      "uk": "/'ʃɪpbɪldɪŋ/",
+      "us": "/ˈʃɪpˌbɪldɪŋ/"
     },
     "topic": "economy",
     "level": "B1",
@@ -11703,6 +12999,47 @@
     "level": "A1",
     "origin": "book:mse-ket"
   },
+  "shook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摇动；颤抖"
+        },
+        "sentences": [
+          {
+            "en": "The earthquake shake the whole city.",
+            "role": "basic",
+            "zh": "地震撼动了整座城市。"
+          },
+          {
+            "en": "He shake his head to say no.",
+            "role": "ext",
+            "zh": "他摇头表示拒绝。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "可装配为木箱的各个部件；一捆"
+        },
+        "sentences": [],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "受到严重打击的；心绪不宁的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ʃʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shoot": {
     "meanings": [
       {
@@ -12042,7 +13379,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʃɔːt/"
+      "uk": "/ʃɔːt/",
+      "us": "/ʃɔːrt/"
     },
     "topic": "daily",
     "level": "A1",
@@ -12073,6 +13411,7 @@
     ],
     "status": "llm",
     "phonetic": {
+      "uk": "/ʃɔːt pænts/",
       "us": "/ʃɔːrt pænts/"
     },
     "topic": "daily",
@@ -12197,7 +13536,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃɔːtkʌmɪŋ/"
+      "uk": "/ˈʃɔːtkʌmɪŋ/",
+      "us": "/ˈʃɔːrtkʌmɪŋ/"
     },
     "topic": "thinking",
     "level": "B1",
@@ -12228,7 +13568,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʃɔːtkʌt/"
+      "uk": "/ˈʃɔːtkʌt/",
+      "us": "/ˈʃɔːrtkʌt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12385,7 +13726,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʃɔːts/"
+      "uk": "/ʃɔːts/",
+      "us": "/ʃɔːrts/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12423,6 +13765,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "shot-put": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掷铅球"
+        },
+        "sentences": [
+          {
+            "en": "I'm not good at shot - put.",
+            "role": "basic",
+            "zh": "我不擅长铅球（运动）。"
+          },
+          {
+            "en": "He likes shot - put very much.",
+            "role": "ext",
+            "zh": "他非常喜欢铅球（运动）。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈʃɒt pʊt/",
+      "us": "/ðə ˈʃɑːt pʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "should": {
     "meanings": [
@@ -12532,6 +13902,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "shout at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…大喊；对……大喊"
+        },
+        "sentences": [
+          {
+            "en": "Don't shout at me. I'm not a child.",
+            "role": "basic",
+            "zh": "不要对我大喊大叫。我不是小孩子了。"
+          },
+          {
+            "en": "He likes to shout at the TV when his team loses.",
+            "role": "ext",
+            "zh": "当他支持的队伍输了的时候，他喜欢对着电视大喊大叫。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ʃaʊt æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shove": {
     "meanings": [
       {
@@ -12626,6 +14023,49 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "show interest in sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……表现出兴趣"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʃəʊ ˈɪntrəst ɪn ˈsʌmθɪŋ/",
+      "us": "/ʃoʊ ˈɪntrəst ɪn ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "show sb around": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "领某人参观"
+        },
+        "sentences": [
+          {
+            "en": "I will show you around my new house tomorrow.",
+            "role": "basic",
+            "zh": "我明天将带你参观我的新房子。"
+          },
+          {
+            "en": "Could you show her around the city this weekend?",
+            "role": "ext",
+            "zh": "你这个周末能带她在这个城市四处逛逛吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʃəʊ ˈsʌmbədi əˈraʊnd/",
+      "us": "/ʃoʊ ˈsʌmbədi əˈraʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "show up": {
     "meanings": [
       {
@@ -12650,7 +14090,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʃoʊ ʌp/"
+      "uk": "/ʃəʊ ʌp/",
+      "us": "/ʃoʊ ʌp/"
     },
     "topic": "daily",
     "level": "A2",
@@ -13223,6 +14664,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "shut sb / sth away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……(藏) 起来；隔离"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈʃʌt ˈsʌmbədi ˈsʌmθɪŋ əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shutter": {
     "meanings": [
       {
@@ -13286,6 +14742,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "shuttlecock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羽毛球"
+        },
+        "sentences": [
+          {
+            "en": "I like to play shuttlecock.",
+            "role": "basic",
+            "zh": "我喜欢踢毽子。"
+          },
+          {
+            "en": "He bought a new shuttlecock.",
+            "role": "ext",
+            "zh": "他买了一个新的毽子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʃʌt(ə)lkɒk/",
+      "us": "/ˈʃʌt(ə)lkɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "shy": {
     "meanings": [
       {
@@ -13316,6 +14800,67 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "siberia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西伯利亚"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Siberia is very cold.",
+            "role": "basic",
+            "zh": "我听说西伯利亚非常冷。"
+          },
+          {
+            "en": "He wants to travel to Siberia.",
+            "role": "ext",
+            "zh": "他想要去西伯利亚旅行。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/saɪˈbɪəriə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "siberian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西伯利亚的；西伯利亚人的"
+        },
+        "sentences": [
+          {
+            "en": "I saw a Siberian husky today. It was so cute.",
+            "role": "basic",
+            "zh": "我今天看到一只西伯利亚哈士奇。它太可爱了。"
+          },
+          {
+            "en": "The Siberian winter is very cold.",
+            "role": "ext",
+            "zh": "西伯利亚的冬天非常寒冷。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "西伯利亚人；西伯利亚语"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/saɪˈbɪəriən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sibling": {
     "meanings": [
@@ -13441,6 +14986,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "side by side": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "并排；并肩地"
+        },
+        "sentences": [
+          {
+            "en": "We walked side by side in the park.",
+            "role": "basic",
+            "zh": "我们在公园里并肩走着。"
+          },
+          {
+            "en": "The two houses stand side by side.",
+            "role": "ext",
+            "zh": "这两座房子并排而立。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/saɪd baɪ saɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "side with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "站在…一边；支持"
+        },
+        "sentences": [
+          {
+            "en": "I will side with my friend in this argument.",
+            "role": "basic",
+            "zh": "在这场争论中，我将站在我朋友这边。"
+          },
+          {
+            "en": "He always sides with the underdog.",
+            "role": "ext",
+            "zh": "他总是站在处于劣势的一方。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/saɪd wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sideline": {
     "meanings": [
       {
@@ -13541,7 +15140,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsaɪdweɪ/"
+      "uk": "/ˈsaɪdweɪ/",
+      "us": "/ˈsaɪdˌweɪ/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -13870,6 +15470,77 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "sign up for sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注册；报名参加"
+        },
+        "sentences": [
+          {
+            "en": "I want to sign up for sth interesting, like a painting class.",
+            "role": "basic",
+            "zh": "我想要报名参加一些有趣的事情，比如绘画课。"
+          },
+          {
+            "en": "He decides to sign up for sth to improve his skills.",
+            "role": "ext",
+            "zh": "他决定报名参加一些事情来提高他的技能。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/saɪn ʌp fɔː ˈsʌmθɪŋ/",
+      "us": "/saɪn ʌp fɔːr ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sign up （for sth）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报名（参加课程）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/saɪn ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sign-off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "签字同意；广播完毕的信号"
+        },
+        "sentences": [
+          {
+            "en": "I need your sign - off on this document.",
+            "role": "basic",
+            "zh": "我需要你在这份文件上签字批准。"
+          },
+          {
+            "en": "The project can't start without the manager's sign - off.",
+            "role": "ext",
+            "zh": "没有经理的签字批准，这个项目无法启动。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsaɪn ɒf/",
+      "us": "/ˈsaɪn ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "signal": {
     "meanings": [
       {
@@ -13987,7 +15658,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɪɡˈnɪfɪkəns/"
+      "uk": "/sɪɡˈnɪfɪkəns/",
+      "us": "/sɪɡˈnɪfəkəns/"
     },
     "topic": "history",
     "level": "B2",
@@ -14305,6 +15977,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "silver lining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑暗中总有一线光明,(困境中的)一线希望"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsilvə ˈlaɪnɪŋ/",
+      "us": "/ˈsɪlvɚ ˈlaɪnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "similar": {
     "meanings": [
       {
@@ -14336,6 +16024,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "similar to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "类似的；相像的"
+        },
+        "sentences": [
+          {
+            "en": "This dress looks similar to the one I saw yesterday.",
+            "role": "basic",
+            "zh": "这件裙子看起来和我昨天看到的那件相似。"
+          },
+          {
+            "en": "His voice is similar to his father's.",
+            "role": "ext",
+            "zh": "他的声音和他父亲的相似。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɪmələ tuː/",
+      "us": "/ˈsɪmələr tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "similarity": {
     "meanings": [
@@ -14399,6 +16115,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "simile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "明喻；直喻",
+          "en": "A simile is an expression which describes a person or thing as being similar to someone or something else. For example, the sentences 'She runs like a deer' and 'He's as white as a sheet' contain similes."
+        },
+        "sentences": [
+          {
+            "en": "He used a simile to describe her beauty, like a flower in bloom.",
+            "role": "basic",
+            "zh": "他用一个明喻来描述她的美丽，就像盛开的花朵。"
+          },
+          {
+            "en": "The writer often employs a simile in his stories.",
+            "role": "ext",
+            "zh": "这位作家经常在他的故事中使用明喻。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsɪməli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "simple": {
     "meanings": [
@@ -14829,7 +16573,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɪnfəl/"
+      "uk": "/ˈsɪnfl/",
+      "us": "/ˈsɪnfəl/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -14897,6 +16642,22 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "sing along to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随着唱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sɪŋ əˈlɒŋ tuː/",
+      "us": "/sɪŋ əˈlɔːŋ tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sing english songs": {
     "meanings": [
       {
@@ -14937,6 +16698,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/sɪŋ ðə ˈbɜːθdeɪ sɒŋ/",
+      "us": "/sɪŋ ðə ˈbɜːrθdeɪ sɑːŋ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -15428,6 +17193,34 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "sit up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仰卧起坐",
+          "en": "If you sit up, you move into a sitting position when you have been leaning back or lying down."
+        },
+        "sentences": [
+          {
+            "en": "I sit up straight when I'm in class.",
+            "role": "basic",
+            "zh": "我在上课时坐得笔直。"
+          },
+          {
+            "en": "You should sit up and pay attention.",
+            "role": "ext",
+            "zh": "你应该坐直并集中注意力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sɪt ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "site": {
     "meanings": [
       {
@@ -15841,7 +17634,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskeɪtbɔːd/"
+      "uk": "/ˈskeɪtbɔːd/",
+      "us": "/ˈskeɪtbɔːrd/"
     },
     "topic": "sport",
     "level": "A2",
@@ -16188,6 +17982,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "skilled in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "善于；精通"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/skɪld ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "skillful": {
     "meanings": [
       {
@@ -16467,7 +18276,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈskɜːmɪʃ/"
+      "uk": "/ˈskɜːmɪʃ/",
+      "us": "/ˈskɜːrmɪʃ/"
     },
     "topic": "society",
     "level": "B2",
@@ -16737,7 +18547,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/slæɡ/"
+      "uk": "/slæg/",
+      "us": "/slæɡ/"
     },
     "topic": "environment",
     "level": "B2",
@@ -16798,7 +18609,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈslɑːndə/"
+      "uk": "/ˈslɑːndə(r)/",
+      "us": "/ˈslændər/"
     },
     "topic": "society",
     "level": "B2",
@@ -16860,7 +18672,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/slɑːnt/"
+      "uk": "/slɑːnt/",
+      "us": "/slænt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -17091,7 +18904,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sliːz/"
+      "uk": "/sli:z/",
+      "us": "/sliz/"
     },
     "topic": "society",
     "level": "B2",
@@ -17190,6 +19004,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sleep in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睡懒觉；在工作地点睡觉：指在工作地点睡觉"
+        },
+        "sentences": [
+          {
+            "en": "I like to sleep in on weekends.",
+            "role": "basic",
+            "zh": "我喜欢在周末睡懒觉。"
+          },
+          {
+            "en": "He always sleeps in when he doesn't have to work.",
+            "role": "ext",
+            "zh": "当他不用工作的时候，他总是睡懒觉。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sliːp ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sleepiness": {
     "meanings": [
@@ -17473,6 +19314,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "slice off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切下；割下"
+        },
+        "sentences": [
+          {
+            "en": "Be careful not to slice off your finger when you cut the vegetables.",
+            "role": "basic",
+            "zh": "切菜的时候小心别切掉手指。"
+          },
+          {
+            "en": "He tried to slice off a piece of cake for me.",
+            "role": "ext",
+            "zh": "他试图切下一块蛋糕给我。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/slaɪs ɒf/",
+      "us": "/slaɪs ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "slick": {
     "meanings": [
@@ -18228,7 +20097,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sluːs/"
+      "uk": "/slu:s/",
+      "us": "/slus/"
     },
     "topic": "environment",
     "level": "B2",
@@ -18766,6 +20636,47 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "smith": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锻工；铁匠"
+        },
+        "sentences": [
+          {
+            "en": "I know a smith.",
+            "role": "basic",
+            "zh": "我认识一个铁匠。"
+          },
+          {
+            "en": "The smith is working in his shop.",
+            "role": "ext",
+            "zh": "这个铁匠正在他的店里工作。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "锻制"
+        },
+        "sentences": [],
+        "pos": "vt"
+      },
+      {
+        "meaning": {
+          "zh": "锻打金属；当锻工"
+        },
+        "sentences": [],
+        "pos": "vi"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/smɪθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "smog": {
     "meanings": [
       {
@@ -18822,7 +20733,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sməʊk/"
+      "uk": "/sməʊk/",
+      "us": "/smoʊk/"
     },
     "topic": "nature",
     "level": "A2",
@@ -18999,7 +20911,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsmuːði/"
+      "uk": "/ˈsmu:ði/",
+      "us": "/ˈsmuði/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19155,7 +21068,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsmʌɡlɪŋ/"
+      "uk": "/ˈsmʌglɪŋ/",
+      "us": "/ˈsmʌɡlɪŋ/"
     },
     "topic": "government",
     "level": "C1",
@@ -19751,7 +21665,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/snɔːt/"
+      "uk": "/snɔ:t/",
+      "us": "/snɔrt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -20011,6 +21926,35 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "snowstorm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "暴风雪；一阵",
+          "en": "A snowstorm is a very heavy fall of snow, usually when there is also a strong wind blowing at the same time."
+        },
+        "sentences": [
+          {
+            "en": "We can't go out because of the snowstorm.",
+            "role": "basic",
+            "zh": "因为暴风雪，我们不能外出。"
+          },
+          {
+            "en": "The snowstorm is coming. Let's prepare some food.",
+            "role": "ext",
+            "zh": "暴风雪要来了。让我们准备些食物吧。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsnəʊstɔːm/",
+      "us": "/ˈsnoʊstɔːrm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "snowy": {
     "meanings": [
       {
@@ -20105,6 +22049,78 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "so as to （do sth）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为了；以便"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səʊ æz tuː ˈduː ˈsʌmθɪŋ/",
+      "us": "/soʊ æz tuː ˈduː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "so far": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迄今为止；到目前为止：表示某个特定时间点之前的情况或范围"
+        },
+        "sentences": [
+          {
+            "en": "I haven't heard from him so far.",
+            "role": "basic",
+            "zh": "到目前为止我还没有收到他的消息。"
+          },
+          {
+            "en": "So far, it's been a great day.",
+            "role": "ext",
+            "zh": "到目前为止，这是很棒的一天。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səʊ fɑː(r)/",
+      "us": "/soʊ fɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "so that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以便；为了"
+        },
+        "sentences": [
+          {
+            "en": "I got up early so that I could catch the first bus.",
+            "role": "basic",
+            "zh": "我早起以便能赶上第一班公交车。"
+          },
+          {
+            "en": "She studies hard so that she can get good grades.",
+            "role": "ext",
+            "zh": "她努力学习以便能取得好成绩。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səʊ ðæt/",
+      "us": "/soʊ ðæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "so-called": {
     "meanings": [
@@ -20288,7 +22304,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɔːr/"
+      "uk": "/sɔː(r)/",
+      "us": "/sɔːr/"
     },
     "topic": "economy",
     "level": "B2",
@@ -20415,7 +22432,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsəʊʃəbl/"
+      "uk": "/ˈsəʊʃəb(ə)l/",
+      "us": "/ˈsoʊʃəb(ə)l/"
     },
     "topic": "society",
     "level": "B1",
@@ -20509,7 +22527,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsəʊʃəlɪzəm/"
+      "uk": "/ˈsəʊʃəlɪz(ə)m/",
+      "us": "/ˈsoʊʃəlɪz(ə)m/"
     },
     "topic": "government",
     "level": "B2",
@@ -20777,7 +22796,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsəʊdə/"
+      "uk": "/ˈsəʊdə/",
+      "us": "/ˈsoʊdə/"
     },
     "topic": "daily",
     "level": "A2",
@@ -20879,6 +22899,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "soft drink": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "软饮料（不含酒精）",
+          "en": "A soft drink is a cold, non-alcoholic drink such as lemonade or fruit juice, or a fizzy drink."
+        },
+        "sentences": [
+          {
+            "en": "I like to have a soft drink in the afternoon.",
+            "role": "basic",
+            "zh": "我喜欢在下午喝一杯软饮料。"
+          },
+          {
+            "en": "A soft drink can be very refreshing on a hot day.",
+            "role": "ext",
+            "zh": "在炎热的一天，软饮料会非常提神。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsɒft ˈdrɪŋk/",
+      "us": "/ˌsɔːft ˈdrɪŋk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "softball": {
     "meanings": [
@@ -21152,12 +23201,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsəʊlə/"
+      "uk": "/ˈsəʊlə(r)/",
+      "us": "/ˈsoʊlər/"
     },
     "topic": "environment",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "solar system": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳系",
+          "en": "The solar system is the sun and all the planets that go round it."
+        },
+        "sentences": [
+          {
+            "en": "We live in the solar system.",
+            "role": "basic",
+            "zh": "我们生活在太阳系中。"
+          },
+          {
+            "en": "The solar system has eight planets.",
+            "role": "ext",
+            "zh": "太阳系有八颗行星。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsəʊlə sɪstəm/",
+      "us": "/ˈsoʊlər sɪstəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "soldier": {
     "meanings": [
@@ -21570,7 +23649,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsəʊləʊ/"
+      "uk": "/ˈsəʊləʊ/",
+      "us": "/ˈsoʊloʊ/"
     },
     "topic": "arts",
     "level": "B1",
@@ -21765,6 +23845,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "some day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某一天",
+          "en": "Some day means at a date in the future that is unknown or that has not yet been decided."
+        },
+        "sentences": [
+          {
+            "en": "I hope some day I can travel around the world.",
+            "role": "basic",
+            "zh": "我希望有一天我能环游世界。"
+          },
+          {
+            "en": "He believes that some day he will become a famous singer.",
+            "role": "ext",
+            "zh": "他相信有一天他会成为一名著名的歌手。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsʌm deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "somebody": {
     "meanings": [
       {
@@ -21803,7 +23911,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsʌmbədi/"
+      "uk": "/ˈsʌmbədi/",
+      "us": "/ˈsʌmbɑːdi/"
     },
     "topic": "daily",
     "level": "A1",
@@ -22122,6 +24231,23 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "songbook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "歌曲集"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɒŋbʊk/",
+      "us": "/ˈsɔːŋbʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sonnet": {
     "meanings": [
       {
@@ -22152,6 +24278,34 @@
     "topic": "arts",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "sonnets from the portuguese": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《葡萄牙人的十四行诗集》；葡萄牙十四行诗"
+        },
+        "sentences": [
+          {
+            "en": "I'm reading Sonnets from the Portuguese these days.",
+            "role": "basic",
+            "zh": "我这些天正在读《葡萄牙人十四行诗集》。"
+          },
+          {
+            "en": "Have you heard of Sonnets from the Portuguese?",
+            "role": "ext",
+            "zh": "你听说过《葡萄牙人十四行诗集》吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɒnɪts frɒm ðə ˌpɔːtʃʊˈɡiːz/",
+      "us": "/ˈsɑːnɪts frʌm ðə ˌpɔːrtʃʊˈɡiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "soon": {
     "meanings": [
@@ -22332,7 +24486,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɔːdɪd/"
+      "uk": "/ˈsɔːdɪd/",
+      "us": "/ˈsɔːrdɪd/"
     },
     "topic": "society",
     "level": "B2",
@@ -22370,6 +24525,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sorghum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高粱；蜀黍",
+          "en": "Sorghum is a type of corn that is grown in warm countries. Its grain can be made into flour or syrup."
+        },
+        "sentences": [
+          {
+            "en": "I saw a field of sorghum.",
+            "role": "basic",
+            "zh": "我看到一片高粱地。"
+          },
+          {
+            "en": "Sorghum is a kind of cereal crop.",
+            "role": "ext",
+            "zh": "高粱是一种谷类作物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsɔːɡəm/",
+      "us": "/ˈsɔːrɡəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sorrow": {
     "meanings": [
@@ -22808,6 +24992,34 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "south georgia island": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南乔治亚岛"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit South Georgia Island one day.",
+            "role": "basic",
+            "zh": "我真的想有一天去参观南乔治亚岛。"
+          },
+          {
+            "en": "Have you ever heard of South Georgia Island?",
+            "role": "ext",
+            "zh": "你曾经听说过南乔治亚岛吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/saʊθ ˈdʒɔːdʒə ˈaɪlənd/",
+      "us": "/saʊθ ˈdʒɔːrdʒə ˈaɪlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "southeast": {
     "meanings": [
       {
@@ -22971,12 +25183,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsaʊθˈwest/"
+      "uk": "/ˌsaʊθˈwest/",
+      "us": "/saʊθˈwest/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "southwestern": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西南的；向西南的"
+        },
+        "sentences": [
+          {
+            "en": "I'm from the southwestern part of the country.",
+            "role": "basic",
+            "zh": "我来自这个国家的西南部。"
+          },
+          {
+            "en": "The southwestern climate is quite different.",
+            "role": "ext",
+            "zh": "西南部的气候非常不同。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌsaʊθˈwestən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "souvenir": {
     "meanings": [
@@ -23066,7 +25306,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɒvrɪn/"
+      "uk": "/ˈsɒvrɪn/",
+      "us": "/ˈsɑːvrɪn/"
     },
     "topic": "government",
     "level": "B2",
@@ -23191,12 +25432,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɔɪ/"
+      "uk": "/sɒi/",
+      "us": "/sɔɪ/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "soyuz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联盟号飞船；联盟号（宇宙飞船系列名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Soyuz on TV.",
+            "role": "basic",
+            "zh": "我在电视上看到了联盟号（飞船）。"
+          },
+          {
+            "en": "Soyuz is very famous.",
+            "role": "ext",
+            "zh": "联盟号（飞船）非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sɔɪˈjʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "space": {
     "meanings": [
@@ -23247,6 +25516,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "space station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太空站",
+          "en": "A space station is a place built for astronauts to live and work in, which is sent into space and then keeps going around the earth."
+        },
+        "sentences": [
+          {
+            "en": "I want to visit the space station one day.",
+            "role": "basic",
+            "zh": "我想有一天去参观空间站。"
+          },
+          {
+            "en": "The space station is a great achievement of human beings.",
+            "role": "ext",
+            "zh": "空间站是人类的一项伟大成就。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈspeɪs steɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spacecraft": {
     "meanings": [
@@ -23310,6 +25607,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "spacewalk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太空行走；太空漫步",
+          "en": "an act of moving around in space outside a spacecraft but connected to it"
+        },
+        "sentences": [
+          {
+            "en": "The astronaut will spacewalk tomorrow.",
+            "role": "basic",
+            "zh": "宇航员明天将进行太空行走。"
+          },
+          {
+            "en": "I want to spacewalk one day.",
+            "role": "ext",
+            "zh": "我想有一天进行太空行走。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈspeɪswɔːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spacious": {
     "meanings": [
@@ -23528,7 +25853,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/spɑːr/"
+      "uk": "/spɑ:(r)/",
+      "us": "/spɑr/"
     },
     "topic": "sport",
     "level": "B2",
@@ -23566,6 +25892,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "spare time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空闲时间；空闲时间：一个人不工作的时间",
+          "en": "Your spare time is the time during which you do not have to work and you can do whatever you like."
+        },
+        "sentences": [
+          {
+            "en": "I like to read books in my spare time.",
+            "role": "basic",
+            "zh": "我喜欢在我的空闲时间读书。"
+          },
+          {
+            "en": "He often plays basketball in his spare time.",
+            "role": "ext",
+            "zh": "他经常在他的空闲时间打篮球。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/speə taɪm/",
+      "us": "/sper taɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spark": {
     "meanings": [
@@ -23832,7 +26187,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/spiːk ənd sɪŋ/"
+      "uk": "/spiːk ænd sɪŋ/",
+      "us": "/spik ænd sɪŋ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -23867,6 +26223,34 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
+  },
+  "speak up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大声讲；畅所欲言",
+          "en": "If you speak up, you say something, especially to defend a person or protest about something, rather than just saying nothing."
+        },
+        "sentences": [
+          {
+            "en": "If you have any ideas, speak up.",
+            "role": "basic",
+            "zh": "如果你有任何想法，大声说出来。"
+          },
+          {
+            "en": "Don't be shy. Just speak up.",
+            "role": "ext",
+            "zh": "不要害羞。尽管大声说出来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/spiːk ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "speaker": {
     "meanings": [
@@ -23987,7 +26371,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈspeʃəlaɪzd/"
+      "uk": "/ˈspɛʃəlaɪzd/",
+      "us": "/ˈspɛʃəˌlaɪzd/"
     },
     "topic": "work",
     "level": "B2",
@@ -24389,7 +26774,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/spekˈtækjələ(r)/"
+      "uk": "/spekˈtækjələ(r)/",
+      "us": "/spekˈtækjələr/"
     },
     "topic": "nature",
     "level": "B2",
@@ -24647,6 +27033,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "speed up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加速；加速：速度增加",
+          "en": "When something speeds up or when you speed it up, it moves or travels faster."
+        },
+        "sentences": [
+          {
+            "en": "We need to speed up the process.",
+            "role": "basic",
+            "zh": "我们需要加快这个进程。"
+          },
+          {
+            "en": "Let's speed up a bit, we are running late.",
+            "role": "ext",
+            "zh": "咱们加快点速度，我们要迟到了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/spiːd ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "spell": {
     "meanings": [
       {
@@ -24708,6 +27122,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "spencer silver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯潘塞·西尔弗"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈspensə(r) ˈsɪlvə(r)/",
+      "us": "/ˈspensər ˈsɪlvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spend": {
     "meanings": [
@@ -24828,12 +27258,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsferɪkl/"
+      "uk": "/ˈsferɪk(ə)l/",
+      "us": "/ˈsfɪrɪkəl/"
     },
     "topic": "science",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sphinx": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狮身人面像；斯芬克斯",
+          "en": "The Sphinx is a large ancient statue of a creature with a human head and a lion's body that stands near the pyramids in Egypt. In mythology, sphinxes gave people puzzles to solve, and so a person who is mysterious or puzzling is sometimes referred to as a sphinx."
+        },
+        "sentences": [
+          {
+            "en": "I saw a picture of sphinx in the book.",
+            "role": "basic",
+            "zh": "我在书中看到一张狮身人面像的图片。"
+          },
+          {
+            "en": "The sphinx is very mysterious.",
+            "role": "ext",
+            "zh": "狮身人面像非常神秘。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sfɪŋks/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spice": {
     "meanings": [
@@ -25532,6 +27991,75 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "spoiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被宠坏的；（尤指小孩）惯坏的"
+        },
+        "sentences": [
+          {
+            "en": "Don't spoil the fun.",
+            "role": "basic",
+            "zh": "不要破坏乐趣。"
+          },
+          {
+            "en": "Don't spoil your appetite before dinner.",
+            "role": "ext",
+            "zh": "在晚餐前不要破坏你的食欲。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "宠坏；搞糟"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/spɔɪld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spoilt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宠坏的；损坏的",
+          "en": "Spoilt is a past participle and past tense of spoil."
+        },
+        "sentences": [
+          {
+            "en": "Don't spoil the fun.",
+            "role": "basic",
+            "zh": "不要破坏乐趣。"
+          },
+          {
+            "en": "Rain can spoil a picnic.",
+            "role": "ext",
+            "zh": "雨可能会破坏野餐。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "宠坏；毁坏"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/spɔɪlt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "spoken": {
     "meanings": [
       {
@@ -25839,7 +28367,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/spɔːt/"
+      "uk": "/spɔːt/",
+      "us": "/spɔːrt/"
     },
     "topic": "sport",
     "level": "A1",
@@ -25926,12 +28455,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈspɔːts drɪŋk/"
+      "uk": "/ˈspɔːts drɪŋk/",
+      "us": "/ˈspɔːrts drɪŋk/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "sports field": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育场"
+        },
+        "sentences": [
+          {
+            "en": "I saw a lot of students running on the sports field.",
+            "role": "basic",
+            "zh": "我看到很多学生在运动场上跑步。"
+          },
+          {
+            "en": "The sports field is very big.",
+            "role": "ext",
+            "zh": "这个运动场非常大。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/spɔːts fiːld/",
+      "us": "/spɔːrts fiːld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sports meet": {
     "meanings": [
@@ -25988,7 +28546,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈspɔːtsmən/"
+      "uk": "/ˈspɔːtsmən/",
+      "us": "/ˈspɔːrtsmən/"
     },
     "topic": "sport",
     "level": "B1",
@@ -26019,7 +28578,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈspɔːtsmənʃɪp/"
+      "uk": "/ˈspɔːtsmənʃɪp/",
+      "us": "/ˈspɔːrtsmənʃɪp/"
     },
     "topic": "sport",
     "level": "C1",
@@ -26436,6 +28996,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/sprɪŋ ˈfestɪv(ə)l/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -26589,12 +29152,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/spɜːr/"
+      "uk": "/spɜː(r)/",
+      "us": "/spɜːr/"
     },
     "topic": "thinking",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sputnik": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（苏联人造卫星）伴侣号；人造卫星（前苏联制造）"
+        },
+        "sentences": [
+          {
+            "en": "The launch of Sputnik was a significant event in history.",
+            "role": "basic",
+            "zh": "人造卫星斯普特尼克号的发射是历史上的一个重大事件。"
+          },
+          {
+            "en": "I read about Sputnik in a science book.",
+            "role": "ext",
+            "zh": "我在一本科学书中读到了关于斯普特尼克号（人造卫星）的内容。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈspʌtnɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "spy": {
     "meanings": [
@@ -26818,6 +29409,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "square kilometre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平方千米；平方公里：一个标准的面积单位"
+        },
+        "sentences": [
+          {
+            "en": "The park covers an area of about 5 square kilometres.",
+            "role": "basic",
+            "zh": "这个公园占地面积约5平方公里。"
+          },
+          {
+            "en": "This city has a large forest area of over 100 square kilometres.",
+            "role": "ext",
+            "zh": "这个城市有一片超过100平方公里的大森林区域。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/skweə kɪˈlɒmɪtə/",
+      "us": "/skwer kɪˈlɑːmɪtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "squash": {
     "meanings": [
@@ -27076,7 +29695,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/skwɜːm/"
+      "uk": "/skwɜːm/",
+      "us": "/skwɜːrm/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -27139,11 +29759,95 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/skwɜːt/"
+      "uk": "/skwɜːt/",
+      "us": "/skwɜːrt/"
     },
     "topic": "daily",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "sri lanka": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯里兰卡；斯里兰卡：印度洋南部的一个岛国"
+        },
+        "sentences": [
+          {
+            "en": "I want to travel to Sri Lanka next year.",
+            "role": "basic",
+            "zh": "我想明年去斯里兰卡旅行。"
+          },
+          {
+            "en": "Sri Lanka has beautiful beaches.",
+            "role": "ext",
+            "zh": "斯里兰卡有美丽的海滩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌsriː ˈlæŋkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st andrews": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣安德鲁斯（英国城市）；圣安德鲁斯（英国港市）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit St Andrews.",
+            "role": "basic",
+            "zh": "我想要去圣安德鲁斯游玩。"
+          },
+          {
+            "en": "St Andrews is a very beautiful place.",
+            "role": "ext",
+            "zh": "圣安德鲁斯是一个非常美丽的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/s(ə)nt ˈændruːz/",
+      "us": "/seɪnt ˈændruːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st lawrence river": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣劳伦斯河；圣劳伦斯河：位于北美洲的一条重要河流"
+        },
+        "sentences": [
+          {
+            "en": "I once took a boat trip on the St Lawrence River.",
+            "role": "basic",
+            "zh": "我曾经在圣劳伦斯河上乘船旅行。"
+          },
+          {
+            "en": "The St Lawrence River is very beautiful in summer.",
+            "role": "ext",
+            "zh": "圣劳伦斯河在夏天非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈseɪnt ˈlɔːəns ˈrɪvə(r)/",
+      "us": "/ˈseɪnt ˈlɔːrəns ˈrɪvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stab": {
     "meanings": [
@@ -27481,7 +30185,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stæɡˈneɪʃən/"
+      "uk": "/stæɡ'neɪʃn/",
+      "us": "/stæɡˈneʃən/"
     },
     "topic": "economy",
     "level": "C1",
@@ -27637,7 +30342,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/steəz/"
+      "uk": "/steəz/",
+      "us": "/sterz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -27839,7 +30545,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstæljən/"
+      "uk": "/ˈstæliən/",
+      "us": "/ˈstæljən/"
     },
     "topic": "nature",
     "level": "B1",
@@ -28322,7 +31029,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stɑːr/"
+      "uk": "/stɑː(r)/",
+      "us": "/stɑːr/"
     },
     "topic": "nature",
     "level": "A1",
@@ -28370,6 +31078,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈstɑː(r) ʃeɪpd keɪk/",
+      "us": "/ˈstɑːr ʃeɪpd keɪk/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -28469,6 +31181,34 @@
     "level": "A2",
     "origin": "word-atlas"
   },
+  "starry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满星星的；像星星的",
+          "en": "A starry night or sky is one in which a lot of stars are visible."
+        },
+        "sentences": [
+          {
+            "en": "The starry sky is so beautiful.",
+            "role": "basic",
+            "zh": "繁星点点的天空如此美丽。"
+          },
+          {
+            "en": "I love the starry night.",
+            "role": "ext",
+            "zh": "我喜欢星光灿烂的夜晚。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈstɑːri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "start": {
     "meanings": [
       {
@@ -28493,12 +31233,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stɑːt/"
+      "uk": "/stɑːt/",
+      "us": "/stɑːrt/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "starter unit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过渡单元"
+        },
+        "sentences": [
+          {
+            "en": "I'm just beginning with the starter unit of this course.",
+            "role": "basic",
+            "zh": "我刚刚开始学习这门课程的入门单元。"
+          },
+          {
+            "en": "The starter unit is really easy to understand.",
+            "role": "ext",
+            "zh": "入门单元真的很容易理解。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈstɑːtə(r) ˈjuːnɪt/",
+      "us": "/ˈstɑːrtər ˈjuːnɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "starting": {
     "meanings": [
@@ -28618,7 +31386,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stɑːˈveɪʃən/"
+      "uk": "/stɑːˈveɪʃ(ə)n/",
+      "us": "/stɑːrˈveɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "C1",
@@ -28649,7 +31418,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stɑːv/"
+      "uk": "/stɑːv/",
+      "us": "/stɑːrv/"
     },
     "topic": "daily",
     "level": "B1",
@@ -28895,7 +31665,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsteɪʃənə/"
+      "uk": "/ˈsteɪʃənə(r)/",
+      "us": "/ˈsteɪʃənər/"
     },
     "topic": "daily",
     "level": "B2",
@@ -28925,7 +31696,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsteɪʃənəri/"
+      "uk": "/ˈsteɪʃənri/",
+      "us": "/ˈsteɪʃəneri/"
     },
     "topic": "education",
     "level": "B1",
@@ -29190,9 +31962,69 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/steɪ æt həʊm/",
+      "us": "/steɪ æt hoʊm/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "stay in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "待在家里；没有外出",
+          "en": "If you stay in during the evening, you remain at home and do not go out."
+        },
+        "sentences": [
+          {
+            "en": "I don't want to go out. I just want to stay in.",
+            "role": "basic",
+            "zh": "我不想出去。我就想待在家里。"
+          },
+          {
+            "en": "It's raining outside. Let's stay in.",
+            "role": "ext",
+            "zh": "外面在下雨。咱们就待在屋里吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/steɪ ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stay up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熬夜",
+          "en": "If you stay up, you remain out of bed at a time when most people have gone to bed or at a time when you are normally in bed yourself."
+        },
+        "sentences": [
+          {
+            "en": "I often stay up late to watch movies.",
+            "role": "basic",
+            "zh": "我经常熬夜看电影。"
+          },
+          {
+            "en": "Don't stay up too late. It's bad for your health.",
+            "role": "ext",
+            "zh": "不要熬夜太晚。这对你的健康不好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/steɪ ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stayed": {
     "meanings": [
@@ -29441,6 +32273,48 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "steamed chicken soup": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽锅鸡"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/stiːmd ˈtʃɪkɪn suːp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "steamed fish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒸鱼"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat steamed fish.",
+            "role": "basic",
+            "zh": "我喜欢吃清蒸鱼。"
+          },
+          {
+            "en": "Steamed fish is very healthy.",
+            "role": "ext",
+            "zh": "清蒸鱼非常健康。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/stiːmd fɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "steamer": {
     "meanings": [
       {
@@ -29479,7 +32353,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstiːmə/"
+      "uk": "/ˈstiːmə(r)/",
+      "us": "/ˈstiːmər/"
     },
     "topic": "daily",
     "level": "B1",
@@ -29655,6 +32530,75 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "step by step": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐步地；逐步地：逐渐地"
+        },
+        "sentences": [
+          {
+            "en": "You should step by step learn how to cook.",
+            "role": "basic",
+            "zh": "你应该逐步学习如何烹饪。"
+          },
+          {
+            "en": "He step by step improved his English.",
+            "role": "ext",
+            "zh": "他逐步提高他的英语水平。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/step baɪ step/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stephen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯蒂芬"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈstiːvən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stephen hawking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "史蒂芬·霍金（英国著名物理学家）；斯蒂芬·霍金（英国著名物理学家"
+        },
+        "sentences": [
+          {
+            "en": "I really admire Stephen Hawking.",
+            "role": "basic",
+            "zh": "我真的很钦佩斯蒂芬·霍金。"
+          },
+          {
+            "en": "Stephen Hawking is a great scientist.",
+            "role": "ext",
+            "zh": "斯蒂芬·霍金是一位伟大的科学家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈstiːv(ə)n ˈhɔːkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stepmother": {
     "meanings": [
@@ -29889,12 +32833,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsterɔɪd/"
+      "uk": "/ˈsterɔɪd/",
+      "us": "/ˈstɪrˌɔɪd, ˈster-/"
     },
     "topic": "health",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "steve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "史蒂夫（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Steve at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到史蒂夫了。"
+          },
+          {
+            "en": "Steve is my good friend.",
+            "role": "ext",
+            "zh": "史蒂夫是我的好朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/stiːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stew": {
     "meanings": [
@@ -30051,6 +33023,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stick to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持某事；粘附于某物"
+        },
+        "sentences": [
+          {
+            "en": "You should stick to your plan.",
+            "role": "basic",
+            "zh": "你应该坚持你的计划。"
+          },
+          {
+            "en": "He always sticks to his own opinion.",
+            "role": "ext",
+            "zh": "他总是坚持自己的观点。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/stɪk tuː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sticky": {
     "meanings": [
       {
@@ -30167,7 +33166,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstɪfnəs/"
+      "uk": "/stɪfnəs/",
+      "us": "/ˈstɪfnɪs/"
     },
     "topic": "science",
     "level": "B2",
@@ -30543,6 +33543,77 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stir up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激起；鼓动",
+          "en": "If something stirs up dust or stirs up mud in water, it causes it to rise up and move around."
+        },
+        "sentences": [
+          {
+            "en": "Don't stir up trouble in the classroom.",
+            "role": "basic",
+            "zh": "不要在教室里挑起麻烦。"
+          },
+          {
+            "en": "He always tries to stir up conflicts among friends.",
+            "role": "ext",
+            "zh": "他总是试图在朋友之间挑起矛盾。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/stɜː ʌp/",
+      "us": "/stɜːr ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stir-fry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用旺火煸；用旺火炒"
+        },
+        "sentences": [
+          {
+            "en": "I like to stir-fry vegetables.",
+            "role": "basic",
+            "zh": "我喜欢炒蔬菜。"
+          },
+          {
+            "en": "My mom can stir-fry chicken very well.",
+            "role": "ext",
+            "zh": "我妈妈能把鸡肉炒得很好。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "炒出来的菜；（一盘）炒菜"
+        },
+        "sentences": [],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "煸炒的；爆炒的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈstɜː fraɪ/",
+      "us": "/ˈstɜːr fraɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "stirring": {
     "meanings": [
       {
@@ -30567,7 +33638,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstɜːrɪŋ/"
+      "uk": "/ˈstɜ:rɪŋ/",
+      "us": "/ˈstərɪŋ/"
     },
     "topic": "arts",
     "level": "C1",
@@ -30667,6 +33739,34 @@
     "level": "B2",
     "origin": "book:cet6"
   },
+  "stockholm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯德哥尔摩（瑞典首都）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Stockholm.",
+            "role": "basic",
+            "zh": "我想要去斯德哥尔摩。"
+          },
+          {
+            "en": "He has been to Stockholm before.",
+            "role": "ext",
+            "zh": "他之前去过斯德哥尔摩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈstɒkhəʊm/",
+      "us": "/ˈstɑːkhoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "stocking": {
     "meanings": [
       {
@@ -30762,6 +33862,41 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "stole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女用披肩；女用长围巾"
+        },
+        "sentences": [
+          {
+            "en": "He steal my book yesterday.",
+            "role": "basic",
+            "zh": "他昨天偷了我的书。"
+          },
+          {
+            "en": "Don't steal things in the store.",
+            "role": "ext",
+            "zh": "不要在商店里偷东西。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "偷窃；“steal”的过去式"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/stəʊl/",
+      "us": "/stoʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stolen": {
     "meanings": [
@@ -30879,7 +34014,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstʌməkeɪk/"
+      "uk": "/ˈstʌməkeɪk/",
+      "us": "/ˈstʌməkˌeɪk/"
     },
     "topic": "health",
     "level": "A2",
@@ -30917,6 +34053,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "stonehenge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巨石阵"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Stonehenge one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去参观巨石阵。"
+          },
+          {
+            "en": "Have you ever been to Stonehenge?",
+            "role": "ext",
+            "zh": "你去过巨石阵吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌstəʊnˈhendʒ/",
+      "us": "/ˈstoʊnhendʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stony": {
     "meanings": [
@@ -31056,6 +34220,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "stop from doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防止……；阻止……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stop short": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "突然停住"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈstɒp ˈʃɔːt/",
+      "us": "/ˈstɑːp ˈʃɔːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stopwatch": {
     "meanings": [
@@ -31284,7 +34476,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstɔːmi/"
+      "uk": "/ˈstɔːmi/",
+      "us": "/ˈstɔːrmi/"
     },
     "topic": "nature",
     "level": "B1",
@@ -31376,7 +34569,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/stəʊv/"
+      "uk": "/stəʊv/",
+      "us": "/stoʊv/"
     },
     "topic": "daily",
     "level": "A2",
@@ -31445,6 +34639,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "straight away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立即；马上",
+          "en": "If you do something straight away, you do it immediately and without delay."
+        },
+        "sentences": [
+          {
+            "en": "I'll call him straight away.",
+            "role": "basic",
+            "zh": "我马上给他打电话。"
+          },
+          {
+            "en": "Please come here straight away.",
+            "role": "ext",
+            "zh": "请马上到这里来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/streɪt əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "straighten": {
     "meanings": [
       {
@@ -31475,6 +34697,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "straighten up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好转；直起来",
+          "en": "If you are standing in a relaxed or slightly bent position and then you straighten, you make your back or body straight and upright."
+        },
+        "sentences": [
+          {
+            "en": "I need to straighten up my room before guests arrive.",
+            "role": "basic",
+            "zh": "在客人到来之前，我需要整理一下我的房间。"
+          },
+          {
+            "en": "You should straighten up your posture when you sit.",
+            "role": "ext",
+            "zh": "你坐着的时候应该端正你的姿势。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈstreɪt(ə)n ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "straightforward": {
     "meanings": [
@@ -31782,7 +35032,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈstræŋɡl/"
+      "uk": "/ˈstræŋgl/",
+      "us": "/ˈstræŋɡəl/"
     },
     "topic": "society",
     "level": "B2",
@@ -32283,6 +35534,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "stressed out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "焦虑的；紧张的",
+          "en": "If someone is stressed out, they are very tense and anxious because of difficulties in their lives."
+        },
+        "sentences": [
+          {
+            "en": "I'm stressed out because of the upcoming exam.",
+            "role": "basic",
+            "zh": "因为即将到来的考试，我压力很大。"
+          },
+          {
+            "en": "She looks stressed out after a long day at work.",
+            "role": "ext",
+            "zh": "在工作了一整天之后，她看起来压力很大。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/strest aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "stressful": {
     "meanings": [
       {
@@ -32369,7 +35648,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/struː/"
+      "uk": "/stru:/",
+      "us": "/stru/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -32623,6 +35903,68 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "stringed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有弦的；（乐器等）有弦的"
+        },
+        "sentences": [
+          {
+            "en": "I like to play stringed instruments.",
+            "role": "basic",
+            "zh": "我喜欢弹奏弦乐器。"
+          },
+          {
+            "en": "He has a stringed musical toy.",
+            "role": "ext",
+            "zh": "他有一个带弦的音乐玩具。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "用带系上；使伸展"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/strɪŋd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stringed instrument": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弦乐器；有弦乐器：一种有弦乐器",
+          "en": "A stringed instrument is a musical instrument that has strings, such as a violin or a guitar."
+        },
+        "sentences": [
+          {
+            "en": "I like to play the stringed instrument.",
+            "role": "basic",
+            "zh": "我喜欢弹奏弦乐器。"
+          },
+          {
+            "en": "He can make a stringed instrument by himself.",
+            "role": "ext",
+            "zh": "他能自己制作弦乐器。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈstrɪŋd ɪnstrəmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "stringent": {
     "meanings": [
@@ -33896,7 +37238,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsʌbdɪˈvɪʒn/"
+      "uk": "/ˌsʌbdɪˈvɪʒn/",
+      "us": "/ˌsʌbdɪˈvɪʒən, ˈsʌbdɪˌvɪʒən/"
     },
     "topic": "city",
     "level": "B2",
@@ -33988,7 +37331,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsʌbdʒɪkt/"
+      "uk": "/ˈsʌbdʒɪkt/",
+      "us": "/ˈsʌbdʒekt/"
     },
     "topic": "education",
     "level": "A2",
@@ -34119,6 +37463,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "submersible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能潜水的；能沉入水中的"
+        },
+        "sentences": [
+          {
+            "en": "I heard that submersible can go deep into the sea.",
+            "role": "basic",
+            "zh": "我听说潜水器能深入大海。"
+          },
+          {
+            "en": "The submersible is a very useful tool for exploring underwater.",
+            "role": "ext",
+            "zh": "潜水器是用于水下探索的非常有用的工具。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səbˈmɜːsəb(ə)l/",
+      "us": "/səbˈmɜːrsəb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "submission": {
     "meanings": [
       {
@@ -34243,7 +37615,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈbɔːdɪnət/"
+      "uk": "/səˈbɔːdɪnət/",
+      "us": "/səˈbɔːrdɪnət/"
     },
     "topic": "work",
     "level": "C1",
@@ -34280,6 +37653,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "subscribe to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预订；签署"
+        },
+        "sentences": [
+          {
+            "en": "I subscribe to several magazines.",
+            "role": "basic",
+            "zh": "我订阅了好几本杂志。"
+          },
+          {
+            "en": "Many people subscribe to this newspaper.",
+            "role": "ext",
+            "zh": "很多人订阅这份报纸。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/səbˈskraɪb tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "subscript": {
     "meanings": [
@@ -34396,7 +37796,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsʌbsɪkwənt/"
+      "uk": "/ˈsʌbsɪkwənt/",
+      "us": "/ˈsʌbsəkwənt/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -34661,7 +38062,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səbˈstænʃəl/"
+      "uk": "/səbˈstænʃ(ə)l/",
+      "us": "/səbˈstænʃl/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -34723,7 +38125,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səbˈstæntɪv/"
+      "uk": "/sʌbˈstæntɪv/",
+      "us": "/ˈsʌbstəntɪv/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -35073,6 +38476,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "succeed in doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成功做成某事"
+        },
+        "sentences": [
+          {
+            "en": "I believe I will succeed in passing the exam.",
+            "role": "basic",
+            "zh": "我相信我会成功通过考试。"
+          },
+          {
+            "en": "He wants to succeed in finding a good job.",
+            "role": "ext",
+            "zh": "他想要成功找到一份好工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/səkˈsiːd ɪn ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "succeeding": {
     "meanings": [
       {
@@ -35382,6 +38812,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "such as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例如"
+        },
+        "sentences": [
+          {
+            "en": "I like fruits, such as apples and bananas.",
+            "role": "basic",
+            "zh": "我喜欢水果，例如苹果和香蕉。"
+          },
+          {
+            "en": "There are many animals in the zoo, such as lions, tigers and monkeys.",
+            "role": "ext",
+            "zh": "动物园里有很多动物，例如狮子、老虎和猴子。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sʌtʃ æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "suck": {
     "meanings": [
       {
@@ -35537,6 +38994,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "suffer from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遭受；患病"
+        },
+        "sentences": [
+          {
+            "en": "I suffer from headaches often.",
+            "role": "basic",
+            "zh": "我经常遭受头痛的困扰。"
+          },
+          {
+            "en": "He suffer from a lack of confidence.",
+            "role": "ext",
+            "zh": "他饱受缺乏自信的困扰。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsʌfə(r) frəm/",
+      "us": "/ˈsʌfər frəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "suffering": {
     "meanings": [
@@ -35785,6 +39270,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "sugary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含糖的；甜的",
+          "en": "Sugary food or drink contains a lot of sugar."
+        },
+        "sentences": [
+          {
+            "en": "I don't like sugary drinks.",
+            "role": "basic",
+            "zh": "我不喜欢含糖的饮料。"
+          },
+          {
+            "en": "She avoids sugary foods.",
+            "role": "ext",
+            "zh": "她避免食用含糖的食物。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈʃʊɡəri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "suggest": {
     "meanings": [
       {
@@ -35939,6 +39452,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "suitable for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合...的；适合……的"
+        },
+        "sentences": [
+          {
+            "en": "This dress is suitable for a party.",
+            "role": "basic",
+            "zh": "这件裙子适合派对。"
+          },
+          {
+            "en": "That job is suitable for him.",
+            "role": "ext",
+            "zh": "那份工作适合他。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsuːtəb(ə)l fɔː(r)/",
+      "us": "/ˈsuːtəb(ə)l fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "suitcase": {
     "meanings": [
@@ -36149,12 +39690,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsʌlfə/"
+      "uk": "/ˈsʌlfə(r)/",
+      "us": "/ˈsʌlfər/"
     },
     "topic": "science",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sulphuric pool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫酸池"
+        },
+        "sentences": [
+          {
+            "en": "I heard that there is a sulphuric pool in that area.",
+            "role": "basic",
+            "zh": "我听说那个地区有一个硫酸池。"
+          },
+          {
+            "en": "Don't go near the sulphuric pool, it's very dangerous.",
+            "role": "ext",
+            "zh": "不要靠近硫酸池，它非常危险。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sʌlˈfjʊərɪk puːl/",
+      "us": "/sʌlˈfjʊrɪk puːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "sum": {
     "meanings": [
@@ -36205,6 +39775,62 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "sum up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合计；总计",
+          "en": "If you sum something up, you describe it as briefly as possible."
+        },
+        "sentences": [
+          {
+            "en": "Can you sum up what he said just now?",
+            "role": "basic",
+            "zh": "你能总结一下他刚才说的话吗?"
+          },
+          {
+            "en": "I will sum up my work experience briefly.",
+            "role": "ext",
+            "zh": "我将简要总结我的工作经验。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sʌm ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sumatra island": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏门答腊岛"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Sumatra Island.",
+            "role": "basic",
+            "zh": "我真的很想去参观苏门答腊岛。"
+          },
+          {
+            "en": "There are many unique animals on Sumatra Island.",
+            "role": "ext",
+            "zh": "苏门答腊岛上有很多独特的动物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sʊˈmɒtrə ˈaɪlənd/",
+      "us": "/sʊˈmɑːtrər ˈaɪlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "summarize": {
     "meanings": [
@@ -36422,6 +40048,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/sʌn kæp/",
+      "us": "/ˈsʌn kæp/"
+    },
     "topic": "uncategorized",
     "level": "A2",
     "origin": "seed:jt-g5a"
@@ -36947,7 +40577,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsuːpə(r)/"
+      "uk": "/ˈsuːpə(r)/",
+      "us": "/ˈsuːpər/"
     },
     "topic": "daily",
     "level": "A2",
@@ -37010,7 +40641,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsuːpəˈfɪʃl/"
+      "uk": "/ˌsuːpəˈfɪʃ(ə)l/",
+      "us": "/ˌsuːpərˈfɪʃ(ə)l/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -37173,6 +40805,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "superior to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比…优越；比…高级"
+        },
+        "sentences": [
+          {
+            "en": "His skills are superior to mine.",
+            "role": "basic",
+            "zh": "他的技能比我的好。"
+          },
+          {
+            "en": "This product's quality is superior to that one.",
+            "role": "ext",
+            "zh": "这个产品的质量比那个好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/suːˈpɪəriə tuː/",
+      "us": "/suːˈpɪriər tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "superiority": {
     "meanings": [
       {
@@ -37293,7 +40953,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsuːpəˈnætʃrəl/"
+      "uk": "/ˌsuːpəˈnætʃrəl/",
+      "us": "/ˌsuːpərˈnætʃrəl/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -37324,7 +40985,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsuːpəˈsiːd/"
+      "uk": "/ˌsuːpəˈsiːd/",
+      "us": "/ˌsuːpərˈsiːd/"
     },
     "topic": "technology",
     "level": "C1",
@@ -37386,7 +41048,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsuːpəˈstɪʃn/"
+      "uk": "/ˌsuːpəˈstɪʃ(ə)n/",
+      "us": "/ˌsuːpərˈstɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -37417,7 +41080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsuːpəˈstɪʃəs/"
+      "uk": "/ˌsuːpəˈstɪʃəs/",
+      "us": "/ˌsuːpərˈstɪʃəs/"
     },
     "topic": "society",
     "level": "B2",
@@ -37970,7 +41634,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsʌpəˈzɪʃən/"
+      "uk": "/ˌsʌpəˈzɪʃn/",
+      "us": "/ˌsʌpəˈzɪʃən/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -38031,7 +41696,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈpreʃən/"
+      "uk": "/səˈpreʃn/",
+      "us": "/səˈpreʃən/"
     },
     "topic": "government",
     "level": "C1",
@@ -38370,7 +42036,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɜːdʒ/"
+      "uk": "/sɜːdʒ/",
+      "us": "/sɜːrdʒ/"
     },
     "topic": "economy",
     "level": "B2",
@@ -38497,7 +42164,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈmaɪz/"
+      "uk": "/səˈmaɪz/",
+      "us": "/sərˈmaɪz/"
     },
     "topic": "thinking",
     "level": "C2",
@@ -38522,7 +42190,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈmaʊnt/"
+      "uk": "/səˈmaʊnt/",
+      "us": "/sərˈmaʊnt/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -38585,7 +42254,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈpɑːs/"
+      "uk": "/səˈpɑːs/",
+      "us": "/sərˈpæs/"
     },
     "topic": "education",
     "level": "C1",
@@ -38664,7 +42334,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈpraɪz/"
+      "uk": "/səˈpraɪz/",
+      "us": "/sərˈpraɪz/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -38695,7 +42366,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈpraɪzd/"
+      "uk": "/səˈpraɪzd/",
+      "us": "/sərˈpraɪzd/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -38726,12 +42398,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈpraɪzɪŋ/"
+      "uk": "/səˈpraɪzɪŋ/",
+      "us": "/sərˈpraɪzɪŋ/"
     },
     "topic": "emotion",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "surprisingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊人地，使人吃惊地，出乎意料地",
+          "en": "Unexpectedly or in a way that is unusual."
+        },
+        "sentences": [
+          {
+            "en": "I surprisingly met my old friend on the street today.",
+            "role": "basic",
+            "zh": "我今天在街上意外地遇到了我的老朋友。"
+          },
+          {
+            "en": "He surprisingly finished the work very quickly.",
+            "role": "ext",
+            "zh": "他令人惊讶地很快就完成了工作。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/səˈpraɪzɪŋli/",
+      "us": "/sərˈpraɪzɪŋli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "surreal": {
     "meanings": [
@@ -38757,7 +42459,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈrɪəl/"
+      "uk": "/səˈri:əl/",
+      "us": "/səˈriəl/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -38788,7 +42491,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈrɛndə(r)/"
+      "uk": "/səˈrendə(r)/",
+      "us": "/səˈrendər/"
     },
     "topic": "society",
     "level": "B1",
@@ -38819,7 +42523,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsʌrəɡət/"
+      "uk": "/ˈsʌrəɡət/",
+      "us": "/ˈsɜːrəɡət/"
     },
     "topic": "society",
     "level": "B2",
@@ -39021,7 +42726,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈvaɪvəl/"
+      "uk": "/səˈvaɪv(ə)l/",
+      "us": "/sərˈvaɪv(ə)l/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -39052,7 +42758,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈvaɪv/"
+      "uk": "/səˈvaɪv/",
+      "us": "/sərˈvaɪv/"
     },
     "topic": "daily",
     "level": "B1",
@@ -39090,6 +42797,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "susan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏珊"
+        },
+        "sentences": [
+          {
+            "en": "I saw Susan at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到苏珊了。"
+          },
+          {
+            "en": "Susan likes reading books.",
+            "role": "ext",
+            "zh": "苏珊喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsuːz(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "susceptible": {
     "meanings": [
@@ -39257,7 +42991,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/səˈspensfl/"
+      "uk": "/səs'pensfəl/",
+      "us": "/sə'spensfəl/"
     },
     "topic": "arts",
     "level": "B2",
@@ -39417,6 +43152,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "svalbard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯瓦尔巴群岛；斯瓦尔巴特群岛（属于挪威的特罗姆瑟地区）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Svalbard.",
+            "role": "basic",
+            "zh": "我真的很想去参观斯瓦尔巴群岛。"
+          },
+          {
+            "en": "Svalbard is a very cold place.",
+            "role": "ext",
+            "zh": "斯瓦尔巴群岛是一个非常寒冷的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsvɑːlbɑːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "swallow": {
     "meanings": [
@@ -39860,6 +43622,48 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "sweep away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扫走；扫除"
+        },
+        "sentences": [
+          {
+            "en": "The wind can sweep away the leaves.",
+            "role": "basic",
+            "zh": "风可以吹走树叶。"
+          },
+          {
+            "en": "Let's sweep away the dirt on the floor.",
+            "role": "ext",
+            "zh": "让我们扫去地板上的灰尘。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/swiːp əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sweep out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清扫干净(房间等)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌswiːp ˈaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "sweep the snow": {
     "meanings": [
       {
@@ -39884,7 +43688,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/swiːp ðə snəʊ/"
+      "uk": "/swiːp ðə snəʊ/",
+      "us": "/swip ðə snoʊ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -39945,7 +43750,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈswiːtən/"
+      "uk": "/ˈswi:tn/",
+      "us": "/ˈswitn/"
     },
     "topic": "daily",
     "level": "B2",
@@ -40463,6 +44269,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "switch off / on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "关/开(电灯、机器等)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/swɪtʃ ɒf ɒn/",
+      "us": "/swɪtʃ ɔːf ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "switzerland": {
     "meanings": [
       {
@@ -40487,7 +44309,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈswɪtsələnd/"
+      "uk": "/ˈswɪtsələnd/",
+      "us": "/ˈswɪtsərlənd/"
     },
     "topic": "travel",
     "level": "A1",
@@ -40574,7 +44397,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/sɔːd/"
+      "uk": "/sɔːd/",
+      "us": "/sɔːrd/"
     },
     "topic": "history",
     "level": "B1",
@@ -40673,6 +44497,41 @@
     "topic": "arts",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "syllable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音节；只言片语",
+          "en": "A syllable is a part of a word that contains a single vowel sound and that is pronounced as a unit. So, for example, 'book' has one syllable, and 'reading' has two syllables."
+        },
+        "sentences": [
+          {
+            "en": "This word has three syllables.",
+            "role": "basic",
+            "zh": "这个单词有三个音节。"
+          },
+          {
+            "en": "I can't count the syllables in this long word.",
+            "role": "ext",
+            "zh": "我数不清这个长单词里的音节。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "清晰地读（词；句）"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsɪləb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "symbol": {
     "meanings": [
@@ -41038,7 +44897,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɪndɪkət/"
+      "uk": "/sɪndɪkət/",
+      "us": "/ˈsɪndəkɪt/"
     },
     "topic": "media",
     "level": "B2",
@@ -41317,7 +45177,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsɪstəˈmætɪkl/"
+      "uk": "/ˌsɪstəˈmætɪk(ə)l/",
+      "us": "/ˌsɪstəˈmætɪkəl/"
     },
     "topic": "thinking",
     "level": "B2",

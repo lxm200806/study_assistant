@@ -1,6 +1,12 @@
 <template>
   <view class="desk">
-    <view v-if="stage === 'setup' && lane === 'article'" class="setup">
+    <view v-if="stage === 'setup' && lane === 'words' && autoStarting" class="setup">
+      <view class="auto-starting">
+        <text class="auto-starting-text">正在进入{{ unitLabel }} · 拼写…</text>
+      </view>
+    </view>
+
+    <view v-else-if="stage === 'setup' && lane === 'article'" class="setup">
       <text class="eyebrow">文章练习</text>
       <text class="lede">{{ articleLoading ? '正在读取短文…' : (articleError || '暂无短文') }}</text>
       <button v-if="!articleLoading" class="ghost" @tap="exitPractice">返回词汇练习</button>
@@ -20,24 +26,29 @@
         <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
-      <text class="label">词从哪来</text>
-      <view class="chips">
-        <view :class="['chip', sourceMode === 'smart' ? 'on' : '']" @tap="sourceMode = 'smart'">智能推荐</view>
-        <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
-      </view>
-      <text class="hint">{{ sourceMode === 'screen'
-        ? '快速筛选只测不学：看中文，用键盘写出英文。'
-        : '智能推荐：优先到期、薄弱词。按拼写分安排跟写、闪记、默写、听写。' }}</text>
+      <template v-if="unitCode.length > 0">
+        <text class="hint">只拼写这一单元的词，用键盘输入英文。</text>
+      </template>
+      <template v-else>
+        <text class="label">词从哪来</text>
+        <view class="chips">
+          <view :class="['chip', sourceMode === 'smart' ? 'on' : '']" @tap="sourceMode = 'smart'">智能推荐</view>
+          <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
+        </view>
+        <text class="hint">{{ sourceMode === 'screen'
+          ? '快速筛选只测不学：看中文，用键盘写出英文。'
+          : '智能推荐：优先到期、薄弱词。按拼写分安排跟写、闪记、默写、听写。' }}</text>
 
-      <text class="label">本组词数</text>
-      <view class="chips">
-        <view
-          v-for="count in groupCounts"
-          :key="count"
-          :class="['chip', vocabStore.studySettings.wordsPerGroup === count ? 'on' : '']"
-          @tap="setWordsPerGroup(count)"
-        >{{ count }}</view>
-      </view>
+        <text class="label">本组词数</text>
+        <view class="chips">
+          <view
+            v-for="count in groupCounts"
+            :key="count"
+            :class="['chip', vocabStore.studySettings.wordsPerGroup === count ? 'on' : '']"
+            @tap="setWordsPerGroup(count)"
+          >{{ count }}</view>
+        </view>
+      </template>
 
       <button class="start" :disabled="busy" @tap="startWords">{{ busy ? '加载中…' : '开始' }}</button>
     </view>
@@ -87,7 +98,7 @@
         <view class="progress-fill" :style="{ width: progressPct + '%' }" />
       </view>
       <view class="topbar">
-        <text class="top-meta">{{ modeLabel }} · {{ stepLabel }}</text>
+        <text class="top-meta">{{ topMetaLabel }} · {{ stepLabel }}</text>
         <text class="settings-link" @tap="openSettings">设置</text>
       </view>
 
@@ -115,6 +126,7 @@
           <TypingWordCore
             :key="coreKey"
             :target="targetText"
+            :syllables="targetSyllables"
             :is-word-masked="wordMasked"
             :active="stage === 'practice' && !committing"
             :font-size="52"
@@ -211,6 +223,7 @@ import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
+import { splitWordSyllables } from '@/utils/syllables'
 import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
 import { vocabularyAPI } from '@/services/learning'
 import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
@@ -221,6 +234,18 @@ type Stage = 'setup' | 'practice' | 'done'
 const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const lane = ref<'words' | 'article'>('words')
+const unitCode = ref('')
+const unitCount = ref(20)
+const unitNo = ref(0)
+const unitTitle = ref('')
+const autoStart = ref(false)
+const enteringAuto = ref(false)
+const autoStarting = computed(() => enteringAuto.value && stage.value === 'setup')
+const unitLabel = computed(() => {
+  if (unitCode.value.length === 0) return ''
+  if (unitNo.value > 0) return `第${unitNo.value}单元`
+  return unitTitle.value || '单元拼写'
+})
 const sourceMode = ref<'smart' | 'screen'>('smart')
 const examRecall = ref(true)
 const examDictation = ref(true)
@@ -341,6 +366,9 @@ const stepLabel = computed(() => {
   const total = screenMode.value ? words.value.length : cards.value.length
   return `${step + 1}/${Math.max(1, total)}`
 })
+const topMetaLabel = computed(() =>
+  unitCode.value.length > 0 ? `${unitLabel.value} · ${modeLabel.value}` : modeLabel.value
+)
 const wordMasked = computed(() => {
   if (revealed.value) return false
   if (screenMode.value) return true
@@ -354,6 +382,16 @@ const showPhonetic = computed(() => !wordMasked.value && activeMode.value !== 'd
 const showEnglish = computed(() => englishEnabled.value && !screenMode.value && activeMode.value !== 'dictation')
 const showSpeaker = computed(() => soundEnabled.value && activeMode.value !== 'dictation')
 const targetText = computed(() => (current.value ? displayHeadword(current.value) : ''))
+const targetSyllables = computed<string[]>(() => {
+  // 先在按单元的键盘拼写里试点；普通拼写模式保持原样。
+  if (unitCode.value.length === 0) return []
+  const word = current.value
+  if (word == null) return []
+  const spelling = word.syllables?.spelling || ''
+  if (!spelling) return []
+  const parts = splitWordSyllables(displayHeadword(word), spelling)
+  return parts.length > 1 ? parts : []
+})
 const coreKey = computed(() => {
   if (screenMode.value) return `s${index.value}`
   const card = cards.value[cardIndex.value]
@@ -365,6 +403,20 @@ const settingsOpen = ref(false)
 const soundEnabled = ref(loadSpellingSoundEnabled())
 const englishEnabled = ref(loadSpellingEnglishEnabled())
 
+function syncTitle(): void {
+  const title =
+    unitCode.value.length > 0 && lane.value === 'words'
+      ? unitNo.value > 0
+        ? `第${unitNo.value}单元 · 拼写`
+        : unitTitle.value || '单元拼写'
+      : '拼写练习'
+  try {
+    uni.setNavigationBarTitle({ title })
+  } catch (_) {
+    // ignore
+  }
+}
+
 onLoad((query: any) => {
   const requestedLane = String(query?.lane || '')
   const articleId = String(query?.article || '')
@@ -372,7 +424,19 @@ onLoad((query: any) => {
     lane.value = 'article'
     const id = articleId.length > 0 ? articleId : 'builtin:pep-g3a-2024-u1'
     void loadArticle(id)
+    return
   }
+  const unit = String(query?.unit || '').trim()
+  const count = Number(query?.count)
+  const no = Number(query?.unitNo)
+  unitCode.value = unit
+  unitCount.value = Number.isFinite(count) && count > 0 ? Math.min(100, Math.floor(count)) : 20
+  unitNo.value = Number.isFinite(no) && no > 0 ? Math.floor(no) : 0
+  unitTitle.value = String(query?.unitTitle || '').trim()
+  const auto = String(query?.auto || '').trim()
+  autoStart.value = unit.length > 0 && (auto === '1' || auto === 'true')
+  if (autoStart.value) enteringAuto.value = true
+  syncTitle()
 })
 
 async function loadArticle(id: string): Promise<void> {
@@ -431,66 +495,84 @@ async function ensureAccessibleCurrentBook(): Promise<boolean> {
   return true
 }
 
-function startWords(): void {
-  void (async () => {
-    if (busy.value) return
-    busy.value = true
-    try {
-      const zhidou = await ensureCanPlay()
-      if (zhidou == null || !zhidou.canPlay) return
-      if (!(await requireEnglishStudent())) return
-      if (!(await ensureAccessibleCurrentBook())) return
-      screenMode.value = sourceMode.value === 'screen'
-      if (screenMode.value) {
-        const screened = await screeningAPI.queue(
-          vocabStore.currentBookCode,
-          'typing',
-          vocabStore.studySettings.wordsPerGroup
-        )
-        words.value = (screened.data?.words ?? []) as unknown as TypingQueueWord[]
-        if (words.value.length === 0) {
-          uni.showToast({
-            title: screened.data?.total ? '这一本书已经筛完了' : '暂无可筛选的词',
-            icon: 'none'
-          })
-          return
-        }
-      } else {
-        const result = await typingAPI.queue({
-          source: 'smart',
-          count: vocabStore.studySettings.wordsPerGroup,
-          bookCode: vocabStore.currentBookCode,
-          mode: 'follow'
-        })
-        words.value = result.data?.words ?? []
-        if (words.value.length === 0) {
-          uni.showToast({ title: '暂无拼写词，请换一本词书', icon: 'none' })
-          return
-        }
-        cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
-        if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
-        if (cards.value.length === 0) {
-          uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
-          return
-        }
-        cardIndex.value = 0
+async function startWords(): Promise<void> {
+  if (busy.value) return
+  busy.value = true
+  try {
+    const zhidou = await ensureCanPlay()
+    if (zhidou == null || !zhidou.canPlay) return
+    if (!(await requireEnglishStudent())) return
+    if (!(await ensureAccessibleCurrentBook())) return
+    const inUnit = unitCode.value.length > 0
+    screenMode.value = !inUnit && sourceMode.value === 'screen'
+    if (inUnit) {
+      const loaded = await vocabStore.loadSessionVocabulary(
+        unitCount.value,
+        'writing',
+        'unit',
+        unitCode.value
+      )
+      words.value = loaded as unknown as TypingQueueWord[]
+      if (words.value.length === 0) {
+        uni.showToast({ title: '本单元暂无拼写词', icon: 'none' })
+        return
       }
-      index.value = 0
-      typed.value = ''
-      answered.value = false
-      isCorrect.value = false
-      correctCount.value = 0
-      typedChars.value = 0
-      correctChars.value = 0
-      startedAt = Date.now()
-      stage.value = 'practice'
-      armSelf()
-    } catch (error) {
-      uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
-    } finally {
-      busy.value = false
+      cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
+      if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
+      if (cards.value.length === 0) {
+        uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
+        return
+      }
+      cardIndex.value = 0
+    } else if (screenMode.value) {
+      const screened = await screeningAPI.queue(
+        vocabStore.currentBookCode,
+        'typing',
+        vocabStore.studySettings.wordsPerGroup
+      )
+      words.value = (screened.data?.words ?? []) as unknown as TypingQueueWord[]
+      if (words.value.length === 0) {
+        uni.showToast({
+          title: screened.data?.total ? '这一本书已经筛完了' : '暂无可筛选的词',
+          icon: 'none'
+        })
+        return
+      }
+    } else {
+      const result = await typingAPI.queue({
+        source: 'smart',
+        count: vocabStore.studySettings.wordsPerGroup,
+        bookCode: vocabStore.currentBookCode,
+        mode: 'follow'
+      })
+      words.value = result.data?.words ?? []
+      if (words.value.length === 0) {
+        uni.showToast({ title: '暂无拼写词，请换一本词书', icon: 'none' })
+        return
+      }
+      cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
+      if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
+      if (cards.value.length === 0) {
+        uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
+        return
+      }
+      cardIndex.value = 0
     }
-  })()
+    index.value = 0
+    typed.value = ''
+    answered.value = false
+    isCorrect.value = false
+    correctCount.value = 0
+    typedChars.value = 0
+    correctChars.value = 0
+    startedAt = Date.now()
+    stage.value = 'practice'
+    armSelf()
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+  } finally {
+    busy.value = false
+  }
 }
 
 function playCurrent(): void {
@@ -891,6 +973,7 @@ onShow(async () => {
   if (!(await requireEnglishStudent())) return
   preloadWordAtlasIndex()
   if (lane.value === 'article') return
+  syncTitle()
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await vocabStore.loadServerStats()
@@ -899,6 +982,12 @@ onShow(async () => {
     vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
   }
   await loadSummary()
+  if (autoStart.value) {
+    autoStart.value = false
+    void startWords().finally(() => {
+      enteringAuto.value = false
+    })
+  }
 })
 
 function errorMessage(error: unknown, fallback: string): string {
@@ -920,6 +1009,16 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .setup {
   padding: 10px 16px 48px;
+}
+
+.auto-starting {
+  padding: 100px 16px;
+  text-align: center;
+}
+
+.auto-starting-text {
+  font-size: 14px;
+  color: var(--appx-text-2, #5c5348);
 }
 
 .setup-head {

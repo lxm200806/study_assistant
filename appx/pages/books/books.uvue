@@ -9,10 +9,10 @@
     <scroll-view v-if="isNarrow" class="grade-scroll" scroll-x enable-flex :show-scrollbar="false">
       <view class="chips chips-line">
         <text
-          v-for="opt in gradeOptions"
+          v-for="opt in stageOptions"
           :key="opt"
-          :class="['chip', grade === opt ? 'on' : '']"
-          @tap="grade = opt"
+          :class="['chip', stage === opt ? 'on' : '']"
+          @tap="stage = opt"
         >{{ opt }}</text>
       </view>
     </scroll-view>
@@ -43,13 +43,13 @@
             </view>
           </view>
           <view class="filter-row">
-            <text class="filter-label">年级</text>
+            <text class="filter-label">学段</text>
             <view class="chips">
               <text
-                v-for="opt in gradeOptions"
+                v-for="opt in stageOptions"
                 :key="opt"
-                :class="['chip', grade === opt ? 'on' : '']"
-                @tap="grade = opt"
+                :class="['chip', stage === opt ? 'on' : '']"
+                @tap="stage = opt"
               >{{ opt }}</text>
             </view>
           </view>
@@ -182,31 +182,56 @@ const GROUP_DEFS: BookGroup[] = [
 const GROUP_CODES: Record<string, string[]> = {
   zhiyu: ['zhiyu-a1', 'zhiyu-a2', 'zhiyu-b1', 'zhiyu-b2', 'zhiyu-c1', 'zhiyu-c2'],
   pep: [
+    'pep-g1a-2024',
+    'pep-g1b-2025',
+    'pep-g2a-2025',
+    'pep-g2b-2026',
     'pep-g3a-2024',
     'pep-g3b-2025',
     'pep-g4a-2025',
     'pep-g4b-2026',
     'pep-g5a-2026',
-    'pep-g4b-legacy',
-    'pep-g5a-legacy',
-    'pep-g5b-legacy',
-    'pep-g6a-legacy',
-    'pep-g6b-legacy'
+    'pep-g5b-2027',
+    'pep-g6a-2027',
+    'pep-j7a-2024',
+    'pep-j7b-2025',
+    'pep-j8a-2025',
+    'pep-j8b-2026',
+    'pep-j9a-2026',
+    'pep-j9b-2027',
+    'pep-s-b1',
+    'pep-s-b2',
+    'pep-s-b3',
+    'pep-s-x1',
+    'pep-s-x2',
+    'pep-s-x3',
+    'pep-s-x4'
   ],
-  jt: ['jt-g3a-2024', 'jt-g3b-2025', 'jt-g4a-2025', 'jt-g4b', 'jt-g5a', 'jt-g5b', 'jt-g6a', 'jt-g6b'],
+  jt: [
+    'jt-g1a-2024',
+    'jt-g1b-2025',
+    'jt-g2a-2025',
+    'jt-g2b-2026',
+    'jt-g3a-2024',
+    'jt-g3b-2025',
+    'jt-g4a-2025',
+    'jt-g4b-2026',
+    'jt-g5a-2026',
+    'jt-g6a-2027'
+  ],
   mse: ['mse-ket', 'mse-pet'],
   cn: ['zhongkao', 'gaokao', 'cet4', 'cet6'],
   kew: ['kew1200', 'kew4500', 'kew7200']
 }
 
-const GRADE_ORDER = ['三年级', '四年级', '五年级', '六年级']
+const STAGE_ORDER = ['小学', '初中', '高中', '其他']
 
 const NARROW_MAX = 768
 
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
 const category = ref('全部')
-const grade = ref('全部')
+const stage = ref('全部')
 const windowWidth = ref(0)
 const windowHeight = ref(0)
 
@@ -241,20 +266,20 @@ const categoryOptions = computed(() => {
   }
   return options
 })
-const gradeOptions = computed(() => ['全部', ...GRADE_ORDER])
+const stageOptions = computed(() => ['全部', ...STAGE_ORDER])
 const currentBook = computed(() => vocabStore.getCurrentBook)
 
-function gradeOf(book: Book): string {
+function stageOf(book: Book): string {
   const level = book.level || ''
-  if (/三|g3/i.test(level) || /g3/i.test(book.code)) return '三年级'
-  if (/四|g4/i.test(level) || /g4/i.test(book.code)) return '四年级'
-  if (/五|g5/i.test(level) || /g5/i.test(book.code)) return '五年级'
-  if (/六|g6/i.test(level) || /g6/i.test(book.code)) return '六年级'
-  return ''
+  const code = book.code || ''
+  if (/^小学/.test(level) || /^(pep-g|jt-g)/.test(code)) return '小学'
+  if (/^初中/.test(level) || /^pep-j/.test(code)) return '初中'
+  if (/^高中/.test(level) || /^pep-s-/.test(code)) return '高中'
+  return '其他'
 }
 
 function matchBook(book: Book): boolean {
-  if (grade.value !== '全部' && gradeOf(book) !== grade.value) return false
+  if (stage.value !== '全部' && stageOf(book) !== stage.value) return false
   return true
 }
 

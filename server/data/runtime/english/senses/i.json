@@ -33,15 +33,34 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "（=I am）我是"
+          "zh": "（=I am）我是",
+          "en": "I'm is the usual spoken form of 'I am'."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/aɪm/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
+  },
+  "i.m. pei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝聿铭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/aɪ em peɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ice": {
     "meanings": [
@@ -451,7 +470,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌaɪ ˈdiː kɑːd/"
+      "uk": "/ˌaɪ ˈdiː kɑːd/",
+      "us": "/ˌaɪ ˈdiː kɑːrd/"
     },
     "topic": "daily",
     "level": "A2",
@@ -481,7 +501,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/aɪˈdɪə/"
+      "uk": "/aɪˈdɪə/",
+      "us": "/aɪˈdiːə/"
     },
     "topic": "thinking",
     "level": "A1",
@@ -661,7 +682,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/aɪˈdentɪfaɪ/"
+      "uk": "/aɪˈdentɪfaɪ/",
+      "us": "/aɪˈdentəfaɪ/"
     },
     "topic": "education",
     "level": "B1",
@@ -698,6 +720,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "identity card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "身份证；身份证：一种用于证明个人身份的官方文件",
+          "en": "An identity card is a card with a person's name, photograph, date of birth, and other information on it. In some countries, people are required to carry identity cards in order to prove who they are."
+        },
+        "sentences": [
+          {
+            "en": "I need to show my identity card at the entrance.",
+            "role": "basic",
+            "zh": "我需要在入口处出示我的身份证。"
+          },
+          {
+            "en": "Don't forget to bring your identity card when you travel.",
+            "role": "ext",
+            "zh": "你旅行的时候别忘了带上你的身份证。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/aɪˈdentəti kɑːd/",
+      "us": "/aɪˈdentəti kɑːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ideological": {
     "meanings": [
@@ -971,7 +1022,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈaɪdəlnəs/"
+      "uk": "/'aɪdlnəs/",
+      "us": "/ˈaɪdlnɪs/"
     },
     "topic": "daily",
     "level": "C1",
@@ -1002,7 +1054,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈaɪdli/"
+      "uk": "/ˈaɪdli/",
+      "us": "/ˈaɪdlɪ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1064,7 +1117,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪdɪl/"
+      "uk": "/ˈɪdɪl/",
+      "us": "/ˈaɪdl/"
     },
     "topic": "nature",
     "level": "C2",
@@ -1319,6 +1373,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "illegally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非法地；不法地",
+          "en": "In a way that the law says it is not allowed."
+        },
+        "sentences": [
+          {
+            "en": "He illegally parked his car on the sidewalk.",
+            "role": "basic",
+            "zh": "他非法地把车停在人行道上。"
+          },
+          {
+            "en": "They illegally hunted wild animals in the forest.",
+            "role": "ext",
+            "zh": "他们在森林里非法捕猎野生动物。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪˈliːɡəli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "illegible": {
     "meanings": [
       {
@@ -1541,7 +1623,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈluːʒən/"
+      "uk": "/ɪˈluːʒ(ə)n/",
+      "us": "/ɪˈluːʒn/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -1671,6 +1754,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "imagery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意象；图像",
+          "en": "You can refer to the descriptions in something such as a poem or song, and the pictures they create in your mind, as its imagery."
+        },
+        "sentences": [
+          {
+            "en": "The imagery in this poem is very vivid.",
+            "role": "basic",
+            "zh": "这首诗中的意象非常生动。"
+          },
+          {
+            "en": "I like the imagery of the movie.",
+            "role": "ext",
+            "zh": "我喜欢这部电影的意象。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɪmɪdʒəri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "imaginary": {
     "meanings": [
       {
@@ -1695,7 +1806,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈmædʒɪnəri/"
+      "uk": "/ɪˈmædʒɪnəri/",
+      "us": "/ɪˈmædʒɪneri/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -1942,7 +2054,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪməˈtɪəriəl/"
+      "uk": "/ˌɪməˈtɪəriəl/",
+      "us": "/ˌɪməˈtɪriəl/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -2579,7 +2692,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪmˈpɑːʃəl/"
+      "uk": "/ɪmˈpɑːʃ(ə)l/",
+      "us": "/ɪmˈpɑːrʃ(ə)l/"
     },
     "topic": "society",
     "level": "C1",
@@ -2951,7 +3065,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪmˈpɪəriəlɪzəm/"
+      "uk": "/ɪmˈpɪəriəlɪzəm/",
+      "us": "/ɪmˈpɪriəlɪzəm/"
     },
     "topic": "history",
     "level": "C1",
@@ -3295,7 +3410,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪmplɪmenˈteɪʃn/"
+      "uk": "/ˌɪmplɪmen'teɪʃn/",
+      "us": "/ˌɪmplɪmənˈteʃən/"
     },
     "topic": "work",
     "level": "B2",
@@ -3552,6 +3668,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "importantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重要的是；重大地",
+          "en": "Used to emphasize a significant point or matter."
+        },
+        "sentences": [
+          {
+            "en": "I need to study hard, importantly, I should find a good method.",
+            "role": "basic",
+            "zh": "我需要努力学习，重要的是，我应该找到一个好方法。"
+          },
+          {
+            "en": "We should exercise regularly, importantly, keep a balanced diet.",
+            "role": "ext",
+            "zh": "我们应该经常锻炼，重要的是，保持均衡饮食。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪmˈpɔːt(ə)ntli/",
+      "us": "/ɪmˈpɔːrt(ə)ntli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "importation": {
     "meanings": [
@@ -3895,6 +4040,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "impressionism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印象主义；印象派"
+        },
+        "sentences": [
+          {
+            "en": "I like impressionism because it has a unique style.",
+            "role": "basic",
+            "zh": "我喜欢印象主义，因为它有一种独特的风格。"
+          },
+          {
+            "en": "Impressionism was very influential in the art world.",
+            "role": "ext",
+            "zh": "印象主义在艺术界非常有影响力。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪmˈpreʃənɪzm/",
+      "us": "/ɪmˈpreʃənɪzəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "impressive": {
     "meanings": [
@@ -4267,6 +4440,117 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "in a hurry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匆忙"
+        },
+        "sentences": [
+          {
+            "en": "I'm in a hurry to catch the bus.",
+            "role": "basic",
+            "zh": "我急着赶公共汽车。"
+          },
+          {
+            "en": "He left in a hurry without saying goodbye.",
+            "role": "ext",
+            "zh": "他没说再见就匆匆离开了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ə ˈhʌri/",
+      "us": "/ɪn ə ˈhɜːri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in a league of one's own": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无出其右；一枝独秀"
+        },
+        "sentences": [
+          {
+            "en": "When it comes to singing, she is in a league of her own.",
+            "role": "basic",
+            "zh": "在唱歌方面，她是独一无二的。"
+          },
+          {
+            "en": "As for cooking, my grandma is in a league of her own.",
+            "role": "ext",
+            "zh": "说到烹饪，我奶奶是自成一派的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ə liːɡ əv wʌnz əʊn/",
+      "us": "/ɪn ə liːɡ əv wʌnz oʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in a manner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用…的方式；以…的举止"
+        },
+        "sentences": [
+          {
+            "en": "He answered the question in a manner that made everyone laugh.",
+            "role": "basic",
+            "zh": "他以一种让所有人都发笑的方式回答了这个问题。"
+          },
+          {
+            "en": "She walks in a manner as if she is dancing.",
+            "role": "ext",
+            "zh": "她走路的样子就好像在跳舞。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ə ˈmænə(r)/",
+      "us": "/ɪn ə ˈmænər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in addition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "此外；另外"
+        },
+        "sentences": [
+          {
+            "en": "I like reading books. In addition, I also enjoy listening to music.",
+            "role": "basic",
+            "zh": "我喜欢读书。此外，我也喜欢听音乐。"
+          },
+          {
+            "en": "She is good at painting. In addition, she can play the piano very well.",
+            "role": "ext",
+            "zh": "她擅长绘画。此外，她钢琴弹得很好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn əˈdɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "in advance": {
     "meanings": [
       {
@@ -4298,6 +4582,61 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "in case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "万一；以防"
+        },
+        "sentences": [
+          {
+            "en": "I'll take an umbrella in case it rains.",
+            "role": "basic",
+            "zh": "我会带把伞，以防下雨。"
+          },
+          {
+            "en": "You should bring some snacks in case you get hungry.",
+            "role": "ext",
+            "zh": "你应该带些零食，以防你饿了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn keɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in charge of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "负责；主管"
+        },
+        "sentences": [
+          {
+            "en": "I am in charge of the party preparations.",
+            "role": "basic",
+            "zh": "我负责聚会的准备工作。"
+          },
+          {
+            "en": "He is in charge of the project.",
+            "role": "ext",
+            "zh": "他负责这个项目。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈtʃɑːdʒ əv/",
+      "us": "/ɪn ˈtʃɑːrdʒ əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "in class": {
     "meanings": [
       {
@@ -4322,11 +4661,123 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪn klɑːs/"
+      "uk": "/ɪn klɑːs/",
+      "us": "/ɪn klæs/"
     },
     "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g3b-2025"
+  },
+  "in closing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后；在结束前"
+        },
+        "sentences": [
+          {
+            "en": "Well, in closing, I just want to say thank you.",
+            "role": "basic",
+            "zh": "嗯，最后，我只想说声谢谢。"
+          },
+          {
+            "en": "In the meeting, in closing, he mentioned the next step.",
+            "role": "ext",
+            "zh": "在会议上，最后，他提到了下一步计划。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈkləʊzɪŋ/",
+      "us": "/ɪn ˈkloʊzɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in danger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面临危险"
+        },
+        "sentences": [
+          {
+            "en": "The animals in danger need our protection.",
+            "role": "basic",
+            "zh": "处于危险中的动物需要我们的保护。"
+          },
+          {
+            "en": "Many old buildings are in danger of collapsing.",
+            "role": "ext",
+            "zh": "许多古老的建筑有倒塌的危险。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈdeɪndʒə(r)/",
+      "us": "/ɪn ˈdeɪndʒər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in despair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝望地；失望地"
+        },
+        "sentences": [
+          {
+            "en": "He threw his hands up in despair.",
+            "role": "basic",
+            "zh": "他绝望地举起双手。"
+          },
+          {
+            "en": "She looked at the mess in despair.",
+            "role": "ext",
+            "zh": "她绝望地看着这一团糟。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn dɪˈspeə(r)/",
+      "us": "/ɪn dɪˈsper/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in fact": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事实上"
+        },
+        "sentences": [
+          {
+            "en": "I don't like him, in fact, I can't stand him.",
+            "role": "basic",
+            "zh": "我不喜欢他，事实上，我无法忍受他。"
+          },
+          {
+            "en": "She said she was busy, in fact, she just didn't want to come.",
+            "role": "ext",
+            "zh": "她说她很忙，事实上，她只是不想来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn fækt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "in front of": {
     "meanings": [
@@ -4352,6 +4803,197 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "in future": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "今后；往后"
+        },
+        "sentences": [
+          {
+            "en": "I will study harder in future.",
+            "role": "basic",
+            "zh": "我将来会更努力学习。"
+          },
+          {
+            "en": "You should be more careful in future.",
+            "role": "ext",
+            "zh": "你将来应该更小心。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈfjuːtʃə(r)/",
+      "us": "/ɪn ˈfjuːtʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in general": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常；一般情况下；普遍地，总的说来"
+        },
+        "sentences": [
+          {
+            "en": "I like fruits in general, but I don't like durian.",
+            "role": "basic",
+            "zh": "一般来说我喜欢水果，但我不喜欢榴莲。"
+          },
+          {
+            "en": "In general, people prefer sunny days.",
+            "role": "ext",
+            "zh": "一般来说，人们更喜欢晴天。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈdʒenrəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在手中；在进行中"
+        },
+        "sentences": [
+          {
+            "en": "I have some money in hand.",
+            "role": "basic",
+            "zh": "我手头有一些钱。"
+          },
+          {
+            "en": "We still have a lot of work in hand.",
+            "role": "ext",
+            "zh": "我们手头还有很多工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn hænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in high spirits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兴高采烈；情绪高涨"
+        },
+        "sentences": [
+          {
+            "en": "I'm in high spirits today because I got a promotion.",
+            "role": "basic",
+            "zh": "我今天情绪高涨，因为我升职了。"
+          },
+          {
+            "en": "She was in high spirits after winning the game.",
+            "role": "ext",
+            "zh": "她赢得比赛后情绪高涨。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn haɪ ˈspɪrɪts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in low spirits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情绪低落；情绪低落：感到不快乐"
+        },
+        "sentences": [
+          {
+            "en": "I'm in low spirits today because I failed my exam.",
+            "role": "basic",
+            "zh": "我今天情绪低落，因为我考试不及格。"
+          },
+          {
+            "en": "She has been in low spirits since she lost her job.",
+            "role": "ext",
+            "zh": "自从她失业后就一直情绪低落。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ləʊ ˈspɪrɪts/",
+      "us": "/ɪn loʊ ˈspɪrɪts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in memory of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作为对......的纪念"
+        },
+        "sentences": [
+          {
+            "en": "We planted a tree in memory of my grandfather.",
+            "role": "basic",
+            "zh": "我们种了一棵树以纪念我的祖父。"
+          },
+          {
+            "en": "They built a statue in memory of the hero.",
+            "role": "ext",
+            "zh": "他们建了一座雕像以纪念这位英雄。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈmeməri əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in need": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "需要（的时候）"
+        },
+        "sentences": [
+          {
+            "en": "There are many people in need in this area.",
+            "role": "basic",
+            "zh": "这个地区有很多贫困（需要帮助）的人。"
+          },
+          {
+            "en": "We should help those in need.",
+            "role": "ext",
+            "zh": "我们应该帮助那些需要帮助的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn niːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "in order to": {
     "meanings": [
       {
@@ -4376,11 +5018,578 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪn ˈɔːdə(r) tuː/"
+      "uk": "/ɪn ˈɔːdə(r) tuː/",
+      "us": "/ɪn ˈɔːrdər tuː/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "in other words": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "换句话说；换句话说：用于引出一个陈述"
+        },
+        "sentences": [
+          {
+            "en": "I don't like that place, in other words, I won't go there again.",
+            "role": "basic",
+            "zh": "我不喜欢那个地方，换句话说，我不会再去那里了。"
+          },
+          {
+            "en": "He is always late, in other words, he has no sense of time.",
+            "role": "ext",
+            "zh": "他总是迟到，换句话说，他没有时间观念。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈʌðə wɜːdz/",
+      "us": "/ɪn ˈʌðər wɜːrdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in part": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某种程度上；部分地"
+        },
+        "sentences": [
+          {
+            "en": "I like this city in part because of its friendly people.",
+            "role": "basic",
+            "zh": "我喜欢这个城市，部分原因是这里的人很友好。"
+          },
+          {
+            "en": "The accident happened in part due to the bad weather.",
+            "role": "ext",
+            "zh": "事故的发生部分是由于恶劣的天气。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn pɑːt/",
+      "us": "/ɪn pɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in particular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤其；特别"
+        },
+        "sentences": [
+          {
+            "en": "I like all the fruits, but in particular, I love strawberries.",
+            "role": "basic",
+            "zh": "我喜欢所有的水果，但尤其喜欢草莓。"
+          },
+          {
+            "en": "There are many beautiful places in this city. In particular, the park near my home is very charming.",
+            "role": "ext",
+            "zh": "这个城市有很多美丽的地方。尤其是我家附近的公园非常迷人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn pəˈtɪkjələ(r)/",
+      "us": "/ɪn pərˈtɪkjələr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in person": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲自；当面"
+        },
+        "sentences": [
+          {
+            "en": "I want to meet you in person.",
+            "role": "basic",
+            "zh": "我想要亲自见你。"
+          },
+          {
+            "en": "He will come in person to pick up the package.",
+            "role": "ext",
+            "zh": "他会亲自来取包裹。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ˈpɜːs(ə)n/",
+      "us": "/ɪn ˈpɜːrs(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in response to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…做出反应；作为回应：作为对某事物或某情况的回应或反应"
+        },
+        "sentences": [
+          {
+            "en": "I bought her some flowers in response to her kindness.",
+            "role": "basic",
+            "zh": "我买了些花给她以回应她的善意。"
+          },
+          {
+            "en": "He sent a thank-you note in response to the gift.",
+            "role": "ext",
+            "zh": "他寄了一封感谢信以回应那份礼物。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn rɪˈspɒns tuː/",
+      "us": "/ɪn rɪˈspɑːns tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in return": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作为报答；作为回报：作为对某事的回应或交换"
+        },
+        "sentences": [
+          {
+            "en": "I gave her a book in return for her help.",
+            "role": "basic",
+            "zh": "我给了她一本书以回报她的帮助。"
+          },
+          {
+            "en": "He helped me fix my bike, and I bought him a drink in return.",
+            "role": "ext",
+            "zh": "他帮我修了自行车，作为回报我给他买了一杯饮料。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn rɪˈtɜːn/",
+      "us": "/ɪn rɪˈtɜːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in ruins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成为废墟地；破败不堪"
+        },
+        "sentences": [
+          {
+            "en": "The old building in ruins is very dangerous.",
+            "role": "basic",
+            "zh": "那座成为废墟的旧建筑非常危险。"
+          },
+          {
+            "en": "After the earthquake, many houses in ruins can be seen everywhere.",
+            "role": "ext",
+            "zh": "地震之后，到处都能看到许多成为废墟的房屋。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈruːɪnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb's case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "就某人的情况而言"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈsʌmbədiːz keɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康；在外形上"
+        },
+        "sentences": [
+          {
+            "en": "I exercise every day to keep in shape.",
+            "role": "basic",
+            "zh": "我每天锻炼以保持身材。"
+          },
+          {
+            "en": "He is trying hard to get in shape for the summer.",
+            "role": "ext",
+            "zh": "他正在努力健身以迎接夏天。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ʃeɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休克；震惊"
+        },
+        "sentences": [
+          {
+            "en": "I was in shock when I heard the bad news.",
+            "role": "basic",
+            "zh": "当我听到这个坏消息时，我震惊了。"
+          },
+          {
+            "en": "She looked in shock after seeing the accident.",
+            "role": "ext",
+            "zh": "看到事故后，她看起来很震惊。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ʃɒk/",
+      "us": "/ɪn ʃɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in spite of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不顾；不管"
+        },
+        "sentences": [
+          {
+            "en": "I had a great time in spite of the bad weather.",
+            "role": "basic",
+            "zh": "尽管天气不好，我还是玩得很开心。"
+          },
+          {
+            "en": "He passed the exam in spite of not studying much.",
+            "role": "ext",
+            "zh": "尽管没有努力学习，他还是通过了考试。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn spaɪt əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in summary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总的来说；总之：在一篇写作或演讲中以简洁的陈述方式表达最重要的信息"
+        },
+        "sentences": [
+          {
+            "en": "We had a great time at the party. In summary, it was really fun.",
+            "role": "basic",
+            "zh": "我们在聚会上玩得很开心。总之，真的很有趣。"
+          },
+          {
+            "en": "He told me many things about his work. In summary, he is very busy.",
+            "role": "ext",
+            "zh": "他跟我讲了很多关于他工作的事情。总的来说，他非常忙。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈsʌməri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in tears": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流着泪；流泪：眼泪从眼睛中流出"
+        },
+        "sentences": [
+          {
+            "en": "She was in tears when she heard the bad news.",
+            "role": "basic",
+            "zh": "当她听到这个坏消息时，她哭了。"
+          },
+          {
+            "en": "The little girl was in tears because she lost her doll.",
+            "role": "ext",
+            "zh": "这个小女孩因为丢了她的洋娃娃而哭了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn tɪəz/",
+      "us": "/ɪn tɪrz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in that case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果是那样的话；在那种情况下"
+        },
+        "sentences": [
+          {
+            "en": "I don't have enough money for the movie. In that case, we can go for a walk instead.",
+            "role": "basic",
+            "zh": "我没有足够的钱看电影。那样的话，我们可以改为去散步。"
+          },
+          {
+            "en": "You don't like coffee? In that case, I'll make you some tea.",
+            "role": "ext",
+            "zh": "你不喜欢咖啡？那样的话，我给你泡点茶。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ðæt keɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the end": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后；终究"
+        },
+        "sentences": [
+          {
+            "en": "I tried many ways to solve the problem, in the end, I found a simple solution.",
+            "role": "basic",
+            "zh": "我尝试了很多方法来解决这个问题，最后，我找到了一个简单的解决方案。"
+          },
+          {
+            "en": "He searched everywhere for his keys, in the end, they were in his pocket all along.",
+            "role": "ext",
+            "zh": "他到处找他的钥匙，最后，钥匙一直在他的口袋里。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ði end/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the future": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将来"
+        },
+        "sentences": [
+          {
+            "en": "I hope in the future I can travel around the world.",
+            "role": "basic",
+            "zh": "我希望将来我能环游世界。"
+          },
+          {
+            "en": "Maybe in the future we will have more free time.",
+            "role": "ext",
+            "zh": "也许将来我们会有更多的空闲时间。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ðə ˈfjuːtʃə(r)/",
+      "us": "/ɪn ðə ˈfjuːtʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the hope of doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望做某事"
+        },
+        "sentences": [
+          {
+            "en": "I study hard in the hope of getting a good grade.",
+            "role": "basic",
+            "zh": "我努力学习，希望能取得好成绩。"
+          },
+          {
+            "en": "He exercises every day in the hope of losing weight.",
+            "role": "ext",
+            "zh": "他每天锻炼，希望能减肥。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ðə həʊp əv ˈduːɪŋ ˈsʌmθɪŋ/",
+      "us": "/ɪn ðə hoʊp əv ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the middle of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…中间"
+        },
+        "sentences": [
+          {
+            "en": "I saw a cat in the middle of the road.",
+            "role": "basic",
+            "zh": "我看到一只猫在路中间。"
+          },
+          {
+            "en": "There is a big tree in the middle of the garden.",
+            "role": "ext",
+            "zh": "花园中间有一棵大树。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ðə ˈmɪd(ə)l əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the open air": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露天；在户外"
+        },
+        "sentences": [
+          {
+            "en": "I like to have dinner in the open air.",
+            "role": "basic",
+            "zh": "我喜欢在户外吃晚餐。"
+          },
+          {
+            "en": "They often play games in the open air.",
+            "role": "ext",
+            "zh": "他们经常在户外玩游戏。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn ði ˈəʊpən eə(r)/",
+      "us": "/ɪn ði ˈoʊpən er/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in the sun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在阳光下；在太阳下：指的是在太阳光下的位置或状态"
+        },
+        "sentences": [
+          {
+            "en": "I like to lie in the sun.",
+            "role": "basic",
+            "zh": "我喜欢躺在阳光下。"
+          },
+          {
+            "en": "The cat likes to sleep in the sun.",
+            "role": "ext",
+            "zh": "这只猫喜欢在阳光下睡觉。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ðə sʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in this sense": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从这个意义上；在这个意义上：用于表示某个解释或观点是针对特定情境或含义的"
+        },
+        "sentences": [
+          {
+            "en": "I'm not a good cook, in this sense, I can't make fancy dishes.",
+            "role": "basic",
+            "zh": "我不是个好厨师，从这个意义上说，我做不出精致的菜肴。"
+          },
+          {
+            "en": "He doesn't like big cities. in this sense, he prefers the countryside.",
+            "role": "ext",
+            "zh": "他不喜欢大城市。从这个意义上讲，他更喜欢乡村。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ðɪs sens/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "in time": {
     "meanings": [
@@ -4405,6 +5614,49 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "in turn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "依次；轮流"
+        },
+        "sentences": [
+          {
+            "en": "We should respect others, and in turn we will be respected.",
+            "role": "basic",
+            "zh": "我们应该尊重他人，反过来我们也会被尊重。"
+          },
+          {
+            "en": "You help me, and in turn I will help you some day.",
+            "role": "ext",
+            "zh": "你帮助我，将来有一天我也会反过来帮助你。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪn tɜːn/",
+      "us": "/ɪn tɜːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in wonder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊奇地"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪn ˈwʌndər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "in-store": {
     "meanings": [
@@ -4798,7 +6050,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnəˈtenʃən/"
+      "uk": "/ˌɪnəˈtenʃn/",
+      "us": "/ˌɪnəˈtenʃən/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -4828,7 +6081,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈnɔːɡjərəl/"
+      "uk": "/ɪˈnɔ:gjərəl/",
+      "us": "/ɪnˈɔɡjərəl/"
     },
     "topic": "society",
     "level": "B2",
@@ -5702,7 +6956,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnkəmˌpætəˈbɪləti/"
+      "uk": "/ˌɪnkəmˌpætə'bɪlətɪ/",
+      "us": "/ˌɪnkəmˌpætəˈbɪlɪti/"
     },
     "topic": "science",
     "level": "B2",
@@ -6351,7 +7606,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdetɪdnəs/"
+      "uk": "/ɪn'detɪdnəs/",
+      "us": "/ɪnˈdetɪdnɪs/"
     },
     "topic": "economy",
     "level": "C1",
@@ -6442,7 +7698,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdemnɪfaɪ/"
+      "uk": "/ɪnˈdemnɪfaɪ/",
+      "us": "/ɪnˈdemnəˌfaɪ/"
     },
     "topic": "society",
     "level": "C2",
@@ -7169,12 +8426,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪndɪˈvɪdʒuəl/"
+      "uk": "/ˌɪndɪˈvɪdʒuəl/",
+      "us": "/ˌɪndəˈvɪdʒuəl/"
     },
     "topic": "education",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "indonesia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印度尼西亚；印尼"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Indonesia next year.",
+            "role": "basic",
+            "zh": "我想明年去印度尼西亚旅游。"
+          },
+          {
+            "en": "My friend is from Indonesia.",
+            "role": "ext",
+            "zh": "我的朋友来自印度尼西亚。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌɪndəˈniːʒə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "indoor": {
     "meanings": [
@@ -7326,7 +8611,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdʌkt/"
+      "uk": "/ɪnˈdʌkt/",
+      "us": "/ɪn'dʌkt/"
     },
     "topic": "society",
     "level": "B2",
@@ -7574,7 +8860,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnɪˈfɪʃənsi/"
+      "uk": "/ˌɪnɪ'fɪʃntənsɪ/",
+      "us": "/ɪnəˈfɪʃənsɪ/"
     },
     "topic": "work",
     "level": "C1",
@@ -7727,7 +9014,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈevɪtəbl/"
+      "uk": "/ɪnˈevɪtəb(ə)l/",
+      "us": "/ɪnˈevətəbl/"
     },
     "topic": "society",
     "level": "B2",
@@ -7943,7 +9231,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪnfəntri/"
+      "uk": "/'ɪnfəntri/",
+      "us": "/ˈɪnfəntri/"
     },
     "topic": "society",
     "level": "B2",
@@ -7973,7 +9262,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˌfætʃuˈeɪʃn/"
+      "uk": "/ɪnˌfætʃuˈeɪʃn/",
+      "us": "/ɪˌfætʃuˈeɪʃən/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -8333,7 +9623,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnfɪnɪˈtesɪməl/"
+      "uk": "/ˌɪnfɪnɪˈtesɪml/",
+      "us": "/ˌɪnfɪnɪˈtesəməl/"
     },
     "topic": "science",
     "level": "C2",
@@ -8733,7 +10024,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈfɔːm/"
+      "uk": "/ɪnˈfɔːm/",
+      "us": "/ɪnˈfɔːrm/"
     },
     "topic": "daily",
     "level": "B1",
@@ -8796,7 +10088,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnfəˈmeɪʃn/"
+      "uk": "/ˌɪnfəˈmeɪʃ(ə)n/",
+      "us": "/ˌɪnfərˈmeɪʃ(ə)n/"
     },
     "topic": "education",
     "level": "A2",
@@ -8920,12 +10213,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈfjʊərieɪt/"
+      "uk": "/ɪnˈfjʊərieɪt/",
+      "us": "/ɪnˈfjʊrieɪt/"
     },
     "topic": "emotion",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "inga falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印加瀑布"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɪŋɡə ˈfɔːlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ingenious": {
     "meanings": [
@@ -8982,7 +10291,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪndʒəˈnjuːəti/"
+      "uk": "/ˌɪndʒəˈnjuːəti/",
+      "us": "/ˌɪndʒəˈnuːəti/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -9043,7 +10353,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪŋɡət/"
+      "uk": "/ˈɪŋgət/",
+      "us": "/ˈɪŋɡət/"
     },
     "topic": "technology",
     "level": "C2",
@@ -9226,7 +10537,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈherənt/"
+      "uk": "/ɪnˈherənt/",
+      "us": "/ɪnˈhɪrənt/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -9534,7 +10846,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdʒʌŋkʃn/"
+      "uk": "/ɪnˈdʒʌŋkʃn/",
+      "us": "/ɪnˈdʒʌŋkʃən/"
     },
     "topic": "society",
     "level": "C1",
@@ -9572,6 +10885,49 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "injured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受伤的；受损害的",
+          "en": "An injured person or animal has physical damage to part of their body, usually as a result of an accident or fighting."
+        },
+        "sentences": [
+          {
+            "en": "I hope I don't injure myself during the game.",
+            "role": "basic",
+            "zh": "我希望我在比赛期间不要伤到自己。"
+          },
+          {
+            "en": "Be careful not to injure your eyes.",
+            "role": "ext",
+            "zh": "小心不要伤到你的眼睛。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "损害；伤害"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "伤者；伤员（the injured）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɪndʒəd/",
+      "us": "/ˈɪndʒərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "injury": {
     "meanings": [
@@ -9865,6 +11221,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "inner mongolia autonomous region": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "内蒙古自治区；内蒙古自治区是中华人民共和国的一个自治区"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Inner Mongolia Autonomous Region.",
+            "role": "basic",
+            "zh": "我真的很想去参观内蒙古自治区。"
+          },
+          {
+            "en": "My friend is from Inner Mongolia Autonomous Region.",
+            "role": "ext",
+            "zh": "我的朋友来自内蒙古自治区。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɪnə mɒŋˈɡəʊliə ɔːˈtɒnəməs ˈriːdʒən/",
+      "us": "/ˈɪnər mɑːŋˈɡoʊliə ɔːˈtɑːnəməs ˈriːdʒən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "innocence": {
     "meanings": [
@@ -10572,7 +11956,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪnsɪɡˈnɪfɪkənt/"
+      "uk": "/ˌɪnsɪɡˈnɪfɪkənt/",
+      "us": "/ˌɪnsɪɡˈnɪfəkənt/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -10640,6 +12025,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "insist on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持；坚决要求"
+        },
+        "sentences": [
+          {
+            "en": "He insist on going to the park.",
+            "role": "basic",
+            "zh": "他坚持要去公园。"
+          },
+          {
+            "en": "My mother insist on my wearing warm clothes.",
+            "role": "ext",
+            "zh": "我妈妈坚持让我穿暖和的衣服。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪnˈsɪst ɒn/",
+      "us": "/ɪnˈsɪst ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "insistent": {
     "meanings": [
@@ -10945,6 +12358,41 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "inspiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鼓舞的；激励的",
+          "en": "Something or someone that is inspiring is exciting and makes you feel strongly interested and enthusiastic..."
+        },
+        "sentences": [
+          {
+            "en": "His story is inspiring.",
+            "role": "basic",
+            "zh": "他的故事很鼓舞人心。"
+          },
+          {
+            "en": "I find this movie inspiring.",
+            "role": "ext",
+            "zh": "我觉得这部电影很鼓舞人。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "鼓舞；激励"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪnˈspaɪərɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "instability": {
     "meanings": [
@@ -11761,7 +13209,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪnsjuleɪt/"
+      "uk": "/ˈɪnsjuleɪt/",
+      "us": "/ˈɪnsəleɪt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -12110,6 +13559,41 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "integrated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "综合的；整合的",
+          "en": "An integrated institution is intended for use by all races or religious groups."
+        },
+        "sentences": [
+          {
+            "en": "We should integrate different ideas.",
+            "role": "basic",
+            "zh": "我们应该整合不同的想法。"
+          },
+          {
+            "en": "They try to integrate new members into the team.",
+            "role": "ext",
+            "zh": "他们试图把新成员融入团队。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "整合；结合"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɪntɪɡreɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "integration": {
     "meanings": [
@@ -12660,7 +14144,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntərˈækt/"
+      "uk": "/ˌɪntəˈækt/",
+      "us": "/ˌɪntərˈækt/"
     },
     "topic": "society",
     "level": "B2",
@@ -12751,7 +14236,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈsept/"
+      "uk": "/ˌɪntəˈsept/",
+      "us": "/ˌɪntərˈsept/"
     },
     "topic": "society",
     "level": "B2",
@@ -12926,7 +14412,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntrəst ˈfriː/"
+      "uk": "/ˌɪntrɪstˈfri:/",
+      "us": "/ˌɪntrɪstˈfri/"
     },
     "topic": "economy",
     "level": "B2",
@@ -12963,6 +14450,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "interested in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…感兴趣"
+        },
+        "sentences": [
+          {
+            "en": "I am interested in reading books.",
+            "role": "basic",
+            "zh": "我对读书感兴趣。"
+          },
+          {
+            "en": "He is interested in playing basketball.",
+            "role": "ext",
+            "zh": "他对打篮球感兴趣。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɪntrəstɪd ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "interesting": {
     "meanings": [
       {
@@ -12994,6 +14508,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "interestingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有趣地"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɪntrɪstɪŋli/",
+      "us": "/ˈɪntrəstɪŋli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "interface": {
     "meanings": [
       {
@@ -13018,7 +14548,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪntəfeɪs/"
+      "uk": "/ˈɪntəfeɪs/",
+      "us": "/ˈɪntərfeɪs/"
     },
     "topic": "technology",
     "level": "B2",
@@ -13176,7 +14707,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈmiːdiəri/"
+      "uk": "/ˌɪntəˈmiːdiəri/",
+      "us": "/ˌɪntərˈmiːdieri/"
     },
     "topic": "society",
     "level": "B2",
@@ -13207,7 +14739,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈmiːdiət/"
+      "uk": "/ˌɪntəˈmiːdiət/",
+      "us": "/ˌɪntərˈmiːdiət/"
     },
     "topic": "education",
     "level": "B1",
@@ -13238,7 +14771,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈmɪtənt/"
+      "uk": "/ˌɪntəˈmɪtənt/",
+      "us": "/ˌɪntərˈmɪtənt/"
     },
     "topic": "daily",
     "level": "C1",
@@ -13269,7 +14803,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪntɜːn/"
+      "uk": "/ˈɪntɜːn/",
+      "us": "/ˈɪntɜːrn/"
     },
     "topic": "work",
     "level": "B1",
@@ -13300,7 +14835,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈtɜːnəl/"
+      "uk": "/ɪnˈtɜːn(ə)l/",
+      "us": "/ɪnˈtɜːrn(ə)l/"
     },
     "topic": "health",
     "level": "B1",
@@ -13331,7 +14867,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈnæʃnəl/"
+      "uk": "/ˌɪntəˈnæʃnəl/",
+      "us": "/ˌɪntərˈnæʃnəl/"
     },
     "topic": "society",
     "level": "A2",
@@ -13362,7 +14899,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪntənet/"
+      "uk": "/ˈɪntənet/",
+      "us": "/ˈɪntərnet/"
     },
     "topic": "technology",
     "level": "A1",
@@ -13703,7 +15241,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈsekt/"
+      "uk": "/ˌɪntəˈsekt/",
+      "us": "/ˌɪntərˈsekt/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -13828,7 +15367,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪntəvəl/"
+      "uk": "/ˈɪntəv(ə)l/",
+      "us": "/ˈɪntərv(ə)l/"
     },
     "topic": "daily",
     "level": "B2",
@@ -13859,7 +15399,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntəˈviːn/"
+      "uk": "/ˌɪntəˈviːn/",
+      "us": "/ˌɪntərˈviːn/"
     },
     "topic": "society",
     "level": "C1",
@@ -14637,7 +16178,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɪntjuˈɪʃn/"
+      "uk": "/ˌɪntjuˈɪʃ(ə)n/",
+      "us": "/ˌɪntuˈɪʃ(ə)n/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -15109,7 +16651,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɪnvəntri/"
+      "uk": "/ˈɪnvəntri/",
+      "us": "/ˈɪnvəntɔːri/"
     },
     "topic": "economy",
     "level": "B2",
@@ -15528,6 +17071,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɪnˈvaɪt jər frendz tu jər ˈpɑːti/",
+      "us": "/ɪnˈvaɪt jər frendz tu jər ˈpɑrti/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -15795,12 +17342,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈaɪələnd/"
+      "uk": "/ˈaɪələnd/",
+      "us": "/ˈaɪərlənd/"
     },
     "topic": "society",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "irene": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾琳"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/aɪˈriːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "irish": {
     "meanings": [
@@ -16229,7 +17793,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈrevəkəbl/"
+      "uk": "/ɪˈrevəkəbl/",
+      "us": "/ɪˈrevəkəbəl/"
     },
     "topic": "government",
     "level": "C2",
@@ -16435,6 +18000,78 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "isaac asimov": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾萨克·阿西莫夫（当代美国著名小说家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like the science fiction works written by Isaac Asimov.",
+            "role": "basic",
+            "zh": "我真的很喜欢艾萨克·阿西莫夫写的科幻作品。"
+          },
+          {
+            "en": "Isaac Asimov is a very famous science - fiction writer.",
+            "role": "ext",
+            "zh": "艾萨克·阿西莫夫是一位非常著名的科幻作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈaɪzək ˈæzɪmɒf/",
+      "us": "/ˈaɪzək ˈæzɪmɑːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "isaac newton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾萨克·牛顿（英国科学家）；艾萨克·牛顿（英国物理学家和数学家以及天文学家）"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Isaac Newton yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于艾萨克·牛顿的书。"
+          },
+          {
+            "en": "My teacher told us a story of Isaac Newton.",
+            "role": "ext",
+            "zh": "我的老师给我们讲了一个艾萨克·牛顿的故事。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈaɪzək ˈnjuːtən/",
+      "us": "/ˈaɪzək ˈnuːtən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "isambard brunel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伊桑巴德·布鲁内尔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɪzəmbɑːd bruːˈnel/",
+      "us": "/ˈɪzəmbɑːrd bruːˈnel/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "islam": {
     "meanings": [
       {
@@ -16533,12 +18170,17 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "不是"
+          "zh": "不是",
+          "en": "Isn't is the usual spoken form of 'is not'."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɪz(ə)nt/",
+      "us": "/ˈɪzənt/"
+    },
     "topic": "uncategorized",
     "level": "A2",
     "origin": "seed:jt-g5a"
@@ -16721,12 +18363,16 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "（=it is）它是"
+          "zh": "（=it is）它是",
+          "en": "It's is the usual spoken form of 'it is'."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/ɪts/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -16929,6 +18575,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "iv needle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "静脉注射针；静脉针"
+        },
+        "sentences": [
+          {
+            "en": "The nurse inserted the IV needle carefully.",
+            "role": "basic",
+            "zh": "护士小心地插入静脉注射针头。"
+          },
+          {
+            "en": "I'm a bit scared of the IV needle.",
+            "role": "ext",
+            "zh": "我有点害怕静脉注射针头。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌaɪ ˈviː ˈniːd(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ivory": {
     "meanings": [

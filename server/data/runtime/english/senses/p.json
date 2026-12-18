@@ -1,4 +1,31 @@
 {
+  "p.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午"
+        },
+        "sentences": [
+          {
+            "en": "I have a meeting at 3 p.m.",
+            "role": "basic",
+            "zh": "我下午3点有个会议。"
+          },
+          {
+            "en": "The store closes at 6 p.m.",
+            "role": "ext",
+            "zh": "商店下午6点关门。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌpiː ˈem/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "p.m.": {
     "meanings": [
       {
@@ -154,6 +181,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "pack up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打包；收拾",
+          "en": "If you pack up or if you pack up your things, you put your possessions or the things you have been using in a case or bag, because you are leaving."
+        },
+        "sentences": [
+          {
+            "en": "Let's pack up our things and go.",
+            "role": "basic",
+            "zh": "让我们收拾好东西然后走。"
+          },
+          {
+            "en": "I need to pack up my clothes for the trip.",
+            "role": "ext",
+            "zh": "我需要为旅行收拾我的衣服。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pæk ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "package": {
     "meanings": [
       {
@@ -184,6 +239,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "package tour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "包价旅游；跟团游"
+        },
+        "sentences": [
+          {
+            "en": "I prefer a package tour because it's more convenient.",
+            "role": "basic",
+            "zh": "我更喜欢跟团游，因为它更方便。"
+          },
+          {
+            "en": "A package tour usually includes accommodation and transportation.",
+            "role": "ext",
+            "zh": "跟团游通常包括住宿和交通。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpækɪdʒ tʊə(r)/",
+      "us": "/ˈpækɪdʒ tʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "packaging": {
     "meanings": [
@@ -487,7 +570,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpeɪnkɪlə/"
+      "uk": "/ˈpeɪnkɪlə(r)/",
+      "us": "/ˈpeɪnkɪlər/"
     },
     "topic": "health",
     "level": "B1",
@@ -704,7 +788,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈdʒɑːməz/"
+      "uk": "/pəˈdʒɑːməz/",
+      "us": "/pəˈdʒæməz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1041,11 +1126,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpænəˈsiːə/"
+      "uk": "/ˌpænəˈsi:ə/",
+      "us": "/ˌpænəˈsiə/"
     },
     "topic": "uncategorized",
     "level": "C2",
     "origin": "word-atlas"
+  },
+  "panama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴拿马；巴拿马（位于拉丁美洲）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Panama.",
+            "role": "basic",
+            "zh": "我想去巴拿马。"
+          },
+          {
+            "en": "Have you ever been to Panama?",
+            "role": "ext",
+            "zh": "你去过巴拿马吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpænəmɑː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pancake": {
     "meanings": [
@@ -1462,7 +1575,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpæpə ˈwestreɪ/"
+      "uk": "/pəˈpɑː ˈwestreɪ/",
+      "us": "/ˈpɑːpə ˈwestreɪ/"
     },
     "topic": "travel",
     "level": "B2",
@@ -1492,7 +1606,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈpaɪə/"
+      "uk": "/pəˈpaɪə/",
+      "us": "/pəˈpɑjə/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1530,6 +1645,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "paper-cut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剪纸"
+        },
+        "sentences": [
+          {
+            "en": "I like paper - cut. It is a very traditional art form.",
+            "role": "basic",
+            "zh": "我喜欢剪纸。它是一种非常传统的艺术形式。"
+          },
+          {
+            "en": "My grandma is good at making paper - cut.",
+            "role": "ext",
+            "zh": "我奶奶擅长制作剪纸。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpeɪpə(r)ˌkʌt/",
+      "us": "/ˈpeɪpərˌkʌt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "paperback": {
     "meanings": [
@@ -1593,6 +1736,40 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "papercutting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剪纸"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpeɪpəkʌtɪŋ/",
+      "us": "/ˈpeɪpərkʌtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "papermaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "造纸工艺；造纸业"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpeɪpəmeɪkɪŋ/",
+      "us": "/ˈpeɪpərmeɪkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "paperwork": {
     "meanings": [
       {
@@ -1625,6 +1802,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "papua new guinea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴布亚新几内亚"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Papua New Guinea someday.",
+            "role": "basic",
+            "zh": "我真的想有一天去巴布亚新几内亚游玩。"
+          },
+          {
+            "en": "Have you ever heard of Papua New Guinea?",
+            "role": "ext",
+            "zh": "你听说过巴布亚新几内亚吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌpæpjuə ˌnjuː ˈɡɪni/",
+      "us": "/ˌpɑːpuə ˌnuː ˈɡɪni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "par": {
     "meanings": [
       {
@@ -1649,7 +1854,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɑː/"
+      "uk": "/pɑː(r)/",
+      "us": "/pɑːr/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -1961,12 +2167,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpærəlaɪz/"
+      "uk": "/ˈpærəlaɪz/",
+      "us": "/ˈpærəˌlaɪz/"
     },
     "topic": "health",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "paramedic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "护理人员；医务辅助人员",
+          "en": "A paramedic is a person whose training is similar to that of a nurse and who helps to do medical work."
+        },
+        "sentences": [
+          {
+            "en": "The paramedic arrived quickly at the accident scene.",
+            "role": "basic",
+            "zh": "医护人员很快到达事故现场。"
+          },
+          {
+            "en": "I want to be a paramedic in the future.",
+            "role": "ext",
+            "zh": "我将来想成为一名医护人员。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌpærəˈmedɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "parameter": {
     "meanings": [
@@ -2085,7 +2320,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpærəfəˈneɪliə/"
+      "uk": "/ˌpærəfəˈneɪliə/",
+      "us": "/ˌpærəfɚˈneljə, -fəˈneljə/"
     },
     "topic": "daily",
     "level": "C2",
@@ -2248,6 +2484,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "parents": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "父母"
+        },
+        "sentences": [
+          {
+            "en": "My parents are very kind.",
+            "role": "basic",
+            "zh": "我的父母非常和蔼。"
+          },
+          {
+            "en": "Parents always worry about their children.",
+            "role": "ext",
+            "zh": "父母总是担心他们的孩子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpeərənts/",
+      "us": "/ˈperənts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "paris": {
     "meanings": [
       {
@@ -2303,7 +2567,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpærɪʃ/"
+      "uk": "/ˈpærɪʃ/",
+      "us": "/ˈperɪʃ/"
     },
     "topic": "society",
     "level": "C1",
@@ -2900,7 +3165,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɑːtˈɪsɪpənt/"
+      "uk": "/pɑːˈtɪsɪpənt/",
+      "us": "/pɑːrˈtɪsɪpənt/"
     },
     "topic": "society",
     "level": "B2",
@@ -3167,7 +3433,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɑːtli/"
+      "uk": "/ˈpɑːtli/",
+      "us": "/ˈpɑːrtli/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3329,6 +3596,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "pass away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去世；消磨",
+          "en": "You can say that someone passed away to mean that they died, if you want to avoid using the word 'die' because you think it might upset or offend people."
+        },
+        "sentences": [
+          {
+            "en": "I'm sad to hear that his grandfather pass away.",
+            "role": "basic",
+            "zh": "听到他祖父去世的消息我很难过。"
+          },
+          {
+            "en": "Many old people pass away in winter.",
+            "role": "ext",
+            "zh": "许多老人在冬天去世。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pɑːs əˈweɪ/",
+      "us": "/pæs əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pass on": {
     "meanings": [
@@ -3685,7 +3981,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɑːst/"
+      "uk": "/pɑːst/",
+      "us": "/pæst/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3747,7 +4044,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpæstə/"
+      "uk": "/ˈpæstə/",
+      "us": "/ˈpɑːstə/"
     },
     "topic": "daily",
     "level": "A1",
@@ -3841,7 +4139,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɑːstərəl/"
+      "uk": "/ˈpɑːstərəl/",
+      "us": "/ˈpæstərəl/"
     },
     "topic": "nature",
     "level": "B2",
@@ -4102,7 +4401,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈtɜːnəti/"
+      "uk": "/pəˈtɜ:nəti/",
+      "us": "/pəˈtɜrnəti/"
     },
     "topic": "society",
     "level": "B2",
@@ -4402,7 +4702,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpeɪtriɑːk/"
+      "uk": "/ˈpeɪtriɑ:k/",
+      "us": "/ˈpeɪtriɑrk/"
     },
     "topic": "society",
     "level": "B2",
@@ -4497,7 +4798,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpætriətɪzəm/"
+      "uk": "/ˈpætrɪətɪzəm/",
+      "us": "/ˈpeɪtriətɪzəm/"
     },
     "topic": "society",
     "level": "C1",
@@ -4621,12 +4923,75 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpætn/"
+      "uk": "/ˈpæt(ə)n/",
+      "us": "/ˈpætərn/"
     },
     "topic": "daily",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "pauline": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保利娜"
+        },
+        "sentences": [
+          {
+            "en": "I met Pauline at the supermarket yesterday.",
+            "role": "basic",
+            "zh": "我昨天在超市遇见了宝琳。"
+          },
+          {
+            "en": "Pauline is a very kind girl.",
+            "role": "ext",
+            "zh": "宝琳是一个非常善良的女孩。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpɔːlin/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pauper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫民；穷人",
+          "en": "A pauper is a very poor person."
+        },
+        "sentences": [
+          {
+            "en": "He looks like a pauper.",
+            "role": "basic",
+            "zh": "他看起来像个穷人。"
+          },
+          {
+            "en": "The pauper has no place to live.",
+            "role": "ext",
+            "zh": "这个穷人没有地方居住。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "贫民的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpɔːpə(r)/",
+      "us": "/ˈpɔːpər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pause": {
     "meanings": [
@@ -4833,6 +5198,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pay attention": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认真看，仔细听，用心思考"
+        },
+        "sentences": [
+          {
+            "en": "You should pay attention in class.",
+            "role": "basic",
+            "zh": "你在课堂上应该集中注意力。"
+          },
+          {
+            "en": "Please pay attention to the traffic lights.",
+            "role": "ext",
+            "zh": "请留意交通信号灯。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/peɪ əˈtenʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pay attention to": {
     "meanings": [
       {
@@ -4887,7 +5279,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpeɪəbl/"
+      "uk": "/ˈpeɪəbl/",
+      "us": "/ˈpeəbəl/"
     },
     "topic": "economy",
     "level": "C1",
@@ -5016,6 +5409,34 @@
     "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g4a-2025"
+  },
+  "pe class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育课"
+        },
+        "sentences": [
+          {
+            "en": "I like PE class because it's fun.",
+            "role": "basic",
+            "zh": "我喜欢体育课因为它很有趣。"
+          },
+          {
+            "en": "We have PE class every Tuesday.",
+            "role": "ext",
+            "zh": "我们每周二有体育课。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌpiː ˈiː klɑːs/",
+      "us": "/ˌpiː ˈiː klæs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pea": {
     "meanings": [
@@ -5236,6 +5657,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "peak season": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旺季；旅游旺季：游客最多的时间"
+        },
+        "sentences": [
+          {
+            "en": "The prices are much higher during peak season.",
+            "role": "basic",
+            "zh": "在旺季期间价格要高得多。"
+          },
+          {
+            "en": "We are very busy in peak season.",
+            "role": "ext",
+            "zh": "在旺季我们非常忙碌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/piːk ˈsiːz(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "peanut": {
     "meanings": [
@@ -5870,6 +6318,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "peking union medical college": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京协和医学院；北京协和医学院：位于中国北京市西城区"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Peking Union Medical College is very famous.",
+            "role": "basic",
+            "zh": "我听说北京协和医学院非常有名。"
+          },
+          {
+            "en": "My friend studies at Peking Union Medical College.",
+            "role": "ext",
+            "zh": "我的朋友就读于北京协和医学院。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/piːˈkɪŋ ˈjuːniən ˈmedɪk(ə)l ˈkɒlɪdʒ/",
+      "us": "/ˈpiːˈkɪŋ ˈjuːniən ˈmedɪk(ə)l ˈkɑːlɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pelican": {
     "meanings": [
       {
@@ -6264,7 +6740,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpendɪŋ/"
+      "uk": "/'pendɪŋ/",
+      "us": "/ˈpendɪŋ/"
     },
     "topic": "society",
     "level": "B2",
@@ -6357,7 +6834,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpenɪˈtreɪʃən/"
+      "uk": "/ˌpenɪˈtreɪʃn/",
+      "us": "/ˌpenɪˈtreʃən/"
     },
     "topic": "technology",
     "level": "C1",
@@ -6424,6 +6902,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "penicillin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青霉素；盘尼西林",
+          "en": "Penicillin is a drug that kills bacteria and is used to treat infections."
+        },
+        "sentences": [
+          {
+            "en": "The discovery of penicillin was a great breakthrough in medicine.",
+            "role": "basic",
+            "zh": "青霉素的发现是医学上的一个重大突破。"
+          },
+          {
+            "en": "Penicillin can effectively treat many bacterial infections.",
+            "role": "ext",
+            "zh": "青霉素能有效治疗许多细菌感染。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌpenɪˈsɪlɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "peninsula": {
     "meanings": [
@@ -6549,6 +7055,22 @@
     "level": "C2",
     "origin": "word-atlas"
   },
+  "peony": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡丹；芍药"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpi:əni/",
+      "us": "/ˈpiəni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "people": {
     "meanings": [
       {
@@ -6579,6 +7101,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "people's liberation army": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人民解放军；（中国）人民解放军"
+        },
+        "sentences": [
+          {
+            "en": "The People's Liberation Army is very brave.",
+            "role": "basic",
+            "zh": "人民解放军非常勇敢。"
+          },
+          {
+            "en": "Many young people want to join the People's Liberation Army.",
+            "role": "ext",
+            "zh": "许多年轻人想要加入人民解放军。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpiːpəlz ˌlɪbəˈreɪʃ(ə)n ˈɑːmi/",
+      "us": "/ˈpiːp(ə)lz ˌlɪbəˈreɪʃ(ə)n ˈɑːrmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pepper": {
     "meanings": [
@@ -6612,6 +7162,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "peppercorn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒粒；胡椒籽",
+          "en": "Peppercorns are the small berries which are dried and crushed to make pepper. They are sometimes used whole in cooking."
+        },
+        "sentences": [
+          {
+            "en": "I added a peppercorn to my soup for some extra flavor.",
+            "role": "basic",
+            "zh": "我在汤里加了一颗胡椒粒来增添一些风味。"
+          },
+          {
+            "en": "The recipe calls for a peppercorn.",
+            "role": "ext",
+            "zh": "这个食谱需要一颗胡椒粒。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpepəkɔːn/",
+      "us": "/ˈpepərkɔːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "per": {
     "meanings": [
       {
@@ -6643,6 +7222,63 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "per cent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "百分之......",
+          "en": "You use per cent to talk about amounts. For example, if an amount is 10 per cent (10%) of a larger amount, it is equal to 10 hundredths of the larger amount."
+        },
+        "sentences": [
+          {
+            "en": "I think per cent is a very common term in math.",
+            "role": "basic",
+            "zh": "我认为'百分之'在数学里是一个非常常见的术语。"
+          },
+          {
+            "en": "The discount is ten per cent.",
+            "role": "ext",
+            "zh": "折扣是百分之十。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pə ˈsent/",
+      "us": "/pər ˈsent/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "perce blackborow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珀斯·布莱克鲍罗；珀西·布莱克布罗：一位英国水手"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Perce Blackborow was a very brave man.",
+            "role": "basic",
+            "zh": "我听说佩尔斯·布莱克博罗是一个非常勇敢的人。"
+          },
+          {
+            "en": "Perce Blackborow once had an amazing adventure.",
+            "role": "ext",
+            "zh": "佩尔斯·布莱克博罗曾经有一次惊人的冒险经历。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpːs ˈblækbɒrəʊ/",
+      "us": "/ˈpːs ˈblækbɑːroʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "perceive": {
     "meanings": [
@@ -6700,7 +7336,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsent/"
+      "uk": "/pəˈsent/",
+      "us": "/pərˈsent/"
     },
     "topic": "education",
     "level": "A2",
@@ -6731,7 +7368,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsentɪdʒ/"
+      "uk": "/pəˈsentɪdʒ/",
+      "us": "/pərˈsentɪdʒ/"
     },
     "topic": "education",
     "level": "B1",
@@ -6825,7 +7463,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈseptʃuəl/"
+      "uk": "/pəˈseptʃuəl/",
+      "us": "/pərˈseptʃuəl/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -6888,7 +7527,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈkʌʃən/"
+      "uk": "/pəˈkʌʃ(ə)n/",
+      "us": "/pərˈkʌʃ(ə)n/"
     },
     "topic": "arts",
     "level": "B2",
@@ -6918,7 +7558,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɜːfɪkt/"
+      "uk": "/ˈpɜːfɪkt/",
+      "us": "/ˈpɜːrfɪkt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -6949,7 +7590,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈfekʃn/"
+      "uk": "/pəˈfekʃ(ə)n/",
+      "us": "/pərˈfekʃ(ə)n/"
     },
     "topic": "daily",
     "level": "B2",
@@ -7031,7 +7673,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈfɔːm/"
+      "uk": "/pəˈfɔːm/",
+      "us": "/pərˈfɔːrm/"
     },
     "topic": "arts",
     "level": "B1",
@@ -7076,7 +7719,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈfɔːməns/"
+      "uk": "/pəˈfɔːməns/",
+      "us": "/pərˈfɔːrməns/"
     },
     "topic": "arts",
     "level": "B1",
@@ -7171,7 +7815,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈhæps/"
+      "uk": "/pəˈhæps/",
+      "us": "/pərˈhæps/"
     },
     "topic": "thinking",
     "level": "A2",
@@ -7486,7 +8131,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɜːk/"
+      "uk": "/pɜːk/",
+      "us": "/pɜːrk/"
     },
     "topic": "work",
     "level": "B1",
@@ -7517,7 +8163,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɜːmənəns/"
+      "uk": "/ˈpɜːmənəns/",
+      "us": "/ˈpɜːrmənəns/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -7612,7 +8259,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈmɪsəbl/"
+      "uk": "/pəˈmɪsəb(ə)l/",
+      "us": "/pərˈmɪsəb(ə)l/"
     },
     "topic": "daily",
     "level": "B2",
@@ -7643,7 +8291,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈmɪʃn/"
+      "uk": "/pəˈmɪʃ(ə)n/",
+      "us": "/pərˈmɪʃ(ə)n/"
     },
     "topic": "daily",
     "level": "A2",
@@ -7705,7 +8354,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈmɪt/"
+      "uk": "/pəˈmɪt/",
+      "us": "/pərˈmɪt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -7736,7 +8386,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈmɪtɪd/"
+      "uk": "/pəˈmɪtɪd/",
+      "us": "/pərˈmɪtɪd/"
     },
     "topic": "education",
     "level": "B1",
@@ -7862,7 +8513,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈpetʃuəl/"
+      "uk": "/pəˈpetʃuəl/",
+      "us": "/pərˈpetʃuəl/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -7893,7 +8545,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈpetʃueɪt/"
+      "uk": "/pəˈpetʃueɪt/",
+      "us": "/pərˈpetʃueɪt/"
     },
     "topic": "society",
     "level": "C1",
@@ -7924,7 +8577,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈpleks/"
+      "uk": "/pəˈpleks/",
+      "us": "/pərˈpleks/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -7955,7 +8609,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈpleksɪŋ/"
+      "uk": "/pə'pleksɪŋ/",
+      "us": "/pɚˈpleksɪŋ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -7993,6 +8648,35 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "perseverance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毅力；坚持不懈",
+          "en": "Perseverance is the quality of continuing with something even though it is difficult."
+        },
+        "sentences": [
+          {
+            "en": "I admire his perseverance in learning English.",
+            "role": "basic",
+            "zh": "我钦佩他在学习英语方面的毅力。"
+          },
+          {
+            "en": "She showed great perseverance during the difficult time.",
+            "role": "ext",
+            "zh": "她在困难时期表现出了极大的毅力。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌpɜːsəˈvɪərəns/",
+      "us": "/ˌpɜːrsəˈvɪrəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "persevere": {
     "meanings": [
@@ -8050,7 +8734,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsɪmən/"
+      "uk": "/pəˈsɪmən/",
+      "us": "/pərˈsɪmən/"
     },
     "topic": "daily",
     "level": "A2",
@@ -8113,7 +8798,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsɪstəns/"
+      "uk": "/pəˈsɪstəns/",
+      "us": "/pərˈsɪstəns/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -8144,7 +8830,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsɪstənt/"
+      "uk": "/pəˈsɪstənt/",
+      "us": "/pərˈsɪstənt/"
     },
     "topic": "health",
     "level": "B2",
@@ -8303,12 +8990,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɜːsnəli/"
+      "uk": "/ˈpɜːsənəli/",
+      "us": "/ˈpɜːrsənəli/"
     },
     "topic": "thinking",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "personification": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拟人化；人格化"
+        },
+        "sentences": [
+          {
+            "en": "The old tree in the yard is like personification of time.",
+            "role": "basic",
+            "zh": "院子里的那棵老树就像是时间的化身。"
+          },
+          {
+            "en": "In that story, the wind is personification of freedom.",
+            "role": "ext",
+            "zh": "在那个故事里，风是自由的化身。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pəˌsɒnɪfɪˈkeɪʃ(ə)n/",
+      "us": "/pərˌsɑːnɪfɪˈkeɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "personnel": {
     "meanings": [
@@ -8430,7 +9146,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsweɪd/"
+      "uk": "/pəˈsweɪd/",
+      "us": "/pərˈsweɪd/"
     },
     "topic": "society",
     "level": "B1",
@@ -8524,7 +9241,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈsweɪsɪv/"
+      "uk": "/pəˈsweɪsɪv/",
+      "us": "/pərˈsweɪsɪv/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -8555,7 +9273,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈteɪn/"
+      "uk": "/pəˈteɪn/",
+      "us": "/pərˈteɪn/"
     },
     "topic": "society",
     "level": "C1",
@@ -8625,6 +9344,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "peru": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘鲁"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Peru.",
+            "role": "basic",
+            "zh": "我真的想去秘鲁游玩。"
+          },
+          {
+            "en": "Peru has a very rich culture.",
+            "role": "ext",
+            "zh": "秘鲁有非常丰富的文化。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pəˈruː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "peruse": {
     "meanings": [
       {
@@ -8680,7 +9426,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈveɪd/"
+      "uk": "/pəˈveɪd/",
+      "us": "/pərˈveɪd/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -8711,7 +9458,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈveɪsɪv/"
+      "uk": "/pəˈveɪsɪv/",
+      "us": "/pərˈveɪsɪv/"
     },
     "topic": "society",
     "level": "C1",
@@ -8742,7 +9490,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈvɜːs/"
+      "uk": "/pəˈvɜːs/",
+      "us": "/pərˈvɜːrs/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -9028,6 +9777,22 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "peter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐结束；逐渐消亡"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/'piːtəʳ/",
+      "us": "/ˈpitər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "petite": {
     "meanings": [
       {
@@ -9052,7 +9817,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəˈtiːt/"
+      "uk": "/pəˈti:t/",
+      "us": "/pəˈtit/"
     },
     "topic": "daily",
     "level": "B2",
@@ -9214,6 +9980,40 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "pets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宠物；宠儿"
+        },
+        "sentences": [
+          {
+            "en": "I like pets.",
+            "role": "basic",
+            "zh": "我喜欢宠物。"
+          },
+          {
+            "en": "Pets can bring us a lot of joy.",
+            "role": "ext",
+            "zh": "宠物能给我们带来很多欢乐。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "公共英语等级考试（Public English Test System）"
+        },
+        "sentences": [],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pets/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "petty": {
     "meanings": [
       {
@@ -9269,7 +10069,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pjuː/"
+      "uk": "/pju:/",
+      "us": "/pju/"
     },
     "topic": "daily",
     "level": "B1",
@@ -9521,12 +10322,30 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɪˈlænθrəpi/"
+      "uk": "/ˈfɪlənθrəpi/",
+      "us": "/ˈfɪlənˌθrəpi/"
     },
     "topic": "society",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "philippines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "菲律宾"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɪlɪpiːnz/",
+      "us": "/ˈfɪləpiːnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "philosopher": {
     "meanings": [
@@ -9774,7 +10593,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfəʊ.təʊ/"
+      "uk": "/ˈfəʊtəʊ/",
+      "us": "/ˈfoʊtoʊ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -10109,6 +10929,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "phuket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普吉岛"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpuːˈket/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "physical": {
     "meanings": [
       {
@@ -10296,6 +11131,35 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "physiology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生理学；生理机能",
+          "en": "Physiology is the scientific study of how people's and animals' bodies function, and of how plants function."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in physiology.",
+            "role": "basic",
+            "zh": "我对生理学感兴趣。"
+          },
+          {
+            "en": "He studies physiology at university.",
+            "role": "ext",
+            "zh": "他在大学学习生理学。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌfɪziˈɒlədʒi/",
+      "us": "/ˌfɪziˈɑːlədʒi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "physique": {
     "meanings": [
       {
@@ -10389,6 +11253,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "picasso": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毕加索"
+        },
+        "sentences": [
+          {
+            "en": "I like Picasso's paintings very much.",
+            "role": "basic",
+            "zh": "我非常喜欢毕加索的画作。"
+          },
+          {
+            "en": "My friend is a big fan of Picasso.",
+            "role": "ext",
+            "zh": "我的朋友是毕加索的超级粉丝。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pɪˈkɑːsəʊ/",
+      "us": "/pɪˈkɑːsoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pick": {
     "meanings": [
@@ -10996,7 +11888,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɪɡibæk/"
+      "uk": "/ˈpɪgibæk/",
+      "us": "/ˈpɪɡiˌbæk/"
     },
     "topic": "daily",
     "level": "B1",
@@ -11118,7 +12011,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɪlɡrɪmɪdʒ/"
+      "uk": "/ˈpɪlgrɪmɪdʒ/",
+      "us": "/ˈpɪlɡrəmɪdʒ/"
     },
     "topic": "history",
     "level": "B2",
@@ -11434,6 +12328,32 @@
     "topic": "sport",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "ping-pong bat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乒乓球拍"
+        },
+        "sentences": [
+          {
+            "en": "I bought a ping - pong bat yesterday.",
+            "role": "basic",
+            "zh": "我昨天买了一个乒乓球拍。"
+          },
+          {
+            "en": "He lost his ping - pong bat.",
+            "role": "ext",
+            "zh": "他弄丢了他的乒乓球拍。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pɪŋ pɒŋ bæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pink": {
     "meanings": [
@@ -11751,7 +12671,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/piːk/"
+      "uk": "/pi:k/",
+      "us": "/pik/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -12039,6 +12960,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pla": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中国人民解放军；“People's Liberation Army”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "The PLA is a great military force.",
+            "role": "basic",
+            "zh": "中国人民解放军是一支伟大的军事力量。"
+          },
+          {
+            "en": "I admire the PLA very much.",
+            "role": "ext",
+            "zh": "我非常钦佩中国人民解放军。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌpiː el ˈeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pla day": {
     "meanings": [
       {
@@ -12049,6 +12997,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/ˌpiː el ˈeɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -12375,7 +13326,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpleɪntɪv/"
+      "uk": "/ˈpleɪntɪv/",
+      "us": "/ˈplentɪv/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -12623,6 +13575,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/plɑːnt ˈflaʊəz/",
+      "us": "/plænt ˈflaʊərz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -12651,7 +13607,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/plɑːntˈeɪʃən/"
+      "uk": "/plɑːnˈteɪʃ(ə)n/",
+      "us": "/plænˈteɪʃ(ə)n/"
     },
     "topic": "environment",
     "level": "B2",
@@ -13017,6 +13974,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "play a part": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起作用；参与"
+        },
+        "sentences": [
+          {
+            "en": "Everyone can play a part in protecting the environment.",
+            "role": "basic",
+            "zh": "每个人都能在保护环境中发挥作用。"
+          },
+          {
+            "en": "I hope I can play a part in this project.",
+            "role": "ext",
+            "zh": "我希望我能在这个项目中发挥作用。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pleɪ ə pɑːt/",
+      "us": "/pleɪ ə pɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "play a role in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在......起作用"
+        },
+        "sentences": [
+          {
+            "en": "Parents play a role in their children's growth.",
+            "role": "basic",
+            "zh": "父母在孩子的成长中发挥着作用。"
+          },
+          {
+            "en": "Friends play a role in our daily life.",
+            "role": "ext",
+            "zh": "朋友在我们的日常生活中发挥着作用。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pleɪ ə rəʊl ɪn/",
+      "us": "/pleɪ ə roʊl ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "play and act": {
     "meanings": [
       {
@@ -13120,7 +14133,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ ˈbeɪsbɔːl/"
+      "uk": "/pleɪ ˈbeɪsbɔːl/",
+      "us": "/pleɪ ˈbeɪsˌbɔl/"
     },
     "topic": "sport",
     "level": "A2",
@@ -13150,11 +14164,38 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ ˈbæskɪtbɔːl/"
+      "uk": "/pleɪ ˈbɑːskɪtbɔːl/",
+      "us": "/pleɪ ˈbæskɪtbɔːl/"
     },
     "topic": "sport",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "play chinese chess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下中国象棋"
+        },
+        "sentences": [
+          {
+            "en": "I like to play Chinese chess.",
+            "role": "basic",
+            "zh": "我喜欢下中国象棋。"
+          },
+          {
+            "en": "He often plays Chinese chess with his friends.",
+            "role": "ext",
+            "zh": "他经常和他的朋友们下中国象棋。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pleɪ ˈtʃaɪˌniːz ˈtʃes/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "play computer games": {
     "meanings": [
@@ -13180,7 +14221,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ kəmˈpjuːtə ɡeɪmz/"
+      "uk": "/pleɪ kəmˈpjuːtə ɡeɪmz/",
+      "us": "/pleɪ kəmˈpjuːtər ɡeɪmz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -13226,6 +14268,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/pleɪ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -13254,7 +14299,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ ɒn ðə striːt/"
+      "uk": "/pleɪ ɒn ðə striːt/",
+      "us": "/pleɪ ɑn ðə strit/"
     },
     "topic": "city",
     "level": "A2",
@@ -13376,7 +14422,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ ðə ɡɪˈtɑːr/"
+      "uk": "/pleɪ ðə ɡɪˈtɑː(r)/",
+      "us": "/pleɪ ðə ɡɪˈtɑːr/"
     },
     "topic": "arts",
     "level": "A2",
@@ -13497,7 +14544,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pleɪ ˈvɒlibɔːl/"
+      "uk": "/pleɪ ˈvɒlibɔːl/",
+      "us": "/pleɪ ˈvɑːlibɔːl/"
     },
     "topic": "sport",
     "level": "A2",
@@ -13594,6 +14642,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "playful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱嬉戏的；爱玩的",
+          "en": "A playful gesture or person is friendly or humorous."
+        },
+        "sentences": [
+          {
+            "en": "My dog is playful.",
+            "role": "basic",
+            "zh": "我的狗很顽皮。"
+          },
+          {
+            "en": "The kitten is very playful.",
+            "role": "ext",
+            "zh": "这只小猫非常顽皮。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpleɪf(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "playground": {
     "meanings": [
@@ -13730,12 +14806,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpleɪruːm/"
+      "uk": "/ˈpleɪruːm/",
+      "us": "/ˈpleɪˌruːm/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "playtime": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（学校的）游戏时间；课间休息时间",
+          "en": "In a school for young children, playtime is the period of time between lessons when they can play outside."
+        },
+        "sentences": [
+          {
+            "en": "It's playtime for the kids.",
+            "role": "basic",
+            "zh": "对孩子们来说是玩耍时间了。"
+          },
+          {
+            "en": "Playtime is always fun.",
+            "role": "ext",
+            "zh": "玩耍时间总是很有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpleɪtaɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "playwright": {
     "meanings": [
@@ -14029,7 +15134,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpliːnəri/"
+      "uk": "/ˈpli:nəri/",
+      "us": "/ˈplinəri, ˈplenə-/"
     },
     "topic": "education",
     "level": "C2",
@@ -14096,6 +15202,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "plenty of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量的；很多的"
+        },
+        "sentences": [
+          {
+            "en": "There are plenty of apples in the basket.",
+            "role": "basic",
+            "zh": "篮子里有很多苹果。"
+          },
+          {
+            "en": "We have plenty of time to finish the work.",
+            "role": "ext",
+            "zh": "我们有充足的时间来完成这项工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈplenti əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pliable": {
     "meanings": [
@@ -14544,7 +15677,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pluːm/"
+      "uk": "/plu:m/",
+      "us": "/plum/"
     },
     "topic": "nature",
     "level": "B1",
@@ -14932,7 +16066,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəʊtʃ/"
+      "uk": "/pəʊtʃ/",
+      "us": "/poʊtʃ/"
     },
     "topic": "nature",
     "level": "B1",
@@ -15193,6 +16328,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "point of view": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观点；看法",
+          "en": "You can refer to the opinions or attitudes that you have about something as your point of view."
+        },
+        "sentences": [
+          {
+            "en": "From my point of view, this movie is really boring.",
+            "role": "basic",
+            "zh": "在我看来，这部电影真的很无聊。"
+          },
+          {
+            "en": "His point of view on this issue is very different from mine.",
+            "role": "ext",
+            "zh": "他对这个问题的看法和我的很不一样。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌpɔɪnt əv ˈvjuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pointless": {
     "meanings": [
       {
@@ -15380,6 +16543,34 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "poland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波兰"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Poland next year.",
+            "role": "basic",
+            "zh": "我想明年去波兰游玩。"
+          },
+          {
+            "en": "My friend is from Poland.",
+            "role": "ext",
+            "zh": "我的朋友来自波兰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpəʊlənd/",
+      "us": "/ˈpoʊlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "polar": {
     "meanings": [
       {
@@ -15498,7 +16689,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pəʊl/"
+      "uk": "/pəʊl/",
+      "us": "/poʊl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -15966,12 +17158,65 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpɒlən/"
+      "uk": "/ˈpɒlən/",
+      "us": "/ˈpɑːlən/"
     },
     "topic": "nature",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "pollinate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授粉；传粉",
+          "en": "To pollinate a plant or tree means to fertilize it with pollen. This is often done by insects."
+        },
+        "sentences": [
+          {
+            "en": "Bees pollinate flowers.",
+            "role": "basic",
+            "zh": "蜜蜂给花授粉。"
+          },
+          {
+            "en": "Some insects can pollinate plants.",
+            "role": "ext",
+            "zh": "一些昆虫能给植物授粉。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "对……授粉"
+        },
+        "sentences": [],
+        "pos": "vt"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpɒləneɪt/",
+      "us": "/ˈpɑːləneɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pollination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授粉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌpɒlə'neɪʃn/",
+      "us": "/ˈpɑləneʃən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pollutant": {
     "meanings": [
@@ -16154,7 +17399,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpɒlɪˈteknɪk/"
+      "uk": "/ˌpɒliˈteknɪk/",
+      "us": "/ˌpɑːliˈteknɪk/"
     },
     "topic": "education",
     "level": "B1",
@@ -16868,7 +18114,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɔːt/"
+      "uk": "/pɔːt/",
+      "us": "/pɔːrt/"
     },
     "topic": "city",
     "level": "B1",
@@ -16970,6 +18217,34 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "portia langham": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波希亚·兰厄姆；波西亚朗廷"
+        },
+        "sentences": [
+          {
+            "en": "I met Portia Langham yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了波西亚·朗厄姆。"
+          },
+          {
+            "en": "Portia Langham is a very nice person.",
+            "role": "ext",
+            "zh": "波西亚·朗厄姆是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpɔːʃə ˈlæŋhæm/",
+      "us": "/ˈpɔːrʃə ˈlæŋhæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "portion": {
     "meanings": [
       {
@@ -17066,6 +18341,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "portsmouth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朴茨茅斯；朴茨茅斯（英国港市"
+        },
+        "sentences": [
+          {
+            "en": "I have a friend in Portsmouth.",
+            "role": "basic",
+            "zh": "我有一个朋友在朴茨茅斯。"
+          },
+          {
+            "en": "Portsmouth is a very nice place.",
+            "role": "ext",
+            "zh": "朴茨茅斯是一个非常不错的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpɔːtsməθ/",
+      "us": "/ˈpɔːrtsməθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "portugal": {
     "meanings": [
       {
@@ -17121,7 +18424,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpɔːtʃʊˈɡiːz/"
+      "uk": "/ˌpɔːtʃʊˈɡiːz/",
+      "us": "/ˌpɔːrtʃʊˈɡiːz/"
     },
     "topic": "education",
     "level": "A2",
@@ -17886,7 +19190,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpəʊstmən/"
+      "uk": "/ˈpəʊstmən/",
+      "us": "/ˈpoʊstmən/"
     },
     "topic": "work",
     "level": "A2",
@@ -17917,7 +19222,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpəʊstˈmɔːtəm/"
+      "uk": "/ˌpəʊstˈmɔːtəm/",
+      "us": "/ˌpoʊstˈmɔːrtəm/"
     },
     "topic": "health",
     "level": "C1",
@@ -18320,6 +19626,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pouch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小袋；囊状袋",
+          "en": "A pouch is a flexible container like a small bag."
+        },
+        "sentences": [
+          {
+            "en": "I have a pouch for my small things.",
+            "role": "basic",
+            "zh": "我有一个用来装小物件的小袋。"
+          },
+          {
+            "en": "The kangaroo has a pouch to carry its baby.",
+            "role": "ext",
+            "zh": "袋鼠有一个育儿袋来装它的宝宝。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "装入袋中；把……放入袋中"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/paʊtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "poultry": {
     "meanings": [
       {
@@ -18464,6 +19805,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "pour sth into sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将…倒入…"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pɔːr ˈsʌmθɪŋ ˈɪntuː ˈsʌmθɪŋ/",
+      "us": "/pɔr ˈsʌmθɪŋ ˈɪntu ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "poverty": {
     "meanings": [
@@ -18944,6 +20301,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pray that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祈祷；希望"
+        },
+        "sentences": [
+          {
+            "en": "I pray that I can pass the exam.",
+            "role": "basic",
+            "zh": "我祈祷我能通过考试。"
+          },
+          {
+            "en": "He pray that his family will be healthy.",
+            "role": "ext",
+            "zh": "他祈祷他的家人将会健康。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/preɪ ðæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "prayer": {
     "meanings": [
       {
@@ -18975,6 +20359,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "prc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中华人民共和国"
+        },
+        "sentences": [
+          {
+            "en": "I'm from the PRC.",
+            "role": "basic",
+            "zh": "我来自中华人民共和国。"
+          },
+          {
+            "en": "The PRC is a great country.",
+            "role": "ext",
+            "zh": "中华人民共和国是一个伟大的国家。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/piː ɑː(r) siː/",
+      "us": "/piː ɑːr si/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "preach": {
     "meanings": [
@@ -19031,7 +20443,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpriːtʃər/"
+      "uk": "/ˈpriːtʃə(r)/",
+      "us": "/ˈpriːtʃər/"
     },
     "topic": "society",
     "level": "B2",
@@ -19155,7 +20568,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpresɪdəns/"
+      "uk": "/ˈpresɪdəns/",
+      "us": "/ˈpresɪdəns, prɪˈsidns/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -19247,7 +20661,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpriːsɪŋkt/"
+      "uk": "/ˈpri:sɪŋkt/",
+      "us": "/ˈpriˌsɪŋkt/"
     },
     "topic": "city",
     "level": "C1",
@@ -19525,7 +20940,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpriːˈdestɪn/"
+      "uk": "/pri:'destɪn/",
+      "us": "/priˈdestɪn/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -19710,7 +21126,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpriːdɪˈspəʊz/"
+      "uk": "/ˌpri:dɪˈspəʊz/",
+      "us": "/ˌpridɪˈspoʊz/"
     },
     "topic": "health",
     "level": "B2",
@@ -19741,7 +21158,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpriːdɪspəˈzɪʃən/"
+      "uk": "/ˌpri:dɪspəˈzɪʃn/",
+      "us": "/ˌpridɪspəˈzɪʃən/"
     },
     "topic": "health",
     "level": "C1",
@@ -19903,6 +21321,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "prefer to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更喜欢"
+        },
+        "sentences": [
+          {
+            "en": "I prefer to stay at home on weekends.",
+            "role": "basic",
+            "zh": "我周末更喜欢待在家里。"
+          },
+          {
+            "en": "He prefer to have coffee in the morning.",
+            "role": "ext",
+            "zh": "他早上更喜欢喝咖啡。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prɪˈfɜː tuː/",
+      "us": "/prɪˈfɜːr tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "preferable": {
     "meanings": [
       {
@@ -19989,7 +21435,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌprefəˈrenʃəli/"
+      "uk": "/prɪˈfeːrɪənəli/",
+      "us": "/prɪˈferənʃəli/"
     },
     "topic": "society",
     "level": "B2",
@@ -20173,7 +21620,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prɪˈlɪmɪnəri/"
+      "uk": "/prɪˈlɪmɪnəri/",
+      "us": "/prɪˈlɪmɪneri/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -20234,7 +21682,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpremətʃə/"
+      "uk": "/ˈpremətʃə(r)/",
+      "us": "/ˌpriːməˈtʃʊr/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -20540,6 +21989,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "prepare for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为......准备"
+        },
+        "sentences": [
+          {
+            "en": "We should prepare for the exam.",
+            "role": "basic",
+            "zh": "我们应该为考试做准备。"
+          },
+          {
+            "en": "They need to prepare for the party.",
+            "role": "ext",
+            "zh": "他们需要为聚会做准备。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prɪˈpeər fɔː(r)/",
+      "us": "/prɪˈper fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "prepared": {
     "meanings": [
@@ -21061,7 +22538,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌpriːˈset/"
+      "uk": "/ˌpri:ˈset/",
+      "us": "/priˈset/"
     },
     "topic": "technology",
     "level": "B2",
@@ -21225,6 +22703,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "press conference": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记者招待会；新闻发布会：公众人物按约定向新闻界进行的采访或公告",
+          "en": "A press conference is a meeting held by a famous or important person in which they answer journalists' questions."
+        },
+        "sentences": [
+          {
+            "en": "I'm going to attend the press conference tomorrow.",
+            "role": "basic",
+            "zh": "我明天打算去参加新闻发布会。"
+          },
+          {
+            "en": "The press conference will start at 3 p.m.",
+            "role": "ext",
+            "zh": "新闻发布会将在下午3点开始。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpres kɒnfərəns/",
+      "us": "/ˈpres kɑːnfərəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pressure": {
     "meanings": [
       {
@@ -21249,7 +22756,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpreʃə/"
+      "uk": "/ˈpreʃə(r)/",
+      "us": "/ˈpreʃər/"
     },
     "topic": "work",
     "level": "B1",
@@ -21381,6 +22889,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pretend to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假装做某事；假装做某事：不声称或不宣称做某事是虚假的"
+        },
+        "sentences": [
+          {
+            "en": "He pretends to be a superman when he plays with his friends.",
+            "role": "basic",
+            "zh": "当他和朋友们一起玩的时候，他假装是超人。"
+          },
+          {
+            "en": "She pretends to know everything, but actually she doesn't.",
+            "role": "ext",
+            "zh": "她假装知道一切，但实际上她并不知道。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/prɪˈtend tuː duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pretension": {
     "meanings": [
       {
@@ -21405,7 +22940,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prɪˈtenʃn/"
+      "uk": "/prɪˈtenʃn/",
+      "us": "/prɪˈtenʃən/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -21678,6 +23214,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "prevent from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阻止发生"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prɪˈvent frɒm/",
+      "us": "/prɪˈvent frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "preventable": {
     "meanings": [
       {
@@ -21702,7 +23254,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prɪˈventəbl/"
+      "uk": "/prɪ'ventəbl/",
+      "us": "/prɪˈventəbl/"
     },
     "topic": "health",
     "level": "B2",
@@ -22009,7 +23562,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈprɪkl/"
+      "uk": "/ˈprɪkl/",
+      "us": "/ˈprɪkəl/"
     },
     "topic": "health",
     "level": "B1",
@@ -22134,7 +23688,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpraɪməri/"
+      "uk": "/ˈpraɪməri/",
+      "us": "/ˈpraɪmeri/"
     },
     "topic": "education",
     "level": "B1",
@@ -22165,7 +23720,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpraɪməri skuːl/"
+      "uk": "/ˈpraɪməri skuːl/",
+      "us": "/ˈpraɪmeri skuːl/"
     },
     "topic": "education",
     "level": "A2",
@@ -22232,6 +23788,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "prime minister": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总理；首相"
+        },
+        "sentences": [
+          {
+            "en": "I think the prime minister is doing a great job.",
+            "role": "basic",
+            "zh": "我认为首相干得很出色。"
+          },
+          {
+            "en": "What does the prime minister plan to do next?",
+            "role": "ext",
+            "zh": "首相接下来打算做什么？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌpraɪm ˈmɪnɪstə(r)/",
+      "us": "/ˌpraɪm ˈmɪnɪstər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "primitive": {
     "meanings": [
@@ -22326,6 +23910,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "princeton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普林斯顿（美国城市名）；普林斯顿（美国新泽西州中部的自治市镇）"
+        },
+        "sentences": [
+          {
+            "en": "I heard Princeton is a very beautiful place.",
+            "role": "basic",
+            "zh": "我听说普林斯顿是一个非常美丽的地方。"
+          },
+          {
+            "en": "My friend wants to study at Princeton.",
+            "role": "ext",
+            "zh": "我的朋友想要在普林斯顿学习。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈprɪnstən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "principal": {
     "meanings": [
@@ -22563,6 +24174,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "prior to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…之前；先于"
+        },
+        "sentences": [
+          {
+            "en": "I had never seen such a beautiful sunset prior to that day.",
+            "role": "basic",
+            "zh": "在那天之前，我从未见过如此美丽的日落。"
+          },
+          {
+            "en": "Prior to coming here, I lived in a small town.",
+            "role": "ext",
+            "zh": "来这里之前，我住在一个小镇上。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpraɪə tuː/",
+      "us": "/ˈpraɪər tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "prioritize": {
     "meanings": [
@@ -22807,7 +24446,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpraɪvətaɪz/"
+      "uk": "/'praɪvətaɪz/",
+      "us": "/ˈpraɪvəˌtaɪz/"
     },
     "topic": "government",
     "level": "B2",
@@ -23138,7 +24778,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈbeɪʃn/"
+      "uk": "/prəˈbeɪʃ(ə)n/",
+      "us": "/proʊˈbeɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -23272,6 +24913,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "proceed to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "继续进行；继续做某事"
+        },
+        "sentences": [
+          {
+            "en": "Let's proceed to the next topic.",
+            "role": "basic",
+            "zh": "让我们进入下一个话题。"
+          },
+          {
+            "en": "We can proceed to the park now.",
+            "role": "ext",
+            "zh": "我们现在可以前往公园了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prəˈsiːd tuː ˈsʌmθɪŋ/",
+      "us": "/proʊˈsiːd tuː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "proceeding": {
     "meanings": [
@@ -24080,7 +25749,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈfjuːs/"
+      "uk": "/prəˈfju:s/",
+      "us": "/prəˈfjus, pro-/"
     },
     "topic": "daily",
     "level": "C2",
@@ -24395,7 +26065,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈhɪbɪtɪvli/"
+      "uk": "/prəʊˈhɪbɪtɪvlɪ/",
+      "us": "/proˈhɪbɪtɪvlɪ/"
     },
     "topic": "economy",
     "level": "C1",
@@ -25219,7 +26890,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpruːfriːdɪŋ/"
+      "uk": "/p'ru:fr'edɪŋ/",
+      "us": "/p'rufr'edɪŋ/"
     },
     "topic": "education",
     "level": "B2",
@@ -25962,6 +27634,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pros and cons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赞成与反对；正面与反面"
+        },
+        "sentences": [
+          {
+            "en": "We should consider the pros and cons before making a decision.",
+            "role": "basic",
+            "zh": "在做决定之前我们应该考虑利弊。"
+          },
+          {
+            "en": "Let's talk about the pros and cons of this plan.",
+            "role": "ext",
+            "zh": "让我们谈谈这个计划的利弊。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prəʊz ænd kɒnz/",
+      "us": "/proʊz ænd kɑːnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "prose": {
     "meanings": [
       {
@@ -26393,7 +28093,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈtekʃn/"
+      "uk": "/prəˈtekʃ(ə)n/",
+      "us": "/prəˈtekʃn/"
     },
     "topic": "environment",
     "level": "B1",
@@ -26424,7 +28125,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈtekʃənɪzəm/"
+      "uk": "/prəˈtekʃənɪzəm/",
+      "us": "/prəˈtekʃəˌnɪzəm/"
     },
     "topic": "economy",
     "level": "C1",
@@ -26517,7 +28219,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈtest/"
+      "uk": "/ˈprəʊtest/",
+      "us": "/ˈproʊtest/"
     },
     "topic": "society",
     "level": "B1",
@@ -26642,7 +28345,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈtræktɪd/"
+      "uk": "/prəˈtræktɪd/",
+      "us": "/proˈtræktɪd/"
     },
     "topic": "society",
     "level": "C1",
@@ -26679,6 +28383,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "proud of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为......感到骄傲"
+        },
+        "sentences": [
+          {
+            "en": "I am proud of my son.",
+            "role": "basic",
+            "zh": "我为我的儿子感到骄傲。"
+          },
+          {
+            "en": "He is proud of his new car.",
+            "role": "ext",
+            "zh": "他为他的新车感到自豪。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/praʊd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proudly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自豪地；骄傲地",
+          "en": "In a way that shows that somebody is proud of something."
+        },
+        "sentences": [
+          {
+            "en": "I proudly show my painting to my friends.",
+            "role": "basic",
+            "zh": "我自豪地向我的朋友们展示我的画作。"
+          },
+          {
+            "en": "He proudly wears his new hat.",
+            "role": "ext",
+            "zh": "他骄傲地戴着他的新帽子。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpraʊdli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "prove": {
     "meanings": [
       {
@@ -26709,6 +28468,42 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "proven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被证明的；已证实的",
+          "en": "Proven is a past participle of prove. Proven is the usual form of the past participle when you are using it as an adjective."
+        },
+        "sentences": [
+          {
+            "en": "I prove my point with evidence.",
+            "role": "basic",
+            "zh": "我用证据证明我的观点。"
+          },
+          {
+            "en": "They prove their innocence in court.",
+            "role": "ext",
+            "zh": "他们在法庭上证明自己的清白。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "证明；证实"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpruːvən/",
+      "us": "/ˈpruːv(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "proverb": {
     "meanings": [
@@ -26772,6 +28567,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "provide for sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "供养；提供"
+        },
+        "sentences": [
+          {
+            "en": "I need to provide for my family.",
+            "role": "basic",
+            "zh": "我需要供养我的家人。"
+          },
+          {
+            "en": "He works hard to provide for his wife.",
+            "role": "ext",
+            "zh": "他努力工作以供养他的妻子。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/prəˈvaɪd fɔː ˈsʌmbədi/",
+      "us": "/prəˈvaɪd fɔːr ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "provided": {
     "meanings": [
@@ -26952,7 +28775,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/prəˈvɪʒən/"
+      "uk": "/prəˈvɪʒ(ə)n/",
+      "us": "/prəˈvɪʒn/"
     },
     "topic": "society",
     "level": "C1",
@@ -27115,6 +28939,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "proxima centauri": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比邻星"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈprɒksɪmə senˈtɔːraɪ/",
+      "us": "/ˈprɑːksɪmə senˈtɔːraɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "proximately": {
     "meanings": [
@@ -27564,7 +29404,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpjuːbəti/"
+      "uk": "/ˈpjuːbəti/",
+      "us": "/ˈpjuːbərti/"
     },
     "topic": "health",
     "level": "B1",
@@ -27927,6 +29768,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pulitzer prize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普利策奖"
+        },
+        "sentences": [
+          {
+            "en": "He won the Pulitzer Prize last year.",
+            "role": "basic",
+            "zh": "他去年获得了普利策奖。"
+          },
+          {
+            "en": "The Pulitzer Prize is very prestigious.",
+            "role": "ext",
+            "zh": "普利策奖非常有声望。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈpjuːlɪtsər praɪz/",
+      "us": "/ˈpʊlɪtsər praɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pull": {
     "meanings": [
       {
@@ -27958,19 +29826,79 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "pull together": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "齐心协力；振作起来",
+          "en": "If people pull together, they help each other or work together in order to deal with a difficult situation."
+        },
+        "sentences": [
+          {
+            "en": "We need to pull together to finish this project on time.",
+            "role": "basic",
+            "zh": "我们需要齐心协力按时完成这个项目。"
+          },
+          {
+            "en": "If we pull together, we can overcome any difficulties.",
+            "role": "ext",
+            "zh": "如果我们齐心协力，我们就能克服任何困难。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pʊl təˈɡeðə(r)/",
+      "us": "/pʊl təˈɡeðər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "pull up": {
     "meanings": [
       {
         "meaning": {
-          "zh": "拔出"
+          "zh": "拔出",
+          "en": "When a vehicle or driver pulls up, the vehicle slows down and stops."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/pʊl ʌp/"
+    },
     "topic": "uncategorized",
     "level": "A2",
     "origin": "seed:pep-g5a-2026"
+  },
+  "pull-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引体向上；停车"
+        },
+        "sentences": [
+          {
+            "en": "I can do pull - up ten times.",
+            "role": "basic",
+            "zh": "我能做十个引体向上。"
+          },
+          {
+            "en": "He often practices pull - up in the park.",
+            "role": "ext",
+            "zh": "他经常在公园练习引体向上。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈpʊl ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "pulley": {
     "meanings": [
@@ -28087,7 +30015,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpʊlpɪt/"
+      "uk": "/ˈpʊlpɪt/",
+      "us": "/ˈpʊlpɪt, ˈpʌl-/"
     },
     "topic": "society",
     "level": "B1",
@@ -28760,7 +30689,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pɜːdʒ/"
+      "uk": "/pɜ:dʒ/",
+      "us": "/pɜrdʒ/"
     },
     "topic": "society",
     "level": "B2",
@@ -29309,6 +31239,18 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "put in order": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……整理好"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "put off": {
     "meanings": [
       {
@@ -29333,7 +31275,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/pʊt ɒf/"
+      "uk": "/pʊt ɒf/",
+      "us": "/pʊt ɔːf/"
     },
     "topic": "daily",
     "level": "B1",
@@ -29370,6 +31313,21 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "put oneself in sb's shoes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "换位思考"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pʊt wʌnˈself ɪn ˈsʌmbədiz ʃuːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "put out": {
     "meanings": [
       {
@@ -29399,6 +31357,48 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "put sth back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将……放回"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/pʊt ˈsʌmθɪŋ bæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "put sth to good use": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好好利用某物"
+        },
+        "sentences": [
+          {
+            "en": "I have some old clothes, and I put them to good use by donating them.",
+            "role": "basic",
+            "zh": "我有一些旧衣服，我通过捐赠它们来。"
+          },
+          {
+            "en": "He has a lot of free time, and he puts it to good use by learning a new language.",
+            "role": "ext",
+            "zh": "他有很多空闲时间，他通过学习一门新语言。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/pʊt ˈsʌmθɪŋ tə ɡʊd juːs/",
+      "us": "/pʊt ˈsʌmθɪŋ tə ɡʊd jus/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "put through": {
     "meanings": [
@@ -29512,7 +31512,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈpjuːtətɪv/"
+      "uk": "/ˈpju:tətɪv/",
+      "us": "/ˈpjutətɪv/"
     },
     "topic": "thinking",
     "level": "C1",

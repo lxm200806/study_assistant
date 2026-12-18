@@ -1,4 +1,30 @@
 {
+  "da vinci": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "达·芬奇"
+        },
+        "sentences": [
+          {
+            "en": "I really admire da Vinci. He was a great genius.",
+            "role": "basic",
+            "zh": "我真的很钦佩达芬奇。他是一个伟大的天才。"
+          },
+          {
+            "en": "Have you seen any works by da Vinci?",
+            "role": "ext",
+            "zh": "你看过达芬奇的任何作品吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/də ˈvɪntʃi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dab": {
     "meanings": [
       {
@@ -205,6 +231,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "daily routine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日常生活"
+        },
+        "sentences": [
+          {
+            "en": "My daily routine includes reading books.",
+            "role": "basic",
+            "zh": "我的日常活动包括读书。"
+          },
+          {
+            "en": "She likes to talk about her daily routine with friends.",
+            "role": "ext",
+            "zh": "她喜欢和朋友们谈论她的日常。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdeɪli ruːˈtiːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dainty": {
     "meanings": [
       {
@@ -229,7 +282,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdeɪnti/"
+      "uk": "/ˈdeɪnti/",
+      "us": "/ˈdenti/"
     },
     "topic": "daily",
     "level": "B2",
@@ -549,6 +603,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "dance to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随着...跳舞；随着音乐的节奏和旋律"
+        },
+        "sentences": [
+          {
+            "en": "I like to dance to pop music.",
+            "role": "basic",
+            "zh": "我喜欢跟着流行音乐跳舞。"
+          },
+          {
+            "en": "She often dance to the rhythm in her room.",
+            "role": "ext",
+            "zh": "她经常在她房间里跟着节奏跳舞。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dɑːns tuː/",
+      "us": "/dæns tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dancer": {
     "meanings": [
       {
@@ -738,6 +820,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "danish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丹麦人；丹麦语",
+          "en": "Danish means relating to or belonging to Denmark, or to its people, language, or culture."
+        },
+        "sentences": [
+          {
+            "en": "I like Danish pastries.",
+            "role": "basic",
+            "zh": "我喜欢丹麦式糕点。"
+          },
+          {
+            "en": "He is Danish.",
+            "role": "ext",
+            "zh": "他是丹麦人。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "丹麦的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdeɪnɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dare": {
     "meanings": [
       {
@@ -794,7 +911,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdeərɪŋ/"
+      "uk": "/ˈdeərɪŋ/",
+      "us": "/ˈderɪŋ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -825,7 +943,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɑːk/"
+      "uk": "/dɑːk/",
+      "us": "/dɑːrk/"
     },
     "topic": "daily",
     "level": "A1",
@@ -1154,6 +1273,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "date back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "追溯到；始于",
+          "en": "If something dates back to a particular time, it started or was made at that time."
+        },
+        "sentences": [
+          {
+            "en": "Some of these traditions date back hundreds of years.",
+            "role": "basic",
+            "zh": "这些传统中的一些可以追溯到数百年前。"
+          },
+          {
+            "en": "The old building date back to the 18th century.",
+            "role": "ext",
+            "zh": "这座古老的建筑始建于18世纪。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/deɪt bæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "datum": {
     "meanings": [
       {
@@ -1247,6 +1394,87 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "dave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戴夫"
+        },
+        "sentences": [
+          {
+            "en": "I saw Dave at the store yesterday.",
+            "role": "basic",
+            "zh": "我昨天在商店看到戴夫了。"
+          },
+          {
+            "en": "Dave is my friend.",
+            "role": "ext",
+            "zh": "戴夫是我的朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/deɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "david": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戴维（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw David at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到大卫了。"
+          },
+          {
+            "en": "David likes to play basketball.",
+            "role": "ext",
+            "zh": "大卫喜欢打篮球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdeɪvɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "davis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戴维斯"
+        },
+        "sentences": [
+          {
+            "en": "I saw Davis at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到戴维斯了。"
+          },
+          {
+            "en": "Davis is a very nice person.",
+            "role": "ext",
+            "zh": "戴维斯是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdeɪvɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dawn": {
     "meanings": [
       {
@@ -1309,6 +1537,60 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "day and night": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日日夜夜；昼夜"
+        },
+        "sentences": [
+          {
+            "en": "He works day and night.",
+            "role": "basic",
+            "zh": "他日夜工作。"
+          },
+          {
+            "en": "I miss you day and night.",
+            "role": "ext",
+            "zh": "我日夜想念你。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/deɪ ænd naɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "day by day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐日；日复一日地"
+        },
+        "sentences": [
+          {
+            "en": "I'm getting better day by day.",
+            "role": "basic",
+            "zh": "我一天天地在变好。"
+          },
+          {
+            "en": "The plant grows taller day by day.",
+            "role": "ext",
+            "zh": "这个植物一天天地长高。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/deɪ baɪ deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "day off": {
     "meanings": [
@@ -1494,6 +1776,40 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "ddt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滴滴涕（旧时尤用作农业杀虫剂）"
+        },
+        "sentences": [
+          {
+            "en": "The use of DDT has been restricted in many countries.",
+            "role": "basic",
+            "zh": "DDT的使用在许多国家已经受到限制。"
+          },
+          {
+            "en": "Farmers used to spray DDT on crops.",
+            "role": "ext",
+            "zh": "农民过去常常在农作物上喷洒DDT。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "滴滴涕（一种杀虫剂；dichlorodiphenyltrichloroethane）"
+        },
+        "sentences": [],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌdiː diː ˈtiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dead": {
     "meanings": [
       {
@@ -1524,6 +1840,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "dead sea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "死海"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈded siː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "deadline": {
     "meanings": [
@@ -1711,6 +2042,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "deal with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处理；应付",
+          "en": "When you deal with something or someone that needs attention, you give your attention to them, and often solve a problem or make a decision concerning them."
+        },
+        "sentences": [
+          {
+            "en": "I don't know how to deal with this problem.",
+            "role": "basic",
+            "zh": "我不知道如何处理这个问题。"
+          },
+          {
+            "en": "We should deal with the difficult situation bravely.",
+            "role": "ext",
+            "zh": "我们应该勇敢地应对困难的情况。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/diːl wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dealer": {
     "meanings": [
       {
@@ -1742,6 +2101,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "dealt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处理；分配"
+        },
+        "sentences": [
+          {
+            "en": "I deal with a lot of problems every day.",
+            "role": "basic",
+            "zh": "我每天要处理很多问题。"
+          },
+          {
+            "en": "He deals in antiques.",
+            "role": "ext",
+            "zh": "他经营古董。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/delt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dean": {
     "meanings": [
@@ -1900,6 +2286,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "debbie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黛比"
+        },
+        "sentences": [
+          {
+            "en": "I saw Debbie at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到黛比了。"
+          },
+          {
+            "en": "Debbie likes reading books.",
+            "role": "ext",
+            "zh": "黛比喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdebi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "debit": {
     "meanings": [
       {
@@ -2018,7 +2431,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdeɪbjuː/"
+      "uk": "/ˈdeɪbjuː/",
+      "us": "/deɪˈbjuː/"
     },
     "topic": "arts",
     "level": "B1",
@@ -2267,7 +2681,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdiːsənt/"
+      "uk": "/ˈdiːs(ə)nt/",
+      "us": "/ˈdiːsnt/"
     },
     "topic": "work",
     "level": "B2",
@@ -2397,6 +2812,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "decide on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…作出决定；决定",
+          "en": "If you decide on something or decide upon something, you choose it from two or more possibilities."
+        },
+        "sentences": [
+          {
+            "en": "We need to decide on a movie to watch tonight.",
+            "role": "basic",
+            "zh": "我们需要决定今晚要看的一部电影。"
+          },
+          {
+            "en": "They will decide on the color for the new car.",
+            "role": "ext",
+            "zh": "他们将决定新车的颜色。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dɪˈsaɪd ɒn/",
+      "us": "/dɪˈsaɪd ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "decided": {
     "meanings": [
@@ -2825,7 +3269,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdekəˈreɪʃən/"
+      "uk": "/ˌdekəˈreɪʃ(ə)n/",
+      "us": "/ˌdekəˈreɪʃn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3187,6 +3632,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "deep down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在心底；在内心深处"
+        },
+        "sentences": [
+          {
+            "en": "I seem happy, but deep down I'm a little sad.",
+            "role": "basic",
+            "zh": "我看起来很开心，但在内心深处我有点难过。"
+          },
+          {
+            "en": "He acts tough, but deep down he's very kind.",
+            "role": "ext",
+            "zh": "他表现得很强硬，但内心深处他非常善良。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/diːp daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "deepen": {
     "meanings": [
@@ -3647,7 +4119,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈfɜː/"
+      "uk": "/dɪˈfɜː(r)/",
+      "us": "/dɪˈfɜːr/"
     },
     "topic": "work",
     "level": "B2",
@@ -3678,7 +4151,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdefəˈrenʃl/"
+      "uk": "/ˌdefə'renʃl/",
+      "us": "/ˌdefəˈrenʃəl/"
     },
     "topic": "society",
     "level": "C1",
@@ -3739,7 +4213,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈfaɪ.ənt/"
+      "uk": "/dɪ'faɪənt/",
+      "us": "/dɪˈfaɪənt/"
     },
     "topic": "society",
     "level": "C1",
@@ -4048,7 +4523,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈflekʃən/"
+      "uk": "/dɪˈflekʃn/",
+      "us": "/dɪˈflekʃən/"
     },
     "topic": "science",
     "level": "C1",
@@ -4206,7 +4682,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈfreɪ/"
+      "uk": "/dɪˈfreɪ/",
+      "us": "/dɪˈfre/"
     },
     "topic": "economy",
     "level": "C2",
@@ -4445,11 +4922,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈɡriːz/"
+      "uk": "/dɪ'ɡri:z/",
+      "us": "/dɪ'ɡriz/"
     },
     "topic": "science",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "dehydration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱水；缺水",
+          "en": "A drop below normal levels of water in the body."
+        },
+        "sentences": [
+          {
+            "en": "I'm at risk of dehydration after running for a long time.",
+            "role": "basic",
+            "zh": "长时间跑步后我有脱水的风险。"
+          },
+          {
+            "en": "Drink enough water to prevent dehydration.",
+            "role": "ext",
+            "zh": "喝足够的水来防止脱水。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌdiːhaɪˈdreɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "deity": {
     "meanings": [
@@ -4475,7 +4981,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdeɪəti/"
+      "uk": "/ˈdeɪəti/",
+      "us": "/ˈdiɪti/"
     },
     "topic": "history",
     "level": "B2",
@@ -4586,7 +5093,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈlektəbəl/"
+      "uk": "/dɪˈlektəbl/",
+      "us": "/dɪˈlektəbəl/"
     },
     "topic": "daily",
     "level": "C2",
@@ -4764,7 +5272,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌlɪbəˈreɪʃən/"
+      "uk": "/dɪˌlɪbəˈreɪʃn/",
+      "us": "/dɪˌlɪbəˈreɪʃən/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -5060,7 +5569,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈlɪŋkwənt/"
+      "uk": "/dɪˈlɪŋkwənt/",
+      "us": "/dɪˈlɪŋkwənt,-ˈlɪn-/"
     },
     "topic": "society",
     "level": "B2",
@@ -5091,7 +5601,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈlɪriəm/"
+      "uk": "/dɪˈlɪrɪəm/",
+      "us": "/dɪˈlɪriəm/"
     },
     "topic": "health",
     "level": "C2",
@@ -5153,7 +5664,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈlɪvərəns/"
+      "uk": "/dɪˈlɪvərəns/",
+      "us": "/dɪˈlɪvərəns, -ˈlɪvrəns/"
     },
     "topic": "society",
     "level": "C2",
@@ -5494,7 +6006,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈmaɪz/"
+      "uk": "/dɪ'maɪz/",
+      "us": "/diˈmaɪz/"
     },
     "topic": "society",
     "level": "C1",
@@ -5901,7 +6414,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdiːˈnæʃnəlaɪz/"
+      "uk": "/ˌdi:ˈnæʃnəlaɪz/",
+      "us": "/ˌdi'næʃnəlaɪz/"
     },
     "topic": "government",
     "level": "C1",
@@ -5961,7 +6475,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdenɪm/"
+      "uk": "/ˈdeniːm/",
+      "us": "/ˈdenɪm/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5992,7 +6507,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdenmɑːrk/"
+      "uk": "/ˈdenmɑːk/",
+      "us": "/ˈdenmɑːrk/"
     },
     "topic": "society",
     "level": "A2",
@@ -6335,7 +6851,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌnʌnsiˈeɪʃn/"
+      "uk": "/dɪˌnʌnsiˈeɪʃn/",
+      "us": "/dɪˌnʌnsiˈeɪʃən, -ʃi-/"
     },
     "topic": "society",
     "level": "C1",
@@ -6544,6 +7061,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "depend on / upon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "取决于；依靠"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dɪˈpend ɒn / əˈpɒn/",
+      "us": "/dɪˈpend ɑːn / əˈpɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dependable": {
     "meanings": [
@@ -7080,7 +7613,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌpriːʃiˈeɪʃən/"
+      "uk": "/dɪˌpri:ʃɪ'eɪʃn/",
+      "us": "/dɪˌpriʃiˈeʃən/"
     },
     "topic": "economy",
     "level": "C1",
@@ -7733,7 +8267,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdezət/"
+      "uk": "/ˈdezət/",
+      "us": "/ˈdezərt/"
     },
     "topic": "nature",
     "level": "B1",
@@ -7764,7 +8299,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌzɜːtɪfɪˈkeɪʃən/"
+      "uk": "/dɪˌzɜːtɪfɪˈkeɪʃ(ə)n/",
+      "us": "/dɪˌzɜːrtɪfɪˈkeɪʃ(ə)n/"
     },
     "topic": "environment",
     "level": "C1",
@@ -7888,7 +8424,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdezɪɡˈneɪʃən/"
+      "uk": "/ˌdezɪgˈneɪʃn/",
+      "us": "/ˌdezɪɡˈneɪʃən/"
     },
     "topic": "work",
     "level": "C1",
@@ -8296,7 +8833,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdestɪˈneɪʃn/"
+      "uk": "/ˌdestɪˈneɪʃn/",
+      "us": "/ˌdestɪˈneɪʃ(ə)n/"
     },
     "topic": "travel",
     "level": "B1",
@@ -8974,7 +9512,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌtɪəriəˈreɪʃn/"
+      "uk": "/dɪˌtɪəriəˈreɪʃ(ə)n/",
+      "us": "/dɪˌtɪriəˈreɪʃ(ə)n/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -9005,7 +9544,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌtɜːmɪˈneɪʃən/"
+      "uk": "/dɪˌtɜːmɪˈneɪʃ(ə)n/",
+      "us": "/dɪˌtɜːrmɪˈneɪʃ(ə)n/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -9193,7 +9733,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdiːvæljuˈeɪʃn/"
+      "uk": "/ˌdi:ˌvæljʊ'eɪʃn/",
+      "us": "/ˌdiˌvæljʊ'eɪʃn/"
     },
     "topic": "economy",
     "level": "C1",
@@ -9223,7 +9764,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdiːˈvæljuː/"
+      "uk": "/ˌdiː'væljuː/",
+      "us": "/diˈvælju/"
     },
     "topic": "economy",
     "level": "B2",
@@ -9743,6 +10285,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "devote to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "献身于；把...专用于"
+        },
+        "sentences": [
+          {
+            "en": "I devote to my study every day.",
+            "role": "basic",
+            "zh": "我每天都致力于我的学习。"
+          },
+          {
+            "en": "He devotes to helping the poor.",
+            "role": "ext",
+            "zh": "他致力于帮助穷人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dɪˈvəʊt tuː/",
+      "us": "/dɪˈvoʊt tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "devoted": {
     "meanings": [
       {
@@ -9902,6 +10472,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "dewdrop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露珠；水珠"
+        },
+        "sentences": [
+          {
+            "en": "The dewdrop on the leaf looks like a little pearl.",
+            "role": "basic",
+            "zh": "叶子上的露珠看起来像一颗小珍珠。"
+          },
+          {
+            "en": "A dewdrop rolled down the petal.",
+            "role": "ext",
+            "zh": "一滴露珠从花瓣上滚落下来。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdjuːdrɒp/",
+      "us": "/ˈduːdrɑːp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "diabetes": {
     "meanings": [
       {
@@ -9989,7 +10587,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdaɪəɡˈnəʊsɪs/"
+      "uk": "/ˌdaɪəɡˈnəʊsɪs/",
+      "us": "/ˌdaɪəɡˈnoʊsɪs/"
     },
     "topic": "health",
     "level": "B1",
@@ -10323,6 +10922,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "diana": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黛安娜（女子名）；黛安娜（女子名"
+        },
+        "sentences": [
+          {
+            "en": "I saw Diana at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到戴安娜了。"
+          },
+          {
+            "en": "Diana is a very kind girl.",
+            "role": "ext",
+            "zh": "戴安娜是一个非常善良的女孩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/daɪˈænə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "diaper": {
     "meanings": [
       {
@@ -10384,6 +11010,35 @@
     "topic": "health",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "diarrhoea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腹泻",
+          "en": "If someone has diarrhoea, a lot of liquid faeces comes out of their body because they are ill."
+        },
+        "sentences": [
+          {
+            "en": "I have diarrhoea.",
+            "role": "basic",
+            "zh": "我腹泻了。"
+          },
+          {
+            "en": "He got diarrhoea after eating some bad food.",
+            "role": "ext",
+            "zh": "他吃了一些变质的食物后腹泻了。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdaɪəˈrɪə/",
+      "us": "/ˌdaɪəˈriːə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "diary": {
     "meanings": [
@@ -10479,6 +11134,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "dickon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪康"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈˈdɪkən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dictate": {
     "meanings": [
       {
@@ -10503,7 +11173,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪkˈteɪt/"
+      "uk": "/dɪkˈteɪt/",
+      "us": "/ˈdɪkteɪt/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -10634,6 +11305,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "didgeridoo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪吉里杜管（澳大利亚土著人的乐器）；迪吉里杜管（澳大利亚土著使用的一种乐器）",
+          "en": "A didgeridoo is an Australian musical instrument that consists of a long pipe which makes a low sound when you blow into it."
+        },
+        "sentences": [
+          {
+            "en": "I heard someone play the didgeridoo in the park.",
+            "role": "basic",
+            "zh": "我听到有人在公园里吹奏迪吉里杜管。"
+          },
+          {
+            "en": "He can play the didgeridoo very well.",
+            "role": "ext",
+            "zh": "他能很好地吹奏迪吉里杜管。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌdɪdʒəriˈduː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "die": {
     "meanings": [
       {
@@ -10664,6 +11363,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "die out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消失；绝迹，灭绝",
+          "en": "If something dies out, it becomes less and less common and eventually disappears completely."
+        },
+        "sentences": [
+          {
+            "en": "Some old traditions are in danger of die out.",
+            "role": "basic",
+            "zh": "一些古老的传统面临消失的危险。"
+          },
+          {
+            "en": "If we don't protect these animals, they will die out.",
+            "role": "ext",
+            "zh": "如果我们不保护这些动物，它们将会灭绝。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/daɪ aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "diesel": {
     "meanings": [
@@ -10851,6 +11578,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "different from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与...不一样"
+        },
+        "sentences": [
+          {
+            "en": "My taste is different from yours.",
+            "role": "basic",
+            "zh": "我的品味和你的不同。"
+          },
+          {
+            "en": "This book is different from that one.",
+            "role": "ext",
+            "zh": "这本书和那本不一样。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdɪfrənt frɒm/",
+      "us": "/ˈdɪfrənt frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "differential": {
     "meanings": [
       {
@@ -10889,7 +11644,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪfəˈrenʃl/"
+      "uk": "/ˌdɪfəˈrenʃl/",
+      "us": "/ˌdɪfəˈrenʃəl/"
     },
     "topic": "economy",
     "level": "B2",
@@ -10951,7 +11707,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪfəˌrenʃiˈeɪʃn/"
+      "uk": "/ˌdɪfəˌrenʃɪ'eɪʃn/",
+      "us": "/ˌdɪfəˌrenʃiˈeʃən/"
     },
     "topic": "education",
     "level": "B2",
@@ -11481,6 +12238,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "dim sim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点心；点心：一种中式点心"
+        },
+        "sentences": [
+          {
+            "en": "I'm craving some dim sim right now.",
+            "role": "basic",
+            "zh": "我现在就想吃些点心（dim sim）。"
+          },
+          {
+            "en": "Have you ever tried dim sim?",
+            "role": "ext",
+            "zh": "你有没有试过点心（dim sim）？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dɪm sɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dim sum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点心"
+        },
+        "sentences": [
+          {
+            "en": "I love to have dim sum for breakfast.",
+            "role": "basic",
+            "zh": "我喜欢早餐吃点心。"
+          },
+          {
+            "en": "Let's go to that restaurant and order some dim sum.",
+            "role": "ext",
+            "zh": "我们去那家餐厅点些点心吧。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌdɪm ˈsʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dime": {
     "meanings": [
       {
@@ -11535,7 +12346,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/daɪˈmenʃən/"
+      "uk": "/daɪˈmenʃ(ə)n/",
+      "us": "/dɪˈmenʃ(ə)n/"
     },
     "topic": "science",
     "level": "B2",
@@ -11566,7 +12378,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/daɪˈmenʃənəl/"
+      "uk": "/dɪˈmenʃənəl/",
+      "us": "/dɪˈmenʃən(ə)l/"
     },
     "topic": "science",
     "level": "B2",
@@ -11664,6 +12477,35 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "diner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "就餐者；小餐馆",
+          "en": "A diner is a small cheap restaurant that is open all day."
+        },
+        "sentences": [
+          {
+            "en": "I saw a diner on the street corner.",
+            "role": "basic",
+            "zh": "我在街角看到一家小餐馆。"
+          },
+          {
+            "en": "The diner is always crowded at noon.",
+            "role": "ext",
+            "zh": "这家小餐馆中午总是很拥挤。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdaɪnə(r)/",
+      "us": "/ˈdaɪnər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dingy": {
     "meanings": [
@@ -11872,7 +12714,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdaɪnəsɔːr/"
+      "uk": "/ˈdaɪnəsɔː(r)/",
+      "us": "/ˈdaɪnəsɔːr/"
     },
     "topic": "nature",
     "level": "A2",
@@ -13127,7 +13970,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈsɜːnəbl/"
+      "uk": "/dɪˈsɜːnəb(ə)l/",
+      "us": "/dɪˈsɜːrnəb(ə)l/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -13158,7 +14002,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈtʃɑːdʒ/"
+      "uk": "/dɪsˈtʃɑːdʒ/",
+      "us": "/dɪsˈtʃɑːrdʒ/"
     },
     "topic": "health",
     "level": "B1",
@@ -13248,7 +14093,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdɪsəplɪn/"
+      "uk": "/ˈdɪsəplɪn/",
+      "us": "/ˈdɪsəplən/"
     },
     "topic": "daily",
     "level": "B1",
@@ -13437,7 +14283,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdɪskɔːd/"
+      "uk": "/ˈdɪskɔːd/",
+      "us": "/ˈdɪskɔːrd/"
     },
     "topic": "society",
     "level": "C1",
@@ -13499,7 +14346,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈkʌrɪdʒ/"
+      "uk": "/dɪsˈkʌrɪdʒ/",
+      "us": "/dɪsˈkɜːrɪdʒ/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -13830,7 +14678,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˌskrɪmɪˈneɪʃən/"
+      "uk": "/dɪˌskrɪmɪˈneɪʃ(ə)n/",
+      "us": "/dɪˌskrɪməˈneɪʃn/"
     },
     "topic": "society",
     "level": "B2",
@@ -14015,7 +14864,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪsɪnˈtæŋɡəl/"
+      "uk": "/ˌdɪsɪnˈtæŋgl/",
+      "us": "/ˌdɪsenˈtæŋɡəl/"
     },
     "topic": "daily",
     "level": "C1",
@@ -14107,7 +14957,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈɡrʌntld/"
+      "uk": "/dɪsˈgrʌntld/",
+      "us": "/dɪsˈɡrʌntld/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -14596,7 +15447,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪsˌɪntɪˈɡreɪʃn/"
+      "uk": "/dɪsˌɪntɪ'ɡreɪʃn/",
+      "us": "/dɪsˌɪntɪˈɡreʃən/"
     },
     "topic": "society",
     "level": "B2",
@@ -15078,7 +15930,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈspensəbl/"
+      "uk": "/dɪˈspensəbl/",
+      "us": "/dɪˈspensəbəl/"
     },
     "topic": "daily",
     "level": "B2",
@@ -15467,7 +16320,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪsprəˈpɔːʃn/"
+      "uk": "/ˌdɪsprəˈpɔ:ʃn/",
+      "us": "/ˌdɪsprəˈpɔrʃn/"
     },
     "topic": "society",
     "level": "B2",
@@ -15667,7 +16521,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈrepjətəbəl/"
+      "uk": "/dɪsˈrepjətəbl/",
+      "us": "/dɪsˈrepjətəbəl/"
     },
     "topic": "society",
     "level": "C1",
@@ -15790,7 +16645,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈsætɪsfaɪ/"
+      "uk": "/dɪsˈsætɪsfaɪ/",
+      "us": "/dɪsˈsætɪsˌfaɪ/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -15914,7 +16770,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdɪsəˈteɪʃn/"
+      "uk": "/ˌdɪsəˈteɪʃn/",
+      "us": "/ˌdɪsərˈteɪʃn/"
     },
     "topic": "education",
     "level": "C1",
@@ -15976,7 +16833,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdɪsɪdənt/"
+      "uk": "/'dɪsɪdənt/",
+      "us": "/ˈdɪsədənt/"
     },
     "topic": "society",
     "level": "C1",
@@ -16163,7 +17021,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈteɪst/"
+      "uk": "/dɪsˈteɪst/",
+      "us": "/dɪsˈtest/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -16479,7 +17338,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈstɔːt/"
+      "uk": "/dɪˈstɔːt/",
+      "us": "/dɪˈstɔːrt/"
     },
     "topic": "media",
     "level": "C1",
@@ -17224,7 +18084,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/daɪˈvɜːʃn/"
+      "uk": "/daɪˈvɜːʃ(ə)n/",
+      "us": "/daɪˈvɜːrʒ(ə)n/"
     },
     "topic": "daily",
     "level": "B2",
@@ -17325,6 +18186,21 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "divide sth into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把某物分为"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dɪˈvaɪd ˈsʌmθɪŋ ˈɪntuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dividend": {
     "meanings": [
@@ -17443,7 +18319,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈvɪnəti/"
+      "uk": "/dɪˈvɪnəti/",
+      "us": "/dɪˈvɪnɪti/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -17520,7 +18397,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪˈvɔːs/"
+      "uk": "/dɪˈvɔːs/",
+      "us": "/dɪˈvɔːrs/"
     },
     "topic": "society",
     "level": "B1",
@@ -17613,11 +18491,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdiːdʒeɪ/"
+      "uk": "/diːˈdʒeɪ/",
+      "us": "/diˈdʒeɪ/"
     },
     "topic": "arts",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "dna test": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "DNA 测试"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdi:enˈeɪ test/",
+      "us": "/ˌdienˈe test/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "do": {
     "meanings": [
@@ -17643,6 +18538,59 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "do chores": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做家务"
+        },
+        "sentences": [
+          {
+            "en": "I have to do chores today.",
+            "role": "basic",
+            "zh": "我今天必须做家务。"
+          },
+          {
+            "en": "My sister doesn't like to do chores.",
+            "role": "ext",
+            "zh": "我妹妹不喜欢做家务。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/duː tˈʃɔːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "do exercises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做体操"
+        },
+        "sentences": [
+          {
+            "en": "I do exercises every morning.",
+            "role": "basic",
+            "zh": "我每天早上做锻炼。"
+          },
+          {
+            "en": "You should do exercises to keep healthy.",
+            "role": "ext",
+            "zh": "你应该做锻炼来保持健康。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/duː ˈeksəsaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "do homework": {
     "meanings": [
@@ -17767,6 +18715,22 @@
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
   },
+  "do sit ups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做仰卧起坐"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/duː sɪt ʌps/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "do tasks": {
     "meanings": [
       {
@@ -17797,6 +18761,33 @@
     "topic": "work",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "do the dishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗"
+        },
+        "sentences": [
+          {
+            "en": "I have to do the dishes after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我得洗碗。"
+          },
+          {
+            "en": "She always helps her mom do the dishes.",
+            "role": "ext",
+            "zh": "她总是帮她妈妈洗碗。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/duː ðə ˈdɪʃɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "do the high jump": {
     "meanings": [
@@ -17858,6 +18849,33 @@
     "topic": "sport",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "do with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与...相处；忍受"
+        },
+        "sentences": [
+          {
+            "en": "I don't know what to do with this old book.",
+            "role": "basic",
+            "zh": "我不知道如何处理这本旧书。"
+          },
+          {
+            "en": "What can we do with all these empty boxes?",
+            "role": "ext",
+            "zh": "我们能如何处理所有这些空盒子呢？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/duː wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dock": {
     "meanings": [
@@ -17953,6 +18971,35 @@
     "topic": "education",
     "level": "B2",
     "origin": "book:cet4"
+  },
+  "doctorate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "博士学位；博士（学位）",
+          "en": "A doctorate is the highest degree awarded by a university."
+        },
+        "sentences": [
+          {
+            "en": "He is studying hard to get his doctorate.",
+            "role": "basic",
+            "zh": "他正在努力学习以获得他的博士学位。"
+          },
+          {
+            "en": "She dreams of obtaining a doctorate.",
+            "role": "ext",
+            "zh": "她梦想获得博士学位。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdɒktərət/",
+      "us": "/ˈdɑːktərət/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "doctrine": {
     "meanings": [
@@ -18169,7 +19216,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈduːɪŋ ˈmɔːrnɪŋ ˈeksərsaɪzɪz/"
+      "uk": "/ˈduːɪŋ ˈmɔːnɪŋ ˈeksəsaɪzɪz/",
+      "us": "/ˈduːɪŋ ˈmɔːrnɪŋ ˈeksərsaɪzɪz/"
     },
     "topic": "health",
     "level": "A2",
@@ -18301,6 +19349,34 @@
     "level": "A2",
     "origin": "seed:jt-g6a"
   },
+  "dollywood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多莱坞（公园名；位于美国）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to Dollywood.",
+            "role": "basic",
+            "zh": "我真的很想去多莱坞。"
+          },
+          {
+            "en": "Dollywood seems like a very interesting place.",
+            "role": "ext",
+            "zh": "多莱坞似乎是一个非常有趣的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdɒlɪwud/",
+      "us": "/ˈdɑːlɪwud/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dolphin": {
     "meanings": [
       {
@@ -18357,7 +19433,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dəˈmeɪn/"
+      "uk": "/dəˈmeɪn/",
+      "us": "/doʊˈmeɪn/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -18451,7 +19528,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdɒmɪsaɪl/"
+      "uk": "/ˈdɒmɪsaɪl/",
+      "us": "/ˈdɑːmɪsaɪl/"
     },
     "topic": "society",
     "level": "C1",
@@ -18609,7 +19687,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dəˈmɪnjən/"
+      "uk": "/dəˈmɪniən/",
+      "us": "/dəˈmɪnjən/"
     },
     "topic": "government",
     "level": "B2",
@@ -18679,6 +19758,18 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "donate to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向……赠……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "donation": {
     "meanings": [
       {
@@ -18734,6 +19825,33 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "dongpo pork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东坡肉"
+        },
+        "sentences": [
+          {
+            "en": "I really like to eat Dongpo pork.",
+            "role": "basic",
+            "zh": "我真的很喜欢吃东坡肉。"
+          },
+          {
+            "en": "Dongpo pork is very delicious.",
+            "role": "ext",
+            "zh": "东坡肉非常美味。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdɒŋˈpɒ ˈpɔːk/",
+      "us": "/ˌdɒŋˈpɔː ˈpɔːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "donkey": {
     "meanings": [
@@ -18894,6 +20012,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "doorway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "门口；门道",
+          "en": "A doorway is a space in a wall where a door opens and closes."
+        },
+        "sentences": [
+          {
+            "en": "I saw a cat sitting in the doorway.",
+            "role": "basic",
+            "zh": "我看到一只猫坐在门口。"
+          },
+          {
+            "en": "There is a box near the doorway.",
+            "role": "ext",
+            "zh": "门口附近有一个盒子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdɔːweɪ/",
+      "us": "/ˈdɔːrweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dope": {
     "meanings": [
       {
@@ -18918,7 +20065,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dəʊp/"
+      "uk": "/dəʊp/",
+      "us": "/doʊp/"
     },
     "topic": "society",
     "level": "B1",
@@ -19553,7 +20701,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdaʊnˈsteəz/"
+      "uk": "/ˌdaʊnˈsteəz/",
+      "us": "/ˌdaʊnˈsterz/"
     },
     "topic": "daily",
     "level": "A1",
@@ -19685,6 +20834,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "dozens of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许多的；数十个"
+        },
+        "sentences": [
+          {
+            "en": "I saw dozens of birds in the park this morning.",
+            "role": "basic",
+            "zh": "今天早上我在公园里看到了几十只鸟。"
+          },
+          {
+            "en": "There are dozens of books on his desk.",
+            "role": "ext",
+            "zh": "他的桌子上有几十本书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʌz(ə)nz əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dr": {
     "meanings": [
@@ -19842,6 +21018,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "dragon boat festival": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "端午节"
+        },
+        "sentences": [
+          {
+            "en": "The Dragon Boat Festival is coming soon.",
+            "role": "basic",
+            "zh": "端午节很快就要到了。"
+          },
+          {
+            "en": "We eat zongzi during the Dragon Boat Festival.",
+            "role": "ext",
+            "zh": "我们在端午节期间吃粽子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdræɡən bəʊt ˈfestɪv(ə)l/",
+      "us": "/ˈdræɡən boʊt ˈfestɪv(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "dragon fruit": {
     "meanings": [
@@ -20099,7 +21303,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdræmətaɪz/"
+      "uk": "/ˈdræmətaɪz/",
+      "us": "/ˈdræməˌtaɪz, ˈdrɑmə-/"
     },
     "topic": "arts",
     "level": "C1",
@@ -20313,11 +21518,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/drɔː kɑːrˈtuːnz/"
+      "uk": "/drɔː kɑːˈtuːnz/",
+      "us": "/drɔː kɑːrˈtuːnz/"
     },
     "topic": "arts",
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
+  },
+  "draw to a close": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即将结束；即将完成"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/drɔː tuː ə kləʊz/",
+      "us": "/drɔː tuː ə kloʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "drawback": {
     "meanings": [
@@ -20555,6 +21777,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "dream of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梦想"
+        },
+        "sentences": [
+          {
+            "en": "I dream of becoming a singer one day.",
+            "role": "basic",
+            "zh": "我梦想有一天成为一名歌手。"
+          },
+          {
+            "en": "He dream of traveling around the world.",
+            "role": "ext",
+            "zh": "他梦想环游世界。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/driːm əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dreamt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梦；“dream”的过去式和过去分词"
+        },
+        "sentences": [
+          {
+            "en": "I dream of becoming a singer.",
+            "role": "basic",
+            "zh": "我梦想成为一名歌手。"
+          },
+          {
+            "en": "He dreams about traveling around the world.",
+            "role": "ext",
+            "zh": "他梦想环游世界。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dremt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "dreary": {
     "meanings": [
       {
@@ -20728,6 +22004,21 @@
     "topic": "daily",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "dress（sb） up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿上盛装；装扮"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dres ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "drier": {
     "meanings": [
@@ -21162,6 +22453,80 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "drop off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（开车）把某人送到某处",
+          "en": "If you drop off to sleep, you go to sleep."
+        },
+        "sentences": [
+          {
+            "en": "I will drop off the package at the post office.",
+            "role": "basic",
+            "zh": "我将把包裹送到邮局。"
+          },
+          {
+            "en": "Could you drop off some food for me on your way home?",
+            "role": "ext",
+            "zh": "你能在回家的路上给我送些食物吗？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/drɒp ɒf/",
+      "us": "/drɑːp ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "drop out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不参与；退出",
+          "en": "If someone drops out of college or a race, for example, they leave it without finishing what they started."
+        },
+        "sentences": [
+          {
+            "en": "I don't want to drop out of school.",
+            "role": "basic",
+            "zh": "我不想辍学。"
+          },
+          {
+            "en": "He might drop out of the race because of his injury.",
+            "role": "ext",
+            "zh": "他可能因为受伤而退出比赛。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/drɒp aʊt/",
+      "us": "/drɑːp aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "drop sb a line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……写信"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/drɒp ˈsʌmbədi ə laɪn/",
+      "us": "/drɑːp ˈsʌmbədi ə laɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "drop-off": {
     "meanings": [
@@ -21866,6 +23231,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "duck-billed platypus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸭嘴兽；鸭嘴兽：一种生活在澳大利亚的哺乳动物"
+        },
+        "sentences": [
+          {
+            "en": "I saw a duck - billed platypus at the zoo yesterday.",
+            "role": "basic",
+            "zh": "我昨天在动物园看到了一只鸭嘴兽。"
+          },
+          {
+            "en": "The duck - billed platypus is a very unique animal.",
+            "role": "ext",
+            "zh": "鸭嘴兽是一种非常独特的动物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdʌk bɪld ˈplætɪpəs/",
+      "us": "/ˌdʌk bɪld ˈplætɪpʊs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "duckling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小鸭",
+          "en": "A duckling is a young duck."
+        },
+        "sentences": [
+          {
+            "en": "I saw a duckling in the pond.",
+            "role": "basic",
+            "zh": "我在池塘里看到一只小鸭子。"
+          },
+          {
+            "en": "The duckling is so cute.",
+            "role": "ext",
+            "zh": "这只小鸭子好可爱。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʌklɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "duct": {
     "meanings": [
       {
@@ -21953,7 +23374,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/djuː tuː/"
+      "uk": "/djuː tuː/",
+      "us": "/duː tuː/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -21983,7 +23405,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/djuˈet/"
+      "uk": "/djuˈet/",
+      "us": "/duˈet/"
     },
     "topic": "arts",
     "level": "B1",
@@ -23198,7 +24621,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dɪsˈfʌŋkʃn/"
+      "uk": "/dɪs'fʌŋkʃn/",
+      "us": "/dɪsˈfʌŋkʃən/"
     },
     "topic": "health",
     "level": "B2",

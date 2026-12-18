@@ -61,6 +61,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "habitable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合居住的；可居住的",
+          "en": "If a place is habitable, it is good enough for people to live in."
+        },
+        "sentences": [
+          {
+            "en": "Is this planet habitable?",
+            "role": "basic",
+            "zh": "这个星球适合居住吗?"
+          },
+          {
+            "en": "We are looking for a habitable place to live.",
+            "role": "ext",
+            "zh": "我们正在寻找一个适合居住的地方。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhæbɪtəb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "habitat": {
     "meanings": [
       {
@@ -264,6 +292,60 @@
     "topic": "health",
     "level": "A2",
     "origin": "seed:pep-g6b-legacy"
+  },
+  "haggis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈吉斯（一种苏格兰美食）"
+        },
+        "sentences": [
+          {
+            "en": "I've never tried haggis before.",
+            "role": "basic",
+            "zh": "我以前从未尝过哈吉斯（一种苏格兰传统食物）。"
+          },
+          {
+            "en": "Haggis is a traditional Scottish dish.",
+            "role": "ext",
+            "zh": "哈吉斯是一道传统的苏格兰菜肴。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhæɡɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haiku": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俳句；三行俳句诗"
+        },
+        "sentences": [
+          {
+            "en": "I like to write haiku.",
+            "role": "basic",
+            "zh": "我喜欢写俳句。"
+          },
+          {
+            "en": "He read a haiku yesterday.",
+            "role": "ext",
+            "zh": "他昨天读了一首俳句。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhaɪkuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hail": {
     "meanings": [
@@ -681,11 +763,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhælɪbət/"
+      "uk": "/ˈhælɪbət/",
+      "us": "/ˈhæləbət, ˈhɑl-/"
     },
     "topic": "nature",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "halifax": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈利法克斯；哈里法克斯（财富500强公司之一"
+        },
+        "sentences": [
+          {
+            "en": "I'm going to Halifax next week.",
+            "role": "basic",
+            "zh": "我下周打算去哈利法克斯。"
+          },
+          {
+            "en": "My friend lives in Halifax.",
+            "role": "ext",
+            "zh": "我的朋友住在哈利法克斯。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhælɪfæks/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hall": {
     "meanings": [
@@ -717,6 +827,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "halla": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈拉"
+        },
+        "sentences": [
+          {
+            "en": "I heard Halla shout just now.",
+            "role": "basic",
+            "zh": "我刚刚听到哈拉大喊。"
+          },
+          {
+            "en": "Look, Halla is running over there.",
+            "role": "ext",
+            "zh": "看，哈拉正在那边跑。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɒlə/",
+      "us": "/ˈhɑːlə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hallmark": {
     "meanings": [
@@ -962,7 +1099,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhɑːmi ˈmelən/"
+      "uk": "/ˈhæmiˈmelən/",
+      "us": "/ˈhɑːmiˈmelən/"
     },
     "topic": "daily",
     "level": "A2",
@@ -992,7 +1130,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhæmlət/"
+      "uk": "/ˈhæmlət/",
+      "us": "/ˈhæmlɪt/"
     },
     "topic": "city",
     "level": "B1",
@@ -1229,7 +1368,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhændˈheld/"
+      "uk": "/hænd held/",
+      "us": "/ˈhændˌheld/"
     },
     "topic": "technology",
     "level": "B1",
@@ -1352,7 +1492,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhændɡʌn/"
+      "uk": "/ˈhændgʌn/",
+      "us": "/ˈhændˌɡʌn/"
     },
     "topic": "society",
     "level": "B1",
@@ -1413,7 +1554,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhæŋkətʃɪf/"
+      "uk": "/ˈhæŋkətʃɪf/",
+      "us": "/ˈhæŋkərtʃɪf/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1494,7 +1636,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhændlbɑːrz/"
+      "uk": "/ˈhænd(ə)lˌbɑːz/",
+      "us": "/ˈhænd(ə)lˌbɑːrz/"
     },
     "topic": "travel",
     "level": "A2",
@@ -1530,6 +1673,23 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "handoff": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接力棒交接"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhændɒf/",
+      "us": "/ˈhændɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "handout": {
     "meanings": [
       {
@@ -1560,6 +1720,63 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hands-on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲自实践的；亲自动手的",
+          "en": "Hands-on experience or work involves actually doing a particular thing, rather than just talking about it or getting someone else to do it."
+        },
+        "sentences": [
+          {
+            "en": "I prefer hands - on learning rather than just reading books.",
+            "role": "basic",
+            "zh": "我更喜欢实践学习而不只是读书。"
+          },
+          {
+            "en": "The hands - on experience in the workshop was really useful.",
+            "role": "ext",
+            "zh": "在车间里的实践经验真的很有用。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌhændz ˈɒn/",
+      "us": "/ˌhændz ˈɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "handshake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "握手",
+          "en": "If you give someone a handshake, you take their right hand with your own right hand and hold it firmly or move it up and down, as a sign of greeting or to show that you have agreed about something such as a business deal."
+        },
+        "sentences": [
+          {
+            "en": "We start the meeting with a handshake.",
+            "role": "basic",
+            "zh": "我们以握手开始会议。"
+          },
+          {
+            "en": "A firm handshake can show confidence.",
+            "role": "ext",
+            "zh": "有力的握手可以显示出自信。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhændʃeɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "handsome": {
     "meanings": [
@@ -1839,6 +2056,23 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "hans christian andersen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉斯·克里斯蒂安·安徒生"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌhænz ˈkrɪstjən ˈændərsən/",
+      "us": "/ˌhænz ˈkrɪstʃən ˈændərsən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "haphazard": {
     "meanings": [
       {
@@ -1901,6 +2135,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "happen to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生在...人身上；碰巧"
+        },
+        "sentences": [
+          {
+            "en": "I happen to know his phone number.",
+            "role": "basic",
+            "zh": "我刚好知道他的电话号码。"
+          },
+          {
+            "en": "She happen to be at the store when I got there.",
+            "role": "ext",
+            "zh": "当我到那儿的时候，她正好在商店里。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhæpən tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "happening": {
     "meanings": [
@@ -2035,6 +2296,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ/"
+    },
     "topic": "daily",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -2093,7 +2358,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhærəs/"
+      "uk": "/ˈhærəs/",
+      "us": "/həˈræs/"
     },
     "topic": "society",
     "level": "B2",
@@ -2235,7 +2501,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɑːd/"
+      "uk": "/hɑːd/",
+      "us": "/hɑːrd/"
     },
     "topic": "daily",
     "level": "A1",
@@ -2336,6 +2603,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hardly ever": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "几乎从不"
+        },
+        "sentences": [
+          {
+            "en": "I hardly ever go to the movies.",
+            "role": "basic",
+            "zh": "我几乎从不去看电影。"
+          },
+          {
+            "en": "He hardly ever eats junk food.",
+            "role": "ext",
+            "zh": "他几乎从不吃垃圾食品。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɑːdli ˈevə(r)/",
+      "us": "/ˈhɑːrdli ˈevər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hardness": {
     "meanings": [
@@ -2501,7 +2796,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɑːdi/"
+      "uk": "/ˈhɑːdi/",
+      "us": "/ˈhɑːrdi/"
     },
     "topic": "nature",
     "level": "B2",
@@ -2564,7 +2860,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɑːk/"
+      "uk": "/hɑ:k/",
+      "us": "/hɑrk/"
     },
     "topic": "daily",
     "level": "B2",
@@ -2595,7 +2892,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɑːm/"
+      "uk": "/hɑːm/",
+      "us": "/hɑːrm/"
     },
     "topic": "environment",
     "level": "B2",
@@ -2773,7 +3071,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɑːnɪs/"
+      "uk": "/ˈhɑːnɪs/",
+      "us": "/ˈhɑːrnɪs/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -2842,6 +3141,49 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "harry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不断骚扰；打扰"
+        },
+        "sentences": [
+          {
+            "en": "I saw Harry at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到哈利了。"
+          },
+          {
+            "en": "Harry is a very nice guy.",
+            "role": "ext",
+            "zh": "哈利是个非常好的人。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhæri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "harry potter and the philosopher's stone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《哈利・波特与 魔法石》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhæri ˈpɒtə(r) ənd ðə fɪˈlɒsəfəz stəʊn/",
+      "us": "/ˈhæri ˈpɑːtər ənd ðə fəˈlɑːsərz stoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "harsh": {
     "meanings": [
@@ -3215,6 +3557,22 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "hats off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(向某人)表示敬佩"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hæts ɒf tuː ˈsʌmbədi/",
+      "us": "/hæts ɔːf tuː ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "haughty": {
     "meanings": [
       {
@@ -3395,7 +3753,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hæv ə bæd koʊld/"
+      "uk": "/hæv ə bæd kəʊld/",
+      "us": "/hæv ə bæd koʊld/"
     },
     "topic": "health",
     "level": "A2",
@@ -3577,7 +3936,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hæv ə ˈpɑːrti/"
+      "uk": "/hæv ə ˈpɑːti/",
+      "us": "/hæv ə ˈpɑːrti/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3607,7 +3967,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hæv ə ˈstʌməkeɪk/"
+      "uk": "/hæv ə ˈstʌməkeɪk/",
+      "us": "/hæv ə ˈstʌməkˌeɪk/"
     },
     "topic": "health",
     "level": "A2",
@@ -3667,11 +4028,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hæv ən ˈɪŋɡlɪʃ ˈpɑːrti/"
+      "uk": "/hæv ən ˈɪŋɡlɪʃ ˈpɑːti/",
+      "us": "/hæv ən ˈɪŋɡlɪʃ pɑːrtɪ/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g6b"
+  },
+  "have an urge to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有冲动想去做...；有……的冲动"
+        },
+        "sentences": [
+          {
+            "en": "I have an urge to eat ice cream right now.",
+            "role": "basic",
+            "zh": "我现在就很想吃冰淇淋。"
+          },
+          {
+            "en": "He has an urge to go for a walk in the park.",
+            "role": "ext",
+            "zh": "他很想去公园散步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hæv æn ɜːdʒ tuː/",
+      "us": "/hæv æn ɜːrdʒ tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "have breakfast": {
     "meanings": [
@@ -3683,6 +4073,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/hæv ˈbrekfəst/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3697,6 +4090,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/hæv klɑːs/",
+      "us": "/hæv klæs/"
+    },
     "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
@@ -3711,9 +4108,40 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/hæv ˈdɪnə(r)/",
+      "us": "/hæv ˈdɪnər/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "have fun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玩得开心"
+        },
+        "sentences": [
+          {
+            "en": "I hope you have fun at the party.",
+            "role": "basic",
+            "zh": "我希望你在聚会上玩得开心。"
+          },
+          {
+            "en": "Let's have fun this weekend.",
+            "role": "ext",
+            "zh": "这个周末咱们玩得开心点吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/hæv fʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "have lunch": {
     "meanings": [
@@ -3725,9 +4153,39 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/hæv lʌntʃ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "have sth in common": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有共同之处；在某方面相似"
+        },
+        "sentences": [
+          {
+            "en": "We have a lot in common.",
+            "role": "basic",
+            "zh": "我们有很多共同之处。"
+          },
+          {
+            "en": "They have something in common with us.",
+            "role": "ext",
+            "zh": "他们和我们有一些共同之处。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hæv ˈsʌmθɪŋ ɪn ˈkɒmən/",
+      "us": "/hæv ˈsʌmθɪŋ ɪn ˈkɑmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "have summer holidays": {
     "meanings": [
@@ -3789,6 +4247,21 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g4a-2025"
+  },
+  "have to do with sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……有关系"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/hæv tu duː wɪð ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "haven": {
     "meanings": [
@@ -3860,6 +4333,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhævɪŋ klɑːs/",
+      "us": "/ˈhævɪŋ klæs/"
+    },
     "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
@@ -3894,6 +4371,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "hawaii": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏威夷"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to Hawaii.",
+            "role": "basic",
+            "zh": "我真的很想去夏威夷。"
+          },
+          {
+            "en": "Hawaii has beautiful beaches.",
+            "role": "ext",
+            "zh": "夏威夷有美丽的海滩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/həˈwaɪi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hawk": {
     "meanings": [
@@ -4044,7 +4548,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈheɪzl/"
+      "uk": "/ˈheɪzl/",
+      "us": "/ˈhezəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4144,6 +4649,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "head start": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "领先；领先优势：在竞争或比赛等方面",
+          "en": "If you have a head start on other people, you have an advantage over them in something such as a competition or race."
+        },
+        "sentences": [
+          {
+            "en": "He got a head start in the race because he practiced a lot before.",
+            "role": "basic",
+            "zh": "他在比赛中占得先机，因为他之前进行了大量的练习。"
+          },
+          {
+            "en": "She gave her sister a head start in the game.",
+            "role": "ext",
+            "zh": "她在游戏中让她妹妹先开始（占得先机）。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌhed ˈstɑːt/",
+      "us": "/ˌhed ˈstɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "head teacher": {
     "meanings": [
       {
@@ -4174,6 +4708,33 @@
     "topic": "education",
     "level": "B1",
     "origin": "seed:pep-g6a-legacy"
+  },
+  "head to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前往；朝着某个地方前进：向某个方向移动或前往"
+        },
+        "sentences": [
+          {
+            "en": "I'm so tired. I'll head to my bed right now.",
+            "role": "basic",
+            "zh": "我太累了。我现在就去我的床（睡觉）。"
+          },
+          {
+            "en": "Let's head to the park and have a picnic.",
+            "role": "ext",
+            "zh": "让我们去公园野餐吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/hed tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "headache": {
     "meanings": [
@@ -4601,6 +5162,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "healthily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康地",
+          "en": "In a way that shows a person or living thing is strong and well."
+        },
+        "sentences": [
+          {
+            "en": "We should healthily eat more fruits and vegetables.",
+            "role": "basic",
+            "zh": "我们应该健康地多吃水果和蔬菜。"
+          },
+          {
+            "en": "If you want to lose weight, you need to healthily control your diet.",
+            "role": "ext",
+            "zh": "如果你想减肥，你需要健康地控制饮食。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhelθɪli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "healthy": {
     "meanings": [
       {
@@ -4631,6 +5220,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "healthy food": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康的食品"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat healthy food.",
+            "role": "basic",
+            "zh": "我喜欢吃健康的食物。"
+          },
+          {
+            "en": "Healthy food is very important for our body.",
+            "role": "ext",
+            "zh": "健康的食物对我们的身体非常重要。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhelθi fuːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "heap": {
     "meanings": [
@@ -4695,6 +5311,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hear from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听到；接到...的信"
+        },
+        "sentences": [
+          {
+            "en": "I hope to hear from you soon.",
+            "role": "basic",
+            "zh": "我希望很快收到你的来信。"
+          },
+          {
+            "en": "She wants to hear from her old friends.",
+            "role": "ext",
+            "zh": "她想要收到她老朋友们的来信。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hɪə frɒm/",
+      "us": "/hɪr frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hear of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听说；听说：意指知道（某人或某事）的存在"
+        },
+        "sentences": [
+          {
+            "en": "I hear of a new restaurant in town.",
+            "role": "basic",
+            "zh": "我听说镇上有一家新餐馆。"
+          },
+          {
+            "en": "She hear of the accident yesterday.",
+            "role": "ext",
+            "zh": "她昨天听说了那场事故。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hɪər ɒv/",
+      "us": "/hɪr əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hearing": {
     "meanings": [
       {
@@ -4719,7 +5391,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɪərɪŋ/"
+      "uk": "/ˈhɪərɪŋ/",
+      "us": "/ˈhɪrɪŋ/"
     },
     "topic": "health",
     "level": "B1",
@@ -4768,9 +5441,42 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɑːtʃeɪpd keɪk/",
+      "us": "/ˈhɑːrtˈʃeɪpd keɪk/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "heartbeat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心跳；心搏",
+          "en": "Your heartbeat is the regular movement of your heart as it pumps blood around your body."
+        },
+        "sentences": [
+          {
+            "en": "I can feel my heartbeat when I'm nervous.",
+            "role": "basic",
+            "zh": "当我紧张的时候我能感觉到自己的心跳。"
+          },
+          {
+            "en": "The doctor checked my heartbeat.",
+            "role": "ext",
+            "zh": "医生检查了我的心跳。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɑːtbiːt/",
+      "us": "/ˈhɑːrtbiːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "heartfelt": {
     "meanings": [
@@ -4827,7 +5533,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɑːθ/"
+      "uk": "/hɑ:θ/",
+      "us": "/hɑrθ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5022,6 +5729,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "heatwave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "热浪；酷热期",
+          "en": "A heatwave is a period of time during which the weather is much hotter than usual."
+        },
+        "sentences": [
+          {
+            "en": "We are experiencing a heatwave this week.",
+            "role": "basic",
+            "zh": "我们这周正在经历一场热浪。"
+          },
+          {
+            "en": "The heatwave made me feel so tired.",
+            "role": "ext",
+            "zh": "热浪让我感觉很疲惫。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhiːtweɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "heave": {
     "meanings": [
@@ -5508,6 +6243,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "heimlich manoeuvre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海姆里克腹部冲击法；海姆立克急救法：一种用于解救窒息患者的急救技术"
+        },
+        "sentences": [
+          {
+            "en": "I know how to do the Heimlich manoeuvre.",
+            "role": "basic",
+            "zh": "我知道如何做海姆立克急救法。"
+          },
+          {
+            "en": "The Heimlich manoeuvre can save a choking person.",
+            "role": "ext",
+            "zh": "海姆立克急救法能挽救噎住的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhaɪmlɪk mənuːvə(r)/",
+      "us": "/ˈhaɪmlɪk mənuːvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "heir": {
     "meanings": [
       {
@@ -5532,7 +6295,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/eər/"
+      "uk": "/eə(r)/",
+      "us": "/er/"
     },
     "topic": "society",
     "level": "B2",
@@ -5569,6 +6333,33 @@
     "topic": "society",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "helen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海伦"
+        },
+        "sentences": [
+          {
+            "en": "I met Helen yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了海伦。"
+          },
+          {
+            "en": "Helen is a very kind girl.",
+            "role": "ext",
+            "zh": "海伦是一个非常善良的女孩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhelən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "helicopter": {
     "meanings": [
@@ -5657,7 +6448,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/həˈləʊ/"
+      "uk": "/həˈləʊ/",
+      "us": "/həˈloʊ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -5781,11 +6573,80 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/help oʊld ˈpiːpəl/"
+      "uk": "/help əʊld ˈpiːpəl/",
+      "us": "/help oʊld ˈpiːpəl/"
     },
     "topic": "society",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "help out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助（某人）摆脱困境或危难；帮助……出"
+        },
+        "sentences": [
+          {
+            "en": "I often help out at the local community center.",
+            "role": "basic",
+            "zh": "我经常在当地的社区中心帮忙。"
+          },
+          {
+            "en": "Can you help out with my homework?",
+            "role": "ext",
+            "zh": "你能帮我做家庭作业吗？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/help aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "help sb to one's feet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助某人站起身来"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/help ˈsʌmbədi tuː wʌnz fiːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "help sb with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助某人做（某事）"
+        },
+        "sentences": [
+          {
+            "en": "I often help my mother with the housework.",
+            "role": "basic",
+            "zh": "我经常帮我妈妈做家务。"
+          },
+          {
+            "en": "He will help his friend with the project.",
+            "role": "ext",
+            "zh": "他将帮助他的朋友做这个项目。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/help sʌmbədi wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "helped": {
     "meanings": [
@@ -5878,6 +6739,32 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "helsinki": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赫尔辛基（芬兰首都）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Helsinki.",
+            "role": "basic",
+            "zh": "我想要去赫尔辛基游玩。"
+          },
+          {
+            "en": "Have you ever been to Helsinki?",
+            "role": "ext",
+            "zh": "你去过赫尔辛基吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhelsɪŋki/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hem": {
     "meanings": [
@@ -6028,12 +6915,68 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhensˈfɔːθ/"
+      "uk": "/ˌhensˈfɔːθ/",
+      "us": "/ˌhensˈfɔːrθ/"
     },
     "topic": "society",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "henry adams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亨利·亚当斯"
+        },
+        "sentences": [
+          {
+            "en": "I met Henry Adams at the party yesterday.",
+            "role": "basic",
+            "zh": "我昨天在聚会上遇到了亨利·亚当斯。"
+          },
+          {
+            "en": "Henry Adams is a very nice person.",
+            "role": "ext",
+            "zh": "亨利·亚当斯是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhenri ˈædəmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "henry norman bethune": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亨利·诺曼·白求恩"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Henry Norman Bethune was a great doctor.",
+            "role": "basic",
+            "zh": "我听说亨利·诺尔曼·白求恩是一位伟大的医生。"
+          },
+          {
+            "en": "Henry Norman Bethune made great contributions to the medical field.",
+            "role": "ext",
+            "zh": "亨利·诺尔曼·白求恩对医学领域做出了巨大贡献。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhenri ˈnɔːmən bəˈθjun/",
+      "us": "/ˈhenri ˈnɔːrmən bəˈθjun/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hepatitis": {
     "meanings": [
@@ -6366,6 +7309,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/hɪə juː ɑː(r)/",
+      "us": "/hɪr juː ɑːr/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -7071,7 +8018,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɪkʌp/"
+      "uk": "/'hɪkʌp/",
+      "us": "/ˈhɪkəp/"
     },
     "topic": "health",
     "level": "B1",
@@ -7257,6 +8205,77 @@
     "topic": "sport",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "high-end": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高端的；深受老练的、识货的顾客喜爱的",
+          "en": "High-end products, especially electronic products, are the most expensive of their kind."
+        },
+        "sentences": [
+          {
+            "en": "I can't afford those high - end products.",
+            "role": "basic",
+            "zh": "我买不起那些高端产品。"
+          },
+          {
+            "en": "This store only sells high - end clothes.",
+            "role": "ext",
+            "zh": "这家商店只售卖高端服装。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌhaɪ ˈend/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "high-speed train": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高速列车"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌhaɪ spiːd treɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "high-tech": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高科技的",
+          "en": "High-tech activities or equipment involve or result from the use of high technology."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in high - tech products.",
+            "role": "basic",
+            "zh": "我对高科技产品感兴趣。"
+          },
+          {
+            "en": "There are many high - tech companies in this area.",
+            "role": "ext",
+            "zh": "这个地区有很多高科技公司。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌhaɪ ˈtek/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "highland": {
     "meanings": [
@@ -7901,11 +8920,48 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɪp hɒp/"
+      "uk": "/hɪp hɒp/",
+      "us": "/hɪp hɑːp/"
     },
     "topic": "arts",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "hip-hop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "街舞；嘻哈文化",
+          "en": "Hip-hop is a form of popular culture which started among young black people in the United States in the 1980s. It includes rap music and graffiti art."
+        },
+        "sentences": [
+          {
+            "en": "I really like hip - hop.",
+            "role": "basic",
+            "zh": "我真的很喜欢嘻哈（文化/音乐）。"
+          },
+          {
+            "en": "He is good at hip - hop dancing.",
+            "role": "ext",
+            "zh": "他擅长嘻哈舞蹈。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "嘻哈的；嘻哈文化的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɪp hɒp/",
+      "us": "/ˈhɪp hɑːp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hippie": {
     "meanings": [
@@ -8275,12 +9331,30 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhɪðəˈtuː/"
+      "uk": "/ˌhɪðəˈtuː/",
+      "us": "/ˌhɪðərˈtuː/"
     },
     "topic": "uncategorized",
     "level": "C2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hitler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希特勒；希特勒（纳粹德国元首）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɪtlə(r)/",
+      "us": "/ˈhɪtlər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hive": {
     "meanings": [
@@ -8369,7 +9443,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɔːs/"
+      "uk": "/hɔːs/",
+      "us": "/hɔːrs/"
     },
     "topic": "health",
     "level": "B1",
@@ -8535,6 +9610,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hold on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等一等（别挂电话）",
+          "en": "If you hold on, or hold onto something, you keep your hand on it or around it, for example to prevent the thing from falling or to support yourself."
+        },
+        "sentences": [
+          {
+            "en": "I'm coming. Hold on a minute.",
+            "role": "basic",
+            "zh": "我就来。等一下。"
+          },
+          {
+            "en": "The line is busy. Hold on, please.",
+            "role": "ext",
+            "zh": "电话占线。请稍等。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/həʊld ɒn/",
+      "us": "/hoʊld ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hold up": {
     "meanings": [
       {
@@ -8559,7 +9663,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/həʊld ʌp/"
+      "uk": "/həʊld ʌp/",
+      "us": "/hoʊld ʌp/"
     },
     "topic": "daily",
     "level": "B1",
@@ -8659,6 +9764,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "holi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡里节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhoʊli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "holiday": {
     "meanings": [
       {
@@ -8734,7 +9854,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɒlɪdeɪz/"
+      "uk": "/'hɒlɪdɪs/",
+      "us": "/'hɒləˌdeɪz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -8932,6 +10053,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "home economics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家庭经济学；家政学"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in home economics.",
+            "role": "basic",
+            "zh": "我对家政学感兴趣。"
+          },
+          {
+            "en": "Home economics is a useful subject.",
+            "role": "ext",
+            "zh": "家政学是一门有用的学科。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/həʊm ˌiːkəˈnɒmɪks/",
+      "us": "/hoʊm ˌiːkəˈnɑːmɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "homeland": {
     "meanings": [
       {
@@ -9091,6 +10239,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "homesickness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乡愁；思乡病",
+          "en": "If you have homesickness, you feel unhappy because you are away from home and are missing your family, friends, and home very much."
+        },
+        "sentences": [
+          {
+            "en": "I often feel homesickness when I'm away from my family.",
+            "role": "basic",
+            "zh": "当我远离家人时，我经常会想家。"
+          },
+          {
+            "en": "He can't bear the homesickness anymore, so he decides to go back home.",
+            "role": "ext",
+            "zh": "他再也忍受不了思乡之情了，所以决定回家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhəʊmsɪknəs/",
+      "us": "/ˈhoʊmsɪknəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "homestay": {
     "meanings": [
       {
@@ -9178,7 +10355,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhəʊmtaʊn/"
+      "uk": "/ˈhəʊmtaʊn/",
+      "us": "/ˈhoʊmtaʊn/"
     },
     "topic": "city",
     "level": "A2",
@@ -9273,7 +10451,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhɒməˈdʒiːniəs/"
+      "uk": "/ˌhɒməˈdʒiːniəs/",
+      "us": "/ˌhoʊməˈdʒiːniəs/"
     },
     "topic": "science",
     "level": "C1",
@@ -9438,6 +10617,49 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "honeycomb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜂窝；蜂窝状物",
+          "en": "A honeycomb is a wax structure consisting of rows of six-sided spaces where bees store their honey."
+        },
+        "sentences": [
+          {
+            "en": "The honeycomb is full of honey.",
+            "role": "basic",
+            "zh": "蜂巢里满是蜂蜜。"
+          },
+          {
+            "en": "Be careful not to break the honeycomb.",
+            "role": "ext",
+            "zh": "小心别弄坏蜂巢。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "使布满小孔；成蜂窝状"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "像蜂巢的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhʌnikəʊm/",
+      "us": "/ˈhʌnikoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "honeymoon": {
     "meanings": [
       {
@@ -9468,6 +10690,50 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hong kong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香港"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Hong Kong.",
+            "role": "basic",
+            "zh": "我想要去香港游玩。"
+          },
+          {
+            "en": "Many people love Hong Kong.",
+            "role": "ext",
+            "zh": "许多人喜爱香港。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌhɒŋ ˈkɒŋ/",
+      "us": "/ˌhɑːŋ ˈkɑːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hong kong-zhuhai-macao bridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "港珠澳大桥"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌhɒŋ ˈkɒŋ dʒuːˈhaɪ məˈkaʊ brɪdʒ/",
+      "us": "/ˌhɔːŋ ˈkɑːŋ dʒuːˈhaɪ məˈkaʊ brɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "honk": {
     "meanings": [
@@ -9863,7 +11129,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/huːt/"
+      "uk": "/hu:t/",
+      "us": "/hut/"
     },
     "topic": "nature",
     "level": "B1",
@@ -10022,7 +11289,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhəʊplɪs/"
+      "uk": "/ˈhəʊpləs/",
+      "us": "/ˈhoʊpləs/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -10231,7 +11499,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɔːn/"
+      "uk": "/hɔːn/",
+      "us": "/hɔːrn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -10357,7 +11626,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/həˈrɪfɪk/"
+      "uk": "/həˈrɪfɪk/",
+      "us": "/hɔˈrɪfɪk, hɑ-/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -10388,7 +11658,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɒrɪfaɪd/"
+      "uk": "/ˈhɒrɪfaɪd/",
+      "us": "/ˈhɔːrɪfaɪd/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -10514,7 +11785,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɔːrsbæk/"
+      "uk": "/ˈhɔːsbæk/",
+      "us": "/ˈhɔːrsbæk/"
     },
     "topic": "sport",
     "level": "B1",
@@ -10949,6 +12221,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hot and sour soup": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酸辣汤"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hɒt ənd saʊə suːp/",
+      "us": "/hɑt ənd saʊər suːp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hot chocolate": {
     "meanings": [
       {
@@ -10973,7 +12261,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhɒt ˈtʃɒklət/"
+      "uk": "/ˌhɒt ˈtʃɒklət/",
+      "us": "/ˌhɑːt ˈtʃɔːklət/"
     },
     "topic": "daily",
     "level": "A2",
@@ -11011,6 +12300,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "hot pot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火锅"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat hot pot in winter.",
+            "role": "basic",
+            "zh": "我喜欢在冬天吃火锅。"
+          },
+          {
+            "en": "Hot pot is very popular in some areas.",
+            "role": "ext",
+            "zh": "火锅在一些地区非常受欢迎。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/hɒt pɒt/",
+      "us": "/hɑːt pɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hotel": {
     "meanings": [
@@ -11144,7 +12461,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈaʊə/"
+      "uk": "/ˈaʊə(r)/",
+      "us": "/ˈaʊər/"
     },
     "topic": "daily",
     "level": "A1",
@@ -11542,7 +12860,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌhaʊ ˈəʊld/"
+      "uk": "/haʊ əʊld/",
+      "us": "/haʊ oʊld/"
     },
     "topic": "daily",
     "level": "A2",
@@ -11611,6 +12930,50 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hsk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "HSK单纯疱疹性角膜；炎汉语水平考试"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/eɪtʃ es keɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "huangguoshu waterfall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄果树瀑布；黄果树瀑布：位于中国贵州省安顺市境内的一处著名景点"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Huangguoshu Waterfall.",
+            "role": "basic",
+            "zh": "我真的很想去参观黄果树瀑布。"
+          },
+          {
+            "en": "Have you ever been to Huangguoshu Waterfall?",
+            "role": "ext",
+            "zh": "你去过黄果树瀑布吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhwɒŋ gɒ ʃuː ˈwɔːtərfɔːl/",
+      "us": "/ˈhwɑːŋ gɒ ʃuː ˈwɔːtəfɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hub": {
     "meanings": [
       {
@@ -11641,6 +13004,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hubert hudson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休伯特·哈德逊；休伯特哈德逊"
+        },
+        "sentences": [
+          {
+            "en": "I met Hubert Hudson yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了休伯特·哈德森。"
+          },
+          {
+            "en": "Hubert Hudson is a very interesting person.",
+            "role": "ext",
+            "zh": "休伯特·哈德森是一个非常有趣的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhjuːbət ˈhʌds(ə)n/",
+      "us": "/ˈhjuːbərt ˈhʌds(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "huddle": {
     "meanings": [
@@ -11766,6 +13157,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hugo award": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雨果奖"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Hugo Award is very prestigious in the science fiction field.",
+            "role": "basic",
+            "zh": "我听说在科幻领域非常有声望。"
+          },
+          {
+            "en": "Many excellent works have won the Hugo Award.",
+            "role": "ext",
+            "zh": "许多优秀的作品都获得了。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhjuːɡəʊ əˈwɔːd/",
+      "us": "/ˈhjuːɡoʊ əˈwɔːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hull": {
     "meanings": [
       {
@@ -11858,6 +13277,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "human being": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人",
+          "en": "A human being is a man, woman, or child."
+        },
+        "sentences": [
+          {
+            "en": "Every human being has the right to live.",
+            "role": "basic",
+            "zh": "每个人类都有生存的权利。"
+          },
+          {
+            "en": "Human being is the most intelligent species on earth.",
+            "role": "ext",
+            "zh": "人类是地球上最聪明的物种。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈhjuːmən ˈbiːɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "humane": {
     "meanings": [
@@ -11976,7 +13423,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hjuːˈmænətiz/"
+      "uk": "/hjuːˈmænɪtɪz/",
+      "us": "/hjuːˈmænətɪz/"
     },
     "topic": "education",
     "level": "C1",
@@ -12191,7 +13639,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhjuːmə/"
+      "uk": "/ˈhjuːmə(r)/",
+      "us": "/ˈhjuːmər/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -12373,6 +13822,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hundreds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数百个，许多，数以百计"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/'hʌndrədz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hundredth": {
     "meanings": [
       {
@@ -12406,7 +13870,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhʌndrədθ/"
+      "uk": "/ˈhʌndrədθ/",
+      "us": "/ˈhʌndrɪdθ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -12656,7 +14121,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɜːl/"
+      "uk": "/hɜːl/",
+      "us": "/hɜːrl/"
     },
     "topic": "society",
     "level": "B1",
@@ -12726,6 +14192,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "hurricane katrina": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡里特娜飓风；卡特里娜飓风"
+        },
+        "sentences": [
+          {
+            "en": "I still remember Hurricane Katrina which brought great destruction.",
+            "role": "basic",
+            "zh": "我仍然记得带来巨大破坏的卡特里娜飓风。"
+          },
+          {
+            "en": "Hurricane Katrina was one of the most devastating disasters in the US.",
+            "role": "ext",
+            "zh": "卡特里娜飓风是美国最具毁灭性的灾难之一。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhʌrɪkən kʌˈtriːnə/",
+      "us": "/ˈhɜːrəkeɪn kəˈtriːnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "hurry": {
     "meanings": [
       {
@@ -12750,7 +14244,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhʌri/"
+      "uk": "/ˈhʌri/",
+      "us": "/ˈhɜːri/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12781,7 +14276,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhʌri ʌp/"
+      "uk": "/ˈhʌri ʌp/",
+      "us": "/ˈhɜːri ʌp/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12811,12 +14307,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/hɜːt/"
+      "uk": "/hɜːt/",
+      "us": "/hɜːrt/"
     },
     "topic": "health",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "hurtful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤感情的",
+          "en": "If you say that someone's comments or actions are hurtful, you mean that they are unkind and upsetting."
+        },
+        "sentences": [
+          {
+            "en": "Your hurtful words really made me sad.",
+            "role": "basic",
+            "zh": "你伤人的话真的让我很伤心。"
+          },
+          {
+            "en": "Don't say such hurtful things to your friends.",
+            "role": "ext",
+            "zh": "不要对你的朋友说这么伤人的话。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈhɜːtf(ə)l/",
+      "us": "/ˈhɜːrtf(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "hurtle": {
     "meanings": [
@@ -13179,7 +14705,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/haɪˈiːnə/"
+      "uk": "/haɪ'i:nə/",
+      "us": "/haɪˈinə/"
     },
     "topic": "nature",
     "level": "B1",
@@ -13304,7 +14831,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhɪpəkrɪt/"
+      "uk": "/ˈhɪpəkrɪt/",
+      "us": "/ˈhɪpəˌkrɪt/"
     },
     "topic": "society",
     "level": "B2",

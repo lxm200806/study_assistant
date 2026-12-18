@@ -1,3 +1,5 @@
+import type { WordPronunciation, WordSyllables } from '../data/vocabulary/enrichment'
+
 export type WordType = 'listening' | 'speaking' | 'reading' | 'writing'
 
 export interface LoginDto {
@@ -76,6 +78,8 @@ export interface Vocabulary {
   phonetic: string
   phoneticUk?: string
   phoneticUs?: string
+  syllables?: WordSyllables
+  pronunciation?: WordPronunciation
   image?: string
   visual?: boolean
   example?: string

@@ -122,6 +122,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "oakland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥克兰；奥克兰（美国加州西部城市）"
+        },
+        "sentences": [
+          {
+            "en": "I'm from Oakland.",
+            "role": "basic",
+            "zh": "我来自奥克兰。"
+          },
+          {
+            "en": "There are many interesting places in Oakland.",
+            "role": "ext",
+            "zh": "奥克兰有很多有趣的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊklənd/",
+      "us": "/ˈoʊklənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "oar": {
     "meanings": [
       {
@@ -396,7 +424,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈbɪtʃuəri/"
+      "uk": "/əˈbɪtʃuəri/",
+      "us": "/oʊˈbɪtʃueri/"
     },
     "topic": "media",
     "level": "B2",
@@ -3027,7 +3056,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əʊld/"
+      "uk": "/əʊld/",
+      "us": "/oʊld/"
     },
     "topic": "daily",
     "level": "A1",
@@ -3129,6 +3159,89 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "oliver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥利弗（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "My friend Oliver likes reading books.",
+            "role": "basic",
+            "zh": "我的朋友奥利弗喜欢读书。"
+          },
+          {
+            "en": "Oliver is a very kind person.",
+            "role": "ext",
+            "zh": "奥利弗是一个非常善良的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɒlɪvə(r)/",
+      "us": "/ˈɑːlɪvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oliver twist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《雾都孤儿》；雾都孤儿（书名）"
+        },
+        "sentences": [
+          {
+            "en": "I read Oliver Twist last year. It was really interesting.",
+            "role": "basic",
+            "zh": "我去年读了《雾都孤儿》。它真的很有趣。"
+          },
+          {
+            "en": "Have you seen the movie based on Oliver Twist?",
+            "role": "ext",
+            "zh": "你看过根据《雾都孤儿》改编的电影吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɒlɪvə ˈtwɪst/",
+      "us": "/ˌɑːlɪvər ˈtwɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "olivia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥利维娅（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I met Olivia at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园遇到了奥利维亚。"
+          },
+          {
+            "en": "Olivia is a very kind girl.",
+            "role": "ext",
+            "zh": "奥利维亚是一个非常善良的女孩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈlɪviə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "olympic": {
     "meanings": [
       {
@@ -3183,7 +3296,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈlɪmpɪks/"
+      "uk": "/əˈlɪmpɪks/",
+      "us": "/əˌlɪmpɪks/"
     },
     "topic": "sport",
     "level": "A2",
@@ -3380,6 +3494,230 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "on a basis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以...的方式；在…基础"
+        },
+        "sentences": [
+          {
+            "en": "We should make decisions on a basis of facts.",
+            "role": "basic",
+            "zh": "我们应该基于事实做决定。"
+          },
+          {
+            "en": "They evaluate employees on a basis of their performance.",
+            "role": "ext",
+            "zh": "他们基于员工的表现对员工进行评估。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ə ˈbeɪsɪs/",
+      "us": "/ɑːn ə ˈbeɪsɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on a diet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节食；节食：为了减肥而减少食物摄入量或只吃特定类型的食物"
+        },
+        "sentences": [
+          {
+            "en": "I can't eat ice cream on a diet.",
+            "role": "basic",
+            "zh": "我在节食，不能吃冰淇淋。"
+          },
+          {
+            "en": "She looks thinner because she is on a diet.",
+            "role": "ext",
+            "zh": "她看起来更瘦了，因为她在节食。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ə ˈdaɪət/",
+      "us": "/ɑːn ə ˈdaɪət/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on average": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平均；通常情况下的：指在通常情况下的表现或平均水平"
+        },
+        "sentences": [
+          {
+            "en": "People, on average, need about eight hours of sleep a day.",
+            "role": "basic",
+            "zh": "人们平均每天需要大约8小时的睡眠。"
+          },
+          {
+            "en": "In this city, on average, it rains three days a week.",
+            "role": "ext",
+            "zh": "在这个城市，平均每周有三天会下雨。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ˈævərɪdʒ/",
+      "us": "/ɑːn ˈævərɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on behalf of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "代表；作为代言人"
+        },
+        "sentences": [
+          {
+            "en": "I'm here on behalf of my sister.",
+            "role": "basic",
+            "zh": "我代表我姐姐来这里。"
+          },
+          {
+            "en": "He made a speech on behalf of the whole class.",
+            "role": "ext",
+            "zh": "他代表全班发表了一次演讲。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn bɪˈhɑːf əv/",
+      "us": "/ɑːn bɪˈhæf əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on board": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在船（车或飞机）上；在船上（或飞机上、火车上）：指在船、飞机或火车内部"
+        },
+        "sentences": [
+          {
+            "en": "We have two new members on board.",
+            "role": "basic",
+            "zh": "我们有两名新成员加入。"
+          },
+          {
+            "en": "There are some problems on board the ship.",
+            "role": "ext",
+            "zh": "船上有一些问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn bɔːd/",
+      "us": "/ɑːn bɔːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on duty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值日"
+        },
+        "sentences": [
+          {
+            "en": "Who is on duty today?",
+            "role": "basic",
+            "zh": "今天谁值班？"
+          },
+          {
+            "en": "I am on duty this week.",
+            "role": "ext",
+            "zh": "我这周值班。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ˈdjuːti/",
+      "us": "/ɑːn ˈduːti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on earth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在世上；究竟"
+        },
+        "sentences": [
+          {
+            "en": "What on earth are you doing?",
+            "role": "basic",
+            "zh": "你到底在做什么?"
+          },
+          {
+            "en": "Who on earth is he?",
+            "role": "ext",
+            "zh": "他究竟是谁?"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ɜːθ/",
+      "us": "/ɑːn ɜːrθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on fire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "着火；起火"
+        },
+        "sentences": [
+          {
+            "en": "The house is on fire.",
+            "role": "basic",
+            "zh": "房子着火了。"
+          },
+          {
+            "en": "Look! That car is on fire.",
+            "role": "ext",
+            "zh": "看！那辆车着火了。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ˈfaɪə(r)/",
+      "us": "/ɑːn ˈfaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "on foot": {
     "meanings": [
       {
@@ -3411,6 +3749,134 @@
     "level": "A2",
     "origin": "seed:jt-g6b"
   },
+  "on hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在手头；临近"
+        },
+        "sentences": [
+          {
+            "en": "I always like to have some snacks on hand.",
+            "role": "basic",
+            "zh": "我总是喜欢手头有一些零食。"
+          },
+          {
+            "en": "We should keep some tools on hand for emergencies.",
+            "role": "ext",
+            "zh": "我们应该手头备着一些工具以应对紧急情况。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn hænd/",
+      "us": "/ɑːn hænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on purpose": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意；有意"
+        },
+        "sentences": [
+          {
+            "en": "I think he broke my cup on purpose.",
+            "role": "basic",
+            "zh": "我认为他故意打碎了我的杯子。"
+          },
+          {
+            "en": "She didn't forget it on purpose.",
+            "role": "ext",
+            "zh": "她不是故意忘记它的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ˈpɜːpəs/",
+      "us": "/ɑːn ˈpɜːrpəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on show": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被展示；被陈列"
+        },
+        "sentences": [
+          {
+            "en": "There are many paintings on show in the gallery.",
+            "role": "basic",
+            "zh": "画廊里有许多绘画作品在展出。"
+          },
+          {
+            "en": "A lot of new products are on show in this store.",
+            "role": "ext",
+            "zh": "这家商店里有很多新产品在展示。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ʃəʊ/",
+      "us": "/ɑːn ʃoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on the basis of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以...为基础；根据"
+        },
+        "sentences": [
+          {
+            "en": "We made the decision on the basis of his advice.",
+            "role": "basic",
+            "zh": "我们根据他的建议做了这个决定。"
+          },
+          {
+            "en": "They chose the place on the basis of its location.",
+            "role": "ext",
+            "zh": "他们根据地理位置选择了这个地方。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ðə ˈbeɪsɪs əv/",
+      "us": "/ɑːn ðə ˈbeɪsɪs əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "on the go": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忙碌的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɒn ðə ˈɡəʊ/",
+      "us": "/ˈɑːn ðə ˈɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "on the left": {
     "meanings": [
       {
@@ -3421,9 +3887,41 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ðə left/",
+      "us": "/ɑːn ðə left/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "on the move": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在前进；在活动"
+        },
+        "sentences": [
+          {
+            "en": "I like to be on the move during holidays.",
+            "role": "basic",
+            "zh": "我喜欢在假期里四处走走。"
+          },
+          {
+            "en": "The troops are on the move towards the front line.",
+            "role": "ext",
+            "zh": "部队正在向前线行进。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ðə muːv/",
+      "us": "/ɑːn ðə muːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "on the right": {
     "meanings": [
@@ -3435,6 +3933,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn ðə raɪt/",
+      "us": "/ɑːn ðə raɪt/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -3463,11 +3965,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɒn taɪm/"
+      "uk": "/ɒn taɪm/",
+      "us": "/ɑːn taɪm/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "on top of the world": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幸福至极；非常快乐"
+        },
+        "sentences": [
+          {
+            "en": "I just got a promotion at work, and I feel on top of the world.",
+            "role": "basic",
+            "zh": "我刚刚在工作中得到晋升，感觉欣喜若狂。"
+          },
+          {
+            "en": "When I won the first prize in the competition, I was on top of the world.",
+            "role": "ext",
+            "zh": "当我在比赛中获得一等奖时，我高兴极了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒn tɒp əv ðə wɜːld/",
+      "us": "/ɑːn tɑːp əv ðə wɜːrld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "once": {
     "meanings": [
@@ -3500,6 +4031,89 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "once and for all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底了结地；一劳永逸地"
+        },
+        "sentences": [
+          {
+            "en": "We need to once and for all solve this problem.",
+            "role": "basic",
+            "zh": "我们需要一劳永逸地解决这个问题。"
+          },
+          {
+            "en": "Let's once and for all decide who is in charge.",
+            "role": "ext",
+            "zh": "让我们一劳永逸地决定谁负责。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wʌns ænd fɔː ɔːl/",
+      "us": "/wʌns ænd fɔːr ɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "once in a while": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶尔；有时"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat junk food once in a while.",
+            "role": "basic",
+            "zh": "我偶尔喜欢吃垃圾食品。"
+          },
+          {
+            "en": "He goes fishing once in a while.",
+            "role": "ext",
+            "zh": "他偶尔去钓鱼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wʌns ɪn ə waɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "once upon a time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从前"
+        },
+        "sentences": [
+          {
+            "en": "I heard a story that once upon a time, there was a beautiful princess.",
+            "role": "basic",
+            "zh": "我听过一个故事，从前，有一位美丽的公主。"
+          },
+          {
+            "en": "Once upon a time, my grandfather was a very strong man.",
+            "role": "ext",
+            "zh": "从前，我的祖父是一个非常强壮的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wʌns əˈpɒn ə taɪm/",
+      "us": "/wʌns əˈpɑːn ə taɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "one": {
     "meanings": [
       {
@@ -3531,6 +4145,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "one another": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "互相"
+        },
+        "sentences": [
+          {
+            "en": "We should help one another.",
+            "role": "basic",
+            "zh": "我们应该互相帮助。"
+          },
+          {
+            "en": "They often talk to one another.",
+            "role": "ext",
+            "zh": "他们经常互相交谈。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌwʌn əˈnʌðə(r)/",
+      "us": "/ˌwʌn əˈnʌðər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "one by one": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个接一个"
+        },
+        "sentences": [
+          {
+            "en": "The students came in one by one.",
+            "role": "basic",
+            "zh": "学生们一个接一个地进来。"
+          },
+          {
+            "en": "Please pick up the toys one by one.",
+            "role": "ext",
+            "zh": "请一个一个地捡起玩具。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wʌn baɪ wʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "one hundred": {
     "meanings": [
       {
@@ -3560,6 +4229,22 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g4b"
+  },
+  "one-size-fits-all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通用的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wʌn saɪz fɪts ˈɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "onerous": {
     "meanings": [
@@ -3764,6 +4449,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "only if": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "只有"
+        },
+        "sentences": [
+          {
+            "en": "I will go to the party only if you come with me.",
+            "role": "basic",
+            "zh": "只有你和我一起去，我才会去参加聚会。"
+          },
+          {
+            "en": "She will buy that dress only if it is on sale.",
+            "role": "ext",
+            "zh": "只有当那件衣服在促销时，她才会买。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊnli ɪf/",
+      "us": "/ˈoʊnli ɪf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "onset": {
     "meanings": [
       {
@@ -3827,6 +4540,34 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "ontario": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安大略省（加拿大）；安大略省（加拿大省份）"
+        },
+        "sentences": [
+          {
+            "en": "I live in Ontario.",
+            "role": "basic",
+            "zh": "我住在安大略省。"
+          },
+          {
+            "en": "Ontario has many beautiful lakes.",
+            "role": "ext",
+            "zh": "安大略省有许多美丽的湖泊。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɒnˈteəriəʊ/",
+      "us": "/ɑːnˈterioʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "onto": {
     "meanings": [
@@ -3935,7 +4676,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/uːz/"
+      "uk": "/u:z/",
+      "us": "/uz/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -4036,6 +4778,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "open up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打开；开放",
+          "en": "If a place, economy, or area of interest opens up, or if someone opens it up, more people can go there or become involved in it."
+        },
+        "sentences": [
+          {
+            "en": "I hope you can open up to me.",
+            "role": "basic",
+            "zh": "我希望你能向我敞开心扉。"
+          },
+          {
+            "en": "They decide to open up a new store.",
+            "role": "ext",
+            "zh": "他们决定开一家新店。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊpən ʌp/",
+      "us": "/ˈoʊpən ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "open-air": {
     "meanings": [
@@ -5357,7 +6128,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːkɪstrə/"
+      "uk": "/ˈɔːkɪstrə/",
+      "us": "/ˈɔːrkɪstrə/"
     },
     "topic": "arts",
     "level": "B1",
@@ -5388,12 +6160,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːkɪd/"
+      "uk": "/ˈɔːkɪd/",
+      "us": "/ˈɔːrkɪd/"
     },
     "topic": "nature",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "orchid pavilion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兰亭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɔːkɪd pəˈvɪljən/",
+      "us": "/ˈɔːrkɪd pəˈvɪljən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ordain": {
     "meanings": [
@@ -5419,7 +6208,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːˈdeɪn/"
+      "uk": "/ɔ:ˈdeɪn/",
+      "us": "/ɔrˈdeɪn/"
     },
     "topic": "society",
     "level": "B2",
@@ -5450,7 +6240,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːˈdiːl/"
+      "uk": "/ɔːˈdiːl/",
+      "us": "/ɔːrˈdiːl/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -5609,7 +6400,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːdnri/"
+      "uk": "/ˈɔːd(ə)nri/",
+      "us": "/ˈɔːrdneri/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5704,7 +6496,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːɡˈænɪk/"
+      "uk": "/ɔːˈɡænɪk/",
+      "us": "/ɔːrˈɡænɪk/"
     },
     "topic": "environment",
     "level": "B2",
@@ -5735,7 +6528,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɔːɡənaɪˈzeɪʃən/"
+      "uk": "/ˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌɔːrɡənəˈzeɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "A2",
@@ -5765,7 +6559,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːɡənaɪz/"
+      "uk": "/ˈɔːɡənaɪz/",
+      "us": "/ˈɔːrɡənaɪz/"
     },
     "topic": "society",
     "level": "A2",
@@ -5828,7 +6623,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːɡənɪzəm/"
+      "uk": "/ˈɔːɡənɪzəm/",
+      "us": "/ˈɔːrɡənɪzəm/"
     },
     "topic": "science",
     "level": "B1",
@@ -5859,7 +6655,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɔːɡənaɪˈzeɪʃn/"
+      "uk": "/ˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌɔːrɡənəˈzeɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "B1",
@@ -5890,7 +6687,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɔːɡənaɪˈzeɪʃənəl/"
+      "uk": "/ˌɔːɡənaɪˈzeɪʃən(ə)l/",
+      "us": "/ˌɔːrɡənəˈzeɪʃən(ə)l/"
     },
     "topic": "work",
     "level": "B2",
@@ -5920,12 +6718,49 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːɡənaɪz/"
+      "uk": "/ˈɔːɡənaɪz/",
+      "us": "/ˈɔːrɡənaɪz/"
     },
     "topic": "work",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "organized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有组织的；有安排的",
+          "en": "An organized activity or group involves a number of people doing something together in a structured way, rather than doing it by themselves."
+        },
+        "sentences": [
+          {
+            "en": "I organized my bookshelf yesterday.",
+            "role": "basic",
+            "zh": "我昨天整理了我的书架。"
+          },
+          {
+            "en": "She organized a party for her friends.",
+            "role": "ext",
+            "zh": "她为她的朋友们组织了一个派对。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "组织；安排"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzd/",
+      "us": "/ˈɔːrɡənaɪzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "orgy": {
     "meanings": [
@@ -5951,7 +6786,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːdʒi/"
+      "uk": "/ˈɔːdʒi/",
+      "us": "/ˈɔːrdʒi/"
     },
     "topic": "society",
     "level": "B2",
@@ -6235,7 +7071,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːnəmənt/"
+      "uk": "/ˈɔːnəmənt/",
+      "us": "/ˈɔːrnəmənt/"
     },
     "topic": "arts",
     "level": "B2",
@@ -6297,7 +7134,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːˈneɪt/"
+      "uk": "/ɔːˈneɪt/",
+      "us": "/ɔːrˈneɪt/"
     },
     "topic": "arts",
     "level": "B2",
@@ -6328,7 +7166,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːfən/"
+      "uk": "/ˈɔːf(ə)n/",
+      "us": "/ˈɔːrf(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -6366,6 +7205,50 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "orville wright": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥维尔·莱特"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɔːvɪl raɪt/",
+      "us": "/ˈɔːrvɪl raɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oscar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥斯卡（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Oscar is a very talented actor.",
+            "role": "basic",
+            "zh": "我听说奥斯卡是一个非常有才华的演员。"
+          },
+          {
+            "en": "Oscar loves to play basketball.",
+            "role": "ext",
+            "zh": "奥斯卡喜欢打篮球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɒskə(r)/",
+      "us": "/ˈɑːskər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "oscillate": {
     "meanings": [
@@ -6556,6 +7439,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "other than": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "除了…以外；不包括"
+        },
+        "sentences": [
+          {
+            "en": "I don't like any sport other than swimming.",
+            "role": "basic",
+            "zh": "除了游泳，我不喜欢任何运动。"
+          },
+          {
+            "en": "There's no one here other than us.",
+            "role": "ext",
+            "zh": "这里除了我们没有别人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʌðə ðæn/",
+      "us": "/ˈʌðər ðæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "otherwise": {
     "meanings": [
       {
@@ -6580,7 +7491,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʌðəwaɪz/"
+      "uk": "/ˈʌðəwaɪz/",
+      "us": "/ˈʌðərwaɪz/"
     },
     "topic": "daily",
     "level": "B1",
@@ -6768,7 +7680,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/aʊə/"
+      "uk": "/ˈaʊə(r)/",
+      "us": "/ˈaʊər/"
     },
     "topic": "daily",
     "level": "A1",
@@ -6930,6 +7843,60 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "out of breath": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上气不接下气；喘不过气来"
+        },
+        "sentences": [
+          {
+            "en": "I ran so fast that I was out of breath.",
+            "role": "basic",
+            "zh": "我跑得太快以至于气喘吁吁。"
+          },
+          {
+            "en": "He climbed the stairs and soon was out of breath.",
+            "role": "ext",
+            "zh": "他爬楼梯，很快就气喘吁吁了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/aʊt əv breθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "out of shape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走样；身体状况不佳"
+        },
+        "sentences": [
+          {
+            "en": "I haven't exercised for a long time, so I'm out of shape.",
+            "role": "basic",
+            "zh": "我很长时间没有锻炼了，所以我身体状况不佳。"
+          },
+          {
+            "en": "He ate too much junk food and became out of shape.",
+            "role": "ext",
+            "zh": "他吃了太多垃圾食品，身体变得不好了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/aʊt əv ʃeɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "outbreak": {
     "meanings": [
@@ -7118,6 +8085,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "outdo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在某一活动上）超过，胜过，比…干得好,不甘落后"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌaʊtˈdu:/",
+      "us": "/aʊtˈdu/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "outdoor": {
     "meanings": [
       {
@@ -7213,6 +8196,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "outer space": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外太空",
+          "en": "Outer space is the area outside the earth's atmosphere where the other planets and stars are situated."
+        },
+        "sentences": [
+          {
+            "en": "I'm really interested in outer space.",
+            "role": "basic",
+            "zh": "我真的对外层空间很感兴趣。"
+          },
+          {
+            "en": "Many people dream of traveling to outer space.",
+            "role": "ext",
+            "zh": "许多人梦想去外层空间旅行。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌaʊtə ˈspeɪs/",
+      "us": "/ˌaʊtər ˈspeɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "outermost": {
     "meanings": [
@@ -7432,6 +8444,22 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "outlaws of the marsh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《水浒传》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈˈaʊtˈlɔːz ɒv ðə ˈmɑːʃ/",
+      "us": "/ˈˈaʊtˈlɔːz ʌv ðə ˈmɑːrʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "outlay": {
     "meanings": [
@@ -7989,7 +9017,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈaʊtskɜːt/"
+      "uk": "/ˈaʊtskɜːt/",
+      "us": "/ˈaʊtˌskɜːrt/"
     },
     "topic": "city",
     "level": "B2",
@@ -8373,6 +9402,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "over there": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在那边"
+        },
+        "sentences": [
+          {
+            "en": "I see a cat over there.",
+            "role": "basic",
+            "zh": "我看到一只猫在那边。"
+          },
+          {
+            "en": "Look! My book is over there.",
+            "role": "ext",
+            "zh": "看！我的书在那边。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊvə ðeə(r)/",
+      "us": "/ˈoʊvər ðer/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "overall": {
     "meanings": [
@@ -9396,6 +10453,35 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "overstatement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大话；夸大其词",
+          "en": "If you refer to the way something is described is an overstatement, you mean it is described in a way that makes it seem more important or serious than it really is."
+        },
+        "sentences": [
+          {
+            "en": "Saying he's the best in the world is a bit of an overstatement.",
+            "role": "basic",
+            "zh": "说他是世界上最棒的有点言过其实了。"
+          },
+          {
+            "en": "To call it a disaster is an overstatement.",
+            "role": "ext",
+            "zh": "把它称作一场灾难是一种夸张的说法。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊvəsteɪtmənt/",
+      "us": "/ˈoʊvərsteɪtmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "overt": {
     "meanings": [
       {
@@ -9741,6 +10827,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "owe sth to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠某人某物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əʊ ˈsʌmθɪŋ tə ˈsʌmbədi/",
+      "us": "/oʊ ˈsʌmθɪŋ tə ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "owing": {
     "meanings": [
       {
@@ -9845,7 +10947,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əʊn/"
+      "uk": "/əʊn/",
+      "us": "/oʊn/"
     },
     "topic": "daily",
     "level": "A2",

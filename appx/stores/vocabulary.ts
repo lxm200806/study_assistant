@@ -165,14 +165,15 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   async function loadSessionVocabulary(
     count = 10,
     trainingType: SkillType = 'reading',
-    mode: SessionMode = 'smart'
+    mode: SessionMode = 'smart',
+    unit?: string
   ): Promise<Vocabulary[]> {
     const code = currentBookCode.value
     if (code.length === 0) {
       vocabularyList.value = []
       return []
     }
-    const result = await bookAPI.session(code, count, mode, trainingType)
+    const result = await bookAPI.session(code, count, mode, trainingType, unit)
     const data = result.data
     if (data == null) {
       vocabularyList.value = []

@@ -35,6 +35,14 @@
           <text class="mode-desc">键盘拼写。按拼写分走跟写、闪记、默写或听写。</text>
           <text class="mode-go">进入 ›</text>
         </view>
+
+        <view class="mode-card" @tap="studyByUnit">
+          <view class="mode-top">
+            <text class="mode-name">按单元学</text>
+          </view>
+          <text class="mode-desc">只学当前词书的某一课。知语主题词汇 A1 的第 1 课带音节和自然拼读。</text>
+          <text class="mode-go">选择单元 ›</text>
+        </view>
       </view>
     </template>
 
@@ -119,6 +127,17 @@ function pickBook(): void {
 function changeBook(): void {
   uni.setStorageSync('pickVocabularyBook', '1')
   uni.navigateTo({ url: '/pages/books/books' })
+}
+
+function studyByUnit(): void {
+  if (!hasChosen.value) {
+    uni.showToast({ title: '请先选择词汇书', icon: 'none' })
+    pickBook()
+    return
+  }
+  uni.navigateTo({
+    url: `/pages/books/book-units?code=${encodeURIComponent(vocabStore.currentBookCode)}`
+  })
 }
 
 function start(mode: PracticeMode): void {

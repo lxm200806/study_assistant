@@ -1,0 +1,159 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { ENGLISH_RUNTIME } from '../paths'
+
+/**
+ * 词条扩展数据（自定义结构，字段名与任何外部词库无关）。
+ * 按首字母分片：runtime/english/enrichment/{a-z,_}.json。
+ */
+export type WordFormKind =
+  | 'plural'
+  | 'thirdPerson'
+  | 'presentParticiple'
+  | 'past'
+  | 'pastParticiple'
+  | 'comparative'
+  | 'superlative'
+  | 'noun'
+  | 'adjective'
+  | 'adverb'
+  | 'base'
+  | 'verb'
+  | 'other'
+
+export interface WordFormGroup {
+  kind: WordFormKind
+  values: string[]
+}
+
+export interface WordPhrase {
+  text: string
+  meanings: string[]
+}
+
+export interface WordSyllables {
+  /** 拼写分音节（如 ha-ppy） */
+  spelling?: string
+  /** 英式音标分音节 */
+  uk?: string
+  /** 美式音标分音节 */
+  us?: string
+}
+
+export interface PronunciationClip {
+  startMs: number
+  durationMs: number
+}
+
+export interface PhonemeAudio {
+  symbol: string
+  /** 相对音频包根目录的文件路径（如 phonemes/40.mp3） */
+  audio: string
+  /** 该音素对应原词中的字母下标（0 起） */
+  letterIndexes?: number[]
+}
+
+export interface WordPronunciation {
+  /** 正常语速单词音频（相对音频包根目录） */
+  wordAudio?: string
+  /** 慢读音频（相对音频包根目录） */
+  slowAudio?: string
+  /** 与音节顺序一一对应的慢读片段 */
+  syllableClips?: PronunciationClip[]
+  /** 可逐音点击的音素 */
+  phonemes?: PhonemeAudio[]
+}
+
+export interface WordEnrichment {
+  wordForms?: WordFormGroup[]
+  phrases?: WordPhrase[]
+  syllables?: WordSyllables
+  pronunciation?: WordPronunciation
+}
+
+export interface WordFormGroupView extends WordFormGroup {
+  label: string
+}
+
+export interface WordEnrichmentView {
+  wordForms: WordFormGroupView[]
+  phrases: WordPhrase[]
+  syllables: WordSyllables | null
+  pronunciation: WordPronunciation | null
+}
+
+export const WORD_FORM_LABELS: Record<WordFormKind, string> = {
+  plural: '复数',
+  thirdPerson: '第三人称单数',
+  presentParticiple: '现在分词',
+  past: '过去式',
+  pastParticiple: '过去分词',
+  comparative: '比较级',
+  superlative: '最高级',
+  noun: '名词',
+  adjective: '形容词',
+  adverb: '副词',
+  base: '原形',
+  verb: '动词',
+  other: '其他'
+}
+
+const ENRICHMENT_DIR = path.join(ENGLISH_RUNTIME, 'enrichment')
+const shardCache = new Map<string, Record<string, WordEnrichment>>()
+
+function normalizeWord(word: string): string {
+  return String(word ?? '').trim().toLowerCase()
+}
+
+export function enrichmentShardKey(word: string): string {
+  const first = normalizeWord(word).charAt(0)
+  return first >= 'a' && first <= 'z' ? first : '_'
+}
+
+function loadShard(shard: string): Record<string, WordEnrichment> {
+  const cached = shardCache.get(shard)
+  if (cached) return cached
+  const file = path.join(ENRICHMENT_DIR, `${shard}.json`)
+  let data: Record<string, WordEnrichment> = {}
+  if (fs.existsSync(file)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(file, 'utf-8')) as unknown
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        data = parsed as Record<string, WordEnrichment>
+      }
+    } catch {
+      data = {}
+    }
+  }
+  shardCache.set(shard, data)
+  return data
+}
+
+export function clearWordEnrichmentCache(): void {
+  shardCache.clear()
+}
+
+export function lookupWordEnrichment(word: string): WordEnrichment | undefined {
+  const key = normalizeWord(word)
+  if (!key) return undefined
+  return loadShard(enrichmentShardKey(key))[key]
+}
+
+export function toWordEnrichmentView(entry: WordEnrichment | undefined): WordEnrichmentView | null {
+  if (!entry) return null
+  const wordForms = (entry.wordForms || [])
+    .filter(group => group && Array.isArray(group.values) && group.values.length > 0)
+    .map(group => ({
+      kind: group.kind,
+      label: WORD_FORM_LABELS[group.kind] || WORD_FORM_LABELS.other,
+      values: [...group.values]
+    }))
+  const phrases = (entry.phrases || []).filter(item => item && item.text)
+  const syllables =
+    entry.syllables && (entry.syllables.spelling || entry.syllables.uk || entry.syllables.us)
+      ? entry.syllables
+      : null
+  const pronunciation = entry.pronunciation || null
+  if (!wordForms.length && !phrases.length && !syllables && !pronunciation) return null
+  return { wordForms, phrases, syllables, pronunciation }
+}

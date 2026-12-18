@@ -240,7 +240,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkæfeɪ/"
+      "uk": "/ˈkæfeɪ/",
+      "us": "/kæˈfeɪ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -271,7 +272,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkæfəˈtɪəriə/"
+      "uk": "/ˌkæfəˈtɪəriə/",
+      "us": "/ˌkæfəˈtɪriə/"
     },
     "topic": "daily",
     "level": "B1",
@@ -302,7 +304,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkæfiːn/"
+      "uk": "/ˈkæfiːn/",
+      "us": "/kæˈfiːn/"
     },
     "topic": "health",
     "level": "B1",
@@ -370,6 +373,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cairo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开罗"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Cairo.",
+            "role": "basic",
+            "zh": "我想要去开罗。"
+          },
+          {
+            "en": "Have you ever been to Cairo?",
+            "role": "ext",
+            "zh": "你去过开罗吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkaɪrəʊ/",
+      "us": "/ˈkaɪroʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cake": {
     "meanings": [
@@ -670,11 +701,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkælɪˈbreɪʃn/"
+      "uk": "/ˌkælɪˈbreɪʃn/",
+      "us": "/ˌkæləˈbreʃən/"
     },
     "topic": "science",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "california": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加利福尼亚州"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to California.",
+            "role": "basic",
+            "zh": "我真的很想去加利福尼亚。"
+          },
+          {
+            "en": "California has a great climate.",
+            "role": "ext",
+            "zh": "加利福尼亚气候很好。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌkæləˈfɔːniə/",
+      "us": "/ˌkæləˈfɔːrniə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "call": {
     "meanings": [
@@ -707,6 +767,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "call back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回电话",
+          "en": "If you call someone back, you telephone them again or in return for a telephone call that they have made to you."
+        },
+        "sentences": [
+          {
+            "en": "I'll call back later.",
+            "role": "basic",
+            "zh": "我稍后会回电话。"
+          },
+          {
+            "en": "Please call back if you have time.",
+            "role": "ext",
+            "zh": "如果你有时间请回电话。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kɔːl bæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "call for": {
     "meanings": [
       {
@@ -725,7 +813,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːl fɔːr/"
+      "uk": "/kɔːl fɔː(r)/",
+      "us": "/kɔːl fɔːr/"
     },
     "topic": "society",
     "level": "B1",
@@ -760,6 +849,91 @@
     "topic": "work",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "call on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "号召；动员；要求",
+          "en": "If you call on someone to do something or call upon them to do it, you say publicly that you want them to do it."
+        },
+        "sentences": [
+          {
+            "en": "I will call on my friend tomorrow.",
+            "role": "basic",
+            "zh": "我明天将拜访我的朋友。"
+          },
+          {
+            "en": "The teacher likes to call on students randomly in class.",
+            "role": "ext",
+            "zh": "老师喜欢在课堂上随机提问学生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kɔːl ɒn/",
+      "us": "/kɔːl ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "calligrapher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书法家"
+        },
+        "sentences": [
+          {
+            "en": "I know a calligrapher who can write beautiful Chinese characters.",
+            "role": "basic",
+            "zh": "我认识一位能写出漂亮汉字的书法家。"
+          },
+          {
+            "en": "The calligrapher is very famous in our town.",
+            "role": "ext",
+            "zh": "这位书法家在我们镇上非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəˈlɪɡrəfə(r)/",
+      "us": "/kəˈlɪɡrəfər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "calligraphy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书法",
+          "en": "Calligraphy is the art of producing beautiful handwriting using a brush or a special pen."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in calligraphy.",
+            "role": "basic",
+            "zh": "我对书法感兴趣。"
+          },
+          {
+            "en": "He is good at calligraphy.",
+            "role": "ext",
+            "zh": "他擅长书法。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəˈlɪɡrəfi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "callous": {
     "meanings": [
@@ -883,6 +1057,33 @@
     "topic": "health",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "cambridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剑桥；剑桥大学"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Cambridge.",
+            "role": "basic",
+            "zh": "我真的很想去剑桥（大学/城市）看看。"
+          },
+          {
+            "en": "He studied in Cambridge.",
+            "role": "ext",
+            "zh": "他在剑桥（大学）学习过。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkeɪmbrɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "camel": {
     "meanings": [
@@ -1213,6 +1414,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "can't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能",
+          "en": "Can't is the usual spoken form of 'cannot'."
+        },
+        "sentences": [
+          {
+            "en": "I can't believe it.",
+            "role": "basic",
+            "zh": "我不敢相信。"
+          },
+          {
+            "en": "He can't come to the party tonight.",
+            "role": "ext",
+            "zh": "他今晚不能来参加聚会。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kɑːnt/",
+      "us": "/kænt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "canada": {
     "meanings": [
       {
@@ -1376,7 +1606,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkænbərə/"
+      "uk": "/ˈkænbərə/",
+      "us": "/ˈkænberə/"
     },
     "topic": "city",
     "level": "A2",
@@ -1451,7 +1682,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkænsə/"
+      "uk": "/ˈkænsə(r)/",
+      "us": "/ˈkænsər/"
     },
     "topic": "health",
     "level": "A2",
@@ -1513,7 +1745,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkændɪdət/"
+      "uk": "/ˈkændɪdeɪt/",
+      "us": "/ˈkændɪdət/"
     },
     "topic": "society",
     "level": "B1",
@@ -1829,6 +2062,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cantonese": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粤语；广东话",
+          "en": "Cantonese means belonging or relating to the Chinese city of Guangzhou and the province of Guangdong."
+        },
+        "sentences": [
+          {
+            "en": "I like Cantonese food.",
+            "role": "basic",
+            "zh": "我喜欢广东菜。"
+          },
+          {
+            "en": "He can speak Cantonese.",
+            "role": "ext",
+            "zh": "他会说广东话。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "粤语的；广东人的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌkæntəˈniːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "canvas": {
     "meanings": [
@@ -2194,7 +2462,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˈpɪləri/"
+      "uk": "/kəˈpɪləri/",
+      "us": "/ˈkæpəleri/"
     },
     "topic": "science",
     "level": "C1",
@@ -2683,6 +2952,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "carbon dioxide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二氧化碳；二氧化碳：一种重的无色气体CO2",
+          "en": "Carbon dioxide is a gas. It is produced by animals and people breathing out, and by chemical reactions."
+        },
+        "sentences": [
+          {
+            "en": "Plants can absorb carbon dioxide.",
+            "role": "basic",
+            "zh": "植物能吸收二氧化碳。"
+          },
+          {
+            "en": "Carbon dioxide is a greenhouse gas.",
+            "role": "ext",
+            "zh": "二氧化碳是一种温室气体。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌkɑːbən daɪˈɒksaɪd/",
+      "us": "/ˌkɑːrbən daɪˈɑːksaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "card": {
     "meanings": [
       {
@@ -2707,7 +3005,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɑːd/"
+      "uk": "/kɑːd/",
+      "us": "/kɑːrd/"
     },
     "topic": "daily",
     "level": "A1",
@@ -2746,6 +3045,42 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cardiac": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心脏的；心脏病的",
+          "en": "Cardiac means relating to the heart."
+        },
+        "sentences": [
+          {
+            "en": "The cardiac muscle is very important for our heart.",
+            "role": "basic",
+            "zh": "心肌对我们的心脏非常重要。"
+          },
+          {
+            "en": "He has some problems with his cardiac function.",
+            "role": "ext",
+            "zh": "他的心脏功能有一些问题。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "强心剂；强胃剂"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɑːdiæk/",
+      "us": "/ˈkɑːrdiæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cardinal": {
     "meanings": [
       {
@@ -2770,7 +3105,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɑːdɪnl/"
+      "uk": "/ˈkɑːdɪn(ə)l/",
+      "us": "/ˈkɑːrdɪn(ə)l/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -2861,6 +3197,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "care about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "关心，在乎"
+        },
+        "sentences": [
+          {
+            "en": "I care about my family very much.",
+            "role": "basic",
+            "zh": "我非常关心我的家人。"
+          },
+          {
+            "en": "She care about her friends' feelings.",
+            "role": "ext",
+            "zh": "她在意她朋友们的感受。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/keə əˈbaʊt/",
+      "us": "/ker əˈbaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "career": {
     "meanings": [
@@ -3012,7 +3376,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkeələs/"
+      "uk": "/ˈkeələs/",
+      "us": "/ˈkerləs/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3144,6 +3509,34 @@
     "topic": "emotion",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "carla": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡拉（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Carla at the supermarket yesterday.",
+            "role": "basic",
+            "zh": "我昨天在超市看到卡拉了。"
+          },
+          {
+            "en": "Carla likes reading books.",
+            "role": "ext",
+            "zh": "卡拉喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɑːlə/",
+      "us": "/ˈkɑːrlə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "carnival": {
     "meanings": [
@@ -3282,7 +3675,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkærəˈsel/"
+      "uk": "/ˌkærəˈsel/",
+      "us": "/ˌkærəˈsel, -ˈzel/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3312,7 +3706,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɑːp/"
+      "uk": "/kɑːp/",
+      "us": "/kɑːrp/"
     },
     "topic": "nature",
     "level": "B1",
@@ -3619,6 +4014,21 @@
     "level": "B1",
     "origin": "book:mse-pet"
   },
+  "carry sb through sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助某人渡过难关"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkæri ˈsʌmbədi θruː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cart": {
     "meanings": [
       {
@@ -3643,7 +4053,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɑːt/"
+      "uk": "/kɑːt/",
+      "us": "/kɑːrt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3674,7 +4085,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɑːtɪlɪdʒ/"
+      "uk": "/ˈkɑːtɪlɪdʒ/",
+      "us": "/ˈkɑːrtɪlɪdʒ/"
     },
     "topic": "health",
     "level": "C1",
@@ -4036,7 +4448,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkæsərəʊl/"
+      "uk": "/ˈkæsərəʊl/",
+      "us": "/ˈkæsəroʊl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4162,7 +4575,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɑːsl/"
+      "uk": "/ˈkɑːs(ə)l/",
+      "us": "/ˈkæs(ə)l/"
     },
     "topic": "history",
     "level": "A2",
@@ -4450,6 +4864,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "catch fire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "着火；着火：开始燃烧或起火"
+        },
+        "sentences": [
+          {
+            "en": "Be careful with that candle. It might catch fire.",
+            "role": "basic",
+            "zh": "小心那支蜡烛。它可能会着火。"
+          },
+          {
+            "en": "Don't put the paper near the stove. It could catch fire.",
+            "role": "ext",
+            "zh": "不要把纸放在炉子附近。它可能会着火。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kætʃ ˈfaɪə(r)/",
+      "us": "/kætʃ ˈfaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "catch up with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赶上",
+          "en": "When people catch up with someone who has done something wrong, they succeed in finding them in order to arrest or punish them."
+        },
+        "sentences": [
+          {
+            "en": "I need to catch up with my friends this weekend.",
+            "role": "basic",
+            "zh": "我这个周末需要赶上我的朋友们（和朋友们聚一聚，了解彼此近况）。"
+          },
+          {
+            "en": "He ran fast to catch up with the bus.",
+            "role": "ext",
+            "zh": "他跑得很快去赶上公交车。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kætʃ ʌp wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "catching": {
     "meanings": [
       {
@@ -4512,6 +4982,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "categorise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将…分类；把…加以归类"
+        },
+        "sentences": [
+          {
+            "en": "We need to categorise these books by genre.",
+            "role": "basic",
+            "zh": "我们需要按照类型对这些书进行分类。"
+          },
+          {
+            "en": "Please categorise these photos as old or new.",
+            "role": "ext",
+            "zh": "请把这些照片分类为旧的或新的。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkætəɡəraɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "category": {
     "meanings": [
       {
@@ -4536,7 +5033,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkætəɡəri/"
+      "uk": "/ˈkætəɡəri/",
+      "us": "/ˈkætəɡɔːri/"
     },
     "topic": "education",
     "level": "B1",
@@ -4599,7 +5097,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkætəpɪlə/"
+      "uk": "/ˈkætəpɪlə(r)/",
+      "us": "/ˈkætərpɪlər/"
     },
     "topic": "nature",
     "level": "A2",
@@ -4718,6 +5217,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cathy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯西（女子名）；凯茜（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Cathy at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到凯西了。"
+          },
+          {
+            "en": "Cathy likes reading books.",
+            "role": "ext",
+            "zh": "凯西喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkæθi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cattle": {
     "meanings": [
       {
@@ -4773,7 +5299,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɔːkəs/"
+      "uk": "/ˈkɔ:kəs/",
+      "us": "/ˈkɔkəs/"
     },
     "topic": "government",
     "level": "C1",
@@ -5182,6 +5709,40 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "ce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公元；“Common Era”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "I saw CE on the sign.",
+            "role": "basic",
+            "zh": "我在标志上看到了CE。"
+          },
+          {
+            "en": "The product has CE mark.",
+            "role": "ext",
+            "zh": "这个产品有CE标志。"
+          }
+        ],
+        "pos": "abbr"
+      },
+      {
+        "meaning": {
+          "zh": "（化学元素）铈（Ce）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌsiː ˈiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cease": {
     "meanings": [
       {
@@ -5285,6 +5846,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈselɪbreɪt jɔː(r) ˈbɜːθdeɪ wɪð jɔː(r) frendz/",
+      "us": "/ˈseləˌbreɪt jər ˈbɝθdeɪ wɪð jər frendz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -5313,7 +5878,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈselɪbreɪtɪŋ/"
+      "uk": "/ˈselɪˈbreɪtɪŋ/",
+      "us": "/ˈseləˈreɪtɪŋ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5343,7 +5909,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌselɪˈbreɪʃn/"
+      "uk": "/ˌselɪˈbreɪʃ(ə)n/",
+      "us": "/ˌseləˈbreɪʃ(ə)n/"
     },
     "topic": "society",
     "level": "B1",
@@ -5701,7 +6268,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsenʃə/"
+      "uk": "/ˈsenʃə(r)/",
+      "us": "/ˈsenʃər/"
     },
     "topic": "society",
     "level": "C1",
@@ -5928,6 +6496,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "central america": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中美洲；中美洲（位于墨西哥与南美洲之间）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to travel to Central America.",
+            "role": "basic",
+            "zh": "我真的很想去中美洲旅行。"
+          },
+          {
+            "en": "There are many beautiful countries in Central America.",
+            "role": "ext",
+            "zh": "中美洲有许多美丽的国家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌsentrəl əˈmerɪkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "central heating": {
     "meanings": [
       {
@@ -5957,6 +6552,34 @@
     "topic": "daily",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "central park": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中央公园"
+        },
+        "sentences": [
+          {
+            "en": "I like to take a walk in Central Park.",
+            "role": "basic",
+            "zh": "我喜欢在中央公园散步。"
+          },
+          {
+            "en": "We had a picnic in Central Park last weekend.",
+            "role": "ext",
+            "zh": "我们上周末在中央公园野餐了。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsentrəl ˈpɑːk/",
+      "us": "/ˌsentrəl ˈpɑːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "centre": {
     "meanings": [
@@ -6106,7 +6729,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɪəriəl/"
+      "uk": "/ˈsɪəriəl/",
+      "us": "/ˈsɪriəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -6168,7 +6792,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈserəməni/"
+      "uk": "/ˈserəməni/",
+      "us": "/ˈserəmoʊni/"
     },
     "topic": "society",
     "level": "B1",
@@ -6199,7 +6824,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɜːtn/"
+      "uk": "/ˈsɜːt(ə)n/",
+      "us": "/ˈsɜːrt(ə)n/"
     },
     "topic": "thinking",
     "level": "A2",
@@ -6396,6 +7022,34 @@
     "topic": "health",
     "level": "C2",
     "origin": "word-atlas"
+  },
+  "ceylon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锡兰；锡兰（印度以南一岛国"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Ceylon has beautiful beaches.",
+            "role": "basic",
+            "zh": "我听说锡兰有美丽的海滩。"
+          },
+          {
+            "en": "My grandfather once visited Ceylon.",
+            "role": "ext",
+            "zh": "我的祖父曾经去过锡兰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/sɪˈlɒn/",
+      "us": "/sɪˈlɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "chain": {
     "meanings": [
@@ -6715,6 +7369,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "challenger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（体育运动或政治的）挑战者；挑战者"
+        },
+        "sentences": [
+          {
+            "en": "The challenger is very confident.",
+            "role": "basic",
+            "zh": "挑战者非常自信。"
+          },
+          {
+            "en": "I don't like the challenger.",
+            "role": "ext",
+            "zh": "我不喜欢这个挑战者。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtʃælɪndʒə(r)/",
+      "us": "/ˈtʃælɪndʒər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "challenging": {
     "meanings": [
       {
@@ -6991,6 +7673,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "chandra theeravit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钱德拉·特拉维；钱德拉Theeravit"
+        },
+        "sentences": [
+          {
+            "en": "I met Chandra Theeravit yesterday.",
+            "role": "basic",
+            "zh": "我昨天见到了钱德拉·蒂拉维特。"
+          },
+          {
+            "en": "Chandra Theeravit is a very nice person.",
+            "role": "ext",
+            "zh": "钱德拉·蒂拉维特是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtʃɑːndrə ˈθiːrævɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "change": {
     "meanings": [
@@ -7324,7 +8033,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tʃɑː/"
+      "uk": "/tʃɑː(r)/",
+      "us": "/tʃɑːr/"
     },
     "topic": "daily",
     "level": "B1",
@@ -7387,7 +8097,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkærəktəˈrɪstɪk/"
+      "uk": "/ˌkærəktəˈrɪstɪk/",
+      "us": "/ˌkerəktəˈrɪstɪk/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -7611,6 +8322,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "charles dickens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "查尔斯·狄更斯（英国大文豪）；查尔斯·狄更斯：19世纪英国著名小说家"
+        },
+        "sentences": [
+          {
+            "en": "I really like to read books written by Charles Dickens.",
+            "role": "basic",
+            "zh": "我真的很喜欢读查尔斯·狄更斯写的书。"
+          },
+          {
+            "en": "My teacher often mentions Charles Dickens in class.",
+            "role": "ext",
+            "zh": "我的老师经常在课堂上提到查尔斯·狄更斯。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtʃɑːlz ˈdɪkɪnz/",
+      "us": "/tʃɑːrlz ˈdɪkɪnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "charm": {
     "meanings": [
@@ -7843,7 +8582,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tʃeɪst/"
+      "uk": "/tʃeɪst/",
+      "us": "/tʃest/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -7874,7 +8614,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tʃæˈstaɪz/"
+      "uk": "/tʃæˈstaɪz/",
+      "us": "/tʃæsˈtaɪz, ˈtʃæsˌtaɪz/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -8458,7 +9199,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtʃiːki/"
+      "uk": "/ˈtʃi:ki/",
+      "us": "/ˈtʃiki/"
     },
     "topic": "daily",
     "level": "B2",
@@ -9055,6 +9797,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "chiang mai": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清迈（泰国）；清迈（泰国城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Chiang Mai.",
+            "role": "basic",
+            "zh": "我真的很想去清迈游玩。"
+          },
+          {
+            "en": "Chiang Mai has a lot of beautiful temples.",
+            "role": "ext",
+            "zh": "清迈有很多美丽的寺庙。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tʃʌŋ maɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "chicago": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芝加哥（美国）；芝加哥（美国中西部城市）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Chicago.",
+            "role": "basic",
+            "zh": "我想要去芝加哥。"
+          },
+          {
+            "en": "Chicago is a big city.",
+            "role": "ext",
+            "zh": "芝加哥是一个大城市。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʃɪˈkɑːɡəʊ/",
+      "us": "/ʃɪˈkɑːɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "chick": {
     "meanings": [
       {
@@ -9312,6 +10109,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/ˈtʃɪldrəns deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -9675,6 +10475,49 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "chinese chess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "象棋"
+        },
+        "sentences": [
+          {
+            "en": "I like playing Chinese chess.",
+            "role": "basic",
+            "zh": "我喜欢下中国象棋。"
+          },
+          {
+            "en": "He is good at Chinese chess.",
+            "role": "ext",
+            "zh": "他擅长中国象棋。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtʃaɪˈniːz tʃes/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "chinese lunar calendar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中国农历"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌtʃaɪˈniːz ˈluːnə ˈkælɪndə/",
+      "us": "/ˌtʃaɪˈniːz ˈluːnər ˈkælɪndər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "chip": {
     "meanings": [
       {
@@ -9843,12 +10686,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtʃɪzl/"
+      "uk": "/ˈtʃɪzl/",
+      "us": "/ˈtʃɪzəl/"
     },
     "topic": "arts",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "chiwen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸱吻；螭吻（中国古代神兽）"
+        },
+        "sentences": [
+          {
+            "en": "I saw a chiwen in the picture.",
+            "role": "basic",
+            "zh": "我在图片里看到一个螭吻。"
+          },
+          {
+            "en": "The chiwen is a very interesting creature in Chinese mythology.",
+            "role": "ext",
+            "zh": "螭吻在中国神话中是一种非常有趣的生物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtʃəwən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "chocolate": {
     "meanings": [
@@ -9976,6 +10847,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "cholera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "霍乱；[内科] 霍乱",
+          "en": "Cholera is a serious disease that often kills people. It is caused by drinking infected water or by eating infected food."
+        },
+        "sentences": [
+          {
+            "en": "I heard that cholera is a very dangerous disease.",
+            "role": "basic",
+            "zh": "我听说霍乱是一种非常危险的疾病。"
+          },
+          {
+            "en": "There was an outbreak of cholera in that area last year.",
+            "role": "ext",
+            "zh": "去年那个地区爆发了霍乱。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒlərə/",
+      "us": "/ˈkɑːlərə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cholesterol": {
     "meanings": [
@@ -10159,7 +11059,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːd/"
+      "uk": "/kɔːd/",
+      "us": "/kɔːrd/"
     },
     "topic": "arts",
     "level": "A2",
@@ -10336,6 +11237,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "christianity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基督教",
+          "en": "Christianity is a religion that is based on the teachings of Jesus Christ and the belief that he was the son of God."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in learning more about Christianity.",
+            "role": "basic",
+            "zh": "我有兴趣更多地了解基督教。"
+          },
+          {
+            "en": "My neighbor follows Christianity.",
+            "role": "ext",
+            "zh": "我的邻居信奉基督教。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌkrɪs ti ˈæ nə ti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "christmas": {
     "meanings": [
       {
@@ -10366,6 +11294,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "christmas carol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣诞颂歌"
+        },
+        "sentences": [
+          {
+            "en": "I love to sing Christmas carol during the holiday season.",
+            "role": "basic",
+            "zh": "我喜欢在节日期间唱圣诞颂歌。"
+          },
+          {
+            "en": "We often listen to a Christmas carol on Christmas Eve.",
+            "role": "ext",
+            "zh": "我们经常在平安夜听一首圣诞颂歌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌkrɪsməs ˈkærəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "chromosome": {
     "meanings": [
@@ -10713,6 +11668,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "churchill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丘吉尔；邱吉尔（英国政治家及作家）"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Churchill yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于丘吉尔的书。"
+          },
+          {
+            "en": "Churchill was a great statesman.",
+            "role": "ext",
+            "zh": "丘吉尔是一位伟大的政治家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtʃɜːtʃɪl/",
+      "us": "/ˈtʃɜːrtʃɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "churn": {
     "meanings": [
       {
@@ -10737,7 +11720,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tʃɜːn/"
+      "uk": "/tʃɜːn/",
+      "us": "/tʃɜːrn/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -10831,7 +11815,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsɪɡəˈret/"
+      "uk": "/ˌsɪɡəˈret/",
+      "us": "/ˈsɪɡəret/"
     },
     "topic": "health",
     "level": "A2",
@@ -10882,6 +11867,68 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cinnamon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉桂；肉桂色",
+          "en": "Cinnamon is a sweet spice used for flavouring food."
+        },
+        "sentences": [
+          {
+            "en": "I like the smell of cinnamon.",
+            "role": "basic",
+            "zh": "我喜欢肉桂的味道。"
+          },
+          {
+            "en": "This cake has some cinnamon in it.",
+            "role": "ext",
+            "zh": "这个蛋糕里有一些肉桂。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "肉桂色的；浅红褐色的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsɪnəmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cinquain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "五个的一组；五行诗"
+        },
+        "sentences": [
+          {
+            "en": "I like writing a cinquain.",
+            "role": "basic",
+            "zh": "我喜欢写五行诗。"
+          },
+          {
+            "en": "She is good at creating a cinquain.",
+            "role": "ext",
+            "zh": "她擅长创作五行诗。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/sɪŋˈkeɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "circle": {
     "meanings": [
@@ -10939,7 +11986,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈsɜːkɪt/"
+      "uk": "/ˈsɜːkɪt/",
+      "us": "/ˈsɜːrkɪt/"
     },
     "topic": "science",
     "level": "B2",
@@ -11224,7 +12272,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/saɪˈteɪʃn/"
+      "uk": "/saɪˈteɪʃn/",
+      "us": "/saɪˈteɪʃən/"
     },
     "topic": "education",
     "level": "B2",
@@ -11539,6 +12588,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "civilisation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文明；文化"
+        },
+        "sentences": [
+          {
+            "en": "We should protect civilisation heritage.",
+            "role": "basic",
+            "zh": "我们应该保护文明遗产。"
+          },
+          {
+            "en": "Civilisation has developed over thousands of years.",
+            "role": "ext",
+            "zh": "文明已经发展了数千年。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsɪvəlaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌsɪvələˈzeɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "civilization": {
     "meanings": [
       {
@@ -11563,7 +12640,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌsɪvəlaɪˈzeɪʃn/"
+      "uk": "/ˌsɪvəlaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌsɪvələˈzeɪʃ(ə)n/"
     },
     "topic": "history",
     "level": "B2",
@@ -11662,6 +12740,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "claire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克莱尔（女子名）；克莱儿（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Claire at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到克莱尔了。"
+          },
+          {
+            "en": "Claire likes reading books.",
+            "role": "ext",
+            "zh": "克莱尔喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kleə/",
+      "us": "/kler/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "clam": {
     "meanings": [
@@ -11850,6 +12956,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "clarice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克拉丽斯"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kləˈrɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "clarification": {
     "meanings": [
       {
@@ -11973,6 +13094,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "clark": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克拉克（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I know Clark.",
+            "role": "basic",
+            "zh": "我认识克拉克。"
+          },
+          {
+            "en": "Clark is a nice guy.",
+            "role": "ext",
+            "zh": "克拉克是个好人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/klɑːk/",
+      "us": "/klɑːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "clash": {
     "meanings": [
       {
@@ -12067,6 +13216,32 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "class teacher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班主任"
+        },
+        "sentences": [
+          {
+            "en": "My class teacher is very kind.",
+            "role": "basic",
+            "zh": "我的班主任非常和蔼。"
+          },
+          {
+            "en": "The class teacher always helps us with our studies.",
+            "role": "ext",
+            "zh": "班主任总是在学习上帮助我们。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/klɑːs ˈtiːtʃə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "classic": {
     "meanings": [
@@ -12322,6 +13497,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "claude monet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克劳德·莫奈；克洛德·莫奈（法国画家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Claude Monet's paintings.",
+            "role": "basic",
+            "zh": "我真的很喜欢克劳德·莫奈的画作。"
+          },
+          {
+            "en": "Claude Monet is a famous French painter.",
+            "role": "ext",
+            "zh": "克劳德·莫奈是一位著名的法国画家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/klɔːd mɔːˈneɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "clause": {
     "meanings": [
       {
@@ -12551,7 +13753,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kliːn ðə dɔːr/"
+      "uk": "/kliːn ðə dɔː(r)/",
+      "us": "/kliːn ðə dɔːr/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12581,7 +13784,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kliːn ðə flɔːr/"
+      "uk": "/kliːn ðə flɔː(r)/",
+      "us": "/kliːn ðə flor/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12647,6 +13851,63 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g6a"
+  },
+  "clean up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫干净；收拾整洁",
+          "en": "If you clean up a mess or clean up a place where there is a mess, you make things tidy and free of dirt again."
+        },
+        "sentences": [
+          {
+            "en": "We should clean up the room before guests arrive.",
+            "role": "basic",
+            "zh": "我们应该在客人到达之前打扫房间。"
+          },
+          {
+            "en": "Please clean up your desk. It's so messy.",
+            "role": "ext",
+            "zh": "请清理你的桌子。太乱了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkliːn ʌp/",
+      "us": "/ˈklin ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "clean-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扫；清除",
+          "en": "A clean-up is the removing of dirt, pollution, crime, or corruption from somewhere."
+        },
+        "sentences": [
+          {
+            "en": "We need to clean - up the room before guests arrive.",
+            "role": "basic",
+            "zh": "在客人到达之前我们需要打扫房间。"
+          },
+          {
+            "en": "Let's clean - up the kitchen after dinner.",
+            "role": "ext",
+            "zh": "晚餐后让我们清理厨房吧。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkliːn ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cleaned": {
     "meanings": [
@@ -12803,6 +14064,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "clear the air": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消除误解；澄清事实"
+        },
+        "sentences": [
+          {
+            "en": "We need to clear the air between us.",
+            "role": "basic",
+            "zh": "我们需要消除我们之间的误会。"
+          },
+          {
+            "en": "Let's clear the air about that incident.",
+            "role": "ext",
+            "zh": "让我们澄清关于那件事的情况。"
+          }
+        ],
+        "pos": "phr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/klɪər ðə eər/",
+      "us": "/klɪr ðə er/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "clear the table": {
     "meanings": [
       {
@@ -12827,7 +14116,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/klɪə(r) ðə ˈteɪbl/"
+      "uk": "/klɪə ðə ˈteɪbl/",
+      "us": "/klɪr ðə ˈteɪbəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12895,6 +14185,34 @@
     "topic": "nature",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "clearing after snow on a mountain pass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《函关雪霁图》；雪后山口的清理"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Clearing After Snow on a Mountain Pass is a very beautiful scene.",
+            "role": "basic",
+            "zh": "我听说是非常美丽的景象。"
+          },
+          {
+            "en": "Clearing After Snow on a Mountain Pass requires a lot of effort.",
+            "role": "ext",
+            "zh": "需要很多努力。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈklɪərɪŋ ˈɑːftə snəʊ ɒn ə ˈmaʊntən pɑːs/",
+      "us": "/ˈklɪrɪŋ ˈæftər snoʊ ɑːn ə ˈmaʊnt(ə)n pæs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "clearly": {
     "meanings": [
@@ -13203,7 +14521,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkliːʃeɪ/"
+      "uk": "/ˈkliː ʃeɪ/",
+      "us": "/kli: ˈʃeɪ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -13296,7 +14615,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkliːənˈtel/"
+      "uk": "/ˌkliːənˈtel/",
+      "us": "/ˌklaɪənˈtel/"
     },
     "topic": "economy",
     "level": "B2",
@@ -13486,6 +14806,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "climber": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "登山者；攀登者",
+          "en": "A climber is someone who climbs rocks or mountains as a sport or a hobby."
+        },
+        "sentences": [
+          {
+            "en": "The climber is very brave.",
+            "role": "basic",
+            "zh": "这位登山者非常勇敢。"
+          },
+          {
+            "en": "I saw a climber on the mountain.",
+            "role": "ext",
+            "zh": "我在山上看到了一名登山者。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈklaɪmə(r)/",
+      "us": "/ˈklaɪmər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "climbing": {
     "meanings": [
@@ -13793,7 +15142,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/klɒɡ/"
+      "uk": "/klɒɡ/",
+      "us": "/klɑːɡ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -13824,7 +15174,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kloʊn/"
+      "uk": "/kləʊn/",
+      "us": "/kloʊn/"
     },
     "topic": "science",
     "level": "B1",
@@ -13900,7 +15251,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kləʊs tu/"
+      "uk": "/kləʊz tuː/",
+      "us": "/kloʊz tuː/"
     },
     "topic": "daily",
     "level": "A2",
@@ -14001,6 +15353,48 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "closing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "关闭；倒闭"
+        },
+        "sentences": [
+          {
+            "en": "I heard the store is closing early today.",
+            "role": "basic",
+            "zh": "我听说这家商店今天会提前关门。"
+          },
+          {
+            "en": "The movie theater is closing for renovations.",
+            "role": "ext",
+            "zh": "电影院要关闭进行装修。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "关闭；使接近"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "（非正式）收盘的；（讲话、时段或活动）结束的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkləʊzɪŋ/",
+      "us": "/ˈkloʊzɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "closure": {
     "meanings": [
@@ -14185,7 +15579,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkləʊðɪŋ/"
+      "uk": "/ˈkləʊðɪŋ/",
+      "us": "/ˈkloʊðɪŋ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -14796,7 +16191,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkəʊəˈlɪʃn/"
+      "uk": "/ˌkəʊəˈlɪʃ(ə)n/",
+      "us": "/ˌkoʊəˈlɪʃ(ə)n/"
     },
     "topic": "government",
     "level": "B2",
@@ -14827,7 +16223,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːs/"
+      "uk": "/kɔːs/",
+      "us": "/kɔːrs/"
     },
     "topic": "daily",
     "level": "B1",
@@ -14985,7 +16382,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊks/"
+      "uk": "/kəʊks/",
+      "us": "/koʊks/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -15042,6 +16440,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "cobblestone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圆石；鹅卵石"
+        },
+        "sentences": [
+          {
+            "en": "The cobblestone street is very charming.",
+            "role": "basic",
+            "zh": "鹅卵石铺成的街道非常迷人。"
+          },
+          {
+            "en": "I walked on the cobblestone path in the park.",
+            "role": "ext",
+            "zh": "我走在公园的鹅卵石小路上。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒb(ə)lstəʊn/",
+      "us": "/ˈkɑːb(ə)lstoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cobra": {
     "meanings": [
@@ -15234,6 +16660,33 @@
     "level": "A2",
     "origin": "book:cet6"
   },
+  "coco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科科"
+        },
+        "sentences": [
+          {
+            "en": "My dog is named Coco.",
+            "role": "basic",
+            "zh": "我的狗名叫可可。"
+          },
+          {
+            "en": "Coco is a very cute name.",
+            "role": "ext",
+            "zh": "可可这个名字非常可爱。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkəʊkəʊ/",
+      "us": "/ˈkoʊˌkoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cocoa": {
     "meanings": [
       {
@@ -15417,7 +16870,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkəʊɪˈfɪʃənt/"
+      "uk": "/ˌkəʊɪˈfɪʃnt/",
+      "us": "/ˌkoʊɪˈfɪʃnt/"
     },
     "topic": "science",
     "level": "C1",
@@ -15735,7 +17189,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊˈhɪərəns/"
+      "uk": "/kəʊˈhɪərəns/",
+      "us": "/koʊˈhɪrəns/"
     },
     "topic": "education",
     "level": "C1",
@@ -15860,7 +17315,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkəʊhɔːt/"
+      "uk": "/ˈkəʊhɔ:t/",
+      "us": "/ˈkoʊhɔrt/"
     },
     "topic": "society",
     "level": "B2",
@@ -16015,7 +17471,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊˈɪnsɪdəns/"
+      "uk": "/kəʊˈɪnsɪdəns/",
+      "us": "/koʊˈɪnsɪdəns/"
     },
     "topic": "daily",
     "level": "B2",
@@ -16167,6 +17624,22 @@
     "topic": "nature",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "colin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科林"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒlɪn/",
+      "us": "/ˈkoʊlɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "collaborate": {
     "meanings": [
@@ -16441,7 +17914,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˈlekt ˈpɪktʃər kɑːrdz/"
+      "uk": "/kəˈlekt ˈpɪktʃə kɑːdz/",
+      "us": "/kəˈlekt ˈpɪktʃər kɑːrdz/"
     },
     "topic": "daily",
     "level": "B1",
@@ -16725,6 +18199,34 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "colombo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科伦坡；科伦坡（斯里兰卡首都）"
+        },
+        "sentences": [
+          {
+            "en": "I went to Colombo last year.",
+            "role": "basic",
+            "zh": "我去年去了科伦坡。"
+          },
+          {
+            "en": "Is Colombo a big city?",
+            "role": "ext",
+            "zh": "科伦坡是一个大城市吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəˈlʌmbəʊ/",
+      "us": "/kəˈlʌmboʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "colon": {
     "meanings": [
       {
@@ -16749,7 +18251,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkəʊlən/"
+      "uk": "/ˈkəʊlən/",
+      "us": "/ˈkoʊlən/"
     },
     "topic": "education",
     "level": "B1",
@@ -16844,7 +18347,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˈləʊniəlɪzəm/"
+      "uk": "/kəˈləʊniəlɪzəm/",
+      "us": "/kəˈloʊniəlɪzəm/"
     },
     "topic": "history",
     "level": "C1",
@@ -17013,7 +18517,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌləfl/"
+      "uk": "/ˈkʌləf(ə)l/",
+      "us": "/ˈkʌlərf(ə)l/"
     },
     "topic": "daily",
     "level": "A2",
@@ -17107,7 +18612,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌləd/"
+      "uk": "/ˈkʌləd/",
+      "us": "/ˈkʌlərd/"
     },
     "topic": "daily",
     "level": "A2",
@@ -17169,12 +18675,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊlt/"
+      "uk": "/kəʊlt/",
+      "us": "/koʊlt/"
     },
     "topic": "nature",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "columbus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哥伦布；哥伦布（美国一座城市）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Columbus discovered America.",
+            "role": "basic",
+            "zh": "我听说哥伦布发现了美洲。"
+          },
+          {
+            "en": "Columbus was a very brave explorer.",
+            "role": "ext",
+            "zh": "哥伦布是一位非常勇敢的探险家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəˈlʌmbəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "column": {
     "meanings": [
@@ -17433,6 +18967,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "combine with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将…与…结合"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəmˈbaɪn wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "combustion": {
     "meanings": [
       {
@@ -17495,6 +19044,64 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "come across": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶遇；偶然发现",
+          "en": "If you come across something or someone, you find them or meet them by chance."
+        },
+        "sentences": [
+          {
+            "en": "I come across some old photos while cleaning my room.",
+            "role": "basic",
+            "zh": "我在打扫房间的时候偶然发现了一些旧照片。"
+          },
+          {
+            "en": "You may come across many difficulties in this project.",
+            "role": "ext",
+            "zh": "在这个项目中你可能会遇到许多困难。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌm əˈkrɒs/",
+      "us": "/kʌm əˈkrɔːs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come along": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（和某人）一起去",
+          "en": "You tell someone to come along to encourage them in a friendly way to do something, especially to attend something."
+        },
+        "sentences": [
+          {
+            "en": "You can come along with us if you want.",
+            "role": "basic",
+            "zh": "如果你想的话，你可以和我们一起去。"
+          },
+          {
+            "en": "I hope good luck will come along.",
+            "role": "ext",
+            "zh": "我希望好运会降临。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌm əˈlɒŋ/",
+      "us": "/kʌm əˈlɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "come back": {
     "meanings": [
       {
@@ -17518,6 +19125,63 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "come down with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "付钱；染上（病）",
+          "en": "If you come down with an illness, you get it."
+        },
+        "sentences": [
+          {
+            "en": "I hope I don't come down with a cold this winter.",
+            "role": "basic",
+            "zh": "我希望我这个冬天不会得感冒。"
+          },
+          {
+            "en": "She comes down with the flu every year.",
+            "role": "ext",
+            "zh": "她每年都会得流感。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌm daʊn wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离开；举行",
+          "en": "If something comes off, it is successful or effective."
+        },
+        "sentences": [
+          {
+            "en": "I hope the plan will come off.",
+            "role": "basic",
+            "zh": "我希望这个计划会成功。"
+          },
+          {
+            "en": "The buttons on my shirt are about to come off.",
+            "role": "ext",
+            "zh": "我衬衫上的纽扣快要掉了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌm ɒf/",
+      "us": "/kʌm ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "come on": {
     "meanings": [
@@ -17543,11 +19207,178 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kʌm ɒn/"
+      "uk": "/kʌm ɒn/",
+      "us": "/kʌm ɑːn/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "come out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出来",
+          "en": "When a new product such as a book or CD comes out, it becomes available to the public."
+        },
+        "sentences": [
+          {
+            "en": "When will the new book come out?",
+            "role": "basic",
+            "zh": "新书什么时候出版？"
+          },
+          {
+            "en": "The stars come out at night.",
+            "role": "ext",
+            "zh": "星星在夜晚出现。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌm aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过来"
+        },
+        "sentences": [
+          {
+            "en": "You can come over to my place this evening.",
+            "role": "basic",
+            "zh": "你今晚可以来我这里。"
+          },
+          {
+            "en": "I hope my friends will come over for the party.",
+            "role": "ext",
+            "zh": "我希望我的朋友们会过来参加聚会。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌm ˈəʊvə(r)/",
+      "us": "/kʌm ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come to a conclusion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得出结论；告一段落"
+        },
+        "sentences": [
+          {
+            "en": "After discussing for a long time, we come to a conclusion.",
+            "role": "basic",
+            "zh": "经过长时间的讨论，我们得出了一个结论。"
+          },
+          {
+            "en": "They need more evidence before they come to a conclusion.",
+            "role": "ext",
+            "zh": "在得出结论之前，他们需要更多的证据。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌm tuː ə kənˈkluːʒ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come to power": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当权；上台"
+        },
+        "sentences": [
+          {
+            "en": "When the new president comes to power, he will focus on economic development.",
+            "role": "basic",
+            "zh": "当新总统掌权时，他将专注于经济发展。"
+          },
+          {
+            "en": "If they come to power, they may change some policies.",
+            "role": "ext",
+            "zh": "如果他们掌权，他们可能会改变一些政策。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌm tuː ˈpaʊə(r)/",
+      "us": "/kʌm tuː ˈpaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come true": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "实现；成真"
+        },
+        "sentences": [
+          {
+            "en": "I hope my dream will come true.",
+            "role": "basic",
+            "zh": "我希望我的梦想会成真。"
+          },
+          {
+            "en": "His wish to travel around the world may come true.",
+            "role": "ext",
+            "zh": "他环游世界的愿望可能会实现。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌm truː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "come up with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赶上；提出",
+          "en": "If you come up with a plan or idea, you think of it and suggest it."
+        },
+        "sentences": [
+          {
+            "en": "I need to come up with a good idea for the party.",
+            "role": "basic",
+            "zh": "我需要为聚会想出一个好主意。"
+          },
+          {
+            "en": "He can't come up with an answer to the question.",
+            "role": "ext",
+            "zh": "他想不出这个问题的答案。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌm ʌp wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "comedian": {
     "meanings": [
@@ -17667,12 +19498,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌmfət/"
+      "uk": "/ˈkʌmfət/",
+      "us": "/ˈkʌmfərt/"
     },
     "topic": "emotion",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "comfort zone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舒适区；舒适带"
+        },
+        "sentences": [
+          {
+            "en": "We should step out of our comfort zone to grow.",
+            "role": "basic",
+            "zh": "我们应该走出我们的舒适区去成长。"
+          },
+          {
+            "en": "Staying in the comfort zone won't bring new opportunities.",
+            "role": "ext",
+            "zh": "待在舒适区不会带来新的机会。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkʌmfət zəʊn/",
+      "us": "/ˈkʌmfərt zoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "comfortable": {
     "meanings": [
@@ -17698,7 +19558,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌm.fə.tə.bəl/"
+      "uk": "/ˈkʌmftəb(ə)l/",
+      "us": "/ˈkʌmfərtəbl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -17729,7 +19590,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌmftəbli/"
+      "uk": "/ˈkʌmfətəbli/",
+      "us": "/ˈkʌmfərtəbli/"
     },
     "topic": "daily",
     "level": "A2",
@@ -17798,6 +19660,33 @@
     "topic": "arts",
     "level": "B1",
     "origin": "seed:pep-g6a-legacy"
+  },
+  "coming-of-age day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日本的成人节；成人之日：日本的一个节日"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Coming-of-Age Day is very important in some countries.",
+            "role": "basic",
+            "zh": "我听说在一些国家成人节非常重要。"
+          },
+          {
+            "en": "Many young people look forward to Coming-of-Age Day.",
+            "role": "ext",
+            "zh": "许多年轻人期待成人节。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkʌmɪŋ əv eɪdʒ deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "comma": {
     "meanings": [
@@ -17887,7 +19776,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˈmɑːndə(r)/"
+      "uk": "/kəˈmɑːndə(r)/",
+      "us": "/kəˈmændər/"
     },
     "topic": "society",
     "level": "B2",
@@ -18229,6 +20119,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "commercialisation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商业化"
+        },
+        "sentences": [
+          {
+            "en": "The commercialisation of this new product will bring great profits.",
+            "role": "basic",
+            "zh": "这个新产品的商业化将带来巨大的利润。"
+          },
+          {
+            "en": "We should consider the commercialisation of our creative ideas.",
+            "role": "ext",
+            "zh": "我们应该考虑将我们的创意商业化。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəˌmɜːʃəlaɪˈzeɪʃən/",
+      "us": "/kəˌmɜːrʃəlaɪˈzeɪʃən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "commercialise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使商业化；使商品化"
+        },
+        "sentences": [
+          {
+            "en": "They want to commercialise their new invention.",
+            "role": "basic",
+            "zh": "他们想要将他们的新发明商业化。"
+          },
+          {
+            "en": "Some companies try to commercialise unique ideas.",
+            "role": "ext",
+            "zh": "一些公司试图将独特的想法商业化。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəˈmɜːʃəlaɪz/",
+      "us": "/kəˈmɜːrʃəlaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "commission": {
     "meanings": [
       {
@@ -18322,6 +20268,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "commit oneself to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心致志于；致力于"
+        },
+        "sentences": [
+          {
+            "en": "He commits himself to helping the poor.",
+            "role": "basic",
+            "zh": "他致力于帮助穷人。"
+          },
+          {
+            "en": "She commits herself to learning English.",
+            "role": "ext",
+            "zh": "她致力于学习英语。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəˈmɪt wʌnˈself tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "commitment": {
     "meanings": [
       {
@@ -18352,6 +20325,41 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "committed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忠诚的；尽心尽力的",
+          "en": "Willing to work hard and give your time and energy to something; believing strongly in something."
+        },
+        "sentences": [
+          {
+            "en": "I commit to finishing my homework on time.",
+            "role": "basic",
+            "zh": "我承诺按时完成我的家庭作业。"
+          },
+          {
+            "en": "He commits to helping his neighbor this weekend.",
+            "role": "ext",
+            "zh": "他承诺这个周末帮助他的邻居。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "犯罪；做错事"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəˈmɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "committee": {
     "meanings": [
@@ -18723,7 +20731,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˌmjuːnɪˈkeɪʃn/"
+      "uk": "/kəˌmjuːnɪˈkeɪʃ(ə)n/",
+      "us": "/kəˌmjuːnɪˈkeɪʃn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -18754,7 +20763,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəˈmjuːnɪkətɪv/"
+      "uk": "/kəˈmjuːnɪkətɪv/",
+      "us": "/kəˈmjuːnɪkeɪtɪv/"
     },
     "topic": "education",
     "level": "B2",
@@ -19123,6 +21133,18 @@
     "contentType": "function",
     "origin": "word-atlas"
   },
+  "compare with / to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……比较"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "comparison": {
     "meanings": [
       {
@@ -19178,7 +21200,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəmˈpɑːtmənt/"
+      "uk": "/kəmˈpɑːtmənt/",
+      "us": "/kəmˈpɑːrtmənt/"
     },
     "topic": "travel",
     "level": "B2",
@@ -19463,6 +21486,21 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "compete against": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……竞争"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəmˈpiːt əˈɡenst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "competence": {
     "meanings": [
@@ -20501,7 +22539,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəmˈpəʊʒə/"
+      "uk": "/kəmˈpəʊʒə(r)/",
+      "us": "/kəmˈpoʊʒər/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -20924,6 +22963,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "computer room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电脑室"
+        },
+        "sentences": [
+          {
+            "en": "I left my book in the computer room.",
+            "role": "basic",
+            "zh": "我把我的书落在计算机房了。"
+          },
+          {
+            "en": "The computer room is on the second floor.",
+            "role": "ext",
+            "zh": "计算机房在二楼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəmˈpjuːtə ruːm/",
+      "us": "/kəmˈpjuːtər ruːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "computerization": {
     "meanings": [
       {
@@ -20948,7 +23015,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəmˌpjuːtəraɪˈzeɪʃən/"
+      "uk": "/kəmˌpju:təraɪ'zeɪʃn/",
+      "us": "/kəmˌpjutəraɪ'zeɪʃn/"
     },
     "topic": "technology",
     "level": "C1",
@@ -21234,6 +23302,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "concentrate on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "集中于；专心于"
+        },
+        "sentences": [
+          {
+            "en": "I need to concentrate on my study.",
+            "role": "basic",
+            "zh": "我需要专注于我的学习。"
+          },
+          {
+            "en": "He should concentrate on his work.",
+            "role": "ext",
+            "zh": "他应该专注于他的工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒns(ə)ntreɪt ɒn/",
+      "us": "/ˈkɑːns(ə)ntreɪt ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "concentration": {
     "meanings": [
       {
@@ -21453,6 +23549,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "concerned about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…担忧；关注"
+        },
+        "sentences": [
+          {
+            "en": "I'm concerned about your health.",
+            "role": "basic",
+            "zh": "我担心你的健康。"
+          },
+          {
+            "en": "She is concerned about the exam results.",
+            "role": "ext",
+            "zh": "她担心考试结果。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kənˈsɜːnd əˈbaʊt/",
+      "us": "/kənˈsɜːrnd əˈbaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "concerning": {
     "meanings": [
@@ -21939,7 +24063,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈkʌrənt/"
+      "uk": "/kənˈkʌrənt/",
+      "us": "/kənˈkɜːrənt/"
     },
     "topic": "work",
     "level": "C1",
@@ -22062,7 +24187,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkɒndɪˈsend/"
+      "uk": "/ˌkɒndɪˈsend/",
+      "us": "/ˌkɑːndɪˈsend/"
     },
     "topic": "work",
     "level": "B2",
@@ -22331,7 +24457,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊn/"
+      "uk": "/kəʊn/",
+      "us": "/koʊn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -22850,6 +24977,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "conflict with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冲突；与……抵触"
+        },
+        "sentences": [
+          {
+            "en": "His idea conflicts with mine.",
+            "role": "basic",
+            "zh": "他的想法与我的相冲突。"
+          },
+          {
+            "en": "Your behavior conflicts with the rules here.",
+            "role": "ext",
+            "zh": "你的行为与这里的规则相冲突。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒnflɪkt wɪð/",
+      "us": "/ˈkɑːnˌflɪkt wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "conform": {
     "meanings": [
       {
@@ -22906,7 +25061,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈfɔːməti/"
+      "uk": "/kənˈfɔːməti/",
+      "us": "/kənˈfɔːrməti/"
     },
     "topic": "society",
     "level": "C1",
@@ -23036,6 +25192,61 @@
     "topic": "emotion",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "confucianism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "儒教；孔子学说"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in Confucianism.",
+            "role": "basic",
+            "zh": "我对儒家思想感兴趣。"
+          },
+          {
+            "en": "Confucianism has a great influence on Chinese culture.",
+            "role": "ext",
+            "zh": "儒家思想对中国文化有很大的影响。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kənˈfjuːʃənɪzəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "confucius": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孔子"
+        },
+        "sentences": [
+          {
+            "en": "I have read some books about Confucius.",
+            "role": "basic",
+            "zh": "我读过一些关于孔子的书。"
+          },
+          {
+            "en": "Confucius is very famous in Chinese history.",
+            "role": "ext",
+            "zh": "孔子在中国历史上非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kənˈfjuːʃɪəs/",
+      "us": "/kənˈfjuːʃəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "confuse": {
     "meanings": [
@@ -23253,6 +25464,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "congo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刚果"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Congo has a rich culture.",
+            "role": "basic",
+            "zh": "我听说刚果有着丰富的文化。"
+          },
+          {
+            "en": "The Congo River is very long.",
+            "role": "ext",
+            "zh": "刚果河非常长。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒŋɡəʊ/",
+      "us": "/ˈkɑːŋɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "congratulate": {
     "meanings": [
       {
@@ -23339,7 +25578,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˌɡrætʃəˈleɪʃənz/"
+      "uk": "/kənˌɡrætjəˈleɪʃ(ə)nz/",
+      "us": "/kənˌɡrætʃəˈleɪʃ(ə)nz/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -23566,6 +25806,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "connected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相关的；连接的",
+          "en": "If one thing is connected with another, there is a link or relationship between them."
+        },
+        "sentences": [
+          {
+            "en": "I connected my phone to the charger.",
+            "role": "basic",
+            "zh": "我把我的手机连接到充电器上了。"
+          },
+          {
+            "en": "He connected the dots quickly.",
+            "role": "ext",
+            "zh": "他很快地把这些点连接起来了。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "连接；接通"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kəˈnektɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "connection": {
     "meanings": [
@@ -24169,7 +26444,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈsɜːvətɪzəm/"
+      "uk": "/kənˈsɜ:vətɪzəm/",
+      "us": "/kənˈsɜrvətɪzəm/"
     },
     "topic": "society",
     "level": "B2",
@@ -24538,6 +26814,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "consist of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由...组成；由……组成：指由指定的事物或人组成"
+        },
+        "sentences": [
+          {
+            "en": "The team consist of five players.",
+            "role": "basic",
+            "zh": "这个团队由五名队员组成。"
+          },
+          {
+            "en": "This book consist of three parts.",
+            "role": "ext",
+            "zh": "这本书由三个部分组成。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kənˈsɪst ɒv/",
+      "us": "/kənˈsɪst əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "consistency": {
     "meanings": [
       {
@@ -24859,7 +27163,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌnstəbl/"
+      "uk": "/ˈkʌnstəb(ə)l/",
+      "us": "/ˈkɑːnstəb(ə)l/"
     },
     "topic": "society",
     "level": "B1",
@@ -24954,7 +27259,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkɒnstəˈleɪʃən/"
+      "uk": "/ˌkɒnstəˈleɪʃn/",
+      "us": "/ˌkɑnstəˈleɪʃn/"
     },
     "topic": "science",
     "level": "B1",
@@ -25053,7 +27359,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkɒnstɪˈtjuːʃən/"
+      "uk": "/ˌkɒnstɪˈtjuːʃ(ə)n/",
+      "us": "/ˌkɑːnstɪˈtuːʃ(ə)n/"
     },
     "topic": "government",
     "level": "B1",
@@ -25268,7 +27575,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈstruː/"
+      "uk": "/kənˈstru:/",
+      "us": "/kən'stru/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -26904,6 +29212,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "contrary to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与...相反；与……相反"
+        },
+        "sentences": [
+          {
+            "en": "I thought he would be angry, but contrary to my expectation, he was very calm.",
+            "role": "basic",
+            "zh": "我原以为他会生气，但与我的预期相反，他非常平静。"
+          },
+          {
+            "en": "She is not lazy at all. Contrary to what others say, she is very hard - working.",
+            "role": "ext",
+            "zh": "她一点也不懒。与其他人所说的相反，她非常勤奋。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkɒntrəri tuː/",
+      "us": "/ˈkɑːnˌtreri tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "contrast": {
     "meanings": [
       {
@@ -27387,7 +29723,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈvɜːdʒ/"
+      "uk": "/kənˈvɜːdʒ/",
+      "us": "/kənˈvɜːrdʒ/"
     },
     "topic": "travel",
     "level": "B2",
@@ -27418,7 +29755,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈvɜːsənt/"
+      "uk": "/kənˈvɜːs(ə)nt/",
+      "us": "/kənˈvɜːrs(ə)nt/"
     },
     "topic": "work",
     "level": "C1",
@@ -27480,7 +29818,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈvɜːs/"
+      "uk": "/kənˈvɜːs/",
+      "us": "/kənˈvɜːrs/"
     },
     "topic": "society",
     "level": "B2",
@@ -27652,7 +29991,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kənˈveɪəns/"
+      "uk": "/kənˈveɪəns/",
+      "us": "/kənˈveəns/"
     },
     "topic": "daily",
     "level": "B2",
@@ -28119,6 +30459,41 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "cooper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "箍桶匠；修桶工匠"
+        },
+        "sentences": [
+          {
+            "en": "I know a man named cooper.",
+            "role": "basic",
+            "zh": "我认识一个名叫库珀的男人。"
+          },
+          {
+            "en": "The cooper is a very hardworking person.",
+            "role": "ext",
+            "zh": "库珀是一个非常勤奋的人。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "箍桶；制桶"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkuːpə(r)/",
+      "us": "/ˈkuːpər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cooperate": {
     "meanings": [
       {
@@ -28150,6 +30525,22 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cooperate with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与…合作"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kəʊˈɒp.ə.reɪt wɪð/",
+      "us": "/koʊˈɑː.pə.reɪt wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cooperating": {
     "meanings": [
@@ -28524,7 +30915,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːd/"
+      "uk": "/kɔːd/",
+      "us": "/kɔːrd/"
     },
     "topic": "technology",
     "level": "A2",
@@ -28847,7 +31239,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkɔːpəˈreɪʃən/"
+      "uk": "/ˌkɔːpəˈreɪʃ(ə)n/",
+      "us": "/ˌkɔːrpəˈreɪʃ(ə)n/"
     },
     "topic": "economy",
     "level": "B2",
@@ -29676,6 +32069,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cost an arm and a leg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价格昂贵；花费很多钱：指某物价格非常昂贵"
+        },
+        "sentences": [
+          {
+            "en": "Buying a brand - new luxury car can cost an arm and a leg.",
+            "role": "basic",
+            "zh": "购买一辆全新的豪华汽车可能要花费一大笔钱。"
+          },
+          {
+            "en": "Going to that fancy restaurant will cost an arm and a leg.",
+            "role": "ext",
+            "zh": "去那家高档餐厅将会花费很多钱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kɒst æn ɑːm ænd ə leɡ/",
+      "us": "/kɔːst æn ɑːrm ænd ə leɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "costly": {
     "meanings": [
       {
@@ -30190,6 +32611,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "count down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒计数；倒计时"
+        },
+        "sentences": [
+          {
+            "en": "We will count down from ten before the rocket launches.",
+            "role": "basic",
+            "zh": "火箭发射前我们将从十开始倒数。"
+          },
+          {
+            "en": "Let's count down to the New Year together.",
+            "role": "ext",
+            "zh": "让我们一起为新年倒数。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kaʊnt daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "count to ten": {
     "meanings": [
       {
@@ -30219,6 +32667,34 @@
     "topic": "emotion",
     "level": "B1",
     "origin": "seed:pep-g6a-legacy"
+  },
+  "countdown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒计时；倒数读秒",
+          "en": "A countdown is the counting aloud of numbers in reverse order before something happens, especially before a spacecraft is launched."
+        },
+        "sentences": [
+          {
+            "en": "The countdown to the new year has begun.",
+            "role": "basic",
+            "zh": "新年的倒计时已经开始了。"
+          },
+          {
+            "en": "We started the countdown for the rocket launch.",
+            "role": "ext",
+            "zh": "我们开始了火箭发射的倒计时。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkaʊntdaʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "countenance": {
     "meanings": [
@@ -30477,7 +32953,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkaʊntəs/"
+      "uk": "/ˈkaʊntəs/",
+      "us": "/ˈkaʊntɪs/"
     },
     "topic": "history",
     "level": "B2",
@@ -30639,6 +33116,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "couplet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对联",
+          "en": "A couplet is two lines of poetry which come next to each other, especially two lines that rhyme with each other and are the same length."
+        },
+        "sentences": [
+          {
+            "en": "I wrote a couplet for the Spring Festival.",
+            "role": "basic",
+            "zh": "我为春节写了一副对联。"
+          },
+          {
+            "en": "He can recite a couplet very well.",
+            "role": "ext",
+            "zh": "他能很好地背诵一副对联。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkʌplət/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "coupon": {
     "meanings": [
       {
@@ -30695,7 +33200,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌrɪdʒ/"
+      "uk": "/ˈkʌrɪdʒ/",
+      "us": "/ˈkɜːrɪdʒ/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -30788,7 +33294,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːs/"
+      "uk": "/kɔːs/",
+      "us": "/kɔːrs/"
     },
     "topic": "education",
     "level": "A1",
@@ -30850,7 +33357,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɔːt/"
+      "uk": "/kɔːt/",
+      "us": "/kɔːrt/"
     },
     "topic": "sport",
     "level": "A2",
@@ -31008,7 +33516,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊv/"
+      "uk": "/kəʊv/",
+      "us": "/koʊv/"
     },
     "topic": "nature",
     "level": "B1",
@@ -31078,6 +33587,18 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cover in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "coverage": {
     "meanings": [
       {
@@ -31132,7 +33653,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌvət/"
+      "uk": "/ˈkʌvət/",
+      "us": "/ˈkʌvərt/"
     },
     "topic": "society",
     "level": "B2",
@@ -31163,7 +33685,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌvɪt/"
+      "uk": "/ˈkʌvət/",
+      "us": "/ˈkʌvɪt/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -31356,6 +33879,34 @@
     "topic": "history",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "cpr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心肺复苏术（cardiopulmonary resuscitation）；加拿大太平洋铁路（Canadian Pacific Railways）"
+        },
+        "sentences": [
+          {
+            "en": "I know how to do CPR.",
+            "role": "basic",
+            "zh": "我知道如何做心肺复苏术。"
+          },
+          {
+            "en": "He learned CPR last month.",
+            "role": "ext",
+            "zh": "他上个月学习了心肺复苏术。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌsiː piː ˈɑː(r)/",
+      "us": "/ˌsiː piː ˈɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "crab": {
     "meanings": [
@@ -31964,6 +34515,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "craven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "懦弱的；毫无志气的",
+          "en": "Someone who is craven is very cowardly."
+        },
+        "sentences": [
+          {
+            "en": "He is a craven man who always runs away from difficulties.",
+            "role": "basic",
+            "zh": "他是一个胆小的人，总是逃避困难。"
+          },
+          {
+            "en": "Don't be such a craven; face your fears.",
+            "role": "ext",
+            "zh": "别这么胆小；面对你的恐惧。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "怯懦者；懦夫"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkreɪv(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "crawl": {
     "meanings": [
       {
@@ -32305,6 +34891,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "creatively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创造性地；有创造力地",
+          "en": "In a way that involves the use of skill and the imagination to produce something new or a work of art."
+        },
+        "sentences": [
+          {
+            "en": "I want to create a beautiful painting.",
+            "role": "basic",
+            "zh": "我想要创作一幅美丽的画作。"
+          },
+          {
+            "en": "He tries to create a new style of music.",
+            "role": "ext",
+            "zh": "他试图创造一种新的音乐风格。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kriˈeɪtɪvli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "creativity": {
     "meanings": [
       {
@@ -32608,7 +35222,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkriːpə(r)/"
+      "uk": "/ˈkriːpə(r)/",
+      "us": "/ˈkriːpər/"
     },
     "topic": "nature",
     "level": "B1",
@@ -32653,7 +35268,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkresnt/"
+      "uk": "/ˈkresənt/",
+      "us": "/ˈkres(ə)nt/"
     },
     "topic": "nature",
     "level": "B1",
@@ -33160,6 +35776,47 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "criticise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "批评；批判"
+        },
+        "sentences": [
+          {
+            "en": "Some people like to criticise others without knowing the whole story.",
+            "role": "basic",
+            "zh": "有些人喜欢在不了解整个事情的情况下批评他人。"
+          },
+          {
+            "en": "Don't criticise him so harshly. He's just a kid.",
+            "role": "ext",
+            "zh": "不要这么严厉地批评他。他只是个孩子。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "批评；评论"
+        },
+        "sentences": [],
+        "pos": "vt"
+      },
+      {
+        "meaning": {
+          "zh": "批评；评论（criticize 的英式拼写）"
+        },
+        "sentences": [],
+        "pos": "vi"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkrɪtɪsaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "criticism": {
     "meanings": [
       {
@@ -33277,7 +35934,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/krəʊˈʃeɪ/"
+      "uk": "/ˈkrəʊʃeɪ/",
+      "us": "/kroʊˈʃeɪ/"
     },
     "topic": "arts",
     "level": "B1",
@@ -33308,7 +35966,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkrɒkədaɪl/"
+      "uk": "/ˈkrɒkədaɪl/",
+      "us": "/ˈkrɑːkədaɪl/"
     },
     "topic": "nature",
     "level": "A2",
@@ -34216,7 +36875,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kruːˈseɪd/"
+      "uk": "/kru:ˈseɪd/",
+      "us": "/kruˈseɪd/"
     },
     "topic": "history",
     "level": "B2",
@@ -34460,11 +37120,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkrɪstəlaɪz/"
+      "uk": "/ˈkrɪstəlaɪz/",
+      "us": "/ˈkrɪstəˌlaɪz/"
     },
     "topic": "science",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "ct scan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "CT 扫描"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌsiːˈtiː skæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cub": {
     "meanings": [
@@ -34558,6 +37235,22 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cubic metre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立方米"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkjuːbɪk ˈmiːtə/",
+      "us": "/ˈkjuːbɪk ˈmiːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cubism": {
     "meanings": [
@@ -34962,12 +37655,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌltʃər/"
+      "uk": "/ˈkʌltʃə(r)/",
+      "us": "/ˈkʌltʃər/"
     },
     "topic": "society",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "culture shock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文化冲击；文化冲击：在没有充分准备的情况下接触到陌生的文化或环境时",
+          "en": "Culture shock is a feeling of anxiety, loneliness, and confusion that people sometimes experience when they first arrive in another country."
+        },
+        "sentences": [
+          {
+            "en": "When I first went to a foreign country, I experienced culture shock.",
+            "role": "basic",
+            "zh": "当我第一次去国外时，我经历了文化冲击。"
+          },
+          {
+            "en": "Moving from a small town to a big city can cause culture shock.",
+            "role": "ext",
+            "zh": "从一个小镇搬到大城市可能会引起文化冲击。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkʌltʃə ʃɒk/",
+      "us": "/ˈkʌltʃər ʃɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cumbersome": {
     "meanings": [
@@ -35007,7 +37730,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌmbəsəm/"
+      "uk": "/ˈkʌmbəsəm/",
+      "us": "/ˈkʌmbərsəm/"
     },
     "topic": "daily",
     "level": "B2",
@@ -35038,7 +37762,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkjuːmjələtɪv/"
+      "uk": "/ˈkjuːmjələtɪv/",
+      "us": "/ˈkjuːmjəleɪtɪv/"
     },
     "topic": "health",
     "level": "B2",
@@ -35180,7 +37905,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌbəd/"
+      "uk": "/ˈkʌbəd/",
+      "us": "/ˈkʌbərd/"
     },
     "topic": "daily",
     "level": "A2",
@@ -35531,7 +38257,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌrənt/"
+      "uk": "/ˈkʌrənt/",
+      "us": "/ˈkɜːrənt/"
     },
     "topic": "society",
     "level": "B1",
@@ -35562,7 +38289,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌrəntli/"
+      "uk": "/ˈkʌrəntli/",
+      "us": "/ˈkɜːrəntli/"
     },
     "topic": "daily",
     "level": "B1",
@@ -35624,7 +38352,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkʌri/"
+      "uk": "/ˈkʌri/",
+      "us": "/ˈkɜːri/"
     },
     "topic": "daily",
     "level": "A2",
@@ -35719,7 +38448,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kɜːˈteɪl/"
+      "uk": "/kɜːˈteɪl/",
+      "us": "/kɜːrˈteɪl/"
     },
     "topic": "society",
     "level": "B2",
@@ -35750,7 +38480,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɜːtn/"
+      "uk": "/ˈkɜːt(ə)n/",
+      "us": "/ˈkɜːrt(ə)n/"
     },
     "topic": "daily",
     "level": "A2",
@@ -35781,7 +38512,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɜːtnz/"
+      "uk": "/'kɜ:tnz/",
+      "us": "/'kɜtnz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -35870,6 +38602,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cusco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "库斯科；库斯科（秘鲁南部城市"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to Cusco.",
+            "role": "basic",
+            "zh": "我真的很想去库斯科。"
+          },
+          {
+            "en": "Cusco is a very beautiful place.",
+            "role": "ext",
+            "zh": "库斯科是一个非常美丽的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkuːskəʊ/",
+      "us": "/ˈkuːskoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cushion": {
     "meanings": [
@@ -36166,6 +38926,78 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "cut down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把......砍倒",
+          "en": "If you cut down on something or cut down something, you use or do less of it."
+        },
+        "sentences": [
+          {
+            "en": "We should cut down on our use of plastic bags.",
+            "role": "basic",
+            "zh": "我们应该减少塑料袋的使用。"
+          },
+          {
+            "en": "They cut down a big tree in the yard yesterday.",
+            "role": "ext",
+            "zh": "他们昨天在院子里砍倒了一棵大树。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌt daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cut in half": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切成两半"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌt ɪn hɑːf/",
+      "us": "/kʌt ɪn hæf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cut out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切掉；裁剪出",
+          "en": "If you cut something out, you remove or separate it from what surrounds it using scissors or a knife."
+        },
+        "sentences": [
+          {
+            "en": "I cut out pictures from the magazine.",
+            "role": "basic",
+            "zh": "我从杂志上剪下图片。"
+          },
+          {
+            "en": "You should cut out smoking. It's bad for your health.",
+            "role": "ext",
+            "zh": "你应该戒烟。这对你的健康有害。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kʌt aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cut rice": {
     "meanings": [
       {
@@ -36195,6 +39027,22 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g6a"
+  },
+  "cut sth in / into sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切成……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kʌt … ɪn / ˈɪntuː …/",
+      "us": "/kʌt … ɪn / ˈɪntu …/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "cut the cake": {
     "meanings": [
@@ -36410,6 +39258,62 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "cv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简历",
+          "en": "Your CV is a brief written account of your personal details, your education, and the jobs you have had. You can send a CV when you are applying for a job. CV is an abbreviation for （缩略=） 'curriculum vitae'."
+        },
+        "sentences": [
+          {
+            "en": "I need to update my cv.",
+            "role": "basic",
+            "zh": "我需要更新我的简历。"
+          },
+          {
+            "en": "He sent his cv to the company.",
+            "role": "ext",
+            "zh": "他把他的简历发送给了公司。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/siː viː/",
+      "us": "/si vi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cyberbully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "网络暴力；网络欺凌（电影名）"
+        },
+        "sentences": [
+          {
+            "en": "Some people cyberbully others just for fun.",
+            "role": "basic",
+            "zh": "一些人仅仅为了好玩而网络欺凌他人。"
+          },
+          {
+            "en": "We should not cyberbully our classmates.",
+            "role": "ext",
+            "zh": "我们不应该网络欺凌我们的同学。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈsaɪbəbʊli/",
+      "us": "/ˈsaɪbərbʊli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "cycle": {
     "meanings": [
       {
@@ -36597,5 +39501,33 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "cypress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "柏树；柏树木",
+          "en": "A cypress or a cypress tree is a type of conifer."
+        },
+        "sentences": [
+          {
+            "en": "I saw a cypress in the park.",
+            "role": "basic",
+            "zh": "我在公园里看到一棵柏树。"
+          },
+          {
+            "en": "The cypress looks very tall.",
+            "role": "ext",
+            "zh": "这棵柏树看起来很高。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈsaɪprəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   }
 }

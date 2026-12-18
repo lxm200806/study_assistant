@@ -89,7 +89,14 @@ export function getAssetBaseUrl(): string {
   if (runtimeAssetBase.length > 0) {
     return runtimeAssetBase
   }
-  return trimTrailingSlash(LAN_ASSET_BASE)
+  let base = LAN_ASSET_BASE
+  // #ifdef H5
+  // 本地 HBuilderX 开发端口 5273 使用本机资源服务 5174（appx-assets），不依赖 NAS。
+  if (typeof location !== 'undefined' && location.port === '5273') {
+    base = `${location.protocol}//${location.hostname}:5174`
+  }
+  // #endif
+  return trimTrailingSlash(base)
 }
 
 export function setAssetBaseUrl(value: string): void {

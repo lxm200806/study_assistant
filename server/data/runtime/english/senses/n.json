@@ -1,4 +1,32 @@
 {
+  "nachos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（墨西哥人食用的）烤干酪辣味玉米片；（墨西哥人食用的）烤干酪辣味玉米片（nacho 的复数）"
+        },
+        "sentences": [
+          {
+            "en": "I love eating nachos.",
+            "role": "basic",
+            "zh": "我喜欢吃玉米片。"
+          },
+          {
+            "en": "Nachos are so delicious.",
+            "role": "ext",
+            "zh": "玉米片非常美味。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnætʃəʊz/",
+      "us": "/ˈnɑːtʃoʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "nag": {
     "meanings": [
       {
@@ -80,6 +108,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "nairobi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "内罗毕（肯尼亚首都）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Nairobi.",
+            "role": "basic",
+            "zh": "我想要去内罗毕。"
+          },
+          {
+            "en": "He is from Nairobi.",
+            "role": "ext",
+            "zh": "他来自内罗毕。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/naɪˈrəʊbi/",
+      "us": "/naɪˈroʊbi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "naive": {
     "meanings": [
       {
@@ -142,6 +197,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "namaste": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有礼了(印度人行合十礼时口中所念之词)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnæməsteɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "name": {
     "meanings": [
       {
@@ -197,7 +267,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈneɪmləs/"
+      "uk": "/ˈneɪmləs/",
+      "us": "/ˈnemlɪs/"
     },
     "topic": "society",
     "level": "B2",
@@ -233,6 +304,33 @@
     "level": "B1",
     "origin": "book:cet4"
   },
+  "nancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南希（女子名）；南希（女子名"
+        },
+        "sentences": [
+          {
+            "en": "I saw Nancy at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到南希了。"
+          },
+          {
+            "en": "Nancy likes reading books.",
+            "role": "ext",
+            "zh": "南希喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnænsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "nanny": {
     "meanings": [
       {
@@ -264,6 +362,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "nanobot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳米机器人；奈米机器人"
+        },
+        "sentences": [
+          {
+            "en": "I heard that nanobot can be used in medical treatment.",
+            "role": "basic",
+            "zh": "我听说纳米机器人可用于医疗。"
+          },
+          {
+            "en": "The nanobot is a very small device.",
+            "role": "ext",
+            "zh": "纳米机器人是一个非常小的装置。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnænəʊbɒt/",
+      "us": "/ˈnænoʊbɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "nap": {
     "meanings": [
       {
@@ -294,6 +420,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "napa valley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳帕谷；纳帕谷（美国加州葡萄酒的主要产地）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Napa Valley.",
+            "role": "basic",
+            "zh": "我真的很想去纳帕谷。"
+          },
+          {
+            "en": "Napa Valley is famous for its wines.",
+            "role": "ext",
+            "zh": "纳帕谷以其葡萄酒而闻名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌnæpə ˈvæli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "napkin": {
     "meanings": [
@@ -382,7 +535,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/nəˈreɪt/"
+      "uk": "/nəˈreɪt/",
+      "us": "/ˈnæreɪt/"
     },
     "topic": "media",
     "level": "C1",
@@ -413,7 +567,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/nəˈreɪʃn/"
+      "uk": "/nəˈreɪʃ(ə)n/",
+      "us": "/nəˈreɪʃn/"
     },
     "topic": "arts",
     "level": "B2",
@@ -513,6 +668,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "nasa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国）国家航空和航天局；“National Aeronautics and Space Administration”的缩写",
+          "en": "NASA is the American government organization concerned with spacecraft and space travel. NASA is an abbreviation for （缩略=） 'National Aeronautics and Space Administration'."
+        },
+        "sentences": [
+          {
+            "en": "I want to work for NASA in the future.",
+            "role": "basic",
+            "zh": "我将来想要为美国国家航空航天局（NASA）工作。"
+          },
+          {
+            "en": "My friend is a big fan of NASA.",
+            "role": "ext",
+            "zh": "我的朋友是美国国家航空航天局（NASA）的超级粉丝。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnæsə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "nasal": {
     "meanings": [
       {
@@ -537,7 +720,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈneɪzl/"
+      "uk": "/ˈneɪzl/",
+      "us": "/ˈnezəl/"
     },
     "topic": "health",
     "level": "B1",
@@ -929,7 +1113,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɔːziə/"
+      "uk": "/ˈnɔːziə/",
+      "us": "/ˈnoʊziə/"
     },
     "topic": "health",
     "level": "B1",
@@ -990,7 +1175,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈneɪvl/"
+      "uk": "/ˈneɪv(ə)l/",
+      "us": "/ˈneɪvl/"
     },
     "topic": "society",
     "level": "B1",
@@ -1088,6 +1274,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "navigator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "领航员；航海家",
+          "en": "The navigator on an aircraft or ship is the person whose job is to work out the direction in which the aircraft or ship should be travelling."
+        },
+        "sentences": [
+          {
+            "en": "The navigator on my phone helps me find my way.",
+            "role": "basic",
+            "zh": "我手机上的导航仪帮助我找路。"
+          },
+          {
+            "en": "I need a good navigator when I drive in a strange city.",
+            "role": "ext",
+            "zh": "当我在一个陌生城市开车时，我需要一个好的导航员。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnævɪɡeɪtə(r)/",
+      "us": "/ˈnævɪɡeɪtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "navy": {
     "meanings": [
       {
@@ -1148,6 +1363,40 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "nazi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳粹党人"
+        },
+        "sentences": [
+          {
+            "en": "We should always remember the evil of the Nazi regime.",
+            "role": "basic",
+            "zh": "我们应该永远记住纳粹政权的邪恶。"
+          },
+          {
+            "en": "The Nazi ideology is completely wrong.",
+            "role": "ext",
+            "zh": "纳粹思想是完全错误的。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "纳粹党的；n．纳粹党成员：德国国家社会主义工人党（National Socialist German Workers' Party）的成员"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnɑːtsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "near": {
     "meanings": [
@@ -1219,7 +1468,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌnɪəˈbaɪ/"
+      "uk": "/ˌnɪəˈbaɪ/",
+      "us": "/ˌnɪrˈbaɪ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1376,7 +1626,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnesəsəri/"
+      "uk": "/ˈnesəsəri/",
+      "us": "/ˈnesəseri/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1644,7 +1895,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈniːdfəl/"
+      "uk": "/ˈni:dfl/",
+      "us": "/ˈnidfəl/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -2316,6 +2568,34 @@
     "level": "B1",
     "origin": "book:cet6"
   },
+  "neil armstrong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尼尔·阿姆斯特朗；尼尔·阿姆斯特朗（第一个离开地球踏上月球的人）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Neil Armstrong was the first man to walk on the moon.",
+            "role": "basic",
+            "zh": "我听说尼尔·阿姆斯特朗是第一个在月球上行走的人。"
+          },
+          {
+            "en": "Neil Armstrong is a great astronaut in history.",
+            "role": "ext",
+            "zh": "尼尔·阿姆斯特朗是历史上一位伟大的宇航员。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/niːl ˈɑːmstrɒŋ/",
+      "us": "/niːl ˈɑːrmˌstrɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "neither": {
     "meanings": [
       {
@@ -2347,6 +2627,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "neither nor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "既不……也不……"
+        },
+        "sentences": [
+          {
+            "en": "I like neither apples nor bananas.",
+            "role": "basic",
+            "zh": "我既不喜欢苹果也不喜欢香蕉。"
+          },
+          {
+            "en": "He can speak neither French nor German.",
+            "role": "ext",
+            "zh": "他既不会说法语也不会说德语。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnaɪðər nɔː(r)/",
+      "us": "/ˈnaɪðər nɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nephew": {
     "meanings": [
@@ -2442,6 +2749,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nervously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紧张地；不安地",
+          "en": "Feeling or showing that you are worried and anxious."
+        },
+        "sentences": [
+          {
+            "en": "I nervous when I have to speak in public.",
+            "role": "basic",
+            "zh": "当我必须在公众面前讲话时，我会紧张。"
+          },
+          {
+            "en": "She nervous before the big exam.",
+            "role": "ext",
+            "zh": "在大考之前她很紧张。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnɜːvəsli/",
+      "us": "/ˈnɜːrvəsli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nest": {
     "meanings": [
@@ -2543,6 +2879,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "netherlands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "荷兰；荷兰（形容词 Netherlandish）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit the Netherlands one day.",
+            "role": "basic",
+            "zh": "我想有一天去荷兰游览。"
+          },
+          {
+            "en": "My friend is from the Netherlands.",
+            "role": "ext",
+            "zh": "我的朋友来自荷兰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈneðələndz/",
+      "us": "/ˈneðərləndz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "network": {
     "meanings": [
@@ -2671,6 +3035,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "neuschwanstein castle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新天鹅堡；新天鹅堡：位于德国巴伐利亚州的一座浪漫主义建筑"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Neuschwanstein Castle.",
+            "role": "basic",
+            "zh": "我真的很想去参观新天鹅堡。"
+          },
+          {
+            "en": "Have you ever been to Neuschwanstein Castle?",
+            "role": "ext",
+            "zh": "你去过新天鹅堡吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/njuːˈswɒnstaɪn ˈkɑːs(ə)l/",
+      "us": "/nuːˈswɑːnstaɪn ˈkæs(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "neutral": {
     "meanings": [
       {
@@ -2791,6 +3183,34 @@
     "level": "B1",
     "origin": "book:cet6"
   },
+  "nevada": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "内华达州；内华达（美国州名）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Nevada.",
+            "role": "basic",
+            "zh": "我真的想去内华达州游玩。"
+          },
+          {
+            "en": "My friend lives in Nevada.",
+            "role": "ext",
+            "zh": "我的朋友住在内华达州。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nəˈvɑːdə/",
+      "us": "/nəˈvædə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "never": {
     "meanings": [
       {
@@ -2879,7 +3299,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/njuː/"
+      "uk": "/njuː/",
+      "us": "/nuː/"
     },
     "topic": "daily",
     "level": "A1",
@@ -2890,12 +3311,17 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "元旦"
+          "zh": "元旦",
+          "en": "New Year's Day is the first day of the year. In Western countries this is the 1st of January."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/njuː jɜːz deɪ/",
+      "us": "/nuː jɪrz deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3018,7 +3444,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/njuːz/"
+      "uk": "/njuːz/",
+      "us": "/nuːz/"
     },
     "topic": "media",
     "level": "A1",
@@ -3149,6 +3576,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "next time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下一次"
+        },
+        "sentences": [
+          {
+            "en": "I will do better next time.",
+            "role": "basic",
+            "zh": "下次我会做得更好。"
+          },
+          {
+            "en": "Remember to bring your book next time.",
+            "role": "ext",
+            "zh": "下次记得带上你的书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/nekst taɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "next to": {
     "meanings": [
@@ -3295,6 +3749,56 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nice to see you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(以前见过面的人之间用)见到你很高兴！"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/naɪs tə siː juː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "nicely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很好地；合意地",
+          "en": "If something is happening or working nicely, it is happening or working in a satisfactory way or in the way that you want it to."
+        },
+        "sentences": [
+          {
+            "en": "You should dress nicely for the party.",
+            "role": "basic",
+            "zh": "你应该为聚会打扮得漂亮点。"
+          },
+          {
+            "en": "He behaved nicely at the meeting.",
+            "role": "ext",
+            "zh": "他在会议上表现得很好。"
+          }
+        ],
+        "pos": "adv"
+      },
+      {
+        "meaning": {
+          "zh": "（Nicely）人名；（英）奈斯利"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnaɪsli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nicety": {
     "meanings": [
@@ -3554,7 +4058,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnaɪtɡaʊn/"
+      "uk": "/ˈnaɪtgaʊn/",
+      "us": "/ˈnaɪtˌɡaʊn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3672,6 +4177,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "nile river": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尼罗河"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnaɪl ˈrɪvə(r)/",
+      "us": "/ˈnaɪl ˈrɪvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nine": {
     "meanings": [
@@ -3866,7 +4387,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnaɪtreɪt/"
+      "uk": "/ˈnaɪtreɪt/",
+      "us": "/ˈnaɪˌtret, -trɪt/"
     },
     "topic": "environment",
     "level": "B2",
@@ -3935,6 +4457,46 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "no matter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无论；不管"
+        },
+        "sentences": [
+          {
+            "en": "I will always support you, no matter what happens.",
+            "role": "basic",
+            "zh": "无论发生什么，我都会一直支持你。"
+          },
+          {
+            "en": "He will go to the party, no matter how tired he is.",
+            "role": "ext",
+            "zh": "不管他有多累，他都会去参加聚会。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nəʊ ˈmætə(r)/",
+      "us": "/noʊ ˈmætər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "no matter where, who, what, etc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不论……；不管……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "no one": {
     "meanings": [
       {
@@ -3953,7 +4515,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnoʊ wʌn/"
+      "uk": "/ˈnəʊ wʌn/",
+      "us": "/ˈnoʊ wʌn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3989,6 +4552,62 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
+  },
+  "no way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不；决不"
+        },
+        "sentences": [
+          {
+            "en": "I thought he would lend me his car, but no way.",
+            "role": "basic",
+            "zh": "我以为他会把他的车借给我，但不可能。"
+          },
+          {
+            "en": "She asked me to do that dangerous thing? no way.",
+            "role": "ext",
+            "zh": "她让我去做那件危险的事？没门。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nəʊ weɪ/",
+      "us": "/noʊ weɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "nobel prize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诺贝尔奖"
+        },
+        "sentences": [
+          {
+            "en": "Many scientists dream of winning the Nobel Prize.",
+            "role": "basic",
+            "zh": "许多科学家梦想着获得诺贝尔奖。"
+          },
+          {
+            "en": "The Nobel Prize is very prestigious in the academic world.",
+            "role": "ext",
+            "zh": "诺贝尔奖在学术界非常有声望。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌnəʊbel ˈpraɪz/",
+      "us": "/ˌnoʊbel ˈpraɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "noble": {
     "meanings": [
@@ -4285,7 +4904,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɒmɪneɪt/"
+      "uk": "/ˈnɒmɪneɪt/",
+      "us": "/ˈnɑːmɪneɪt/"
     },
     "topic": "work",
     "level": "B1",
@@ -4354,6 +4974,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "non-newtonian fluid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非牛顿流体；非牛顿流体：一种流体"
+        },
+        "sentences": [
+          {
+            "en": "I'm really interested in non - Newtonian fluid.",
+            "role": "basic",
+            "zh": "我对非牛顿流体真的很感兴趣。"
+          },
+          {
+            "en": "Have you ever seen non - Newtonian fluid?",
+            "role": "ext",
+            "zh": "你见过非牛顿流体吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nɒn njuːˈtəʊnɪən ˈfluːɪd/",
+      "us": "/nɑːn ˈnuːtoʊnɪən ˈfluːɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "non-refundable": {
     "meanings": [
@@ -4588,6 +5236,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "nonverbal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不涉及言语的；非言语的"
+        },
+        "sentences": [
+          {
+            "en": "We communicate a lot through nonverbal cues.",
+            "role": "basic",
+            "zh": "我们通过很多非言语的暗示来交流。"
+          },
+          {
+            "en": "Nonverbal signals can be very important in a conversation.",
+            "role": "ext",
+            "zh": "在对话中，非言语信号可能非常重要。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌnɒnˈvɜːb(ə)l/",
+      "us": "/ˌnɑːnˈvɜːrb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "noodle": {
     "meanings": [
       {
@@ -4643,7 +5319,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnuːdlz/"
+      "uk": "/ˈnuːd(ə)lz/",
+      "us": "/ˈnuːdəlz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4736,7 +5413,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/nɔːm/"
+      "uk": "/nɔːm/",
+      "us": "/nɔːrm/"
     },
     "topic": "society",
     "level": "B2",
@@ -4767,7 +5445,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɔːml/"
+      "uk": "/ˈnɔːm(ə)l/",
+      "us": "/ˈnɔːrm(ə)l/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4830,7 +5509,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɔːməli/"
+      "uk": "/ˈnɔːməli/",
+      "us": "/ˈnɔːrməli/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4946,6 +5626,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "northeastern": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东北部的,来自东北部的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌnɔ:θ'i:stən/",
+      "us": "/ˌnɔθ'istən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "northern": {
     "meanings": [
       {
@@ -4977,6 +5673,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "northern ireland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北爱尔兰（英）；北爱尔兰：英国的一部分"
+        },
+        "sentences": [
+          {
+            "en": "I've always wanted to visit Northern Ireland.",
+            "role": "basic",
+            "zh": "我一直想去北爱尔兰游玩。"
+          },
+          {
+            "en": "My friend is from Northern Ireland.",
+            "role": "ext",
+            "zh": "我的朋友来自北爱尔兰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌnɔːðən ˈaɪələnd/",
+      "us": "/ˌnɔːrðərn ˈaɪərlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "northwards": {
     "meanings": [
@@ -5034,12 +5758,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌnɔːθˈwest/"
+      "uk": "/ˈnɔːθˈwest/",
+      "us": "/ˈnɔːrθˈwest/"
     },
     "topic": "city",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "norway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挪威；挪威（北欧国家名）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Norway.",
+            "role": "basic",
+            "zh": "我真的很想去挪威。"
+          },
+          {
+            "en": "Norway is famous for its fjords.",
+            "role": "ext",
+            "zh": "挪威以其峡湾而闻名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnɔːweɪ/",
+      "us": "/ˈnɔːrweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nose": {
     "meanings": [
@@ -5072,6 +5825,42 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nosebleed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鼻出血；（非正式）（体育场、大剧院等的）后排最高处的廉价座位",
+          "en": "If someone has a nosebleed, blood comes out from inside their nose."
+        },
+        "sentences": [
+          {
+            "en": "I got a nosebleed after hitting my nose on the door.",
+            "role": "basic",
+            "zh": "我的鼻子撞到门上之后流鼻血了。"
+          },
+          {
+            "en": "The dry air sometimes gives me a nosebleed.",
+            "role": "ext",
+            "zh": "干燥的空气有时候会让我流鼻血。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "很高的；过高的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnəʊzbliːd/",
+      "us": "/ˈnoʊzbliːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nostalgia": {
     "meanings": [
@@ -5200,6 +5989,78 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "not at all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一点也不；根本不"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nɒt æt ɔːl/",
+      "us": "/nɑt æt ɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "not only but also": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不仅......而且......"
+        },
+        "sentences": [
+          {
+            "en": "She is not only beautiful but also kind.",
+            "role": "basic",
+            "zh": "她不仅漂亮而且善良。"
+          },
+          {
+            "en": "He can not only sing but also dance.",
+            "role": "ext",
+            "zh": "他不但会唱歌而且会跳舞。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nɒt ˈəʊnli bət ˈɔːlsəʊ/",
+      "us": "/nɑːt ˈoʊnli bət ˈɔːlsoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "not to mention": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更不必说；不必提及"
+        },
+        "sentences": [
+          {
+            "en": "I'm too tired to go for a walk, not to mention running.",
+            "role": "basic",
+            "zh": "我太累了以至于不想去散步，更不用说跑步了。"
+          },
+          {
+            "en": "He can't afford a new car, not to mention a house.",
+            "role": "ext",
+            "zh": "他买不起一辆新车，更不用说房子了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/nɒt tuː ˈmenʃ(ə)n/",
+      "us": "/nɑːt tuː ˈmenʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "notable": {
     "meanings": [
       {
@@ -5318,7 +6179,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/nəʊˈteɪʃn/"
+      "uk": "/nəʊˈteɪʃ(ə)n/",
+      "us": "/noʊˈteɪʃ(ə)n/"
     },
     "topic": "education",
     "level": "B2",
@@ -5597,6 +6459,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nothing but": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "只有；仅仅"
+        },
+        "sentences": [
+          {
+            "en": "I have nothing but a pen.",
+            "role": "basic",
+            "zh": "我只有一支笔。"
+          },
+          {
+            "en": "There is nothing but an apple on the table.",
+            "role": "ext",
+            "zh": "桌子上只有一个苹果。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈnʌθɪŋ bət/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "notice": {
     "meanings": [
@@ -6065,6 +6954,34 @@
     "level": "B2",
     "origin": "book:cet6"
   },
+  "nova scotia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新斯科舍省（加拿大）；新斯科舍（加拿大省名）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Nova Scotia.",
+            "role": "basic",
+            "zh": "我真的很想去参观新斯科舍省。"
+          },
+          {
+            "en": "Nova Scotia has beautiful scenery.",
+            "role": "ext",
+            "zh": "新斯科舍省有美丽的风景。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌnəʊvə ˈskəʊʃə/",
+      "us": "/ˌnoʊvə ˈskoʊʃə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "novel": {
     "meanings": [
       {
@@ -6121,7 +7038,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɒvəlɪst/"
+      "uk": "/ˈnɒvəlɪst/",
+      "us": "/ˈnɑːvəlɪst/"
     },
     "topic": "arts",
     "level": "B2",
@@ -6254,6 +7172,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "now and then": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不时地；偶尔"
+        },
+        "sentences": [
+          {
+            "en": "I like to go to the park now and then.",
+            "role": "basic",
+            "zh": "我偶尔喜欢去公园。"
+          },
+          {
+            "en": "He visits his grandparents now and then.",
+            "role": "ext",
+            "zh": "他偶尔去看望他的祖父母。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/naʊ ænd ðen/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "now that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "既然；由于"
+        },
+        "sentences": [
+          {
+            "en": "I can go out now that the rain has stopped.",
+            "role": "basic",
+            "zh": "既然雨已经停了，我可以出去了。"
+          },
+          {
+            "en": "You should study hard now that you are a student.",
+            "role": "ext",
+            "zh": "既然你是一名学生，你就应该努力学习。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/naʊ ðæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "nowadays": {
     "meanings": [
       {
@@ -6372,7 +7344,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnjuːɑːns/"
+      "uk": "/ˈnjuːɑːns/",
+      "us": "/ˈnuːɑːns/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -6403,7 +7376,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnjuːkliə/"
+      "uk": "/ˈnjuːkliə(r)/",
+      "us": "/ˈnuːkliər/"
     },
     "topic": "science",
     "level": "B2",
@@ -6560,7 +7534,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnʌlɪfaɪ/"
+      "uk": "/ˈnʌlɪfaɪ/",
+      "us": "/ˈnʌləˌfaɪ/"
     },
     "topic": "society",
     "level": "C1",
@@ -6716,7 +7691,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/njuːˈmerɪkəl/"
+      "uk": "/njuːˈmerɪk(ə)l/",
+      "us": "/nuːˈmerɪk(ə)l/"
     },
     "topic": "education",
     "level": "B2",
@@ -6842,12 +7818,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɜːsəri/"
+      "uk": "/ˈnɜːsəri/",
+      "us": "/ˈnɜːrsəri/"
     },
     "topic": "daily",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nursery rhyme": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "儿歌；童谣",
+          "en": "A nursery rhyme is a poem or song for young children, especially one that is old or well known."
+        },
+        "sentences": [
+          {
+            "en": "I like to sing nursery rhymes to my little sister.",
+            "role": "basic",
+            "zh": "我喜欢给我的妹妹唱儿歌。"
+          },
+          {
+            "en": "My grandma taught me a lot of nursery rhymes when I was a kid.",
+            "role": "ext",
+            "zh": "当我还是个孩子的时候，我的奶奶教了我很多儿歌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnɜːsəri raɪm/",
+      "us": "/ˈnɜːrsəri raɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nursing": {
     "meanings": [
@@ -6880,6 +7886,35 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nursing home": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私人疗养院；养老院：指照顾和治疗非常年老的病人的地方",
+          "en": "A nursing home is a private hospital, especially one for old people."
+        },
+        "sentences": [
+          {
+            "en": "My grandma lives in a nursing home.",
+            "role": "basic",
+            "zh": "我的奶奶住在一家养老院。"
+          },
+          {
+            "en": "We visited the nursing home last Sunday.",
+            "role": "ext",
+            "zh": "我们上周日参观了养老院。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈnɜːsɪŋ həʊm/",
+      "us": "/ˈnɜːrsɪŋ hoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nurture": {
     "meanings": [
@@ -7000,12 +8035,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/njuˈtrɪʃn/"
+      "uk": "/njuˈtrɪʃ(ə)n/",
+      "us": "/nuˈtrɪʃ(ə)n/"
     },
     "topic": "health",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "nutritional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "营养的；滋养的",
+          "en": "The nutritional content of food is all the substances that are in it which help you to remain healthy."
+        },
+        "sentences": [
+          {
+            "en": "This food is nutritional.",
+            "role": "basic",
+            "zh": "这种食物是有营养的。"
+          },
+          {
+            "en": "We need to eat more nutritional things.",
+            "role": "ext",
+            "zh": "我们需要吃更多有营养的东西。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/njuˈtrɪʃən(ə)l/",
+      "us": "/nuˈtrɪʃən(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "nutritious": {
     "meanings": [

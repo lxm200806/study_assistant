@@ -53,19 +53,35 @@ export function defaultListSource(code: string): string {
     'pep-g4a-2025': 'pep-primary-ss-aihu',
     'pep-g4b-2026': 'pep-primary-ss-aihu',
     'pep-g5a-2026': 'pep-primary-ss-aihu',
-    'pep-g4b-legacy': 'kb-md',
-    'pep-g5a-legacy': 'kb-md',
-    'pep-g5b-legacy': 'kb-md',
-    'pep-g6a-legacy': 'kb-md',
-    'pep-g6b-legacy': 'kb-md',
+    'pep-g1a-2024': 'zhiyuwords-sqlite',
+    'pep-g1b-2025': 'zhiyuwords-sqlite',
+    'pep-g2a-2025': 'zhiyuwords-sqlite',
+    'pep-g2b-2026': 'zhiyuwords-sqlite',
+    'pep-g5b-2027': 'zhiyuwords-sqlite',
+    'pep-g6a-2027': 'zhiyuwords-sqlite',
+    'pep-j7a-2024': 'zhiyuwords-sqlite',
+    'pep-j7b-2025': 'zhiyuwords-sqlite',
+    'pep-j8a-2025': 'zhiyuwords-sqlite',
+    'pep-j8b-2026': 'zhiyuwords-sqlite',
+    'pep-j9a-2026': 'zhiyuwords-sqlite',
+    'pep-j9b-2027': 'zhiyuwords-sqlite',
+    'pep-s-b1': 'zhiyuwords-sqlite',
+    'pep-s-b2': 'zhiyuwords-sqlite',
+    'pep-s-b3': 'zhiyuwords-sqlite',
+    'pep-s-x1': 'zhiyuwords-sqlite',
+    'pep-s-x2': 'zhiyuwords-sqlite',
+    'pep-s-x3': 'zhiyuwords-sqlite',
+    'pep-s-x4': 'zhiyuwords-sqlite',
     'jt-g3a-2024': 'kb-md',
     'jt-g3b-2025': 'kb-md',
     'jt-g4a-2025': 'kb-md',
-    'jt-g4b': 'kb-md',
-    'jt-g5a': 'kb-md',
-    'jt-g5b': 'kb-md',
-    'jt-g6a': 'kb-md',
-    'jt-g6b': 'kb-md'
+    'jt-g1a-2024': 'zhiyuwords-sqlite',
+    'jt-g1b-2025': 'zhiyuwords-sqlite',
+    'jt-g2a-2025': 'zhiyuwords-sqlite',
+    'jt-g2b-2026': 'zhiyuwords-sqlite',
+    'jt-g4b-2026': 'zhiyuwords-sqlite',
+    'jt-g5a-2026': 'zhiyuwords-sqlite',
+    'jt-g6a-2027': 'zhiyuwords-sqlite'
   }
   return map[code] || code
 }
@@ -89,7 +105,18 @@ export function loadCurriculumBook(code: string): CurriculumBook {
   const book = raw as CurriculumBook
   if (!book.code) book.code = code
   if (!book.listSource) book.listSource = defaultListSource(code)
-  return book
+  return prependZhiyuTestUnits(code, book)
+}
+
+/** 测试单元不写进生成课表，避免下次 zhiyu:build 被冲掉。接口读取时放到最前面。 */
+function prependZhiyuTestUnits(code: string, book: CurriculumBook): CurriculumBook {
+  if (code !== 'zhiyu-a1' && book.code !== 'zhiyu-a1') return book
+  const testFile = path.join(UNITS_DIR, 'zhiyu-a1-test.json')
+  if (!fs.existsSync(testFile)) return book
+  const test = JSON.parse(fs.readFileSync(testFile, 'utf-8')) as { units?: CurriculumBook['units'] }
+  const extra = test.units || []
+  if (!extra.length) return book
+  return { ...book, units: [...extra, ...(book.units || [])] }
 }
 
 export function resolveBookCodes(argv: string[]): string[] {

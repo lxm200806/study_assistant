@@ -116,7 +116,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbeɪbisɪt/"
+      "uk": "/ˈbeɪbɪsɪt/",
+      "us": "/ˈbeɪbɪˌsɪt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -454,7 +455,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbæklæʃ/"
+      "uk": "/ˈbæklæʃ/",
+      "us": "/ˈbækˌlæʃ/"
     },
     "topic": "society",
     "level": "B2",
@@ -608,7 +610,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbæk.slaɪd/"
+      "uk": "/ˈbækslaɪd/",
+      "us": "/ˈbækˌslaɪd/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -732,7 +735,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌbækˈjɑːd/"
+      "uk": "/ˌbækˈjɑːd/",
+      "us": "/ˌbækˈjɑːrd/"
     },
     "topic": "daily",
     "level": "A2",
@@ -826,7 +830,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bækˈtɪəriəm/"
+      "uk": "/bækˈtɪərɪəm/",
+      "us": "/bækˈtɪriəm/"
     },
     "topic": "science",
     "level": "B2",
@@ -863,6 +868,50 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bad-tempered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气不好的；易怒的",
+          "en": "Someone who is bad-tempered is not very cheerful and gets angry easily."
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is bad - tempered.",
+            "role": "basic",
+            "zh": "我的邻居脾气很坏。"
+          },
+          {
+            "en": "Don't be bad - tempered all the time.",
+            "role": "ext",
+            "zh": "不要总是脾气暴躁。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌbæd ˈtempəd/",
+      "us": "/ˌbæd ˈtempərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴达尔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbɑːdl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "badge": {
     "meanings": [
@@ -1094,6 +1143,34 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "bagpipes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "风笛；“bagpipe”的复数",
+          "en": "Bagpipes are a musical instrument that is traditionally played in Scotland. You play the bagpipes by blowing air through a pipe into a bag, and then squeezing the bag to force the air out through other pipes."
+        },
+        "sentences": [
+          {
+            "en": "I love the sound of bagpipes.",
+            "role": "basic",
+            "zh": "我喜欢风笛的声音。"
+          },
+          {
+            "en": "He can play the bagpipes very well.",
+            "role": "ext",
+            "zh": "他能很好地演奏风笛。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbæɡpaɪps/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bail": {
     "meanings": [
       {
@@ -1298,6 +1375,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "balanced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平衡的；均衡的",
+          "en": "A balanced report, book, or other document takes into account all the different opinions on something and presents information in a fair and reasonable way."
+        },
+        "sentences": [
+          {
+            "en": "We need to have a balanced diet.",
+            "role": "basic",
+            "zh": "我们需要有均衡的饮食。"
+          },
+          {
+            "en": "A balanced lifestyle is important for health.",
+            "role": "ext",
+            "zh": "平衡的生活方式对健康很重要。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbælənst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "balcony": {
     "meanings": [
@@ -1664,7 +1769,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bəˈnɑːnə/"
+      "uk": "/bəˈnɑːnə/",
+      "us": "/bəˈnænə/"
     },
     "topic": "daily",
     "level": "A1",
@@ -1819,7 +1925,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbændwæɡən/"
+      "uk": "/ˈbændwægən/",
+      "us": "/ˈbændˌwæɡən/"
     },
     "topic": "society",
     "level": "B2",
@@ -1888,6 +1995,35 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "banjo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班卓琴；五弦琴",
+          "en": "A banjo is a musical instrument that looks like a guitar with a circular body, a long neck, and four or more strings."
+        },
+        "sentences": [
+          {
+            "en": "I like to play the banjo.",
+            "role": "basic",
+            "zh": "我喜欢弹班卓琴。"
+          },
+          {
+            "en": "He has a banjo.",
+            "role": "ext",
+            "zh": "他有一把班卓琴。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbændʒəʊ/",
+      "us": "/ˈbændʒoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bank": {
     "meanings": [
       {
@@ -1948,6 +2084,34 @@
     "topic": "economy",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "bank of canton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广东银行；广东银行：创立于1912年的华资银行"
+        },
+        "sentences": [
+          {
+            "en": "I heard Bank of Canton has good service.",
+            "role": "basic",
+            "zh": "我听说有很好的服务。"
+          },
+          {
+            "en": "Bank of Canton is a well - known bank in this area.",
+            "role": "ext",
+            "zh": "在这个地区是一家知名的银行。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bæŋk əv ˈkæntɒn/",
+      "us": "/bæŋk əv ˈkæntən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "banker": {
     "meanings": [
@@ -2479,7 +2643,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbɑːɡɪn/"
+      "uk": "/ˈbɑːɡən/",
+      "us": "/ˈbɑːrɡən/"
     },
     "topic": "economy",
     "level": "B1",
@@ -2733,7 +2898,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbærənəs/"
+      "uk": "/ˈbærənəs/",
+      "us": "/ˌbærəˈnes/"
     },
     "topic": "society",
     "level": "C2",
@@ -3008,6 +3174,40 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "based": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基地 (或总部) 在…的；办公地点在…的（不用于名词前）"
+        },
+        "sentences": [
+          {
+            "en": "I base my decision on facts.",
+            "role": "basic",
+            "zh": "我根据事实做决定。"
+          },
+          {
+            "en": "They base their theory on this experiment.",
+            "role": "ext",
+            "zh": "他们把他们的理论建立在这个实验的基础上。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "以…为基础；“base”的过去式和过去分词"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/beɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "basement": {
     "meanings": [
       {
@@ -3156,7 +3356,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbæzl/"
+      "uk": "/ˈbæzl/",
+      "us": "/ˈbæzəl,ˈbezəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3585,6 +3786,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "baton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指挥棒；警棍"
+        },
+        "sentences": [
+          {
+            "en": "He passed the baton to his teammate.",
+            "role": "basic",
+            "zh": "他把接力棒传给了他的队友。"
+          },
+          {
+            "en": "The conductor waved the baton gracefully.",
+            "role": "ext",
+            "zh": "指挥家优雅地挥舞着指挥棒。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbætɒn/",
+      "us": "/bəˈtɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "batter": {
     "meanings": [
       {
@@ -3691,7 +3920,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbætəri/"
+      "uk": "/ˈbætri/",
+      "us": "/ˈbætəri/"
     },
     "topic": "technology",
     "level": "B1",
@@ -3728,6 +3958,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "battle of hastings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑斯廷斯战役"
+        },
+        "sentences": [
+          {
+            "en": "The Battle of Hastings was a very important event in history.",
+            "role": "basic",
+            "zh": "黑斯廷斯战役在历史上是一个非常重要的事件。"
+          },
+          {
+            "en": "I read a book about the Battle of Hastings yesterday.",
+            "role": "ext",
+            "zh": "我昨天读了一本关于黑斯廷斯战役的书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbæt(ə)l əv ˈheɪstɪŋz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "battleground": {
     "meanings": [
@@ -3823,6 +4080,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公元前；“before common era”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "Many important events happened in BCE.",
+            "role": "basic",
+            "zh": "许多重要的事件发生在公元前。"
+          },
+          {
+            "en": "The ancient civilization dates back to BCE.",
+            "role": "ext",
+            "zh": "这个古老的文明可以追溯到公元前。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌbiː siː ˈiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北斗卫星导航系统"
+        },
+        "sentences": [
+          {
+            "en": "I heard about BDS recently.",
+            "role": "basic",
+            "zh": "我最近听说了BDS。"
+          },
+          {
+            "en": "Some people support BDS.",
+            "role": "ext",
+            "zh": "一些人支持BDS。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː diː es/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "be": {
     "meanings": [
       {
@@ -3853,6 +4164,130 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "be / get used to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbiː ˈɡet ˈjuːst tə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be about to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将要；正打算"
+        },
+        "sentences": [
+          {
+            "en": "I be about to leave for school.",
+            "role": "basic",
+            "zh": "我即将动身去学校。"
+          },
+          {
+            "en": "He be about to start his new job.",
+            "role": "ext",
+            "zh": "他即将开始他的新工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː əˈbaʊt tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be about to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即将做某事"
+        },
+        "sentences": [
+          {
+            "en": "I am about to go to the park.",
+            "role": "basic",
+            "zh": "我正要去公园。"
+          },
+          {
+            "en": "He is about to start his work.",
+            "role": "ext",
+            "zh": "他即将开始他的工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː əˈbaʊt tuː duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be absent from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺席；不在"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to be absent from the party tonight.",
+            "role": "basic",
+            "zh": "我不想缺席今晚的聚会。"
+          },
+          {
+            "en": "He will be absent from school tomorrow.",
+            "role": "ext",
+            "zh": "他明天将旷课。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈæbsənt frɒm/",
+      "us": "/biː ˈæbsənt frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be attracted to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被吸引到"
+        },
+        "sentences": [
+          {
+            "en": "I be attracted to people who are kind.",
+            "role": "basic",
+            "zh": "我被友善的人所吸引。"
+          },
+          {
+            "en": "He be attracted to beautiful music.",
+            "role": "ext",
+            "zh": "他被美妙的音乐所吸引。"
+          }
+        ],
+        "pos": "prep"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː əˈtræktɪd tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "be careful": {
     "meanings": [
@@ -3885,6 +4320,161 @@
     "level": "A2",
     "origin": "seed:pep-g4b-legacy"
   },
+  "be careful with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当心..."
+        },
+        "sentences": [
+          {
+            "en": "You should be careful with that knife. It's very sharp.",
+            "role": "basic",
+            "zh": "你应该小心那把刀。它非常锋利。"
+          },
+          {
+            "en": "We must be careful with our money during this difficult time.",
+            "role": "ext",
+            "zh": "在这个困难时期，我们必须小心使用我们的钱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈkeəf(ə)l wɪð/",
+      "us": "/biː ˈkerf(ə)l wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be composed of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由...组成；由……组成：由各种事物组成"
+        },
+        "sentences": [
+          {
+            "en": "This team is composed of five members.",
+            "role": "basic",
+            "zh": "这个团队由五名成员组成。"
+          },
+          {
+            "en": "The book is composed of several chapters.",
+            "role": "ext",
+            "zh": "这本书由几个章节组成。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː kəmˈpəʊzd əv/",
+      "us": "/biː kəmˈpoʊzd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be comprised of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由...组成；由……组成：指某物体或概念由若干部分或成分组成"
+        },
+        "sentences": [
+          {
+            "en": "The committee is comprised of five members.",
+            "role": "basic",
+            "zh": "这个委员会由五名成员组成。"
+          },
+          {
+            "en": "This team is comprised of students from different grades.",
+            "role": "ext",
+            "zh": "这个团队由来自不同年级的学生组成。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː kəmˈpraɪzd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be connected with / to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……有关；与……连接"
+        },
+        "sentences": [],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/bi kəˈnektɪd wɪð / tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be covered with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被覆盖；盖满…"
+        },
+        "sentences": [
+          {
+            "en": "The table be covered with a cloth.",
+            "role": "basic",
+            "zh": "桌子被一块布覆盖着。"
+          },
+          {
+            "en": "The ground be covered with snow in winter.",
+            "role": "ext",
+            "zh": "冬天地面被雪覆盖。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈkʌvəd wɪð/",
+      "us": "/biː ˈkʌvərd wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be fond of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜爱；喜欢"
+        },
+        "sentences": [
+          {
+            "en": "I be fond of reading books.",
+            "role": "basic",
+            "zh": "我喜欢读书。"
+          },
+          {
+            "en": "He be fond of playing football.",
+            "role": "ext",
+            "zh": "他喜欢踢足球。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː fɒnd əv/",
+      "us": "/biː fɑːnd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "be good at": {
     "meanings": [
       {
@@ -3914,6 +4504,236 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g4a-2025"
+  },
+  "be hard on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对 ... 苛刻；使...难堪"
+        },
+        "sentences": [
+          {
+            "en": "Don't be hard on yourself. You've done your best.",
+            "role": "basic",
+            "zh": "不要对自己太苛刻。你已经尽力了。"
+          },
+          {
+            "en": "Parents should not be hard on their children all the time.",
+            "role": "ext",
+            "zh": "父母不应该总是对孩子很严厉。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː hɑːd ɒn/",
+      "us": "/biː hɑːrd ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be home to sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有…栖息；是……的家乡"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː həʊm tu ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/bi hoʊm tu ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be looking to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试图找到做某事的方法"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈlʊkɪŋ tuː duː ˈsʌmθɪŋ/",
+      "us": "/bi ˈlʊkɪŋ tu duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……构成；由……组成：指某物是由若干部分或成分组成的"
+        },
+        "sentences": [
+          {
+            "en": "A team be made up of different people with various skills.",
+            "role": "basic",
+            "zh": "一个团队由具有不同技能的不同人员组成。"
+          },
+          {
+            "en": "This book be made up of many interesting stories.",
+            "role": "ext",
+            "zh": "这本书由许多有趣的故事组成。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː meɪd ʌp əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be responsible for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对...负责；对……负责"
+        },
+        "sentences": [
+          {
+            "en": "I be responsible for cleaning my room.",
+            "role": "basic",
+            "zh": "我负责打扫我的房间。"
+          },
+          {
+            "en": "He be responsible for taking out the trash.",
+            "role": "ext",
+            "zh": "他负责倒垃圾。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː rɪˈspɒnsəb(ə)l fɔː(r)/",
+      "us": "/biː rɪˈspɑːnsəb(ə)l fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do / be sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应当做(某事)或是(某物)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/be səˈpəʊzd tuː duː biː sth/",
+      "us": "/bə səˈpoʊzd tu duː biː sth/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be tired of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…厌烦；厌倦"
+        },
+        "sentences": [
+          {
+            "en": "I am tired of this boring job.",
+            "role": "basic",
+            "zh": "我厌倦了这份无聊的工作。"
+          },
+          {
+            "en": "He is tired of getting up early every day.",
+            "role": "ext",
+            "zh": "他厌烦每天早起。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈtaɪəd əv/",
+      "us": "/biː ˈtaɪərd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be willing to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐意做某事"
+        },
+        "sentences": [
+          {
+            "en": "I am willing to help you with your homework.",
+            "role": "basic",
+            "zh": "我愿意帮助你做家庭作业。"
+          },
+          {
+            "en": "He is willing to try this new food.",
+            "role": "ext",
+            "zh": "他愿意尝试这种新食物。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/biː ˈwɪlɪŋ tuː duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be worthy of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得…；配得上…的"
+        },
+        "sentences": [
+          {
+            "en": "His deeds are worthy of praise.",
+            "role": "basic",
+            "zh": "他的行为值得赞扬。"
+          },
+          {
+            "en": "This book is worthy of being read.",
+            "role": "ext",
+            "zh": "这本书值得一读。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː ˈwɜːði əv/",
+      "us": "/biː ˈwɜːrði əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be yourself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行为自然；不做作"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biː jɔːˈself/",
+      "us": "/bi jʊrˈself/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "beach": {
     "meanings": [
@@ -3946,6 +4766,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "beach volleyball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙滩排球"
+        },
+        "sentences": [
+          {
+            "en": "I like to play beach volleyball.",
+            "role": "basic",
+            "zh": "我喜欢打沙滩排球。"
+          },
+          {
+            "en": "He is good at beach volleyball.",
+            "role": "ext",
+            "zh": "他擅长沙滩排球。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/biːtʃ ˈvɒlibɔːl/",
+      "us": "/bitʃ ˈvɑlibɔl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "beacon": {
     "meanings": [
       {
@@ -3970,7 +4817,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbiːkən/"
+      "uk": "/ˈbi:kən/",
+      "us": "/ˈbikən/"
     },
     "topic": "travel",
     "level": "B1",
@@ -4120,6 +4968,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bean curd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆腐",
+          "en": "Bean curd is a soft white or brown food made from soya beans."
+        },
+        "sentences": [
+          {
+            "en": "I like to eat bean curd.",
+            "role": "basic",
+            "zh": "我喜欢吃豆腐。"
+          },
+          {
+            "en": "My mother often cooks bean curd.",
+            "role": "ext",
+            "zh": "我妈妈经常做豆腐。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbiːn kɜːd/",
+      "us": "/ˈbiːn kɜːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "beancurd": {
     "meanings": [
       {
@@ -4228,6 +5105,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bear in mind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记住；牢记"
+        },
+        "sentences": [
+          {
+            "en": "You should bear in mind that it's dangerous to swim alone.",
+            "role": "basic",
+            "zh": "你应该记住，独自游泳是危险的。"
+          },
+          {
+            "en": "We bear in mind what the teacher said in class.",
+            "role": "ext",
+            "zh": "我们牢记老师在课堂上说的话。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/beə ɪn maɪnd/",
+      "us": "/ber ɪn maɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "beard": {
     "meanings": [
@@ -4353,6 +5258,47 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "beaten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被打败的；锤薄的"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to beat the dog.",
+            "role": "basic",
+            "zh": "我不想打狗。"
+          },
+          {
+            "en": "He will beat the drum at the party.",
+            "role": "ext",
+            "zh": "他将在聚会上打鼓。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "打；敲打"
+        },
+        "sentences": [],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "（Beaten）人名；（英）比滕"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbiːt(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "beautiful": {
     "meanings": [
@@ -4690,7 +5636,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbedsɪt/"
+      "uk": "/ˈbedsɪt/",
+      "us": "/ˈbedˌsɪt/"
     },
     "topic": "city",
     "level": "B2",
@@ -4970,7 +5917,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɪˈfɔːhænd/"
+      "uk": "/bɪˈfɔːhænd/",
+      "us": "/bɪˈfɔːrhænd/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5113,7 +6061,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɪˈɡɪnə/"
+      "uk": "/bɪˈɡɪnə(r)/",
+      "us": "/bɪˈɡɪnər/"
     },
     "topic": "education",
     "level": "A2",
@@ -5372,6 +6321,56 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "behold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "目睹；看见",
+          "en": "If you behold someone or something, you see them."
+        },
+        "sentences": [
+          {
+            "en": "Just behold, the beautiful sunset.",
+            "role": "basic",
+            "zh": "就看看那美丽的日落吧。"
+          },
+          {
+            "en": "Behold, my new car.",
+            "role": "ext",
+            "zh": "看，我的新车。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "看；注视"
+        },
+        "sentences": [],
+        "pos": "vt"
+      },
+      {
+        "meaning": {
+          "zh": "看"
+        },
+        "sentences": [],
+        "pos": "vi"
+      },
+      {
+        "meaning": {
+          "zh": "瞧；看呀"
+        },
+        "sentences": [],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɪˈhəʊld/",
+      "us": "/bɪˈhoʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "beihai park": {
     "meanings": [
       {
@@ -5402,6 +6401,62 @@
     "topic": "travel",
     "level": "A2",
     "origin": "seed:jt-g6b"
+  },
+  "beijing opera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "京剧"
+        },
+        "sentences": [
+          {
+            "en": "I like to watch Beijing Opera.",
+            "role": "basic",
+            "zh": "我喜欢看京剧。"
+          },
+          {
+            "en": "Beijing Opera is very traditional.",
+            "role": "ext",
+            "zh": "京剧非常传统。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbeɪˈdʒɪŋ ˈɒpərə/",
+      "us": "/ˈbeɪˈdʒɪŋ ˈɑːpərə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beijing roast duck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京烤鸭"
+        },
+        "sentences": [
+          {
+            "en": "I really want to eat Beijing Roast Duck.",
+            "role": "basic",
+            "zh": "我真的很想吃北京烤鸭。"
+          },
+          {
+            "en": "Have you ever tried Beijing Roast Duck?",
+            "role": "ext",
+            "zh": "你有没有吃过北京烤鸭？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbeɪˈdʒɪŋ rəʊst dʌk/",
+      "us": "/ˈbeɪˈdʒɪŋ roʊst dʌk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "being": {
     "meanings": [
@@ -5715,6 +6770,63 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "belong to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "属于（某人）"
+        },
+        "sentences": [
+          {
+            "en": "These books belong to me.",
+            "role": "basic",
+            "zh": "这些书属于我。"
+          },
+          {
+            "en": "That cat belong to our neighbor.",
+            "role": "ext",
+            "zh": "那只猫属于我们的邻居。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɪˈlɒŋ tuː/",
+      "us": "/bɪˈlɔːŋ tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "belongings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "所有物；财产",
+          "en": "Your belongings are the things that you own, especially things that are small enough to be carried."
+        },
+        "sentences": [
+          {
+            "en": "I quickly gathered up my belongings before leaving the room.",
+            "role": "basic",
+            "zh": "在离开房间之前，我迅速收拾好我的物品。"
+          },
+          {
+            "en": "Please take care of your belongings while on the bus.",
+            "role": "ext",
+            "zh": "在公交车上的时候，请照看好你的物品。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɪˈlɒŋɪŋz/",
+      "us": "/bɪˈlɔːŋɪŋz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "beloved": {
     "meanings": [
       {
@@ -5841,6 +6953,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "ben": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Ben at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到本了。"
+          },
+          {
+            "en": "Ben likes to play football.",
+            "role": "ext",
+            "zh": "本喜欢踢足球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ben/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bench": {
     "meanings": [
       {
@@ -5896,7 +7035,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbentʃmɑːk/"
+      "uk": "/ˈbentʃmɑ:k/",
+      "us": "/ˈbentʃmɑrk/"
     },
     "topic": "work",
     "level": "B2",
@@ -6028,7 +7168,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌbenɪˈfɪʃəri/"
+      "uk": "/ˌbenɪˈfɪʃəri/",
+      "us": "/ˌbenɪˈfɪʃieri/"
     },
     "topic": "society",
     "level": "B2",
@@ -6065,6 +7206,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "benefit from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益于；从中受益：从某种事物或情况中获得好处或利益"
+        },
+        "sentences": [
+          {
+            "en": "I hope I can benefit from this experience.",
+            "role": "basic",
+            "zh": "我希望我能从这次经历中受益。"
+          },
+          {
+            "en": "He will benefit from the new training method.",
+            "role": "ext",
+            "zh": "他将从新的培训方法中受益。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbenɪfɪt frɒm/",
+      "us": "/ˈbenɪfɪt frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "benevolent": {
     "meanings": [
@@ -6357,7 +7526,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɪˈsiːdʒ/"
+      "uk": "/bɪ'siːdʒ/",
+      "us": "/biˈsidʒ/"
     },
     "topic": "history",
     "level": "B2",
@@ -6388,7 +7558,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɪˈspektəkəld/"
+      "uk": "/bɪˈspektəkld/",
+      "us": "/bɪˈspektəkəld/"
     },
     "topic": "daily",
     "level": "C2",
@@ -6581,6 +7752,32 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "beth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝丝"
+        },
+        "sentences": [
+          {
+            "en": "I saw Beth at the store yesterday.",
+            "role": "basic",
+            "zh": "我昨天在商店看到贝丝了。"
+          },
+          {
+            "en": "Beth is a very kind person.",
+            "role": "ext",
+            "zh": "贝丝是一个非常善良的人。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/beθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "betray": {
     "meanings": [
       {
@@ -6667,6 +7864,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "betty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝蒂"
+        },
+        "sentences": [
+          {
+            "en": "I saw Betty at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到贝蒂了。"
+          },
+          {
+            "en": "Betty likes reading books.",
+            "role": "ext",
+            "zh": "贝蒂喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbetɪ/",
+      "us": "/ˈbeti/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "between": {
     "meanings": [
@@ -6881,7 +8106,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/baɪ/"
+      "uk": "/bai/",
+      "us": "/baɪ/"
     },
     "topic": "society",
     "level": "B2",
@@ -7128,6 +8354,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/bɪɡə(r)/",
+      "us": "/bɪɡər/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:pep-g6b-legacy"
@@ -7337,6 +8567,50 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "billy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "警棍"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbɪli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "billy goat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公山羊；公山羊：一只雄性山羊",
+          "en": "A billy goat is a male goat."
+        },
+        "sentences": [
+          {
+            "en": "I saw a billy goat on the hill.",
+            "role": "basic",
+            "zh": "我在山上看到一只公山羊。"
+          },
+          {
+            "en": "The billy goat is eating grass.",
+            "role": "ext",
+            "zh": "这只公山羊正在吃草。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbɪli ɡəʊt/",
+      "us": "/ˈbɪli ɡoʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bin": {
     "meanings": [
       {
@@ -7398,6 +8672,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "bing dwen dwen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冰墩墩"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/bɪŋ dwen dwen/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bingo": {
     "meanings": [
@@ -7810,6 +9099,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bird field guide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟类图鉴；鸟类野外指南"
+        },
+        "sentences": [
+          {
+            "en": "I bought a bird field guide yesterday.",
+            "role": "basic",
+            "zh": "我昨天买了一本鸟类图鉴。"
+          },
+          {
+            "en": "The bird field guide is very useful for bird - watching.",
+            "role": "ext",
+            "zh": "鸟类图鉴对观鸟非常有用。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɜːd fiːld ɡaɪd/",
+      "us": "/bɜːrd fiːld ɡaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "birdcage": {
     "meanings": [
       {
@@ -7841,6 +9158,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "birmingham": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伯明翰市；伯明翰（英国一座城市）"
+        },
+        "sentences": [
+          {
+            "en": "I'm from Birmingham.",
+            "role": "basic",
+            "zh": "我来自伯明翰。"
+          },
+          {
+            "en": "We are going to Birmingham tomorrow.",
+            "role": "ext",
+            "zh": "我们明天打算去伯明翰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbɜːmɪŋəm/",
+      "us": "/ˈbɜːrmɪŋhæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "birth": {
     "meanings": [
@@ -8031,6 +9376,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bit by bit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渐渐；一点一点"
+        },
+        "sentences": [
+          {
+            "en": "I'm learning English bit by bit.",
+            "role": "basic",
+            "zh": "我正在一点一点地学习英语。"
+          },
+          {
+            "en": "She saved money bit by bit and finally bought a new car.",
+            "role": "ext",
+            "zh": "她一点一点地攒钱，最后买了一辆新车。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/bɪt baɪ bɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bite": {
     "meanings": [
       {
@@ -8075,6 +9447,32 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bite through": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "咬穿"
+        },
+        "sentences": [
+          {
+            "en": "The dog is so strong that it can bite through the rope.",
+            "role": "basic",
+            "zh": "这只狗非常强壮，它能咬断绳子。"
+          },
+          {
+            "en": "I'm afraid that mouse will bite through the box.",
+            "role": "ext",
+            "zh": "我担心那只老鼠会咬穿这个盒子。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baɪt θruː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bitter": {
     "meanings": [
@@ -8658,6 +10056,47 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流血；“bleed”的过去式和过去分词"
+        },
+        "sentences": [
+          {
+            "en": "The wound bleed a lot.",
+            "role": "basic",
+            "zh": "伤口流了很多血。"
+          },
+          {
+            "en": "If you cut your finger, it will bleed.",
+            "role": "ext",
+            "zh": "如果你割破手指，它就会流血。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "流血的；削弱的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "（Bled）人名；（法）布莱"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/bled/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bleed": {
     "meanings": [
       {
@@ -8688,6 +10127,48 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bleeding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出血的；流血的",
+          "en": "Bleeding is used by some people to emphasize what they are saying, especially when they feel strongly about something or dislike something."
+        },
+        "sentences": [
+          {
+            "en": "My nose is bleeding.",
+            "role": "basic",
+            "zh": "我的鼻子在流血。"
+          },
+          {
+            "en": "The cut on his finger started bleeding again.",
+            "role": "ext",
+            "zh": "他手指上的伤口又开始流血了。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "流血；失血"
+        },
+        "sentences": [],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "流血；放血"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbliːdɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "blend": {
     "meanings": [
@@ -9166,6 +10647,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "blog post": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "博客帖子；博客文章：指某人在互联网上发布的定期记录自己的思想、观点或经历的文章"
+        },
+        "sentences": [
+          {
+            "en": "I'm writing a blog post about my travel experiences.",
+            "role": "basic",
+            "zh": "我正在写一篇关于我的旅行经历的博客文章。"
+          },
+          {
+            "en": "She just published a new blog post yesterday.",
+            "role": "ext",
+            "zh": "她昨天刚刚发布了一篇新的博客文章。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈblɒɡ pəʊst/",
+      "us": "/ˈblɑːɡ poʊst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "blogger": {
     "meanings": [
       {
@@ -9479,7 +10988,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/blaʊs/"
+      "uk": "/blaʊz/",
+      "us": "/blaʊs/"
     },
     "topic": "daily",
     "level": "A2",
@@ -9517,6 +11027,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "blow out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹灭",
+          "en": "If you blow out a flame or a candle, you blow at it so that it stops burning."
+        },
+        "sentences": [
+          {
+            "en": "I blow out the candles on my birthday cake.",
+            "role": "basic",
+            "zh": "我吹灭我生日蛋糕上的蜡烛。"
+          },
+          {
+            "en": "Please blow out the match before you throw it away.",
+            "role": "ext",
+            "zh": "在扔掉火柴之前请把它吹灭。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bləʊ aʊt/",
+      "us": "/bloʊ aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "blow out the candles": {
     "meanings": [
@@ -9579,6 +11118,21 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "blue sky rescue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蓝天救援队"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbluː ˈskaɪ ˈreskjuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "blueberry": {
     "meanings": [
@@ -9782,6 +11336,42 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "blurred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使模糊；使看不清",
+          "en": "Not clear; without a clear outline or shape."
+        },
+        "sentences": [
+          {
+            "en": "My vision blurs when I'm tired.",
+            "role": "basic",
+            "zh": "当我累的时候我的视力变得模糊。"
+          },
+          {
+            "en": "The ink on the paper blurs if it gets wet.",
+            "role": "ext",
+            "zh": "如果纸弄湿了，纸上的墨水就会变模糊。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "（形状）模糊的；（记忆）模糊的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/blɜːd/",
+      "us": "/blɜːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "blurry": {
     "meanings": [
       {
@@ -9806,7 +11396,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈblɜːri/"
+      "uk": "/ˈblɜ:ri/",
+      "us": "/ˈbləɪ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -9837,7 +11428,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/blɜːt/"
+      "uk": "/blɜːt/",
+      "us": "/blɜːrt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -10025,7 +11617,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbɔːdɪŋ kɑːd/"
+      "uk": "/ˈbɔːdɪŋ kɑːd/",
+      "us": "/ˈbɔːrdɪŋ kɑːrd/"
     },
     "topic": "travel",
     "level": "A2",
@@ -10086,7 +11679,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbɔːdɪŋ skuːl/"
+      "uk": "/ˈbɔːdɪŋ skuːl/",
+      "us": "/ˈbɔːrdɪŋ skuːl/"
     },
     "topic": "education",
     "level": "B2",
@@ -10188,6 +11782,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "bob": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上下摆动"
+        },
+        "sentences": [
+          {
+            "en": "My friend's name is bob.",
+            "role": "basic",
+            "zh": "我朋友的名字是鲍勃。"
+          },
+          {
+            "en": "I saw bob at the park yesterday.",
+            "role": "ext",
+            "zh": "我昨天在公园看到鲍勃了。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɒb/",
+      "us": "/bɑːb/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bode": {
     "meanings": [
       {
@@ -10212,7 +11834,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bəʊd/"
+      "uk": "/bəʊd/",
+      "us": "/boʊd/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -10431,7 +12054,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bəʊld/"
+      "uk": "/bəʊld/",
+      "us": "/boʊld/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -10685,6 +12309,34 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "bondi beach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邦迪海滩；邦迪海滩：澳大利亚新南威尔士州悉尼市的一个郊区"
+        },
+        "sentences": [
+          {
+            "en": "I went to Bondi Beach last week.",
+            "role": "basic",
+            "zh": "我上周去了邦迪海滩。"
+          },
+          {
+            "en": "Many tourists like Bondi Beach.",
+            "role": "ext",
+            "zh": "许多游客喜欢邦迪海滩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbɒndi biːtʃ/",
+      "us": "/ˈbɑːndi biːtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bone": {
     "meanings": [
       {
@@ -10830,6 +12482,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "book fair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书展"
+        },
+        "sentences": [
+          {
+            "en": "I went to the book fair yesterday.",
+            "role": "basic",
+            "zh": "我昨天去了书展。"
+          },
+          {
+            "en": "The book fair is very popular this year.",
+            "role": "ext",
+            "zh": "今年的书展非常受欢迎。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bʊk feə(r)/",
+      "us": "/bʊk fer/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bookcase": {
     "meanings": [
@@ -11329,7 +13009,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/buːð/"
+      "uk": "/buːð/",
+      "us": "/buːθ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -11423,7 +13104,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbɔːdəlaɪn/"
+      "uk": "/ˈbɔːdəlaɪn/",
+      "us": "/ˈbɔːrdərlaɪn/"
     },
     "topic": "health",
     "level": "B2",
@@ -11486,7 +13168,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɔːrd/"
+      "uk": "/bɔːd/",
+      "us": "/bɔːrd/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -11832,7 +13515,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bəʊθ/"
+      "uk": "/bəʊθ/",
+      "us": "/boʊθ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -12090,6 +13774,23 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "bouldering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "攀岩"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbəʊldərɪŋ/",
+      "us": "/ˈboʊldərɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bounce": {
     "meanings": [
       {
@@ -12120,6 +13821,49 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bounce a ball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍球"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baʊns ə bɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bounce around": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "探讨；交流"
+        },
+        "sentences": [
+          {
+            "en": "I like to bounce around different ideas before making a decision.",
+            "role": "basic",
+            "zh": "在做决定之前，我喜欢反复思考不同的想法。"
+          },
+          {
+            "en": "The ball bounces around the room.",
+            "role": "ext",
+            "zh": "球在房间里弹来弹去。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baʊns əˈraʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bound": {
     "meanings": [
@@ -12404,7 +14148,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bəʊl/"
+      "uk": "/bəʊl/",
+      "us": "/boʊl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12864,6 +14609,40 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "braille": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布莱叶盲文（点字法）；（Braille）布莱叶盲文"
+        },
+        "sentences": [
+          {
+            "en": "I'm learning braille.",
+            "role": "basic",
+            "zh": "我正在学习盲文。"
+          },
+          {
+            "en": "She can read braille.",
+            "role": "ext",
+            "zh": "她能阅读盲文。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "（Braille）用布莱叶点字法印刷"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/breɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "brain": {
     "meanings": [
       {
@@ -13245,7 +15024,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/brɔːl/"
+      "uk": "/brɔ:l/",
+      "us": "/brɔl/"
     },
     "topic": "society",
     "level": "B2",
@@ -13513,6 +15293,21 @@
     "contentType": "function",
     "origin": "word-atlas"
   },
+  "break away （from sb / sth）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱离；背叛；逃脱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/breɪk əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "break down": {
     "meanings": [
       {
@@ -13591,6 +15386,34 @@
     "topic": "daily",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "break out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "突然开始；爆发",
+          "en": "If something such as war, fighting, or disease breaks out, it begins suddenly."
+        },
+        "sentences": [
+          {
+            "en": "When the war breaks out, many people will lose their homes.",
+            "role": "basic",
+            "zh": "当战争爆发时，很多人将失去他们的家园。"
+          },
+          {
+            "en": "If a fire breaks out, call the fire department immediately.",
+            "role": "ext",
+            "zh": "如果发生火灾，立即呼叫消防队。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/breɪk aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "break up": {
     "meanings": [
@@ -14394,6 +16217,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bright peak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光明顶"
+        },
+        "sentences": [
+          {
+            "en": "I saw Bright Peak from afar, it was so majestic.",
+            "role": "basic",
+            "zh": "我从远处看到了光明峰，它非常雄伟。"
+          },
+          {
+            "en": "Bright Peak is a famous landmark around here.",
+            "role": "ext",
+            "zh": "光明峰是这附近一个著名的地标。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/braɪt piːk/",
+      "us": "/braɪt pik/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "brighten": {
     "meanings": [
       {
@@ -14424,6 +16274,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "brightly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "明亮地"
+        },
+        "sentences": [
+          {
+            "en": "The sun shines brightly.",
+            "role": "basic",
+            "zh": "太阳明亮地照耀着。"
+          },
+          {
+            "en": "The stars twinkle brightly in the sky.",
+            "role": "ext",
+            "zh": "星星在天空中明亮地闪烁。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbraɪtli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "brightness": {
     "meanings": [
@@ -14480,7 +16357,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbrɪliəns/"
+      "uk": "/'brɪlɪəns/",
+      "us": "/ˈbrɪljəns/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -14580,6 +16458,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bring about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带来；引起",
+          "en": "To bring something about means to cause it to happen."
+        },
+        "sentences": [
+          {
+            "en": "We need to bring about some changes in our daily routine.",
+            "role": "basic",
+            "zh": "我们需要在我们的日常生活中带来一些改变。"
+          },
+          {
+            "en": "Hard work can bring about success.",
+            "role": "ext",
+            "zh": "努力工作能带来成功。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/brɪŋ əˈbaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bring back": {
     "meanings": [
       {
@@ -14609,6 +16515,45 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "bring t life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使……鲜活起来；赋予生命"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bring to life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赋予……生命；使……活起来"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bring together": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……召集起来"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/brɪŋ təˈɡeðər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bring up": {
     "meanings": [
@@ -15514,6 +17459,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bruised": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青肿的；瘀紫的"
+        },
+        "sentences": [
+          {
+            "en": "I bruise easily.",
+            "role": "basic",
+            "zh": "我很容易出现瘀伤。"
+          },
+          {
+            "en": "Don't bruise the fruit.",
+            "role": "ext",
+            "zh": "不要把水果碰伤了。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbruːzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "brunch": {
     "meanings": [
       {
@@ -15545,6 +17517,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "bruno": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布鲁诺"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈbruːnəʊ/",
+      "us": "/ˈbruːnoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "brush": {
     "meanings": [
       {
@@ -15575,6 +17563,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "brushstroke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（书法的）一笔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/brʌʃɪzt'rəʊk/",
+      "us": "/brʌʃɪzt'roʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "brutal": {
     "meanings": [
@@ -15836,7 +17840,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbʊdɪzəm/"
+      "uk": "/ˈbʊdɪzəm/",
+      "us": "/ˈbuːdɪzəm/"
     },
     "topic": "history",
     "level": "B1",
@@ -15886,7 +17891,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbʊdɪst/"
+      "uk": "/ˈbʊd ɪst/",
+      "us": "/ˈbuːd ɪst/"
     },
     "topic": "society",
     "level": "A2",
@@ -15948,7 +17954,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbʌdʒɪt/"
+      "uk": "/ˈbʌdʒɪt/",
+      "us": "/ˈbʌdʒət/"
     },
     "topic": "economy",
     "level": "B2",
@@ -16073,7 +18080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbʊfeɪ/"
+      "uk": "/ˈbʌfeɪ/",
+      "us": "/bəˈfeɪ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -16171,6 +18179,69 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "build up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建立；逐步增长",
+          "en": "If you build up something or if it builds up, it gradually becomes bigger, for example because more is added to it."
+        },
+        "sentences": [
+          {
+            "en": "We need to build up our confidence.",
+            "role": "basic",
+            "zh": "我们需要建立我们的信心。"
+          },
+          {
+            "en": "You should build up your strength for the competition.",
+            "role": "ext",
+            "zh": "你应该为比赛增强体力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/bɪld ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "build-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐步的增长；造舆论",
+          "en": "A build-up is a gradual increase in something."
+        },
+        "sentences": [
+          {
+            "en": "We need to build - up our strength for the competition.",
+            "role": "basic",
+            "zh": "我们需要为比赛增强体力。"
+          },
+          {
+            "en": "The company plans to build - up its inventory before the holiday season.",
+            "role": "ext",
+            "zh": "公司计划在假期季之前增加库存。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "内建的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbɪld ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "builder": {
     "meanings": [
@@ -16324,6 +18395,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "bulgaria": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保加利亚"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Bulgaria next year.",
+            "role": "basic",
+            "zh": "我想明年去保加利亚游玩。"
+          },
+          {
+            "en": "He has a friend from Bulgaria.",
+            "role": "ext",
+            "zh": "他有一个来自保加利亚的朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bʌlˈɡeəriə/",
+      "us": "/bʌlˈɡeriə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bulge": {
     "meanings": [
@@ -16614,7 +18713,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈbʌmbl/"
+      "uk": "/ˈbʌmbl/",
+      "us": "/ˈbʌmbəl/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -16826,6 +18926,34 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "bungee jumping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蹦极跳；弹跳：使用弹性绳索绑着身体从高处跳下的一种极限运动",
+          "en": "If someone goes bungee jumping, they jump from a high place such as a bridge or cliff with a long piece of strong elastic cord tied around their ankle connecting them to the bridge or cliff."
+        },
+        "sentences": [
+          {
+            "en": "I'm too scared to try bungee jumping.",
+            "role": "basic",
+            "zh": "我太害怕了，不敢尝试蹦极。"
+          },
+          {
+            "en": "He really wants to do bungee jumping one day.",
+            "role": "ext",
+            "zh": "他真的想有一天去蹦极。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈbʌndʒi dʒʌmpɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "bunk": {
     "meanings": [
       {
@@ -16920,6 +19048,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "bunol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布尼奥尔(西班牙小镇)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/buːˈnɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "buoy": {
     "meanings": [
       {
@@ -16944,7 +19087,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/bɔɪ/"
+      "uk": "/bɔɪ/",
+      "us": "/ˈbuːi/"
     },
     "topic": "travel",
     "level": "B1",
@@ -17395,6 +19539,42 @@
     "topic": "nature",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "burnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧坏的；烧伤的",
+          "en": "Burnt is a past tense and past participle of burn."
+        },
+        "sentences": [
+          {
+            "en": "I burn my hand while cooking.",
+            "role": "basic",
+            "zh": "我做饭的时候烫伤了手。"
+          },
+          {
+            "en": "The sun can burn your skin.",
+            "role": "ext",
+            "zh": "太阳会晒伤你的皮肤。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "燃烧；烧伤"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bɜːnt/",
+      "us": "/bɜːrnt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "burp": {
     "meanings": [
@@ -17939,6 +20119,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "butchart gardens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布查特花园"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Butchart Gardens.",
+            "role": "basic",
+            "zh": "我真的很想去参观布查特花园。"
+          },
+          {
+            "en": "Butchart Gardens is very famous.",
+            "role": "ext",
+            "zh": "布查特花园非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/bʊtʃɑːt ˈɡɑːd(ə)nz/",
+      "us": "/bʊtʃɑːrt ˈɡɑːrd(ə)nz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "butcher": {
     "meanings": [
       {
@@ -18321,7 +20529,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/baɪ eə(r)/"
+      "uk": "/baɪ eə(r)/",
+      "us": "/baɪ er/"
     },
     "topic": "travel",
     "level": "A2",
@@ -18367,9 +20576,67 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/baɪ bʌs/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "by comparison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比较起来；相比之下"
+        },
+        "sentences": [
+          {
+            "en": "This book is quite thin, by comparison, that one is like a brick.",
+            "role": "basic",
+            "zh": "这本书相当薄，相比之下，那本像砖头一样厚。"
+          },
+          {
+            "en": "My old phone was slow, by comparison, my new phone is super fast.",
+            "role": "ext",
+            "zh": "我的旧手机很慢，相比之下，我的新手机超级快。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baɪ kəmˈpærɪs(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by contrast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相比之下；对比而言"
+        },
+        "sentences": [
+          {
+            "en": "Some people like coffee. By contrast, others prefer tea.",
+            "role": "basic",
+            "zh": "一些人喜欢咖啡。相比之下，其他人更喜欢茶。"
+          },
+          {
+            "en": "This book is very difficult. By contrast, that one is easy.",
+            "role": "ext",
+            "zh": "这本书非常难。相比之下，那本很容易。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/baɪ ˈkɒntræst/",
+      "us": "/baɪ ˈkɑːntræst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "by hand": {
     "meanings": [
@@ -18552,6 +20819,33 @@
     "level": "A2",
     "origin": "seed:jt-g6b"
   },
+  "by the time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到…时候；到…之前"
+        },
+        "sentences": [
+          {
+            "en": "I will have finished my work by the time you come back.",
+            "role": "basic",
+            "zh": "到你回来的时候，我将已经完成我的工作了。"
+          },
+          {
+            "en": "She will be asleep by the time we get there.",
+            "role": "ext",
+            "zh": "我们到达那里的时候她将已经入睡了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baɪ ðə taɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "by the way": {
     "meanings": [
       {
@@ -18655,6 +20949,32 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "bye for now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见"
+        },
+        "sentences": [
+          {
+            "en": "I have to go. Bye for now.",
+            "role": "basic",
+            "zh": "我得走了。再见啦。"
+          },
+          {
+            "en": "It's getting late. Bye for now, see you tomorrow.",
+            "role": "ext",
+            "zh": "天色已晚。再见了，明天见。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/baɪ fɔː naʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "bypass": {
     "meanings": [

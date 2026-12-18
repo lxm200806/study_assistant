@@ -1,6 +1,7 @@
 import { Request, Response } from 'express'
 import { getVocabulary, getVocabularyById, getRandomVocabulary, getTrainingStats } from '../services/vocabulary.service'
 import { getWordScoreList, getWordScoreSummary } from '../services/word-score.service'
+import { lookupWordEnrichment, toWordEnrichmentView } from '../data/vocabulary/enrichment'
 import { getEmoji } from '../utils/emojiMap'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
@@ -23,6 +24,19 @@ export async function getVocabularyListHandler(req: Request, res: Response) {
     }))
     
     res.status(200).json({ success: true, data: formattedWords })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function getWordEnrichmentHandler(req: Request, res: Response) {
+  try {
+    const word = String(req.params.word || '').trim()
+    if (!word) {
+      return res.status(400).json({ success: false, error: '缺少单词' })
+    }
+    const data = toWordEnrichmentView(lookupWordEnrichment(word))
+    res.status(200).json({ success: true, data })
   } catch (error) {
     internalError(res, error)
   }

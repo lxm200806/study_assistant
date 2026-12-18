@@ -38,6 +38,48 @@ export interface MapWordEntry {
   themeLabel?: string
 }
 
+export interface WordFormGroupView {
+  kind: string
+  label: string
+  values: string[]
+}
+
+export interface WordPhraseView {
+  text: string
+  meanings: string[]
+}
+
+export interface WordSyllablesView {
+  spelling?: string
+  uk?: string
+  us?: string
+}
+
+export interface PronunciationClipView {
+  startMs: number
+  durationMs: number
+}
+
+export interface PhonemeAudioView {
+  symbol: string
+  audio: string
+  letterIndexes?: number[]
+}
+
+export interface WordPronunciationView {
+  wordAudio?: string
+  slowAudio?: string
+  syllableClips?: PronunciationClipView[]
+  phonemes?: PhonemeAudioView[]
+}
+
+export interface WordEnrichmentData {
+  wordForms: WordFormGroupView[]
+  phrases: WordPhraseView[]
+  syllables: WordSyllablesView | null
+  pronunciation?: WordPronunciationView | null
+}
+
 export interface MapScoreSummary {
   totalScore: number
   todayScore: number

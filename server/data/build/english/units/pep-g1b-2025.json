@@ -1,0 +1,66 @@
+{
+  "code": "pep-g1b-2025",
+  "name": "人教 PEP 一下（新课标）",
+  "description": "义务教育教科书《英语（PEP）》一下（2025 新教材）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学一下",
+  "targetWordCount": 25,
+  "source": "zhiyuwords-sqlite:superword_book307",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "thank",
+        "mr",
+        "sorry",
+        "miss"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "wash",
+        "hand",
+        "face",
+        "brush",
+        "tooth"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "noodles",
+        "tomato",
+        "rice",
+        "carrot",
+        "apple",
+        "banana"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "dog",
+        "bird",
+        "fish",
+        "rabbit",
+        "cat"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5",
+      "words": [
+        "big",
+        "swim",
+        "fly",
+        "small",
+        "run"
+      ]
+    }
+  ]
+}

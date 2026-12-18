@@ -620,7 +620,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kwɒʃ/"
+      "uk": "/kwɒʃ/",
+      "us": "/kwɑːʃ/"
     },
     "topic": "government",
     "level": "C1",
@@ -651,11 +652,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kiː/"
+      "uk": "/ki:/",
+      "us": "/ki/"
     },
     "topic": "travel",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "quebec city": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "魁北克市；魁北克市（加拿大城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Quebec City.",
+            "role": "basic",
+            "zh": "我真的很想去参观魁北克市。"
+          },
+          {
+            "en": "Quebec City is a very beautiful place.",
+            "role": "ext",
+            "zh": "魁北克市是一个非常美丽的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kwɪˌbek ˈsɪti/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "queen": {
     "meanings": [
@@ -687,6 +716,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "queen victoria": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维多利亚女王；维多利亚女王：英国历史上最长在位的女王"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Queen Victoria last week.",
+            "role": "basic",
+            "zh": "我上周读了一本关于维多利亚女王的书。"
+          },
+          {
+            "en": "My grandma often told me stories of Queen Victoria.",
+            "role": "ext",
+            "zh": "我奶奶经常给我讲维多利亚女王的故事。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kwiːn vɪkˈtɔːriə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "queer": {
     "meanings": [
@@ -1161,7 +1217,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkwaɪətnəs/"
+      "uk": "/'kwaɪətnəs/",
+      "us": "/ˈkwaɪətnɪs/"
     },
     "topic": "daily",
     "level": "B2",
@@ -1341,6 +1398,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "quite a": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常；相当"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kwaɪt ə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "quiver": {
     "meanings": [

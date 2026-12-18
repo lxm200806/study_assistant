@@ -1,3 +1,5 @@
+import type { WordPronunciationView, WordSyllablesView } from './map'
+
 export type MeaningType = 'chinese' | 'english'
 export type SkillType = 'listening' | 'speaking' | 'reading' | 'writing'
 export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit' | 'screen'
@@ -67,6 +69,8 @@ export interface Vocabulary {
   phonetic?: string
   phoneticUk?: string
   phoneticUs?: string
+  syllables?: WordSyllablesView
+  pronunciation?: WordPronunciationView
   englishMeaning?: string
   example?: string
   examples?: string[]

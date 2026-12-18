@@ -177,7 +177,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/væksˈiːn/"
+      "uk": "/ˈvæksiːn/",
+      "us": "/vækˈsiːn/"
     },
     "topic": "health",
     "level": "B2",
@@ -339,7 +340,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈveɪnli/"
+      "uk": "/ˈveɪnli/",
+      "us": "/ˈvenlɪ/"
     },
     "topic": "daily",
     "level": "C1",
@@ -400,7 +402,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvælɪd/"
+      "uk": "/ˈvælɪd/",
+      "us": "/ˈvæləd/"
     },
     "topic": "daily",
     "level": "B1",
@@ -717,6 +720,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "van gogh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梵高；梵高（荷兰画家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Van Gogh's paintings.",
+            "role": "basic",
+            "zh": "我真的很喜欢梵高的画作。"
+          },
+          {
+            "en": "Van Gogh is a very famous painter.",
+            "role": "ext",
+            "zh": "梵高是一位非常著名的画家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/væn gəʊ/",
+      "us": "/væn goʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vancouver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温哥华（加拿大城市）；温哥华（加拿大主要港市）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Vancouver.",
+            "role": "basic",
+            "zh": "我想要去温哥华。"
+          },
+          {
+            "en": "My friend lives in Vancouver.",
+            "role": "ext",
+            "zh": "我的朋友住在温哥华。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/vænˈkuːvə(r)/",
+      "us": "/vænˈkuːvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "vandal": {
     "meanings": [
       {
@@ -741,7 +800,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvændl/"
+      "uk": "/ˈvændl/",
+      "us": "/'vændl/"
     },
     "topic": "society",
     "level": "B1",
@@ -978,7 +1038,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈveəriəbəl/"
+      "uk": "/ˈveəriəb(ə)l/",
+      "us": "/ˈveriəb(ə)l/"
     },
     "topic": "science",
     "level": "B2",
@@ -1419,7 +1480,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈviːɡən/"
+      "uk": "/ˈvi:gən/",
+      "us": "/ˈviɡən, ˈvedʒən/"
     },
     "topic": "daily",
     "level": "B1",
@@ -2024,6 +2086,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "venus de milo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《米洛的维纳斯》(雕塑)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌviːnəs də ˈmiːləʊ/",
+      "us": "/ˌviːnəs də ˈmiːloʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "verb": {
     "meanings": [
       {
@@ -2176,7 +2254,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌverɪfɪˈkeɪʃən/"
+      "uk": "/ˌverɪfɪ'keɪʃn/",
+      "us": "/ˌverəfɪˈkeʃən/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -2269,7 +2348,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɜːsətaɪl/"
+      "uk": "/ˈvɜːsətaɪl/",
+      "us": "/ˈvɜːrsət(ə)l/"
     },
     "topic": "work",
     "level": "C1",
@@ -2489,7 +2569,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvesəl/"
+      "uk": "/ˈves(ə)l/",
+      "us": "/ˈvesl/"
     },
     "topic": "travel",
     "level": "B2",
@@ -2627,7 +2708,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌvetərɪˈneriən/"
+      "uk": "/ˈvetərɪˈneəriən/",
+      "us": "/ˈvetərɪˈneriən/"
     },
     "topic": "health",
     "level": "B1",
@@ -2720,7 +2802,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈveksɪŋ/"
+      "uk": "/veksɪŋ/",
+      "us": "/ˈveksɪŋ/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -2969,7 +3052,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪktɪm/"
+      "uk": "/ˈvɪktɪm/",
+      "us": "/ˈvɪktəm/"
     },
     "topic": "society",
     "level": "B1",
@@ -3037,6 +3121,61 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "victor hugo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维克多·雨果（法国文学家）；维克多雨果（法国小说家）"
+        },
+        "sentences": [
+          {
+            "en": "I read a book by Victor Hugo last week.",
+            "role": "basic",
+            "zh": "我上周读了一本维克多·雨果写的书。"
+          },
+          {
+            "en": "Have you ever heard of Victor Hugo?",
+            "role": "ext",
+            "zh": "你曾经听说过维克多·雨果吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈvɪktə ˈhjuːɡəʊ/",
+      "us": "/ˈvɪktər ˈhjuːɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "victoria falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维多利亚瀑布"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Victoria Falls.",
+            "role": "basic",
+            "zh": "我真的很想去参观维多利亚瀑布。"
+          },
+          {
+            "en": "Victoria Falls is very famous.",
+            "role": "ext",
+            "zh": "维多利亚瀑布非常著名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/vɪkˈtɔːriə fɔːlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "victorious": {
     "meanings": [
@@ -3155,7 +3294,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪdiəʊ klɪp/"
+      "uk": "/ˈvɪdiəʊ klɪp/",
+      "us": "/ˈvɪdioʊ klɪp/"
     },
     "topic": "media",
     "level": "A2",
@@ -3286,6 +3426,60 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "vienna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维也纳"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Vienna someday.",
+            "role": "basic",
+            "zh": "我想有一天去维也纳。"
+          },
+          {
+            "en": "My friend is from Vienna.",
+            "role": "ext",
+            "zh": "我的朋友来自维也纳。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/viˈenə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vietnam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "越南；越南（东南亚国家）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Vietnam someday.",
+            "role": "basic",
+            "zh": "我想有一天去越南游玩。"
+          },
+          {
+            "en": "My friend is from Vietnam.",
+            "role": "ext",
+            "zh": "我的朋友来自越南。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌviːetˈnɑːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "view": {
     "meanings": [
       {
@@ -3411,7 +3605,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvjuːɪŋ/"
+      "uk": "/'vju:ɪŋ/",
+      "us": "/'vjuɪŋ/"
     },
     "topic": "media",
     "level": "B2",
@@ -3472,7 +3667,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪdʒɪl/"
+      "uk": "/ˈvɪdʒɪl/",
+      "us": "/ˈvɪdʒəl/"
     },
     "topic": "daily",
     "level": "B2",
@@ -3539,6 +3735,34 @@
     "topic": "health",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "viking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北欧海盗；斯堪的纳维亚人",
+          "en": "The Vikings were men who sailed from Scandinavia and attacked villages in most parts of north-western Europe from the 8th to the 11th centuries."
+        },
+        "sentences": [
+          {
+            "en": "The Viking was a great warrior.",
+            "role": "basic",
+            "zh": "维京人是一名伟大的战士。"
+          },
+          {
+            "en": "I heard a story about a Viking ship.",
+            "role": "ext",
+            "zh": "我听到了一个关于一艘维京船的故事。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈvaɪkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "vile": {
     "meanings": [
@@ -3696,6 +3920,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "vincent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文森特（男名）"
+        },
+        "sentences": [
+          {
+            "en": "I met Vincent at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园遇到了文森特。"
+          },
+          {
+            "en": "Vincent is a very nice guy.",
+            "role": "ext",
+            "zh": "文森特是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈvɪn snt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vincent van gogh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文森特.梵高；文森特·梵高（荷兰画家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Vincent van Gogh's paintings.",
+            "role": "basic",
+            "zh": "我真的很喜欢文森特·梵高的画作。"
+          },
+          {
+            "en": "Vincent van Gogh is a very famous artist.",
+            "role": "ext",
+            "zh": "文森特·梵高是一位非常著名的艺术家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈvɪnsənt væn ˈɡɒf/",
+      "us": "/ˈvɪnsənt væn ˈɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "vindicate": {
     "meanings": [
       {
@@ -3813,7 +4092,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪnɪɡər/"
+      "uk": "/ˈvɪnɪɡə(r)/",
+      "us": "/ˈvɪnɪɡər/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4123,7 +4403,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪraɪl/"
+      "uk": "/ˈvɪraɪl/",
+      "us": "/ˈvɪrəl/"
     },
     "topic": "society",
     "level": "C2",
@@ -4161,6 +4442,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "virtual choir": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚拟大合唱；虚拟合唱团：由多个不同地点的歌手通过互联网合作演唱的合唱团"
+        },
+        "sentences": [
+          {
+            "en": "I joined a virtual choir last week.",
+            "role": "basic",
+            "zh": "我上周参加了一个虚拟合唱团。"
+          },
+          {
+            "en": "The virtual choir has many members from different places.",
+            "role": "ext",
+            "zh": "这个虚拟合唱团有很多来自不同地方的成员。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈvɜːtʃuəl ˈkwaɪə(r)/",
+      "us": "/ˈvɜːrtʃuəl ˈkwaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "virtually": {
     "meanings": [
@@ -4627,6 +4936,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "vital sign": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生命体征；生命迹象：指衡量人体生命状态的指标"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked my vital sign first.",
+            "role": "basic",
+            "zh": "医生首先检查了我的生命体征。"
+          },
+          {
+            "en": "We should monitor the vital sign of the patient carefully.",
+            "role": "ext",
+            "zh": "我们应该仔细监测病人的生命体征。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈvaɪt(ə)l saɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "vitality": {
     "meanings": [
       {
@@ -4712,7 +5048,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪtəmɪn/"
+      "uk": "/ˈvɪtəmɪn/",
+      "us": "/ˈvaɪtəmɪn/"
     },
     "topic": "health",
     "level": "B2",
@@ -4743,7 +5080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈvɪvɪd/"
+      "uk": "/ˈvɪvɪd/",
+      "us": "/ˈvɪvəd/"
     },
     "topic": "arts",
     "level": "B2",
@@ -4774,7 +5112,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/vəˈkæbjələri/"
+      "uk": "/vəˈkæbjələri/",
+      "us": "/vəˈkæbjəleri/"
     },
     "topic": "education",
     "level": "A2",
@@ -4933,7 +5272,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/vəʊɡ/"
+      "uk": "/vəʊɡ/",
+      "us": "/voʊɡ/"
     },
     "topic": "daily",
     "level": "B2",
@@ -5058,6 +5398,34 @@
     "topic": "nature",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "volcanic eruption": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火山爆发；火山喷发"
+        },
+        "sentences": [
+          {
+            "en": "I'm really afraid of volcanic eruption.",
+            "role": "basic",
+            "zh": "我真的很害怕火山爆发。"
+          },
+          {
+            "en": "The volcanic eruption can cause great damage.",
+            "role": "ext",
+            "zh": "火山爆发会造成巨大的破坏。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/vɒlˈkænɪk ɪˈrʌpʃ(ə)n/",
+      "us": "/vɑːlˈkænɪk ɪˈrʌpʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "volcano": {
     "meanings": [
@@ -5400,7 +5768,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/vəʊt/"
+      "uk": "/vəʊt/",
+      "us": "/voʊt/"
     },
     "topic": "government",
     "level": "B1",
@@ -5592,6 +5961,51 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "voyager": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "航行者；远行者；(尤指)远航探险者"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈvɔɪɪdʒə(r)/",
+      "us": "/ˈvɔɪɪdʒɚ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚拟现实；“Virtual Reality”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "I heard that VR can bring a very immersive experience.",
+            "role": "basic",
+            "zh": "我听说虚拟现实（VR）能带来非常身临其境的体验。"
+          },
+          {
+            "en": "Many people like to play games with VR devices.",
+            "role": "ext",
+            "zh": "许多人喜欢用虚拟现实（VR）设备玩游戏。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌviː ˈɑː(r)/",
+      "us": "/ˌviː ˈɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "vulgar": {
     "meanings": [

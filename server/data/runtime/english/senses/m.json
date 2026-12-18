@@ -91,6 +91,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "machu picchu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马丘比丘（印加帝国古城遗址)"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Machu Picchu.",
+            "role": "basic",
+            "zh": "我真的很想去参观马丘比丘。"
+          },
+          {
+            "en": "Have you ever heard of Machu Picchu?",
+            "role": "ext",
+            "zh": "你听说过马丘比丘吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmɑːtʃuː ˈpiːktʃuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mackintosh": {
     "meanings": [
       {
@@ -362,7 +389,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmæɡət/"
+      "uk": "/'mægət/",
+      "us": "/ˈmægət/"
     },
     "topic": "nature",
     "level": "B1",
@@ -399,6 +427,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "magical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有魔力的；美妙的",
+          "en": "Something that is magical seems to use magic or to be able to produce magic."
+        },
+        "sentences": [
+          {
+            "en": "The forest at night is magical.",
+            "role": "basic",
+            "zh": "夜晚的森林很神奇。"
+          },
+          {
+            "en": "That little town has a magical charm.",
+            "role": "ext",
+            "zh": "那个小镇有一种神奇的魅力。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmædʒɪk(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "magician": {
     "meanings": [
@@ -486,7 +542,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mæɡˈnænɪməs/"
+      "uk": "/mægˈnænɪməs/",
+      "us": "/mæɡˈnænəməs/"
     },
     "topic": "emotion",
     "level": "C2",
@@ -516,7 +573,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmæɡneɪt/"
+      "uk": "/ˈmægneɪt/",
+      "us": "/ˈmæɡˌnet, -nɪt/"
     },
     "topic": "economy",
     "level": "C1",
@@ -948,7 +1006,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmeɪn ˈkɔːs/"
+      "uk": "/ˌmeɪn ˈkɔːs/",
+      "us": "/ˌmeɪn ˈkɔːrs/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1334,6 +1393,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "make a bet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打赌；打赌：在某种情况下"
+        },
+        "sentences": [
+          {
+            "en": "I make a bet with my friend on who will win the game.",
+            "role": "basic",
+            "zh": "我和我的朋友打赌谁会赢得比赛。"
+          },
+          {
+            "en": "Let's make a bet to see if he can finish the task on time.",
+            "role": "ext",
+            "zh": "让我们打个赌，看看他是否能按时完成任务。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ə bet/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "make a call": {
     "meanings": [
       {
@@ -1364,6 +1450,116 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "make a difference": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有作用；有影响"
+        },
+        "sentences": [
+          {
+            "en": "I want to make a difference in the world.",
+            "role": "basic",
+            "zh": "我想要在世界上有所作为。"
+          },
+          {
+            "en": "We can make a difference if we work together.",
+            "role": "ext",
+            "zh": "如果我们一起努力，我们就能有所作为。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ə ˈdɪfrəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make a mistake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犯错；犯错误：在做某事时出现错误或不正确的行为"
+        },
+        "sentences": [
+          {
+            "en": "Everyone can make a mistake sometimes.",
+            "role": "basic",
+            "zh": "每个人有时都会犯错。"
+          },
+          {
+            "en": "Don't be afraid to make a mistake.",
+            "role": "ext",
+            "zh": "不要害怕犯错。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ə mɪˈsteɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make a promise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许下诺言"
+        },
+        "sentences": [
+          {
+            "en": "I make a promise to help you with your homework.",
+            "role": "basic",
+            "zh": "我承诺帮你做家庭作业。"
+          },
+          {
+            "en": "He makes a promise to come to the party on time.",
+            "role": "ext",
+            "zh": "他承诺会按时来参加聚会。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ə ˈprɒmɪs/",
+      "us": "/meɪk ə ˈprɑːmɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make a proposal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提议；提出建议或计划：向某人或某组织提出一个想法或计划"
+        },
+        "sentences": [
+          {
+            "en": "I want to make a proposal at the meeting.",
+            "role": "basic",
+            "zh": "我想要在会议上提出一个提议。"
+          },
+          {
+            "en": "He plans to make a proposal to his girlfriend.",
+            "role": "ext",
+            "zh": "他计划向他的女朋友提出一个求婚提议。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ə prəˈpəʊz(ə)l/",
+      "us": "/meɪk ə prəˈpoʊz(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "make a snowman": {
     "meanings": [
       {
@@ -1388,7 +1584,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmeɪk ə ˈsnəʊmæn/"
+      "uk": "/meɪk ə ˈsnəʊmæn/",
+      "us": "/meɪk ə ˈsnoʊmæn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -1404,9 +1601,39 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ə wɪʃ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "make an impression": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "留下印象；产生印象：对某人产生强烈的、通常是积极的影响"
+        },
+        "sentences": [
+          {
+            "en": "You should make an impression on the interviewer.",
+            "role": "basic",
+            "zh": "你应该给面试官留下印象。"
+          },
+          {
+            "en": "He tries to make an impression at the party.",
+            "role": "ext",
+            "zh": "他试图在聚会上给人留下印象。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk æn ɪmˈpreʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "make dolls": {
     "meanings": [
@@ -1418,9 +1645,176 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ˈdɒlz/",
+      "us": "/meɪk ˈdɑːlz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "make fire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生火；生火：使用火柴、打火机或其他工具制造火焰"
+        },
+        "sentences": [
+          {
+            "en": "We need to make fire to keep warm.",
+            "role": "basic",
+            "zh": "我们需要生火来保暖。"
+          },
+          {
+            "en": "He knows how to make fire quickly.",
+            "role": "ext",
+            "zh": "他知道如何快速生火。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ˈfaɪə(r)/",
+      "us": "/meɪk ˈfaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make friends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "交朋友"
+        },
+        "sentences": [
+          {
+            "en": "I like to make friends at parties.",
+            "role": "basic",
+            "zh": "我喜欢在派对上交朋友。"
+          },
+          {
+            "en": "He wants to make friends with his new neighbors.",
+            "role": "ext",
+            "zh": "他想要和他的新邻居交朋友。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk frendz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make fun of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "取笑；嘲笑"
+        },
+        "sentences": [
+          {
+            "en": "Don't make fun of others just because they are different.",
+            "role": "basic",
+            "zh": "不要仅仅因为别人与众不同就取笑他们。"
+          },
+          {
+            "en": "It's not nice to make fun of the new student.",
+            "role": "ext",
+            "zh": "取笑新同学是不好的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk fʌn əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make inferences": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做出推断；推断：根据已知的信息和推理能力得出结论或判断"
+        },
+        "sentences": [
+          {
+            "en": "We should make inferences based on the evidence we have.",
+            "role": "basic",
+            "zh": "我们应该根据我们所拥有的证据作出推断。"
+          },
+          {
+            "en": "It's important to make inferences when reading between the lines.",
+            "role": "ext",
+            "zh": "在字里行间阅读时作出推断是很重要的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ˈɪnfərənsɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "及时到达；达到预定目标"
+        },
+        "sentences": [
+          {
+            "en": "I'm sure you can make it.",
+            "role": "basic",
+            "zh": "我确信你能做到。"
+          },
+          {
+            "en": "If you work hard, you will make it.",
+            "role": "ext",
+            "zh": "如果你努力工作，你就会成功。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make money": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赚钱"
+        },
+        "sentences": [
+          {
+            "en": "I want to make money by selling my paintings.",
+            "role": "basic",
+            "zh": "我想要通过出售我的画作来赚钱。"
+          },
+          {
+            "en": "He tries to make money on the Internet.",
+            "role": "ext",
+            "zh": "他试图在互联网上赚钱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ˈmʌni/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "make noise": {
     "meanings": [
@@ -1452,6 +1846,143 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "make out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "理解；辨认出",
+          "en": "If you make something out, you manage with difficulty to see or hear it."
+        },
+        "sentences": [
+          {
+            "en": "I can't make out what he is saying.",
+            "role": "basic",
+            "zh": "我听不清他在说什么。"
+          },
+          {
+            "en": "She tried to make out the figure in the dark.",
+            "role": "ext",
+            "zh": "她试图在黑暗中辨认出那个身影。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make preparations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做准备：为某事做准备；采取必要的行动和安排"
+        },
+        "sentences": [
+          {
+            "en": "We need to make preparations for the party.",
+            "role": "basic",
+            "zh": "我们需要为聚会做准备。"
+          },
+          {
+            "en": "They make preparations every time before a trip.",
+            "role": "ext",
+            "zh": "他们每次旅行前都会做准备。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk prɪˈperˈeɪʃnz/",
+      "us": "/mek pɹɪˈperˈeɪʃənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make progress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "取得进展"
+        },
+        "sentences": [
+          {
+            "en": "If you study hard, you will make progress.",
+            "role": "basic",
+            "zh": "如果你努力学习，你将会取得进步。"
+          },
+          {
+            "en": "We should make progress in our work every day.",
+            "role": "ext",
+            "zh": "我们应该每天在工作中取得进步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ˈprəʊɡres/",
+      "us": "/meɪk ˈprɑːɡˌres/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make sb's bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "整理床铺；铺床"
+        },
+        "sentences": [
+          {
+            "en": "I need to make my bed every morning.",
+            "role": "basic",
+            "zh": "我每天早上都需要整理我的床铺。"
+          },
+          {
+            "en": "Mom told me to make my bed before going out.",
+            "role": "ext",
+            "zh": "妈妈告诉我出门之前整理我的床铺。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ˈsʌmbɒdiz bed/",
+      "us": "/meɪk ˈsʌmˌbɑdiz bed/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make sense": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讲得通；有意义"
+        },
+        "sentences": [
+          {
+            "en": "His explanation makes sense.",
+            "role": "basic",
+            "zh": "他的解释说得通。"
+          },
+          {
+            "en": "This idea makes sense to me.",
+            "role": "ext",
+            "zh": "这个想法对我来说是合理的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk sens/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "make sure": {
     "meanings": [
       {
@@ -1476,7 +2007,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/meɪk ʃʊr/"
+      "uk": "/meɪk ʃʊə/",
+      "us": "/meɪk ʃʊr/"
     },
     "topic": "thinking",
     "level": "A2",
@@ -1511,6 +2043,104 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g4a-2025"
+  },
+  "make up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "编造；组成",
+          "en": "The people or things that make up something are the members or parts that form that thing."
+        },
+        "sentences": [
+          {
+            "en": "I need to make up an excuse for being late.",
+            "role": "basic",
+            "zh": "我需要为迟到编造一个借口。"
+          },
+          {
+            "en": "She can make up a story in five minutes.",
+            "role": "ext",
+            "zh": "她能在五分钟内编一个故事。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make up ground on sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逼近正在向前的人或物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/meɪk ʌp ɡraʊnd ɒn ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/meɪk ʌp ɡraʊnd ɑːn ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make up one's mind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下决心；拿定主意"
+        },
+        "sentences": [
+          {
+            "en": "I can't make up my mind about which movie to watch.",
+            "role": "basic",
+            "zh": "我无法决定看哪部电影。"
+          },
+          {
+            "en": "He needs to make up his mind quickly, or he'll miss the chance.",
+            "role": "ext",
+            "zh": "他需要迅速下定决心，否则他将错过机会。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk ʌp wʌnz maɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "make use of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使用；利用"
+        },
+        "sentences": [
+          {
+            "en": "We should make use of every opportunity to learn.",
+            "role": "basic",
+            "zh": "我们应该利用每个学习的机会。"
+          },
+          {
+            "en": "He doesn't make use of his time well.",
+            "role": "ext",
+            "zh": "他没有好好利用他的时间。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/meɪk juːz əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "make-up": {
     "meanings": [
@@ -1612,7 +2242,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmeɪkʌp/"
+      "uk": "/ˈmeɪkʌp/",
+      "us": "/ˈmeɪˌkʌp/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1771,6 +2402,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "malee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马莉"
+        },
+        "sentences": [
+          {
+            "en": "I saw Malee at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到了玛莉。"
+          },
+          {
+            "en": "Malee likes reading books.",
+            "role": "ext",
+            "zh": "玛莉喜欢读书。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/məˈliː/",
+      "us": "/məˈli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "malevolent": {
     "meanings": [
@@ -2092,7 +2750,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɔːlt/"
+      "uk": "/mɔ:lt/",
+      "us": "/mɔlt/"
     },
     "topic": "daily",
     "level": "B2",
@@ -2409,12 +3068,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmændətəri/"
+      "uk": "/ˈmændətəri/",
+      "us": "/ˈmændətɔːri/"
     },
     "topic": "education",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mandy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曼迪（女子名）；曼蒂（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Mandy at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到曼迪了。"
+          },
+          {
+            "en": "Mandy likes reading books.",
+            "role": "ext",
+            "zh": "曼迪喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmændi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mane": {
     "meanings": [
@@ -2645,7 +3332,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmeɪniæk/"
+      "uk": "/ˈmeɪniæk/",
+      "us": "/ˈmeniˌæk/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -2917,6 +3605,41 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "manned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "载人的；有人操纵的",
+          "en": "A manned vehicle such as a spacecraft has people in it who are operating its controls."
+        },
+        "sentences": [
+          {
+            "en": "I don't think man can fly without any tools in the past.",
+            "role": "basic",
+            "zh": "我认为在过去人类没有任何工具的话是不能飞行的。"
+          },
+          {
+            "en": "We need someone to man this station during the night.",
+            "role": "ext",
+            "zh": "我们需要有人在夜间值守这个岗位。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "操作；工作"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/mænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "manner": {
     "meanings": [
       {
@@ -2980,6 +3703,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "manpower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人力；劳动力"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmænpaʊə(r)/",
+      "us": "/ˈmænˌpaʊɚ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mansion": {
     "meanings": [
@@ -3068,7 +3807,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmæntlpiːs/"
+      "uk": "/ˈmæntlpi:s/",
+      "us": "/ˈmæntlˌpis/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3179,7 +3919,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmænjuˈfæktʃə/"
+      "uk": "/ˌmænjuˈfæktʃə(r)/",
+      "us": "/ˌmænjuˈfæktʃər/"
     },
     "topic": "economy",
     "level": "B2",
@@ -3210,12 +3951,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmænjuˈfæktʃərə/"
+      "uk": "/ˌmænjuˈfæktʃərə(r)/",
+      "us": "/ˌmænjuˈfæktʃərər/"
     },
     "topic": "economy",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "manuka honey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦卢卡蜂蜜"
+        },
+        "sentences": [
+          {
+            "en": "I like to put manuka honey in my tea.",
+            "role": "basic",
+            "zh": "我喜欢在我的茶里加麦卢卡蜂蜜。"
+          },
+          {
+            "en": "Manuka honey is very sweet.",
+            "role": "ext",
+            "zh": "麦卢卡蜂蜜非常甜。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/məˈnuːkə ˈhʌni/",
+      "us": "/məˈnuːkər ˈhʌni/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "manure": {
     "meanings": [
@@ -3366,12 +4136,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmeɪpəl/"
+      "uk": "/ˈmeɪp(ə)l/",
+      "us": "/ˈmeɪpl/"
     },
     "topic": "nature",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mapo tofu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麻婆豆腐"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɑːpəʊ ˈtəʊfuː/",
+      "us": "/ˈmɑːpoʊ ˈtoʊfuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mar": {
     "meanings": [
@@ -3429,7 +4216,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmærəθən/"
+      "uk": "/ˈmærəθən/",
+      "us": "/ˈmærəθɑːn/"
     },
     "topic": "sport",
     "level": "A2",
@@ -3506,12 +4294,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɑːtʃ/"
+      "uk": "/mɑːtʃ/",
+      "us": "/mɑːrtʃ/"
     },
     "topic": "society",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "marco polo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马可·波罗"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Marco Polo last week.",
+            "role": "basic",
+            "zh": "我上周读了一本关于马可·波罗的书。"
+          },
+          {
+            "en": "Have you ever heard of Marco Polo?",
+            "role": "ext",
+            "zh": "你曾经听说过马可·波罗吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɑːkəʊ ˈpəʊləʊ/",
+      "us": "/ˈmɑrkoʊ ˈpoʊloʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mare": {
     "meanings": [
@@ -3640,6 +4457,87 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "mariana trench": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马里亚纳海沟（太平洋海底）"
+        },
+        "sentences": [
+          {
+            "en": "The Mariana Trench is the deepest part of the ocean.",
+            "role": "basic",
+            "zh": "马里亚纳海沟是海洋最深的部分。"
+          },
+          {
+            "en": "Scientists are still exploring the secrets in the Mariana Trench.",
+            "role": "ext",
+            "zh": "科学家们仍在探索马里亚纳海沟中的秘密。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/məˈriːənə trentʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "marie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玛丽（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I met Marie at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园遇到了玛丽。"
+          },
+          {
+            "en": "Marie likes to read books.",
+            "role": "ext",
+            "zh": "玛丽喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/məˈriː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "marie curie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "居里夫人；玛丽·居里"
+        },
+        "sentences": [
+          {
+            "en": "I admire Marie Curie very much.",
+            "role": "basic",
+            "zh": "我非常钦佩玛丽·居里。"
+          },
+          {
+            "en": "Marie Curie is a great scientist.",
+            "role": "ext",
+            "zh": "玛丽·居里是一位伟大的科学家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/məˈriː ˈkjʊəri/",
+      "us": "/məˈriː ˈkjʊri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "marine": {
     "meanings": [
       {
@@ -3695,12 +4593,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmærɪnə/"
+      "uk": "/ˈmærɪnə(r)/",
+      "us": "/ˈmærɪnər/"
     },
     "topic": "daily",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "maritime": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海的；海事的",
+          "en": "Maritime is used to describe things relating to the sea and to ships."
+        },
+        "sentences": [
+          {
+            "en": "The maritime industry is very important for our country.",
+            "role": "basic",
+            "zh": "海运业对我们国家非常重要。"
+          },
+          {
+            "en": "There are many maritime museums in this city.",
+            "role": "ext",
+            "zh": "这个城市有很多海洋博物馆。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmærɪtaɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mark": {
     "meanings": [
@@ -3734,6 +4661,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mark twain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马克·吐温（美国作家）；马克·吐温（美国小说家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Mark Twain's books.",
+            "role": "basic",
+            "zh": "我真的很喜欢马克·吐温的书。"
+          },
+          {
+            "en": "Mark Twain is a famous American writer.",
+            "role": "ext",
+            "zh": "马克·吐温是一位著名的美国作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɑːk tweɪn/",
+      "us": "/mɑːrk tweɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "marked": {
     "meanings": [
       {
@@ -3758,7 +4713,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɑːkt/"
+      "uk": "/mɑːkt/",
+      "us": "/mɑːrkt/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -4014,7 +4970,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmærəʊ/"
+      "uk": "/ˈmærəʊ/",
+      "us": "/ˈmæroʊ/"
     },
     "topic": "health",
     "level": "B1",
@@ -4108,7 +5065,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɑːʃ/"
+      "uk": "/mɑːʃ/",
+      "us": "/mɑːrʃ/"
     },
     "topic": "nature",
     "level": "B1",
@@ -4248,7 +5206,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɑːvəl/"
+      "uk": "/ˈmɑːv(ə)l/",
+      "us": "/ˈmɑːrv(ə)l/"
     },
     "topic": "arts",
     "level": "B2",
@@ -4311,7 +5270,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɑːvələs/"
+      "uk": "/ˈmɑːvələs/",
+      "us": "/ˈmɑːrvələs/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -4393,12 +5353,98 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɑːksɪst/"
+      "uk": "/ˈmɑːksɪst/",
+      "us": "/ˈmɑːrksɪst/"
     },
     "topic": "society",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玛丽"
+        },
+        "sentences": [
+          {
+            "en": "I saw Mary at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到玛丽了。"
+          },
+          {
+            "en": "Mary likes reading books.",
+            "role": "ext",
+            "zh": "玛丽喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmeəri/",
+      "us": "/ˈmeri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "masaccio": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马萨乔（意大利画家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like the works of Masaccio.",
+            "role": "basic",
+            "zh": "我真的很喜欢马萨乔的作品。"
+          },
+          {
+            "en": "Have you heard of Masaccio before?",
+            "role": "ext",
+            "zh": "你之前听说过马萨乔吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɑːˈsɑːtʃəʊ/",
+      "us": "/mɑːˈsɑːtʃoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mascot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉祥物",
+          "en": "A mascot is an animal, toy, or symbol which is associated with a particular organization or event, and which is thought to bring good luck."
+        },
+        "sentences": [
+          {
+            "en": "Our school's mascot is a cute panda.",
+            "role": "basic",
+            "zh": "我们学校的吉祥物是一只可爱的熊猫。"
+          },
+          {
+            "en": "The mascot of the sports team is very popular.",
+            "role": "ext",
+            "zh": "这个运动队的吉祥物非常受欢迎。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmæskət/",
+      "us": "/ˈmæskɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "masculine": {
     "meanings": [
@@ -4461,6 +5507,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mashed potatoes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "土豆泥；土豆泥：将土豆煮熟后通过压碎和搅拌制成软糊状的食物"
+        },
+        "sentences": [
+          {
+            "en": "I like mashed potatoes.",
+            "role": "basic",
+            "zh": "我喜欢土豆泥。"
+          },
+          {
+            "en": "Mashed potatoes are delicious.",
+            "role": "ext",
+            "zh": "土豆泥很美味。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mæʃt pəˈteɪtəʊz/",
+      "us": "/mæʃt pəˈteɪtoʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mask": {
     "meanings": [
@@ -4878,6 +5952,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "matchbox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火柴盒"
+        },
+        "sentences": [
+          {
+            "en": "I found a matchbox on the table.",
+            "role": "basic",
+            "zh": "我在桌子上发现了一个火柴盒。"
+          },
+          {
+            "en": "He took a matchbox out of his pocket.",
+            "role": "ext",
+            "zh": "他从口袋里拿出一个火柴盒。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmætʃbɒks/",
+      "us": "/ˈmætʃbɑːks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mate": {
     "meanings": [
       {
@@ -5217,7 +6319,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmætrɪməni/"
+      "uk": "/ˈmætrɪməni/",
+      "us": "/ˈmætrɪmoʊni/"
     },
     "topic": "society",
     "level": "C2",
@@ -5248,12 +6351,28 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmeɪtrɪks/"
+      "uk": "/ˈmeɪtrɪks/",
+      "us": "/ˈmetrɪks/"
     },
     "topic": "science",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "matt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚光的；无光泽的；暗淡的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/mæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "matter": {
     "meanings": [
@@ -5550,6 +6669,56 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "maya": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马娅"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmaɪə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玛雅人；玛雅语"
+        },
+        "sentences": [
+          {
+            "en": "The Mayan civilization is very mysterious.",
+            "role": "basic",
+            "zh": "玛雅文明非常神秘。"
+          },
+          {
+            "en": "I'm interested in Mayan culture.",
+            "role": "ext",
+            "zh": "我对玛雅文化感兴趣。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "玛雅人的；玛雅语的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmaɪjən/",
+      "us": "/ˈmɑːjən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "maybe": {
     "meanings": [
       {
@@ -5795,6 +6964,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "meaningful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重要的；重大的",
+          "en": "If you describe something as meaningful, you mean that it is serious, important, or useful in some way."
+        },
+        "sentences": [
+          {
+            "en": "I want to have a meaningful conversation with you.",
+            "role": "basic",
+            "zh": "我想要和你进行一次有意义的对话。"
+          },
+          {
+            "en": "We should do some meaningful things in our free time.",
+            "role": "ext",
+            "zh": "我们应该在空闲时间做一些有意义的事情。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmiːnɪŋf(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "means": {
     "meanings": [
       {
@@ -5988,7 +7185,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmeʒəmənt/"
+      "uk": "/ˈmeʒəmənt/",
+      "us": "/ˈmeʒərmənt/"
     },
     "topic": "science",
     "level": "B2",
@@ -6112,7 +7310,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈkænɪkli/"
+      "uk": "/mə'kænɪklɪ/",
+      "us": "/mɪˈkænɪkəlɪ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -6484,7 +7683,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmediˈiːvəl/"
+      "uk": "/ˌmediˈiːv(ə)l/",
+      "us": "/ˌmidiˈiːv(ə)l/"
     },
     "topic": "history",
     "level": "B2",
@@ -6780,6 +7980,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "meet up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰头；相聚"
+        },
+        "sentences": [
+          {
+            "en": "Let's meet up at the park tomorrow.",
+            "role": "basic",
+            "zh": "我们明天在公园碰面吧。"
+          },
+          {
+            "en": "We should meet up and have a chat.",
+            "role": "ext",
+            "zh": "我们应该见面聊一聊。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/miːt ʌp/",
+      "us": "/mit ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "meeting": {
     "meanings": [
       {
@@ -6865,12 +8092,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmelənkəli/"
+      "uk": "/ˈmelənkəli/",
+      "us": "/ˈmelənkɑːli/"
     },
     "topic": "emotion",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "melbourne": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "墨尔本（澳大利亚一座城市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Melbourne.",
+            "role": "basic",
+            "zh": "我真的很想去墨尔本游玩。"
+          },
+          {
+            "en": "My friend lives in Melbourne.",
+            "role": "ext",
+            "zh": "我的朋友住在墨尔本。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmelbən/",
+      "us": "/ˈmelbərn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mellow": {
     "meanings": [
@@ -7124,7 +8380,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmembreɪn/"
+      "uk": "/ˈmembreɪn/",
+      "us": "/ˈmemˌbreɪn/"
     },
     "topic": "science",
     "level": "B2",
@@ -7368,6 +8625,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "memphis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟菲斯（美国城市）；孟斐斯（古埃及城市"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Memphis.",
+            "role": "basic",
+            "zh": "我真的很想去孟菲斯游玩。"
+          },
+          {
+            "en": "He is from Memphis.",
+            "role": "ext",
+            "zh": "他来自孟菲斯。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmemfɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "menace": {
     "meanings": [
@@ -7702,6 +8986,22 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "merci": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谢谢(法语)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɜːsi/",
+      "us": "/ˈmɜːrsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "merciful": {
     "meanings": [
       {
@@ -7847,7 +9147,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪəli/"
+      "uk": "/ˈmɪəli/",
+      "us": "/ˈmɪrli/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -7878,7 +9179,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɜːdʒ/"
+      "uk": "/mɜːdʒ/",
+      "us": "/mɜːrdʒ/"
     },
     "topic": "work",
     "level": "B2",
@@ -7978,6 +9280,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "merry christmas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣诞快乐！"
+        },
+        "sentences": [
+          {
+            "en": "I hope you have a wonderful Merry Christmas.",
+            "role": "basic",
+            "zh": "我希望你有一个很棒的圣诞佳节。"
+          },
+          {
+            "en": "We should say Merry Christmas to our friends.",
+            "role": "ext",
+            "zh": "我们应该向我们的朋友们说圣诞快乐。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmeri ˈkrɪsməs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mesh": {
     "meanings": [
@@ -8283,7 +9612,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈtælədʒi/"
+      "uk": "/məˈtælədʒi/",
+      "us": "/ˈmetəlɜːrdʒi/"
     },
     "topic": "science",
     "level": "C1",
@@ -8503,6 +9833,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "methane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "甲烷；沼气",
+          "en": "Methane is a colourless gas that has no smell. Natural gas consists mostly of methane."
+        },
+        "sentences": [
+          {
+            "en": "The methane gas is released during the decomposition process.",
+            "role": "basic",
+            "zh": "在分解过程中会释放甲烷气体。"
+          },
+          {
+            "en": "Methane is a major component of natural gas.",
+            "role": "ext",
+            "zh": "甲烷是天然气的主要成分。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmiːθeɪn/",
+      "us": "/ˈmeθeɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "method": {
     "meanings": [
@@ -8753,6 +10112,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "metropolitan museum of art": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大都会艺术博物馆"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˌmetrəˈpɒlɪtən mjuˈziːəm əv ˈɑːt/",
+      "us": "/ðə ˌmetrəˈpɑːlɪtən mjuˈziːəm əv ˈɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mexican": {
     "meanings": [
       {
@@ -8845,6 +10220,49 @@
     "topic": "nature",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "michael faraday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迈克尔·法拉第"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmaɪkl ˈfærədeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "michelangelo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "米开朗基罗；米开朗基罗（意大利文艺复兴时期成就卓著的科学家"
+        },
+        "sentences": [
+          {
+            "en": "I really admire Michelangelo.",
+            "role": "basic",
+            "zh": "我真的很钦佩米开朗基罗。"
+          },
+          {
+            "en": "Michelangelo was a great artist.",
+            "role": "ext",
+            "zh": "米开朗基罗是一位伟大的艺术家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌmaɪkəlˈændʒɪˌləʊ/",
+      "us": "/ˌmaɪkəlˈændʒɪˌloʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "micky": {
     "meanings": [
@@ -9307,6 +10725,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "middle school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中学",
+          "en": "In the United States, a middle school is a school for children in the fifth to eighth grades, between the ages of 10 and 13 or 14."
+        },
+        "sentences": [
+          {
+            "en": "I went to middle school when I was twelve.",
+            "role": "basic",
+            "zh": "我十二岁的时候上初中。"
+          },
+          {
+            "en": "My sister is in middle school now.",
+            "role": "ext",
+            "zh": "我妹妹现在在上初中。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmɪd(ə)l skuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "middle-aged": {
     "meanings": [
       {
@@ -9361,7 +10807,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪdlmæn/"
+      "uk": "/ˈmɪdlmæn/",
+      "us": "/ˈmɪdlˌmæn/"
     },
     "topic": "economy",
     "level": "C1",
@@ -9484,7 +10931,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/miːn/"
+      "uk": "/mi:n/",
+      "us": "/min/"
     },
     "topic": "emotion",
     "level": "C2",
@@ -9676,6 +11124,47 @@
     "topic": "nature",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "mike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦克风；扩音器"
+        },
+        "sentences": [
+          {
+            "en": "I saw mike at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到迈克了。"
+          },
+          {
+            "en": "mike likes to play basketball.",
+            "role": "ext",
+            "zh": "迈克喜欢打篮球。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "使用扩音器；偷懒"
+        },
+        "sentences": [],
+        "pos": "vi"
+      },
+      {
+        "meaning": {
+          "zh": "用扩音器传送；用窃听器窃听"
+        },
+        "sentences": [],
+        "pos": "vt"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/maɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mild": {
     "meanings": [
@@ -9887,7 +11376,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪlətri/"
+      "uk": "/ˈmɪlətri/",
+      "us": "/ˈmɪləteri/"
     },
     "topic": "government",
     "level": "B2",
@@ -10109,6 +11599,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "miller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磨坊主；磨坊工人"
+        },
+        "sentences": [
+          {
+            "en": "I know miller.",
+            "role": "basic",
+            "zh": "我认识米勒。"
+          },
+          {
+            "en": "Look, miller is over there.",
+            "role": "ext",
+            "zh": "看，米勒在那边。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɪlə(r)/",
+      "us": "/ˈmɪlər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "millimeter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫米"
+        },
+        "sentences": [
+          {
+            "en": "The thickness of this paper is about a millimeter.",
+            "role": "basic",
+            "zh": "这张纸的厚度大约是一毫米。"
+          },
+          {
+            "en": "This small part is only a few millimeters long.",
+            "role": "ext",
+            "zh": "这个小部件只有几毫米长。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɪlimiːtə(r)/",
+      "us": "/ˈmɪlimiːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "millimetre": {
     "meanings": [
       {
@@ -10203,6 +11749,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "millions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数百万"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/'mɪlɪənz/",
+      "us": "/'mɪlɪrnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mimi": {
     "meanings": [
@@ -10320,7 +11882,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪnsə/"
+      "uk": "/ˈmɪnsə(r)/",
+      "us": "/ˈmɪnsɚ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -10370,6 +11933,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mindset": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观念模式；思维倾向"
+        },
+        "sentences": [
+          {
+            "en": "We need to change our mindset to face the new challenges.",
+            "role": "basic",
+            "zh": "我们需要改变我们的思维模式来面对新的挑战。"
+          },
+          {
+            "en": "A positive mindset can help you overcome difficulties.",
+            "role": "ext",
+            "zh": "积极的心态能帮助你克服困难。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmaɪndset/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mine": {
     "meanings": [
@@ -10563,6 +12153,23 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mini-goal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小目标"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɪni ɡəʊl/",
+      "us": "/ˈmɪni ɡoʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "miniature": {
     "meanings": [
@@ -10807,7 +12414,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪnɪstə/"
+      "uk": "/ˈmɪnɪstə(r)/",
+      "us": "/ˈmɪnɪstər/"
     },
     "topic": "government",
     "level": "B2",
@@ -11296,7 +12904,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmɪskælkjuˈleɪʃn/"
+      "uk": "/ˌmɪskælkjʊ'leɪʃn/",
+      "us": "/ˌmɪskælkjə-/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -11326,7 +12935,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmɪsˈkæri/"
+      "uk": "/ˌmɪsˈkæri/",
+      "us": "/ˈmɪsˌkæri, mɪsˈkæri/"
     },
     "topic": "health",
     "level": "C2",
@@ -11356,7 +12966,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmɪsəˈleɪniəs/"
+      "uk": "/ˌmɪsəˈleɪniəs/",
+      "us": "/ˌmɪsəˈleniəs/"
     },
     "topic": "daily",
     "level": "B2",
@@ -11885,7 +13496,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmɪsˈled/"
+      "uk": "/ˌmɪsˈled/",
+      "us": "/mɪsˈled/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -12387,6 +13999,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "misty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有薄雾的；模糊的",
+          "en": "On a misty day, there is a lot of mist in the air."
+        },
+        "sentences": [
+          {
+            "en": "The misty morning made everything look so mysterious.",
+            "role": "basic",
+            "zh": "雾气弥漫的早晨让一切看起来如此神秘。"
+          },
+          {
+            "en": "I love walking in the misty forest.",
+            "role": "ext",
+            "zh": "我喜欢在雾蒙蒙的森林里散步。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmɪsti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "misunderstand": {
     "meanings": [
       {
@@ -12418,6 +14058,42 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "misunderstanding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "误解；误会",
+          "en": "A misunderstanding is a failure to understand something properly, for example a situation or a person's remarks."
+        },
+        "sentences": [
+          {
+            "en": "There is a misunderstanding between us.",
+            "role": "basic",
+            "zh": "我们之间存在一个误会。"
+          },
+          {
+            "en": "A misunderstanding can cause a lot of problems.",
+            "role": "ext",
+            "zh": "一个误会可能会导致很多问题。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "误解；误会"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌmɪsʌndəˈstændɪŋ/",
+      "us": "/ˌmɪsʌndərˈstændɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "misuse": {
     "meanings": [
@@ -12586,6 +14262,46 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mix up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合；混淆",
+          "en": "If you mix up two things or people, you confuse them, so that you think that one of them is the other one."
+        },
+        "sentences": [
+          {
+            "en": "I always mix up the twins.",
+            "role": "basic",
+            "zh": "我总是把这对双胞胎弄混。"
+          },
+          {
+            "en": "Don't mix up the two bags.",
+            "role": "ext",
+            "zh": "不要把这两个包弄混。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/mɪks ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mix with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）……和……混合"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
   },
   "mixed": {
     "meanings": [
@@ -12806,6 +14522,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mobile phone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移动电话",
+          "en": "A mobile phone is a telephone that you can carry with you and use to make or receive calls wherever you are."
+        },
+        "sentences": [
+          {
+            "en": "I left my mobile phone at home.",
+            "role": "basic",
+            "zh": "我把我的手机落在家里了。"
+          },
+          {
+            "en": "My mobile phone is out of battery.",
+            "role": "ext",
+            "zh": "我的手机没电了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌməʊbaɪl ˈfəʊn/",
+      "us": "/ˌmoʊb(ə)l ˈfoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mobility": {
     "meanings": [
       {
@@ -12932,6 +14677,35 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mockingbird": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘲鸫（一种鸟；能模仿其他鸟的叫声）",
+          "en": "A mockingbird is a grey bird with a long tail which is found in North America. Mockingbirds are able to copy the songs of other birds."
+        },
+        "sentences": [
+          {
+            "en": "I heard a mockingbird singing in the tree.",
+            "role": "basic",
+            "zh": "我听到一只嘲鸫在树上唱歌。"
+          },
+          {
+            "en": "The mockingbird has a beautiful voice.",
+            "role": "ext",
+            "zh": "嘲鸫有着美妙的嗓音。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɒkɪŋbɜːd/",
+      "us": "/ˈmɑːkɪŋbɜːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mode": {
     "meanings": [
@@ -13110,7 +14884,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌmɒdəˈreɪʃn/"
+      "uk": "/ˌmɒdəˈreɪʃ(ə)n/",
+      "us": "/ˌmɑːdəˈreɪʃ(ə)n/"
     },
     "topic": "health",
     "level": "B1",
@@ -13464,6 +15239,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mogao caves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莫高窟"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Mogao Caves.",
+            "role": "basic",
+            "zh": "我真的很想去参观莫高窟。"
+          },
+          {
+            "en": "Have you ever been to Mogao Caves?",
+            "role": "ext",
+            "zh": "你去过莫高窟吗?"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈməʊɡaʊ keɪvz/",
+      "us": "/ˈmoʊɡaʊ keɪvz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "moist": {
     "meanings": [
       {
@@ -13769,12 +15571,30 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɑːm/"
+      "uk": "/mɒm/",
+      "us": "/mɑːm/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mombasa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒙巴萨(肯尼亚城市)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɔmˈbæsə/",
+      "us": "/mɑmˈbæsə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "moment": {
     "meanings": [
@@ -13863,7 +15683,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈmentəs/"
+      "uk": "/məˈmentəs/",
+      "us": "/moʊˈmentəs/"
     },
     "topic": "society",
     "level": "B2",
@@ -13888,7 +15709,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈmentəm/"
+      "uk": "/məˈmentəm/",
+      "us": "/moʊˈmentəm/"
     },
     "topic": "science",
     "level": "B2",
@@ -13926,6 +15748,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mona lisa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒙娜丽莎"
+        },
+        "sentences": [
+          {
+            "en": "I saw the Mona Lisa at the Louvre Museum.",
+            "role": "basic",
+            "zh": "我在卢浮宫博物馆看到了《蒙娜丽莎》。"
+          },
+          {
+            "en": "The Mona Lisa is very famous all over the world.",
+            "role": "ext",
+            "zh": "《蒙娜丽莎》在全世界都非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈməʊnə ˈliːsə/",
+      "us": "/ˈmoʊnə ˈliːsə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "monarch": {
     "meanings": [
@@ -14083,6 +15933,41 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mongolian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒙古人；蒙古国民"
+        },
+        "sentences": [
+          {
+            "en": "I met a Mongolian yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了一个蒙古人。"
+          },
+          {
+            "en": "The Mongolian culture is very unique.",
+            "role": "ext",
+            "zh": "蒙古文化非常独特。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "蒙古的；蒙古人的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɒŋˈɡəʊliən/",
+      "us": "/mɑːŋˈɡoʊliən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "monitor": {
     "meanings": [
@@ -14444,6 +16329,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "montreal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒙特利尔（加拿大）；蒙特利尔（加拿大东南部港市）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Montreal.",
+            "role": "basic",
+            "zh": "我真的很想去参观蒙特利尔。"
+          },
+          {
+            "en": "My friend is from Montreal.",
+            "role": "ext",
+            "zh": "我的朋友来自蒙特利尔。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌmɒntriˈɔːl/",
+      "us": "/ˌmɑːntriˈɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "monument": {
     "meanings": [
       {
@@ -14653,7 +16566,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mɔː/"
+      "uk": "/mʊə/",
+      "us": "/mʊr/"
     },
     "topic": "travel",
     "level": "B1",
@@ -14786,6 +16700,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "moral dilemma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "道德两难；道德困境：指在决策或行动中面临的两个或多个道德原则之间的冲突"
+        },
+        "sentences": [
+          {
+            "en": "I'm facing a moral dilemma about whether to tell the truth or not.",
+            "role": "basic",
+            "zh": "我正面临着一个关于是否说实话的道德困境。"
+          },
+          {
+            "en": "He often has a moral dilemma in his work.",
+            "role": "ext",
+            "zh": "他在工作中经常遇到道德困境。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɒrəl dɪˈlemə/",
+      "us": "/ˈmɔːrəl dɪˈlemə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "morale": {
     "meanings": [
       {
@@ -14810,7 +16752,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈrɑːl/"
+      "uk": "/məˈrɑːl/",
+      "us": "/məˈræl/"
     },
     "topic": "work",
     "level": "C1",
@@ -14912,6 +16855,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "more like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更接近于；接近于：表示某事物与另一事物非常接近或相似"
+        },
+        "sentences": [
+          {
+            "en": "He more like his father than his mother.",
+            "role": "basic",
+            "zh": "他更像他的父亲而不是他的母亲。"
+          },
+          {
+            "en": "This cat more like a ball of fur.",
+            "role": "ext",
+            "zh": "这只猫更像一个毛球。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɔː laɪk/",
+      "us": "/mɔːr laɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "more than": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超过"
+        },
+        "sentences": [
+          {
+            "en": "I have more than ten books.",
+            "role": "basic",
+            "zh": "我有十多本书。"
+          },
+          {
+            "en": "She earns more than 5000 yuan a month.",
+            "role": "ext",
+            "zh": "她每月挣5000多元。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/mɔː ðæn/",
+      "us": "/mɔːr ðæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "moreover": {
     "meanings": [
       {
@@ -14968,7 +16967,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɔːnɪŋ/"
+      "uk": "/ˈmɔːnɪŋ/",
+      "us": "/ˈmɔːrnɪŋ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -15158,7 +17158,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məʊˈzeɪɪk/"
+      "uk": "/məʊˈzeɪɪk/",
+      "us": "/moʊˈzeɪɪk/"
     },
     "topic": "arts",
     "level": "B1",
@@ -15196,6 +17197,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "moscow metro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莫斯科地铁"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmɒskəʊ ˈmetrəʊ/",
+      "us": "/ˈmɑːskoʊ ˈmetroʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "moslem": {
     "meanings": [
@@ -15370,6 +17387,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "most of all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤其"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/məʊst ʌv ɔːl/",
+      "us": "/moʊst ʌv ɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mostly": {
     "meanings": [
       {
@@ -15458,7 +17491,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmʌðə(ɹ)/"
+      "uk": "/ˈmʌðə(r)/",
+      "us": "/ˈmʌðər/"
     },
     "topic": "daily",
     "level": "A1",
@@ -15469,12 +17503,17 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "母亲节"
+          "zh": "母亲节",
+          "en": "Mother's Day is a special day on which children give cards and presents to their mothers as a sign of their love for them. In Britain, Mother's Day is the fourth Sunday in Lent. In the United States, it is the second Sunday in May."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈmʌðəz deɪ/",
+      "us": "/ˈmʌðərz deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -15655,7 +17694,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌməʊtɪˈveɪʃən/"
+      "uk": "/ˌməʊtɪˈveɪʃ(ə)n/",
+      "us": "/ˌmoʊtɪˈveɪʃ(ə)n/"
     },
     "topic": "education",
     "level": "B2",
@@ -15750,7 +17790,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈməʊtə ˌreɪsɪŋ/"
+      "uk": "/ˈməʊtə ˈreɪsɪŋ/",
+      "us": "/ˈmoʊtər ˈreɪsɪŋ/"
     },
     "topic": "sport",
     "level": "B1",
@@ -15780,7 +17821,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈməʊtəbaɪk/"
+      "uk": "/ˈməʊtəbaɪk/",
+      "us": "/ˈmoʊtərbaɪk/"
     },
     "topic": "travel",
     "level": "A2",
@@ -15843,7 +17885,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈməʊtəweɪ/"
+      "uk": "/ˈməʊtəweɪ/",
+      "us": "/ˈmoʊtərweɪ/"
     },
     "topic": "travel",
     "level": "A2",
@@ -15999,6 +18042,116 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "mount huangshan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄山"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Mount Huangshan.",
+            "role": "basic",
+            "zh": "我真的很想去游览黄山。"
+          },
+          {
+            "en": "Mount Huangshan is very famous in China.",
+            "role": "ext",
+            "zh": "黄山在中国非常有名。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/maʊnt ˈhʌŋʃən/",
+      "us": "/maʊnt ˈhuæŋʃən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mount kilimanjaro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乞力马扎罗山（位于坦桑尼亚；非洲最高山）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to climb Mount Kilimanjaro one day.",
+            "role": "basic",
+            "zh": "我真的想有一天去攀登乞力马扎罗山。"
+          },
+          {
+            "en": "Many adventurers are attracted to Mount Kilimanjaro.",
+            "role": "ext",
+            "zh": "许多冒险家被乞力马扎罗山吸引。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/maʊnt ˈkɪlɪmənˈdʒɑːrəʊ/",
+      "us": "/maʊnt ˈkɪlɪmənˈdʒɑːroʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mount qomolangma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珠穆朗玛峰"
+        },
+        "sentences": [
+          {
+            "en": "I really want to climb Mount Qomolangma one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去攀登珠穆朗玛峰。"
+          },
+          {
+            "en": "Many brave climbers challenge Mount Qomolangma every year.",
+            "role": "ext",
+            "zh": "每年许多勇敢的登山者挑战珠穆朗玛峰。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/maʊnt ˈtʃəʊməʊˌlɑːŋmə/",
+      "us": "/maʊnt ˈtʃoʊmoʊˌlɑːŋmə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mount taishan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泰山"
+        },
+        "sentences": [
+          {
+            "en": "I want to climb Mount Taishan.",
+            "role": "basic",
+            "zh": "我想要攀登泰山。"
+          },
+          {
+            "en": "Mount Taishan is very famous in China.",
+            "role": "ext",
+            "zh": "泰山在中国非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/maʊnt ˈtaɪʃæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mountain": {
     "meanings": [
       {
@@ -16023,7 +18176,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmaʊntɪn/"
+      "uk": "/ˈmaʊntən/",
+      "us": "/ˈmaʊnt(ə)n/"
     },
     "topic": "nature",
     "level": "A1",
@@ -16150,7 +18304,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɔːnfl/"
+      "uk": "/ˈmɔːnf(ə)l/",
+      "us": "/ˈmɔːrnf(ə)l/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -16243,7 +18398,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məˈstɑːʃ/"
+      "uk": "/məˈstɑːʃ/",
+      "us": "/ˈmʌstæʃ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -16280,6 +18436,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "mouth-to-mouth rescue breathing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口对口人工呼吸法；人工呼吸"
+        },
+        "sentences": [
+          {
+            "en": "I learned how to do mouth - to - mouth rescue breathing in the first - aid training.",
+            "role": "basic",
+            "zh": "我在急救培训中学习了如何进行口对口急救呼吸。"
+          },
+          {
+            "en": "The lifeguard had to perform mouth - to - mouth rescue breathing on the drowning man.",
+            "role": "ext",
+            "zh": "救生员不得不对溺水者进行口对口急救呼吸。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/maʊθ tuː maʊθ ˈreskjuː ˈbriːðɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mouthful": {
     "meanings": [
@@ -16342,6 +18525,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "move on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "继续前进；转变话题",
+          "en": "When you move on somewhere, you leave the place where you have been staying or waiting and go there."
+        },
+        "sentences": [
+          {
+            "en": "I know it's hard, but we should move on.",
+            "role": "basic",
+            "zh": "我知道这很难，但我们应该继续前行。"
+          },
+          {
+            "en": "After the break - up, she decided to move on with her life.",
+            "role": "ext",
+            "zh": "分手后，她决定继续自己的生活。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/muːv ɒn/",
+      "us": "/muːv ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "movement": {
     "meanings": [
@@ -16536,12 +18748,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/məʊ/"
+      "uk": "/məʊ/",
+      "us": "/moʊ/"
     },
     "topic": "daily",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "mozart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莫扎特"
+        },
+        "sentences": [
+          {
+            "en": "I like Mozart very much.",
+            "role": "basic",
+            "zh": "我非常喜欢莫扎特。"
+          },
+          {
+            "en": "Mozart is a great composer.",
+            "role": "ext",
+            "zh": "莫扎特是一位伟大的作曲家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈməʊtsɑːt/",
+      "us": "/ˈmoʊzɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "mr": {
     "meanings": [
@@ -17192,6 +19433,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "mummy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈",
+          "en": "Some people, especially young children, call their mother mummy."
+        },
+        "sentences": [
+          {
+            "en": "My mummy makes the best cookies.",
+            "role": "basic",
+            "zh": "我的妈妈做的饼干最好吃。"
+          },
+          {
+            "en": "I love my mummy.",
+            "role": "ext",
+            "zh": "我爱我的妈妈。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmʌmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "mumps": {
     "meanings": [
       {
@@ -17750,6 +20019,33 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "music room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐教室"
+        },
+        "sentences": [
+          {
+            "en": "The music room is on the second floor.",
+            "role": "basic",
+            "zh": "音乐室在二楼。"
+          },
+          {
+            "en": "I like to practice the piano in the music room.",
+            "role": "ext",
+            "zh": "我喜欢在音乐室练习钢琴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈmjuːzɪk ruːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "musical": {
     "meanings": [
       {
@@ -17799,6 +20095,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "musical instrument": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐器",
+          "en": "A musical instrument is an object such as a piano, guitar, or violin which you play in order to produce music."
+        },
+        "sentences": [
+          {
+            "en": "I can play a musical instrument.",
+            "role": "basic",
+            "zh": "我会演奏一种乐器。"
+          },
+          {
+            "en": "He wants to learn a musical instrument.",
+            "role": "ext",
+            "zh": "他想要学习一种乐器。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌmjuːzɪk(ə)l ˈɪnstrəmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "musician": {
     "meanings": [
@@ -17949,7 +20273,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmʌstəd/"
+      "uk": "/ˈmʌstəd/",
+      "us": "/ˈmʌstərd/"
     },
     "topic": "daily",
     "level": "A2",
@@ -18012,7 +20337,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmjuːtənt/"
+      "uk": "/ˈmju:tənt/",
+      "us": "/ˈmjutnt/"
     },
     "topic": "science",
     "level": "B2",
@@ -18043,7 +20369,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/mjuːˈteɪt/"
+      "uk": "/mjuːˈteɪt/",
+      "us": "/ˈmjuːteɪt/"
     },
     "topic": "science",
     "level": "B2",
@@ -18199,7 +20526,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmjuːtəni/"
+      "uk": "/ˈmju:təni/",
+      "us": "/ˈmjutni/"
     },
     "topic": "history",
     "level": "B2",
@@ -18411,6 +20739,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "my childhood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《童年》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈˈmaɪ ˈtʃaɪldˈhʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "myriad": {
     "meanings": [
       {
@@ -18449,7 +20792,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪriəd/"
+      "uk": "/ˈmɪrɪəd/",
+      "us": "/ˈmɪriəd/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -18574,7 +20918,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈmɪstəri/"
+      "uk": "/ˈmɪstri/",
+      "us": "/ˈmɪstəri/"
     },
     "topic": "uncategorized",
     "level": "B1",

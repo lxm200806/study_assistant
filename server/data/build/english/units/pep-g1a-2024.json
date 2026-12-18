@@ -1,0 +1,62 @@
+{
+  "code": "pep-g1a-2024",
+  "name": "人教 PEP 一上（新课标）",
+  "description": "义务教育教科书《英语（PEP）》一上（2024 新教材）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学一上",
+  "targetWordCount": 21,
+  "source": "zhiyuwords-sqlite:superword_book121",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "hello",
+        "hi",
+        "bye"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "pencil",
+        "book",
+        "show",
+        "open"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "look",
+        "listen",
+        "read",
+        "say"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "bottle",
+        "pencil case",
+        "bag",
+        "cap"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5",
+      "words": [
+        "brother",
+        "dad",
+        "mum",
+        "sister",
+        "classmate",
+        "teacher"
+      ]
+    }
+  ]
+}

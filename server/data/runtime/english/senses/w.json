@@ -569,6 +569,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "wales": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威尔士；威尔士（英国大不列颠岛西南部地区）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Wales for a holiday.",
+            "role": "basic",
+            "zh": "我想要去威尔士度假。"
+          },
+          {
+            "en": "My friend is from Wales.",
+            "role": "ext",
+            "zh": "我的朋友来自威尔士。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/weɪlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "walk": {
     "meanings": [
       {
@@ -843,7 +870,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɒn/"
+      "uk": "/wɒn/",
+      "us": "/wɑn/"
     },
     "topic": "health",
     "level": "B2",
@@ -1064,7 +1092,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɔː/"
+      "uk": "/wɔː(r)/",
+      "us": "/wɔːr/"
     },
     "topic": "society",
     "level": "A2",
@@ -1319,12 +1348,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɔːm/"
+      "uk": "/wɔːm/",
+      "us": "/wɔːrm/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "warm up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "准备活动",
+          "en": "If you warm something up or if it warms up, it gets hotter."
+        },
+        "sentences": [
+          {
+            "en": "Before running, you should warm up.",
+            "role": "basic",
+            "zh": "在跑步之前，你应该热身。"
+          },
+          {
+            "en": "Let's warm up a bit before we start dancing.",
+            "role": "ext",
+            "zh": "在开始跳舞之前，我们先热下身吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɔːm ʌp/",
+      "us": "/wɔːrm ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "warmly": {
     "meanings": [
@@ -1413,7 +1472,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɔːn/"
+      "uk": "/wɔːn/",
+      "us": "/wɔːrn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1476,7 +1536,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɔːp/"
+      "uk": "/wɔːp/",
+      "us": "/wɔːrp/"
     },
     "topic": "science",
     "level": "B1",
@@ -1643,6 +1704,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "was": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（is的过去式)v. 是",
+          "en": "Was is the first and third person singular of the past tense of be."
+        },
+        "sentences": [
+          {
+            "en": "I was at home yesterday.",
+            "role": "basic",
+            "zh": "我昨天在家。"
+          },
+          {
+            "en": "He was a good student.",
+            "role": "ext",
+            "zh": "他是一个好学生。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wəz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "wash": {
     "meanings": [
       {
@@ -1674,6 +1762,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "wash away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗掉；洗净",
+          "en": "If rain or floods wash away something, they destroy it and carry it away."
+        },
+        "sentences": [
+          {
+            "en": "The heavy rain will wash away the dirt on the road.",
+            "role": "basic",
+            "zh": "大雨将冲走路上的污垢。"
+          },
+          {
+            "en": "We should not let the water wash away the seeds we just planted.",
+            "role": "ext",
+            "zh": "我们不应该让水冲走我们刚种下的种子。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɒʃ əˈweɪ/",
+      "us": "/wɑːʃ əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wash my clothes": {
     "meanings": [
@@ -1761,7 +1878,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌwɒʃ ˈʌp/"
+      "uk": "/wɒʃ ʌp/",
+      "us": "/wɑːʃ ʌp/"
     },
     "topic": "daily",
     "level": "A2",
@@ -2035,6 +2153,33 @@
     "level": "B1",
     "origin": "book:cet6"
   },
+  "wastewater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "废水"
+        },
+        "sentences": [
+          {
+            "en": "The wastewater needs to be treated properly.",
+            "role": "basic",
+            "zh": "废水需要得到妥善处理。"
+          },
+          {
+            "en": "Don't pour wastewater into the river directly.",
+            "role": "ext",
+            "zh": "不要直接把废水倒入河流中。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈweɪstwɔːtə/",
+      "us": "/ˈweɪstwɔtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "watch": {
     "meanings": [
       {
@@ -2066,6 +2211,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "watch over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "照管；监督",
+          "en": "If you watch over someone or something, you pay attention to them to make sure that nothing bad happens to them."
+        },
+        "sentences": [
+          {
+            "en": "I will watch over my little sister while my parents are out.",
+            "role": "basic",
+            "zh": "当我父母外出时，我将照看我的小妹妹。"
+          },
+          {
+            "en": "Can you watch over my dog for a while? I need to go to the store.",
+            "role": "ext",
+            "zh": "你能照看我的狗一会儿吗？我需要去商店。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɒtʃ ˈəʊvə(r)/",
+      "us": "/wɑːtʃ ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "watch the games": {
     "meanings": [
@@ -2215,7 +2389,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɔːtə/"
+      "uk": "/ˈwɔːtə(r)/",
+      "us": "/ˈwɔːtər/"
     },
     "topic": "daily",
     "level": "A1",
@@ -2253,6 +2428,63 @@
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
   },
+  "water lily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睡莲；荷花",
+          "en": "A water lily is a plant with large flat leaves and colourful flowers which floats on the surface of lakes and rivers."
+        },
+        "sentences": [
+          {
+            "en": "I saw a water lily in the pond.",
+            "role": "basic",
+            "zh": "我在池塘里看到了一朵睡莲。"
+          },
+          {
+            "en": "The water lily looks so beautiful.",
+            "role": "ext",
+            "zh": "睡莲看起来非常美丽。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɔːtə lɪli/",
+      "us": "/ˈwɔːtər lɪli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "water pump": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽水机；水泵"
+        },
+        "sentences": [
+          {
+            "en": "The water pump is broken.",
+            "role": "basic",
+            "zh": "水泵坏了。"
+          },
+          {
+            "en": "We need to buy a new water pump.",
+            "role": "ext",
+            "zh": "我们需要买一个新的水泵。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɔːtə pʌmp/",
+      "us": "/ˈwɔːtər pʌmp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "waterfall": {
     "meanings": [
       {
@@ -2277,7 +2509,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɔːtəfɔːl/"
+      "uk": "/ˈwɔːtəfɔːl/",
+      "us": "/ˈwɔːtərfɔːl/"
     },
     "topic": "nature",
     "level": "B1",
@@ -2403,7 +2636,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɔːtəˌskiːɪŋ/"
+      "uk": "/ˈwɔːtəskiːɪŋ/",
+      "us": "/ˈwɔːtərskiːɪŋ/"
     },
     "topic": "sport",
     "level": "B1",
@@ -2440,6 +2674,35 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "waterway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水路；水道",
+          "en": "A waterway is a canal, river, or narrow channel of sea which ships or boats can sail along."
+        },
+        "sentences": [
+          {
+            "en": "The waterway is very important for transportation.",
+            "role": "basic",
+            "zh": "这条水道对运输非常重要。"
+          },
+          {
+            "en": "We saw a beautiful waterway during our trip.",
+            "role": "ext",
+            "zh": "我们在旅行中看到了一条美丽的水道。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɔːtəweɪ/",
+      "us": "/ˈwɔːtərweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "watery": {
     "meanings": [
@@ -2801,6 +3064,61 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "we will": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我们将…"
+        },
+        "sentences": [
+          {
+            "en": "I think we will go to the park tomorrow.",
+            "role": "basic",
+            "zh": "我认为我们明天将去公园。"
+          },
+          {
+            "en": "We will have a party this weekend.",
+            "role": "ext",
+            "zh": "我们这个周末将举办一个聚会。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wiː wɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "we'll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "we will的缩写",
+          "en": "We'll is the usual spoken form of 'we shall' or 'we will'."
+        },
+        "sentences": [
+          {
+            "en": "I think we will go to the park tomorrow.",
+            "role": "basic",
+            "zh": "我认为我们明天将去公园。"
+          },
+          {
+            "en": "We will have a party this weekend.",
+            "role": "ext",
+            "zh": "我们这个周末将举办一个聚会。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wiːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "weak": {
     "meanings": [
       {
@@ -3019,6 +3337,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "wear and tear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "损耗；磨损",
+          "en": "Wear and tear is the damage or change that is caused to something when it is being used normally."
+        },
+        "sentences": [
+          {
+            "en": "My old bike has a lot of wear and tear after so many years.",
+            "role": "basic",
+            "zh": "我的旧自行车这么多年后有很多磨损。"
+          },
+          {
+            "en": "The furniture in this rental house shows wear and tear.",
+            "role": "ext",
+            "zh": "这个出租屋里的家具显示出磨损。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/weə ænd teə(r)/",
+      "us": "/wer ænd ter/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "wear out": {
     "meanings": [
       {
@@ -3043,7 +3390,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌweər ˈaʊt/"
+      "uk": "/weə aʊt/",
+      "us": "/wer aʊt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3540,7 +3888,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌwiːkˈend/"
+      "uk": "/ˌwiːkˈend/",
+      "us": "/ˈwiːkend/"
     },
     "topic": "daily",
     "level": "A1",
@@ -3689,6 +4038,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "weightless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无重量的；无重力的"
+        },
+        "sentences": [
+          {
+            "en": "I feel weightless when I'm in the water.",
+            "role": "basic",
+            "zh": "当我在水里的时候，我感觉自己没有重量。"
+          },
+          {
+            "en": "In dreams, sometimes we are weightless.",
+            "role": "ext",
+            "zh": "在梦中，有时候我们是没有重量的。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈweɪtləs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "weighty": {
     "meanings": [
@@ -4005,7 +4381,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌwel ˈdrest/"
+      "uk": "/wel drest/",
+      "us": "/ˈwelˈdrest/"
     },
     "topic": "daily",
     "level": "B1",
@@ -4067,6 +4444,22 @@
     "topic": "arts",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "well-used": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使用得多的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈwɛl juːzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "went": {
     "meanings": [
@@ -4227,12 +4620,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwestən/"
+      "uk": "/ˈwestən/",
+      "us": "/ˈwestərn/"
     },
     "topic": "city",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "western regions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西域"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwestən ˈriːdʒənz/",
+      "us": "/ˈwestərn ˈriːdʒənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "westerner": {
     "meanings": [
@@ -4384,7 +4794,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwet suːt/"
+      "uk": "/wet sju:t/",
+      "us": "/wet sut/"
     },
     "topic": "sport",
     "level": "A2",
@@ -4475,7 +4886,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wæk/"
+      "uk": "/wæk/",
+      "us": "/hwæk, wæk/"
     },
     "topic": "daily",
     "level": "B2",
@@ -4607,6 +5019,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "what a mess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真乱啊！"
+        },
+        "sentences": [
+          {
+            "en": "Look at this room, What a mess!",
+            "role": "basic",
+            "zh": "看看这个房间，真是一团糟！"
+          },
+          {
+            "en": "I just cleaned the desk, but now What a mess it is again.",
+            "role": "ext",
+            "zh": "我刚刚清理了桌子，但现在它又变得一团糟了。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɒt ə ˈmes/",
+      "us": "/wʌt ə ˈmes/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "what about": {
     "meanings": [
       {
@@ -4617,23 +5056,121 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/wɒt əˈbaʊt/",
+      "us": "/wʌt əˈbaʊt/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
   },
-  "what's": {
+  "what if": {
     "meanings": [
       {
         "meaning": {
-          "zh": "（=what is）……是什么"
+          "zh": "如果…会怎样"
+        },
+        "sentences": [
+          {
+            "en": "I'm thinking about what if I change my job.",
+            "role": "basic",
+            "zh": "我在想如果我换工作会怎么样。"
+          },
+          {
+            "en": "What if we go to the park this weekend?",
+            "role": "ext",
+            "zh": "我们这个周末去公园怎么样？"
+          }
+        ],
+        "pos": "phrase"
+      },
+      {
+        "meaning": {
+          "zh": "如果. .....会怎么样：用于提出假设性的问题；询问在某种情况下可能发生的事情"
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/wɒt ɪf/",
+      "us": "/wʌt ɪf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "what's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（=what is）……是什么",
+          "en": "What's is the usual spoken form of 'what is' or 'what has', especially when 'has' is an auxiliary verb."
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɒts/",
+      "us": "/wʌts/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
+  },
+  "what's more": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更重要的是"
+        },
+        "sentences": [
+          {
+            "en": "I like this book. What's more, it has beautiful pictures.",
+            "role": "basic",
+            "zh": "我喜欢这本书。而且，它有精美的图片。"
+          },
+          {
+            "en": "She is smart. What's more, she is very kind.",
+            "role": "ext",
+            "zh": "她很聪明。而且，她非常善良。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɒts mɔː(r)/",
+      "us": "/wɒts mɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "what's up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生什么了；怎么了"
+        },
+        "sentences": [
+          {
+            "en": "What's up, man?",
+            "role": "basic",
+            "zh": "嗨，兄弟，怎么样啊？"
+          },
+          {
+            "en": "I saw him on the street and I was like, What's up.",
+            "role": "ext",
+            "zh": "我在街上看到他，然后我就说，嗨。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wɒts ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "whatever": {
     "meanings": [
@@ -4990,7 +5527,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/weəˈbaɪ/"
+      "uk": "/weəˈbaɪ/",
+      "us": "/werˈbaɪ/"
     },
     "topic": "society",
     "level": "C1",
@@ -5053,7 +5591,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈweðə/"
+      "uk": "/ˈweðə(r)/",
+      "us": "/ˈweðər/"
     },
     "topic": "uncategorized",
     "level": "A2",
@@ -5303,7 +5842,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɪmzi/"
+      "uk": "/ˈwɪmzi/",
+      "us": "/ˈhwɪmzi, ˈwɪm-/"
     },
     "topic": "arts",
     "level": "B2",
@@ -5593,6 +6133,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "whiteboard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白板",
+          "en": "A whiteboard is a shiny white board on which people draw or write using special pens. Whiteboards are often used for teaching or giving talks."
+        },
+        "sentences": [
+          {
+            "en": "I write my ideas on the whiteboard.",
+            "role": "basic",
+            "zh": "我在白板上写下我的想法。"
+          },
+          {
+            "en": "The teacher uses the whiteboard to teach.",
+            "role": "ext",
+            "zh": "老师用白板教学。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwaɪtbɔːd/",
+      "us": "/ˈwaɪtbɔːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "whitewash": {
     "meanings": [
       {
@@ -5744,7 +6313,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈhoʊlseɪl/"
+      "uk": "/ˈhəʊlseɪl/",
+      "us": "/ˈhoʊlseɪl/"
     },
     "topic": "economy",
     "level": "B1",
@@ -5844,6 +6414,34 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "whom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谁；什么人",
+          "en": "You use whom in questions when you ask about the name or identity of a person or group of people."
+        },
+        "sentences": [
+          {
+            "en": "I don't know whom he is talking to.",
+            "role": "basic",
+            "zh": "我不知道他正在和谁说话。"
+          },
+          {
+            "en": "She has many friends, but she doesn't know whom she can trust.",
+            "role": "ext",
+            "zh": "她有很多朋友，但她不知道她能信任谁。"
+          }
+        ],
+        "pos": "pron"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/huːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "whose": {
     "meanings": [
       {
@@ -5905,6 +6503,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "wi-fi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无线网络；“Wireless Fidelity”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "My phone can't connect to wi - fi.",
+            "role": "basic",
+            "zh": "我的手机连不上Wi-Fi。"
+          },
+          {
+            "en": "The wi - fi password is too complicated.",
+            "role": "ext",
+            "zh": "Wi-Fi密码太复杂了。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwaɪfaɪ/",
+      "us": "/ˈwaɪ faɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wicked": {
     "meanings": [
@@ -6053,7 +6679,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwaɪdspred/"
+      "uk": "/ˈwaɪdspred/",
+      "us": "/ˌwaɪdˈspred/"
     },
     "topic": "society",
     "level": "B2",
@@ -6246,6 +6873,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "wilbur wright": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威尔伯·莱特"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɪlbə(r) raɪt/",
+      "us": "/ˈwɪlbər raɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wild": {
     "meanings": [
@@ -6471,6 +7114,34 @@
     "level": "B2",
     "origin": "book:cet6"
   },
+  "william shakespeare": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威廉·莎士比亚"
+        },
+        "sentences": [
+          {
+            "en": "I like reading works by William Shakespeare.",
+            "role": "basic",
+            "zh": "我喜欢阅读威廉·莎士比亚的作品。"
+          },
+          {
+            "en": "William Shakespeare is a very famous playwright.",
+            "role": "ext",
+            "zh": "威廉·莎士比亚是一位非常著名的剧作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɪljəm ˈʃeɪkspɪə(r)/",
+      "us": "/ˈwɪljəm ˈʃeɪkspɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "willing": {
     "meanings": [
       {
@@ -6588,7 +7259,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɪləʊ/"
+      "uk": "/ˈwɪləʊ/",
+      "us": "/ˈwɪloʊ/"
     },
     "topic": "nature",
     "level": "A2",
@@ -7045,6 +7717,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "winnipeg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温尼伯（加拿大）；温尼伯（加拿大城市）"
+        },
+        "sentences": [
+          {
+            "en": "I heard Winnipeg has a very cold winter.",
+            "role": "basic",
+            "zh": "我听说温尼伯有一个非常寒冷的冬天。"
+          },
+          {
+            "en": "My friend is from Winnipeg.",
+            "role": "ext",
+            "zh": "我的朋友来自温尼伯。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈwɪnɪpeɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "winter": {
     "meanings": [
       {
@@ -7140,6 +7839,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "wiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（给建筑物或机器供电的）线路；[电]接线",
+          "en": "The wiring in a building or machine is the system of wires that supply electricity to the different parts of it."
+        },
+        "sentences": [
+          {
+            "en": "I'm not good at wiring.",
+            "role": "basic",
+            "zh": "我不擅长布线。"
+          },
+          {
+            "en": "The wiring in this old house needs to be replaced.",
+            "role": "ext",
+            "zh": "这座老房子里的布线需要更换。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "发电报；装电线"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈwaɪərɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "wisdom": {
     "meanings": [
       {
@@ -7201,6 +7935,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "wisely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪明地；明智地",
+          "en": "In a way that is full of intelligence."
+        },
+        "sentences": [
+          {
+            "en": "You should wise use your money.",
+            "role": "basic",
+            "zh": "你应该明智地使用你的钱。"
+          },
+          {
+            "en": "He can wise choose his friends.",
+            "role": "ext",
+            "zh": "他能够明智地选择他的朋友。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈwaɪzli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wish": {
     "meanings": [
@@ -7386,6 +8148,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "with ease": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻松地"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wɪð iːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "withdraw": {
     "meanings": [
       {
@@ -7435,6 +8212,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "withdraw from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退出…；退出"
+        },
+        "sentences": [
+          {
+            "en": "I withdraw from the competition because I'm not ready.",
+            "role": "basic",
+            "zh": "我退出比赛因为我还没准备好。"
+          },
+          {
+            "en": "He withdraw from the project due to some personal reasons.",
+            "role": "ext",
+            "zh": "由于一些个人原因，他退出这个项目。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɪðˈdrɔː frɒm/",
+      "us": "/wɪðˈdrɔː frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wither": {
     "meanings": [
@@ -7586,7 +8391,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɪðˈstænd/"
+      "uk": "/wɪðˈstænd/",
+      "us": "/wɪθˈstænd/"
     },
     "topic": "environment",
     "level": "C1",
@@ -7976,7 +8782,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wuː/"
+      "uk": "/wuː/",
+      "us": "/wu/"
     },
     "topic": "society",
     "level": "B2",
@@ -8136,6 +8943,22 @@
     "topic": "nature",
     "level": "C2",
     "origin": "word-atlas"
+  },
+  "woodwork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(房子的)木构件，木建部分,木工；木匠活；木工手艺,突然跳出来；突然冒出来"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwʊdwɜ:k/",
+      "us": "/ˈwʊdwɜrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wool": {
     "meanings": [
@@ -8393,12 +9216,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɜːk/"
+      "uk": "/wɜːk/",
+      "us": "/wɜːrk/"
     },
     "topic": "work",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "work on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做；从事"
+        },
+        "sentences": [
+          {
+            "en": "I need to work on my math skills.",
+            "role": "basic",
+            "zh": "我需要提高我的数学技能。"
+          },
+          {
+            "en": "He decides to work on this project alone.",
+            "role": "ext",
+            "zh": "他决定独自做这个项目。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɜːk ɒn/",
+      "us": "/wɜːrk ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "work out": {
     "meanings": [
@@ -8424,7 +9276,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌwɜːk ˈaʊt/"
+      "uk": "/wɜːk aʊt/",
+      "us": "/wɜːrk aʊt/"
     },
     "topic": "thinking",
     "level": "B1",
@@ -8619,6 +9472,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "working day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工作日"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɜːkɪŋ deɪ/",
+      "us": "/ˈwɜːrkɪŋ deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "workload": {
     "meanings": [
@@ -8833,7 +9702,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɜːkpleɪs/"
+      "uk": "/ˈwɜːkpleɪs/",
+      "us": "/ˈwɜːrkpleɪs/"
     },
     "topic": "work",
     "level": "B1",
@@ -8949,6 +9819,63 @@
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "world war ii": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二战；世界第二次大战"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather fought in World War II.",
+            "role": "basic",
+            "zh": "我的祖父参加了第二次世界大战。"
+          },
+          {
+            "en": "Many stories are set during World War II.",
+            "role": "ext",
+            "zh": "许多故事以第二次世界大战为背景。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɜːld wɔː(r) tuː/",
+      "us": "/wɜːrld wɔːr tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "world-famous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举世闻名的",
+          "en": "Someone or something that is world-famous is known about by people all over the world."
+        },
+        "sentences": [
+          {
+            "en": "He is a world-famous singer.",
+            "role": "basic",
+            "zh": "他是一位世界著名的歌手。"
+          },
+          {
+            "en": "This world-famous city attracts millions of tourists every year.",
+            "role": "ext",
+            "zh": "这座世界著名的城市每年吸引数百万游客。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌwɜːld ˈfeɪməs/",
+      "us": "/ˌwɜːrld ˈfeɪməs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "world-wide": {
     "meanings": [
@@ -9084,6 +10011,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "wormwood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾草；[植] 苦艾",
+          "en": "Wormwood is a plant that has a very bitter taste and is used in making medicines and alcoholic drinks."
+        },
+        "sentences": [
+          {
+            "en": "I don't like the smell of wormwood.",
+            "role": "basic",
+            "zh": "我不喜欢艾草（苦艾）的气味。"
+          },
+          {
+            "en": "There is some wormwood in the garden.",
+            "role": "ext",
+            "zh": "花园里有一些艾草（苦艾）。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwɜːmwʊd/",
+      "us": "/ˈwɜːrmwʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "worn": {
     "meanings": [
       {
@@ -9115,6 +10071,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "worn out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磨穿；疲乏",
+          "en": "Something that is worn out is so old, damaged, or thin from use that it cannot be used any more."
+        },
+        "sentences": [
+          {
+            "en": "I wear out my shoes quickly because I walk a lot.",
+            "role": "basic",
+            "zh": "我很快就把鞋子穿坏了，因为我走很多路。"
+          },
+          {
+            "en": "He wears out his clothes easily as he often does rough work.",
+            "role": "ext",
+            "zh": "他很容易就把衣服穿破，因为他经常做粗活。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌwɔːn ˈaʊt/",
+      "us": "/ˌwɔːrn ˈaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "worried": {
     "meanings": [
@@ -9172,12 +10157,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwʌri/"
+      "uk": "/ˈwʌri/",
+      "us": "/ˈwɜːri/"
     },
     "topic": "emotion",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "worry about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "担心；忧虑"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry about the little things.",
+            "role": "basic",
+            "zh": "不要担心小事情。"
+          },
+          {
+            "en": "You should not worry about what others think.",
+            "role": "ext",
+            "zh": "你不应该担心别人的想法。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈwʌri əˈbaʊt/",
+      "us": "/ˈwɜːri əˈbaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "worse": {
     "meanings": [
@@ -9203,7 +10217,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɜːs/"
+      "uk": "/wɜːs/",
+      "us": "/wɜːrs/"
     },
     "topic": "daily",
     "level": "A2",
@@ -9234,7 +10249,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɜːsən/"
+      "uk": "/ˈwɜːs(ə)n/",
+      "us": "/ˈwɜːrs(ə)n/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -9265,7 +10281,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɜːʃɪp/"
+      "uk": "/ˈwɜːʃɪp/",
+      "us": "/ˈwɜːrʃɪp/"
     },
     "topic": "society",
     "level": "B2",
@@ -9342,12 +10359,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/wɜːθ/"
+      "uk": "/wɜːθ/",
+      "us": "/wɜːrθ/"
     },
     "topic": "daily",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "worth doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得做某事"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/wɜːθ ˈduːɪŋ ˈsʌmθɪŋ/",
+      "us": "/wɜːrθ ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "worthless": {
     "meanings": [
@@ -9437,7 +10471,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈwɜːði/"
+      "uk": "/ˈwɜːði/",
+      "us": "/ˈwɜːrði/"
     },
     "topic": "society",
     "level": "C1",
@@ -9474,6 +10509,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "would like to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示愿意、喜欢"
+        },
+        "sentences": [
+          {
+            "en": "I would like to go for a walk.",
+            "role": "basic",
+            "zh": "我想要去散步。"
+          },
+          {
+            "en": "He would like to have a cup of coffee.",
+            "role": "ext",
+            "zh": "他想要喝一杯咖啡。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/wʊd laɪk tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "would prefer": {
     "meanings": [
@@ -9779,7 +10841,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/riːð/"
+      "uk": "/ri:ð/",
+      "us": "/rið/"
     },
     "topic": "environment",
     "level": "C1",
@@ -9877,6 +10940,70 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "wrestler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摔跤运动员；摔跤选手",
+          "en": "A wrestler is someone who wrestles as a sport, usually for money."
+        },
+        "sentences": [
+          {
+            "en": "The wrestler is very strong.",
+            "role": "basic",
+            "zh": "这个摔跤手非常强壮。"
+          },
+          {
+            "en": "I want to be a wrestler.",
+            "role": "ext",
+            "zh": "我想要成为一名摔跤手。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈreslə(r)/",
+      "us": "/ˈreslər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wrestling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摔跤；摔跤运动",
+          "en": "Wrestling is a sport in which two people wrestle and try to throw each other to the ground."
+        },
+        "sentences": [
+          {
+            "en": "I like wrestling.",
+            "role": "basic",
+            "zh": "我喜欢摔跤。"
+          },
+          {
+            "en": "He is good at wrestling.",
+            "role": "ext",
+            "zh": "他擅长摔跤。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "摔跤；扭斗"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈreslɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "wretched": {
     "meanings": [
@@ -10119,7 +11246,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌraɪt ən ˈiːmeɪl/"
+      "uk": "/raɪt ən ˈiːmeɪl/",
+      "us": "/raɪt ən ˈemel/"
     },
     "topic": "work",
     "level": "A2",
@@ -10165,6 +11293,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/raɪt/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"

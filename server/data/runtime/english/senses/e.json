@@ -1,4 +1,32 @@
 {
+  "e-book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子书",
+          "en": "An e-book is a book which is produced for reading on a computer screen. E-book is an abbreviation for （缩略=） 'electronic book'."
+        },
+        "sentences": [
+          {
+            "en": "I like reading e - books.",
+            "role": "basic",
+            "zh": "我喜欢阅读电子书。"
+          },
+          {
+            "en": "He often downloads e - books.",
+            "role": "ext",
+            "zh": "他经常下载电子书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈiː bʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "e-mail": {
     "meanings": [
       {
@@ -48,6 +76,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "e-payment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子支付"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/iː ˈpeɪmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "each": {
     "meanings": [
@@ -295,6 +339,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "early on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在早期；从事"
+        },
+        "sentences": [
+          {
+            "en": "I knew early on that I wanted to be a teacher.",
+            "role": "basic",
+            "zh": "我很早就知道我想成为一名教师。"
+          },
+          {
+            "en": "She realized early on that she had made a mistake.",
+            "role": "ext",
+            "zh": "她很早就意识到自己犯了一个错误。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɜːli ɒn/",
+      "us": "/ˈɜːrli ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "earn": {
     "meanings": [
       {
@@ -319,12 +391,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɜːrn/"
+      "uk": "/ɜːn/",
+      "us": "/ɜːrn/"
     },
     "topic": "work",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "earn a living": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谋生；谋生：为了食物、衣物等生活必需品而赚钱"
+        },
+        "sentences": [
+          {
+            "en": "Many people earn a living by working in factories.",
+            "role": "basic",
+            "zh": "许多人通过在工厂工作来谋生。"
+          },
+          {
+            "en": "He tries his best to earn a living as an artist.",
+            "role": "ext",
+            "zh": "他尽最大努力以艺术家的身份谋生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɜːn ə ˈlɪvɪŋ/",
+      "us": "/ɜːrn ə ˈlɪvɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "earnest": {
     "meanings": [
@@ -507,7 +608,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɜːθ/"
+      "uk": "/ɜːθ/",
+      "us": "/ɜːrθ/"
     },
     "topic": "nature",
     "level": "A2",
@@ -714,6 +816,21 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "east african rift valley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东非大裂谷"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈiːst ˈæfrɪkən ˈrɪft ˈvæli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "easter": {
     "meanings": [
@@ -1029,6 +1146,33 @@
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
   },
+  "eat out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在外面吃"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to cook today. Let's eat out.",
+            "role": "basic",
+            "zh": "我今天不想做饭。咱们出去吃吧。"
+          },
+          {
+            "en": "They often eat out on weekends.",
+            "role": "ext",
+            "zh": "他们经常在周末出去吃饭。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/iːt aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "eat the cake": {
     "meanings": [
       {
@@ -1039,6 +1183,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/iːt ðə keɪk/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -1221,7 +1368,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˌkliːziˈæstɪkl/"
+      "uk": "/ɪˌkli:ziˈæstɪkl/",
+      "us": "/ɪˌkliziˈæstɪkəl/"
     },
     "topic": "society",
     "level": "C1",
@@ -1641,6 +1789,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "ecuador": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厄瓜多尔；厄瓜多尔（位于拉丁美洲）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Ecuador one day.",
+            "role": "basic",
+            "zh": "我想有一天去厄瓜多尔游玩。"
+          },
+          {
+            "en": "My friend is from Ecuador.",
+            "role": "ext",
+            "zh": "我的朋友来自厄瓜多尔。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈekwədɔː(r)/",
+      "us": "/ˈekwədɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "eddy": {
     "meanings": [
       {
@@ -1937,6 +2113,60 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "edmonds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃德蒙斯（城市名）；埃德蒙兹（姓氏）"
+        },
+        "sentences": [
+          {
+            "en": "I met Edmonds at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园遇到了埃德蒙兹。"
+          },
+          {
+            "en": "Edmonds is a very nice person.",
+            "role": "ext",
+            "zh": "埃德蒙兹是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈedməndz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "edmonton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃德蒙顿（加拿大西南部城市）"
+        },
+        "sentences": [
+          {
+            "en": "I'm from Edmonton.",
+            "role": "basic",
+            "zh": "我来自埃德蒙顿。"
+          },
+          {
+            "en": "He wants to go to Edmonton.",
+            "role": "ext",
+            "zh": "他想去埃德蒙顿。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈedməntən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "educate": {
     "meanings": [
       {
@@ -2060,6 +2290,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "edward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(人名)爱德华"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɛdwəd/",
+      "us": "/ˈɛdwərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "eel": {
     "meanings": [
@@ -2589,6 +2835,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "eiffel tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃菲尔铁塔；艾菲尔铁塔（位于巴黎塞纳河南岸）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Eiffel Tower.",
+            "role": "basic",
+            "zh": "我真的很想去参观埃菲尔铁塔。"
+          },
+          {
+            "en": "The Eiffel Tower is very famous.",
+            "role": "ext",
+            "zh": "埃菲尔铁塔非常著名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈaɪfəl ˈtaʊə(r)/",
+      "us": "/ˈaɪfəl ˈtaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "eight": {
     "meanings": [
       {
@@ -3012,7 +3286,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈleɪtɪd/"
+      "uk": "/iˈleɪtɪd/",
+      "us": "/ɪˈletɪd/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -3281,7 +3556,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈlektərət/"
+      "uk": "/ɪ'lektərət/",
+      "us": "/iˈlektərɪt/"
     },
     "topic": "government",
     "level": "B2",
@@ -3318,6 +3594,63 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "electric guitar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电吉他；电吉他：一种通过内置或外接的麦克风或拾音器、音频放大器和扬声器来电子放大音色的吉他演奏者可以通过控制音量和共鸣来调节音色"
+        },
+        "sentences": [
+          {
+            "en": "I really want to learn to play the electric guitar.",
+            "role": "basic",
+            "zh": "我真的很想学习弹奏电吉他。"
+          },
+          {
+            "en": "He has a beautiful electric guitar.",
+            "role": "ext",
+            "zh": "他有一把漂亮的电吉他。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪˈlektrɪk ɡɪˈtɑː(r)/",
+      "us": "/ɪˈlektrɪk ɡɪˈtɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "electric shock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "触电；电击",
+          "en": "If you get an electric shock, you get a sudden painful feeling when you touch something which is connected to a supply of electricity."
+        },
+        "sentences": [
+          {
+            "en": "I got a electric shock when I touched the broken wire.",
+            "role": "basic",
+            "zh": "当我触摸到那根断了的电线时，我被电击了一下。"
+          },
+          {
+            "en": "Be careful! You might get a electric shock here.",
+            "role": "ext",
+            "zh": "小心！你在这里可能会遭到电击。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪˌlektrɪk ˈʃɒk/",
+      "us": "/ɪˌlektrɪk ˈʃɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "electrical": {
     "meanings": [
@@ -4150,6 +4483,48 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "elizabeth barrett browning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伊丽莎白·芭蕾特·勃朗宁；伊丽莎白·芭蕾特·布朗宁（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I really like the poems written by Elizabeth Barrett Browning.",
+            "role": "basic",
+            "zh": "我真的很喜欢伊丽莎白·巴雷特·勃朗宁写的诗。"
+          },
+          {
+            "en": "Have you ever read any works of Elizabeth Barrett Browning?",
+            "role": "ext",
+            "zh": "你读过伊丽莎白·巴雷特·勃朗宁的任何作品吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪˈlɪzəbəθ ˈbærət ˈbraʊnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ella": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃拉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈelə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "elliptical": {
     "meanings": [
       {
@@ -4218,7 +4593,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeləkwəns/"
+      "uk": "/'eləkwəns/",
+      "us": "/ˈeləkwəns/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -4310,7 +4686,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈelsweə(r)/"
+      "uk": "/ˌelsˈweə(r)/",
+      "us": "/ˌelsˈwer/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4453,7 +4830,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeməneɪt/"
+      "uk": "/ˈeməneɪt/",
+      "us": "/ˈeməˌneɪt/"
     },
     "topic": "nature",
     "level": "B2",
@@ -4515,7 +4893,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪmˈbæŋkmənt/"
+      "uk": "/ɪmˈbæŋkmənt/",
+      "us": "/emˈbæŋkmənt/"
     },
     "topic": "city",
     "level": "C1",
@@ -4971,7 +5350,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌembriˈɒnɪk/"
+      "uk": "/ˌembriˈɒnɪk/",
+      "us": "/ˌembriˈɑːnɪk/"
     },
     "topic": "science",
     "level": "B2",
@@ -5002,7 +5382,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈmɜːdʒ/"
+      "uk": "/ɪˈmɜːdʒ/",
+      "us": "/ɪˈmɜːrdʒ/"
     },
     "topic": "nature",
     "level": "B2",
@@ -5257,6 +5638,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "emma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃玛"
+        },
+        "sentences": [
+          {
+            "en": "I met Emma yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇见了艾玛。"
+          },
+          {
+            "en": "Emma is a very kind girl.",
+            "role": "ext",
+            "zh": "艾玛是一个非常善良的女孩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈemə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "emotion": {
     "meanings": [
       {
@@ -5320,6 +5728,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "emotional intelligence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情商（人际交往和沟通技巧）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/iˈməuʃənl inˈtelidʒəns/",
+      "us": "/ɪˈmoʃənəl ɪnˈtelədʒəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "empathy": {
     "meanings": [
@@ -5926,7 +6350,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈenkleɪv/"
+      "uk": "/ˈenkleɪv/",
+      "us": "/ˈenˌklev, ˈɑn-/"
     },
     "topic": "society",
     "level": "B2",
@@ -6428,7 +6853,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdevər/"
+      "uk": "/ɪnˈdevə(r)/",
+      "us": "/ɪnˈdevər/"
     },
     "topic": "work",
     "level": "C1",
@@ -6552,7 +6978,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdɔːs/"
+      "uk": "/ɪnˈdɔːs/",
+      "us": "/ɪnˈdɔːrs/"
     },
     "topic": "media",
     "level": "B2",
@@ -6811,7 +7238,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈenədʒi/"
+      "uk": "/ˈenədʒi/",
+      "us": "/ˈenərdʒi/"
     },
     "topic": "environment",
     "level": "A2",
@@ -6880,6 +7308,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "engage in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从事于；参加"
+        },
+        "sentences": [
+          {
+            "en": "I don't engage in gossip.",
+            "role": "basic",
+            "zh": "我不参与八卦。"
+          },
+          {
+            "en": "He likes to engage in sports.",
+            "role": "ext",
+            "zh": "他喜欢参加体育运动。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪnˈɡeɪdʒ ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "engaged": {
     "meanings": [
@@ -7372,7 +7827,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈɡʌlf/"
+      "uk": "/ɪnˈgʌlf/",
+      "us": "/enˈɡʌlf/"
     },
     "topic": "environment",
     "level": "C1",
@@ -7483,6 +7939,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɪnˈdʒɔɪ sprɪŋ ˈfestɪv(ə)l/",
+      "us": "/ɪnˈdʒɔɪ sprɪŋ ˈfestəvəl/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -7541,7 +8001,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈdʒɔɪ ðə muːn ənd stɑːrz/"
+      "uk": "/ɪnˈdʒɔɪ ðə muːn ənd stɑːz/",
+      "us": "/ɪnˈdʒɔɪ ðə mun ənd stɑːrz/"
     },
     "topic": "nature",
     "level": "A2",
@@ -7787,7 +8248,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈnɔːməs/"
+      "uk": "/ɪˈnɔːməs/",
+      "us": "/ɪˈnɔːrməs/"
     },
     "topic": "daily",
     "level": "B1",
@@ -8276,7 +8738,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌentəˈteɪn/"
+      "uk": "/ˌentəˈteɪn/",
+      "us": "/ˌentərˈteɪn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -8402,7 +8865,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˌθjuːziˈæstɪk/"
+      "uk": "/ɪnˌθjuːziˈæstɪk/",
+      "us": "/ɪnˌθuːziˈæstɪk/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -8713,7 +9177,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪnˈtrentʃ/"
+      "uk": "/ɪn'trentʃ/",
+      "us": "/enˈtrentʃ/"
     },
     "topic": "society",
     "level": "C1",
@@ -9106,6 +9571,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "envoy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使节；特使",
+          "en": "An envoy is someone who is sent as a representative from one government or political group to another."
+        },
+        "sentences": [
+          {
+            "en": "The envoy is coming to our city.",
+            "role": "basic",
+            "zh": "特使要来我们的城市了。"
+          },
+          {
+            "en": "We met the envoy at the airport.",
+            "role": "ext",
+            "zh": "我们在机场见到了特使。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈenvɔɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "envy": {
     "meanings": [
       {
@@ -9229,6 +9722,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "epidemiology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流行病学；传染病学"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in epidemiology.",
+            "role": "basic",
+            "zh": "我对流行病学感兴趣。"
+          },
+          {
+            "en": "He studies epidemiology.",
+            "role": "ext",
+            "zh": "他研究流行病学。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌepɪˌdiːmiˈɒlədʒi/",
+      "us": "/ˌepɪˌdiːmiˈɑːlədʒi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "episode": {
     "meanings": [
@@ -9388,6 +9909,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "equally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平等地；同样地",
+          "en": "Equally means in sections, amounts, or spaces that are the same size as each other."
+        },
+        "sentences": [
+          {
+            "en": "We should equally share the work.",
+            "role": "basic",
+            "zh": "我们应该平等地分担工作。"
+          },
+          {
+            "en": "They are equally good at painting.",
+            "role": "ext",
+            "zh": "他们在绘画方面同样出色。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈiːkwəli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "equate": {
     "meanings": [
       {
@@ -9482,6 +10031,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "equatorial guinea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赤道几内亚"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌekwəˈtɔːriəl ˈɡɪni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "equilibrium": {
     "meanings": [
       {
@@ -9506,7 +10070,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌiːkwɪˈlɪbriəm/"
+      "uk": "/ˌiːkwɪˈlɪbrɪəm/",
+      "us": "/ˌiːkwəˈlɪbriəm/"
     },
     "topic": "science",
     "level": "C1",
@@ -9599,7 +10164,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈekwɪtəbl/"
+      "uk": "/ˈekwɪtəbl/",
+      "us": "/ˈekwɪtəbəl/"
     },
     "topic": "society",
     "level": "C1",
@@ -9661,7 +10227,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈkwɪvələns/"
+      "uk": "/ɪ'kwɪvələns/",
+      "us": "/ɪˈkwɪvələns/"
     },
     "topic": "education",
     "level": "C1",
@@ -9723,7 +10290,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈkwɪvəkl/"
+      "uk": "/ɪˈkwɪvəkl/",
+      "us": "/ɪˈkwɪvəkəl/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -9847,7 +10415,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈreɪz/"
+      "uk": "/ɪˈreɪz/",
+      "us": "/ɪˈreɪs/"
     },
     "topic": "education",
     "level": "A2",
@@ -9946,6 +10515,133 @@
     "topic": "work",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "eric": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃里克（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Eric at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到埃里克了。"
+          },
+          {
+            "en": "Eric is a very nice guy.",
+            "role": "ext",
+            "zh": "埃里克是个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈerɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eric moussambani": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃里克·穆桑巴尼"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈerɪk muːsæmˈbɑːni/",
+      "us": "/ˈerɪk muːsɑːmˈbɑːni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eric whitacre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃里克·惠塔克；艾力·爱德华·韦塔克：当代美国作曲家、指挥家及合唱指挥"
+        },
+        "sentences": [
+          {
+            "en": "I really like Eric Whitacre's music.",
+            "role": "basic",
+            "zh": "我真的很喜欢埃里克·惠特克的音乐。"
+          },
+          {
+            "en": "Have you heard of Eric Whitacre?",
+            "role": "ext",
+            "zh": "你听说过埃里克·惠特克吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈerɪk ˈwɪtəkə/",
+      "us": "/ˈerɪk ˈwɪtəkər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ernest hemingway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧内斯特·海明威；欧内斯特·海明威（美国作家）"
+        },
+        "sentences": [
+          {
+            "en": "I really like Ernest Hemingway's writing style.",
+            "role": "basic",
+            "zh": "我真的很喜欢欧内斯特·海明威的写作风格。"
+          },
+          {
+            "en": "Ernest Hemingway is a famous American writer.",
+            "role": "ext",
+            "zh": "欧内斯特·海明威是一位著名的美国作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɜːnɪst ˈhemɪŋweɪ/",
+      "us": "/ˈɜːrnɪst ˈhemɪŋˌweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ernest shackleton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧内斯特·沙克尔顿"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Ernest Shackleton last week.",
+            "role": "basic",
+            "zh": "我上周读了一本关于欧内斯特·沙克尔顿的书。"
+          },
+          {
+            "en": "Ernest Shackleton was a very brave explorer.",
+            "role": "ext",
+            "zh": "欧内斯特·沙克尔顿是一位非常勇敢的探险家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɜːnɪst ˈʃak(ə)lt(ə)n/",
+      "us": "/ˈɜːrnɪst ˈʃakəltən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "erode": {
     "meanings": [
@@ -10503,7 +11199,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeseɪɪst/"
+      "uk": "/ˈeseɪɪst/",
+      "us": "/ˈesˌeɪst/"
     },
     "topic": "arts",
     "level": "C1",
@@ -10695,6 +11392,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "estate agent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "房地产经纪人；房地产经纪人：负责买卖或管理房地产的专业人士",
+          "en": "An estate agent is someone who works for a company that sells houses and land for people."
+        },
+        "sentences": [
+          {
+            "en": "I'm thinking of calling an estate agent to sell my house.",
+            "role": "basic",
+            "zh": "我正在考虑打电话给一个房地产经纪人来卖我的房子。"
+          },
+          {
+            "en": "The estate agent showed us around the flat yesterday.",
+            "role": "ext",
+            "zh": "房地产经纪人昨天带我们看了公寓。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɪˈsteɪt eɪdʒənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "esteem": {
     "meanings": [
       {
@@ -10843,11 +11568,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈestʃuəri/"
+      "uk": "/ˈestʃuəri/",
+      "us": "/ˈestʃueri/"
     },
     "topic": "nature",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "etc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诸如此类；等等"
+        },
+        "sentences": [
+          {
+            "en": "I like fruits, such as apples, bananas, etc.",
+            "role": "basic",
+            "zh": "我喜欢水果，比如苹果、香蕉等等。"
+          },
+          {
+            "en": "There are many colors, like red, blue, green, etc.",
+            "role": "ext",
+            "zh": "有很多颜色，像红色、蓝色、绿色等等。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌet ˈsetərə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "eternal": {
     "meanings": [
@@ -10873,7 +11626,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪtˈɜːnəl/"
+      "uk": "/ɪˈtɜːn(ə)l/",
+      "us": "/ɪˈtɜːrn(ə)l/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -11398,7 +12152,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌiːvænˈdʒelɪkl/"
+      "uk": "/ˌi:vænˈdʒelɪkl/",
+      "us": "/ˌivænˈdʒelɪkəl, ˌevən-/"
     },
     "topic": "society",
     "level": "B2",
@@ -11460,7 +12215,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪˈveɪʒn/"
+      "uk": "/ɪˈveɪʒn/",
+      "us": "/ɪˈveʒən/"
     },
     "topic": "society",
     "level": "B2",
@@ -11560,6 +12316,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "even if / though": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即使；虽然"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈiːvən ɪf ðəʊ/",
+      "us": "/ˈiːvən ɪf ðoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "even though": {
     "meanings": [
       {
@@ -11584,7 +12356,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌiːvn ˈðəʊ/"
+      "uk": "/ˈiːv(ə)n ðəʊ/",
+      "us": "/ˈiːv(ə)n ðoʊ/"
     },
     "topic": "thinking",
     "level": "B1",
@@ -11776,6 +12549,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "ever since": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自从；自…以后"
+        },
+        "sentences": [
+          {
+            "en": "I have been interested in music ever since I was a child.",
+            "role": "basic",
+            "zh": "我从小就对音乐感兴趣。"
+          },
+          {
+            "en": "She has been afraid of dogs ever since she was bitten by one.",
+            "role": "ext",
+            "zh": "自从她被一只狗咬过之后就一直害怕狗。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈevə sɪns/",
+      "us": "/ˈevər sɪns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "everlasting": {
     "meanings": [
       {
@@ -11838,6 +12639,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "every day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每天"
+        },
+        "sentences": [
+          {
+            "en": "I drink a glass of milk every day.",
+            "role": "basic",
+            "zh": "我每天喝一杯牛奶。"
+          },
+          {
+            "en": "He goes for a walk every day.",
+            "role": "ext",
+            "zh": "他每天去散步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈevri deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "everybody": {
     "meanings": [
@@ -12332,7 +13160,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪɡˈzæsəbeɪt/"
+      "uk": "/ɪɡˈzæsəbeɪt/",
+      "us": "/ɪɡˈzæsərbeɪt/"
     },
     "topic": "society",
     "level": "C1",
@@ -12733,7 +13562,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪɡˈzæspəreɪt/"
+      "uk": "/ɪɡˈzɑːspəreɪt/",
+      "us": "/ɪɡˈzæspəreɪt/"
     },
     "topic": "emotion",
     "level": "C1",
@@ -12956,6 +13786,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "except for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "除......以外"
+        },
+        "sentences": [
+          {
+            "en": "The party was great except for the music.",
+            "role": "basic",
+            "zh": "除了音乐之外，这个派对很棒。"
+          },
+          {
+            "en": "I like all the fruits except for bananas.",
+            "role": "ext",
+            "zh": "除了香蕉之外，我喜欢所有的水果。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪkˈsept fɔː(r)/",
+      "us": "/ɪkˈsept fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "exception": {
     "meanings": [
@@ -13567,7 +14425,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌekskluːˈsɪvəti/"
+      "uk": "/ˌeksklu:ˈsɪvəti/",
+      "us": "/ˌekskluːˈsɪvəti/"
     },
     "topic": "economy",
     "level": "C1",
@@ -13597,7 +14456,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈekskrɪmənt/"
+      "uk": "/ˈekskrɪmənt/",
+      "us": "/ˈekskrəmənt/"
     },
     "topic": "environment",
     "level": "C2",
@@ -13684,6 +14544,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "excuse me": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对不起；劳驾"
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, where is the nearest supermarket?",
+            "role": "basic",
+            "zh": "打扰一下，最近的超市在哪里？"
+          },
+          {
+            "en": "Excuse me, could you pass the salt?",
+            "role": "ext",
+            "zh": "打扰一下，你能递给我盐吗？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪksˈkjuːz miː/",
+      "us": "/ɪkˈskjuːz miː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "execute": {
     "meanings": [
@@ -13926,7 +14814,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeksəsaɪz/"
+      "uk": "/ˈeksəsaɪz/",
+      "us": "/ˈeksərsaɪz/"
     },
     "topic": "health",
     "level": "A1",
@@ -14251,7 +15140,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪɡˈzɔːt/"
+      "uk": "/ɪɡˈzɔːt/",
+      "us": "/ɪɡˈzɔːrt/"
     },
     "topic": "society",
     "level": "C2",
@@ -14374,7 +15264,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌeɡzɪˈstenʃəl/"
+      "uk": "/ˌegzɪˈstenʃəl/",
+      "us": "/ˌeɡzɪˈstenʃəl, ˌeksɪ-/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -14472,6 +15363,23 @@
     "topic": "society",
     "level": "C2",
     "origin": "word-atlas"
+  },
+  "exoplanet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "系外行星"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈeksəʊplænɪt/",
+      "us": "/ˈeksoʊplænɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "exorbitant": {
     "meanings": [
@@ -14793,7 +15701,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˈspiːdiənt/"
+      "uk": "/ɪkˈspi:diənt/",
+      "us": "/ɪkˈspidiənt/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -14917,7 +15826,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˈspendɪtʃə/"
+      "uk": "/ɪkˈspendɪtʃə(r)/",
+      "us": "/ɪkˈspendɪtʃər/"
     },
     "topic": "economy",
     "level": "C1",
@@ -15166,7 +16076,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˌsperɪˈmentəli/"
+      "uk": "/ɪkˌsperɪ'mentəlɪ/",
+      "us": "/ɪkˌsperəˈmentl/"
     },
     "topic": "science",
     "level": "B2",
@@ -15258,7 +16169,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌekspɜːˈtiːz/"
+      "uk": "/ˌekspɜːˈtiːz/",
+      "us": "/ˌekspɜːrˈtiːz/"
     },
     "topic": "work",
     "level": "B2",
@@ -15475,7 +16387,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˈsplɪkəbl/"
+      "uk": "/ɪkˈsplɪkəbl/",
+      "us": "/ˈeksplɪkəbəl/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -15818,7 +16731,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˈspəʊnənt/"
+      "uk": "/ɪkˈspəʊnənt/",
+      "us": "/ɪkˈspoʊnənt/"
     },
     "topic": "education",
     "level": "B2",
@@ -16146,7 +17060,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪkˈspʌlʃən/"
+      "uk": "/ɪk'spʌlʃən/",
+      "us": "/ɪkˈspʌlʃən/"
     },
     "topic": "education",
     "level": "C1",
@@ -16494,6 +17409,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "extinguisher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熄灭者；灭火器",
+          "en": "An extinguisher is the same as a fire extinguisher."
+        },
+        "sentences": [
+          {
+            "en": "We should have a extinguisher in the building.",
+            "role": "basic",
+            "zh": "我们的大楼里应该有一个灭火器。"
+          },
+          {
+            "en": "I need to buy a new extinguisher.",
+            "role": "ext",
+            "zh": "我需要买一个新的灭火器。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɪkˈstɪŋɡwɪʃə(r)/",
+      "us": "/ɪkˈstɪŋɡwɪʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "extol": {
     "meanings": [
       {
@@ -16556,6 +17500,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "extra-curricular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课外的"
+        },
+        "sentences": [
+          {
+            "en": "I joined extra - curricular activities like the football club.",
+            "role": "basic",
+            "zh": "我参加了像足球俱乐部这样的课外活动。"
+          },
+          {
+            "en": "Extra - curricular reading can expand our knowledge.",
+            "role": "ext",
+            "zh": "课外阅读能够扩展我们的知识。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈekstrə kəˈrɪkjʊlə/",
+      "us": "/ˈekstrə kəˈrɪkjələr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "extract": {
     "meanings": [
@@ -16674,7 +17646,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈekstrədaɪt/"
+      "uk": "/'ekstrədaɪt/",
+      "us": "/ˈekstrəˌdaɪt/"
     },
     "topic": "government",
     "level": "C1",
@@ -16973,7 +17946,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɪɡˈzʌlt/"
+      "uk": "/ɪgˈzʌlt/",
+      "us": "/ɪɡˈzʌlt/"
     },
     "topic": "emotion",
     "level": "B2",

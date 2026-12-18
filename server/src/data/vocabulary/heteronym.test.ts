@@ -102,8 +102,8 @@ describe('month content coverage', () => {
 
   it('covers all 12 months in the main month-teaching books', () => {
     const monthBooks = [
-      'jt-g6a',
-      'pep-g5b-legacy',
+      'jt-g6a-2027',
+      'pep-g5b-2027',
       'zhiyu-a1',
       'mse-ket',
       'mse-pet',

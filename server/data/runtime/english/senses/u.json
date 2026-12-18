@@ -210,7 +210,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌltɪˈmeɪtəm/"
+      "uk": "/ˌʌltɪˈmeɪtəm/",
+      "us": "/ˌʌltəˈmeitəm, -ˈmɑ-/"
     },
     "topic": "society",
     "level": "C1",
@@ -271,7 +272,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʌltrəsaʊnd/"
+      "uk": "/ˈʌltrəsaʊnd/",
+      "us": "/ˈʌltrəˌsaʊnd/"
     },
     "topic": "health",
     "level": "B2",
@@ -550,7 +552,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈbeərəbl/"
+      "uk": "/ʌnˈbeərəb(ə)l/",
+      "us": "/ʌnˈberəb(ə)l/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -835,6 +838,42 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "uncommon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不常有的；罕见的",
+          "en": "If you describe something as uncommon, you mean that it does not happen often or is not often seen."
+        },
+        "sentences": [
+          {
+            "en": "It's uncommon to see him here.",
+            "role": "basic",
+            "zh": "在这里见到他是不常见的。"
+          },
+          {
+            "en": "This kind of bird is uncommon in this area.",
+            "role": "ext",
+            "zh": "这种鸟在这个地区不常见。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "异乎寻常地"
+        },
+        "sentences": [],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʌnˈkɒmən/",
+      "us": "/ʌnˈkɑːmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "unconditional": {
     "meanings": [
       {
@@ -1024,6 +1063,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "under pressure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在压力之下；被压力紧迫：处于紧张或焦虑状态"
+        },
+        "sentences": [
+          {
+            "en": "I'm under pressure to finish this project on time.",
+            "role": "basic",
+            "zh": "我面临按时完成这个项目的压力。"
+          },
+          {
+            "en": "He is always under pressure at work.",
+            "role": "ext",
+            "zh": "他在工作时总是有压力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʌndə ˈpreʃə(r)/",
+      "us": "/ˈʌndər ˈpreʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "undercover": {
     "meanings": [
       {
@@ -1080,7 +1147,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈkʌt/"
+      "uk": "/ˌʌndəˈkʌt/",
+      "us": "/ˌʌndərˈkʌt/"
     },
     "topic": "economy",
     "level": "B2",
@@ -1237,7 +1305,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈɡraʊnd/"
+      "uk": "/ˌʌndəˈɡraʊnd/",
+      "us": "/ˌʌndərˈɡraʊnd/"
     },
     "topic": "city",
     "level": "A2",
@@ -1268,7 +1337,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈlaɪn/"
+      "uk": "/ˌʌndəˈlaɪn/",
+      "us": "/ˌʌndərˈlaɪn/"
     },
     "topic": "education",
     "level": "B1",
@@ -1299,7 +1369,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈlaɪɪŋ/"
+      "uk": "/ˌʌndəˈlaɪɪŋ/",
+      "us": "/ˌʌndərˈlaɪɪŋ/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -1330,7 +1401,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈmaɪn/"
+      "uk": "/ˌʌndəˈmaɪn/",
+      "us": "/ˌʌndərˈmaɪn/"
     },
     "topic": "society",
     "level": "C1",
@@ -1361,7 +1433,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈniːθ/"
+      "uk": "/ˌʌndəˈniːθ/",
+      "us": "/ˌʌndərˈniːθ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -1423,7 +1496,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈpɪn/"
+      "uk": "/ˌʌndəˈpɪn/",
+      "us": "/ˌʌndərˈpɪn/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -1515,7 +1589,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈsiː/"
+      "uk": "/ˈʌndəsiː/",
+      "us": "/ˈʌndərsiː/"
     },
     "topic": "technology",
     "level": "B2",
@@ -1545,7 +1620,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈstænd/"
+      "uk": "/ˌʌndəˈstænd/",
+      "us": "/ˌʌndərˈstænd/"
     },
     "topic": "thinking",
     "level": "A1",
@@ -1595,7 +1671,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈstændɪŋ/"
+      "uk": "/ˌʌndəˈstændɪŋ/",
+      "us": "/ˌʌndərˈstændɪŋ/"
     },
     "topic": "thinking",
     "level": "B1",
@@ -1626,7 +1703,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈteɪk/"
+      "uk": "/ˌʌndəˈteɪk/",
+      "us": "/ˌʌndərˈteɪk/"
     },
     "topic": "work",
     "level": "B2",
@@ -1657,7 +1735,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈteɪkɪŋ/"
+      "uk": "/ˌʌndəˈteɪkɪŋ/",
+      "us": "/ˌʌndərˈteɪkɪŋ/"
     },
     "topic": "work",
     "level": "C1",
@@ -1770,7 +1849,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌndəˈweɪ/"
+      "uk": "/ˌʌndəˈweɪ/",
+      "us": "/ˌʌndərˈweɪ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -2056,6 +2136,35 @@
     "level": "C2",
     "origin": "word-atlas"
   },
+  "unearth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掘出；挖掘",
+          "en": "If someone unearths facts or evidence about something bad, they discover them with difficulty, usually because they were being kept secret or were being lied about."
+        },
+        "sentences": [
+          {
+            "en": "I hope to unearth some interesting facts from this old book.",
+            "role": "basic",
+            "zh": "我希望从这本旧书中发掘一些有趣的事实。"
+          },
+          {
+            "en": "They will unearth the buried treasure tomorrow.",
+            "role": "ext",
+            "zh": "他们明天将挖掘出被埋藏的宝藏。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʌnˈɜːθ/",
+      "us": "/ʌnˈɜːrθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "uneasy": {
     "meanings": [
       {
@@ -2148,6 +2257,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "unesco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合国教科文组织(United Nations Educational；Scientific",
+          "en": "United Nations Educational，Scientific，and Cultural Organization"
+        },
+        "sentences": [
+          {
+            "en": "I heard that UNESCO is doing a lot to protect cultural heritage.",
+            "role": "basic",
+            "zh": "我听说联合国教科文组织（UNESCO）在保护文化遗产方面做了很多工作。"
+          },
+          {
+            "en": "UNESCO promotes education in many parts of the world.",
+            "role": "ext",
+            "zh": "联合国教科文组织（UNESCO）在世界许多地方促进教育发展。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/juːˈneskəʊ/",
+      "us": "/juːˈneskoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "unethical": {
     "meanings": [
@@ -2424,7 +2562,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌnfəˈɡetəbl/"
+      "uk": "/ˌʌnfəˈɡetəb(ə)l/",
+      "us": "/ˌʌnfərˈɡetəb(ə)l/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -2455,7 +2594,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌnfəˈɡɪvɪŋ/"
+      "uk": "/ˌʌnfəˈɡɪvɪŋ/",
+      "us": "/ˌʌnfərˈɡɪvɪŋ/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -2486,7 +2626,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈfɔːtʃənət/"
+      "uk": "/ʌnˈfɔːtʃənət/",
+      "us": "/ʌnˈfɔːrtʃənət/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -2517,7 +2658,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈfɔːtʃənətli/"
+      "uk": "/ʌnˈfɔːtʃənətli/",
+      "us": "/ʌnˈfɔːrtʃənətli/"
     },
     "topic": "daily",
     "level": "A2",
@@ -2609,7 +2751,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈɡreɪtfl/"
+      "uk": "/ʌnˈgreɪtfl/",
+      "us": "/ʌnˈɡretfəl/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -2709,6 +2852,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "unicef": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合国儿童基金会；“United Nations International Children's Emergency Fund”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "I support UNICEF because it helps a lot of children.",
+            "role": "basic",
+            "zh": "我支持联合国儿童基金会，因为它帮助了很多儿童。"
+          },
+          {
+            "en": "UNICEF does great work in protecting children's rights.",
+            "role": "ext",
+            "zh": "联合国儿童基金会在保护儿童权利方面做了很棒的工作。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈjuːnɪsef/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "unified": {
     "meanings": [
       {
@@ -2733,7 +2903,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈjuːnɪfaɪd/"
+      "uk": "/'ju:nɪfaɪd/",
+      "us": "/'junɪfaɪd/"
     },
     "topic": "society",
     "level": "B2",
@@ -2764,7 +2935,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈjuːnɪfɔːm/"
+      "uk": "/ˈjuːnɪfɔːm/",
+      "us": "/ˈjuːnɪfɔːrm/"
     },
     "topic": "daily",
     "level": "A2",
@@ -3013,7 +3185,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈɪntrəstɪd/"
+      "uk": "/ʌnˈɪntrəstɪd/",
+      "us": "/ʌnˈɪntrɪstɪd/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -3044,7 +3217,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈɪntrəstɪŋ/"
+      "uk": "/ʌnˈɪntrəstɪŋ/",
+      "us": "/ʌnˈɪntrɪstɪŋ/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -3290,7 +3464,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌjuːnɪˈvɜːsəl/"
+      "uk": "/ˌjuːnɪˈvɜːs(ə)l/",
+      "us": "/ˌjuːnɪˈvɜːrs(ə)l/"
     },
     "topic": "society",
     "level": "B2",
@@ -3758,7 +3933,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈnesəsəri/"
+      "uk": "/ʌnˈnesəsəri/",
+      "us": "/ʌnˈnesəseri/"
     },
     "topic": "daily",
     "level": "B1",
@@ -3858,6 +4034,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "unplug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拔去（电源）插头；拔掉……的电源插头",
+          "en": "If you unplug an electrical device or telephone, you pull a wire out of a socket so that it stops working."
+        },
+        "sentences": [
+          {
+            "en": "You should unplug the charger when it's not in use.",
+            "role": "basic",
+            "zh": "当充电器不使用时，你应该拔掉它。"
+          },
+          {
+            "en": "Remember to unplug the TV before you go to bed.",
+            "role": "ext",
+            "zh": "睡觉之前记得拔掉电视（电源）。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌʌnˈplʌɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "unprecedented": {
     "meanings": [
       {
@@ -3944,7 +4148,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈrævl/"
+      "uk": "/ʌnˈrævl/",
+      "us": "/ʌnˈrævəl/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -4437,7 +4642,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌnˈtriːtɪd/"
+      "uk": "/ˌʌnˈtri:tɪd/",
+      "us": "/ˌʌnˈtriːtɪd/"
     },
     "topic": "health",
     "level": "B1",
@@ -4529,7 +4735,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌnˈjuːʒuəl/"
+      "uk": "/ʌnˈjuːʒʊəl/",
+      "us": "/ʌnˈjuːʒuːəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -4690,6 +4897,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "up to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "达到（某数量、程度等），至多有"
+        },
+        "sentences": [
+          {
+            "en": "I can't up to this task. It's too difficult.",
+            "role": "basic",
+            "zh": "我无法胜任这项任务。它太难了。"
+          },
+          {
+            "en": "He doesn't up to his promises.",
+            "role": "ext",
+            "zh": "他不履行他的承诺。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʌp ˈtəʊ/",
+      "us": "/ʌp ˈtuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "up-to-date": {
     "meanings": [
       {
@@ -4714,7 +4949,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌp tə ˈdeɪt/"
+      "uk": "/ˈʌptəˈdeɪt/",
+      "us": "/ˌʌptəˈdeɪt/"
     },
     "topic": "technology",
     "level": "B1",
@@ -4744,7 +4980,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʌpbiːt/"
+      "uk": "/ˈʌpbi:t/",
+      "us": "/ˈʌpˌbit/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -4899,7 +5136,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ʌpˈhiːvl/"
+      "uk": "/ʌpˈhi:vl/",
+      "us": "/ʌpˈhivəl/"
     },
     "topic": "society",
     "level": "B2",
@@ -5018,7 +5256,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈʌplɪft/"
+      "uk": "/ˈʌplɪft/",
+      "us": "/ʌpˈlɪft/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -5121,6 +5360,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "upper-class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上流社会的；中学三四年级的"
+        },
+        "sentences": [
+          {
+            "en": "The upper - class often have luxurious lifestyles.",
+            "role": "basic",
+            "zh": "上层阶级通常有着奢华的生活方式。"
+          },
+          {
+            "en": "I heard that the upper - class like to attend exclusive parties.",
+            "role": "ext",
+            "zh": "我听说上层阶级喜欢参加独家聚会。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "上层社会"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʌpəklɑːs/",
+      "us": "/ˈʌpərklɑːs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "upright": {
     "meanings": [
       {
@@ -5214,6 +5488,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "ups and downs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉浮；兴衰"
+        },
+        "sentences": [
+          {
+            "en": "Life has its ups and downs.",
+            "role": "basic",
+            "zh": "生活有起有伏。"
+          },
+          {
+            "en": "Every relationship goes through ups and downs.",
+            "role": "ext",
+            "zh": "每段关系都会经历起伏。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ʌps ænd daʊnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "upset": {
     "meanings": [
@@ -5333,7 +5634,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌʌpsaɪd ˈdaʊn/"
+      "uk": "/ˈʌpˌsaɪd daʊn/",
+      "us": "/ˈʌpˌsaɪdˈdaʊn/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5521,7 +5823,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɜːˈbeɪn/"
+      "uk": "/ɜːˈbeɪn/",
+      "us": "/ɜːrˈbeɪn/"
     },
     "topic": "society",
     "level": "C2",
@@ -5582,7 +5885,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɜːdʒ/"
+      "uk": "/ɜːdʒ/",
+      "us": "/ɜːrdʒ/"
     },
     "topic": "society",
     "level": "B2",
@@ -5613,7 +5917,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɜːdʒənt/"
+      "uk": "/ˈɜːdʒənt/",
+      "us": "/ˈɜːrdʒənt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5800,6 +6105,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "usain bolt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤塞恩·博尔特"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌjuːseɪn ˈbəʊlt/",
+      "us": "/ˌjuːseɪn ˈboʊlt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "use": {
     "meanings": [
@@ -6044,7 +6365,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈjuːʒuəl/"
+      "uk": "/ˈjuːʒʊəl/",
+      "us": "/ˈjuːʒuəl/"
     },
     "topic": "daily",
     "level": "A2",
@@ -6075,7 +6397,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈjuːʒuəli/"
+      "uk": "/ˈjuːʒʊəli/",
+      "us": "/ˈjuːʒuəli/"
     },
     "topic": "daily",
     "level": "A2",

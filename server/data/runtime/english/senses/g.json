@@ -85,6 +85,42 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "gala": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节日；祝贺",
+          "en": "A gala is a special public celebration, entertainment, performance, or festival."
+        },
+        "sentences": [
+          {
+            "en": "I'm going to a gala tonight.",
+            "role": "basic",
+            "zh": "我今晚要去参加一个盛会。"
+          },
+          {
+            "en": "The gala was really fun.",
+            "role": "ext",
+            "zh": "那个盛会真的很有趣。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "节日的；欢庆的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡɑːlə/",
+      "us": "/ˈɡeɪlə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "galaxy": {
     "meanings": [
       {
@@ -258,7 +294,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡæli/"
+      "uk": "/ˈgæli/",
+      "us": "/ˈɡæli/"
     },
     "topic": "travel",
     "level": "B1",
@@ -413,7 +450,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡæmblɪŋ/"
+      "uk": "/ˈgæmblɪŋ/",
+      "us": "/'ɡæmblɪŋ/"
     },
     "topic": "society",
     "level": "B1",
@@ -628,7 +666,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡeɪp/"
+      "uk": "/geɪp/",
+      "us": "/ɡep, ɡæp/"
     },
     "topic": "nature",
     "level": "B1",
@@ -787,7 +826,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡɑːdənɪŋ/"
+      "uk": "/ˈɡɑːdnɪŋ/",
+      "us": "/ˈɡɑːrdnɪŋ/"
     },
     "topic": "nature",
     "level": "A2",
@@ -850,7 +890,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡɑːlɪk/"
+      "uk": "/ˈɡɑːlɪk/",
+      "us": "/ˈɡɑːrlɪk/"
     },
     "topic": "daily",
     "level": "A2",
@@ -945,7 +986,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡærɪsn/"
+      "uk": "/ˈgærɪsn/",
+      "us": "/ˈɡærɪsən/"
     },
     "topic": "society",
     "level": "B2",
@@ -1037,7 +1079,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡæsiəs/"
+      "uk": "/ˈɡæsɪəs/",
+      "us": "/ˈɡæsiəs/"
     },
     "topic": "science",
     "level": "B2",
@@ -1583,7 +1626,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdʒiːniˈælədʒi/"
+      "uk": "/ˌdʒi:niˈælədʒi/",
+      "us": "/ˌdʒiniˈɑlədʒi, -ˈæl-, ˌdʒeni-/"
     },
     "topic": "history",
     "level": "B2",
@@ -1645,7 +1689,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdʒenrəlaɪˈzeɪʃən/"
+      "uk": "/ˌdʒenrəlaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌdʒenrələˈzeɪʃ(ə)n/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -1712,6 +1757,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "generally speaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一般而言；一般来说：用于表示一个陈述描述了一个与群体中的所有人或事物相关的普遍感觉或意见"
+        },
+        "sentences": [
+          {
+            "en": "Well, generally speaking, I like to stay at home on weekends.",
+            "role": "basic",
+            "zh": "嗯，一般来说，我周末喜欢待在家里。"
+          },
+          {
+            "en": "Generally speaking, he is a very kind person.",
+            "role": "ext",
+            "zh": "一般而言，他是一个非常善良的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒenrəli ˈspiːkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "generate": {
     "meanings": [
@@ -2212,6 +2284,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "gentlemen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绅士；先生"
+        },
+        "sentences": [
+          {
+            "en": "Good evening, gentlemen. How are you today?",
+            "role": "basic",
+            "zh": "晚上好，先生们。你们今天过得怎么样？"
+          },
+          {
+            "en": "Gentlemen, please take your seats.",
+            "role": "ext",
+            "zh": "先生们，请就座。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒent(ə)lmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "gently": {
     "meanings": [
       {
@@ -2360,7 +2459,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdʒiːəˈɡræfɪk/"
+      "uk": "/ˌdʒɪəˈɡræfɪk/",
+      "us": "/ˌdʒiəˈɡræfɪk/"
     },
     "topic": "nature",
     "level": "B1",
@@ -2484,7 +2584,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdʒiːəˈmetrɪkl/"
+      "uk": "/ˌdʒiːəˈmetrɪk(ə)l/",
+      "us": "/dʒɪəˈmetrɪk(ə)l/"
     },
     "topic": "education",
     "level": "B2",
@@ -2521,6 +2622,50 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "george mallory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乔治·马洛里"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒɔːdʒ ˈmæləri/",
+      "us": "/ˈdʒɔːrdʒ ˈmæləri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "geothermal park": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地热公园"
+        },
+        "sentences": [
+          {
+            "en": "I went to the geothermal park last weekend.",
+            "role": "basic",
+            "zh": "我上周末去了地热公园。"
+          },
+          {
+            "en": "The geothermal park is a great place to visit.",
+            "role": "ext",
+            "zh": "地热公园是一个游玩的好地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdʒiːəʊˈθɜːm(ə)l pɑːk/",
+      "us": "/ˌdʒiːoʊˈθɜːrm(ə)l pɑːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "germ": {
     "meanings": [
@@ -2700,6 +2845,91 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "get across": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被理解；讲清楚",
+          "en": "When an idea gets across or when you get it across, you succeed in making other people understand it."
+        },
+        "sentences": [
+          {
+            "en": "I find it hard to get across my ideas to him.",
+            "role": "basic",
+            "zh": "我发现很难向他表达我的想法。"
+          },
+          {
+            "en": "How can we get across the river without a bridge?",
+            "role": "ext",
+            "zh": "没有桥我们怎么过河呢？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet əˈkrɒs/",
+      "us": "/ɡet əˈkrɔːs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get along": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相处",
+          "en": "If you get along with someone, you have a friendly relationship with them. You can also say that two people get along."
+        },
+        "sentences": [
+          {
+            "en": "I hope you can get along with your new classmates.",
+            "role": "basic",
+            "zh": "我希望你能和你的新同学们和睦相处。"
+          },
+          {
+            "en": "We should get along well at the party.",
+            "role": "ext",
+            "zh": "我们在聚会上应该好好相处。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet əˈlɒŋ/",
+      "us": "/ɡet əˈlɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get dressed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿上衣服"
+        },
+        "sentences": [
+          {
+            "en": "I need to get dressed quickly for the party.",
+            "role": "basic",
+            "zh": "我需要为了聚会快速穿好衣服。"
+          },
+          {
+            "en": "You should get dressed before breakfast.",
+            "role": "ext",
+            "zh": "你应该在早餐前穿好衣服。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡet drest/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "get in": {
     "meanings": [
       {
@@ -2730,6 +2960,90 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "get into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上车（小轿车）",
+          "en": "If you get into a particular kind of work or activity, you manage to become involved in it."
+        },
+        "sentences": [
+          {
+            "en": "I don't want to get into trouble.",
+            "role": "basic",
+            "zh": "我不想陷入麻烦。"
+          },
+          {
+            "en": "He likes to get into a new field.",
+            "role": "ext",
+            "zh": "他喜欢进入一个新的领域。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡet ˈɪntuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get involved in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涉及；卷入"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to get involved in their argument.",
+            "role": "basic",
+            "zh": "我不想卷入他们的争论。"
+          },
+          {
+            "en": "He likes to get involved in all kinds of community activities.",
+            "role": "ext",
+            "zh": "他喜欢参与各种各样的社区活动。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet ɪnˈvɒlvd ɪn/",
+      "us": "/ɡet ɪnˈvɑːlvd ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get lost": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷路"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to see you here. Get lost!",
+            "role": "basic",
+            "zh": "我不想在这儿看到你。走开！"
+          },
+          {
+            "en": "If you don't stop bothering me, get lost.",
+            "role": "ext",
+            "zh": "如果你不停止打扰我，就滚开。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet lɒst/",
+      "us": "/ɡet lɔːst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "get off": {
     "meanings": [
       {
@@ -2754,7 +3068,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡet ɒf/"
+      "uk": "/ɡet ɒf/",
+      "us": "/ɡet ɔːf/"
     },
     "topic": "daily",
     "level": "A2",
@@ -2784,11 +3099,97 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡet ɒn/"
+      "uk": "/ɡet ɒn/",
+      "us": "/ɡet ɑːn/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "get out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃出去",
+          "en": "If you get out, you leave a place because you want to escape from it, or because you are made to leave it."
+        },
+        "sentences": [
+          {
+            "en": "I want you to get out of my room.",
+            "role": "basic",
+            "zh": "我想要你从我的房间出去。"
+          },
+          {
+            "en": "Please get out and leave me alone.",
+            "role": "ext",
+            "zh": "请出去，别管我。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡet aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克服；恢复",
+          "en": "If you get over an unpleasant or unhappy experience or an illness, you recover from it."
+        },
+        "sentences": [
+          {
+            "en": "I need some time to get over this bad feeling.",
+            "role": "basic",
+            "zh": "我需要一些时间来克服这种不好的感觉。"
+          },
+          {
+            "en": "He will get over his cold soon.",
+            "role": "ext",
+            "zh": "他很快就会从感冒中恢复过来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet ˈəʊvə(r)/",
+      "us": "/ɡet ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get through": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过；",
+          "en": "If you get through a task or an amount of work, especially when it is difficult, you complete it."
+        },
+        "sentences": [
+          {
+            "en": "I hope I can get through this difficult time.",
+            "role": "basic",
+            "zh": "我希望我能熬过这个困难时期。"
+          },
+          {
+            "en": "It's hard to get through the crowded street.",
+            "role": "ext",
+            "zh": "穿过拥挤的街道很难。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡet θruː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "get to": {
     "meanings": [
@@ -2839,6 +3240,61 @@
     "level": "A2",
     "origin": "seed:jt-g4a-2025"
   },
+  "get to know": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认识；了解"
+        },
+        "sentences": [
+          {
+            "en": "I want to get to know my new neighbors.",
+            "role": "basic",
+            "zh": "我想要了解我的新邻居。"
+          },
+          {
+            "en": "It takes time to get to know a person well.",
+            "role": "ext",
+            "zh": "要充分了解一个人是需要时间的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡet tuː nəʊ/",
+      "us": "/ɡet tuː noʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "get to one's feet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "站起来；站起来：从坐或躺的姿势变为站立的姿势"
+        },
+        "sentences": [
+          {
+            "en": "When the teacher came in, he got to his feet quickly.",
+            "role": "basic",
+            "zh": "当老师进来的时候，他迅速站了起来。"
+          },
+          {
+            "en": "He got to his feet to answer the question.",
+            "role": "ext",
+            "zh": "他站起来回答问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡet tuː wʌnz fiːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "get together": {
     "meanings": [
       {
@@ -2863,7 +3319,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡet təˈɡeðə(r)/"
+      "uk": "/ɡet təˈɡeðə(r)/",
+      "us": "/ɡet təˈɡeðər/"
     },
     "topic": "daily",
     "level": "A2",
@@ -2955,6 +3412,34 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "getaway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃走；逃脱",
+          "en": "If someone makes a getaway, they leave a place quickly, especially after committing a crime or when trying to avoid someone."
+        },
+        "sentences": [
+          {
+            "en": "We plan to getaway for the weekend.",
+            "role": "basic",
+            "zh": "我们计划周末去度假。"
+          },
+          {
+            "en": "They always getaway when things get tough.",
+            "role": "ext",
+            "zh": "当事情变得艰难时，他们总是逃离。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɡetəweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "gets": {
     "meanings": [
       {
@@ -2984,6 +3469,61 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g6a"
+  },
+  "geyser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间歇泉；热水炉"
+        },
+        "sentences": [
+          {
+            "en": "I saw a geyser in the park.",
+            "role": "basic",
+            "zh": "我在公园里看到一个间歇泉。"
+          },
+          {
+            "en": "The geyser is very interesting.",
+            "role": "ext",
+            "zh": "这个间歇泉非常有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡiːzə(r)/",
+      "us": "/ˈɡaɪzər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ghana": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加纳；加纳（非洲西部国家）"
+        },
+        "sentences": [
+          {
+            "en": "I have a friend from Ghana.",
+            "role": "basic",
+            "zh": "我有一个来自加纳的朋友。"
+          },
+          {
+            "en": "Ghana is a very beautiful country.",
+            "role": "ext",
+            "zh": "加纳是一个非常美丽的国家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɡɑːnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ghastly": {
     "meanings": [
@@ -3343,6 +3883,66 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "gingerbread house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姜饼屋"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒɪndʒəbred haʊs/",
+      "us": "/ˈdʒɪndʒərbred haʊs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ginkgo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银杏"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡɪŋkəʊ/",
+      "us": "/ˈɡɪŋkoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "giotto di bondone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乔托·迪·邦多纳（意大利画家、雕刻家、建筑师）；乔托（意大利文艺复兴初期的画家和雕塑家）"
+        },
+        "sentences": [
+          {
+            "en": "I really admire Giotto di Bondone.",
+            "role": "basic",
+            "zh": "我真的很钦佩乔托·迪·邦多纳。"
+          },
+          {
+            "en": "Have you seen any works by Giotto di Bondone?",
+            "role": "ext",
+            "zh": "你看过乔托·迪·邦多纳的任何作品吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒɒtəʊ di ˈbɒndən/",
+      "us": "/ˈdʒɑːtoʊ di ˈbɑːndən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "giraffe": {
     "meanings": [
       {
@@ -3480,6 +4080,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɡɪv ə ˈbɜːθdeɪ kɑːd tu jɜːr ˈfrend/",
+      "us": "/ɡɪv ə ˈbɪrθdeɪ kɑːrd tu jər ˈfrend/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3544,6 +4148,51 @@
     "level": "B1",
     "origin": "book:mse-pet"
   },
+  "give it a go": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试一试某事"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡɪv ˈɪt ˈə ˈɡəʊ/",
+      "us": "/ˈɡɪv ˈɪt ˈə ˈɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "give off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出（蒸汽、光等）；发出：指以某种形式散发出来",
+          "en": "If something gives off or gives out a gas, heat, or a smell, it produces it and sends it out into the air."
+        },
+        "sentences": [
+          {
+            "en": "The flowers give off a pleasant smell.",
+            "role": "basic",
+            "zh": "这些花散发出宜人的香气。"
+          },
+          {
+            "en": "The old shoes give off a bad odor.",
+            "role": "ext",
+            "zh": "这双旧鞋散发着难闻的气味。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡɪv ɒf/",
+      "us": "/ɡɪv ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "give out": {
     "meanings": [
       {
@@ -3573,6 +4222,21 @@
     "topic": "daily",
     "level": "B1",
     "origin": "book:mse-pet"
+  },
+  "give sb a lift": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开车顺便送某人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡɪv ˈsʌmbədi ə lɪft/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "give up": {
     "meanings": [
@@ -3628,6 +4292,33 @@
     "level": "B1",
     "origin": "book:mse-pet"
   },
+  "give way to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让路；让步"
+        },
+        "sentences": [
+          {
+            "en": "You should give way to the old lady.",
+            "role": "basic",
+            "zh": "你应该给那位老妇人让路。"
+          },
+          {
+            "en": "We should give way to the ambulance.",
+            "role": "ext",
+            "zh": "我们应该给救护车让道。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡɪv weɪ tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "given": {
     "meanings": [
       {
@@ -3659,6 +4350,34 @@
     "topic": "thinking",
     "level": "B1",
     "origin": "book:cet4"
+  },
+  "giverny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉维尼（法国小镇）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Giverny.",
+            "role": "basic",
+            "zh": "我真的很想去参观吉维尼。"
+          },
+          {
+            "en": "Have you ever been to Giverny?",
+            "role": "ext",
+            "zh": "你去过吉维尼吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ʒɪˈveni/",
+      "us": "/ʒɪveˈni/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "glacier": {
     "meanings": [
@@ -3722,6 +4441,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "gladys claffern": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格拉迪斯·克拉芬；格拉迪斯Claffern"
+        },
+        "sentences": [
+          {
+            "en": "I saw Gladys Claffern at the party yesterday.",
+            "role": "basic",
+            "zh": "我昨天在聚会上看到了格拉迪斯·克拉芬。"
+          },
+          {
+            "en": "Gladys Claffern is a very interesting person.",
+            "role": "ext",
+            "zh": "格拉迪斯·克拉芬是一个非常有趣的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡlædɪs ˈklæfən/",
+      "us": "/ˈɡlædɪs ˈklæfərn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "glamor": {
     "meanings": [
@@ -4162,7 +4909,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡlen/"
+      "uk": "/glen/",
+      "us": "/ɡlen/"
     },
     "topic": "nature",
     "level": "B2",
@@ -4476,7 +5224,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡləʊbl ˈwɔːmɪŋ/"
+      "uk": "/ˌɡləʊb(ə)l ˈwɔːmɪŋ/",
+      "us": "/ˌɡloʊb(ə)l ˈwɔːrmɪŋ/"
     },
     "topic": "environment",
     "level": "B1",
@@ -4506,7 +5255,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡləʊbəlaɪz/"
+      "uk": "/ˈɡləʊbəlaɪz/",
+      "us": "/ˈɡloʊbəlaɪz/"
     },
     "topic": "economy",
     "level": "C1",
@@ -4741,7 +5491,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡlɒs/"
+      "uk": "/ɡlɒs/",
+      "us": "/ɡlɑːs/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5064,12 +5815,86 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡəʊ/"
+      "uk": "/ɡəʊ/",
+      "us": "/ɡoʊ/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "go a long way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮助很大"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡəʊ ə ˈlɒŋ ˈweɪ/",
+      "us": "/ˈɡoʊ ə ˈlɔːŋ ˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go all out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全力以赴；鼓足干劲"
+        },
+        "sentences": [
+          {
+            "en": "We should go all out to win this game.",
+            "role": "basic",
+            "zh": "我们应该全力以赴赢得这场比赛。"
+          },
+          {
+            "en": "They go all out for their dreams.",
+            "role": "ext",
+            "zh": "他们为自己的梦想全力以赴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ ɔːl aʊt/",
+      "us": "/ɡoʊ ɔːl aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走开",
+          "en": "If you go away, you leave a place or a person's company."
+        },
+        "sentences": [
+          {
+            "en": "I'm busy now, go away.",
+            "role": "basic",
+            "zh": "我现在很忙，走开。"
+          },
+          {
+            "en": "You are so annoying, go away please.",
+            "role": "ext",
+            "zh": "你太烦人了，请走开。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ əˈweɪ/",
+      "us": "/ɡoʊ əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "go boating": {
     "meanings": [
@@ -5143,6 +5968,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ daʊn ðɪs striːt/",
+      "us": "/ɡoʊ daʊn ðɪs strit/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -5171,7 +6000,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡəʊ ˈfɪʃɪŋ/"
+      "uk": "/ɡəʊ ˈfɪʃɪŋ/",
+      "us": "/ɡoʊ ˈfɪʃɪŋ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5201,7 +6031,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡəʊ fər ə ˈwɔːk/"
+      "uk": "/ɡəʊ fɔː ə wɔːk/",
+      "us": "/ɡoʊ fɔːr ə wɔːk/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5218,7 +6049,8 @@
     ],
     "status": "pending",
     "phonetic": {
-      "g": "/'haɪkɪŋ/"
+      "uk": "/ɡəʊ ˈhaɪkɪŋ/",
+      "us": "/ɡoʊ ˈhaɪkɪŋ/"
     },
     "topic": "uncategorized",
     "level": "A2",
@@ -5248,7 +6080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡəʊ ˈhəʊm/"
+      "uk": "/ɡəʊ həʊm/",
+      "us": "/ɡoʊ hoʊm/"
     },
     "topic": "daily",
     "level": "A1",
@@ -5284,6 +6117,35 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "go off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爆炸；离去；响起",
+          "en": "If you go off someone or something, you stop liking them."
+        },
+        "sentences": [
+          {
+            "en": "The alarm go off every morning at six.",
+            "role": "basic",
+            "zh": "闹钟每天早上六点响。"
+          },
+          {
+            "en": "When does the bomb go off?",
+            "role": "ext",
+            "zh": "炸弹什么时候爆炸？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ ɒf/",
+      "us": "/ɡoʊ ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "go on": {
     "meanings": [
@@ -5340,7 +6202,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡoʊ ɑːn ə ˈpɪknɪk/"
+      "uk": "/ɡəʊ ɒn ə ˈpɪknɪk/",
+      "us": "/ɡoʊ ɑːn ə ˈpɪknɪk/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5377,6 +6240,33 @@
     "level": "B1",
     "origin": "seed:jt-g6a"
   },
+  "go on an outing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(集体)外出游玩"
+        },
+        "sentences": [
+          {
+            "en": "I want to go on an outing this weekend.",
+            "role": "basic",
+            "zh": "我这个周末想要去郊游。"
+          },
+          {
+            "en": "Let's go on an outing tomorrow.",
+            "role": "ext",
+            "zh": "我们明天去郊游吧。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ ɒn ən ˈaʊtɪŋ/",
+      "us": "/ɡoʊ ɑːn ən ˈaʊtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "go on spring outings": {
     "meanings": [
       {
@@ -5401,7 +6291,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡoʊ ɑːn sprɪŋ ˈaʊtɪŋz/"
+      "uk": "/ɡəʊ ɒn sprɪŋ ˈaʊtɪŋz/",
+      "us": "/ɡoʊ ɑːn spriŋ ˈaʊtɪŋz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -5500,6 +6391,35 @@
     "level": "A2",
     "origin": "seed:jt-g4b"
   },
+  "go through": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经历；仔细检查",
+          "en": "If you go through an experience or a period of time, especially an unpleasant or difficult one, you experience it."
+        },
+        "sentences": [
+          {
+            "en": "I go through this park every day on my way to work.",
+            "role": "basic",
+            "zh": "我每天上班路上都穿过这个公园。"
+          },
+          {
+            "en": "We go through a lot of difficulties in our life.",
+            "role": "ext",
+            "zh": "我们在生活中经历很多困难。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ θruː/",
+      "us": "/ɡoʊ θruː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "go to a summer camp": {
     "meanings": [
       {
@@ -5524,7 +6444,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡoʊ tə ə ˈsʌmər kæmp/"
+      "uk": "/ɡəʊ tuː ə ˈsʌmə kæmp/",
+      "us": "/ɡo tu ə ˈsʌmər kæmp/"
     },
     "topic": "daily",
     "level": "B1",
@@ -5561,6 +6482,18 @@
     "level": "A2",
     "origin": "seed:pep-g4b-2026"
   },
+  "go to for help": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去向……求助"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "go to school": {
     "meanings": [
       {
@@ -5585,7 +6518,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡəʊ tə skuːl/"
+      "uk": "/ɡəʊ tuː skuːl/",
+      "us": "/ɡoʊ tuː skuːl/"
     },
     "topic": "education",
     "level": "A1",
@@ -5615,11 +6549,97 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡoʊ tə ðə biːtʃ/"
+      "uk": "/ɡəʊ tuː ðə biːtʃ/",
+      "us": "/ɡoʊ tuː ðə biːtʃ/"
     },
     "topic": "travel",
     "level": "A2",
     "origin": "seed:jt-g6b"
+  },
+  "go to work": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去上班"
+        },
+        "sentences": [
+          {
+            "en": "I go to work by bus every day.",
+            "role": "basic",
+            "zh": "我每天乘公交车去上班。"
+          },
+          {
+            "en": "He go to work early in the morning.",
+            "role": "ext",
+            "zh": "他一大早就去上班。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ tuː wɜːk/",
+      "us": "/ɡoʊ tuː wɜːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搭配；相配",
+          "en": "If one thing goes with another thing, the two things officially belong together, so that if you get one, you also get the other."
+        },
+        "sentences": [
+          {
+            "en": "I don't know what shoes go with this dress.",
+            "role": "basic",
+            "zh": "我不知道什么鞋子配这条裙子。"
+          },
+          {
+            "en": "What kind of music go with this movie?",
+            "role": "ext",
+            "zh": "什么样的音乐与这部电影相配？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ wɪð/",
+      "us": "/ɡoʊ wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go wrong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出错；发生故障"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid something will go wrong during the performance.",
+            "role": "basic",
+            "zh": "我担心在表演期间会出问题。"
+          },
+          {
+            "en": "If you don't follow the instructions, things may go wrong.",
+            "role": "ext",
+            "zh": "如果你不按照指示做，事情可能会出错。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡəʊ rɒŋ/",
+      "us": "/ɡoʊ rɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "goad": {
     "meanings": [
@@ -5685,7 +6705,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡəʊl/"
+      "uk": "/ɡəʊl/",
+      "us": "/ɡoʊl/"
     },
     "topic": "sport",
     "level": "A2",
@@ -6106,6 +7127,32 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "gongbao chicken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宫保鸡丁"
+        },
+        "sentences": [
+          {
+            "en": "I really like Gongbao chicken.",
+            "role": "basic",
+            "zh": "我真的很喜欢宫保鸡丁。"
+          },
+          {
+            "en": "Gongbao chicken is very delicious.",
+            "role": "ext",
+            "zh": "宫保鸡丁非常美味。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌɡɒŋˈbaʊ ˈtʃɪkɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "good": {
     "meanings": [
       {
@@ -6161,11 +7208,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡʊd ˌɑːftəˈnuːn/"
+      "uk": "/ˌɡʊd ɑːftəˈnuːn/",
+      "us": "/ˌɡʊd æftərˈnuːn/"
     },
     "topic": "daily",
     "level": "A1",
     "origin": "book:mse-ket"
+  },
+  "good at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅长..."
+        },
+        "sentences": [
+          {
+            "en": "I am good at singing.",
+            "role": "basic",
+            "zh": "我擅长唱歌。"
+          },
+          {
+            "en": "He is good at drawing.",
+            "role": "ext",
+            "zh": "他擅长画画。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡʊd æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "good evening": {
     "meanings": [
@@ -6197,6 +7272,34 @@
     "level": "A1",
     "origin": "book:mse-ket"
   },
+  "good idea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好主意"
+        },
+        "sentences": [
+          {
+            "en": "I think good idea.",
+            "role": "basic",
+            "zh": "我认为是个好主意。"
+          },
+          {
+            "en": "That's a good idea.",
+            "role": "ext",
+            "zh": "那是个好主意。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡʊd aɪˈdɪə/",
+      "us": "/ɡʊd aɪˈdiːə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "good job": {
     "meanings": [
       {
@@ -6221,7 +7324,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɡʊd ˈdʒɒb/"
+      "uk": "/ɡʊd dʒɒb/",
+      "us": "/ɡʊd dʒɑːb/"
     },
     "topic": "daily",
     "level": "A2",
@@ -6282,6 +7386,32 @@
     "level": "A1",
     "origin": "book:mse-ket"
   },
+  "good with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵巧的；善于应付……的"
+        },
+        "sentences": [
+          {
+            "en": "I'm good with kids.",
+            "role": "basic",
+            "zh": "我善于和孩子打交道。"
+          },
+          {
+            "en": "He is good with numbers.",
+            "role": "ext",
+            "zh": "他擅长数字方面的事情。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡʊd wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "good-looking": {
     "meanings": [
       {
@@ -6311,6 +7441,34 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "good-tempered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气好的；和蔼的"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is good - tempered.",
+            "role": "basic",
+            "zh": "我的邻居脾气好。"
+          },
+          {
+            "en": "The old man seems good - tempered.",
+            "role": "ext",
+            "zh": "这位老人看起来脾气好。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɡʊd ˈtempəd/",
+      "us": "/ˌɡʊd ˈtempərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "goodbye": {
     "meanings": [
@@ -6467,7 +7625,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡɔːdʒ/"
+      "uk": "/ɡɔːdʒ/",
+      "us": "/ɡɔːrdʒ/"
     },
     "topic": "nature",
     "level": "B2",
@@ -6720,7 +7879,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡʌvənmənt/"
+      "uk": "/ˈɡʌvənmənt/",
+      "us": "/ˈɡʌvərnmənt/"
     },
     "topic": "government",
     "level": "A2",
@@ -7165,6 +8325,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "graffiti": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂画；涂鸦",
+          "en": "Graffiti is words or pictures that are written or drawn in public places, for example on walls or posters."
+        },
+        "sentences": [
+          {
+            "en": "I saw some graffiti on the wall.",
+            "role": "basic",
+            "zh": "我在墙上看到了一些涂鸦。"
+          },
+          {
+            "en": "The graffiti in this alley is really cool.",
+            "role": "ext",
+            "zh": "这个小巷里的涂鸦真的很酷。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "在（某物）上涂写（或涂画）；涂鸦般写字或画画"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡrəˈfiːti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "graft": {
     "meanings": [
       {
@@ -7476,6 +8671,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "grandchildren": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孙子；孙女；外孙；外孙女；“grandchild”的复数"
+        },
+        "sentences": [
+          {
+            "en": "I love my grandchildren.",
+            "role": "basic",
+            "zh": "我爱我的孙子孙女们。"
+          },
+          {
+            "en": "My grandchildren are very cute.",
+            "role": "ext",
+            "zh": "我的孙子孙女们非常可爱。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɡrænˈtʃɪldrən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "granddaughter": {
     "meanings": [
@@ -7880,7 +9102,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡrɑːnt/"
+      "uk": "/ɡrɑːnt/",
+      "us": "/ɡrænt/"
     },
     "topic": "education",
     "level": "B2",
@@ -8011,6 +9234,22 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "grapevine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小道消息；传闻,葡萄藤"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈgreɪpvaɪn/",
+      "us": "/ˈɡrepˌvaɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "graph": {
     "meanings": [
       {
@@ -8035,7 +9274,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡrɑːf/"
+      "uk": "/ɡrɑːf/",
+      "us": "/ɡræf/"
     },
     "topic": "education",
     "level": "A2",
@@ -8261,6 +9501,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "grassland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "草原",
+          "en": "Grassland is land covered with wild grass."
+        },
+        "sentences": [
+          {
+            "en": "I like to run on the grassland.",
+            "role": "basic",
+            "zh": "我喜欢在草原上跑步。"
+          },
+          {
+            "en": "The grassland is very beautiful in spring.",
+            "role": "ext",
+            "zh": "春天的草原非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡrɑːslænd/",
+      "us": "/ˈɡræslænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "grassy": {
     "meanings": [
       {
@@ -8409,7 +9678,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡrætɪs/"
+      "uk": "/ˈgrætɪs/",
+      "us": "/ˈɡrætɪs, ˈɡrɑtɪs, ˈɡre-/"
     },
     "topic": "daily",
     "level": "C1",
@@ -8804,6 +10074,49 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "great barrier reef": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大堡礁；大堡礁：位于澳大利亚昆士兰州东北海岸的珊瑚礁"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Great Barrier Reef one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去参观大堡礁。"
+          },
+          {
+            "en": "The Great Barrier Reef is very famous around the world.",
+            "role": "ext",
+            "zh": "大堡礁在世界上非常有名。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɡreɪt ˈbæriə riːf/",
+      "us": "/ɡreɪt ˈbæriər riːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "great pyramid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大金字塔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌɡreɪ ˈpɪrəmɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "greatly": {
     "meanings": [
@@ -9200,7 +10513,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡrəˈneɪd/"
+      "uk": "/grəˈneɪd/",
+      "us": "/ɡrəˈneɪd/"
     },
     "topic": "society",
     "level": "B1",
@@ -9448,7 +10762,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡrɪmeɪs/"
+      "uk": "/ɡrɪˈmeɪs/",
+      "us": "/ˈɡrɪməs/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -9612,6 +10927,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "grizzly bear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灰熊；灰熊：一种非常大的棕色熊"
+        },
+        "sentences": [
+          {
+            "en": "I saw a grizzly bear in the forest yesterday.",
+            "role": "basic",
+            "zh": "我昨天在森林里看到了一只灰熊。"
+          },
+          {
+            "en": "The grizzly bear is very big and strong.",
+            "role": "ext",
+            "zh": "灰熊非常大且强壮。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɡrɪzli ˈbeə(r)/",
+      "us": "/ˌɡrɪzli ˈber/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "groan": {
     "meanings": [
       {
@@ -9714,7 +11057,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡrəʊsəriz/"
+      "uk": "/ˈɡrəʊsəriz/",
+      "us": "/ˈɡroʊsəriz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -9878,7 +11222,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡrəʊp/"
+      "uk": "/ɡrəʊp/",
+      "us": "/ɡroʊp/"
     },
     "topic": "daily",
     "level": "B1",
@@ -9960,7 +11305,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡrəʊˈtesk/"
+      "uk": "/ɡrəʊˈtesk/",
+      "us": "/ɡroʊˈtesk/"
     },
     "topic": "arts",
     "level": "C1",
@@ -10082,7 +11428,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡraʊndʃiːt/"
+      "uk": "/ˈgraʊndʃi:t/",
+      "us": "/ˈɡraʊndʃiːt/"
     },
     "topic": "travel",
     "level": "B1",
@@ -10424,7 +11771,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡruːsəm/"
+      "uk": "/ˈgru:səm/",
+      "us": "/ˈɡrusəm/"
     },
     "topic": "media",
     "level": "B2",
@@ -10693,7 +12041,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡes wʌt/"
+      "uk": "/ɡes wɒt/",
+      "us": "/ɡes wʌt/"
     },
     "topic": "thinking",
     "level": "A2",
@@ -10723,7 +12072,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡestɪmət/"
+      "uk": "/ˈgestɪmət/",
+      "us": "/ˈɡestəmɪt/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -10759,6 +12109,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "guest-greeting pine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迎客松"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡest ˈɡriːtɪŋ paɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "guest-house": {
     "meanings": [
@@ -10819,6 +12184,33 @@
     "topic": "travel",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "guglielmo marconi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "古列尔莫-马可尼（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Guglielmo Marconi was a great inventor.",
+            "role": "basic",
+            "zh": "我听说古列尔莫·马可尼是一位伟大的发明家。"
+          },
+          {
+            "en": "Guglielmo Marconi made important contributions to wireless communication.",
+            "role": "ext",
+            "zh": "古列尔莫·马可尼对无线通信做出了重要贡献。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɡuːliˈelmoʊ ˈmɑːkəni/",
+      "us": "/ˌɡuːliˈelmoʊ ˈmɑːrkoʊni/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "guidance": {
     "meanings": [
@@ -11105,7 +12497,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡɪni pɪɡ/"
+      "uk": "/ˈɡɪniː pɪɡ/",
+      "us": "/ˈɡɪni pɪɡ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -11321,7 +12714,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡʌli/"
+      "uk": "/'ɡʌlɪ/",
+      "us": "/ˈɡʌli/"
     },
     "topic": "nature",
     "level": "B2",
@@ -11352,7 +12746,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɡʌlp/"
+      "uk": "/gʌlp/",
+      "us": "/ɡʌlp/"
     },
     "topic": "daily",
     "level": "B2",
@@ -11389,6 +12784,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "gumbo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秋葵；秋葵汤"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat gumbo.",
+            "role": "basic",
+            "zh": "我喜欢吃秋葵汤。"
+          },
+          {
+            "en": "Gumbo is a traditional dish in some areas.",
+            "role": "ext",
+            "zh": "秋葵汤是一些地区的传统菜肴。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "粘土的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɡʌmbəʊ/",
+      "us": "/ˈɡʌmboʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "gun": {
     "meanings": [
@@ -11452,6 +12882,37 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "gunshot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（射出的）枪弹,枪炮射击；枪炮声"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈgʌnʃɒt/",
+      "us": "/ˈgʌnʃɑt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "guoqiao rice noodles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过桥米线"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌɡwɔːˈtʃiːaʊ raɪs ˈnuːdlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "gurgle": {
     "meanings": [
@@ -11523,7 +12984,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɡʊruː/"
+      "uk": "/ˈgʊru:/",
+      "us": "/ˈɡʊru, ɡʊˈru/"
     },
     "topic": "work",
     "level": "B2",
@@ -11653,6 +13115,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "guzheng": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "古筝"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɡuːˈʒɛŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "gy": {
     "meanings": [

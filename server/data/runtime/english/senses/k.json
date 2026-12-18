@@ -1,4 +1,20 @@
 {
+  "kaito": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海斗(日本人名)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkaɪtəʊ/",
+      "us": "/ˈkaɪtoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "kangaroo": {
     "meanings": [
       {
@@ -30,6 +46,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "kate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯特（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Kate at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到凯特了。"
+          },
+          {
+            "en": "Kate likes reading books.",
+            "role": "ext",
+            "zh": "凯特喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/keɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "kayak": {
     "meanings": [
       {
@@ -60,6 +103,75 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "kayaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划独木舟；划皮艇"
+        },
+        "sentences": [
+          {
+            "en": "I like kayaking.",
+            "role": "basic",
+            "zh": "我喜欢皮划艇运动。"
+          },
+          {
+            "en": "He often goes kayaking on weekends.",
+            "role": "ext",
+            "zh": "他经常在周末去划皮划艇。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "划独木舟；划皮划艇（kayak 的现在分词）"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkaɪækɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kazak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈萨克人（族）；哈萨克语"
+        },
+        "sentences": [
+          {
+            "en": "I met a Kazak friend yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了一个哈萨克朋友。"
+          },
+          {
+            "en": "The Kazak people have a unique culture.",
+            "role": "ext",
+            "zh": "哈萨克族有独特的文化。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "哈萨克（人）的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kɑːˈzɑːk/",
+      "us": "/kəˈzɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "keel": {
     "meanings": [
       {
@@ -84,7 +196,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kiːl/"
+      "uk": "/ki:l/",
+      "us": "/kil/"
     },
     "topic": "travel",
     "level": "B1",
@@ -146,7 +259,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkiːnli/"
+      "uk": "/ki:nlɪ/",
+      "us": "/ˈkinlɪ/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -183,6 +297,49 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "keep a balance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持平衡"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kiːp ə ˈbæləns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "keep away from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…远离…；保持……远离"
+        },
+        "sentences": [
+          {
+            "en": "You should keep away from bad guys.",
+            "role": "basic",
+            "zh": "你应该远离坏人。"
+          },
+          {
+            "en": "Please keep away from the fire.",
+            "role": "ext",
+            "zh": "请远离火源。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kiːp əˈweɪ frɒm/",
+      "us": "/kiːp əˈweɪ frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "keep in": {
     "meanings": [
       {
@@ -206,6 +363,88 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "keep in mind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记住；牢记：记住某事"
+        },
+        "sentences": [
+          {
+            "en": "You should keep in mind that she is very shy.",
+            "role": "basic",
+            "zh": "你应该记住她非常害羞。"
+          },
+          {
+            "en": "We all keep in mind what our teacher told us.",
+            "role": "ext",
+            "zh": "我们都牢记着老师告诉我们的话。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kiːp ɪn maɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "keep in touch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持联系"
+        },
+        "sentences": [
+          {
+            "en": "Let's keep in touch.",
+            "role": "basic",
+            "zh": "让我们保持联系。"
+          },
+          {
+            "en": "We should keep in touch with each other.",
+            "role": "ext",
+            "zh": "我们应该互相保持联系。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kiːp ɪn tʌtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "keep off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让开；不接近"
+        },
+        "sentences": [
+          {
+            "en": "Please keep off the grass.",
+            "role": "basic",
+            "zh": "请不要践踏草坪。"
+          },
+          {
+            "en": "You should keep off that dangerous area.",
+            "role": "ext",
+            "zh": "你应该远离那个危险区域。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kiːp ɒf/",
+      "us": "/kiːp ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "keep off the grass": {
     "meanings": [
@@ -231,7 +470,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkiːp ɒf ðə ˈɡrɑːs/"
+      "uk": "/kiːp ɔːf ðə grɑːs/",
+      "us": "/kip ɔf ðə græs/"
     },
     "topic": "city",
     "level": "A2",
@@ -268,6 +508,49 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "keep on doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "继续；继续做某事：持续进行某项活动或行为"
+        },
+        "sentences": [
+          {
+            "en": "You should keep on trying.",
+            "role": "basic",
+            "zh": "你应该继续尝试。"
+          },
+          {
+            "en": "Don't give up, just keep on working.",
+            "role": "ext",
+            "zh": "不要放弃，只要继续工作就好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kiːp ɒn ˈduːɪŋ ˈsʌmθɪŋ/",
+      "us": "/kiːp ɑːn ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "keep sb company": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陪伴某人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kiːp ˈsʌmbədi ˈkʌmpəni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "keep to the right": {
     "meanings": [
       {
@@ -297,6 +580,33 @@
     "topic": "travel",
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
+  },
+  "keep track of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "追踪"
+        },
+        "sentences": [
+          {
+            "en": "I use a notebook to keep track of my daily expenses.",
+            "role": "basic",
+            "zh": "我用一个笔记本记录我的日常开销。"
+          },
+          {
+            "en": "It's important to keep track of your study progress.",
+            "role": "ext",
+            "zh": "记录你的学习进度是很重要的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kiːp træk əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "keep up": {
     "meanings": [
@@ -352,11 +662,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kiːp jɔːr desk kliːn/"
+      "uk": "/kiːp jɔː desk kliːn/",
+      "us": "/kiːp jʊr desk kliːn/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g5b-legacy"
+  },
+  "keep your eyes open": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睁大眼睛留意；保持警觉：仔细观察某人或某物"
+        },
+        "sentences": [
+          {
+            "en": "When you walk in the forest, keep your eyes open for wild animals.",
+            "role": "basic",
+            "zh": "当你在森林里行走时，留意野生动物。"
+          },
+          {
+            "en": "In a new city, keep your eyes open for interesting places.",
+            "role": "ext",
+            "zh": "在一个新的城市，留意有趣的地方。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/kiːp jɔː aɪz ˈəʊpən/",
+      "us": "/kiːp jʊr aɪz ˈoʊpən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "keep your room clean": {
     "meanings": [
@@ -382,11 +721,24 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kiːp jɔːr ruːm kliːn/"
+      "uk": "/kiːp jʊə(r) rʊm kliːn/",
+      "us": "/kip jər rum kliːn/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "keep （ ） in mind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牢记"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
   },
   "keep-fit": {
     "meanings": [
@@ -412,7 +764,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkiːp ˈfɪt/"
+      "uk": "/ki:p fit/",
+      "us": "/kip fɪt/"
     },
     "topic": "health",
     "level": "B1",
@@ -449,6 +802,76 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "kelly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯利；凯莉"
+        },
+        "sentences": [
+          {
+            "en": "I saw Kelly at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到凯利了。"
+          },
+          {
+            "en": "Kelly is my good friend.",
+            "role": "ext",
+            "zh": "凯利是我的好朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈkelɪ/",
+      "us": "/ˈkeli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kenya": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯尼亚"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Kenya one day.",
+            "role": "basic",
+            "zh": "我想有一天去肯尼亚游玩。"
+          },
+          {
+            "en": "Kenya has a beautiful landscape.",
+            "role": "ext",
+            "zh": "肯尼亚有美丽的风景。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkenjə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kenyan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯尼亚的；肯尼亚人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈkiːnjən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "kernel": {
     "meanings": [
@@ -706,12 +1129,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkiːwɜːd/"
+      "uk": "/ˈkiːwɜːd/",
+      "us": "/ˈkiːwɜːrd/"
     },
     "topic": "uncategorized",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "kg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千克",
+          "en": "kg is an abbreviation for （缩略=） kilogram or kilograms."
+        },
+        "sentences": [
+          {
+            "en": "I bought kg of apples today.",
+            "role": "basic",
+            "zh": "我今天买了一公斤苹果。"
+          },
+          {
+            "en": "The fish weighs about 2 kg.",
+            "role": "ext",
+            "zh": "这条鱼重约两公斤。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/keɪ dʒiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "kick": {
     "meanings": [
@@ -1017,7 +1469,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈkɪləmiːtə/"
+      "uk": "/kɪˈlɒmɪtə/",
+      "us": "/kɪˈlɑːmɪtər/"
     },
     "topic": "travel",
     "level": "A2",
@@ -1316,6 +1769,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "king tut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "图坦卡蒙国王"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "kingdom": {
     "meanings": [
@@ -1634,7 +2102,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌkeɪˈem/"
+      "uk": "/ˈkɪləmiːtə/",
+      "us": "/kɪˈlɑːmɪtər/"
     },
     "topic": "travel",
     "level": "A2",
@@ -1825,6 +2294,41 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "knives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刀；“knife”的复数",
+          "en": "Knives is the plural of knife."
+        },
+        "sentences": [
+          {
+            "en": "I have some knives in the kitchen.",
+            "role": "basic",
+            "zh": "我在厨房有一些刀。"
+          },
+          {
+            "en": "Don't play with knives, it's dangerous.",
+            "role": "ext",
+            "zh": "不要玩刀，很危险。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "用小刀切；刀切似的穿过（knife 的第三人称单数）"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/naɪvz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "knob": {
     "meanings": [
@@ -2040,7 +2544,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈnɒlɪdʒ/"
+      "uk": "/ˈnɒlɪdʒ/",
+      "us": "/ˈnɑːlɪdʒ/"
     },
     "topic": "education",
     "level": "A2",
@@ -2164,7 +2669,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/kəʊˈɑːlə/"
+      "uk": "/kəʊˈɑːlə/",
+      "us": "/koʊˈɑːlə/"
     },
     "topic": "nature",
     "level": "A2",
@@ -2200,6 +2706,22 @@
     "topic": "daily",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "kukulkan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "库库尔坎"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/kuːkʊlˈkɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "kung fu": {
     "meanings": [

@@ -1,4 +1,32 @@
 {
+  "zac sunderland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扎克·桑德兰；扎克·桑德兰：美国航海家"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Zac Sunderland is a very brave young man.",
+            "role": "basic",
+            "zh": "我听说扎克·桑德兰是一个非常勇敢的年轻人。"
+          },
+          {
+            "en": "Zac Sunderland has an amazing adventure story.",
+            "role": "ext",
+            "zh": "扎克·桑德兰有一个惊人的冒险故事。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/zæk ˈsʌndələnd/",
+      "us": "/zæk ˈsʌndərlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "zeal": {
     "meanings": [
       {
@@ -116,7 +144,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈzenɪθ/"
+      "uk": "/ˈzenɪθ/",
+      "us": "/ˈziːnɪθ/"
     },
     "topic": "thinking",
     "level": "B2",

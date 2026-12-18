@@ -8,27 +8,35 @@
             :is-wrong="!item.isCorrect"
             :is-correct="item.isCorrect"
           />
-          <text v-else :class="['l', item.isCorrect ? 'typed' : 'wrong-char']">{{ item.character }}</text>
+          <text v-else :class="['l', item.isCorrect ? 'typed' : 'wrong-char', syllableClass(index)]">{{ item.character }}</text>
         </template>
       </template>
       <template v-else>
         <template v-for="(ch, i) in inputChars" :key="'i' + i">
           <TypingSpace v-if="ch === ' '" :is-correct="true" />
-          <text v-else class="l typed">{{ ch }}</text>
+          <text v-else :class="['l', 'typed', syllableClass(i)]">{{ ch }}</text>
         </template>
       </template>
       <TypingSpace v-if="wrong === ' '" :is-wrong="true" />
-      <text v-else-if="wrong.length > 0" class="l wrong-char">{{ wrong }}</text>
+      <text v-else-if="wrong.length > 0" :class="['l', 'wrong-char', syllableClass(inputChars.length)]">{{ wrong }}</text>
       <template v-if="showMask">
         <template v-for="(ch, i) in restChars" :key="'m' + i">
           <TypingSpace v-if="ch === ' '" :is-wait="true" />
-          <text v-else class="l mask">_</text>
+          <text
+            v-else
+            :class="['l', 'mask', syllableClass(restStartIndex + i)]"
+            :style="syllableStyle(restStartIndex + i)"
+          >_</text>
         </template>
       </template>
       <template v-else>
         <template v-for="(ch, i) in restChars" :key="'r' + i">
           <TypingSpace v-if="ch === ' '" />
-          <text v-else class="l rest">{{ ch }}</text>
+          <text
+            v-else
+            :class="['l', 'rest', syllableClass(restStartIndex + i)]"
+            :style="syllableStyle(restStartIndex + i)"
+          >{{ ch }}</text>
         </template>
       </template>
     </view>
@@ -43,16 +51,19 @@ import { usePracticeWordTyping, type PracticeTypingSettings } from '@/typing-eng
 import { WordPlayTrigger, WordPracticeType } from '@/typing-engine/types'
 import { playTypingBeep, playTypingCorrect, playTypingKeyboard, unlockTypingAudio } from '@/typing-engine/sounds'
 import { isBrowserH5 } from '@/platform/runtime'
+import { syllableColor } from '@/utils/syllables'
 
 const props = withDefaults(
   defineProps<{
     target: string
+    syllables?: string[]
     isWordMasked?: boolean
     active?: boolean
     keySound?: boolean
     fontSize?: number
   }>(),
   {
+    syllables: () => [],
     isWordMasked: false,
     active: true,
     keySound: true,
@@ -104,6 +115,43 @@ const { input, wrong, wholeInputAttempt, inputLock, inputCharacterStates, isWord
 
 const inputChars = computed(() => input.value.split(''))
 const restChars = computed(() => props.target.slice(input.value.length + wrong.value.length).split(''))
+const restStartIndex = computed(() => input.value.length + wrong.value.length)
+const syllableRanges = computed<Array<{ start: number; end: number }>>(() => {
+  const parts = props.syllables || []
+  const target = props.target || ''
+  if (parts.length <= 1 || parts.join('') !== target) return []
+  const ranges: Array<{ start: number; end: number }> = []
+  let cursor = 0
+  for (let i = 0; i < parts.length; i++) {
+    ranges.push({ start: cursor, end: cursor + parts[i].length })
+    cursor += parts[i].length
+  }
+  return ranges
+})
+function syllableIndexFor(index: number): number {
+  const ranges = syllableRanges.value
+  if (!ranges.length) return -1
+  for (let i = 0; i < ranges.length; i++) {
+    if (index < ranges[i].end) return i
+  }
+  return ranges.length - 1
+}
+const currentSyllableIndex = computed(() => {
+  if (!syllableRanges.value.length) return -1
+  const targetLength = (props.target || '').length
+  const position = Math.min(input.value.length, Math.max(0, targetLength - 1))
+  return syllableIndexFor(position)
+})
+function syllableClass(index: number): string {
+  const syllable = syllableIndexFor(index)
+  if (syllable < 0) return ''
+  return syllable === currentSyllableIndex.value ? 'syllable-current' : ''
+}
+function syllableStyle(index: number): Record<string, string> {
+  const syllable = syllableIndexFor(index)
+  if (syllable < 0) return {}
+  return { color: syllableColor(syllable) }
+}
 const showMask = computed(() => props.isWordMasked && !showResult.value)
 const shakeClass = computed(() => !!(wrong.value || (wholeInputAttempt.value && inputLock.value && !isWordCorrect.value)))
 const tip = computed(() => {
@@ -178,6 +226,11 @@ onUnmounted(() => {
 
 .typed {
   color: #16a34a;
+}
+
+.syllable-current {
+  background-color: #fff1c9;
+  border-radius: 4px;
 }
 
 .wrong-char {

@@ -9,6 +9,7 @@
 # 索引用 npm run atlas:index 本地生成
 assets/atlas/
 assets/audio/
+assets/audio_new/
 # compress-atlas / compress-audio 的输出包
 assets/*.tar
 assets/*.tar.gz
@@ -35,6 +36,8 @@ server/.env
 server/certs/
 *.pem
 server/openapi.json
+# 本地参考词库（zhiyuwords.sqlite，约 360MB，不入库）
+server/data/build/english/*.sqlite
 # 下载/本地私有原始文件：不进仓库、不进镜像
 server/data/downloads/english/kb/downloads/
 server/data/downloads/english/kb/md/
@@ -63,3 +66,6 @@ src/data/primary/local/*.json
 appx/unpackage/
 appx/.hbuilderx/
 appx/node_modules/
+
+# 自然拼读音频（本地生成，不入库）
+appx/static/phonics/

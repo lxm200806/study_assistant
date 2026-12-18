@@ -17,6 +17,9 @@
           <text class="stat">{{ data.book.isFree ? '免费' : '会员' }}</text>
         </view>
         <button v-if="!isCurrent" class="primary" @tap="chooseBook">使用这本词书</button>
+        <button class="auto-book-btn" @tap="toggleAutoBook">
+          {{ autoMode === 'book' ? '停止整本朗读' : '自动读整本书' }}
+        </button>
       </view>
 
       <view v-for="(unit, index) in data.units" :key="unit.id" class="unit">
@@ -26,14 +29,50 @@
             <text class="unit-title">{{ unit.title }}</text>
             <text class="unit-meta">{{ unit.wordCount }} 词</text>
           </view>
+          <text
+            :class="['auto-unit', autoMode === 'unit' && autoUnitId === unit.id ? 'is-on' : '']"
+            @tap.stop="toggleAutoUnit(unit)"
+          >{{ autoMode === 'unit' && autoUnitId === unit.id ? '停止' : '朗读' }}</text>
+          <text class="spell" @tap.stop="typeUnit(unit, index)">拼写</text>
+          <text class="learn" @tap.stop="learnUnit(unit, index)">学习</text>
           <text class="chevron">{{ openUnits.indexOf(unit.id) >= 0 ? '⌄' : '›' }}</text>
         </view>
         <view v-if="openUnits.indexOf(unit.id) >= 0" class="unit-body">
           <text v-if="loadingUnit(unit.id)" class="muted">加载单词…</text>
           <view v-else-if="wordsOf(unit.id).length > 0">
-            <view v-for="word in wordsOf(unit.id)" :key="word.id" class="word-row">
+            <view
+              v-for="word in wordsOf(unit.id)"
+              :key="word.id"
+              :class="['word-row', autoWordId === word.id ? 'is-reading' : '']"
+            >
               <view class="word-main">
-                <text class="word">{{ displayHeadword(word) }}</text>
+                <view class="word-line-row">
+                  <text v-if="hasWordAudio(word)" class="word-speaker" @tap.stop="playWordAudio(word)">🔊</text>
+                  <view class="word-syllables">
+                    <text
+                      v-for="(seg, segIndex) in wordSegments(word)"
+                      :key="segIndex"
+                      :class="['word-syllable', isSpeakingKey(word, 'syl', seg.syllableIndex) ? 'is-speaking' : '', seg.highlighted ? 'is-letter-on' : '']"
+                      :style="{ color: syllableColor(seg.syllableIndex) }"
+                      @tap.stop="playSyllable(word, seg.syllableIndex)"
+                    >{{ seg.text }}</text>
+                  </view>
+                  <text
+                    v-if="hasSlowAudio(word)"
+                    :class="['word-slow-btn', isSpeakingKey(word, 'slow', 0) ? 'is-speaking' : '']"
+                    @tap.stop="playSlowRead(word)"
+                  >慢读</text>
+                </view>
+                <view v-if="phonemesOf(word).length > 0" class="phoneme-line">
+                  <text class="phoneme-slash">/</text>
+                  <text
+                    v-for="(phoneme, phonemeIndex) in phonemesOf(word)"
+                    :key="phonemeIndex"
+                    :class="['phoneme-symbol', isSpeakingKey(word, 'ph', phonemeIndex) ? 'is-speaking' : '']"
+                    @tap.stop="playPhoneme(word, phoneme, phonemeIndex)"
+                  >{{ phoneme.symbol }}</text>
+                  <text class="phoneme-slash">/</text>
+                </view>
                 <text v-if="hasPhonetics(word)" class="phonetic">{{ formatPhonetics(word) }}</text>
               </view>
               <text class="meaning">{{ word.meaning }}</text>
@@ -54,7 +93,11 @@ import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
+import { splitWordSyllables, syllableColor } from '@/utils/syllables'
+import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
+import { isTtsSupported, speakTts } from '@/platform/tts'
 import type { BookUnitData, BookUnitsData, Vocabulary } from '@/types/learning'
+import type { PhonemeAudioView } from '@/types/map'
 
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
@@ -103,6 +146,292 @@ function wordsOf(unitId: string): Vocabulary[] {
   return unitWords.value[unitId] ?? []
 }
 
+function syllableParts(word: Vocabulary): string[] {
+  const spelling = word.syllables?.spelling || ''
+  return splitWordSyllables(displayHeadword(word), spelling)
+}
+
+function phonemesOf(word: Vocabulary): PhonemeAudioView[] {
+  return word.pronunciation?.phonemes ?? []
+}
+
+function hasWordAudio(word: Vocabulary): boolean {
+  const pronunciation = word.pronunciation
+  return !!(pronunciation && (pronunciation.wordAudio || pronunciation.slowAudio))
+}
+
+function hasSlowAudio(word: Vocabulary): boolean {
+  return !!word.pronunciation?.slowAudio
+}
+
+const activeAudioKey = ref('')
+let audioToken = 0
+const autoMode = ref('')
+const autoUnitId = ref('')
+const autoWordId = ref('')
+let autoToken = 0
+const activePhonemeKey = ref('')
+const activePhonemeWordId = ref('')
+const activePhonemeLetters = ref<number[]>([])
+
+function isSpeakingKey(word: Vocabulary, kind: string, index: number): boolean {
+  return activeAudioKey.value === `${word.id}:${kind}:${index}`
+}
+
+function clearPhonemeHighlight(): void {
+  activePhonemeKey.value = ''
+  activePhonemeWordId.value = ''
+  activePhonemeLetters.value = []
+}
+
+interface WordSegment {
+  text: string
+  syllableIndex: number
+  highlighted: boolean
+}
+
+function wordSegments(word: Vocabulary): WordSegment[] {
+  const display = displayHeadword(word)
+  const parts = syllableParts(word)
+  const rawWord = word.word || ''
+  const letters =
+    display.length === rawWord.length && activePhonemeWordId.value === word.id
+      ? activePhonemeLetters.value
+      : []
+  const activeSet = new Set<number>(letters)
+  if (activeSet.size === 0) {
+    return parts.map((text: string, syllableIndex: number) => ({
+      text,
+      syllableIndex,
+      highlighted: false
+    }))
+  }
+  const segments: WordSegment[] = []
+  let letterIndex = 0
+  for (let s = 0; s < parts.length; s++) {
+    const part = parts[s]
+    let buf = ''
+    let highlighted = false
+    for (let i = 0; i < part.length; i++) {
+      const isOn = activeSet.has(letterIndex)
+      if (buf.length === 0) {
+        buf = part[i]
+        highlighted = isOn
+      } else if (isOn === highlighted) {
+        buf += part[i]
+      } else {
+        segments.push({ text: buf, syllableIndex: s, highlighted })
+        buf = part[i]
+        highlighted = isOn
+      }
+      letterIndex += 1
+    }
+    if (buf.length > 0) {
+      segments.push({ text: buf, syllableIndex: s, highlighted })
+    }
+  }
+  return segments
+}
+
+function waitMs(ms: number): Promise<void> {
+  return new Promise<void>(resolve => {
+    setTimeout(() => resolve(), ms)
+  })
+}
+
+function stopAutoRead(): void {
+  autoToken += 1
+  autoMode.value = ''
+  autoUnitId.value = ''
+  autoWordId.value = ''
+  clearPhonemeHighlight()
+  stopNewAudio()
+}
+
+function resetAutoState(): void {
+  autoMode.value = ''
+  autoUnitId.value = ''
+  autoWordId.value = ''
+}
+
+function cancelAutoForManual(): void {
+  if (autoMode.value.length > 0) stopAutoRead()
+}
+
+async function playAudioKey(key: string, task: () => Promise<void>): Promise<void> {
+  const token = ++audioToken
+  activeAudioKey.value = key
+  try {
+    await task()
+  } catch (_) {
+    if (token === audioToken) {
+      uni.showToast({ title: '播放失败，请再试一次', icon: 'none' })
+    }
+  } finally {
+    if (token === audioToken) activeAudioKey.value = ''
+  }
+}
+
+function playWordAudio(word: Vocabulary): void {
+  cancelAutoForManual()
+  clearPhonemeHighlight()
+  const pronunciation = word.pronunciation
+  void playAudioKey(`${word.id}:word`, async () => {
+    if (pronunciation?.wordAudio) {
+      await playNewAudio(pronunciation.wordAudio)
+      return
+    }
+    if (pronunciation?.slowAudio) {
+      await playNewAudio(pronunciation.slowAudio)
+      return
+    }
+    if (isTtsSupported()) await speakTts(displayHeadword(word))
+  })
+}
+
+/** 慢读：从第一个音节开始播放慢读音轨，直到最后一个整词读完。 */
+function playSlowRead(word: Vocabulary): void {
+  cancelAutoForManual()
+  clearPhonemeHighlight()
+  const pronunciation = word.pronunciation
+  if (!pronunciation?.slowAudio) return
+  const startMs = pronunciation.syllableClips?.[0]?.startMs || 0
+  void playAudioKey(`${word.id}:slow:0`, async () => {
+    if (startMs > 0) {
+      await playNewAudio(pronunciation.slowAudio as string, { startMs })
+      return
+    }
+    await playNewAudio(pronunciation.slowAudio as string)
+  })
+}
+
+function playSyllable(word: Vocabulary, index: number): void {
+  cancelAutoForManual()
+  clearPhonemeHighlight()
+  const pronunciation = word.pronunciation
+  void playAudioKey(`${word.id}:syl:${index}`, async () => {
+    const clip = pronunciation?.syllableClips?.[index]
+    if (pronunciation?.slowAudio && clip) {
+      await playNewAudio(pronunciation.slowAudio, clip)
+      return
+    }
+    if (pronunciation?.wordAudio) {
+      await playNewAudio(pronunciation.wordAudio)
+      return
+    }
+    if (pronunciation?.slowAudio) {
+      await playNewAudio(pronunciation.slowAudio)
+      return
+    }
+    if (isTtsSupported()) await speakTts(displayHeadword(word))
+  })
+}
+
+function playPhoneme(word: Vocabulary, phoneme: PhonemeAudioView, index: number): void {
+  cancelAutoForManual()
+  clearPhonemeHighlight()
+  if (!phoneme.audio) return
+  const key = `${word.id}:ph:${index}`
+  activePhonemeKey.value = key
+  activePhonemeWordId.value = word.id
+  activePhonemeLetters.value = phoneme.letterIndexes ? [...phoneme.letterIndexes] : []
+  void playAudioKey(key, async () => {
+    await playNewAudio(phoneme.audio)
+  }).then(() => {
+    if (activePhonemeKey.value === key) clearPhonemeHighlight()
+  })
+}
+
+async function readOneWord(word: Vocabulary): Promise<void> {
+  const pronunciation = word.pronunciation
+  if (pronunciation?.wordAudio) {
+    await playNewAudio(pronunciation.wordAudio)
+    return
+  }
+  if (pronunciation?.slowAudio) {
+    await playNewAudio(pronunciation.slowAudio)
+    return
+  }
+  if (isTtsSupported()) await speakTts(displayHeadword(word))
+}
+
+async function toggleAutoUnit(unit: { id: string }): Promise<void> {
+  if (autoMode.value === 'unit' && autoUnitId.value === unit.id) {
+    stopAutoRead()
+    return
+  }
+  stopAutoRead()
+  const token = ++autoToken
+  autoMode.value = 'unit'
+  autoUnitId.value = unit.id
+  autoWordId.value = ''
+  if (openUnits.value.indexOf(unit.id) < 0) {
+    openUnits.value = [...openUnits.value, unit.id]
+  }
+  let words: Vocabulary[] = []
+  try {
+    words = await fetchUnitWords(unit.id)
+  } catch (_) {
+    if (token === autoToken) {
+      stopAutoRead()
+      uni.showToast({ title: '单元加载失败', icon: 'none' })
+    }
+    return
+  }
+  if (token !== autoToken) return
+  for (let i = 0; i < words.length; i++) {
+    if (token !== autoToken) return
+    autoWordId.value = words[i].id
+    try {
+      await readOneWord(words[i])
+    } catch (_) {
+      // 跳过播放失败的词，继续下一个
+    }
+    if (token !== autoToken) return
+    if (i < words.length - 1) await waitMs(180)
+  }
+  if (token === autoToken) resetAutoState()
+}
+
+async function toggleAutoBook(): Promise<void> {
+  if (autoMode.value === 'book') {
+    stopAutoRead()
+    return
+  }
+  stopAutoRead()
+  const token = ++autoToken
+  autoMode.value = 'book'
+  autoUnitId.value = ''
+  autoWordId.value = ''
+  const units = data.value?.units ?? []
+  for (let u = 0; u < units.length; u++) {
+    if (token !== autoToken) return
+    const unit = units[u]
+    autoUnitId.value = unit.id
+    autoWordId.value = ''
+    openUnits.value = [unit.id]
+    let words: Vocabulary[] = []
+    try {
+      words = await fetchUnitWords(unit.id)
+    } catch (_) {
+      continue
+    }
+    if (token !== autoToken) return
+    for (let i = 0; i < words.length; i++) {
+      if (token !== autoToken) return
+      autoWordId.value = words[i].id
+      try {
+        await readOneWord(words[i])
+      } catch (_) {
+        // 跳过播放失败的词，继续下一个
+      }
+      if (token !== autoToken) return
+      if (i < words.length - 1) await waitMs(180)
+    }
+  }
+  if (token === autoToken) resetAutoState()
+}
+
 function toggleUnit(unitId: string): void {
   const index = openUnits.value.indexOf(unitId)
   if (index >= 0) {
@@ -113,26 +442,64 @@ function toggleUnit(unitId: string): void {
   void loadUnitWords(unitId)
 }
 
-function loadUnitWords(unitId: string): void {
-  void (async () => {
-    if (unitWords.value[unitId] != null || loadingUnit(unitId)) return
+const unitWordPromises = new Map<string, Promise<Vocabulary[]>>()
+
+async function fetchUnitWords(unitId: string): Promise<Vocabulary[]> {
+  const cached = unitWords.value[unitId]
+  if (cached != null) return cached
+  const pending = unitWordPromises.get(unitId)
+  if (pending != null) return pending
+  if (loadingUnits.value.indexOf(unitId) < 0) {
     loadingUnits.value = [...loadingUnits.value, unitId]
+  }
+  const task = (async () => {
     try {
       const result = await bookAPI.unit(code.value, unitId)
       const words = result.data?.words ?? []
       unitWords.value = { ...unitWords.value, [unitId]: words }
-    } catch (_) {
-      uni.showToast({ title: '单元加载失败', icon: 'none' })
+      return words
     } finally {
       loadingUnits.value = loadingUnits.value.filter((id: string) => id !== unitId)
+      unitWordPromises.delete(unitId)
     }
   })()
+  unitWordPromises.set(unitId, task)
+  return task
+}
+
+function loadUnitWords(unitId: string): void {
+  void fetchUnitWords(unitId).catch(() => {
+    uni.showToast({ title: '单元加载失败', icon: 'none' })
+  })
+}
+
+function learnUnit(unit: { id: string; wordCount: number; title?: string }, index: number): void {
+  if (data.value == null) return
+  stopAutoRead()
+  vocabStore.setCurrentBook(data.value.book.code)
+  const count = unit.wordCount > 0 ? unit.wordCount : 20
+  const title = unit.title || ''
+  uni.navigateTo({
+    url: `/pages/recognition/recognition?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}`
+  })
 }
 
 function chooseBook(): void {
   if (data.value == null) return
+  stopAutoRead()
   vocabStore.setCurrentBook(data.value.book.code)
   uni.showToast({ title: '已选择该词书', icon: 'success' })
+}
+
+function typeUnit(unit: { id: string; wordCount: number; title?: string }, index: number): void {
+  if (data.value == null) return
+  stopAutoRead()
+  vocabStore.setCurrentBook(data.value.book.code)
+  const count = unit.wordCount > 0 ? Math.min(unit.wordCount, 100) : 20
+  const title = unit.title || ''
+  uni.navigateTo({
+    url: `/pages/typing/typing?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}`
+  })
 }
 
 onLoad(async (query: any) => {
@@ -143,6 +510,12 @@ onLoad(async (query: any) => {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
+})
+
+onUnload(() => {
+  stopAutoRead()
+  audioToken += 1
+  activeAudioKey.value = ''
 })
 </script>
 
@@ -228,6 +601,16 @@ onShow(async () => {
   border-color: var(--appx-border, #e0d7cb);
 }
 
+.auto-book-btn {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 40px;
+  border-radius: 999px;
+  font-size: 14px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+}
+
 .unit {
   border-top-width: 1px;
   border-top-style: solid;
@@ -264,6 +647,28 @@ onShow(async () => {
   color: var(--appx-text-3, #8a8175);
 }
 
+.auto-unit {
+  margin-right: 10px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.auto-unit.is-on {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.spell {
+  margin-right: 10px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.learn {
+  margin-right: 10px;
+  font-size: 14px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
 .chevron {
   color: var(--appx-text-3, #8a8175);
   font-size: 20px;
@@ -287,13 +692,92 @@ onShow(async () => {
   padding: 7px 0;
 }
 
+.word-row.is-reading {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  border-radius: 6px;
+}
+
 .word-main {
   flex: 1;
 }
 
-.word {
-  font-size: 14px;
+.word-line-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.word-speaker {
+  font-size: 13px;
+  margin-right: 5px;
+}
+
+.word-syllables {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.word-syllable {
+  font-size: 15px;
   font-weight: bold;
+  line-height: 1.25;
+  padding: 0 1px;
+  border-radius: 4px;
+}
+
+.word-syllable.is-speaking {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.word-syllable.is-letter-on {
+  background-color: #ffe9a8;
+  text-decoration-line: underline;
+}
+
+.word-slow-btn {
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--appx-accent, #0f6e6a);
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  flex-shrink: 0;
+}
+
+.word-slow-btn.is-speaking {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.phoneme-line {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-top: 3px;
+}
+
+.phoneme-slash {
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+  padding: 0 1px;
+}
+
+.phoneme-symbol {
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--appx-ink, #1f1a14);
+  padding: 0 1px;
+  border-radius: 4px;
+}
+
+.phoneme-symbol.is-speaking {
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
 }
 
 .phonetic {

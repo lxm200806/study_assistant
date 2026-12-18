@@ -93,6 +93,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "table manners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "餐桌礼仪；餐桌礼仪：在餐桌上进餐时的行为举止",
+          "en": "You can use table manners to refer to the way you behave when you are eating a meal at a table."
+        },
+        "sentences": [
+          {
+            "en": "We should learn good table manners.",
+            "role": "basic",
+            "zh": "我们应该学习良好的餐桌礼仪。"
+          },
+          {
+            "en": "Table manners are important in different cultures.",
+            "role": "ext",
+            "zh": "餐桌礼仪在不同文化中很重要。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈteɪb(ə)l mænəz/",
+      "us": "/ˈteɪb(ə)l mænərz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "table tennis": {
     "meanings": [
       {
@@ -153,6 +182,33 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "tablespoon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大汤匙；大调羹"
+        },
+        "sentences": [
+          {
+            "en": "I need to add tablespoon of sugar to my coffee.",
+            "role": "basic",
+            "zh": "我需要往我的咖啡里加一汤匙糖。"
+          },
+          {
+            "en": "A tablespoon of honey is enough for this recipe.",
+            "role": "ext",
+            "zh": "这个食谱一汤匙蜂蜜就够了。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈteɪblspuːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tablet": {
     "meanings": [
@@ -290,7 +346,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtæbjuleɪt/"
+      "uk": "/ˈtæbjuleɪt/",
+      "us": "/ˈtæbjəˌleɪt/"
     },
     "topic": "education",
     "level": "B2",
@@ -544,6 +601,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "tadpoles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蝌蚪（tadpole的名词复数）"
+        },
+        "sentences": [
+          {
+            "en": "I saw some tadpoles in the pond.",
+            "role": "basic",
+            "zh": "我在池塘里看到一些蝌蚪。"
+          },
+          {
+            "en": "There are tadpoles swimming in the water.",
+            "role": "ext",
+            "zh": "有蝌蚪在水里游。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtædpəʊlz/",
+      "us": "/ˈtædpoʊlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tag": {
     "meanings": [
       {
@@ -574,6 +659,89 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tagore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泰戈尔；泰戈尔（印度诗人"
+        },
+        "sentences": [
+          {
+            "en": "I like reading Tagore's poems.",
+            "role": "basic",
+            "zh": "我喜欢读泰戈尔的诗。"
+          },
+          {
+            "en": "Tagore is a famous poet.",
+            "role": "ext",
+            "zh": "泰戈尔是一位著名的诗人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/təˈɡɔː/",
+      "us": "/təˈɡɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tai chi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太极"
+        },
+        "sentences": [
+          {
+            "en": "I often practice tai chi in the park.",
+            "role": "basic",
+            "zh": "我经常在公园练习太极拳。"
+          },
+          {
+            "en": "Tai chi is good for health.",
+            "role": "ext",
+            "zh": "太极拳对健康有益。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtaɪ tʃi:/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "taikonaut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（中国的）太空人，中国宇航员"
+        },
+        "sentences": [
+          {
+            "en": "I hope to be a taikonaut in the future.",
+            "role": "basic",
+            "zh": "我希望将来成为一名中国宇航员。"
+          },
+          {
+            "en": "The taikonaut is very brave.",
+            "role": "ext",
+            "zh": "这名中国宇航员非常勇敢。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtaɪkənɔːt/",
+      "us": "/ˈtaɪkəˌnɔːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tail": {
     "meanings": [
@@ -804,11 +972,122 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/teɪk ə ɡʊd rest/"
+      "uk": "/teɪk ə ˈɡʊd rest/",
+      "us": "/teɪk ə ˈgʊd rest/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "take a message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "留言"
+        },
+        "sentences": [
+          {
+            "en": "Can you take a message for me? I'm not available right now.",
+            "role": "basic",
+            "zh": "你能为我捎个口信吗？我现在没空。"
+          },
+          {
+            "en": "I'm busy. Please take a message if someone calls.",
+            "role": "ext",
+            "zh": "我很忙。如果有人打电话，请帮忙捎个口信。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ə ˈmesɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "take a photo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍照"
+        },
+        "sentences": [
+          {
+            "en": "I want to take a photo of this beautiful sunset.",
+            "role": "basic",
+            "zh": "我想要给这个美丽的日落拍张照片。"
+          },
+          {
+            "en": "Let's take a photo together.",
+            "role": "ext",
+            "zh": "让我们一起拍张照片吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk ə ˈfəʊtəʊ/",
+      "us": "/teɪk ə ˈfoʊtoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "take a seat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请坐"
+        },
+        "sentences": [
+          {
+            "en": "Please take a seat, the meeting will start soon.",
+            "role": "basic",
+            "zh": "请坐，会议马上就要开始了。"
+          },
+          {
+            "en": "Come in and take a seat.",
+            "role": "ext",
+            "zh": "进来坐吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ə siːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "take a shower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淋浴"
+        },
+        "sentences": [
+          {
+            "en": "I need to take a shower after running.",
+            "role": "basic",
+            "zh": "跑步之后我需要洗个澡。"
+          },
+          {
+            "en": "He likes to take a shower before going to bed.",
+            "role": "ext",
+            "zh": "他喜欢在睡觉之前洗个澡。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk ə ˈʃaʊə(r)/",
+      "us": "/teɪk ə ˈʃaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take a trip": {
     "meanings": [
@@ -850,9 +1129,46 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ə wɔːk/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "take advantage of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "利用；欺骗"
+        },
+        "sentences": [
+          {
+            "en": "You should take advantage of every opportunity to learn.",
+            "role": "basic",
+            "zh": "你应该利用每一个学习的机会。"
+          },
+          {
+            "en": "We need to take advantage of this good weather to go for a walk.",
+            "role": "ext",
+            "zh": "我们需要利用这好天气去散步。"
+          }
+        ],
+        "pos": "phrase"
+      },
+      {
+        "meaning": {
+          "zh": "占便宜；欺骗：a. 指对某人施加压力；要求或期望超过公平或合理的程度；b. 指不公平地为个人利益利用某事物或某人；c. 指性侵犯某人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk ədˈvɑːntɪdʒ əv/",
+      "us": "/teɪk ədˈvæntɪdʒ əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take away": {
     "meanings": [
@@ -885,6 +1201,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "take back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拿回；收回",
+          "en": "If you take something back, you return it to the place where you bought it or where you borrowed it from, because it is unsuitable or broken, or because you have finished with it."
+        },
+        "sentences": [
+          {
+            "en": "I want to take back my words.",
+            "role": "basic",
+            "zh": "我想要收回我的话。"
+          },
+          {
+            "en": "You should take back the gift if you don't like it.",
+            "role": "ext",
+            "zh": "如果你不喜欢这个礼物，你应该把它拿回去。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk bæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "take care of": {
     "meanings": [
       {
@@ -909,11 +1253,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/teɪk keə(r) əv/"
+      "uk": "/teɪk keə əv/",
+      "us": "/teɪk ker əv/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g5a-2026"
+  },
+  "take control of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "控制；掌管"
+        },
+        "sentences": [
+          {
+            "en": "I want to take control of my own life.",
+            "role": "basic",
+            "zh": "我想要掌控自己的生活。"
+          },
+          {
+            "en": "He tries to take control of the situation.",
+            "role": "ext",
+            "zh": "他试图掌控局面。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk kənˈtrəʊl əv/",
+      "us": "/teɪk kənˈtroʊl əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take good care of young children": {
     "meanings": [
@@ -939,11 +1312,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/teɪk ɡʊd keər əv jʌŋ ˈtʃɪldrən/"
+      "uk": "/teɪk ɡʊd keə əv jʌŋ tʃɪldrən/",
+      "us": "/teɪk ɡʊd ker əv jʌŋ tʃɪldrən/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "take notes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记笔记；作记录"
+        },
+        "sentences": [
+          {
+            "en": "I always take notes during the meeting.",
+            "role": "basic",
+            "zh": "我总是在会议期间做笔记。"
+          },
+          {
+            "en": "You should take notes in class.",
+            "role": "ext",
+            "zh": "你应该在课堂上做笔记。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk nəʊts/",
+      "us": "/teɪk noʊts/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take off": {
     "meanings": [
@@ -976,6 +1378,91 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "take one's temperature": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "量体温；量体温：使用体温计测量某人的体温"
+        },
+        "sentences": [
+          {
+            "en": "The nurse will take one's temperature when we go to the hospital.",
+            "role": "basic",
+            "zh": "当我们去医院的时候，护士会量体温。"
+          },
+          {
+            "en": "If you feel sick, you should let the doctor take one's temperature.",
+            "role": "ext",
+            "zh": "如果你感觉不舒服，你应该让医生量体温。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk wʌnz ˈtemprətʃə(r)/",
+      "us": "/teɪk wʌnz ˈtemprəˌtʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "take out a loan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贷款；借贷：从银行、金融机构或个人处借款的行为"
+        },
+        "sentences": [
+          {
+            "en": "I need to take out a loan to buy a new car.",
+            "role": "basic",
+            "zh": "我需要贷款买一辆新车。"
+          },
+          {
+            "en": "He plans to take out a loan for his business expansion.",
+            "role": "ext",
+            "zh": "他计划贷款用于业务扩张。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk aʊt ə ləʊn/",
+      "us": "/teɪk aʊt ə loʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "take over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接管；接任",
+          "en": "If you take over a company, you get control of it, for example by buying its shares."
+        },
+        "sentences": [
+          {
+            "en": "I will take over this project from next week.",
+            "role": "basic",
+            "zh": "我将从下周起接手这个项目。"
+          },
+          {
+            "en": "Who will take over the company when the boss retires?",
+            "role": "ext",
+            "zh": "当老板退休时，谁将接管公司？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk ˈəʊvə(r)/",
+      "us": "/teɪk ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "take part": {
     "meanings": [
       {
@@ -1000,11 +1487,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/teɪk pɑːrt/"
+      "uk": "/teɪk pɑːt/",
+      "us": "/teɪk pɑːrt/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "take part in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参加"
+        },
+        "sentences": [
+          {
+            "en": "I want to take part in the party this weekend.",
+            "role": "basic",
+            "zh": "我想参加这个周末的聚会。"
+          },
+          {
+            "en": "He will take part in the football match tomorrow.",
+            "role": "ext",
+            "zh": "他明天将参加足球比赛。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk pɑːt ɪn/",
+      "us": "/teɪk pɑːrt ɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take photos": {
     "meanings": [
@@ -1016,6 +1532,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/teɪk ˈfəʊtəʊz/",
+      "us": "/teɪk ˈfoʊtoʊz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -1050,6 +1570,33 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "take sb's breath away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人惊叹；使某人大吃一惊"
+        },
+        "sentences": [
+          {
+            "en": "The view from the top of the mountain takes my breath away.",
+            "role": "basic",
+            "zh": "山顶的景色让我惊叹不已。"
+          },
+          {
+            "en": "Her beauty takes his breath away every time he sees her.",
+            "role": "ext",
+            "zh": "每次他看到她，她的美丽都让他惊艳。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ˈsʌmbədiz breθ əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "take some medicine": {
     "meanings": [
       {
@@ -1079,6 +1626,33 @@
     "topic": "health",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "take the lead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为首；带头"
+        },
+        "sentences": [
+          {
+            "en": "In this project, take the lead if you can.",
+            "role": "basic",
+            "zh": "在这个项目中，如果可以的话你就带头做吧。"
+          },
+          {
+            "en": "I think you should take the lead in the group discussion.",
+            "role": "ext",
+            "zh": "我认为你应该在小组讨论中带头。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ðə liːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take turns": {
     "meanings": [
@@ -1134,6 +1708,33 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "take up a position": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "担任职务；选择立场（或位置）"
+        },
+        "sentences": [
+          {
+            "en": "I will take up a position in the front row.",
+            "role": "basic",
+            "zh": "我将在前排占据一个位置。"
+          },
+          {
+            "en": "He wants to take up a position near the window.",
+            "role": "ext",
+            "zh": "他想要在窗户附近占据一个位置。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/teɪk ʌp ə pəˈzɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "take-off": {
     "meanings": [
@@ -1227,6 +1828,18 @@
     "level": "B1",
     "origin": "book:cet4"
   },
+  "take（ ） for granted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认为(……)理所当然；对(……)不予重视"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
   "taking": {
     "meanings": [
       {
@@ -1251,11 +1864,39 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈteɪkɪŋ/"
+      "uk": "/'teɪkɪŋ/",
+      "us": "/ˈtekɪŋ/"
     },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "taklimakan desert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "塔克拉玛干沙漠"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Taklimakan Desert one day.",
+            "role": "basic",
+            "zh": "我真的想有一天去游览塔克拉玛干沙漠。"
+          },
+          {
+            "en": "The Taklimakan Desert is very large.",
+            "role": "ext",
+            "zh": "塔克拉玛干沙漠非常大。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtæklɪməˈkæn ˈdezərt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tale": {
     "meanings": [
@@ -1421,6 +2062,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/tɔːk/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -1722,6 +2366,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "tanggula pass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唐古拉山口"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtæŋɡʊlə pɑːs/",
+      "us": "/ˈtæŋɡʊlə pæs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tangible": {
     "meanings": [
       {
@@ -1933,6 +2593,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "tanzania": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坦桑尼亚（东非国家）"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Tanzania for a trip.",
+            "role": "basic",
+            "zh": "我想去坦桑尼亚旅行。"
+          },
+          {
+            "en": "My friend is from Tanzania.",
+            "role": "ext",
+            "zh": "我的朋友来自坦桑尼亚。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtænzəˈniːə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tap": {
     "meanings": [
       {
@@ -1977,6 +2664,21 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tap one's feet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用脚打节拍"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tæp wʌnz fiːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tape": {
     "meanings": [
@@ -2064,7 +2766,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈteɪp rɪˌkɔːrdɪŋ/"
+      "uk": "/'teɪprɪk'ɔ:dɪŋ/",
+      "us": "/'teɪprɪk'ɔdɪŋ/"
     },
     "topic": "media",
     "level": "B1",
@@ -2292,6 +2995,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "tasmania": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "塔斯马尼亚岛（澳大利亚东南部岛屿）；塔斯马尼亚岛（位于澳洲东南方）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Tasmania someday.",
+            "role": "basic",
+            "zh": "我真的想有一天去塔斯马尼亚岛游玩。"
+          },
+          {
+            "en": "Have you ever been to Tasmania?",
+            "role": "ext",
+            "zh": "你去过塔斯马尼亚岛吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tæzˈmeɪniə/",
+      "us": "/tæzˈmenjə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tasmanian devil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "袋獾"
+        },
+        "sentences": [
+          {
+            "en": "I saw a Tasmanian devil at the zoo yesterday.",
+            "role": "basic",
+            "zh": "我昨天在动物园看到一只袋獾。"
+          },
+          {
+            "en": "The Tasmanian devil is a very unique animal.",
+            "role": "ext",
+            "zh": "袋獾是一种非常独特的动物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tazˈmeɪniən ˈdev(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "taste": {
     "meanings": [
       {
@@ -2409,7 +3167,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tætˈuː/"
+      "uk": "/təˈtuː/",
+      "us": "/tæˈtuː/"
     },
     "topic": "daily",
     "level": "A2",
@@ -2633,6 +3392,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "taylor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泰勒（名字）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Taylor at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到泰勒了。"
+          },
+          {
+            "en": "Taylor is a very nice person.",
+            "role": "ext",
+            "zh": "泰勒是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈteɪlə(r)/",
+      "us": "/ˈteɪlər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tea": {
     "meanings": [
       {
@@ -2705,6 +3492,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/tiːtʃ ˈɪŋɡlɪʃ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -2782,9 +3572,41 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtiːtʃəz deɪ/",
+      "us": "/ˈtiːtʃərz deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
+  },
+  "teachers' office": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教师办公室"
+        },
+        "sentences": [
+          {
+            "en": "I need to go to the teachers' office.",
+            "role": "basic",
+            "zh": "我需要去教师办公室。"
+          },
+          {
+            "en": "The teachers' office is on the second floor.",
+            "role": "ext",
+            "zh": "教师办公室在二楼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtiːtʃəz ˈɒfɪs/",
+      "us": "/ˈtiːtʃərz ˈɑːfɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "teaching": {
     "meanings": [
@@ -3180,6 +4002,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "techno": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子舞曲；高科技舞曲",
+          "en": "Techno is a form of modern electronic music with a very fast beat."
+        },
+        "sentences": [
+          {
+            "en": "I like techno music.",
+            "role": "basic",
+            "zh": "我喜欢电子音乐。"
+          },
+          {
+            "en": "He is into techno.",
+            "role": "ext",
+            "zh": "他对电子音乐很感兴趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈteknəʊ/",
+      "us": "/ˈteknoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "technological": {
     "meanings": [
       {
@@ -3335,6 +4186,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "teenage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十几岁的，青少年的",
+          "en": "Teenage children are aged between thirteen and nineteen years old."
+        },
+        "sentences": [
+          {
+            "en": "Many teenage students like pop music.",
+            "role": "basic",
+            "zh": "许多青少年学生喜欢流行音乐。"
+          },
+          {
+            "en": "Teenage years are full of changes.",
+            "role": "ext",
+            "zh": "青少年时期充满了变化。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtiːneɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "teenager": {
     "meanings": [
       {
@@ -3451,7 +4330,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtelɪkəˌmjuːnɪˈkeɪʃnz/"
+      "uk": "/ˌtelɪkəˌmjuːnɪˈkeɪʃ(ə)nz/",
+      "us": "/ˌtelikəˌmjuːnɪˈkeɪʃ(ə)nz/"
     },
     "topic": "technology",
     "level": "B2",
@@ -3683,7 +4563,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈteleks/"
+      "uk": "/ˈteleks/",
+      "us": "/ˈtelˌeks/"
     },
     "topic": "technology",
     "level": "B2",
@@ -3768,6 +4649,33 @@
     "topic": "arts",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "tell the truth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说实话"
+        },
+        "sentences": [
+          {
+            "en": "You should tell the truth.",
+            "role": "basic",
+            "zh": "你应该说实话。"
+          },
+          {
+            "en": "I want you to tell the truth.",
+            "role": "ext",
+            "zh": "我想要你说实话。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tel ðə truːθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "teller": {
     "meanings": [
@@ -4002,7 +4910,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtempleɪt/"
+      "uk": "/ˈtempleɪt/",
+      "us": "/ˈtemplət/"
     },
     "topic": "technology",
     "level": "B1",
@@ -4141,7 +5050,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtemprəri/"
+      "uk": "/ˈtemprəri/",
+      "us": "/ˈtempəreri/"
     },
     "topic": "daily",
     "level": "B1",
@@ -4422,6 +5332,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tend to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "趋于做；易于做"
+        },
+        "sentences": [
+          {
+            "en": "I tend to get up late on weekends.",
+            "role": "basic",
+            "zh": "我在周末往往会起得很晚。"
+          },
+          {
+            "en": "He tends to forget things easily.",
+            "role": "ext",
+            "zh": "他往往很容易忘事。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tend tuː duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tendency": {
     "meanings": [
@@ -5055,7 +5992,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtɜːmɪneɪt/"
+      "uk": "/ˈtɜːmɪneɪt/",
+      "us": "/ˈtɜːrmɪneɪt/"
     },
     "topic": "work",
     "level": "C1",
@@ -5124,6 +6062,38 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "terracotta army": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兵马俑"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌterəˈkɒtə ˈɑːmi/",
+      "us": "/ˌterəˈkɑːtə ˈɑːrmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "terracotta warrior": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兵马俑"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌterəˈkɒtə ˈwɒriə(r)/",
+      "us": "/ˌterəˈkɑːtə ˈwɔːriər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "terrain": {
     "meanings": [
@@ -5467,6 +6437,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "terry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤用于制作毛巾、婴儿尿布等的）毛圈棉织物，毛巾布"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈteri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "terse": {
     "meanings": [
       {
@@ -5581,6 +6566,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "test out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底检验；考验"
+        },
+        "sentences": [
+          {
+            "en": "I want to test out this new app.",
+            "role": "basic",
+            "zh": "我想要测试这个新的应用程序。"
+          },
+          {
+            "en": "Let's test out the new recipe today.",
+            "role": "ext",
+            "zh": "今天让我们测试新的食谱吧。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/test aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "testament": {
     "meanings": [
       {
@@ -5667,7 +6679,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtestɪməni/"
+      "uk": "/ˈtestɪməni/",
+      "us": "/ˈtestɪmoʊni/"
     },
     "topic": "society",
     "level": "B2",
@@ -5919,6 +6932,33 @@
     "level": "A2",
     "origin": "word-atlas"
   },
+  "thailand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泰国"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to Thailand.",
+            "role": "basic",
+            "zh": "我真的很想去泰国。"
+          },
+          {
+            "en": "My friend is from Thailand.",
+            "role": "ext",
+            "zh": "我的朋友来自泰国。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtaɪlænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "than": {
     "meanings": [
       {
@@ -5991,6 +7031,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/ˈθæŋk juː/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -6026,6 +7069,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "thankfully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感激地；幸亏",
+          "en": "You use thankfully in order to express approval or happiness about a statement that you are making."
+        },
+        "sentences": [
+          {
+            "en": "I lost my wallet, but thankfully someone found it and returned it to me.",
+            "role": "basic",
+            "zh": "我丢了钱包，但谢天谢地，有人捡到并归还给我了。"
+          },
+          {
+            "en": "It rained a lot yesterday, but thankfully I had an umbrella with me.",
+            "role": "ext",
+            "zh": "昨天雨下得很大，但幸好我带了伞。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈθæŋkfəli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "thanks": {
     "meanings": [
       {
@@ -6056,6 +7127,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "thanks to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幸亏；由于；因为"
+        },
+        "sentences": [
+          {
+            "en": "I passed the exam thanks to your help.",
+            "role": "basic",
+            "zh": "由于你的帮助，我通过了考试。"
+          },
+          {
+            "en": "We arrived on time thanks to the good traffic.",
+            "role": "ext",
+            "zh": "多亏了良好的交通状况，我们按时到达了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/θæŋks tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "thanksgiving": {
     "meanings": [
@@ -6200,6 +7298,454 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "the adventures of tom sawyer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《汤姆・索亚历险记》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈˈðə ˈædˈventʃərz ɒv ˈtɒm ˈsɔːjə r/",
+      "us": "/ˈˈðə ˈædˈventʃərz ʌv ˈtɑːm ˈsɔːjər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the amazon rainforest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚马逊森林；亚马逊雨林"
+        },
+        "sentences": [
+          {
+            "en": "Many unique animals live in the Amazon rainforest.",
+            "role": "basic",
+            "zh": "许多独特的动物生活在亚马逊雨林中。"
+          },
+          {
+            "en": "The Amazon rainforest is very important for the earth's climate.",
+            "role": "ext",
+            "zh": "亚马逊雨林对地球的气候非常重要。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈæməzən ˈreɪnfɒrɪst/",
+      "us": "/ði ˈæməzɑːn ˈreɪnfɔːrɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the amish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿米什人；亚米希人"
+        },
+        "sentences": [
+          {
+            "en": "I saw the Amish at the market yesterday.",
+            "role": "basic",
+            "zh": "我昨天在市场看到了阿米什人。"
+          },
+          {
+            "en": "The Amish live a simple life.",
+            "role": "ext",
+            "zh": "阿米什人过着简单的生活。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ði ˈɑːmɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the andes mountains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安第斯山脉"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Andes mountains.",
+            "role": "basic",
+            "zh": "我真的很想去安第斯山脉游玩。"
+          },
+          {
+            "en": "Many unique plants grow in the Andes mountains.",
+            "role": "ext",
+            "zh": "许多独特的植物生长在安第斯山脉。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈændiːz ˈmaʊntɪns/",
+      "us": "/ði ˈændiːz ˈmaʊntəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the antarctic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南极洲；[地理] 南极地区"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Antarctic.",
+            "role": "basic",
+            "zh": "我真的想去南极看看。"
+          },
+          {
+            "en": "Many scientists study in the Antarctic.",
+            "role": "ext",
+            "zh": "许多科学家在南极进行研究。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ænˈtɑːktɪk/",
+      "us": "/ði ænˈtɑːrktɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the arctic circle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北极圈"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Arctic Circle one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去北极圈游玩。"
+          },
+          {
+            "en": "The Arctic Circle is a very cold place.",
+            "role": "ext",
+            "zh": "北极圈是一个非常寒冷的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈɑːktɪk ˈsɜːk(ə)l/",
+      "us": "/ði ˈɑːrktɪk ˈsɜːrk(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the arctic ocean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北冰洋"
+        },
+        "sentences": [
+          {
+            "en": "The ice in the Arctic Ocean is melting rapidly.",
+            "role": "basic",
+            "zh": "北冰洋里的冰正在迅速融化。"
+          },
+          {
+            "en": "Many unique species live in the Arctic Ocean.",
+            "role": "ext",
+            "zh": "许多独特的物种生活在北冰洋。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈɑːktɪk ˈəʊʃ(ə)n/",
+      "us": "/ði ˈɑːrktɪk ˈoʊʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the bay of islands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岛屿湾；群岛湾"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Bay of Islands.",
+            "role": "basic",
+            "zh": "我真的很想去参观岛屿湾。"
+          },
+          {
+            "en": "Many tourists go to the Bay of Islands every year.",
+            "role": "ext",
+            "zh": "每年有许多游客去岛屿湾。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə beɪ əv ˈɑɪlənds/",
+      "us": "/ðə beɪ əv ˈaɪlənds/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the belt and road initiative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一带一路倡议"
+        },
+        "sentences": [
+          {
+            "en": "Many countries have joined The Belt and Road Initiative.",
+            "role": "basic",
+            "zh": "许多国家已经加入了‘一带一路’倡议。"
+          },
+          {
+            "en": "I think The Belt and Road Initiative promotes cultural exchanges.",
+            "role": "ext",
+            "zh": "我认为‘一带一路’倡议促进了文化交流。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə belt ænd rəʊd ɪˈnɪʃətɪv/",
+      "us": "/ðə belt ænd roʊd ɪˈnɪʃətɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the big bang theory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大爆炸宇宙论；生活大爆炸（电视剧）"
+        },
+        "sentences": [
+          {
+            "en": "I like to watch the big bang theory.",
+            "role": "basic",
+            "zh": "我喜欢看《生活大爆炸》。"
+          },
+          {
+            "en": "The big bang theory is very interesting.",
+            "role": "ext",
+            "zh": "《生活大爆炸》非常有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə bɪɡ bæŋ ˈθɪəri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the communist manifesto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《共产党宣言》；共产党宣言"
+        },
+        "sentences": [
+          {
+            "en": "I read The Communist Manifesto last year.",
+            "role": "basic",
+            "zh": "我去年读了《共产党宣言》。"
+          },
+          {
+            "en": "Have you ever heard of The Communist Manifesto?",
+            "role": "ext",
+            "zh": "你曾经听说过《共产党宣言》吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈkɒmjənɪst ˌmænɪˈfestəʊ/",
+      "us": "/ðə ˈkɑːmjənɪst ˌmænɪˈfestoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the cowboy's flute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《牧笛》；牛仔的笛子"
+        },
+        "sentences": [
+          {
+            "en": "I heard The Cowboy's Flute at the concert last night.",
+            "role": "basic",
+            "zh": "我昨晚在音乐会上听到了《牛仔的长笛》。"
+          },
+          {
+            "en": "The Cowboy's Flute is a very unique piece of music.",
+            "role": "ext",
+            "zh": "《牛仔的长笛》是一首非常独特的乐曲。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈkaʊbɔɪz fluːt/",
+      "us": "/ðə ˈkaʊˌbɔɪz fluːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the crescent moon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《新月集》；新月"
+        },
+        "sentences": [
+          {
+            "en": "I saw The Crescent Moon in the sky last night.",
+            "role": "basic",
+            "zh": "我昨晚在天空中看到了新月。"
+          },
+          {
+            "en": "The Crescent Moon is very beautiful.",
+            "role": "ext",
+            "zh": "新月非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈkresənt muːn/",
+      "us": "/ðə ˈkres(ə)nt muːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the eiffel tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃菲尔铁塔"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Eiffel Tower.",
+            "role": "basic",
+            "zh": "我真的很想去参观埃菲尔铁塔。"
+          },
+          {
+            "en": "Have you ever seen the Eiffel Tower?",
+            "role": "ext",
+            "zh": "你见过埃菲尔铁塔吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈaɪfəl ˈtaʊə(r)/",
+      "us": "/ði ˈaɪfəl ˈtaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the elderly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老人；上了年纪的人"
+        },
+        "sentences": [
+          {
+            "en": "We should respect the elderly.",
+            "role": "basic",
+            "zh": "我们应该尊重老年人。"
+          },
+          {
+            "en": "The elderly need more care.",
+            "role": "ext",
+            "zh": "老年人需要更多的关怀。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈeldəli/",
+      "us": "/ði ˈɛldərli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the emerald isle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绿宝石岛；绿宝石岛（爱尔兰别名）"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the Emerald Isle one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去游览翡翠岛（爱尔兰）。"
+          },
+          {
+            "en": "Many stories are set in the Emerald Isle.",
+            "role": "ext",
+            "zh": "许多故事都以翡翠岛（爱尔兰）为背景。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ði ˈemərəld aɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the final problem": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《最后一案》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈðə ˈfaɪnl ˈprɒbləm/",
+      "us": "/ˈðə ˈfaɪnl ˈprɑːbləm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "the forbidden city": {
     "meanings": [
       {
@@ -6231,6 +7777,34 @@
     "level": "B1",
     "origin": "seed:jt-g6b"
   },
+  "the golden gate bridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "金门大桥"
+        },
+        "sentences": [
+          {
+            "en": "I have always wanted to visit the Golden Gate Bridge.",
+            "role": "basic",
+            "zh": "我一直想要去参观金门大桥。"
+          },
+          {
+            "en": "Is the Golden Gate Bridge very long?",
+            "role": "ext",
+            "zh": "金门大桥很长吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈɡəʊldən ɡeɪt brɪdʒ/",
+      "us": "/ðə ˈɡoʊldən ɡeɪt brɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "the great wall": {
     "meanings": [
       {
@@ -6261,6 +7835,229 @@
     "level": "B1",
     "origin": "seed:jt-g6b"
   },
+  "the haka": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈卡舞；哈卡"
+        },
+        "sentences": [
+          {
+            "en": "I saw the haka for the first time yesterday.",
+            "role": "basic",
+            "zh": "我昨天第一次看到哈卡舞。"
+          },
+          {
+            "en": "He wants to learn the haka.",
+            "role": "ext",
+            "zh": "他想要学习哈卡舞。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈhɑːkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the inca empire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印加帝国"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in the Inca Empire.",
+            "role": "basic",
+            "zh": "我对印加帝国感兴趣。"
+          },
+          {
+            "en": "Many secrets are hidden in the Inca Empire.",
+            "role": "ext",
+            "zh": "许多秘密隐藏在印加帝国之中。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈɪŋkə ˈempaɪə(r)/",
+      "us": "/ði ˈɪŋkə ˈempaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the international space station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国际空间站"
+        },
+        "sentences": [
+          {
+            "en": "Many astronauts have worked on the International Space Station.",
+            "role": "basic",
+            "zh": "许多宇航员在国际空间站工作过。"
+          },
+          {
+            "en": "Scientists study a lot of things on the International Space Station.",
+            "role": "ext",
+            "zh": "科学家们在国际空间站研究很多东西。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˌɪntəˈnæʃnəl speɪs ˈsteɪʃn/",
+      "us": "/ði ˌɪntərˈnæʃnəl speɪs ˈsteɪʃn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the jet propulsion laboratory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喷气推进实验室"
+        },
+        "sentences": [
+          {
+            "en": "I heard that the Jet Propulsion Laboratory is doing some amazing research.",
+            "role": "basic",
+            "zh": "我听说喷气推进实验室正在做一些很棒的研究。"
+          },
+          {
+            "en": "My friend wants to work at the Jet Propulsion Laboratory.",
+            "role": "ext",
+            "zh": "我的朋友想要在喷气推进实验室工作。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə dʒet prəˈpʌlʃ(ə)n ləˈbɒrətri/",
+      "us": "/ðə dʒet prəˈpʌlʃ(ə)n ˈlæbrətɔːri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the kremlin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克里姆林宫"
+        },
+        "sentences": [
+          {
+            "en": "I heard the Kremlin is a very important place in Russia.",
+            "role": "basic",
+            "zh": "我听说克里姆林宫在俄罗斯是一个非常重要的地方。"
+          },
+          {
+            "en": "Have you ever been to the Kremlin?",
+            "role": "ext",
+            "zh": "你去过克里姆林宫吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈkremlɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the little match girl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《卖火柴的小女孩》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈˈðə ˈlɪtl ˈmætʃ ˈɡɜːl/",
+      "us": "/ˈˈðə ˈlɪtl ˈmætʃ ˈɡɜːrl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the little prince": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《小王子》（短篇小说,法国作家安托万·德·圣埃克苏佩里著）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈðə ˈlɪtl ˈprɪns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the media": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大众传播媒介；舆论界"
+        },
+        "sentences": [
+          {
+            "en": "I don't trust the media completely.",
+            "role": "basic",
+            "zh": "我不完全信任媒体。"
+          },
+          {
+            "en": "The media has a great influence on public opinion.",
+            "role": "ext",
+            "zh": "媒体对公众舆论有很大的影响。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈmiːdiə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the middle ages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中世纪；中世纪：指从公元5世纪到15世纪的欧洲历史时期"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in The Middle Ages history.",
+            "role": "basic",
+            "zh": "我对中世纪历史感兴趣。"
+          },
+          {
+            "en": "The Middle Ages had a unique culture.",
+            "role": "ext",
+            "zh": "中世纪有独特的文化。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈmɪd(ə)l ˈeɪdʒɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "the ming tombs": {
     "meanings": [
       {
@@ -6290,6 +8087,471 @@
     "topic": "history",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "the mission district": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教会区"
+        },
+        "sentences": [
+          {
+            "en": "I love the Mission District.",
+            "role": "basic",
+            "zh": "我喜欢使命区。"
+          },
+          {
+            "en": "There are many cafes in the Mission District.",
+            "role": "ext",
+            "zh": "使命区有很多咖啡馆。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈmɪʃ(ə)n ˈdɪstrɪkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the movies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电影院；电影产业"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈmuːviz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the naadam festival": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "那达慕大会；那达慕节"
+        },
+        "sentences": [
+          {
+            "en": "I heard the Naadam festival is very interesting.",
+            "role": "basic",
+            "zh": "我听说那达慕大会非常有趣。"
+          },
+          {
+            "en": "When is the Naadam festival this year?",
+            "role": "ext",
+            "zh": "今年的那达慕大会是什么时候？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈnɑːdɑːm ˈfestɪv(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the national people's congress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全国人民代表大会"
+        },
+        "sentences": [
+          {
+            "en": "I heard that the National People's Congress is very important for our country.",
+            "role": "basic",
+            "zh": "我听说全国人民代表大会对我们国家非常重要。"
+          },
+          {
+            "en": "The National People's Congress represents the will of the people.",
+            "role": "ext",
+            "zh": "全国人民代表大会代表人民的意志。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈnæʃnəl ˈpi:p(ə)lz ˈkɒŋɡres/",
+      "us": "/ðə ˈnæʃnəl ˈpi:p(ə)lz ˈkɑːŋɡrəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the nile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尼罗河；尼罗河（埃及的一条河流）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit the Nile.",
+            "role": "basic",
+            "zh": "我想要去游览尼罗河。"
+          },
+          {
+            "en": "The Nile is very long.",
+            "role": "ext",
+            "zh": "尼罗河很长。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə naɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the normans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诺曼人"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about the Normans.",
+            "role": "basic",
+            "zh": "我读了一本关于诺曼人的书。"
+          },
+          {
+            "en": "My teacher told us some stories of the Normans.",
+            "role": "ext",
+            "zh": "我的老师给我们讲了一些诺曼人的故事。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈnɔːmənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the north / south pole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北极/南极"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə nɔːθ saʊθ pəʊl/",
+      "us": "/ðə nɔːrθ saʊθ poʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the ob-gyn department": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妇产科"
+        },
+        "sentences": [
+          {
+            "en": "I need to go to the OB - GYN department.",
+            "role": "basic",
+            "zh": "我需要去妇产科。"
+          },
+          {
+            "en": "She works in the OB - GYN department.",
+            "role": "ext",
+            "zh": "她在妇产科工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˌɒb ˈɡaɪn dɪˈpɑːtmənt/",
+      "us": "/ðə ˌɑːb ˈɡaɪn dɪˈpɑːrtmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the old man and the sea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《老人与海》；老人与海（书名）"
+        },
+        "sentences": [
+          {
+            "en": "I have read The Old Man and the Sea.",
+            "role": "basic",
+            "zh": "我读过《老人与海》。"
+          },
+          {
+            "en": "He likes The Old Man and the Sea very much.",
+            "role": "ext",
+            "zh": "他非常喜欢《老人与海》。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði əʊld mæn ænd ðə siː/",
+      "us": "/ði oʊld mæn ænd ðə siː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the olympics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥林匹克运动会"
+        },
+        "sentences": [
+          {
+            "en": "I really want to watch the Olympics.",
+            "role": "basic",
+            "zh": "我真的很想看奥运会。"
+          },
+          {
+            "en": "The Olympics are very exciting.",
+            "role": "ext",
+            "zh": "奥运会非常令人兴奋。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði əˈlɪmpɪks/",
+      "us": "/ði oʊˈlɪmpɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the people's republic of china": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中华人民共和国"
+        },
+        "sentences": [
+          {
+            "en": "I love the People's Republic of China.",
+            "role": "basic",
+            "zh": "我热爱中华人民共和国。"
+          },
+          {
+            "en": "The People's Republic of China is my motherland.",
+            "role": "ext",
+            "zh": "中华人民共和国是我的祖国。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈpiːp(ə)lz rɪˈpʌblɪk əv ˈtʃaɪnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the phantom of the opera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《歌剧魅影》；歌剧魅影（歌曲名）"
+        },
+        "sentences": [
+          {
+            "en": "I have watched The Phantom of the Opera.",
+            "role": "basic",
+            "zh": "我看过《歌剧魅影》。"
+          },
+          {
+            "en": "She loves the music in The Phantom of the Opera.",
+            "role": "ext",
+            "zh": "她喜欢《歌剧魅影》里的音乐。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈfæntəm əv ði ˈɒpərə/",
+      "us": "/ðə ˈfæntəm əv ði ˈɑːpərə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the red army": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红军"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə red ˈɑːmi/",
+      "us": "/ðə red ˈɑːrmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the renaissance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文艺复兴（时期）；文艺复兴"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in the Renaissance.",
+            "role": "basic",
+            "zh": "我对文艺复兴时期感兴趣。"
+          },
+          {
+            "en": "Many great artists emerged during the Renaissance.",
+            "role": "ext",
+            "zh": "许多伟大的艺术家在文艺复兴时期涌现。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə rɪˈneɪs(ə)ns/",
+      "us": "/ðə ˈrenəsɑːns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the richmond district": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里士满区"
+        },
+        "sentences": [
+          {
+            "en": "I live in the Richmond District.",
+            "role": "basic",
+            "zh": "我住在里士满区。"
+          },
+          {
+            "en": "The Richmond District is a nice place to visit.",
+            "role": "ext",
+            "zh": "里士满区是一个游玩的好地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈrɪtʃmənd ˈdɪstrɪkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the romance of the three kingdoms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《三国演义》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈðə ˈrəʊˈmæns ɒv ðə ˈθriː ˈkɪŋdəmz/",
+      "us": "/ˈðə ˈroʊˈmæns ʌv ðə ˈθriː ˈkɪŋdəmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the secret garden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《秘密花园》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈˈðə ˈsiːkrət ˈɡɑːdn/",
+      "us": "/ˈˈðə ˈsiːkrət ˈɡɑːrdn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the silk road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丝绸之路；丝绸之路：古代连接中国和地中海地区的一条重要贸易路线"
+        },
+        "sentences": [
+          {
+            "en": "I want to learn more about the Silk Road.",
+            "role": "basic",
+            "zh": "我想要更多地了解丝绸之路。"
+          },
+          {
+            "en": "Many goods were traded on the Silk Road.",
+            "role": "ext",
+            "zh": "许多货物在丝绸之路上被交易。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə sɪlk rəʊd/",
+      "us": "/ðə sɪlk roʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the south pole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南极"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to the South Pole.",
+            "role": "basic",
+            "zh": "我真的很想去南极。"
+          },
+          {
+            "en": "Scientists often do research at the South Pole.",
+            "role": "ext",
+            "zh": "科学家们经常在南极做研究。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə saʊθ pəʊl/",
+      "us": "/ðə saʊθ poʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "the summer palace": {
     "meanings": [
@@ -6352,6 +8614,160 @@
     "level": "B1",
     "origin": "seed:jt-g6b"
   },
+  "the terracotta army": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兵马俑"
+        },
+        "sentences": [
+          {
+            "en": "I really want to see the Terracotta Army one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去看兵马俑。"
+          },
+          {
+            "en": "Have you ever heard of the Terracotta Army?",
+            "role": "ext",
+            "zh": "你听说过兵马俑吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˌterəˈkɒtə ˈɑːmi/",
+      "us": "/ðə ˌterəˈkɑːtə ˈɑːrmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the three-body problem": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三体问题"
+        },
+        "sentences": [
+          {
+            "en": "I'm reading The Three - Body Problem.",
+            "role": "basic",
+            "zh": "我正在读《三体》。"
+          },
+          {
+            "en": "Have you heard of The Three - Body Problem?",
+            "role": "ext",
+            "zh": "你听说过《三体》吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə θriː-ˈbɒdi ˈprɒbləm/",
+      "us": "/ðə θriː-ˈbɑːdi ˈprɑːbləm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the time machine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《时间机器》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈðə ˈtaɪm məˈʃiːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the uk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英国；“the United Kingdom”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit the UK one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去英国游玩。"
+          },
+          {
+            "en": "My friend is from the UK.",
+            "role": "ext",
+            "zh": "我的朋友来自英国。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˌjuː ˈkeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the upper class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上层阶级；上层阶级：指社会中地位较高、财富较多的人群通常拥有更高的社会地位、更多的特权和更好的生活条件"
+        },
+        "sentences": [
+          {
+            "en": "In the upper class, people often have luxurious lifestyles.",
+            "role": "basic",
+            "zh": "在上层阶级中，人们往往有着奢华的生活方式。"
+          },
+          {
+            "en": "Some traditions are more popular in the upper class.",
+            "role": "ext",
+            "zh": "一些传统在上层阶级中更流行。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ði ˈʌpə klɑːs/",
+      "us": "/ði ˈʌpər klæs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the uros": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌鲁斯人；乌鲁斯人的"
+        },
+        "sentences": [
+          {
+            "en": "I heard about the Uros before.",
+            "role": "basic",
+            "zh": "我之前听说过乌鲁斯人。"
+          },
+          {
+            "en": "The Uros have a unique culture.",
+            "role": "ext",
+            "zh": "乌鲁斯人有独特的文化。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈjuːrəʊz/",
+      "us": "/ðə ˈjuːroʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "the usa": {
     "meanings": [
       {
@@ -6381,6 +8797,165 @@
     "topic": "society",
     "level": "A2",
     "origin": "seed:jt-g4a-2025"
+  },
+  "the ussr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏联；苏联（Union of Soviet Socialist Republics）"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about the USSR yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于苏联的书。"
+          },
+          {
+            "en": "Many people were interested in the USSR at that time.",
+            "role": "ext",
+            "zh": "当时很多人对苏联感兴趣。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˌjuː es es ˈɑː(r)/",
+      "us": "/ðə ˌjuː es es ˈɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the victorian era": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维多利亚时代"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in the Victorian era.",
+            "role": "basic",
+            "zh": "我对维多利亚时代感兴趣。"
+          },
+          {
+            "en": "The Victorian era had unique fashion styles.",
+            "role": "ext",
+            "zh": "维多利亚时代有着独特的时尚风格。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə vɪkˈtɔːriən ˈɪərə/",
+      "us": "/ðə vɪkˈtɔːriən ˈɪrə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the victory museum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胜利博物馆"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ðə ˈvɪktəri mjuːˈzɪəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the warring states period": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "战国时期 (475-221BCE,中国历史时期)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə ˈwɔːrɪŋ steɪts ˈpɪəriəd/",
+      "us": "/ðə ˈwɔːrɪŋ steɪts ˈpɪriəd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the wenhai scholarship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "“文海”奖学金；文海奖学金"
+        },
+        "sentences": [
+          {
+            "en": "I heard that the Wenhai Scholarship is very hard to get.",
+            "role": "basic",
+            "zh": "我听说文海奖学金很难获得。"
+          },
+          {
+            "en": "He is applying for the Wenhai Scholarship.",
+            "role": "ext",
+            "zh": "他正在申请文海奖学金。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə wenhaɪ ˈskɒləʃɪp/",
+      "us": "/ðə wenhaɪ ˈskɑːlərʃɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the wonderful wizard of oz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《绿野仙踪》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈˈðə ˈwʌndəˈfʊl ˈwɪzəd ɒv ˈɒz/",
+      "us": "/ˈˈðə ˈwʌndəˈfʊl ˈwɪzərd ʌv ˈɑːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "the world wide web": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "万维网；万维网：互联网上的一个信息系统"
+        },
+        "sentences": [
+          {
+            "en": "I often search for information on the World Wide Web.",
+            "role": "basic",
+            "zh": "我经常在万维网上搜索信息。"
+          },
+          {
+            "en": "The World Wide Web has changed our lives a great deal.",
+            "role": "ext",
+            "zh": "万维网极大地改变了我们的生活。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ðə wɜːld waɪd web/",
+      "us": "/ðə wɜːrld waɪd web/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "theater": {
     "meanings": [
@@ -6777,6 +9352,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "theoretical framework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "理论框架；理论框架：指在研究或分析某个问题时所采用的理论基础和概念框架它提供了研究的理论基础和指导"
+        },
+        "sentences": [
+          {
+            "en": "We need to build theoretical framework for this research.",
+            "role": "basic",
+            "zh": "我们需要为这项研究构建理论框架。"
+          },
+          {
+            "en": "The theoretical framework can help us understand the problem better.",
+            "role": "ext",
+            "zh": "这个理论框架能帮助我们更好地理解这个问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌθɪəˈretɪk(ə)l ˈfreɪmwɜːk/",
+      "us": "/ˌθiːəˈretɪk(ə)l ˈfreɪmwɜːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "theory": {
     "meanings": [
       {
@@ -6959,7 +9562,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌðeəˈbaɪ/"
+      "uk": "/ˌðeəˈbaɪ/",
+      "us": "/ˌðerˈbaɪ/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -7316,12 +9920,17 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "他们是；她们是；它们是"
+          "zh": "他们是；她们是；它们是",
+          "en": "They're is the usual spoken form of 'they are'."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ðeə(r)/",
+      "us": "/ðer/"
+    },
     "topic": "uncategorized",
     "level": "A2",
     "origin": "seed:jt-g5a"
@@ -7605,6 +10214,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "think about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "考虑"
+        },
+        "sentences": [
+          {
+            "en": "I think about my future sometimes.",
+            "role": "basic",
+            "zh": "我有时会思考我的未来。"
+          },
+          {
+            "en": "You should think about your health.",
+            "role": "ext",
+            "zh": "你应该考虑你的健康。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/θɪŋk əˈbaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "think of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "考虑；想起"
+        },
+        "sentences": [
+          {
+            "en": "I think of my mother when I see this flower.",
+            "role": "basic",
+            "zh": "当我看到这朵花时就想起我的妈妈。"
+          },
+          {
+            "en": "He think of a good idea for the party.",
+            "role": "ext",
+            "zh": "他为聚会想出了一个好主意。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/θɪŋk əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "thinker": {
     "meanings": [
       {
@@ -7741,12 +10404,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θɜːd/"
+      "uk": "/θɜːd/",
+      "us": "/θɜːrd/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "thirdly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第三",
+          "en": "You use thirdly when you want to make a third point or give a third reason for something."
+        },
+        "sentences": [
+          {
+            "en": "I have three reasons for not liking this movie. Firstly, the plot is boring. Secondly, the acting is not good. Thirdly, the music is too loud.",
+            "role": "basic",
+            "zh": "我不喜欢这部电影有三个原因。首先，情节很无聊。其次，演技不好。第三，音乐太吵了。"
+          },
+          {
+            "en": "We need to do three things to finish this project. Firstly, we should make a plan. Secondly, we have to gather materials. Thirdly, we start to work on it.",
+            "role": "ext",
+            "zh": "我们需要做三件事来完成这个项目。首先，我们应该制定一个计划。其次，我们得收集材料。第三，我们开始着手做这个项目。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈθɜːdli/",
+      "us": "/ˈθɜːrdli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "thirst": {
     "meanings": [
@@ -7772,7 +10465,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θɜːst/"
+      "uk": "/θɜːst/",
+      "us": "/θɜːrst/"
     },
     "topic": "health",
     "level": "B1",
@@ -7964,7 +10658,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈθɜːti/"
+      "uk": "/ˈθɜːti/",
+      "us": "/ˈθɜːrti/"
     },
     "topic": "daily",
     "level": "A1",
@@ -8046,6 +10741,50 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "thomas orde-lees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "托马斯·奥德利斯；托马斯Orde-Lees"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Thomas Orde - Lees was a very interesting person.",
+            "role": "basic",
+            "zh": "我听说托马斯·奥德 - 利斯是一个非常有趣的人。"
+          },
+          {
+            "en": "Thomas Orde - Lees has a unique name.",
+            "role": "ext",
+            "zh": "托马斯·奥德 - 利斯有一个独特的名字。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtɒməs ɔːd liːz/",
+      "us": "/ˈtɑːməs ɔːrd liːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "thompson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汤普森"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtɒmpsən/",
+      "us": "/ˈtɑːmpsən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "thorn": {
     "meanings": [
       {
@@ -8070,7 +10809,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θɔːn/"
+      "uk": "/θɔːn/",
+      "us": "/θɔːrn/"
     },
     "topic": "nature",
     "level": "B1",
@@ -8295,6 +11035,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "thousands of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数以千计；成千上万"
+        },
+        "sentences": [
+          {
+            "en": "There are thousands of stars in the sky.",
+            "role": "basic",
+            "zh": "天空中有数以千计的星星。"
+          },
+          {
+            "en": "Thousands of people come to this city every year.",
+            "role": "ext",
+            "zh": "每年有成千上万的人来到这个城市。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈθaʊz(ə)ndz əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "thrash": {
     "meanings": [
@@ -8557,6 +11324,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "threw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扔；掉",
+          "en": "Threw is the past tense of throw."
+        },
+        "sentences": [
+          {
+            "en": "He threw the ball to me.",
+            "role": "basic",
+            "zh": "他把球扔给了我。"
+          },
+          {
+            "en": "She threw her bag on the sofa.",
+            "role": "ext",
+            "zh": "她把她的包扔在沙发上。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/θruː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "thrift": {
     "meanings": [
       {
@@ -8784,7 +11579,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θrəʊt/"
+      "uk": "/θrəʊt/",
+      "us": "/θroʊt/"
     },
     "topic": "health",
     "level": "B1",
@@ -9031,6 +11827,34 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "thrown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丢弃；抛"
+        },
+        "sentences": [
+          {
+            "en": "I throw the ball to him.",
+            "role": "basic",
+            "zh": "我把球扔给他。"
+          },
+          {
+            "en": "He throws a stone into the river.",
+            "role": "ext",
+            "zh": "他把一块石头扔进河里。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/θrəʊn/",
+      "us": "/θroʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "thrust": {
     "meanings": [
       {
@@ -9131,7 +11955,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θʌɡ/"
+      "uk": "/θʌg/",
+      "us": "/θʌɡ/"
     },
     "topic": "society",
     "level": "B1",
@@ -9351,7 +12176,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/θwɔːt/"
+      "uk": "/θwɔːt/",
+      "us": "/θwɔːrt/"
     },
     "topic": "society",
     "level": "B2",
@@ -9413,12 +12239,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tɪˈbetn/"
+      "uk": "/tɪˈbetən/",
+      "us": "/tɪˈbet(ə)n/"
     },
     "topic": "society",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "tibetan antelope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "藏羚羊"
+        },
+        "sentences": [
+          {
+            "en": "The Tibetan antelope is a precious wild animal.",
+            "role": "basic",
+            "zh": "藏羚羊是一种珍贵的野生动物。"
+          },
+          {
+            "en": "I saw a Tibetan antelope on TV.",
+            "role": "ext",
+            "zh": "我在电视上看到了一只藏羚羊。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɪˈbetən ˈæntɪləʊp/",
+      "us": "/tɪˈbet(ə)n ˈæntɪloʊp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tibia": {
     "meanings": [
@@ -9889,7 +12744,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtaɪɡrəs/"
+      "uk": "/ˈtaɪgrəs/",
+      "us": "/ˈtaɪɡrɪs/"
     },
     "topic": "nature",
     "level": "B2",
@@ -9956,6 +12812,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tilly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒂莉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtɪli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tilt": {
     "meanings": [
@@ -10082,6 +12953,34 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "time zone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时区"
+        },
+        "sentences": [
+          {
+            "en": "I'm so confused about the time zone difference between New York and Beijing.",
+            "role": "basic",
+            "zh": "我对纽约和北京之间的时区差异感到很困惑。"
+          },
+          {
+            "en": "When traveling abroad, you need to adjust to the local time zone.",
+            "role": "ext",
+            "zh": "当出国旅行时，你需要适应当地时区。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtaɪm zəʊn/",
+      "us": "/ˈtaɪm zoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "time-consuming": {
     "meanings": [
       {
@@ -10142,6 +13041,33 @@
     "topic": "daily",
     "level": "B2",
     "origin": "book:cet6"
+  },
+  "times square": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时代广场（位于美国纽约市曼哈顿的一个著名广场和旅游景点）"
+        },
+        "sentences": [
+          {
+            "en": "I met my friend in Times Square.",
+            "role": "basic",
+            "zh": "我在时代广场遇到了我的朋友。"
+          },
+          {
+            "en": "There are many tourists in Times Square.",
+            "role": "ext",
+            "zh": "时代广场有很多游客。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtaɪmz skweə/",
+      "us": "/ˈtaɪmz skwer/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "timetable": {
     "meanings": [
@@ -10235,6 +13161,33 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "timo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒂莫"
+        },
+        "sentences": [
+          {
+            "en": "I saw Timo at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到蒂莫了。"
+          },
+          {
+            "en": "Timo is a very nice guy.",
+            "role": "ext",
+            "zh": "蒂莫是一个非常好的人。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtaɪməʊ/",
+      "us": "/ˈtaɪmoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tin": {
     "meanings": [
       {
@@ -10265,6 +13218,60 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tin how temple": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天后宫；天公庙"
+        },
+        "sentences": [
+          {
+            "en": "I visited Tin How Temple last week.",
+            "role": "basic",
+            "zh": "我上周参观了天后庙。"
+          },
+          {
+            "en": "Have you ever been to Tin How Temple?",
+            "role": "ext",
+            "zh": "你去过天后庙吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tɪn haʊ ˈtemp(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tina": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒂娜（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Tina at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到蒂娜了。"
+          },
+          {
+            "en": "Tina likes reading books.",
+            "role": "ext",
+            "zh": "蒂娜喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtiːnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tinge": {
     "meanings": [
@@ -10335,7 +13342,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtɪŋɡl/"
+      "uk": "/ˈtɪŋgl/",
+      "us": "/ˈtɪŋɡəl/"
     },
     "topic": "health",
     "level": "B1",
@@ -10529,7 +13537,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtɪptəʊ/"
+      "uk": "/ˈtɪptəʊ/",
+      "us": "/ˈtɪptoʊ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -10673,7 +13682,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtaɪəsəm/"
+      "uk": "/ˈtaɪəsəm/",
+      "us": "/ˈtaɪərsəm/"
     },
     "topic": "daily",
     "level": "C1",
@@ -10785,12 +13795,48 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtaɪtn/"
+      "uk": "/ˈtaɪtən/",
+      "us": "/ˈtaɪt(ə)n/"
     },
     "topic": "society",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "titanic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "庞大的；巨大的",
+          "en": "If you describe something as titanic, you mean that it is very big or important, and usually that it involves very powerful forces."
+        },
+        "sentences": [
+          {
+            "en": "The titanic ship was very large.",
+            "role": "basic",
+            "zh": "泰坦尼克号船非常大。"
+          },
+          {
+            "en": "I read a book about the titanic.",
+            "role": "ext",
+            "zh": "我读了一本关于泰坦尼克号的书。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "（Titanic）泰坦尼克号"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/taɪˈtænɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "title": {
     "meanings": [
@@ -10854,6 +13900,126 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "to be frank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坦白地说；说实话"
+        },
+        "sentences": [
+          {
+            "en": "I don't like that movie, to be frank.",
+            "role": "basic",
+            "zh": "坦率地说，我不喜欢那部电影。"
+          },
+          {
+            "en": "He is not a good fit for this job, to be frank.",
+            "role": "ext",
+            "zh": "老实说，他不适合这份工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuː biː fræŋk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "to be honest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老实说；说实在的"
+        },
+        "sentences": [
+          {
+            "en": "I don't really like this movie, to be honest.",
+            "role": "basic",
+            "zh": "说实话，我不太喜欢这部电影。"
+          },
+          {
+            "en": "He is not a good cook, to be honest.",
+            "role": "ext",
+            "zh": "老实说，他不是个好厨师。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tuː biː ˈɒnɪst/",
+      "us": "/tuː biː ˈɑːnɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "to extent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到……程度；在……程度上"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "to name but a few": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "略举几例；只是列举其中几个而已：用于表示只列举其中几个例子"
+        },
+        "sentences": [
+          {
+            "en": "There are so many great movies, to name but a few, 'The Godfather', 'Pride and Prejudice' and 'Inception'.",
+            "role": "basic",
+            "zh": "有很多很棒的电影，仅举几个例子，《教父》、《傲慢与偏见》和《盗梦空间》。"
+          },
+          {
+            "en": "I love different kinds of fruits, to name but a few, apples, bananas and strawberries.",
+            "role": "ext",
+            "zh": "我喜欢不同种类的水果，仅举几个例子，苹果、香蕉和草莓。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuː neɪm bət ə fjuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "to sb's surprise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出乎某人的意料"
+        },
+        "sentences": [
+          {
+            "en": "He passed the exam, to my surprise.",
+            "role": "basic",
+            "zh": "他通过了考试，令我惊讶的是。"
+          },
+          {
+            "en": "She won the first prize, to his surprise.",
+            "role": "ext",
+            "zh": "她赢得了一等奖，让他吃惊的是。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tə ˈsʌmbədiːz səˈpraɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "to school": {
     "meanings": [
       {
@@ -10884,6 +14050,34 @@
     "topic": "education",
     "level": "A2",
     "origin": "seed:pep-g4b-legacy"
+  },
+  "to start with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首先；作为开始（等于 for a start）"
+        },
+        "sentences": [
+          {
+            "en": "I don't have much money, to start with.",
+            "role": "basic",
+            "zh": "首先，我没有多少钱。"
+          },
+          {
+            "en": "There are a lot of problems here, to start with, the traffic is really bad.",
+            "role": "ext",
+            "zh": "这里有很多问题，首先，交通非常糟糕。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tuː stɑːt wɪð/",
+      "us": "/tuː stɑːrt wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "toad": {
     "meanings": [
@@ -11043,6 +14237,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "todd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "托德；托德（姓氏"
+        },
+        "sentences": [
+          {
+            "en": "I saw Todd at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到托德了。"
+          },
+          {
+            "en": "Todd is a very nice guy.",
+            "role": "ext",
+            "zh": "托德是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɒd/",
+      "us": "/tɑːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "toddle": {
     "meanings": [
       {
@@ -11106,6 +14328,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tofu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆腐"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat tofu.",
+            "role": "basic",
+            "zh": "我喜欢吃豆腐。"
+          },
+          {
+            "en": "My mother often cooks tofu.",
+            "role": "ext",
+            "zh": "我妈妈经常做豆腐。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtəʊfuː/",
+      "us": "/ˈtoʊfuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "together": {
     "meanings": [
@@ -11402,6 +14652,50 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "tom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雄猫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɒm/",
+      "us": "/tɑm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tom crean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汤姆·克林；汤姆·克林：爱尔兰南极探险家"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Tom Crean is a great person.",
+            "role": "basic",
+            "zh": "我听说汤姆·克林是个很棒的人。"
+          },
+          {
+            "en": "Tom Crean likes to travel around the world.",
+            "role": "ext",
+            "zh": "汤姆·克林喜欢环游世界。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɒm kriːn/",
+      "us": "/tɑːm kriːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tomato": {
     "meanings": [
       {
@@ -11458,7 +14752,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/təˈmɑːtəʊz wɪð eɡz/"
+      "uk": "/təˈmɑːtəz wɪð eɡz/",
+      "us": "/təˈmeɪtoʊz wɪð eɡz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -11495,6 +14790,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "tomb-sweeping day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清明节"
+        },
+        "sentences": [
+          {
+            "en": "I will go to visit my ancestors' graves on Tomb - sweeping Day.",
+            "role": "basic",
+            "zh": "我将在清明节去祭拜我的祖先的坟墓。"
+          },
+          {
+            "en": "Tomb - sweeping Day is a traditional festival in China.",
+            "role": "ext",
+            "zh": "清明节是中国的一个传统节日。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuːm ˈswiːpɪŋ deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tomorrow": {
     "meanings": [
       {
@@ -11527,6 +14849,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "ton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吨",
+          "en": "A ton is a unit of weight that is equal to 2240 pounds in Britain and to 2000 pounds in the United States."
+        },
+        "sentences": [
+          {
+            "en": "I have ton of things to do today.",
+            "role": "basic",
+            "zh": "我今天有许多事情要做。"
+          },
+          {
+            "en": "There are ton of books in the library.",
+            "role": "ext",
+            "zh": "图书馆里有许多书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tone": {
     "meanings": [
       {
@@ -11551,7 +14901,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/təʊn/"
+      "uk": "/təʊn/",
+      "us": "/toʊn/"
     },
     "topic": "emotion",
     "level": "B1",
@@ -11681,6 +15032,22 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "tony": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时髦的；豪华的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtəʊni/",
+      "us": "/ˈtoʊni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "too": {
     "meanings": [
       {
@@ -11711,6 +15078,86 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "too many": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太多"
+        },
+        "sentences": [
+          {
+            "en": "There are too many people in this room.",
+            "role": "basic",
+            "zh": "这个房间里有太多人了。"
+          },
+          {
+            "en": "I have too many clothes.",
+            "role": "ext",
+            "zh": "我有太多衣服了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuː ˈmeni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "too much": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太多"
+        },
+        "sentences": [
+          {
+            "en": "I ate too much food at the party.",
+            "role": "basic",
+            "zh": "我在聚会上吃了太多食物。"
+          },
+          {
+            "en": "There is too much noise in this room.",
+            "role": "ext",
+            "zh": "这个房间里噪音太多了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuː mʌtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "too to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太……以至于……"
+        },
+        "sentences": [
+          {
+            "en": "I'm too tired to go out tonight.",
+            "role": "basic",
+            "zh": "我今晚太累了，不能出去了。"
+          },
+          {
+            "en": "He is too young to drive a car.",
+            "role": "ext",
+            "zh": "他太年轻了，还不能开车。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/tuː tə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "took": {
     "meanings": [
@@ -11766,7 +15213,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tʊk ˈpɪktʃərz/"
+      "uk": "/tʊk ˈpɪktʃəz/",
+      "us": "/tʊk ˈpɪktʃərz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12118,6 +15566,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "toronto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多伦多"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Toronto next year.",
+            "role": "basic",
+            "zh": "我想明年去多伦多游玩。"
+          },
+          {
+            "en": "Toronto is a very beautiful city.",
+            "role": "ext",
+            "zh": "多伦多是一个非常美丽的城市。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/təˈrɒntəʊ/",
+      "us": "/təˈrɑːntoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "torpedo": {
     "meanings": [
@@ -12800,7 +16276,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/təˈwɔːdz/"
+      "uk": "/təˈwɔːdz/",
+      "us": "/tɔːrdz/"
     },
     "topic": "daily",
     "level": "A2",
@@ -12963,6 +16440,35 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "toxin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毒素；毒质",
+          "en": "A toxin is any poisonous substance produced by bacteria, animals, or plants."
+        },
+        "sentences": [
+          {
+            "en": "The toxin in this plant can be very dangerous.",
+            "role": "basic",
+            "zh": "这种植物中的毒素可能非常危险。"
+          },
+          {
+            "en": "We need to find a way to remove the toxin from the water.",
+            "role": "ext",
+            "zh": "我们需要找到一种方法去除水中的毒素。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtɒksɪn/",
+      "us": "/ˈtɑːksɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "toy": {
     "meanings": [
@@ -13196,6 +16702,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "track and field": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "田径；田径赛",
+          "en": "Track and field refers to athletics as opposed to other sports."
+        },
+        "sentences": [
+          {
+            "en": "I like track and field.",
+            "role": "basic",
+            "zh": "我喜欢田径（运动）。"
+          },
+          {
+            "en": "He is good at track and field.",
+            "role": "ext",
+            "zh": "他擅长田径（运动）。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtræk ən ˈfiːld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tracking": {
     "meanings": [
@@ -14260,7 +17794,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/trænˈzækt/"
+      "uk": "/trænˈzækt/",
+      "us": "/trænˈsækt, -ˈzækt/"
     },
     "topic": "economy",
     "level": "C1",
@@ -14633,7 +18168,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtrænziənt/"
+      "uk": "/ˈtrænziənt/",
+      "us": "/ˈtrænʃ(ə)nt/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -15327,6 +18863,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "traveller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旅行者",
+          "en": "A traveller is a person who is making a journey or a person who travels a lot."
+        },
+        "sentences": [
+          {
+            "en": "The traveller is very tired after a long journey.",
+            "role": "basic",
+            "zh": "长途旅行后，这位旅行者非常疲惫。"
+          },
+          {
+            "en": "A traveller should always carry a map.",
+            "role": "ext",
+            "zh": "旅行者应该总是携带一张地图。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtrævələ(r)/",
+      "us": "/ˈtrævələr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "travelling": {
     "meanings": [
       {
@@ -15608,6 +19173,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "treasure hunt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寻宝；寻宝活动或寻宝游戏在第一种意义上"
+        },
+        "sentences": [
+          {
+            "en": "We are going to have a treasure hunt in the park.",
+            "role": "basic",
+            "zh": "我们打算在公园里进行一次寻宝游戏。"
+          },
+          {
+            "en": "The kids love to do a treasure hunt at the beach.",
+            "role": "ext",
+            "zh": "孩子们喜欢在海滩上进行寻宝活动。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtreʒə hʌnt/",
+      "us": "/ˈtreʒər hʌnt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasure island": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《金银岛》；金银岛（一电影名"
+        },
+        "sentences": [
+          {
+            "en": "I really want to read Treasure Island.",
+            "role": "basic",
+            "zh": "我真的很想读《金银岛》。"
+          },
+          {
+            "en": "Have you ever been to Treasure Island?",
+            "role": "ext",
+            "zh": "你去过《金银岛》（这个地方）吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtreʒər ˈaɪlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "treasurer": {
     "meanings": [
       {
@@ -15708,7 +19328,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtriːtɪs/"
+      "uk": "/ˈtri:tɪs/",
+      "us": "/ˈtritɪs/"
     },
     "topic": "education",
     "level": "C2",
@@ -15801,7 +19422,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtrebl/"
+      "uk": "/ˈtrebl/",
+      "us": "/ˈtrebəl/"
     },
     "topic": "economy",
     "level": "B2",
@@ -15849,6 +19471,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/triː ˈplɑːntɪŋ deɪ/",
+      "us": "/triː ˈplæntɪŋ deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -16125,7 +19751,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtrespəs/"
+      "uk": "/ˈtrespəs/",
+      "us": "/ˈtrespæs/"
     },
     "topic": "society",
     "level": "C1",
@@ -16438,6 +20065,48 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "trillion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兆；万亿",
+          "en": "A trillion is a million million."
+        },
+        "sentences": [
+          {
+            "en": "There are trillion of stars in the universe.",
+            "role": "basic",
+            "zh": "宇宙中有数万亿颗恒星。"
+          },
+          {
+            "en": "The company made a profit of trillion dollars last year.",
+            "role": "ext",
+            "zh": "这家公司去年盈利万亿美元。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "万亿；兆"
+        },
+        "sentences": [],
+        "pos": "num"
+      },
+      {
+        "meaning": {
+          "zh": "万亿的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtrɪljən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "trilogy": {
     "meanings": [
       {
@@ -16530,6 +20199,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "trip over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被...绊倒；绊倒或摔倒：因为脚碰到某人或某物而绊倒或摔倒"
+        },
+        "sentences": [
+          {
+            "en": "Be careful not to trip over that stone.",
+            "role": "basic",
+            "zh": "小心别被那块石头绊倒。"
+          },
+          {
+            "en": "I often trip over my own feet when I'm in a hurry.",
+            "role": "ext",
+            "zh": "当我匆忙的时候，我经常被自己的脚绊倒。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/trɪp ˈəʊvə(r)/",
+      "us": "/trɪp ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "triple": {
     "meanings": [
@@ -17594,6 +21291,88 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "try one's best": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尽力做；努力"
+        },
+        "sentences": [
+          {
+            "en": "I try my best to finish the work on time.",
+            "role": "basic",
+            "zh": "我尽我最大的努力按时完成工作。"
+          },
+          {
+            "en": "He tries his best to learn English well.",
+            "role": "ext",
+            "zh": "他尽他最大的努力学好英语。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/traɪ wʌnz best/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "try out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参加…选拔",
+          "en": "If you try something out, you test it in order to find out how useful or effective it is or what it is like."
+        },
+        "sentences": [
+          {
+            "en": "I want to try out this new restaurant.",
+            "role": "basic",
+            "zh": "我想要尝试一下这家新餐馆。"
+          },
+          {
+            "en": "You should try out the new game.",
+            "role": "ext",
+            "zh": "你应该试玩一下这个新游戏。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/traɪ aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tryout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试用；试验"
+        },
+        "sentences": [
+          {
+            "en": "I want to tryout this new restaurant.",
+            "role": "basic",
+            "zh": "我想要试一下这家新餐厅。"
+          },
+          {
+            "en": "Let's tryout the new game we bought.",
+            "role": "ext",
+            "zh": "让我们试玩一下我们买的新游戏。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈtraɪaʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "tsunami": {
     "meanings": [
       {
@@ -17774,7 +21553,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtjuːzdeɪ/"
+      "uk": "/ˈtjuːzdeɪ/",
+      "us": "/ˈtuːzdeɪ/"
     },
     "topic": "daily",
     "level": "A1",
@@ -17855,12 +21635,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tjuːˈɪʃən/"
+      "uk": "/tjuˈɪʃ(ə)n/",
+      "us": "/tuˈɪʃ(ə)n/"
     },
     "topic": "education",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "tuition fees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学费；学费：支付给学校（如高中、寄宿学校、大学或学院）的教学费用"
+        },
+        "sentences": [
+          {
+            "en": "I can't afford the tuition fees.",
+            "role": "basic",
+            "zh": "我负担不起学费。"
+          },
+          {
+            "en": "The tuition fees are really high this year.",
+            "role": "ext",
+            "zh": "今年的学费真的很高。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tjuˈɪʃ(ə)n ˈfiːz/",
+      "us": "/tuˈɪʃ(ə)n ˈfiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "tulip": {
     "meanings": [
@@ -18043,7 +21852,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈtjuːmʌlt/"
+      "uk": "/ˈtjuːmʌlt/",
+      "us": "/ˈtuːmʌlt/"
     },
     "topic": "society",
     "level": "B2",
@@ -18296,7 +22106,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tɜːf/"
+      "uk": "/tɜːf/",
+      "us": "/tɜːrf/"
     },
     "topic": "nature",
     "level": "B1",
@@ -18334,6 +22145,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "turkiye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "土耳其"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈtɜːkiːeɪ/",
+      "us": "/ˈtɜːrkiːeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "turmoil": {
     "meanings": [
@@ -18399,6 +22226,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "turn around": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "转身，回转",
+          "en": "If you turn something around, or if it turns around, it is moved so that it faces the opposite direction."
+        },
+        "sentences": [
+          {
+            "en": "You need to turn around and see what's behind you.",
+            "role": "basic",
+            "zh": "你需要转身看看你身后有什么。"
+          },
+          {
+            "en": "Please turn around and face me.",
+            "role": "ext",
+            "zh": "请转身面向我。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn əˈraʊnd/",
+      "us": "/tɜːrn əˈraʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "turn down": {
     "meanings": [
       {
@@ -18454,7 +22310,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tɜːn ˈɪntuː/"
+      "uk": "/tɜːn ˈɪntəʊ/",
+      "us": "/tɜːrn ˈɪntʊ/"
     },
     "topic": "daily",
     "level": "A2",
@@ -18470,6 +22327,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn left/",
+      "us": "/tɜːrn left/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -18492,7 +22353,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtɜːn ˈɒf/"
+      "uk": "/tɜːn ɒf/",
+      "us": "/tɜːrn ɔːf/"
     },
     "topic": "daily",
     "level": "A2",
@@ -18523,6 +22385,35 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "turn out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出现；生产",
+          "en": "If something turns out a particular way, it happens in that way or has the result or degree of success indicated."
+        },
+        "sentences": [
+          {
+            "en": "I hope everything will turn out well.",
+            "role": "basic",
+            "zh": "我希望一切都会变好。"
+          },
+          {
+            "en": "The party might turn out to be really fun.",
+            "role": "ext",
+            "zh": "这个聚会可能会非常有趣。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn aʊt/",
+      "us": "/tɜːrn aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "turn right": {
     "meanings": [
       {
@@ -18533,6 +22424,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn raɪt/",
+      "us": "/tɜːrn raɪt/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -18547,9 +22442,57 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn raɪt æt ðə ˈtræfɪk laɪts/",
+      "us": "/tɜːrn raɪt æt ðə ˈtræfɪk laɪts/"
+    },
     "topic": "travel",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "turn sb down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝(某人)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn ˈsʌmbədi daʊn/",
+      "us": "/tɜːrn ˈsʌmbədi daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "turn to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "转向；变成"
+        },
+        "sentences": [
+          {
+            "en": "When I have problems, I turn to my parents for help.",
+            "role": "basic",
+            "zh": "当我有问题的时候，我向我的父母寻求帮助。"
+          },
+          {
+            "en": "If you don't know the way, you can turn to the police.",
+            "role": "ext",
+            "zh": "如果你不知道路，你可以向警察求助。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/tɜːn tu/",
+      "us": "/tɜːrn tu/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "turn up": {
     "meanings": [
@@ -18575,7 +22518,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tɜːn ʌp/"
+      "uk": "/tɜːn ʌp/",
+      "us": "/tɜːrn ʌp/"
     },
     "topic": "daily",
     "level": "A2",
@@ -18826,12 +22770,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtiː ˈviː/"
+      "uk": "/ˈtiːˈviː/",
+      "us": "/ˌtiːˈviː/"
     },
     "topic": "media",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "tv station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视台"
+        },
+        "sentences": [
+          {
+            "en": "I work at TV station.",
+            "role": "basic",
+            "zh": "我在电视台工作。"
+          },
+          {
+            "en": "The TV station is very famous in our city.",
+            "role": "ext",
+            "zh": "这家电视台在我们城市非常有名。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ˈsteɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "twelfth": {
     "meanings": [
@@ -19009,7 +22981,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtwenti ˈeɪt/"
+      "uk": "/ˈtwenti eɪt/",
+      "us": "/ˈtwentiˈeɪt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19236,7 +23209,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtwentiˈnaɪn/"
+      "uk": "/ˈtwenti naɪn/",
+      "us": "/tˈwenti ˈnaɪn/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19356,7 +23330,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtwenti ˈsevn/"
+      "uk": "/ˈtwentiˈsevən/",
+      "us": "/ˈtwentiˈsev(ə)n/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19416,7 +23391,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtwenti ˈsɪks/"
+      "uk": "/ˈtwenti sɪks/",
+      "us": "/'twenti sɪks/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19535,7 +23511,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌtwenti ˈθriː/"
+      "uk": "/ˈtwenti θriː/",
+      "us": "/'twenti θriː/"
     },
     "topic": "daily",
     "level": "A2",
@@ -19818,6 +23795,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "two-dimensional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二维的；平面的",
+          "en": "A two-dimensional object or figure is flat rather than solid so that only its length and width can be measured."
+        },
+        "sentences": [
+          {
+            "en": "I'm not interested in two - dimensional art.",
+            "role": "basic",
+            "zh": "我对二维艺术不感兴趣。"
+          },
+          {
+            "en": "The two - dimensional shape looks very simple.",
+            "role": "ext",
+            "zh": "这个二维形状看起来非常简单。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌtuː daɪˈmenʃən(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "type": {
     "meanings": [
       {
@@ -20059,7 +24064,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/tɪˈrænɪkəl/"
+      "uk": "/tɪˈrænɪkl/",
+      "us": "/tɪˈrænɪkəl, taɪ-/"
     },
     "topic": "government",
     "level": "C2",

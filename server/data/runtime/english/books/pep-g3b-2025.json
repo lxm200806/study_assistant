@@ -1,19 +1,12 @@
 {
   "code": "pep-g3b-2025",
-  "name": "人教 PEP 三下",
+  "name": "人教 PEP 三下（新课标）",
   "description": "义务教育教科书《英语（PEP）》三下（2025 新教材）。单元词表供词汇练习；课文练习为自编口语短文（非教材原文）。词表整理自速声英语公开单元页。",
   "level": "小学三下",
-  "targetWordCount": 114,
-  "wordCount": 114,
+  "targetWordCount": 115,
+  "wordCount": 115,
   "source": "pep-g3b-2025-unit-lists",
   "words": [
-    {
-      "word": "usa",
-      "tags": [
-        "kew-unit:u1",
-        "src:list=pep-primary-ss-aihu"
-      ]
-    },
     {
       "word": "where",
       "tags": [
@@ -127,6 +120,13 @@
       ]
     },
     {
+      "word": "also",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
       "word": "english",
       "tags": [
         "kew-unit:u1",
@@ -185,6 +185,13 @@
     },
     {
       "word": "canada",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
+      "word": "usa",
       "tags": [
         "kew-unit:u1",
         "src:list=pep-primary-ss-aihu"
@@ -310,6 +317,13 @@
       ]
     },
     {
+      "word": "talk",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
       "word": "face",
       "tags": [
         "kew-unit:u2",
@@ -324,20 +338,6 @@
       ]
     },
     {
-      "word": "so",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=pep-primary-ss-aihu"
-      ]
-    },
-    {
-      "word": "talk",
-      "tags": [
-        "kew-unit:u2",
-        "src:list=pep-primary-ss-aihu"
-      ]
-    },
-    {
       "word": "song",
       "tags": [
         "kew-unit:u2",
@@ -346,6 +346,13 @@
     },
     {
       "word": "or",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
+      "word": "so",
       "tags": [
         "kew-unit:u2",
         "src:list=pep-primary-ss-aihu"
@@ -457,13 +464,6 @@
       ]
     },
     {
-      "word": "learn",
-      "tags": [
-        "kew-unit:u3",
-        "src:list=pep-primary-ss-aihu"
-      ]
-    },
-    {
       "word": "nose",
       "tags": [
         "kew-unit:u3",
@@ -493,6 +493,13 @@
     },
     {
       "word": "computer",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
+      "word": "learn",
       "tags": [
         "kew-unit:u3",
         "src:list=pep-primary-ss-aihu"
@@ -618,13 +625,6 @@
       ]
     },
     {
-      "word": "at",
-      "tags": [
-        "kew-unit:u5",
-        "src:list=pep-primary-ss-aihu"
-      ]
-    },
-    {
       "word": "boat",
       "tags": [
         "kew-unit:u5",
@@ -640,6 +640,13 @@
     },
     {
       "word": "keep",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=pep-primary-ss-aihu"
+      ]
+    },
+    {
+      "word": "at",
       "tags": [
         "kew-unit:u5",
         "src:list=pep-primary-ss-aihu"

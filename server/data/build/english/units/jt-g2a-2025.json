@@ -1,0 +1,63 @@
+{
+  "code": "jt-g2a-2025",
+  "name": "人教精通 二上（新课标）",
+  "description": "人教精通 二上。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学二上",
+  "targetWordCount": 28,
+  "source": "zhiyuwords-sqlite:superword_book126",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "father",
+        "mother",
+        "brother",
+        "sister",
+        "who",
+        "he",
+        "she"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "boy",
+        "girl",
+        "friend",
+        "classmate",
+        "look",
+        "his",
+        "name",
+        "her",
+        "or"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "bookshop",
+        "zoo",
+        "supermarket",
+        "school",
+        "park",
+        "go",
+        "to"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "boat",
+        "lake",
+        "flower",
+        "tree",
+        "hill"
+      ]
+    }
+  ]
+}

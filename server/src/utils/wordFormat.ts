@@ -1,5 +1,6 @@
 import type { Vocabulary } from '../types'
 import type { WordExample } from '../data/vocabulary/types'
+import { lookupWordEnrichment } from '../data/vocabulary/enrichment'
 import { normalizeTopic } from '../data/taxonomy'
 
 export type MeaningType = 'chinese' | 'english'
@@ -195,7 +196,7 @@ export function formatBookWord(
         ...(hit?.zh ? { zh: hit.zh } : {})
       }
     })
-  return formatWordForClient({
+  const formatted = formatWordForClient({
     ...bv.word,
     meaning: bv.meaning?.trim() || bv.word.bookMeaning?.trim() || bv.word.meaning,
     englishMeaning: bv.word.englishMeaning,
@@ -205,4 +206,11 @@ export function formatBookWord(
     topics: options?.topics || (bv.word.topic ? [bv.word.topic] : undefined),
     cefr: options?.cefr
   })
+  const enrichment = lookupWordEnrichment(bv.word.word)
+  if (!enrichment) return formatted
+  return {
+    ...formatted,
+    ...(enrichment.syllables ? { syllables: enrichment.syllables } : {}),
+    ...(enrichment.pronunciation ? { pronunciation: enrichment.pronunciation } : {})
+  }
 }

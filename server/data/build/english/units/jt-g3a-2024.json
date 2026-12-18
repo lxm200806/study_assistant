@@ -1,9 +1,9 @@
 {
   "code": "jt-g3a-2024",
-  "name": "人教精通 三上",
+  "name": "人教精通 三上（新课标）",
   "description": "人教精通 三上。词表/课文整理自个人课本 Markdown（kb/md）。",
   "level": "小学三上",
-  "targetWordCount": 136,
+  "targetWordCount": 137,
   "source": "jt-g3a-2024-kb-md",
   "listSource": "kb-md",
   "units": [
@@ -18,13 +18,6 @@
         "am",
         "I'm",
         "Miss",
-        "Good morning",
-        "Good afternoon",
-        "Good evening",
-        "dad",
-        "Goodbye",
-        "Good night",
-        "Bye",
         "what",
         "is",
         "what's",
@@ -35,7 +28,14 @@
         "and",
         "girl",
         "sit down",
-        "Mr"
+        "Mr",
+        "dad",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Goodbye",
+        "Good night",
+        "Bye"
       ]
     },
     {
@@ -47,6 +47,10 @@
         "sharpener",
         "pencil box",
         "schoolbag",
+        "eraser",
+        "crayon",
+        "pen",
+        "ruler",
         "look",
         "have",
         "a",
@@ -64,11 +68,7 @@
         "don't",
         "Here you are",
         "Thank you",
-        "You're welcome",
-        "eraser",
-        "crayon",
-        "pen",
-        "ruler"
+        "You're welcome"
       ]
     },
     {
@@ -80,16 +80,16 @@
         "doll",
         "kite",
         "jigsaw",
-        "this",
-        "mum",
-        "gift",
-        "for",
-        "Happy birthday",
         "toy",
         "cat",
         "dog",
         "bike",
         "bus",
+        "this",
+        "mum",
+        "mom",
+        "gift",
+        "for",
         "so",
         "cute",
         "play with",
@@ -98,7 +98,8 @@
         "she",
         "has",
         "often",
-        "share"
+        "share",
+        "Happy birthday"
       ]
     },
     {
@@ -131,7 +132,6 @@
       "title": "Unit 5 Drinks and fruits",
       "theme": "",
       "words": [
-        "bad",
         "milk",
         "water",
         "tea",
@@ -156,7 +156,8 @@
         "say",
         "ice cream",
         "candy",
-        "they"
+        "they",
+        "bad"
       ]
     },
     {
@@ -176,13 +177,14 @@
         "potato",
         "food",
         "have",
+        "but",
         "hungry",
         "dinner",
+        "honey",
         "need",
         "vegetable",
         "tomatoes with eggs",
-        "What about",
-        "but"
+        "What about"
       ]
     }
   ]

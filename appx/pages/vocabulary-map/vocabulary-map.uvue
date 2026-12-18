@@ -156,6 +156,25 @@
             <text class="sheet-skill-label">拼写</text>
           </view>
         </view>
+        <view v-if="hasEnrichment" class="sheet-extra">
+          <view v-if="formGroups.length > 0" class="extra-block">
+            <text class="extra-title">词形变化</text>
+            <view class="extra-chips">
+              <text v-for="group in formGroups" :key="group.kind" class="extra-chip">{{ group.label }} {{ group.values.join(' / ') }}</text>
+            </view>
+          </view>
+          <view v-if="syllableLine.length > 0" class="extra-block">
+            <text class="extra-title">音节</text>
+            <text class="extra-text">{{ syllableLine }}</text>
+          </view>
+          <view v-if="phraseItems.length > 0" class="extra-block">
+            <text class="extra-title">常用短语</text>
+            <view v-for="(item, idx) in phraseItems" :key="idx" class="phrase-row">
+              <text class="phrase-text">{{ item.text }}</text>
+              <text v-if="item.meanings.length > 0" class="phrase-mean">{{ item.meanings.join('；') }}</text>
+            </view>
+          </view>
+        </view>
       </view>
     </view>
   </view>
@@ -167,8 +186,9 @@ import BookSwitcher from '@/components/BookSwitcher.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
+import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
-import { type MapWordEntry, type VocabularyMapData } from '@/types/map'
+import { type MapWordEntry, type VocabularyMapData, type WordEnrichmentData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { displayAtlasUrl, getAtlasThumbUrl } from '@/utils/wordAtlas'
@@ -191,6 +211,23 @@ let bookSeq = 0
 let searchTimer: ReturnType<typeof setTimeout> | null = null
 const thumbs = ref<Record<string, string>>({})
 const activeWord = ref<MapWordEntry | null>(null)
+const activeEnrichment = ref<WordEnrichmentData | null>(null)
+let enrichmentSeq = 0
+
+const formGroups = computed(() => activeEnrichment.value?.wordForms ?? [])
+const phraseItems = computed(() => (activeEnrichment.value?.phrases ?? []).slice(0, 6))
+const syllableLine = computed(() => {
+  const syllables = activeEnrichment.value?.syllables
+  if (syllables == null) return ''
+  const parts: string[] = []
+  if (syllables.spelling) parts.push(syllables.spelling)
+  if (syllables.uk) parts.push(`英 ${syllables.uk}`)
+  if (syllables.us) parts.push(`美 ${syllables.us}`)
+  return parts.join(' · ')
+})
+const hasEnrichment = computed(
+  () => formGroups.value.length > 0 || syllableLine.value.length > 0 || phraseItems.value.length > 0
+)
 
 const filterOptions = computed<Array<{ key: WordFilter; label: string }>>(() => {
   const items: Array<{ key: WordFilter; label: string }> = [
@@ -396,12 +433,27 @@ async function switchScope(next: Scope): Promise<void> {
   await loadMap()
 }
 
+async function loadEnrichment(word: string, seq: number): Promise<void> {
+  try {
+    const result = await vocabularyAPI.enrichment(word)
+    if (seq !== enrichmentSeq) return
+    activeEnrichment.value = result.data ?? null
+  } catch (_) {
+    if (seq === enrichmentSeq) activeEnrichment.value = null
+  }
+}
+
 function showWord(word: MapWordEntry): void {
   activeWord.value = word
+  activeEnrichment.value = null
+  enrichmentSeq += 1
+  void loadEnrichment(word.word, enrichmentSeq)
 }
 
 function closeWord(): void {
+  enrichmentSeq += 1
   activeWord.value = null
+  activeEnrichment.value = null
 }
 
 function skillText(word: MapWordEntry, value: number | null | undefined): string {
@@ -917,6 +969,69 @@ function errorMessage(error: unknown, fallback: string): string {
 .sheet-skill-label {
   margin-top: 2px;
   font-size: 12px;
+  color: #7a7d8a;
+}
+
+.sheet-extra {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(26, 32, 53, 0.08);
+}
+
+.extra-block {
+  margin-bottom: 8px;
+}
+
+.extra-title {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #434b65;
+  margin-bottom: 4px;
+}
+
+.extra-chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.extra-chip {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #1a2035;
+  background-color: #f6f3ec;
+  border-radius: 6px;
+  padding: 3px 7px;
+  margin-right: 6px;
+  margin-bottom: 4px;
+}
+
+.extra-text {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #434b65;
+}
+
+.phrase-row {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  padding: 2px 0;
+}
+
+.phrase-text {
+  font-size: 12px;
+  color: #1a2035;
+  margin-right: 8px;
+}
+
+.phrase-mean {
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.4;
   color: #7a7d8a;
 }
 </style>

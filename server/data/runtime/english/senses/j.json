@@ -91,6 +91,61 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "jade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉",
+          "en": "Jade is a hard stone, usually green in colour, that is used for making jewellery and ornaments."
+        },
+        "sentences": [
+          {
+            "en": "I like the color of jade.",
+            "role": "basic",
+            "zh": "我喜欢玉的颜色。"
+          },
+          {
+            "en": "She has a jade pendant.",
+            "role": "ext",
+            "zh": "她有一个玉坠。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒeɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jade rabbit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉兔；玉兔：中国传统神话中的一只兔子"
+        },
+        "sentences": [
+          {
+            "en": "I heard about Jade Rabbit before.",
+            "role": "basic",
+            "zh": "我之前听说过玉兔。"
+          },
+          {
+            "en": "The story of Jade Rabbit is very interesting.",
+            "role": "ext",
+            "zh": "玉兔的故事非常有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒeɪd ˈræbɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jagged": {
     "meanings": [
       {
@@ -184,6 +239,87 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "james": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "詹姆斯"
+        },
+        "sentences": [
+          {
+            "en": "I saw James at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到詹姆斯了。"
+          },
+          {
+            "en": "James is a very nice guy.",
+            "role": "ext",
+            "zh": "詹姆斯是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒeɪmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jan tchamani": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简·夏曼尼；Jan Tchamani"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Jan Tchamani is a very inspiring person.",
+            "role": "basic",
+            "zh": "我听说简·查玛尼是一个非常鼓舞人心的人。"
+          },
+          {
+            "en": "Have you ever met Jan Tchamani?",
+            "role": "ext",
+            "zh": "你见过简·查玛尼吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒæn tʃæˈmæni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简"
+        },
+        "sentences": [
+          {
+            "en": "I saw Jane at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到简了。"
+          },
+          {
+            "en": "Jane is my best friend.",
+            "role": "ext",
+            "zh": "简是我最好的朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒeɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "janitor": {
     "meanings": [
       {
@@ -240,7 +376,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdʒænjuəri/"
+      "uk": "/ˈdʒænjuəri/",
+      "us": "/ˈdʒænjueri/"
     },
     "topic": "daily",
     "level": "A1",
@@ -422,6 +559,61 @@
     "level": "A2",
     "origin": "seed:pep-g6a-legacy"
   },
+  "jason": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贾森（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Jason at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到杰森了。"
+          },
+          {
+            "en": "Jason is my friend.",
+            "role": "ext",
+            "zh": "杰森是我的朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒeɪs(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jasper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贾斯珀（人名）；碧玉"
+        },
+        "sentences": [
+          {
+            "en": "I met Jasper yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇见了贾斯珀。"
+          },
+          {
+            "en": "Jasper is a very nice guy.",
+            "role": "ext",
+            "zh": "贾斯珀是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒæspə(r)/",
+      "us": "/ˈdʒæspər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jaw": {
     "meanings": [
       {
@@ -576,6 +768,62 @@
     "level": "A2",
     "origin": "book:cet6"
   },
+  "jean anthelme brillat-savarin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让·安泰尔姆·布里亚-萨瓦兰；让·安特尔姆·布里亚-萨瓦兰：法国18世纪末19世纪初的美食家、文学家和法律家"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Jean Anthelme Brillat - Savarin was a famous gastronome.",
+            "role": "basic",
+            "zh": "我听说让·安泰尔姆·布里亚 - 萨瓦兰是一位著名的美食家。"
+          },
+          {
+            "en": "Jean Anthelme Brillat - Savarin wrote some great works about food.",
+            "role": "ext",
+            "zh": "让·安泰尔姆·布里亚 - 萨瓦兰写了一些关于食物的很棒的著作。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒiːn ɒntelm brija-savareɪn/",
+      "us": "/dʒiːn ɑːntelm brija-savareɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jean-philippe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让·菲利普；让·菲利普：一名法国男子名"
+        },
+        "sentences": [
+          {
+            "en": "I met Jean - Philippe yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了让 - 菲利普。"
+          },
+          {
+            "en": "Jean - Philippe is a very nice person.",
+            "role": "ext",
+            "zh": "让 - 菲利普是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈʒɑ̃ːn fɪˈlɪp/",
+      "us": "/ˈʒɑː̃ːn fɪˈlɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jeans": {
     "meanings": [
       {
@@ -670,6 +918,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "jeff": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杰夫（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Jeff at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到杰夫了。"
+          },
+          {
+            "en": "Jeff is my neighbor.",
+            "role": "ext",
+            "zh": "杰夫是我的邻居。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒef/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jelly": {
     "meanings": [
       {
@@ -730,6 +1005,61 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "jennifer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "詹尼弗（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I met Jennifer yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇见了詹妮弗。"
+          },
+          {
+            "en": "Jennifer is a very kind girl.",
+            "role": "ext",
+            "zh": "詹妮弗是一个非常善良的女孩。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒenɪfə(r)/",
+      "us": "/ˈdʒenɪfər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jenny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "詹妮（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Jenny at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到珍妮了。"
+          },
+          {
+            "en": "Jenny likes to read books.",
+            "role": "ext",
+            "zh": "珍妮喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒeni/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "jeopardise": {
     "meanings": [
@@ -818,7 +1148,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdʒepədi/"
+      "uk": "/ˈdʒepədi/",
+      "us": "/ˈdʒepərdi/"
     },
     "topic": "society",
     "level": "B2",
@@ -1097,6 +1428,21 @@
     "level": "A2",
     "origin": "book:cet4"
   },
+  "ji-hoon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智勋(朝鲜或韩国人名)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒiː ˈhuːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jigsaw": {
     "meanings": [
       {
@@ -1127,6 +1473,50 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "jim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉姆（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Jim at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到吉姆了。"
+          },
+          {
+            "en": "Jim is my good friend.",
+            "role": "ext",
+            "zh": "吉姆是我的好朋友。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒɪm/",
+      "us": "/ˈdʒɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jinggangshan revolution museum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "井冈山革命博物馆"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdʒɪŋɡæŋˈʃæn ˌrevəˈluːʃənri mjuˈziːəm/",
+      "us": "/ˌdʒɪŋɡæŋˈʃæn ˌrevəˈluːʃəneri mjuˈziːəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "jingle": {
     "meanings": [
@@ -1281,6 +1671,34 @@
     "level": "B1",
     "origin": "book:mse-pet"
   },
+  "joe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乔"
+        },
+        "sentences": [
+          {
+            "en": "I saw Joe at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到乔了。"
+          },
+          {
+            "en": "Joe likes to play basketball.",
+            "role": "ext",
+            "zh": "乔喜欢打篮球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒəʊ/",
+      "us": "/dʒoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "jog": {
     "meanings": [
       {
@@ -1376,6 +1794,62 @@
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
   },
+  "john a. logan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约翰·洛根"
+        },
+        "sentences": [
+          {
+            "en": "I heard that John A. Logan was a great man.",
+            "role": "basic",
+            "zh": "我听说约翰·A·洛根是个了不起的人。"
+          },
+          {
+            "en": "John A. Logan once lived in this town.",
+            "role": "ext",
+            "zh": "约翰·A·洛根曾经住在这个小镇。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒɒn eɪ ˈləʊɡən/",
+      "us": "/dʒɑːn eɪ ˈloʊɡən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "johnny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强尼（男子名）；<英"
+        },
+        "sentences": [
+          {
+            "en": "I saw Johnny at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到约翰尼了。"
+          },
+          {
+            "en": "Johnny likes to play football.",
+            "role": "ext",
+            "zh": "约翰尼喜欢踢足球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒɒni/",
+      "us": "/ˈdʒɑːni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "join": {
     "meanings": [
       {
@@ -1406,6 +1880,18 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "join to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把...和...连接或联结起来"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "origin": "zhiyuwords-sqlite"
   },
   "joining": {
     "meanings": [
@@ -1563,6 +2049,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "jones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "琼斯（姓）"
+        },
+        "sentences": [
+          {
+            "en": "I met Jones at the supermarket yesterday.",
+            "role": "basic",
+            "zh": "我昨天在超市遇见了琼斯。"
+          },
+          {
+            "en": "Jones is a very nice person.",
+            "role": "ext",
+            "zh": "琼斯是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒəʊnz/",
+      "us": "/dʒoʊnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "journal": {
     "meanings": [
       {
@@ -1691,6 +2205,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "journey to the west": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西游记；西行之旅"
+        },
+        "sentences": [
+          {
+            "en": "I like reading Journey to the West.",
+            "role": "basic",
+            "zh": "我喜欢阅读《西游记》。"
+          },
+          {
+            "en": "Have you ever watched Journey to the West?",
+            "role": "ext",
+            "zh": "你曾经看过《西游记》吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒɜːni tuː ðə west/",
+      "us": "/ˈdʒɜːrni tuː ðə west/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "joy": {
     "meanings": [
       {
@@ -1721,6 +2263,21 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "joy clinic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快乐诊所"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒɔɪ ˈklɪnɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "joyful": {
     "meanings": [
@@ -1920,7 +2477,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/dʒuˈdɪʃəri/"
+      "uk": "/dʒuːˈdɪʃəri/",
+      "us": "/dʒuːˈdɪʃieri/"
     },
     "topic": "government",
     "level": "B2",
@@ -1988,6 +2546,33 @@
     "topic": "sport",
     "level": "A2",
     "origin": "word-atlas"
+  },
+  "judy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朱迪（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Judy at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到朱迪了。"
+          },
+          {
+            "en": "Judy likes reading books.",
+            "role": "ext",
+            "zh": "朱迪喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒuːdi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "jug": {
     "meanings": [
@@ -2113,6 +2698,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "julie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朱莉"
+        },
+        "sentences": [
+          {
+            "en": "I saw Julie at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到朱莉了。"
+          },
+          {
+            "en": "Julie likes reading books.",
+            "role": "ext",
+            "zh": "朱莉喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒuːli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "july": {
     "meanings": [
       {
@@ -2174,6 +2786,61 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "jump rope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跳绳"
+        },
+        "sentences": [
+          {
+            "en": "I like to jump rope.",
+            "role": "basic",
+            "zh": "我喜欢跳绳。"
+          },
+          {
+            "en": "She can jump rope very well.",
+            "role": "ext",
+            "zh": "她跳绳可以跳得很好。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈdʒʌmp rəʊp/",
+      "us": "/ˈdʒʌmp roʊp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "jump the queue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "插队"
+        },
+        "sentences": [
+          {
+            "en": "Some people always try to jump the queue.",
+            "role": "basic",
+            "zh": "一些人总是试图插队。"
+          },
+          {
+            "en": "It's not polite to jump the queue when waiting for the bus.",
+            "role": "ext",
+            "zh": "等公交车的时候插队是不礼貌的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒʌmp ðə kjuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "jumper": {
     "meanings": [
@@ -2362,6 +3029,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "junior high school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "初级中学"
+        },
+        "sentences": [
+          {
+            "en": "I went to junior high school when I was twelve.",
+            "role": "basic",
+            "zh": "我十二岁的时候上初中。"
+          },
+          {
+            "en": "My sister is in junior high school now.",
+            "role": "ext",
+            "zh": "我妹妹现在在上初中。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌdʒuːniə ˈhaɪ skuːl/",
+      "us": "/ˌdʒuːniər ˈhaɪ skuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "junk": {
     "meanings": [
       {
@@ -2392,6 +3087,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "junk food": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "垃圾食品",
+          "en": "If you refer to food as junk food, you mean that it is quick and easy to prepare but is not good for your health."
+        },
+        "sentences": [
+          {
+            "en": "I know junk food is not good for my health, but it tastes so delicious.",
+            "role": "basic",
+            "zh": "我知道垃圾食品对我的健康不好，但它尝起来很美味。"
+          },
+          {
+            "en": "He eats too much junk food, like hamburgers and fried chicken.",
+            "role": "ext",
+            "zh": "他吃太多垃圾食品了，比如汉堡和炸鸡。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈdʒʌŋk fuːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "jupiter": {
     "meanings": [
@@ -2448,7 +3171,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌdʒʊərɪsˈdɪkʃn/"
+      "uk": "/ˌdʒʊərɪsˈdɪkʃ(ə)n/",
+      "us": "/ˌdʒʊrɪsˈdɪkʃ(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -2564,6 +3288,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "just a minute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稍等一会儿"
+        },
+        "sentences": [
+          {
+            "en": "I'm coming, just a minute.",
+            "role": "basic",
+            "zh": "我就来，稍等一下。"
+          },
+          {
+            "en": "Wait for me, just a minute.",
+            "role": "ext",
+            "zh": "等等我，就一分钟。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/dʒʌst ə ˈmɪnɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "justice": {
     "meanings": [
       {
@@ -2619,7 +3370,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈdʒʌstɪfaɪəbl/"
+      "uk": "/ˈdʒʌstɪfaɪəbl/",
+      "us": "/ˈdʒʌstəˌfaɪəbəl, ˌdʒʌstəˈfaɪ-/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -2779,6 +3531,22 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "jute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄麻纤维（用来制布和绳）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/dʒu:t/",
+      "us": "/dʒut/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "juvenile": {
     "meanings": [

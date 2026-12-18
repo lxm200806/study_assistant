@@ -42,6 +42,9 @@
     "cishu:shoushen": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/slim-book.ts",
     "cidian:hebing": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/merge-lexicon-from-books.ts",
     "tongbu:cishu": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/sync-books.ts",
+    "sqlite:check": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/sqlite-audit.ts",
+    "sqlite:fix": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/sqlite-audit.ts --fix",
+    "sqlite:enrich": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-enrichment.ts",
     "polish:kew1200": "npm run cishu:bianpai -- kew1200",
     "polish:kew4500": "npm run cishu:bianpai -- kew4500",
     "polish:kew7200": "npm run cishu:bianpai -- kew7200",
@@ -81,7 +84,7 @@
     "test:db": "node ./scripts/run-db-tests.mjs",
     "test:watch": "node ./node_modules/vitest/vitest.mjs",
     "backfill:word-scores": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/backfill-word-scores.ts",
-    "test:vocabulary": "node ./node_modules/vitest/vitest.mjs run src/data/vocabulary/heteronym.test.ts src/data/vocabulary/display.test.ts src/data/vocabulary/book-entries.test.ts"
+    "test:vocabulary": "node ./node_modules/vitest/vitest.mjs run src/data/vocabulary/heteronym.test.ts src/data/vocabulary/display.test.ts src/data/vocabulary/book-entries.test.ts src/data/vocabulary/enrichment.test.ts scripts/vocabulary-import/sqlite-reference.test.ts"
   },
   "keywords": [
     "learning",

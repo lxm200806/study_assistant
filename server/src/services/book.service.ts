@@ -344,6 +344,11 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
     const linked = await prisma.bookVocabulary.count({ where: { bookId: book.id } })
     const countsMatch = book.wordCount === entries.length && linked === entries.length
     if (countsMatch && book.contentHash === contentHash) {
+      const shouldBeFree = isFreeBookCode(bookData.code)
+      if (book.isFree !== shouldBeFree) {
+        await prisma.book.update({ where: { id: book.id }, data: { isFree: shouldBeFree } })
+        console.log(`Updated book access ${bookData.code}: ${shouldBeFree ? 'free' : 'paid'}`)
+      }
       console.log(`Skip sync ${bookData.code}: unchanged (${entries.length} words)`)
       return
     }

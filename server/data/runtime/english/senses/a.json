@@ -29,6 +29,33 @@
     "level": "A1",
     "origin": "book:cet4"
   },
+  "a bit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稍微；有点儿"
+        },
+        "sentences": [
+          {
+            "en": "I'm a bit tired today.",
+            "role": "basic",
+            "zh": "我今天有点累。"
+          },
+          {
+            "en": "This dress is a bit too long for me.",
+            "role": "ext",
+            "zh": "这件连衣裙对我来说有点太长了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ə bɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "a box of": {
     "meanings": [
       {
@@ -53,11 +80,94 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ə bɒks əv/"
+      "uk": "/ə bɒkss əv/",
+      "us": "/ə bɑːks ʌv/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g4b-2026"
+  },
+  "a bunch of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一束；一串"
+        },
+        "sentences": [
+          {
+            "en": "I have a bunch of keys.",
+            "role": "basic",
+            "zh": "我有一串钥匙。"
+          },
+          {
+            "en": "She bought a bunch of flowers.",
+            "role": "ext",
+            "zh": "她买了一束花。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ə bʌntʃ əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a chest of drawers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个衣柜；五斗橱"
+        },
+        "sentences": [
+          {
+            "en": "I bought a chest of drawers yesterday.",
+            "role": "basic",
+            "zh": "我昨天买了一个五斗橱。"
+          },
+          {
+            "en": "There is a chest of drawers in the bedroom.",
+            "role": "ext",
+            "zh": "卧室里有一个五斗橱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ə tʃest əv drɔːz/",
+      "us": "/ə tʃest əv drɔːrz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a dream of red mansions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《红楼梦》；红楼梦"
+        },
+        "sentences": [
+          {
+            "en": "I'm reading A Dream of Red Mansions these days.",
+            "role": "basic",
+            "zh": "我这些天正在读《红楼梦》。"
+          },
+          {
+            "en": "Have you ever read A Dream of Red Mansions?",
+            "role": "ext",
+            "zh": "你读过《红楼梦》吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/eɪ driːm əv red ˈmænʃ(ə)ns/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "a few": {
     "meanings": [
@@ -83,6 +193,92 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "a flock of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一群（羊或鸟）；一大群（人）"
+        },
+        "sentences": [
+          {
+            "en": "I saw a flock of birds flying in the sky.",
+            "role": "basic",
+            "zh": "我看到一群鸟在天空中飞翔。"
+          },
+          {
+            "en": "A flock of sheep are grazing on the hillside.",
+            "role": "ext",
+            "zh": "一群羊正在山坡上吃草。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ə flɒk əv/",
+      "us": "/ə flɑːk əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a good read": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的读物；好书 (或文章等)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ə ɡʊd riːd/",
+      "us": "/ə ɡʊd rid/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a great deal（ of）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ə ɡreɪt diːl əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a handful of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一把；一撮"
+        },
+        "sentences": [
+          {
+            "en": "I have a handful of candies.",
+            "role": "basic",
+            "zh": "我有一把糖果。"
+          },
+          {
+            "en": "There are a handful of books on the table.",
+            "role": "ext",
+            "zh": "桌子上有少量的书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ə ˈhændfʊl əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "a lot": {
     "meanings": [
       {
@@ -107,7 +303,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ə ˈlɒt/"
+      "uk": "/ə lɒt/",
+      "us": "/ə lɑːt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -143,6 +340,21 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g4a-2025"
+  },
+  "a lot of / lots of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量；许多"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ə lɒt ɒv lɒts ɒv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "a minute": {
     "meanings": [
@@ -204,6 +416,33 @@
     "level": "A2",
     "origin": "seed:pep-g5a-legacy"
   },
+  "a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午"
+        },
+        "sentences": [
+          {
+            "en": "I usually get up at a.m.",
+            "role": "basic",
+            "zh": "我通常在上午起床。"
+          },
+          {
+            "en": "The meeting starts at a.m.",
+            "role": "ext",
+            "zh": "会议在上午开始。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌeɪ ˈem/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "a.m.": {
     "meanings": [
       {
@@ -228,7 +467,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌeɪ ˈem/"
+      "uk": "/ˌeɪ ˈem/",
+      "us": "/ˈeɪ ˈem/"
     },
     "topic": "daily",
     "level": "A1",
@@ -727,6 +967,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "aborigine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "土著；（尤指澳大利亚的）土著居民"
+        },
+        "sentences": [
+          {
+            "en": "The aborigine has a unique culture.",
+            "role": "basic",
+            "zh": "原住民有独特的文化。"
+          },
+          {
+            "en": "Many aborigine traditions are still alive today.",
+            "role": "ext",
+            "zh": "许多原住民的传统至今仍然存在。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌæbəˈrɪdʒəni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "abort": {
     "meanings": [
       {
@@ -751,7 +1018,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈbɔːt/"
+      "uk": "/əˈbɔːt/",
+      "us": "/əˈbɔːrt/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -882,6 +1150,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "above all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最重要；首先"
+        },
+        "sentences": [
+          {
+            "en": "We should be honest, above all.",
+            "role": "basic",
+            "zh": "我们首先应该诚实。"
+          },
+          {
+            "en": "Safety comes first, above all.",
+            "role": "ext",
+            "zh": "安全是首要的，最重要的是安全。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈbʌv ɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "above-mentioned": {
     "meanings": [
@@ -1252,6 +1547,22 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "absorbed in sth / sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被……吸引住；专心致志"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əbˈzɔːbd ɪn ˈsʌmθɪŋ ˈsʌmbədi/",
+      "us": "/əbˈzɔːrbd ɪn ˈsʌmθɪŋ ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "absorption": {
     "meanings": [
       {
@@ -1307,7 +1618,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæbstɪnəns/"
+      "uk": "/ˈæbstɪnəns/",
+      "us": "/ˈæbstənəns/"
     },
     "topic": "health",
     "level": "B2",
@@ -1415,7 +1727,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əbˈsɜːdəti/"
+      "uk": "/əb'sɜ:dətɪ/",
+      "us": "/əb'sɜdətɪ/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -1985,7 +2298,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæksɪˈdentl/"
+      "uk": "/ˌæksɪˈdent(ə)l/",
+      "us": "/ˌæksəˈdent(ə)l/"
     },
     "topic": "uncategorized",
     "level": "B1",
@@ -2219,7 +2533,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkʌmplɪs/"
+      "uk": "/əˈkʌmplɪs/",
+      "us": "/əˈkɑmplɪs/"
     },
     "topic": "society",
     "level": "B2",
@@ -2250,7 +2565,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkʌmplɪʃ/"
+      "uk": "/əˈkʌmplɪʃ/",
+      "us": "/əˈkɑmplɪʃ/"
     },
     "topic": "work",
     "level": "B2",
@@ -2376,7 +2692,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkɔːdɪŋ tə/"
+      "uk": "/əˈkɔːdɪŋ tuː/",
+      "us": "/əˈkɔːrdɪŋ tuː/"
     },
     "topic": "thinking",
     "level": "A2",
@@ -2407,12 +2724,49 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkɔːdɪŋli/"
+      "uk": "/əˈkɔːdɪŋli/",
+      "us": "/əˈkɔːrdɪŋli/"
     },
     "topic": "daily",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "accordion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手风琴",
+          "en": "An accordion is a musical instrument in the shape of a fairly large box which you hold in your hands. You play the accordion by pressing keys or buttons on either side while moving the two sides together and apart. Accordions are used especially to play traditional popular music."
+        },
+        "sentences": [
+          {
+            "en": "I like to play the accordion.",
+            "role": "basic",
+            "zh": "我喜欢拉手风琴。"
+          },
+          {
+            "en": "He has a beautiful accordion.",
+            "role": "ext",
+            "zh": "他有一个漂亮的手风琴。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "像手风琴风箱一样折叠的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈkɔːdiən/",
+      "us": "/əˈkɔːrdiən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "account": {
     "meanings": [
@@ -2591,7 +2945,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkruː/"
+      "uk": "/əˈkru:/",
+      "us": "/əˈkru/"
     },
     "topic": "economy",
     "level": "C1",
@@ -2622,7 +2977,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkruːd/"
+      "uk": "/ə'kru:d/",
+      "us": "/ə'krʊd/"
     },
     "topic": "economy",
     "level": "C1",
@@ -2893,6 +3249,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "achievable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可完成的；可达到的",
+          "en": "If you say that something you are trying to do is achievable, you mean that it is possible for you to succeed in doing it."
+        },
+        "sentences": [
+          {
+            "en": "I think this goal is achievable.",
+            "role": "basic",
+            "zh": "我认为这个目标是可以实现的。"
+          },
+          {
+            "en": "The task seems achievable if we work hard.",
+            "role": "ext",
+            "zh": "如果我们努力工作，这个任务似乎是可以达成的。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈtʃiːvəb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "achieve": {
     "meanings": [
       {
@@ -2954,6 +3338,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "achilles' heel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "致命的弱点；唯一的致命的弱点"
+        },
+        "sentences": [
+          {
+            "en": "His lack of patience is his Achilles' heel.",
+            "role": "basic",
+            "zh": "他缺乏耐心是他的致命弱点。"
+          },
+          {
+            "en": "The team's defense is their Achilles' heel.",
+            "role": "ext",
+            "zh": "这个队的防守是他们的致命弱点。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈkiliːz hiːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "acid": {
     "meanings": [
@@ -3403,6 +3814,34 @@
     "contentType": "function",
     "origin": "word-atlas"
   },
+  "across from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在对面"
+        },
+        "sentences": [
+          {
+            "en": "The park is across from my house.",
+            "role": "basic",
+            "zh": "公园在我家对面。"
+          },
+          {
+            "en": "The coffee shop is across from the bookstore.",
+            "role": "ext",
+            "zh": "咖啡店在书店对面。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈkrɒs frɒm/",
+      "us": "/əˈkrɔːs frʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "across the road": {
     "meanings": [
       {
@@ -3489,7 +3928,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ækt ɪn ˈdrɑːmə/"
+      "uk": "/ækt ɪn ˈdrɑːmə/",
+      "us": "/ækt ɪn ˈdræmə/"
     },
     "topic": "arts",
     "level": "A2",
@@ -3611,7 +4051,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæktɪveɪtɪd/"
+      "uk": "/'æktɪveɪtɪd/",
+      "us": "/'æktəˌveɪtɪd/"
     },
     "topic": "technology",
     "level": "B2",
@@ -3733,7 +4174,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ækˈtɪvəti bʊk/"
+      "uk": "/ˈæktɪvɪti bʊk/",
+      "us": "/ˈæktivəti buːk/"
     },
     "topic": "education",
     "level": "A2",
@@ -3949,7 +4391,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈkjuːtli/"
+      "uk": "/əˈkju:tli/",
+      "us": "/əˈkjuːtli/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -3985,6 +4428,32 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "adam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚当"
+        },
+        "sentences": [
+          {
+            "en": "I know Adam.",
+            "role": "basic",
+            "zh": "我认识亚当。"
+          },
+          {
+            "en": "Adam is my friend.",
+            "role": "ext",
+            "zh": "亚当是我的朋友。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈædəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "adamant": {
     "meanings": [
@@ -4048,6 +4517,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "adapt to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适应；适应：适应不同的条件或用途"
+        },
+        "sentences": [
+          {
+            "en": "It's not easy for old people to adapt to new technology.",
+            "role": "basic",
+            "zh": "老年人适应新技术不容易。"
+          },
+          {
+            "en": "We need to adapt to the new environment quickly.",
+            "role": "ext",
+            "zh": "我们需要快速适应新环境。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈdæpt tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "adaptation": {
     "meanings": [
       {
@@ -4110,6 +4606,21 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "add sth to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……加入……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æd ˈsʌmθɪŋ tu ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "addict": {
     "meanings": [
       {
@@ -4171,6 +4682,33 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "addicted to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上瘾；着迷"
+        },
+        "sentences": [
+          {
+            "en": "He is addicted to playing video games.",
+            "role": "basic",
+            "zh": "他沉迷于玩电子游戏。"
+          },
+          {
+            "en": "She is addicted to reading novels.",
+            "role": "ext",
+            "zh": "她沉迷于读小说。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈdɪktɪd tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "addiction": {
     "meanings": [
@@ -4419,7 +4957,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈædɪkwət/"
+      "uk": "/ˈædɪkwət/",
+      "us": "/ˈædəkwət/"
     },
     "topic": "education",
     "level": "B2",
@@ -4841,7 +5380,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ədˌmɪnɪˈstreɪtɪv/"
+      "uk": "/ədˈmɪnɪstrətɪv/",
+      "us": "/ədˈmɪnɪstreɪtɪv/"
     },
     "topic": "work",
     "level": "B2",
@@ -5242,6 +5782,34 @@
     "level": "B2",
     "origin": "book:cet4"
   },
+  "adorable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可爱的；讨人喜欢的",
+          "en": "If you say that someone or something is adorable, you are emphasizing that they are very attractive and you feel great affection for them."
+        },
+        "sentences": [
+          {
+            "en": "Look at that puppy, it's adorable.",
+            "role": "basic",
+            "zh": "看那只小狗，它很可爱。"
+          },
+          {
+            "en": "The baby is adorable when it smiles.",
+            "role": "ext",
+            "zh": "这个婴儿笑的时候很可爱。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈdɔːrəb(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "adore": {
     "meanings": [
       {
@@ -5266,7 +5834,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈdɔː/"
+      "uk": "/əˈdɔː(r)/",
+      "us": "/əˈdɔːr/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -5329,7 +5898,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈdɔːnmənt/"
+      "uk": "/əˈdɔːnmənt/",
+      "us": "/əˈdɔːrnmənt/"
     },
     "topic": "daily",
     "level": "B2",
@@ -5391,7 +5961,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈdʌltəri/"
+      "uk": "/əˈdʌltəri/",
+      "us": "/əˈdʌltəri,-tri/"
     },
     "topic": "society",
     "level": "B2",
@@ -5454,7 +6025,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ədˈvɑːnst/"
+      "uk": "/ədˈvɑːnst/",
+      "us": "/ədˈvænst/"
     },
     "topic": "education",
     "level": "B2",
@@ -5736,7 +6308,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈædvəsəri/"
+      "uk": "/ˈædvəsəri/",
+      "us": "/ˈædvərseri/"
     },
     "topic": "society",
     "level": "B2",
@@ -5893,7 +6466,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈædvətaɪz/"
+      "uk": "/ˈædvətaɪz/",
+      "us": "/ˈædvərtaɪz/"
     },
     "topic": "media",
     "level": "B1",
@@ -5956,7 +6530,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈædvətaɪzɪŋ/"
+      "uk": "/ˈædvətaɪzɪŋ/",
+      "us": "/ˈædvərtaɪzɪŋ/"
     },
     "topic": "media",
     "level": "B1",
@@ -6391,7 +6966,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeə.rə.pleɪn/"
+      "uk": "/ˈeərəpleɪn/",
+      "us": "/ˈerəpleɪn/"
     },
     "topic": "travel",
     "level": "A1",
@@ -6641,7 +7217,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæfɪˈdeɪvɪt/"
+      "uk": "/ˌæfəˈdeɪvɪt/",
+      "us": "/ˌæfɪˈdevɪt/"
     },
     "topic": "society",
     "level": "C1",
@@ -7033,7 +7610,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈfɔːsed/"
+      "uk": "/ə'fɔ:sed/",
+      "us": "/əˈfɔrˌsed, əˈfor-/"
     },
     "topic": "government",
     "level": "C2",
@@ -7183,6 +7761,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "after all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毕竟；终归"
+        },
+        "sentences": [
+          {
+            "en": "I think we should forgive him. After all, he is just a child.",
+            "role": "basic",
+            "zh": "我认为我们应该原谅他。毕竟，他只是个孩子。"
+          },
+          {
+            "en": "You shouldn't be too hard on yourself. After all, everyone makes mistakes.",
+            "role": "ext",
+            "zh": "你不应该对自己太苛刻。毕竟，每个人都会犯错。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɑːftə ɔːl/",
+      "us": "/ˈæftər ɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "aftermath": {
     "meanings": [
       {
@@ -7239,7 +7845,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɑːftəˈnuːn/"
+      "uk": "/ˌɑːftəˈnuːn/",
+      "us": "/ˌæftərˈnuːn/"
     },
     "topic": "daily",
     "level": "A1",
@@ -7727,7 +8334,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæɡrɪˈɡeɪʃən/"
+      "uk": "/ˌæɡrɪ'ɡeɪʃn/",
+      "us": "/ˌæɡrɪˈɡeʃən/"
     },
     "topic": "science",
     "level": "C1",
@@ -7982,6 +8590,33 @@
     "contentType": "function",
     "origin": "word-atlas"
   },
+  "agree with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同意......的意见"
+        },
+        "sentences": [
+          {
+            "en": "I agree with you on this point.",
+            "role": "basic",
+            "zh": "在这一点上我同意你的看法。"
+          },
+          {
+            "en": "Most people agree with his idea.",
+            "role": "ext",
+            "zh": "大多数人同意他的想法。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈɡriː wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "agreeable": {
     "meanings": [
       {
@@ -8156,6 +8791,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "ah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "啊",
+          "en": "Ah is used in writing to represent a noise that people make in conversation, for example to acknowledge or draw attention to something, or to express surprise or disappointment."
+        },
+        "sentences": [
+          {
+            "en": "I'm so tired. ah.",
+            "role": "basic",
+            "zh": "我太累了。啊。"
+          },
+          {
+            "en": "Look at that! ah, it's amazing.",
+            "role": "ext",
+            "zh": "看那个！啊，太惊人了。"
+          }
+        ],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɑː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "ahead": {
     "meanings": [
       {
@@ -8186,6 +8849,33 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "ai": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿尔",
+          "en": "AI is an abbreviation for （缩略=） artificial intelligence, or artificial insemination."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in AI.",
+            "role": "basic",
+            "zh": "我对人工智能感兴趣。"
+          },
+          {
+            "en": "Many companies are working on AI.",
+            "role": "ext",
+            "zh": "许多公司正在研究人工智能。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌeɪ ˈaɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "aid": {
     "meanings": [
@@ -8304,7 +8994,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeɪlmənt/"
+      "uk": "/ˈeɪlmənt/",
+      "us": "/ˈelmənt/"
     },
     "topic": "health",
     "level": "B2",
@@ -8403,6 +9094,35 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "air conditioner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空调机；空调设备",
+          "en": "An air conditioner is a machine which keeps the air in a building cool and dry."
+        },
+        "sentences": [
+          {
+            "en": "The air conditioner is too cold.",
+            "role": "basic",
+            "zh": "空调太冷了。"
+          },
+          {
+            "en": "I need to turn on the air conditioner.",
+            "role": "ext",
+            "zh": "我需要打开空调。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈeə kəndɪʃənə(r)/",
+      "us": "/ˈer kəndɪʃənər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "air conditioning": {
     "meanings": [
@@ -8784,6 +9504,33 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "aisha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿伊莎（人名）；艾莎"
+        },
+        "sentences": [
+          {
+            "en": "My friend Aisha is very kind.",
+            "role": "basic",
+            "zh": "我的朋友艾莎非常友善。"
+          },
+          {
+            "en": "Aisha likes reading books.",
+            "role": "ext",
+            "zh": "艾莎喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/aɪˈiːʃə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "aisle": {
     "meanings": [
       {
@@ -8845,6 +9592,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "alan turing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾伦·图灵（英国数学家）；阿兰·图灵（人名）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Alan Turing was a great mathematician.",
+            "role": "basic",
+            "zh": "我听说艾伦·图灵是一位伟大的数学家。"
+          },
+          {
+            "en": "Alan Turing made important contributions to computer science.",
+            "role": "ext",
+            "zh": "艾伦·图灵对计算机科学做出了重要贡献。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈælən ˈtjʊərɪŋ/",
+      "us": "/ˈælən ˈtjʊrɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "alarm": {
     "meanings": [
@@ -8999,6 +9774,89 @@
     "topic": "city",
     "level": "A2",
     "origin": "seed:pep-g6a-legacy"
+  },
+  "albania": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿尔巴尼亚（国家名）；阿尔巴尼亚（位于欧洲）"
+        },
+        "sentences": [
+          {
+            "en": "I want to visit Albania one day.",
+            "role": "basic",
+            "zh": "我想有一天去阿尔巴尼亚游览。"
+          },
+          {
+            "en": "Have you ever been to Albania?",
+            "role": "ext",
+            "zh": "你去过阿尔巴尼亚吗?"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ælˈbeɪniə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "albert einstein": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿尔伯特·爱因斯坦（德裔美国科学家）；阿尔伯特·爱因斯坦（著名物理学家"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Albert Einstein yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于阿尔伯特·爱因斯坦的书。"
+          },
+          {
+            "en": "Albert Einstein is a very famous scientist.",
+            "role": "ext",
+            "zh": "阿尔伯特·爱因斯坦是一位非常著名的科学家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈælbət ˈaɪnˌstaɪn/",
+      "us": "/ˈælbərt ˈaɪnˌstaɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "alberta": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚伯达省；亚伯达（加拿大西部的一个省）"
+        },
+        "sentences": [
+          {
+            "en": "I have a friend from Alberta.",
+            "role": "basic",
+            "zh": "我有一个来自艾伯塔（加拿大省名）的朋友。"
+          },
+          {
+            "en": "Alberta is a beautiful place.",
+            "role": "ext",
+            "zh": "艾伯塔是一个美丽的地方。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ælˈbɜːtə/",
+      "us": "/ælˈbɜːrtə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "album": {
     "meanings": [
@@ -9238,6 +10096,66 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "alexander bell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚历山大·贝尔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌælɪɡˈzɑːndə(r) bel/",
+      "us": "/ˌælɪɡˈzændər bel/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "alexander fleming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚历山大·弗莱明；亚历山大·弗莱明：苏格兰微生物学家"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Alexander Fleming yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于亚历山大·弗莱明的书。"
+          },
+          {
+            "en": "Do you know Alexander Fleming?",
+            "role": "ext",
+            "zh": "你知道亚历山大·弗莱明吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌælɪɡˈzɑːndə ˈflemɪŋ/",
+      "us": "/ˌælɪɡˈzændər ˈflemɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "alexander garden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚历山大花园"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈæləɡzəndə ˈɡɑːdn/",
+      "us": "/ˈæləɡzəndər ˈɡɑːrdn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "alga": {
     "meanings": [
       {
@@ -9329,6 +10247,60 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "alice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱丽丝（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I met Alice yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇见了爱丽丝。"
+          },
+          {
+            "en": "Alice likes reading books.",
+            "role": "ext",
+            "zh": "爱丽丝喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈælɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "alice's adventures in wonderland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《爱丽丝漫游奇境记》"
+        },
+        "sentences": [
+          {
+            "en": "I really like Alice's Adventures in Wonderland.",
+            "role": "basic",
+            "zh": "我真的很喜欢《爱丽丝梦游仙境》。"
+          },
+          {
+            "en": "Have you read Alice's Adventures in Wonderland?",
+            "role": "ext",
+            "zh": "你读过《爱丽丝梦游仙境》吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈælɪsis ədˈventʃərz ɪn ˈwʌndələnd/",
+      "us": "/ˈælɪsɪz ədˈventʃərz ɪn ˈwʌndərlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "alien": {
     "meanings": [
@@ -9435,7 +10407,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌeɪliəˈneɪʃən/"
+      "uk": "/ˌeɪlɪə'neɪʃn/",
+      "us": "/ˌeljəˈneʃən, ˌeliə-/"
     },
     "topic": "society",
     "level": "C1",
@@ -9664,11 +10637,95 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːl kaɪndz əv/"
+      "uk": "/ˈɔːl kaɪndz ɒv/",
+      "us": "/ˈɔːl kaɪndz ʌv/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "all of a sudden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "突然；突然地"
+        },
+        "sentences": [
+          {
+            "en": "I was reading a book, all of a sudden, the power went out.",
+            "role": "basic",
+            "zh": "我正在读书，突然，停电了。"
+          },
+          {
+            "en": "She was walking in the park, all of a sudden, it started to rain.",
+            "role": "ext",
+            "zh": "她正在公园里散步，突然，开始下雨了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɔːl əv ə ˈsʌd(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "all over": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到处；各处"
+        },
+        "sentences": [
+          {
+            "en": "I have looked all over for my keys.",
+            "role": "basic",
+            "zh": "我到处找我的钥匙。"
+          },
+          {
+            "en": "There are papers all over the floor.",
+            "role": "ext",
+            "zh": "地板上到处都是纸张。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɔːl ˈəʊvə(r)/",
+      "us": "/ɔːl ˈoʊvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "all over the world": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全世界"
+        },
+        "sentences": [
+          {
+            "en": "People all over the world love music.",
+            "role": "basic",
+            "zh": "全世界的人都热爱音乐。"
+          },
+          {
+            "en": "There are beautiful sceneries all over the world.",
+            "role": "ext",
+            "zh": "世界各地都有美丽的风景。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɔːl ˈəʊvə ðə wɜːld/",
+      "us": "/ɔːl ˈoʊvər ðə wɜːrld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "all right": {
     "meanings": [
@@ -9702,6 +10759,21 @@
     "level": "A2",
     "origin": "book:mse-ket"
   },
+  "all smiles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笑容满面"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈɔːl ˈsmaɪlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "all sorts of": {
     "meanings": [
       {
@@ -9726,7 +10798,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːl sɔːts əv/"
+      "uk": "/ɔːl sɔːts əv/",
+      "us": "/ɔːl sɔːrts əv/"
     },
     "topic": "daily",
     "level": "A2",
@@ -9879,6 +10952,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "allen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾伦（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Allen at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到艾伦了。"
+          },
+          {
+            "en": "Allen likes to play basketball.",
+            "role": "ext",
+            "zh": "艾伦喜欢打篮球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈælən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "allergic": {
     "meanings": [
       {
@@ -9935,7 +11035,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈælədʒi/"
+      "uk": "/ˈælədʒi/",
+      "us": "/ˈælərdʒi/"
     },
     "topic": "health",
     "level": "B1",
@@ -10371,7 +11472,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈluːviəl/"
+      "uk": "/əˈlu:viəl/",
+      "us": "/əˈluviəl/"
     },
     "topic": "environment",
     "level": "C1",
@@ -10463,7 +11565,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːmənd/"
+      "uk": "/ˈɑ:mənd/",
+      "us": "/ˈɑmənd/"
     },
     "topic": "daily",
     "level": "B1",
@@ -10596,6 +11699,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "along with sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "除……以外（还）；与……同时地"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈlɒŋ wɪð ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/əˈlɔːŋ wɪð ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "alongside": {
     "meanings": [
@@ -10984,7 +12103,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɔːltəˈreɪʃn/"
+      "uk": "/ˌɔ:ltəˈreɪʃn/",
+      "us": "/ˌɔltəˈreɪʃən/"
     },
     "topic": "daily",
     "level": "B2",
@@ -11902,12 +13022,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæmbʊʃ/"
+      "uk": "/'æmbʊʃ/",
+      "us": "/ˈæmˌbʊʃ/"
     },
     "topic": "society",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "amelia earhart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿梅莉亚·埃尔哈特"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈmiːliə ˈɪəhɑːt/",
+      "us": "/əˈmiːliə ˈɪrhɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "amend": {
     "meanings": [
@@ -12025,7 +13162,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈmiːnəti/"
+      "uk": "/əˈmiːnəti/",
+      "us": "/əˈmenəti/"
     },
     "topic": "city",
     "level": "B2",
@@ -12180,7 +13318,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈmɪdst/"
+      "uk": "/ə'mɪdst/",
+      "us": "/əˈmɪdst/"
     },
     "topic": "environment",
     "level": "C1",
@@ -12612,7 +13751,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæmpjʊteɪt/"
+      "uk": "/ˈæmpjuteɪt/",
+      "us": "/ˈæmpjʊˌteɪt/"
     },
     "topic": "health",
     "level": "C1",
@@ -13013,7 +14153,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈænəki/"
+      "uk": "/ˈænəki/",
+      "us": "/ˈænərki/"
     },
     "topic": "society",
     "level": "B2",
@@ -13271,6 +14412,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "angel falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安赫尔瀑布"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈeɪndʒl ˈfɔːlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "angelfish": {
     "meanings": [
       {
@@ -13364,6 +14521,42 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "anglo-saxon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盎格鲁-撒克逊人；盎格鲁-撒克逊语",
+          "en": "The Anglo-Saxon period is the period of English history from the fifth century A.D. to the Norman Conquest in 1066."
+        },
+        "sentences": [
+          {
+            "en": "The Anglo - Saxon culture has a long history.",
+            "role": "basic",
+            "zh": "盎格鲁 - 撒克逊文化有着悠久的历史。"
+          },
+          {
+            "en": "Some Anglo - Saxon traditions are still alive today.",
+            "role": "ext",
+            "zh": "一些盎格鲁 - 撒克逊传统至今仍然存在。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "盎格鲁-撒克逊人的；盎格鲁-撒克逊语的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌæŋɡləʊ ˈsæks(ə)n/",
+      "us": "/ˌæŋɡloʊ ˈsæks(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "angry": {
     "meanings": [
@@ -13550,6 +14743,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "animation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动画片（制作）",
+          "en": "Animation is the process of making films in which drawings or puppets appear to move."
+        },
+        "sentences": [
+          {
+            "en": "I like animation.",
+            "role": "basic",
+            "zh": "我喜欢动画。"
+          },
+          {
+            "en": "Animation is very interesting.",
+            "role": "ext",
+            "zh": "动画非常有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌænɪˈmeɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "ankle": {
     "meanings": [
       {
@@ -13580,6 +14801,87 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "ann": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安"
+        },
+        "sentences": [
+          {
+            "en": "I saw Ann at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到安了。"
+          },
+          {
+            "en": "Ann likes reading books.",
+            "role": "ext",
+            "zh": "安喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "anna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安娜"
+        },
+        "sentences": [
+          {
+            "en": "I saw Anna at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到安娜了。"
+          },
+          {
+            "en": "Anna likes reading books.",
+            "role": "ext",
+            "zh": "安娜喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈænə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "anne": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安妮"
+        },
+        "sentences": [
+          {
+            "en": "I saw Anne at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到安妮了。"
+          },
+          {
+            "en": "Anne likes reading books.",
+            "role": "ext",
+            "zh": "安妮喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "annex": {
     "meanings": [
@@ -13636,7 +14938,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈnaɪəleɪt/"
+      "uk": "/əˈnaɪəleɪt/",
+      "us": "/əˈnaɪəˌleɪt/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -14213,7 +15516,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ænˈtæɡənɪzəm/"
+      "uk": "/ænˈtægənɪzəm/",
+      "us": "/ænˈtæɡəˌnɪzəm/"
     },
     "topic": "society",
     "level": "B2",
@@ -14244,7 +15548,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ænˈtæɡənɪst/"
+      "uk": "/ænˈtægənɪst/",
+      "us": "/ænˈtæɡənɪst/"
     },
     "topic": "arts",
     "level": "C1",
@@ -14320,7 +15625,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ænˈtɑːktɪkə/"
+      "uk": "/ænˈtɑːktɪkə/",
+      "us": "/ænˈtɑːrktɪkə/"
     },
     "topic": "nature",
     "level": "B1",
@@ -14351,12 +15657,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæntɪˈsiːdənt/"
+      "uk": "/ˌæntɪˈsi:dnt/",
+      "us": "/ˌæntɪˈsidnt/"
     },
     "topic": "history",
     "level": "C2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "antelope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羚羊",
+          "en": "An antelope is an animal like a deer, with long legs and horns, that lives in Africa or Asia. Antelopes are graceful and can run fast. There are many different types of antelope."
+        },
+        "sentences": [
+          {
+            "en": "I saw an antelope in the zoo yesterday.",
+            "role": "basic",
+            "zh": "我昨天在动物园看到了一只羚羊。"
+          },
+          {
+            "en": "Antelope is a very beautiful animal.",
+            "role": "ext",
+            "zh": "羚羊是一种非常美丽的动物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈæntɪləʊp/",
+      "us": "/ˈæntɪloʊp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "antenna": {
     "meanings": [
@@ -15318,7 +16654,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈpɑːrtmənt ˈbɪldɪŋ/"
+      "uk": "/əˈpɑːtmənt ˈbɪldɪŋ/",
+      "us": "/əˈpɑːrtmənt ˈbɪldɪŋ/"
     },
     "topic": "city",
     "level": "A2",
@@ -15410,7 +16747,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈpiːs/"
+      "uk": "/əˈpi:s/",
+      "us": "/əˈpis/"
     },
     "topic": "daily",
     "level": "B2",
@@ -15632,7 +16970,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈpɔːl/"
+      "uk": "/əˈpɒl/",
+      "us": "/əˈpɑːl/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -15663,7 +17002,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæpəˈreɪtəs/"
+      "uk": "/ˌæpəˈreɪtəs/",
+      "us": "/ˌæpəˈrætəs/"
     },
     "topic": "science",
     "level": "B2",
@@ -15793,6 +17133,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "appeal to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呼吁；有吸引力"
+        },
+        "sentences": [
+          {
+            "en": "This kind of music appeals to young people.",
+            "role": "basic",
+            "zh": "这种音乐对年轻人有吸引力。"
+          },
+          {
+            "en": "The movie appeals to a wide audience.",
+            "role": "ext",
+            "zh": "这部电影吸引了广大观众。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈpiːl tu/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "appealing": {
     "meanings": [
       {
@@ -15899,7 +17266,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈpɪərəns/"
+      "uk": "/əˈpɪərəns/",
+      "us": "/əˈpɪrəns/"
     },
     "topic": "daily",
     "level": "B1",
@@ -16147,7 +17515,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈplɪkəbl/"
+      "uk": "/əˈplɪkəb(ə)l/",
+      "us": "/ˈæplɪkəb(ə)l/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -16246,6 +17615,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "apply for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请求；申请"
+        },
+        "sentences": [
+          {
+            "en": "I want to apply for a new job.",
+            "role": "basic",
+            "zh": "我想要申请一份新工作。"
+          },
+          {
+            "en": "He will apply for a scholarship.",
+            "role": "ext",
+            "zh": "他将申请一项奖学金。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈplaɪ fɔː(r)/",
+      "us": "/əˈplaɪ fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "appoint": {
     "meanings": [
@@ -16425,7 +17822,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈpriːʃəbli/"
+      "uk": "/ə'pri:ʃəblɪ/",
+      "us": "/ə'priʃəblɪ/"
     },
     "topic": "daily",
     "level": "C1",
@@ -17064,6 +18462,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "april fool's day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚人节（四月一日）；愚人节：每年4月1日"
+        },
+        "sentences": [
+          {
+            "en": "I like to play tricks on April Fool's Day.",
+            "role": "basic",
+            "zh": "我喜欢在愚人节开玩笑。"
+          },
+          {
+            "en": "April Fool's Day is a fun day to make people laugh.",
+            "role": "ext",
+            "zh": "愚人节是一个让人发笑的有趣日子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌeɪprəl ˈfuːlz deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "apron": {
     "meanings": [
       {
@@ -17182,7 +18607,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæptli/"
+      "uk": "/'æptlɪ/",
+      "us": "/ˈæptlɪ/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -17368,7 +18794,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːbɪtreɪt/"
+      "uk": "/ˈɑ:bɪtreɪt/",
+      "us": "/ˈɑrbɪtreɪt/"
     },
     "topic": "work",
     "level": "B2",
@@ -17470,6 +18897,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "archaeological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "考古学的；考古的",
+          "en": "Connected with the study of cultures of the past and of periods of history by examining the remains of buildings and objects found in the ground."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in archaeological findings.",
+            "role": "basic",
+            "zh": "我对考古发现感兴趣。"
+          },
+          {
+            "en": "The archaeological site is very famous.",
+            "role": "ext",
+            "zh": "这个考古遗址非常有名。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɑːkiəˈlɒdʒɪk(ə)l/",
+      "us": "/ˌɑːrkiəˈlɑːdʒɪk(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "archaeologist": {
     "meanings": [
       {
@@ -17532,6 +18988,42 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "arched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拱形的；弓形的",
+          "en": "An arched roof, window, or doorway is curved at the top."
+        },
+        "sentences": [
+          {
+            "en": "The cat arch its back when it saw the dog.",
+            "role": "basic",
+            "zh": "猫看到狗时拱起了背。"
+          },
+          {
+            "en": "Some bridges arch over the river beautifully.",
+            "role": "ext",
+            "zh": "一些桥梁优美地横跨在河上。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "（使）成弓形；“arch”的过去式和过去分词"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɑːtʃt/",
+      "us": "/ɑːrtʃt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "archeology": {
     "meanings": [
       {
@@ -17556,7 +19048,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌɑːkiˈɒlədʒi/"
+      "uk": "/ˌɑːkiˈɒlədʒi/",
+      "us": "/ˌɑːrkiˈɑːlədʒi/"
     },
     "topic": "history",
     "level": "B1",
@@ -17619,7 +19112,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːtʃəri/"
+      "uk": "/ˈɑːtʃəri/",
+      "us": "/ˈɑːrtʃəri/"
     },
     "topic": "sport",
     "level": "B1",
@@ -17714,7 +19208,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːkaɪv/"
+      "uk": "/ˈɑːkaɪv/",
+      "us": "/ˈɑːrkaɪv/"
     },
     "topic": "history",
     "level": "B1",
@@ -17849,6 +19344,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "are not": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不；不是"
+        },
+        "sentences": [
+          {
+            "en": "You are not allowed to enter this room.",
+            "role": "basic",
+            "zh": "你不被允许进入这个房间。"
+          },
+          {
+            "en": "They are not my friends.",
+            "role": "ext",
+            "zh": "他们不是我的朋友。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɑː nɒt/",
+      "us": "/ɑːr nɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "area": {
     "meanings": [
       {
@@ -17881,6 +19404,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "aren't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不；不是",
+          "en": "Aren't is the usual spoken form of 'are not'."
+        },
+        "sentences": [
+          {
+            "en": "I am not feeling well today.",
+            "role": "basic",
+            "zh": "我今天感觉不舒服。"
+          },
+          {
+            "en": "He is not at home right now.",
+            "role": "ext",
+            "zh": "他现在不在家。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɑːnt/",
+      "us": "/ɑːrnt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "arena": {
     "meanings": [
       {
@@ -17911,6 +19463,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "argentina": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿根廷"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Argentina.",
+            "role": "basic",
+            "zh": "我真的很想去阿根廷旅游。"
+          },
+          {
+            "en": "My friend is from Argentina.",
+            "role": "ext",
+            "zh": "我的朋友来自阿根廷。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɑːdʒənˈtiːnə/",
+      "us": "/ˌɑːrdʒənˈtiːnə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "argue": {
     "meanings": [
@@ -17943,6 +19523,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "argue with sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与某人争吵；与某人讨论"
+        },
+        "sentences": [
+          {
+            "en": "I don't like to argue with him.",
+            "role": "basic",
+            "zh": "我不喜欢和他争论。"
+          },
+          {
+            "en": "She always argues with her sister over small things.",
+            "role": "ext",
+            "zh": "她总是因为小事和她姐姐争论。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɑːɡjuː wɪð ˈsʌmbədi/",
+      "us": "/ˈɑːrɡjuː wɪð ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "argument": {
     "meanings": [
@@ -18070,6 +19678,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "aristotle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚里士多德"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Aristotle yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于亚里士多德的书。"
+          },
+          {
+            "en": "Aristotle was a great philosopher.",
+            "role": "ext",
+            "zh": "亚里士多德是一位伟大的哲学家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈærɪstɒt(ə)l/",
+      "us": "/ˈærɪstɑːt(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "arithmetic": {
     "meanings": [
       {
@@ -18144,7 +19780,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːm/"
+      "uk": "/ɑːm/",
+      "us": "/ɑːrm/"
     },
     "topic": "daily",
     "level": "A1",
@@ -18316,7 +19953,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːmpɪt/"
+      "uk": "/ˈɑ:mpɪt/",
+      "us": "/ˈɑrmpɪt/"
     },
     "topic": "health",
     "level": "A2",
@@ -18347,7 +19985,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːmz/"
+      "uk": "/ɑːmz/",
+      "us": "/ɑːrmz/"
     },
     "topic": "society",
     "level": "B2",
@@ -18377,7 +20016,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːmi/"
+      "uk": "/ˈɑːmi/",
+      "us": "/ˈɑːrmi/"
     },
     "topic": "government",
     "level": "A2",
@@ -18445,6 +20085,50 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "around the world": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在世界各地"
+        },
+        "sentences": [
+          {
+            "en": "I want to travel around the world.",
+            "role": "basic",
+            "zh": "我想要环游世界。"
+          },
+          {
+            "en": "There are many interesting things around the world.",
+            "role": "ext",
+            "zh": "世界上有很多有趣的事情。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈraʊnd ðə wɜːld/",
+      "us": "/əˈraʊnd ðə wɜːrld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "around the world in eighty days": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《八十天环游世界》"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəˈraʊnd ðə ˈwɜːld ɪn ˈeɪti ˈdeɪz/",
+      "us": "/ˈəˈraʊnd ðə ˈwɜːrld ɪn ˈeɪti ˈdeɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "arouse": {
     "meanings": [
@@ -18780,7 +20464,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːsənl/"
+      "uk": "/ˈɑ:sənl/",
+      "us": "/ˈɑrsənl/"
     },
     "topic": "government",
     "level": "B2",
@@ -18811,7 +20496,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːsn/"
+      "uk": "/ˈɑːs(ə)n/",
+      "us": "/ˈɑːrs(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -18842,7 +20528,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːt/"
+      "uk": "/ɑːt/",
+      "us": "/ɑːrt/"
     },
     "topic": "arts",
     "level": "A1",
@@ -18879,6 +20566,90 @@
     "topic": "arts",
     "level": "A2",
     "origin": "seed:jt-g5b"
+  },
+  "art room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美术教室"
+        },
+        "sentences": [
+          {
+            "en": "I like to draw in the art room.",
+            "role": "basic",
+            "zh": "我喜欢在美术室画画。"
+          },
+          {
+            "en": "The art room is full of creativity.",
+            "role": "ext",
+            "zh": "美术室充满了创造力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɑːt ruːm/",
+      "us": "/ɑːrt ruːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "artefact": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人工制品；手工艺品",
+          "en": "An artefact is an ornament, tool, or other object that is made by a human being, especially one that is historically or culturally interesting."
+        },
+        "sentences": [
+          {
+            "en": "This artefact is very old.",
+            "role": "basic",
+            "zh": "这个手工艺品非常古老。"
+          },
+          {
+            "en": "I found a strange artefact in the attic.",
+            "role": "ext",
+            "zh": "我在阁楼里发现了一个奇怪的人工制品。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɑːtɪfækt/",
+      "us": "/ˈɑːrtɪfækt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "artemisinin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青蒿素；青蒿素（抗疟药）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that artemisinin is very effective in treating malaria.",
+            "role": "basic",
+            "zh": "我听说青蒿素在治疗疟疾方面非常有效。"
+          },
+          {
+            "en": "The discovery of artemisinin is a great contribution to the medical field.",
+            "role": "ext",
+            "zh": "青蒿素的发现是对医学领域的巨大贡献。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌɑːtɪˈmiːsɪnɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "artery": {
     "meanings": [
@@ -18936,12 +20707,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːˈθraɪtɪs/"
+      "uk": "/ˈɑːθraɪtɪs/",
+      "us": "/ˈɑːrθraɪtɪs/"
     },
     "topic": "health",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "arthur fry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚瑟·弗莱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈɑːθə fraɪ/",
+      "us": "/ˈɑːrθər fraɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "article": {
     "meanings": [
@@ -18967,7 +20755,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɑːtɪkl/"
+      "uk": "/ˈɑːtɪk(ə)l/",
+      "us": "/ˈɑːrtɪk(ə)l/"
     },
     "topic": "media",
     "level": "A2",
@@ -19089,6 +20878,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "artificial intelligence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人工智能；人工智能：计算机科学的一个分支",
+          "en": "Artificial intelligence is a type of computer technology which is concerned with making machines work in an intelligent way, similar to the way that the human mind works. The abbreviation AI is also used."
+        },
+        "sentences": [
+          {
+            "en": "I think artificial intelligence can change our lives in many ways.",
+            "role": "basic",
+            "zh": "我认为人工智能能在很多方面改变我们的生活。"
+          },
+          {
+            "en": "Artificial intelligence is becoming more and more popular these days.",
+            "role": "ext",
+            "zh": "如今人工智能变得越来越流行。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌɑːtɪfɪʃ(ə)l ɪnˈtelɪdʒəns/",
+      "us": "/ˌɑːrtɪfɪʃ(ə)l ɪnˈtelɪdʒəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "artillery": {
     "meanings": [
       {
@@ -19208,7 +21026,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːts/"
+      "uk": "/ɑːts/",
+      "us": "/arts/"
     },
     "topic": "arts",
     "level": "B1",
@@ -19277,6 +21096,214 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "as a matter of fact": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事实上；事实上：用于引出一个事实或真相"
+        },
+        "sentences": [
+          {
+            "en": "I thought he was lazy, but as a matter of fact, he works really hard.",
+            "role": "basic",
+            "zh": "我原以为他很懒，但事实上，他工作非常努力。"
+          },
+          {
+            "en": "She doesn't look like a good cook, but as a matter of fact, she makes delicious meals.",
+            "role": "ext",
+            "zh": "她看起来不像是个好厨师，但实际上，她做的饭很美味。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æz ə ˈmætə əv fækt/",
+      "us": "/æz ə ˈmætər əv fækt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as a result": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作为结果；因此"
+        },
+        "sentences": [
+          {
+            "en": "I didn't study hard, as a result, I failed the exam.",
+            "role": "basic",
+            "zh": "我没有努力学习，结果，我考试不及格。"
+          },
+          {
+            "en": "He ate too much junk food, as a result, he got a stomachache.",
+            "role": "ext",
+            "zh": "他吃了太多垃圾食品，结果，他胃痛了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æz ə rɪˈzʌlt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "像……一样"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æz æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as far as i am concerned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "就我而言；就我个人而言"
+        },
+        "sentences": [
+          {
+            "en": "I think the movie is just so - so, as far as I am concerned.",
+            "role": "basic",
+            "zh": "我认为这部电影就一般般，就我而言。"
+          },
+          {
+            "en": "This color doesn't look good, as far as I am concerned.",
+            "role": "ext",
+            "zh": "就我而言，这个颜色看起来不好看。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æz fɑː æz aɪ æm kənˈsɜːnd/",
+      "us": "/æz fɑːr æz aɪ æm kənˈsɜːrnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as far as i know": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "据我所知；据我所知：用于表示你所知道的情况"
+        },
+        "sentences": [
+          {
+            "en": "I think as far as I know, he is a good guy.",
+            "role": "basic",
+            "zh": "我想，据我所知，他是个好人。"
+          },
+          {
+            "en": "As far as I know, she will come tomorrow.",
+            "role": "ext",
+            "zh": "据我所知，她明天会来。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æz fɑː æz aɪ nəʊ/",
+      "us": "/æz fɑːr æz aɪ noʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as if": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好像...似的；仿佛...一样"
+        },
+        "sentences": [
+          {
+            "en": "He acts as if he knows everything.",
+            "role": "basic",
+            "zh": "他表现得好像他什么都知道。"
+          },
+          {
+            "en": "She looks as if she didn't sleep well last night.",
+            "role": "ext",
+            "zh": "她看起来好像昨晚没睡好。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æz ɪf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as long as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "只要；长达"
+        },
+        "sentences": [
+          {
+            "en": "I don't mind waiting as long as you come.",
+            "role": "basic",
+            "zh": "只要你来，我不介意等待。"
+          },
+          {
+            "en": "You can stay here as long as you like.",
+            "role": "ext",
+            "zh": "只要你愿意，你可以一直待在这里。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/eɪz ˈlɒŋ eɪz/",
+      "us": "/æz ˈlɔŋ æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "as soon as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一…就…；尽快"
+        },
+        "sentences": [
+          {
+            "en": "I will call you as soon as I get home.",
+            "role": "basic",
+            "zh": "我一到家就给你打电话。"
+          },
+          {
+            "en": "He will start the work as soon as he arrives at the office.",
+            "role": "ext",
+            "zh": "他一到办公室就会开始工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æz suːn æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "as well": {
     "meanings": [
       {
@@ -19300,6 +21327,33 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "as well as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "也；又"
+        },
+        "sentences": [
+          {
+            "en": "I like reading as well as writing.",
+            "role": "basic",
+            "zh": "我喜欢阅读和写作。"
+          },
+          {
+            "en": "He is good at math as well as English.",
+            "role": "ext",
+            "zh": "他擅长数学和英语。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æz wel æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ascend": {
     "meanings": [
@@ -19387,7 +21441,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌæsəˈteɪn/"
+      "uk": "/ˌæsəˈteɪn/",
+      "us": "/ˌæsərˈteɪn/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -19574,7 +21629,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈeɪʒə/"
+      "uk": "/ˈeɪʃə/",
+      "us": "/ˈeɪʒə/"
     },
     "topic": "uncategorized",
     "level": "A2",
@@ -19643,6 +21699,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "asimov": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿西莫夫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈæzɪmɒv/",
+      "us": "/ˈæzɪmɑːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "ask": {
     "meanings": [
       {
@@ -19674,6 +21746,38 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "ask for help": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向……求助"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æsk fə hɛlp/",
+      "us": "/æsk fɔːr hɛlp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ask someone for help": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向某人寻求帮助"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ɑːsk ˈsʌmwʌn fɔː help/",
+      "us": "/æsk ˈsʌmwʌn fɔːr help/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "asks": {
     "meanings": [
@@ -19976,7 +22080,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈsæsɪn/"
+      "uk": "/əˈsæsɪn/",
+      "us": "/əˈsæs(ə)n/"
     },
     "topic": "society",
     "level": "B2",
@@ -20295,7 +22400,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈsɜːtɪv/"
+      "uk": "/əˈsɜːtɪv/",
+      "us": "/əˈsɜːrtɪv/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -20943,7 +23049,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæsmə/"
+      "uk": "/ˈæsmə/",
+      "us": "/ˈæzmə/"
     },
     "topic": "health",
     "level": "B2",
@@ -21014,6 +23121,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "astor garden court": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿斯特花园庭院"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈæstə(r) ˈɡɑːdn kɔːt/",
+      "us": "/ˈæstər ˈɡɑːrdn kɔːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "astound": {
     "meanings": [
       {
@@ -21069,7 +23192,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈstreɪ/"
+      "uk": "/əˈstreɪ/",
+      "us": "/əˈstre/"
     },
     "topic": "daily",
     "level": "B2",
@@ -21285,6 +23409,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "aswan dam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿斯旺水坝；阿斯旺水坝（建在埃及东南部城市阿斯旺附近的尼罗河河段上）"
+        },
+        "sentences": [
+          {
+            "en": "The Aswan Dam is very famous.",
+            "role": "basic",
+            "zh": "阿斯旺大坝非常著名。"
+          },
+          {
+            "en": "Many people visit Aswan Dam every year.",
+            "role": "ext",
+            "zh": "每年有很多人参观阿斯旺大坝。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈæswɑːn dæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "asylum": {
     "meanings": [
       {
@@ -21340,7 +23491,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌeɪsɪˈmetrɪk/"
+      "uk": "/ˌeɪsɪˈmetrɪk/",
+      "us": "/ˌæsɪˈmetrɪk/"
     },
     "topic": "uncategorized",
     "level": "C1",
@@ -21394,6 +23546,34 @@
     "topic": "emotion",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "at all costs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不惜任何代价；无论如何"
+        },
+        "sentences": [
+          {
+            "en": "We must at all costs avoid being late for the meeting.",
+            "role": "basic",
+            "zh": "我们必须不惜一切代价避免会议迟到。"
+          },
+          {
+            "en": "He wants to at all costs keep his job.",
+            "role": "ext",
+            "zh": "他想不惜一切代价保住他的工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt ɔːl kɒsts/",
+      "us": "/æt ɔːl kɔːsts/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "at first": {
     "meanings": [
@@ -21475,7 +23655,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ət ˈlɑːst/"
+      "uk": "/æt lɑːst/",
+      "us": "/æt læst/"
     },
     "topic": "daily",
     "level": "A2",
@@ -21589,11 +23770,109 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ət ˈpreznt/"
+      "uk": "/æt ˈprezənt/",
+      "us": "/æt ˈprez(ə)nt/"
     },
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "at school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在学校"
+        },
+        "sentences": [
+          {
+            "en": "I have many friends at school.",
+            "role": "basic",
+            "zh": "我在学校有很多朋友。"
+          },
+          {
+            "en": "She studies hard at school.",
+            "role": "ext",
+            "zh": "她在学校学习很努力。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æt skuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at the back（of）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在 (…) 后面"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æt ðə bæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at the end": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后"
+        },
+        "sentences": [
+          {
+            "en": "I found my keys at the end of the day.",
+            "role": "basic",
+            "zh": "在一天结束的时候我找到了我的钥匙。"
+          },
+          {
+            "en": "We had a big party at the end of last month.",
+            "role": "ext",
+            "zh": "我们在上个月底举办了一个大型派对。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/æt ði end/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at the moment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "此刻，目前"
+        },
+        "sentences": [
+          {
+            "en": "I'm not doing anything important at the moment.",
+            "role": "basic",
+            "zh": "我此刻没在做什么重要的事情。"
+          },
+          {
+            "en": "She is reading a book at the moment.",
+            "role": "ext",
+            "zh": "她此刻正在读一本书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt ðə ˈməʊmənt/",
+      "us": "/æt ðə ˈmoʊmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "at the same time": {
     "meanings": [
@@ -21625,6 +23904,116 @@
     "level": "A2",
     "origin": "book:mse-pet"
   },
+  "at the start": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起初；开始"
+        },
+        "sentences": [
+          {
+            "en": "I was a bit nervous at the start of the interview.",
+            "role": "basic",
+            "zh": "面试开始的时候我有点紧张。"
+          },
+          {
+            "en": "We had some problems at the start of the project.",
+            "role": "ext",
+            "zh": "项目开始时我们遇到了一些问题。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt ðə stɑːt/",
+      "us": "/æt ðə stɑrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at the top": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在顶部；在顶端"
+        },
+        "sentences": [
+          {
+            "en": "I saw a beautiful bird at the top of the tree.",
+            "role": "basic",
+            "zh": "我看到树顶上有一只美丽的鸟。"
+          },
+          {
+            "en": "There is a flag at the top of the building.",
+            "role": "ext",
+            "zh": "大楼顶部有一面旗帜。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt ðə tɒp/",
+      "us": "/æt ðə tɑp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at weekends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在周末"
+        },
+        "sentences": [
+          {
+            "en": "I like to go fishing at weekends.",
+            "role": "basic",
+            "zh": "我喜欢在周末去钓鱼。"
+          },
+          {
+            "en": "She often visits her grandparents at weekends.",
+            "role": "ext",
+            "zh": "她经常在周末去看望她的祖父母。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt ˌwiːkˈendz/",
+      "us": "/æt ˈwiːkendz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "at work": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忙着（做事情）"
+        },
+        "sentences": [
+          {
+            "en": "I am at work right now.",
+            "role": "basic",
+            "zh": "我现在正在工作。"
+          },
+          {
+            "en": "He is at work until 6 pm.",
+            "role": "ext",
+            "zh": "他工作到下午6点。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/æt wɜːk/",
+      "us": "/æt wɜːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "ate": {
     "meanings": [
       {
@@ -21649,7 +24038,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/et/"
+      "uk": "/et/",
+      "us": "/eɪt/"
     },
     "topic": "daily",
     "level": "A2",
@@ -21778,6 +24168,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "atlantic ocean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大西洋；大西洋：世界上最大的海洋之一"
+        },
+        "sentences": [
+          {
+            "en": "The Atlantic Ocean is very vast.",
+            "role": "basic",
+            "zh": "大西洋非常辽阔。"
+          },
+          {
+            "en": "Many ships sail across the Atlantic Ocean.",
+            "role": "ext",
+            "zh": "许多船只横渡大西洋。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ətˌlæntɪk ˈəʊʃ(ə)n/",
+      "us": "/ətˌlæntɪk ˈoʊʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "atlas": {
     "meanings": [
@@ -22217,6 +24635,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "attend to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心；注意"
+        },
+        "sentences": [
+          {
+            "en": "I need to attend to some tasks right now.",
+            "role": "basic",
+            "zh": "我现在需要处理一些任务。"
+          },
+          {
+            "en": "Could you attend to this customer? He has some questions.",
+            "role": "ext",
+            "zh": "你能接待一下这位顾客吗？他有一些问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/əˈtend tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "attendance": {
     "meanings": [
       {
@@ -22472,7 +24917,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈtaɪə/"
+      "uk": "/əˈtaɪə(r)/",
+      "us": "/əˈtaɪər/"
     },
     "topic": "daily",
     "level": "B2",
@@ -22735,7 +25181,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌætrɪˈbjuːʃn/"
+      "uk": "/ˌætrɪ'bju:ʃn/",
+      "us": "/ˌætrəˈbjuʃən/"
     },
     "topic": "thinking",
     "level": "C1",
@@ -22765,12 +25212,29 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/əˈtrɪʃn/"
+      "uk": "/əˈtrɪʃn/",
+      "us": "/əˈtrɪʃən/"
     },
     "topic": "society",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "au revoir": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见(法语)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈəʊ rəˈvwɑː r/",
+      "us": "/ˈoʊ rəˈvwɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "auction": {
     "meanings": [
@@ -22796,7 +25260,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːkʃən/"
+      "uk": "/ˈɔːkʃən/",
+      "us": "/ˈɔːkʃ(ə)n/"
     },
     "topic": "economy",
     "level": "B2",
@@ -22821,7 +25286,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːˈdæsəti/"
+      "uk": "/ɔ:ˈdæsəti/",
+      "us": "/ɔˈdæsɪti/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -23099,12 +25565,40 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɔːˈɡʌst/"
+      "uk": "/ɔ:ˈgʌst/",
+      "us": "/'ɔːɡəst/"
     },
     "topic": "emotion",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "auld lang syne": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《美好往昔》；《友谊地久天长》（苏格兰古老民歌）"
+        },
+        "sentences": [
+          {
+            "en": "We always sing Auld Lang Syne at the end of the year.",
+            "role": "basic",
+            "zh": "我们总是在年末唱《友谊地久天长》。"
+          },
+          {
+            "en": "I love the song Auld Lang Syne.",
+            "role": "ext",
+            "zh": "我喜欢《友谊地久天长》这首歌。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ɔːld læŋ saɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "aunt": {
     "meanings": [
@@ -23130,7 +25624,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ɑːnt/"
+      "uk": "/ɑːnt/",
+      "us": "/ænt/"
     },
     "topic": "daily",
     "level": "A1",
@@ -24288,7 +26783,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌeɪviˈeɪʃn/"
+      "uk": "/ˌeɪviˈeɪʃ(ə)n/",
+      "us": "/ˌeɪviˈeɪʃn/"
     },
     "topic": "economy",
     "level": "B2",
@@ -24538,6 +27034,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "aware of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意识到；觉察到"
+        },
+        "sentences": [
+          {
+            "en": "I'm aware of the problem.",
+            "role": "basic",
+            "zh": "我知道这个问题。"
+          },
+          {
+            "en": "He is aware of the danger.",
+            "role": "ext",
+            "zh": "他意识到危险。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/əˈweə əv/",
+      "us": "/əˈwer əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "awareness": {
     "meanings": [
@@ -24813,7 +27337,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈɔːkwədnəs/"
+      "uk": "/ˈɔːkwədnəs/",
+      "us": "/ˈɔːkwərdnəs/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -24967,7 +27492,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈæksl/"
+      "uk": "/ˈæksl/",
+      "us": "/ˈæksəl/"
     },
     "topic": "technology",
     "level": "B1",

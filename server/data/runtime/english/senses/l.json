@@ -1,4 +1,32 @@
 {
+  "la tomatina": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "番茄大战；西班牙番茄大战：西班牙瓦伦西亚地区的一项传统节日"
+        },
+        "sentences": [
+          {
+            "en": "I really want to go to La Tomatina.",
+            "role": "basic",
+            "zh": "我真的很想去参加番茄大战。"
+          },
+          {
+            "en": "Have you heard of La Tomatina?",
+            "role": "ext",
+            "zh": "你听说过番茄大战吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlænθənəm ˈtəʊmətɪnə/",
+      "us": "/lɑː ˈtoʊmətɪnər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lab": {
     "meanings": [
       {
@@ -601,7 +629,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈleɪdibʌɡ/"
+      "uk": "/ˈleɪdɪbʌɡ/",
+      "us": "/ˈleɪdiˌbʌɡ/"
     },
     "topic": "nature",
     "level": "A2",
@@ -670,6 +699,41 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "lain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "躺；“lie”的过去分词",
+          "en": "Lain is the past participle of lie."
+        },
+        "sentences": [
+          {
+            "en": "I lie on the grass to enjoy the sunshine.",
+            "role": "basic",
+            "zh": "我躺在草地上享受阳光。"
+          },
+          {
+            "en": "He lies in bed all day when he is ill.",
+            "role": "ext",
+            "zh": "他生病的时候整天躺在床上。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "（Lain）（美）莱恩（人名）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/leɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "laity": {
     "meanings": [
       {
@@ -694,7 +758,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈleɪəti/"
+      "uk": "/ˈleɪəti/",
+      "us": "/ˈleɪti/"
     },
     "topic": "society",
     "level": "B2",
@@ -732,6 +797,115 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lake baikal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝尔加湖；贝加尔湖：位于俄罗斯亚洲部分的湖泊"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Lake Baikal one day.",
+            "role": "basic",
+            "zh": "我真的很想有一天去拜访贝加尔湖。"
+          },
+          {
+            "en": "Lake Baikal is very beautiful.",
+            "role": "ext",
+            "zh": "贝加尔湖非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/leɪk ˈbaɪkæl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lake huron": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休伦湖；胡伦湖：北美五大湖之一"
+        },
+        "sentences": [
+          {
+            "en": "I want to go fishing in Lake Huron.",
+            "role": "basic",
+            "zh": "我想去休伦湖钓鱼。"
+          },
+          {
+            "en": "Lake Huron is very beautiful.",
+            "role": "ext",
+            "zh": "休伦湖非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/leɪk ˈhjuərɒn/",
+      "us": "/leɪk ˈhjʊrɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lake louise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "路易斯湖；路易斯湖：位于加拿大阿尔伯塔省的班芙国家公园内"
+        },
+        "sentences": [
+          {
+            "en": "I went to Lake Louise last year.",
+            "role": "basic",
+            "zh": "我去年去了路易斯湖。"
+          },
+          {
+            "en": "Lake Louise is very beautiful.",
+            "role": "ext",
+            "zh": "路易斯湖非常美丽。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/leɪk luˈiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lake titicaca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "的的喀喀湖；提提卡卡湖"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Lake Titicaca.",
+            "role": "basic",
+            "zh": "我真的很想去的的喀喀湖游玩。"
+          },
+          {
+            "en": "Have you ever been to Lake Titicaca?",
+            "role": "ext",
+            "zh": "你去过的的喀喀湖吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/leɪk tɪtɪˈkaka/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lamb": {
     "meanings": [
       {
@@ -762,6 +936,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "lamb kebab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤羊肉串；羊肉串：一种烹饪食品"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat lamb kebab.",
+            "role": "basic",
+            "zh": "我喜欢吃羊肉串。"
+          },
+          {
+            "en": "Lamb kebab is very delicious.",
+            "role": "ext",
+            "zh": "羊肉串非常美味。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/læm kɪˈbæb/",
+      "us": "/læm kɪˈbɑːb/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lame": {
     "meanings": [
@@ -1167,6 +1369,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "langston hughes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兰斯顿·休斯；兰斯顿·休斯：20世纪著名的美国诗人、小说家、剧作家和社会活动家"
+        },
+        "sentences": [
+          {
+            "en": "I really like the works of Langston Hughes.",
+            "role": "basic",
+            "zh": "我真的很喜欢兰斯顿·休斯的作品。"
+          },
+          {
+            "en": "Have you read any poems by Langston Hughes?",
+            "role": "ext",
+            "zh": "你读过兰斯顿·休斯写的诗吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlæŋstən hjuːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "language": {
     "meanings": [
       {
@@ -1440,7 +1669,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɑːdʒ/"
+      "uk": "/lɑːdʒ/",
+      "us": "/lɑːrdʒ/"
     },
     "topic": "city",
     "level": "A2",
@@ -1510,6 +1740,33 @@
     "level": "B1",
     "origin": "word-atlas"
   },
+  "larry belmont": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉里·贝尔蒙特"
+        },
+        "sentences": [
+          {
+            "en": "I met Larry Belmont yesterday.",
+            "role": "basic",
+            "zh": "我昨天见到了拉里·贝尔蒙特。"
+          },
+          {
+            "en": "Larry Belmont is a nice guy.",
+            "role": "ext",
+            "zh": "拉里·贝尔蒙特是个好人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlæri ˈbelmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "larva": {
     "meanings": [
       {
@@ -1534,12 +1791,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɑːvə/"
+      "uk": "/ˈlɑːvə/",
+      "us": "/ˈlɑːrvə/"
     },
     "topic": "nature",
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "las vegas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉斯维加斯；拉斯维加斯：美国内华达州的一座城市"
+        },
+        "sentences": [
+          {
+            "en": "I want to go to Las Vegas for vacation.",
+            "role": "basic",
+            "zh": "我想要去拉斯维加斯度假。"
+          },
+          {
+            "en": "Have you ever been to Las Vegas?",
+            "role": "ext",
+            "zh": "你去过拉斯维加斯吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌlæs ˈveɪɡəs/",
+      "us": "/ˌlɑːs ˈveɪɡəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "laser": {
     "meanings": [
@@ -1650,6 +1936,62 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "last but not least": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后但同样重要的（一点）"
+        },
+        "sentences": [
+          {
+            "en": "We should thank our parents, our teachers, and last but not least, our friends.",
+            "role": "basic",
+            "zh": "我们应该感谢我们的父母、我们的老师，最后但同样重要的是我们的朋友。"
+          },
+          {
+            "en": "I like reading, writing, painting, and last but not least, singing.",
+            "role": "ext",
+            "zh": "我喜欢阅读、写作、绘画，最后但同样重要的是唱歌。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɑːst bət nɒt liːst/",
+      "us": "/læst bət nɑːt liːst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "last name": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姓氏"
+        },
+        "sentences": [
+          {
+            "en": "What's your last name?",
+            "role": "basic",
+            "zh": "你姓什么?"
+          },
+          {
+            "en": "I don't remember his last name.",
+            "role": "ext",
+            "zh": "我不记得他的姓了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlɑːst neɪm/",
+      "us": "/ˈlæst neɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lasting": {
     "meanings": [
       {
@@ -1681,6 +2023,35 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "lastly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后；最后一点",
+          "en": "You use lastly when you want to make a final point, ask a final question, or mention a final item that is connected with the other ones you have already asked or mentioned."
+        },
+        "sentences": [
+          {
+            "en": "I went to the store, I had lunch, and lastly I went to the park.",
+            "role": "basic",
+            "zh": "我去了商店，吃了午饭，最后我去了公园。"
+          },
+          {
+            "en": "We cleaned the kitchen, we did the laundry, and lastly we vacuumed the living room.",
+            "role": "ext",
+            "zh": "我们打扫了厨房，洗了衣服，最后我们用吸尘器打扫了客厅。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlɑːstli/",
+      "us": "/ˈlæstli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "late": {
     "meanings": [
       {
@@ -1711,6 +2082,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "late for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迟到"
+        },
+        "sentences": [
+          {
+            "en": "I'm late for the meeting.",
+            "role": "basic",
+            "zh": "我开会迟到了。"
+          },
+          {
+            "en": "He is always late for school.",
+            "role": "ext",
+            "zh": "他上学总是迟到。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/leɪt fɔː(r)/",
+      "us": "/leɪt fɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lately": {
     "meanings": [
@@ -1805,6 +2204,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "later on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以后；随后"
+        },
+        "sentences": [
+          {
+            "en": "I'm busy now, later on we can talk.",
+            "role": "basic",
+            "zh": "我现在很忙，稍后我们可以交谈。"
+          },
+          {
+            "en": "Let's go shopping later on.",
+            "role": "ext",
+            "zh": "我们稍后去购物吧。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈleɪtə ɒn/",
+      "us": "/ˈleɪtər ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lateral": {
     "meanings": [
@@ -1936,7 +2363,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlætɪn/"
+      "uk": "/ˈlætɪn/",
+      "us": "/ˈlæt(ə)n/"
     },
     "topic": "education",
     "level": "B2",
@@ -2061,7 +2489,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɔːd/"
+      "uk": "/lɔ:d/",
+      "us": "/lɔd/"
     },
     "topic": "society",
     "level": "C1",
@@ -2099,6 +2528,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "laugh at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘲笑"
+        },
+        "sentences": [
+          {
+            "en": "Don't laugh at others' mistakes.",
+            "role": "basic",
+            "zh": "不要嘲笑别人的错误。"
+          },
+          {
+            "en": "It's not polite to laugh at the disabled.",
+            "role": "ext",
+            "zh": "嘲笑残疾人是不礼貌的。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɑːf æt/",
+      "us": "/læf æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "laughed": {
     "meanings": [
@@ -2808,6 +3265,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lead to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "导致"
+        },
+        "sentences": [
+          {
+            "en": "Overeating lead to obesity.",
+            "role": "basic",
+            "zh": "暴饮暴食会导致肥胖。"
+          },
+          {
+            "en": "Laziness lead to failure.",
+            "role": "ext",
+            "zh": "懒惰导致失败。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/liːd tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "leader": {
     "meanings": [
       {
@@ -2864,7 +3348,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈliːdəʃɪp/"
+      "uk": "/ˈliːdəʃɪp/",
+      "us": "/ˈliːdərʃɪp/"
     },
     "topic": "work",
     "level": "B2",
@@ -3191,7 +3676,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɜːn/"
+      "uk": "/lɜːn/",
+      "us": "/lɜːrn/"
     },
     "topic": "education",
     "level": "A1",
@@ -3208,6 +3694,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/lɜːn frʌm iːtʃ ˈʌðər/",
+      "us": "/lɜːrn frʌm ɪtʃ ˈʌðər/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -3243,6 +3733,35 @@
     "level": "C2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "learner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学习者；初学者",
+          "en": "A learner is someone who is learning about a particular subject or how to do something."
+        },
+        "sentences": [
+          {
+            "en": "I am a learner.",
+            "role": "basic",
+            "zh": "我是一个学习者。"
+          },
+          {
+            "en": "The learner is very hard - working.",
+            "role": "ext",
+            "zh": "这个学习者非常勤奋。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlɜːnə(r)/",
+      "us": "/ˈlɜːrnər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "learning": {
     "meanings": [
@@ -3454,6 +3973,76 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "leave a message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "留个口信"
+        },
+        "sentences": [
+          {
+            "en": "If I'm not here, you can leave a message.",
+            "role": "basic",
+            "zh": "如果我不在这里，你可以留个口信。"
+          },
+          {
+            "en": "Please leave a message after the beep.",
+            "role": "ext",
+            "zh": "请在哔声后留言。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/liːv ə ˈmesɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "leave alone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "置于不顾；单独呆着"
+        },
+        "sentences": [
+          {
+            "en": "Please leave alone my things.",
+            "role": "basic",
+            "zh": "请不要动我的东西。"
+          },
+          {
+            "en": "I just want to leave alone for a while.",
+            "role": "ext",
+            "zh": "我只是想独自待一会儿。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/liːv əˈləʊn/",
+      "us": "/liːv əˈloʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "leave behind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…落下"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/liːv bɪˈhaɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "leaves": {
     "meanings": [
       {
@@ -3548,6 +4137,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "led": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指引；引路"
+        },
+        "sentences": [
+          {
+            "en": "I lead a simple life.",
+            "role": "basic",
+            "zh": "我过着简单的生活。"
+          },
+          {
+            "en": "He lead the way to the park.",
+            "role": "ext",
+            "zh": "他带路去公园。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/led/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "ledge": {
     "meanings": [
       {
@@ -3610,6 +4226,41 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "lee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背风处；庇护所",
+          "en": "The lee of a place is the shelter that it gives from the wind or bad weather."
+        },
+        "sentences": [
+          {
+            "en": "My name is Lee.",
+            "role": "basic",
+            "zh": "我的名字是李。"
+          },
+          {
+            "en": "I saw Lee at the park yesterday.",
+            "role": "ext",
+            "zh": "我昨天在公园看到李了。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "背风的；保护的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/liː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "left": {
     "meanings": [
@@ -3897,7 +4548,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈledʒəbəl/"
+      "uk": "/ˈledʒəbl/",
+      "us": "/ˈledʒəbəl/"
     },
     "topic": "daily",
     "level": "B2",
@@ -4038,7 +4690,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌledʒɪsˈleɪtɪv/"
+      "uk": "/ˈledʒɪslətɪv/",
+      "us": "/ˈledʒɪsleɪtɪv/"
     },
     "topic": "government",
     "level": "B2",
@@ -4232,6 +4885,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lend sb a hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮某人一把；帮忙"
+        },
+        "sentences": [],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/lend ˈsʌmbədi ə hænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "length": {
     "meanings": [
       {
@@ -4384,6 +5053,21 @@
     "level": "C2",
     "origin": "word-atlas"
   },
+  "lennox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伦诺克斯"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈˈlenəks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lens": {
     "meanings": [
       {
@@ -4415,6 +5099,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "leonardo da vinci": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "列奥纳多·达·芬奇；莱昂纳多·达·芬奇：意大利文艺复兴时期的著名画家、雕塑家、建筑师、科学家和发明家"
+        },
+        "sentences": [
+          {
+            "en": "I really admire Leonardo da Vinci.",
+            "role": "basic",
+            "zh": "我真的很钦佩列奥纳多·达·芬奇。"
+          },
+          {
+            "en": "Leonardo da Vinci was a great artist.",
+            "role": "ext",
+            "zh": "列奥纳多·达·芬奇是一位伟大的艺术家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɪəʊˈnɑːdeu də ˈvɪntʃi/",
+      "us": "/lɪoʊˈnɑːdeu də ˈvɪntʃi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "leopard": {
     "meanings": [
       {
@@ -4439,7 +5151,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlepəd/"
+      "uk": "/ˈlepəd/",
+      "us": "/ˈlepərd/"
     },
     "topic": "nature",
     "level": "A2",
@@ -4632,16 +5345,48 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "let down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放下；松劲",
+          "en": "If you let someone down, you disappoint them, by not doing something that you have said you will do or that they expected you to do."
+        },
+        "sentences": [
+          {
+            "en": "I don't want to let down my parents.",
+            "role": "basic",
+            "zh": "我不想让我的父母失望。"
+          },
+          {
+            "en": "He promised he wouldn't let down his team.",
+            "role": "ext",
+            "zh": "他承诺他不会让他的团队失望。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/let daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "let's": {
     "meanings": [
       {
         "meaning": {
-          "zh": "（=let us）（提出建议时说）我们……吧！"
+          "zh": "（=let us）（提出建议时说）我们……吧！",
+          "en": "Let's is the usual spoken form of 'let us'."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/lets/"
+    },
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
@@ -4879,6 +5624,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "lewis carroll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刘易斯・卡罗尔"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈˈluːɪs ˈkærəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lexical": {
     "meanings": [
       {
@@ -4903,7 +5663,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈleksɪkl/"
+      "uk": "/ˈleksɪkl/",
+      "us": "/ˈleksɪkəl/"
     },
     "topic": "education",
     "level": "B2",
@@ -4971,6 +5732,21 @@
     "topic": "education",
     "level": "C2",
     "origin": "word-atlas"
+  },
+  "lhasa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(拉萨) 中国西藏自治区首府"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlɑːsə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "liability": {
     "meanings": [
@@ -5077,7 +5853,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/liˈeɪzn/"
+      "uk": "/liˈeɪz(ə)n/",
+      "us": "/liːˈeɪzɑːn/"
     },
     "topic": "work",
     "level": "B2",
@@ -5139,7 +5916,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlaɪbl/"
+      "uk": "/'laɪbəl/",
+      "us": "/ˈlaɪbəl/"
     },
     "topic": "society",
     "level": "B2",
@@ -5294,7 +6072,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪbəti/"
+      "uk": "/ˈlɪbəti/",
+      "us": "/ˈlɪbərti/"
     },
     "topic": "society",
     "level": "B1",
@@ -5426,6 +6205,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "licensed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被许可的；得到许可的（等于 licenced）",
+          "en": "If you are licensed to do something, you have official permission from the government or from the authorities to do it."
+        },
+        "sentences": [
+          {
+            "en": "I license my car every year.",
+            "role": "basic",
+            "zh": "我每年给我的汽车办理执照。"
+          },
+          {
+            "en": "They license the software for business use.",
+            "role": "ext",
+            "zh": "他们为商业用途许可使用这个软件。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "发许可证；“license”的过去式和过去分词"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlaɪsnst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lick": {
     "meanings": [
@@ -5662,6 +6476,22 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "life - saving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "救命的；救生的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlaɪf ˈseɪvɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lifeboat": {
     "meanings": [
       {
@@ -5692,6 +6522,63 @@
     "topic": "daily",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "lifelike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逼真的；生动的",
+          "en": "Something that is lifelike has the appearance of being alive."
+        },
+        "sentences": [
+          {
+            "en": "The statue looks lifelike.",
+            "role": "basic",
+            "zh": "这座雕像看起来栩栩如生。"
+          },
+          {
+            "en": "That painting is so lifelike.",
+            "role": "ext",
+            "zh": "那幅画非常逼真。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlaɪflaɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lifelong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "终身的；毕生的",
+          "en": "Lifelong means existing or happening for the whole of a person's life."
+        },
+        "sentences": [
+          {
+            "en": "I have a lifelong dream to travel around the world.",
+            "role": "basic",
+            "zh": "我有一个终生的梦想，那就是环游世界。"
+          },
+          {
+            "en": "He has a lifelong love for music.",
+            "role": "ext",
+            "zh": "他对音乐有着终生的热爱。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlaɪflɒŋ/",
+      "us": "/ˈlaɪflɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lifestyle": {
     "meanings": [
@@ -5841,6 +6728,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/laɪt ðə ˈkænd(ə)lz/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -6594,6 +7484,33 @@
     "level": "B1",
     "origin": "seed:jt-g6a"
   },
+  "linda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "琳达（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Linda at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到琳达了。"
+          },
+          {
+            "en": "Linda likes reading books.",
+            "role": "ext",
+            "zh": "琳达喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlɪndə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "line": {
     "meanings": [
       {
@@ -6643,6 +7560,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "line of work": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行业；职业：一个人为了赚钱而经常从事的工作：工作"
+        },
+        "sentences": [
+          {
+            "en": "I'm not sure if I want to stay in this line of work forever.",
+            "role": "basic",
+            "zh": "我不确定我是否想要永远从事这个行业。"
+          },
+          {
+            "en": "His line of work is really interesting.",
+            "role": "ext",
+            "zh": "他的工作领域真的很有趣。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/laɪn əv wɜːk/",
+      "us": "/laɪn əv wɜːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lineage": {
     "meanings": [
@@ -6956,6 +7901,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lionel greenstreet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莱昂内尔·格林斯特里斯；莱昂内尔Greenstreet"
+        },
+        "sentences": [
+          {
+            "en": "I met Lionel Greenstreet yesterday.",
+            "role": "basic",
+            "zh": "我昨天见到了莱昂内尔·格林斯特里特。"
+          },
+          {
+            "en": "Lionel Greenstreet is a very interesting person.",
+            "role": "ext",
+            "zh": "莱昂内尔·格林斯特里特是一个非常有趣的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlaɪən(ə)l ɡriːnˈstriːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lip": {
     "meanings": [
       {
@@ -7112,6 +8084,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lisa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莉萨（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Lisa at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到丽萨了。"
+          },
+          {
+            "en": "Lisa likes reading books.",
+            "role": "ext",
+            "zh": "丽萨喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈliːsə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "list": {
     "meanings": [
       {
@@ -7217,7 +8216,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪsən ənd duː/"
+      "uk": "/ˈlɪsn ən duː/",
+      "us": "/ˈlɪsən ən duː/"
     },
     "topic": "education",
     "level": "A2",
@@ -7257,6 +8257,10 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlɪsən tuː ɪŋˈɡlɪʃ/",
+      "us": "/ˈlɪsən tuː ˈɪŋɡlɪʃ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
@@ -7377,7 +8381,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪstləs/"
+      "uk": "/ˈlɪstləs/",
+      "us": "/ˈlɪstlɪs/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -7628,7 +8633,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪtɪɡeɪt/"
+      "uk": "/ˈlɪtɪgeɪt/",
+      "us": "/ˈlɪtɪˌɡeɪt/"
     },
     "topic": "society",
     "level": "C1",
@@ -7817,6 +8823,64 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "live off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住在...外；以…为食",
+          "en": "If you live off another person, you rely on them to provide you with money."
+        },
+        "sentences": [
+          {
+            "en": "Some people live off their parents even when they are adults.",
+            "role": "basic",
+            "zh": "一些人即使成年了也靠父母生活。"
+          },
+          {
+            "en": "He doesn't want to live off charity.",
+            "role": "ext",
+            "zh": "他不想靠慈善救济过活。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɪv ɒf/",
+      "us": "/liv ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "live on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "继续生存；以...为主食",
+          "en": "If you live on or live off a particular amount of money, you have that amount of money to buy things."
+        },
+        "sentences": [
+          {
+            "en": "I don't have much money, but I can live on very little.",
+            "role": "basic",
+            "zh": "我没有很多钱，但我靠很少的钱就能生活。"
+          },
+          {
+            "en": "Some people live on fishing in this small village.",
+            "role": "ext",
+            "zh": "在这个小村庄里，一些人靠捕鱼为生。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɪv ɒn/",
+      "us": "/liv ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lively": {
     "meanings": [
@@ -8028,7 +9092,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪvɪŋ ruːm/"
+      "uk": "/ˈlɪvɪŋ ruːm/",
+      "us": "/ˈlɪvɪŋˈruːm/"
     },
     "topic": "daily",
     "level": "A2",
@@ -8058,7 +9123,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈlɪzəd/"
+      "uk": "/ˈlɪzəd/",
+      "us": "/ˈlɪzərd/"
     },
     "topic": "nature",
     "level": "A2",
@@ -8224,7 +9290,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ləʊð/"
+      "uk": "/ləʊð/",
+      "us": "/loʊð/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -8468,6 +9535,42 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "located": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "位于；坐落在",
+          "en": "If something is located in a particular place, it is present or has been built there."
+        },
+        "sentences": [
+          {
+            "en": "We locate the restaurant near the park.",
+            "role": "basic",
+            "zh": "我们把餐厅定位在公园附近。"
+          },
+          {
+            "en": "They locate the new store in the city center.",
+            "role": "ext",
+            "zh": "他们把新商店定位在市中心。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "位于；查找…的地点"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ləʊˈkeɪtɪd/",
+      "us": "/ˈloʊkeɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "location": {
     "meanings": [
       {
@@ -8550,6 +9653,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "lock up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上锁；封锁",
+          "en": "If you lock something up in a place or container, you put or hide it there and fasten the lock."
+        },
+        "sentences": [
+          {
+            "en": "You should lock up the house before you leave.",
+            "role": "basic",
+            "zh": "你离开之前应该把房子锁好。"
+          },
+          {
+            "en": "Please lock up the car when you park it.",
+            "role": "ext",
+            "zh": "你停车的时候请把车锁上。"
+          }
+        ],
+        "pos": "phrase"
+      },
+      {
+        "meaning": {
+          "zh": "锁定：a. 锁定的行为或实例b. 被锁定的状态"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɒk ʌp/",
+      "us": "/lɑːk ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "locker": {
     "meanings": [
@@ -8982,7 +10120,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ləˈdʒɪstɪks/"
+      "uk": "/ləˈdʒɪstɪks/",
+      "us": "/loˈdʒɪstɪks, lə-/"
     },
     "topic": "economy",
     "level": "C1",
@@ -9208,6 +10347,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "long ago": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很久以前"
+        },
+        "sentences": [
+          {
+            "en": "I heard this story long ago.",
+            "role": "basic",
+            "zh": "我很久以前就听过这个故事。"
+          },
+          {
+            "en": "My grandparents moved here long ago.",
+            "role": "ext",
+            "zh": "我的祖父母很久以前搬到这里。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lɒŋ əˈɡəʊ/",
+      "us": "/lɔːŋ əˈɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "long jump": {
     "meanings": [
       {
@@ -9375,7 +10542,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɒnˈdʒevəti/"
+      "uk": "/lɒnˈdʒevəti/",
+      "us": "/lɔːnˈdʒevəti/"
     },
     "topic": "health",
     "level": "B2",
@@ -9563,6 +10731,35 @@
     "level": "A2",
     "origin": "seed:jt-g5b"
   },
+  "look down on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蔑视；瞧不起",
+          "en": "To look down on someone means to consider that person to be inferior or unimportant, usually when this is not true."
+        },
+        "sentences": [
+          {
+            "en": "We should not look down on those who are less fortunate.",
+            "role": "basic",
+            "zh": "我们不应该看不起那些不太幸运的人。"
+          },
+          {
+            "en": "Don't look down on small jobs. They can be very meaningful.",
+            "role": "ext",
+            "zh": "不要看不起小工作。它们可能非常有意义。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lʊk daʊn ɒn/",
+      "us": "/lʊk daʊn ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "look for": {
     "meanings": [
       {
@@ -9587,6 +10784,35 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-ket"
+  },
+  "look forward to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盼望",
+          "en": "If you look forward to something that is going to happen, you want it to happen because you think you will enjoy it."
+        },
+        "sentences": [
+          {
+            "en": "I look forward to seeing you again.",
+            "role": "basic",
+            "zh": "我期待再次见到你。"
+          },
+          {
+            "en": "We look forward to the party this weekend.",
+            "role": "ext",
+            "zh": "我们期待这个周末的派对。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lʊk ˈfɔːwəd tuː/",
+      "us": "/lʊk ˈfɔːrwərd tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "look like": {
     "meanings": [
@@ -9617,6 +10843,34 @@
     "topic": "thinking",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "look on the bright side": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对事物抱乐观态度；看到光明的一面：指尽量保持乐观的态度"
+        },
+        "sentences": [
+          {
+            "en": "Even though we lost the game, look on the bright side, we learned a lot from it.",
+            "role": "basic",
+            "zh": "虽然我们输了比赛，往好的方面看，我们从中学到了很多。"
+          },
+          {
+            "en": "I failed the exam, but look on the bright side, now I know what to improve.",
+            "role": "ext",
+            "zh": "我考试不及格，但往好的方面看，现在我知道该改进什么了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/lʊk ɒn ðə braɪt saɪd/",
+      "us": "/lʊk ɑːn ðə braɪt saɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "look out": {
     "meanings": [
@@ -9677,6 +10931,33 @@
     "topic": "education",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "look up to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敬仰；仰望"
+        },
+        "sentences": [
+          {
+            "en": "I look up to my father because he is very hard - working.",
+            "role": "basic",
+            "zh": "我尊敬我的父亲，因为他非常勤奋。"
+          },
+          {
+            "en": "We should look up to those who help others selflessly.",
+            "role": "ext",
+            "zh": "我们应该尊敬那些无私帮助他人的人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/lʊk ʌp tuː ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "lookout": {
     "meanings": [
@@ -9919,7 +11200,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/luːt/"
+      "uk": "/luːt/",
+      "us": "/lut/"
     },
     "topic": "society",
     "level": "B2",
@@ -9950,7 +11232,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɔːd/"
+      "uk": "/lɔːd/",
+      "us": "/lɔːrd/"
     },
     "topic": "history",
     "level": "B2",
@@ -9981,7 +11264,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lɔːr/"
+      "uk": "/lɔː(r)/",
+      "us": "/lɔːr/"
     },
     "topic": "history",
     "level": "B2",
@@ -10020,6 +11304,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "los angeles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洛杉矶（美国）；洛杉矶：美国加利福尼亚州的一座城市"
+        },
+        "sentences": [
+          {
+            "en": "I'm going to Los Angeles next week.",
+            "role": "basic",
+            "zh": "我下周打算去洛杉矶。"
+          },
+          {
+            "en": "My friend lives in Los Angeles.",
+            "role": "ext",
+            "zh": "我的朋友住在洛杉矶。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌlɒs ˈændʒəliːz/",
+      "us": "/ˌlɔːs ˈændʒələs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lose": {
     "meanings": [
       {
@@ -10050,6 +11362,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "lose heart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丧失勇气；失去信心"
+        },
+        "sentences": [
+          {
+            "en": "Don't lose heart even if you fail this time.",
+            "role": "basic",
+            "zh": "即使你这次失败了也不要灰心。"
+          },
+          {
+            "en": "We should not lose heart in the face of difficulties.",
+            "role": "ext",
+            "zh": "我们在困难面前不应灰心。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/luːz hɑːt/",
+      "us": "/luːz hɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "loss": {
     "meanings": [
@@ -10459,6 +11799,21 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "louvre museum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卢浮宫（法国）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈluːvrə mjuˈziːəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "love": {
     "meanings": [
       {
@@ -10801,6 +12156,33 @@
     "level": "C1",
     "origin": "word-atlas"
   },
+  "luca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卢卡（Lucca 的别名；意大利中北部的城市）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Luca at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到卢卡了。"
+          },
+          {
+            "en": "Luca is a very nice guy.",
+            "role": "ext",
+            "zh": "卢卡是一个非常好的人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈluːkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "luck": {
     "meanings": [
       {
@@ -10894,6 +12276,60 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "lucky money": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "压岁钱"
+        },
+        "sentences": [
+          {
+            "en": "I got some lucky money from my grandparents during the Spring Festival.",
+            "role": "basic",
+            "zh": "春节期间我从祖父母那里得到了一些压岁钱。"
+          },
+          {
+            "en": "My little sister is looking forward to getting lucky money.",
+            "role": "ext",
+            "zh": "我的小妹妹正期待着得到压岁钱。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈlʌki ˈmʌni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lucky you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你真幸运"
+        },
+        "sentences": [
+          {
+            "en": "I heard you won the lottery. lucky you.",
+            "role": "basic",
+            "zh": "我听说你中彩票了。你真幸运。"
+          },
+          {
+            "en": "You got the last piece of cake. lucky you.",
+            "role": "ext",
+            "zh": "你得到了最后一块蛋糕。你真幸运。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈlʌki juː/",
+      "us": "/ˈlʌki ju/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "lucrative": {
     "meanings": [
       {
@@ -10924,6 +12360,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "lucy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露西（女子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Lucy at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到露西了。"
+          },
+          {
+            "en": "Lucy likes reading books.",
+            "role": "ext",
+            "zh": "露西喜欢读书。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈluːsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ludicrous": {
     "meanings": [
@@ -11181,7 +12644,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈluːnə/"
+      "uk": "/ˈluːnə(r)/",
+      "us": "/ˈluːnər/"
     },
     "topic": "science",
     "level": "C1",
@@ -11533,6 +12997,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "lux aurumque": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《金色光华》；勒克斯Aurumque"
+        },
+        "sentences": [
+          {
+            "en": "I heard a song named Lux Aurumque yesterday.",
+            "role": "basic",
+            "zh": "我昨天听到了一首名为《Lux Aurumque》的歌曲。"
+          },
+          {
+            "en": "The choir will sing Lux Aurumque this weekend.",
+            "role": "ext",
+            "zh": "合唱团这个周末将演唱《Lux Aurumque》。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/lʌks ˈɔːrəmkwi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "luxurious": {
     "meanings": [
       {
@@ -11557,7 +13048,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/lʌɡˈʒʊəriəs/"
+      "uk": "/lʌɡˈʒʊəriəs/",
+      "us": "/lʌɡˈʒʊriəs/"
     },
     "topic": "travel",
     "level": "B2",

@@ -203,6 +203,87 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "face down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正面朝下；面朝下：指面部朝下地位于某个表面上"
+        },
+        "sentences": [
+          {
+            "en": "He face down on the bed.",
+            "role": "basic",
+            "zh": "他脸朝下趴在床上。"
+          },
+          {
+            "en": "The man face down in the grass.",
+            "role": "ext",
+            "zh": "那个男人脸朝下趴在草地上。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/feɪs daʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "face to face": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面对面地；面对面"
+        },
+        "sentences": [
+          {
+            "en": "I want to talk to him face to face.",
+            "role": "basic",
+            "zh": "我想要和他面对面交谈。"
+          },
+          {
+            "en": "We should solve this problem face to face.",
+            "role": "ext",
+            "zh": "我们应该面对面解决这个问题。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌfeɪs tə ˈfeɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "face up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正面朝上；面对"
+        },
+        "sentences": [
+          {
+            "en": "You should face up to your mistakes.",
+            "role": "basic",
+            "zh": "你应该勇敢地面对你的错误。"
+          },
+          {
+            "en": "He needs to face up to the reality.",
+            "role": "ext",
+            "zh": "他需要面对现实。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/feɪs ʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "face-to-face": {
     "meanings": [
       {
@@ -717,6 +798,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fade away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐消失；慢慢减弱"
+        },
+        "sentences": [
+          {
+            "en": "As time passes, memories will fade away.",
+            "role": "basic",
+            "zh": "随着时间的流逝，记忆将会渐渐消逝。"
+          },
+          {
+            "en": "The smell in the room will fade away soon.",
+            "role": "ext",
+            "zh": "房间里的气味很快就会消散。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/feɪd əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fahrenheit": {
     "meanings": [
       {
@@ -873,6 +981,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fair and square": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光明正大"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/feər ənd skweə r/",
+      "us": "/fer ənd skwer/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fairly": {
     "meanings": [
@@ -1187,6 +1311,146 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fall apart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "崩溃；瓦解",
+          "en": "If something falls apart, it breaks into pieces because it is old or badly made."
+        },
+        "sentences": [
+          {
+            "en": "If we don't fix this old chair, it will fall apart.",
+            "role": "basic",
+            "zh": "如果我们不修理这把旧椅子，它就要散架了。"
+          },
+          {
+            "en": "The relationship between them began to fall apart after that big fight.",
+            "role": "ext",
+            "zh": "在那次大吵之后，他们之间的关系开始破裂。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fɔːl əˈpɑːt/",
+      "us": "/fɔːl əˈpɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fall asleep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入睡"
+        },
+        "sentences": [
+          {
+            "en": "I often fall asleep while reading.",
+            "role": "basic",
+            "zh": "我经常在阅读时睡着。"
+          },
+          {
+            "en": "He falls asleep very quickly at night.",
+            "role": "ext",
+            "zh": "他晚上很快就入睡。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɔːl əˈsliːp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fall away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离开；减少",
+          "en": "If something falls away from the thing it is attached to, it breaks off."
+        },
+        "sentences": [
+          {
+            "en": "The ground falls away sharply over there.",
+            "role": "basic",
+            "zh": "那边地面陡然倾斜下去。"
+          },
+          {
+            "en": "His support began to fall away after the scandal.",
+            "role": "ext",
+            "zh": "丑闻之后，他的支持开始减少。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɔːl əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fall behind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "落后；拖欠",
+          "en": "If you fall behind, you do not make progress or move forward as fast as other people."
+        },
+        "sentences": [
+          {
+            "en": "If you don't study hard, you will fall behind.",
+            "role": "basic",
+            "zh": "如果你不努力学习，你就会落后。"
+          },
+          {
+            "en": "I don't want to fall behind in this competition.",
+            "role": "ext",
+            "zh": "我不想在这次比赛中落后。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɔːl bɪˈhaɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fall in love with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱上..."
+        },
+        "sentences": [
+          {
+            "en": "I think I fall in love with this city at first sight.",
+            "role": "basic",
+            "zh": "我想我对这个城市一见钟情。"
+          },
+          {
+            "en": "Many people fall in love with reading books.",
+            "role": "ext",
+            "zh": "很多人爱上读书。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɔːl ɪn lʌv wɪð/",
+      "us": "/ˈfɔl ɪn lʌv wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fall over": {
     "meanings": [
       {
@@ -1435,6 +1699,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "familiar with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通晓；熟悉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfəˈmɪliə(r) wɪð/",
+      "us": "/ˈfəˈmɪliər wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "family": {
     "meanings": [
@@ -1696,7 +1976,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfæntəsaɪz/"
+      "uk": "/ˈfæntəsaɪz/",
+      "us": "/ˈfæntəˌsaɪz/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -1796,6 +2077,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "faraway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遥远的；远方的",
+          "en": "A faraway place is a long distance from you or from a particular place."
+        },
+        "sentences": [
+          {
+            "en": "I want to go to a faraway place.",
+            "role": "basic",
+            "zh": "我想去一个遥远的地方。"
+          },
+          {
+            "en": "There is a faraway star in the sky.",
+            "role": "ext",
+            "zh": "天空中有一颗遥远的星星。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfɑːrəweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "farce": {
     "meanings": [
       {
@@ -1814,7 +2123,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɑːs/"
+      "uk": "/fɑːs/",
+      "us": "/fɑːrs/"
     },
     "topic": "arts",
     "level": "B2",
@@ -1909,7 +2219,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɑːm/"
+      "uk": "/fɑːm/",
+      "us": "/fɑːrm/"
     },
     "topic": "nature",
     "level": "A1",
@@ -2003,7 +2314,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɑːmhænd/"
+      "uk": "/ˈfɑ:mhænd/",
+      "us": "/ˈfɑrmhænd/"
     },
     "topic": "work",
     "level": "B2",
@@ -2604,12 +2916,17 @@
     "meanings": [
       {
         "meaning": {
-          "zh": "父亲节"
+          "zh": "父亲节",
+          "en": "Father's Day is the third Sunday in June, when children give cards and presents to their fathers to show that they love them."
         },
         "sentences": []
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɑːðə(r)z deɪ/",
+      "us": "/ˈfɑːðərz deɪ/"
+    },
     "topic": "daily",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -3515,7 +3832,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfebruəri/"
+      "uk": "/ˈfebruəri/",
+      "us": "/ˈfebrueri/"
     },
     "topic": "daily",
     "level": "A1",
@@ -3768,6 +4086,87 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "feel at home": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感觉自在；感到舒适和放松：在新的环境中感到自在和舒适"
+        },
+        "sentences": [
+          {
+            "en": "You can feel at home here.",
+            "role": "basic",
+            "zh": "你在这里可以感到自在。"
+          },
+          {
+            "en": "We want you to feel at home.",
+            "role": "ext",
+            "zh": "我们想让你感觉像在家一样自在。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fiːl æt həʊm/",
+      "us": "/fiːl æt hoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "feel blue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到忧郁"
+        },
+        "sentences": [
+          {
+            "en": "I feel blue today because I lost my favorite pen.",
+            "role": "basic",
+            "zh": "我今天感到忧郁，因为我弄丢了我最喜欢的笔。"
+          },
+          {
+            "en": "She feels blue when it rains all day.",
+            "role": "ext",
+            "zh": "当整天都下雨的时候，她感到很忧郁。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fiːl bluː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "feel free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到自在；随便"
+        },
+        "sentences": [
+          {
+            "en": "If you have any questions, feel free to ask me.",
+            "role": "basic",
+            "zh": "如果你有任何问题，请尽管问我。"
+          },
+          {
+            "en": "You can feel free to use my pen.",
+            "role": "ext",
+            "zh": "你可以随意使用我的笔。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fiːl friː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "feel like": {
     "meanings": [
       {
@@ -3828,6 +4227,34 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "feeling from mountain and water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《山水情》；山水情（《山水情》是1988年上海美术电影制片厂拍摄的水墨动画片"
+        },
+        "sentences": [
+          {
+            "en": "I really like the Feeling from Mountain and Water.",
+            "role": "basic",
+            "zh": "我真的很喜欢山水之情。"
+          },
+          {
+            "en": "The Feeling from Mountain and Water makes me feel peaceful.",
+            "role": "ext",
+            "zh": "山水之情让我感到平静。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfiːlɪŋ frɒm ˈmaʊntən ænd ˈwɔːtə(r)/",
+      "us": "/ˈfiːlɪŋ frʌm ˈmaʊnt(ə)n ænd ˈwɔːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "feelings": {
     "meanings": [
@@ -3919,6 +4346,34 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "felicity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幸福；妥帖",
+          "en": "Felicity is great happiness and pleasure."
+        },
+        "sentences": [
+          {
+            "en": "I hope you can find felicity in your life.",
+            "role": "basic",
+            "zh": "我希望你能在生活中找到幸福。"
+          },
+          {
+            "en": "She is always looking for felicity.",
+            "role": "ext",
+            "zh": "她总是在寻找幸福。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fəˈlɪsəti/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fell": {
     "meanings": [
@@ -4182,7 +4637,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌfeməˈnɪnəti/"
+      "uk": "/ˌfeməˈnɪnəti/",
+      "us": "/ˌfeməˈnɪnɪti/"
     },
     "topic": "society",
     "level": "B2",
@@ -4280,6 +4736,34 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "ferdinand magellan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "费迪南德·麦哲伦；斐迪南·麦哲伦（西班牙航海家）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Ferdinand Magellan was a great explorer.",
+            "role": "basic",
+            "zh": "我听说费迪南德·麦哲伦是一位伟大的探险家。"
+          },
+          {
+            "en": "Ferdinand Magellan led an important expedition.",
+            "role": "ext",
+            "zh": "费迪南德·麦哲伦领导了一次重要的探险。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɜːdnænd məˈɡelən/",
+      "us": "/ˈfɜːrdɪnænd məˈdʒelən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "ferment": {
     "meanings": [
@@ -4382,7 +4866,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɜːn/"
+      "uk": "/fɜːn/",
+      "us": "/fɜːrn/"
     },
     "topic": "nature",
     "level": "A2",
@@ -4591,6 +5076,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "fertiliser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肥料；化肥（fertilizer 的英式拼写）"
+        },
+        "sentences": [
+          {
+            "en": "We need to buy some fertiliser for the garden.",
+            "role": "basic",
+            "zh": "我们需要为花园买些肥料。"
+          },
+          {
+            "en": "The fertiliser can make the plants grow better.",
+            "role": "ext",
+            "zh": "肥料能让植物生长得更好。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɜːtəlaɪzə(r)/",
+      "us": "/ˈfɜːrtəlaɪzər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fertility": {
     "meanings": [
       {
@@ -4773,7 +5286,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfestɪvlz/"
+      "uk": "/ˈfestɪv(ə)lz/",
+      "us": "/ˈfestɪvəlz/"
     },
     "topic": "daily",
     "level": "B1",
@@ -4896,7 +5410,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfiːtəs/"
+      "uk": "/'fi:təs/",
+      "us": "/ˈfitəs/"
     },
     "topic": "health",
     "level": "B2",
@@ -4927,7 +5442,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fjuːd/"
+      "uk": "/fju:d/",
+      "us": "/fjud/"
     },
     "topic": "society",
     "level": "C1",
@@ -4988,7 +5504,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfjuːdəlɪzəm/"
+      "uk": "/ˈfju:dəlɪzəm/",
+      "us": "/ˈfjudlˌɪzəm/"
     },
     "topic": "history",
     "level": "C1",
@@ -5427,6 +5944,33 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "fifa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国际足球联合会(Federation Internationale De Football Association)；国际足球联合会"
+        },
+        "sentences": [
+          {
+            "en": "I like to watch FIFA World Cup.",
+            "role": "basic",
+            "zh": "我喜欢观看国际足联世界杯。"
+          },
+          {
+            "en": "He is a big fan of FIFA.",
+            "role": "ext",
+            "zh": "他是国际足联的超级粉丝。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfiːfə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fifteen": {
     "meanings": [
       {
@@ -5589,6 +6133,48 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "fig": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无花果；无花果树",
+          "en": "A fig is a soft sweet fruit that grows in hot countries. It is full of tiny seeds and is often eaten dried."
+        },
+        "sentences": [
+          {
+            "en": "I like to eat fig.",
+            "role": "basic",
+            "zh": "我喜欢吃无花果。"
+          },
+          {
+            "en": "The fig tree in my yard is very big.",
+            "role": "ext",
+            "zh": "我院子里的无花果树很大。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "<俚；古>使……盛装打扮"
+        },
+        "sentences": [],
+        "pos": "vt"
+      },
+      {
+        "meaning": {
+          "zh": "（书写形式）图；表（figure 的缩写）"
+        },
+        "sentences": [],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɪɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fight": {
     "meanings": [
       {
@@ -5619,6 +6205,21 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fight against sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与...作战；与...作斗争"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/faɪt əˈɡenst ˈsʌmbədi/ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fighter": {
     "meanings": [
@@ -5734,6 +6335,22 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "figure skating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花样滑冰"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfiɡə ˈskeɪtɪŋ/",
+      "us": "/ˈfɪɡjɚ ˈsketɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "filament": {
     "meanings": [
@@ -5887,6 +6504,21 @@
     "topic": "daily",
     "level": "A2",
     "origin": "book:mse-pet"
+  },
+  "fill with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）充满；（使）填满"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɪl wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "filling": {
     "meanings": [
@@ -6178,7 +6810,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɪˈnɑːli/"
+      "uk": "/fɪˈnɑːli/",
+      "us": "/fɪˈnæli/"
     },
     "topic": "arts",
     "level": "B1",
@@ -6507,6 +7140,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fine art": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艺术；美术（尤指绘画和雕塑）",
+          "en": "Painting and sculpture, in which objects are produced that are beautiful rather than useful, can be referred to as fine art or as the fine arts."
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in fine art.",
+            "role": "basic",
+            "zh": "我对美术感兴趣。"
+          },
+          {
+            "en": "He studies fine art at school.",
+            "role": "ext",
+            "zh": "他在学校学习美术。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌfaɪn ˈɑːt/",
+      "us": "/ˌfaɪn ˈɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "finely": {
     "meanings": [
       {
@@ -6693,6 +7355,68 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "finland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芬兰"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Finland.",
+            "role": "basic",
+            "zh": "我真的想去芬兰游玩。"
+          },
+          {
+            "en": "Have you ever been to Finland?",
+            "role": "ext",
+            "zh": "你去过芬兰吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfɪnlənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "finnish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芬兰的；芬兰人的；芬兰语的",
+          "en": "Finnish means belonging or relating to Finland or to its people, language, or culture."
+        },
+        "sentences": [
+          {
+            "en": "I want to learn Finnish.",
+            "role": "basic",
+            "zh": "我想要学习芬兰语。"
+          },
+          {
+            "en": "He can speak Finnish.",
+            "role": "ext",
+            "zh": "他会说芬兰语。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "芬兰语"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfɪnɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fir": {
     "meanings": [
       {
@@ -6717,7 +7441,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɜː/"
+      "uk": "/fɜː(r)/",
+      "us": "/fɜːr/"
     },
     "topic": "nature",
     "level": "B1",
@@ -6748,12 +7473,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfaɪər/"
+      "uk": "/ˈfaɪə(r)/",
+      "us": "/ˈfaɪər/"
     },
     "topic": "daily",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fire station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消防站",
+          "en": "A fire station is a building where fire engines are kept, and where firefighters wait until they are called to put out a fire."
+        },
+        "sentences": [
+          {
+            "en": "The fire station is near my house.",
+            "role": "basic",
+            "zh": "消防站在我家附近。"
+          },
+          {
+            "en": "We visited the fire station yesterday.",
+            "role": "ext",
+            "zh": "我们昨天参观了消防站。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfaɪə steɪʃ(ə)n/",
+      "us": "/ˈfaɪər steɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "firearm": {
     "meanings": [
@@ -6779,12 +7534,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfaɪərɑːm/"
+      "uk": "/ˈfaɪərɑːm/",
+      "us": "/ˈfaɪərɑːrm/"
     },
     "topic": "society",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "firecracker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞭炮；爆竹",
+          "en": "A firecracker is a firework that makes several loud bangs when it is lit."
+        },
+        "sentences": [
+          {
+            "en": "The firecracker made a loud noise.",
+            "role": "basic",
+            "zh": "鞭炮发出了很大的声响。"
+          },
+          {
+            "en": "I'm a little scared of the firecracker.",
+            "role": "ext",
+            "zh": "我有点害怕鞭炮。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfaɪəkrækə(r)/",
+      "us": "/ˈfaɪərkrækər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "firefighter": {
     "meanings": [
@@ -6842,12 +7627,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfaɪəmən/"
+      "uk": "/ˈfaɪəmən/",
+      "us": "/ˈfaɪərmən/"
     },
     "topic": "work",
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "firemen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消防员；“fireman”的复数"
+        },
+        "sentences": [
+          {
+            "en": "The firemen are very brave.",
+            "role": "basic",
+            "zh": "消防员们非常勇敢。"
+          },
+          {
+            "en": "I saw the firemen running to the fire.",
+            "role": "ext",
+            "zh": "我看到消防员们朝着火灾现场跑去。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfaɪəmən/",
+      "us": "/ˈfaɪərmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fireplace": {
     "meanings": [
@@ -6905,7 +7719,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfaɪəwʊd/"
+      "uk": "/ˈfaɪəwʊd/",
+      "us": "/ˈfaɪərwʊd/"
     },
     "topic": "daily",
     "level": "B2",
@@ -7123,6 +7938,90 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "first aid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "急救；急救：指在事故或突然生病后尽快给予的基本医疗处理",
+          "en": "First aid is simple medical treatment given as soon as possible to a person who is injured or who suddenly becomes ill."
+        },
+        "sentences": [
+          {
+            "en": "I know some first aid skills.",
+            "role": "basic",
+            "zh": "我知道一些急救技能。"
+          },
+          {
+            "en": "He needs to learn first aid.",
+            "role": "ext",
+            "zh": "他需要学习急救。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌfɜːst ˈeɪd/",
+      "us": "/ˌfɜːrst ˈeɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "first aid kit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "急救包"
+        },
+        "sentences": [
+          {
+            "en": "I always keep a first aid kit in my car.",
+            "role": "basic",
+            "zh": "我总是在我的车里放一个急救包。"
+          },
+          {
+            "en": "You should take a first aid kit when you go camping.",
+            "role": "ext",
+            "zh": "当你去露营的时候，你应该带上一个急救包。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fɜːst eɪd kɪt/",
+      "us": "/fɜːrst eɪd kɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "first floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一楼"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the first floor.",
+            "role": "basic",
+            "zh": "图书馆在一楼。"
+          },
+          {
+            "en": "My office is located on the first floor.",
+            "role": "ext",
+            "zh": "我的办公室位于一楼。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˌfɜːst ˈflɔː(r)/",
+      "us": "/ˌfɜːrst ˈflɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "first name": {
     "meanings": [
       {
@@ -7216,6 +8115,35 @@
     "level": "B2",
     "origin": "word-atlas"
   },
+  "firstly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第一；首先",
+          "en": "You use firstly in speech or writing when you want to give a reason, make a point, or mention an item that will be followed by others connected with it."
+        },
+        "sentences": [
+          {
+            "en": "I want to go shopping. Firstly, I need to make a shopping list.",
+            "role": "basic",
+            "zh": "我想去购物。首先，我需要制作一个购物清单。"
+          },
+          {
+            "en": "To cook this dish, Firstly, we should prepare the ingredients.",
+            "role": "ext",
+            "zh": "要做这道菜，首先，我们应该准备食材。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɜːstli/",
+      "us": "/ˈfɜːrstli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fiscal": {
     "meanings": [
       {
@@ -7292,6 +8220,33 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fish and chips": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸鱼加炸薯条"
+        },
+        "sentences": [
+          {
+            "en": "I love to eat fish and chips.",
+            "role": "basic",
+            "zh": "我喜欢吃炸鱼薯条。"
+          },
+          {
+            "en": "He had fish and chips for lunch.",
+            "role": "ext",
+            "zh": "他午餐吃了炸鱼薯条。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˌfɪʃ ən ˈtʃɪps/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fisherman": {
     "meanings": [
       {
@@ -7316,7 +8271,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɪʃəmən/"
+      "uk": "/ˈfɪʃəmən/",
+      "us": "/ˈfɪʃərmən/"
     },
     "topic": "work",
     "level": "B1",
@@ -7842,7 +8798,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fləˈmɪŋɡəʊ/"
+      "uk": "/fləˈmɪŋɡəʊ/",
+      "us": "/fləˈmɪŋɡoʊ/"
     },
     "topic": "nature",
     "level": "A2",
@@ -8004,6 +8961,51 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "flash card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教学卡片；识字卡"
+        },
+        "sentences": [
+          {
+            "en": "I use flash card to study English vocabulary.",
+            "role": "basic",
+            "zh": "我使用抽认卡来学习英语词汇。"
+          },
+          {
+            "en": "The flash card is very helpful for memorizing things.",
+            "role": "ext",
+            "zh": "抽认卡对记忆东西非常有帮助。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈflæʃ kɑːd/",
+      "us": "/ˈflæʃ kɑːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "flashcard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(用于学习的)卡片；抽认卡"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈflæʃkɑːd/",
+      "us": "/ˈflæʃkɑːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "flashlight": {
     "meanings": [
@@ -8215,7 +9217,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/flɔːnt/"
+      "uk": "/flɔ:nt/",
+      "us": "/flɔnt/"
     },
     "topic": "society",
     "level": "C1",
@@ -8361,6 +9364,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "flea collar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱蚤项圈；跳蚤项圈：一种专门为动物（如狗和猫）设计的项圈"
+        },
+        "sentences": [
+          {
+            "en": "My dog needs a flea collar.",
+            "role": "basic",
+            "zh": "我的狗需要一个除蚤项圈。"
+          },
+          {
+            "en": "I bought a flea collar for my cat yesterday.",
+            "role": "ext",
+            "zh": "我昨天给我的猫买了一个除蚤项圈。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fliː ˈkɒlə(r)/",
+      "us": "/fliː ˈkɑːlər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fledge": {
     "meanings": [
@@ -9035,6 +10066,23 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "floodwater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洪水"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈflʌdwɔːtə r/",
+      "us": "/ˈflʌdwɔːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "floor": {
     "meanings": [
       {
@@ -9175,6 +10223,34 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "florence nightingale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗洛伦斯·南丁格尔（英国护士）"
+        },
+        "sentences": [
+          {
+            "en": "I read a book about Florence Nightingale yesterday.",
+            "role": "basic",
+            "zh": "我昨天读了一本关于弗洛伦斯·南丁格尔的书。"
+          },
+          {
+            "en": "Florence Nightingale is a famous nurse in history.",
+            "role": "ext",
+            "zh": "弗洛伦斯·南丁格尔是历史上一位著名的护士。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈflɒrəns ˈnaɪtɪŋɡeɪl/",
+      "us": "/ˈflɔːrəns ˈnaɪtɪŋɡeɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "flounder": {
     "meanings": [
       {
@@ -9199,7 +10275,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈflaʊndə/"
+      "uk": "/ˈflaʊndə(r)/",
+      "us": "/ˈflaʊndər/"
     },
     "topic": "education",
     "level": "B2",
@@ -9302,6 +10379,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "flow chart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流程图；作业图",
+          "en": "A flow chart or a flow diagram is a diagram which represents the sequence of actions in a particular process or activity."
+        },
+        "sentences": [
+          {
+            "en": "We need to draw a flow chart to show the process.",
+            "role": "basic",
+            "zh": "我们需要画一个流程图来展示这个过程。"
+          },
+          {
+            "en": "The flow chart on the board is very helpful.",
+            "role": "ext",
+            "zh": "黑板上的流程图非常有帮助。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfləʊ tʃɑːt/",
+      "us": "/ˈfloʊ tʃɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "flower": {
     "meanings": [
       {
@@ -9333,6 +10439,22 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "flowing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流动"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/'fləʊɪŋ/",
+      "us": "/'floʊɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "flu": {
     "meanings": [
@@ -9636,7 +10758,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/flɔːˈresənt/"
+      "uk": "/ˌflɔ:ˈresnt/",
+      "us": "/flʊˈresənt, flɔ-, flo-/"
     },
     "topic": "daily",
     "level": "C1",
@@ -9667,7 +10790,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈflʌri/"
+      "uk": "/ˈflʌri/",
+      "us": "/ˈflɜri/"
     },
     "topic": "nature",
     "level": "B1",
@@ -9842,6 +10966,33 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fly a kite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放风筝"
+        },
+        "sentences": [
+          {
+            "en": "I like to fly a kite in the park.",
+            "role": "basic",
+            "zh": "我喜欢在公园里放风筝。"
+          },
+          {
+            "en": "He often goes to fly a kite on weekends.",
+            "role": "ext",
+            "zh": "他经常在周末去放风筝。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/flaɪ ə kaɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fly kites": {
     "meanings": [
@@ -10045,6 +11196,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "focus on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "集中（精力；注意力等）于"
+        },
+        "sentences": [
+          {
+            "en": "I need to focus on my study.",
+            "role": "basic",
+            "zh": "我需要专注于我的学习。"
+          },
+          {
+            "en": "You should focus on your work.",
+            "role": "ext",
+            "zh": "你应该专注于你的工作。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfəʊkəs ɒn/",
+      "us": "/ˈfoʊkəs ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "fodder": {
     "meanings": [
       {
@@ -10100,7 +11279,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/foʊ/"
+      "uk": "/fəʊ/",
+      "us": "/foʊ/"
     },
     "topic": "society",
     "level": "B2",
@@ -10265,6 +11445,57 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "folding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折叠式的；可折叠的"
+        },
+        "sentences": [
+          {
+            "en": "I like folding clothes. It's a simple chore.",
+            "role": "basic",
+            "zh": "我喜欢叠衣服。这是一项简单的家务。"
+          },
+          {
+            "en": "He is folding the paper into a small square.",
+            "role": "ext",
+            "zh": "他正在把纸折成一个小正方形。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "折叠；交叠"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfəʊldɪŋ/",
+      "us": "/ˈfoʊldɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "folding fan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折扇"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfəʊldɪŋ fæn/",
+      "us": "/ˈfoʊldɪŋ fæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "foliage": {
     "meanings": [
@@ -10763,7 +11994,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfʊtbɔːl ˌpleɪə(r)/"
+      "uk": "/ˈfʊtbɔːl ˈpleɪə(r)/",
+      "us": "/ˈfʊtbɔːl ˈpleɪər/"
     },
     "topic": "sport",
     "level": "A2",
@@ -11082,6 +12314,78 @@
     "contentType": "non-fiction",
     "origin": "llm-verify"
   },
+  "for example": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例如"
+        },
+        "sentences": [
+          {
+            "en": "There are many fruits I like, for example, apples and bananas.",
+            "role": "basic",
+            "zh": "有很多我喜欢的水果，例如，苹果和香蕉。"
+          },
+          {
+            "en": "You can do many things to relax, for example, reading books or listening to music.",
+            "role": "ext",
+            "zh": "你可以做很多事情来放松，例如，读书或者听音乐。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fɔː ɪɡˈzɑːmp(ə)l/",
+      "us": "/fɔːr ɪɡˈzæmp(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "for instance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例如；比如"
+        },
+        "sentences": [
+          {
+            "en": "I like different fruits, for instance, apples and bananas.",
+            "role": "basic",
+            "zh": "我喜欢不同的水果，例如，苹果和香蕉。"
+          },
+          {
+            "en": "There are many interesting places in this city, for instance, the old library.",
+            "role": "ext",
+            "zh": "这个城市有很多有趣的地方，例如，那个古老的图书馆。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fɔː ˈɪnstəns/",
+      "us": "/fɔːr ˈɪnstəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "for this reason": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出于这个原因"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fɔː ðɪs ˈriːzn/",
+      "us": "/fɔr ðɪs ˈrizən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "foray": {
     "meanings": [
       {
@@ -11170,7 +12474,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fəˈbɪdən/"
+      "uk": "/fəˈbɪd(ə)n/",
+      "us": "/fərˈbɪd(ə)n/"
     },
     "topic": "society",
     "level": "B1",
@@ -11201,7 +12506,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɔːs/"
+      "uk": "/fɔːs/",
+      "us": "/fɔːrs/"
     },
     "topic": "society",
     "level": "B1",
@@ -11784,12 +13090,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːfɪt/"
+      "uk": "/ˈfɔ:fɪt/",
+      "us": "/ˈfɔrfət/"
     },
     "topic": "society",
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "forgave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原谅；“forgive”的过去式"
+        },
+        "sentences": [
+          {
+            "en": "I forgive you for your mistake.",
+            "role": "basic",
+            "zh": "我原谅你的错误。"
+          },
+          {
+            "en": "He should forgive his friend.",
+            "role": "ext",
+            "zh": "他应该原谅他的朋友。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fəˈɡeɪv/",
+      "us": "/fərˈɡeɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "forge": {
     "meanings": [
@@ -11815,7 +13150,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɔːdʒ/"
+      "uk": "/fɔːdʒ/",
+      "us": "/fɔːrdʒ/"
     },
     "topic": "work",
     "level": "B1",
@@ -11877,7 +13213,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fəˈɡet/"
+      "uk": "/fəˈɡet/",
+      "us": "/fərˈɡet/"
     },
     "topic": "thinking",
     "level": "A1",
@@ -11948,6 +13285,41 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "forgiven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原谅；宽恕"
+        },
+        "sentences": [
+          {
+            "en": "I hope you forgive me for being late.",
+            "role": "basic",
+            "zh": "我希望你原谅我迟到了。"
+          },
+          {
+            "en": "Please forgive my mistake.",
+            "role": "ext",
+            "zh": "请原谅我的错误。"
+          }
+        ],
+        "pos": "v"
+      },
+      {
+        "meaning": {
+          "zh": "原谅（forgive 的过去分词）"
+        },
+        "sentences": [],
+        "pos": "vt"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fəˈɡɪv(ə)n/",
+      "us": "/fərˈɡɪv(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "forgo": {
     "meanings": [
       {
@@ -11979,6 +13351,35 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "forgot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忘记；forget的过去式",
+          "en": "Forgot is the past tense of forget."
+        },
+        "sentences": [
+          {
+            "en": "I forget his name.",
+            "role": "basic",
+            "zh": "我忘记他的名字了。"
+          },
+          {
+            "en": "Don't forget your keys.",
+            "role": "ext",
+            "zh": "不要忘记带你的钥匙。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/fəˈɡɒt/",
+      "us": "/fərˈɡɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fork": {
     "meanings": [
@@ -12036,7 +13437,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fəˈlɔːn/"
+      "uk": "/fəˈlɔ:n/",
+      "us": "/fərˈlɔrn/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -12067,7 +13469,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɔːm/"
+      "uk": "/fɔːm/",
+      "us": "/fɔːrm/"
     },
     "topic": "education",
     "level": "A2",
@@ -12207,7 +13610,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɔːrˈmeɪʃən/"
+      "uk": "/fɔːˈmeɪʃ(ə)n/",
+      "us": "/fɔːrˈmeɪʃ(ə)n/"
     },
     "topic": "science",
     "level": "B2",
@@ -12302,7 +13706,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fəˈmɪdəbl/"
+      "uk": "/ˈfɔːmɪdəb(ə)l/",
+      "us": "/ˈfɔːrmɪdəb(ə)l/"
     },
     "topic": "uncategorized",
     "level": "B2",
@@ -12429,7 +13834,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fəˈseɪk/"
+      "uk": "/fəˈseɪk/",
+      "us": "/fərˈseɪk/"
     },
     "topic": "emotion",
     "level": "B2",
@@ -12524,7 +13930,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˌfɔːθˈkʌmɪŋ/"
+      "uk": "/ˌfɔːθˈkʌmɪŋ/",
+      "us": "/ˌfɔːrθˈkʌmɪŋ/"
     },
     "topic": "society",
     "level": "C1",
@@ -12555,7 +13962,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːtɪfaɪ/"
+      "uk": "/ˈfɔːtɪfaɪ/",
+      "us": "/ˈfɔːrtɪfaɪ/"
     },
     "topic": "society",
     "level": "B2",
@@ -12618,7 +14026,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːt.naɪt/"
+      "uk": "/ˈfɔːtnaɪt/",
+      "us": "/ˈfɔːrtnaɪt/"
     },
     "topic": "daily",
     "level": "B1",
@@ -12649,7 +14058,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːtrəs/"
+      "uk": "/ˈfɔːtrəs/",
+      "us": "/ˈfɔːrtrəs/"
     },
     "topic": "history",
     "level": "B2",
@@ -12711,7 +14121,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːtʃənət/"
+      "uk": "/ˈfɔːtʃənət/",
+      "us": "/ˈfɔːrtʃənət/"
     },
     "topic": "daily",
     "level": "B2",
@@ -12742,7 +14153,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːtʃənətli/"
+      "uk": "/ˈfɔːtʃənətli/",
+      "us": "/ˈfɔːrtʃənətli/"
     },
     "topic": "emotion",
     "level": "A2",
@@ -12773,12 +14185,42 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːtʃuːn/"
+      "uk": "/ˈfɔːtʃuːn/",
+      "us": "/ˈfɔːrtʃən/"
     },
     "topic": "economy",
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fortune cookie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "签饼；幸运饼干：一种薄脆饼干",
+          "en": "A fortune cookie is a sweet, crisp cake which contains a piece of paper which is supposed to say what will happen to you in the future. Fortune cookies are often served in Chinese restaurants."
+        },
+        "sentences": [
+          {
+            "en": "I got a fortune cookie at the Chinese restaurant.",
+            "role": "basic",
+            "zh": "我在中餐厅得到了一个幸运饼干。"
+          },
+          {
+            "en": "The fortune cookie has a little piece of paper inside.",
+            "role": "ext",
+            "zh": "幸运饼干里面有一小片纸。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɔːtʃuːn kʊki/",
+      "us": "/ˈfɔːrtʃən kʊki/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "forty": {
     "meanings": [
@@ -12804,7 +14246,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfɔːti/"
+      "uk": "/ˈfɔːti/",
+      "us": "/ˈfɔːrti/"
     },
     "topic": "daily",
     "level": "A1",
@@ -12906,6 +14349,35 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "fossil fuel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矿物燃料；化石燃料：指在地球上由植物或动物遗骸形成的燃料",
+          "en": "Fossil fuel is fuel such as coal or oil that is formed from the decayed remains of plants or animals."
+        },
+        "sentences": [
+          {
+            "en": "We need to reduce our use of fossil fuel to protect the environment.",
+            "role": "basic",
+            "zh": "我们需要减少对化石燃料的使用以保护环境。"
+          },
+          {
+            "en": "Fossil fuel is not a sustainable energy source.",
+            "role": "ext",
+            "zh": "化石燃料不是一种可持续的能源。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfɒs(ə)l fjuːəl/",
+      "us": "/ˈfɑːs(ə)l fjuːəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "foster": {
     "meanings": [
       {
@@ -12937,6 +14409,33 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "战斗；打架"
+        },
+        "sentences": [
+          {
+            "en": "I fight for my dreams every day.",
+            "role": "basic",
+            "zh": "我每天都为我的梦想而奋斗。"
+          },
+          {
+            "en": "He will fight against the bad guys.",
+            "role": "ext",
+            "zh": "他将与坏人作斗争。"
+          }
+        ],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fɔːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "foul": {
     "meanings": [
@@ -13149,7 +14648,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfaʊntən/"
+      "uk": "/ˈfaʊntən/",
+      "us": "/ˈfaʊnt(ə)n/"
     },
     "topic": "city",
     "level": "B1",
@@ -13180,7 +14680,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/fɔː/"
+      "uk": "/fɔː(r)/",
+      "us": "/fɔːr/"
     },
     "topic": "daily",
     "level": "A1",
@@ -13763,12 +15264,41 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/frɑːns/"
+      "uk": "/frɑːns/",
+      "us": "/fræns/"
     },
     "topic": "travel",
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "frances hodgson burnett": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗朗西丝·霍奇森·伯内特"
+        },
+        "sentences": [
+          {
+            "en": "I really like the works of Frances Hodgson Burnett.",
+            "role": "basic",
+            "zh": "我真的很喜欢弗朗西丝·霍奇森·伯内特的作品。"
+          },
+          {
+            "en": "Frances Hodgson Burnett is a great writer.",
+            "role": "ext",
+            "zh": "弗朗西丝·霍奇森·伯内特是一位伟大的作家。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfrænsɪs ˈhɒdʒsən ˈbɜːnɛt/",
+      "us": "/ˈfrænsɪs ˈhɑːdʒsən ˈbɜːrnɛt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "franchise": {
     "meanings": [
@@ -13829,6 +15359,60 @@
     "topic": "emotion",
     "level": "B1",
     "origin": "book:cet4"
+  },
+  "frank wild": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗兰克·怀尔德；坦率狂野：形容一个人性格直率、不拘小节"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Frank Wild is a very brave man.",
+            "role": "basic",
+            "zh": "我听说弗兰克·怀尔德是一个非常勇敢的人。"
+          },
+          {
+            "en": "Frank Wild likes adventure.",
+            "role": "ext",
+            "zh": "弗兰克·怀尔德喜欢冒险。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fræŋk waɪld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "frank worsley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗兰克·沃斯利；弗兰克Worsley"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Frank Worsley was an amazing navigator.",
+            "role": "basic",
+            "zh": "我听说弗兰克·沃斯利是一位了不起的航海家。"
+          },
+          {
+            "en": "Do you know Frank Worsley?",
+            "role": "ext",
+            "zh": "你知道弗兰克·沃斯利吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fræŋk ˈwɜːsli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "frankly": {
     "meanings": [
@@ -14010,7 +15594,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/freɪ/"
+      "uk": "/freɪ/",
+      "us": "/fre/"
     },
     "topic": "daily",
     "level": "B1",
@@ -14047,6 +15632,76 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "fred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗雷德（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I saw Fred at the park yesterday.",
+            "role": "basic",
+            "zh": "我昨天在公园看到弗雷德了。"
+          },
+          {
+            "en": "Fred is a nice guy.",
+            "role": "ext",
+            "zh": "弗雷德是个好人。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fred/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fred hoyle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗雷德·霍伊尔；弗雷德·霍伊尔：弗雷德·霍伊尔爵士"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Fred Hoyle was a very famous astronomer.",
+            "role": "basic",
+            "zh": "我听说弗雷德·霍伊尔是一位非常著名的天文学家。"
+          },
+          {
+            "en": "Do you know anything about Fred Hoyle?",
+            "role": "ext",
+            "zh": "你知道关于弗雷德·霍伊尔的任何事情吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fred hɔɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "frederic chopin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗雷德里克·肖邦"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfredərɪk ˈʃɒpæn/",
+      "us": "/ˈfredərɪk ˈʃoʊpæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "free": {
     "meanings": [
@@ -14172,6 +15827,55 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "freestyle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自由式比赛；自由泳",
+          "en": "Freestyle is used to describe sports competitions, especially in swimming, wrestling, and skiing, in which competitors can use any style or method that they like when they take part."
+        },
+        "sentences": [
+          {
+            "en": "I like freestyle dancing.",
+            "role": "basic",
+            "zh": "我喜欢自由式舞蹈。"
+          },
+          {
+            "en": "He can do some freestyle in the skate park.",
+            "role": "ext",
+            "zh": "他能在滑板公园做一些自由式（滑板动作）。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "自由泳的；自由式的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "即兴表演；即兴说唱"
+        },
+        "sentences": [],
+        "pos": "vi"
+      },
+      {
+        "meaning": {
+          "zh": "自由地；随心所欲地"
+        },
+        "sentences": [],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfriːstaɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "freeway": {
     "meanings": [
       {
@@ -14296,6 +16000,34 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "freezing cold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寒冷；严寒"
+        },
+        "sentences": [
+          {
+            "en": "It was freezing cold outside last night.",
+            "role": "basic",
+            "zh": "昨晚外面非常寒冷。"
+          },
+          {
+            "en": "I don't want to go out. It's freezing cold.",
+            "role": "ext",
+            "zh": "我不想出去。太冷了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfriːzɪŋ kəʊld/",
+      "us": "/ˈfriːzɪŋ koʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "freight": {
     "meanings": [
@@ -14606,6 +16338,34 @@
     "contentType": "non-fiction",
     "origin": "word-atlas"
   },
+  "freshly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新近；新鲜地",
+          "en": "If something is freshly made or done, it has been recently made or done."
+        },
+        "sentences": [
+          {
+            "en": "I freshly baked some cookies.",
+            "role": "basic",
+            "zh": "我新烤了一些饼干。"
+          },
+          {
+            "en": "He freshly painted the wall.",
+            "role": "ext",
+            "zh": "他刚刚粉刷了墙。"
+          }
+        ],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/ˈfreʃli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "freshman": {
     "meanings": [
       {
@@ -14636,6 +16396,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "freshwater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淡水的",
+          "en": "A freshwater lake contains water that is not salty, usually in contrast to the sea. Freshwater creatures live in water that is not salty."
+        },
+        "sentences": [
+          {
+            "en": "I like to swim in freshwater.",
+            "role": "basic",
+            "zh": "我喜欢在淡水中游泳。"
+          },
+          {
+            "en": "There are many fish in freshwater.",
+            "role": "ext",
+            "zh": "淡水中有很多鱼。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/ˈfreʃwɔːtə(r)/",
+      "us": "/ˈfreʃwɔːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fret": {
     "meanings": [
@@ -15186,7 +16975,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/frəʊ/"
+      "uk": "/frəʊ/",
+      "us": "/froʊ/"
     },
     "topic": "daily",
     "level": "B1",
@@ -15287,6 +17077,134 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "from now on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从此以后"
+        },
+        "sentences": [
+          {
+            "en": "I will study harder from now on.",
+            "role": "basic",
+            "zh": "从现在起我将更努力地学习。"
+          },
+          {
+            "en": "We should exercise more often from now on.",
+            "role": "ext",
+            "zh": "从现在起我们应该更经常锻炼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frɒm naʊ ɒn/",
+      "us": "/frʌm naʊ ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "from on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从…起；从"
+        },
+        "sentences": [
+          {
+            "en": "I heard a strange noise from on the roof.",
+            "role": "basic",
+            "zh": "我听到屋顶上传来一个奇怪的声音。"
+          },
+          {
+            "en": "He saw a bird from on the tree branch.",
+            "role": "ext",
+            "zh": "他从树枝上看到一只鸟。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frɒm ɒn/",
+      "us": "/frʌm ɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "from the heart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真诚地；从内心(深处)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frəm ðə hɑːt/",
+      "us": "/frəm ðə hɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "from time to time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶尔；不时"
+        },
+        "sentences": [
+          {
+            "en": "I like to visit my grandparents from time to time.",
+            "role": "basic",
+            "zh": "我喜欢时不时去看望我的祖父母。"
+          },
+          {
+            "en": "He goes fishing from time to time.",
+            "role": "ext",
+            "zh": "他偶尔会去钓鱼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frɒm taɪm tuː taɪm/",
+      "us": "/frʌm taɪm tuː taɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "from to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从......到......"
+        },
+        "sentences": [
+          {
+            "en": "I travel from Beijing to Shanghai every month.",
+            "role": "basic",
+            "zh": "我每个月从北京到上海旅行。"
+          },
+          {
+            "en": "The train goes from station A to station B.",
+            "role": "ext",
+            "zh": "火车从A站开往B站。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frʌm tuː/",
+      "us": "/frəm tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "front": {
     "meanings": [
@@ -15563,6 +17481,9 @@
       }
     ],
     "status": "pending",
+    "phonetic": {
+      "g": "/ˈfruːt paɪ/"
+    },
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6a"
@@ -15629,6 +17550,42 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "frustrated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "失意的；挫败的",
+          "en": "Feeling annoyed or less confident because you cannot achieve what you want."
+        },
+        "sentences": [
+          {
+            "en": "I frustrated my parents when I didn't study hard.",
+            "role": "basic",
+            "zh": "当我不努力学习时，我让我的父母失望了。"
+          },
+          {
+            "en": "He frustrated his boss by always being late.",
+            "role": "ext",
+            "zh": "他总是迟到，这让他的老板很懊恼。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "挫败；使沮丧"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/frʌˈstreɪtɪd/",
+      "us": "/ˈfrʌstreɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "frustration": {
     "meanings": [
@@ -15937,6 +17894,60 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "full name": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全名"
+        },
+        "sentences": [
+          {
+            "en": "Can you tell me your full name?",
+            "role": "basic",
+            "zh": "你能告诉我你的全名吗？"
+          },
+          {
+            "en": "I don't know his full name.",
+            "role": "ext",
+            "zh": "我不知道他的全名。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fʊl neɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满……"
+        },
+        "sentences": [
+          {
+            "en": "The room is full of people.",
+            "role": "basic",
+            "zh": "房间里满是人。"
+          },
+          {
+            "en": "His eyes are full of happiness.",
+            "role": "ext",
+            "zh": "他的眼中充满幸福。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "g": "/fʊl əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "full stop": {
     "meanings": [
@@ -17177,7 +19188,8 @@
     ],
     "status": "llm",
     "phonetic": {
-      "g": "/ˈfjuːtaɪl/"
+      "uk": "/ˈfjuːtaɪl/",
+      "us": "/ˈfjuːt(ə)l/"
     },
     "topic": "thinking",
     "level": "B2",
@@ -17246,6 +19258,22 @@
     "topic": "economy",
     "level": "C1",
     "origin": "word-atlas"
+  },
+  "futurist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来主义者；未来派艺术家；未来派作家,预测未来的人；未来学家"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "phonetic": {
+      "uk": "/'fju:tʃərɪst/",
+      "us": "/'fjutʃərɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "fuzz": {
     "meanings": [
