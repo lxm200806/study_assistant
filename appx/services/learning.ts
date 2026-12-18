@@ -1,6 +1,7 @@
 import { request } from '@/services/client'
 import { buildQuery } from '@/utils/query'
 import type {
+  BookPreferences,
   BookProgress,
   BookSessionData,
   DailyStats,
@@ -77,6 +78,14 @@ export const bookAPI = {
       `/books/${encodeURIComponent(code)}/session?${query}`,
       'GET'
     )
+  },
+
+  preferences(): Promise<ApiResponse<BookPreferences>> {
+    return request<BookPreferences>('/books/preferences', 'GET')
+  },
+
+  savePreferences(patch: Partial<BookPreferences>): Promise<ApiResponse<BookPreferences>> {
+    return request<BookPreferences>('/books/preferences', 'PUT', patch)
   }
 }
 

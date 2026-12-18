@@ -23,6 +23,12 @@ export interface BookProgress {
   cyclePracticedCount: number
 }
 
+/** 学习者词书偏好（服务端按 learner 保存） */
+export interface BookPreferences {
+  activeBookCode: string
+  unitBookCode: string
+}
+
 export interface DueCount {
   dueCount: number
   overdueCount: number

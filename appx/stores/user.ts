@@ -4,6 +4,7 @@ import { authAPI } from '@/services/auth'
 import { clearTokenPair, getAuthToken, saveTokenPair } from '@/services/client'
 import { unwrapStorage } from '@/platform/storage'
 import { useEntitlementsStore } from '@/stores/entitlements'
+import { useVocabularyStore } from '@/stores/vocabulary'
 import { subjectForAccount } from '@/utils/account-access'
 import type { ActiveRole, AuthUser, LearnerInfo, Subject } from '@/types/auth'
 
@@ -32,6 +33,16 @@ export const useUserStore = defineStore('user', () => {
   const children = ref<LearnerInfo[]>([])
   const roleChosen = ref(false)
   const isGuest = ref(false)
+
+  let lastPreferenceLearnerId = ''
+
+  function syncLearnerBookPreferences(force = true): void {
+    const learnerId = activeLearnerId.value
+    if (learnerId == null || learnerId.length === 0) return
+    void useVocabularyStore()
+      .syncBookPreferences(learnerId, { force })
+      .catch(() => undefined)
+  }
 
   const isChinese = computed(() => activeSubject.value === 'chinese')
   const isParent = computed(() => activeRole.value === 'parent')
@@ -72,6 +83,11 @@ export const useUserStore = defineStore('user', () => {
     })
     if (resetChinese) {
       void authAPI.setSubject('english').catch(() => undefined)
+    }
+    const nextLearnerId = activeLearnerId.value != null ? activeLearnerId.value : ''
+    if (nextLearnerId.length > 0 && nextLearnerId !== lastPreferenceLearnerId) {
+      lastPreferenceLearnerId = nextLearnerId
+      syncLearnerBookPreferences(true)
     }
   }
 
@@ -222,6 +238,7 @@ export const useUserStore = defineStore('user', () => {
     if (result.user != null) persistUser(result.user)
     markRoleChosen()
     isLoggedIn.value = true
+    syncLearnerBookPreferences(true)
   }
 
   async function login(user: string, password: string, code?: string): Promise<void> {
@@ -232,6 +249,7 @@ export const useUserStore = defineStore('user', () => {
         clearRoleChosen()
         if (result.user != null) persistUser(result.user)
         isLoggedIn.value = true
+        syncLearnerBookPreferences(true)
         await useEntitlementsStore().load(true)
         uni.showToast({ title: '登录成功', icon: 'success' })
         navigateAfterAuth()
@@ -252,6 +270,7 @@ export const useUserStore = defineStore('user', () => {
           persistUser({ ...result.user, hasOnboarded: false })
         }
         isLoggedIn.value = true
+        syncLearnerBookPreferences(true)
         await useEntitlementsStore().load(true)
         uni.showToast({ title: '注册成功', icon: 'success' })
         navigateAfterAuth()
@@ -277,6 +296,7 @@ export const useUserStore = defineStore('user', () => {
     activeLearnerId.value = null
     learner.value = null
     children.value = []
+    lastPreferenceLearnerId = ''
     clearRoleChosen()
     clearTokenPair()
     uni.removeStorageSync(USER_STORAGE_KEY)

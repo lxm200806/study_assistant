@@ -35,7 +35,9 @@ async function chooseFirstBook(): Promise<void> {
 
 async function enterAsGuestOnce(): Promise<void> {
   const userStore = useUserStore()
+  const vocabStore = useVocabularyStore()
   if (getAuthToken() != null && (await userStore.checkLogin()) && userStore.isStudentRole && userStore.roleChosen) {
+    await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
     await chooseFirstBook()
     uni.reLaunch({ url: PRACTICE_URL })
     return
@@ -43,6 +45,7 @@ async function enterAsGuestOnce(): Promise<void> {
   const code = await readLoginCode()
   const result = await authAPI.wechat(code)
   userStore.adoptSession(result)
+  await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
   await chooseFirstBook()
   uni.reLaunch({ url: PRACTICE_URL })
 }

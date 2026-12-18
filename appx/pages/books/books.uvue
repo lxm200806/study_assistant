@@ -1,7 +1,7 @@
 <template>
   <view :class="['container', isNarrow ? 'is-narrow' : '', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view v-if="currentBook" class="current-bar">
-      <text class="current-label">当前</text>
+      <text class="current-label">{{ target === 'unit' ? '当前课本' : '当前' }}</text>
       <text class="current-name">{{ currentBook.name }}</text>
       <text class="current-meta">{{ currentBook.level }} · {{ currentBook.wordCount }} 词</text>
     </view>
@@ -228,8 +228,11 @@ const STAGE_ORDER = ['小学', '初中', '高中', '其他']
 
 const NARROW_MAX = 768
 
+type BookTarget = 'practice' | 'unit'
+
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
+const target = ref<BookTarget>('practice')
 const category = ref('全部')
 const stage = ref('全部')
 const windowWidth = ref(0)
@@ -267,7 +270,21 @@ const categoryOptions = computed(() => {
   return options
 })
 const stageOptions = computed(() => ['全部', ...STAGE_ORDER])
-const currentBook = computed(() => vocabStore.getCurrentBook)
+/** 课本词书未单独选择时，默认跟刷词词书一致 */
+function selectedCode(): string {
+  if (target.value === 'unit') {
+    return vocabStore.unitBookCode.length > 0 ? vocabStore.unitBookCode : vocabStore.currentBookCode
+  }
+  return vocabStore.currentBookCode
+}
+const currentBook = computed(() => {
+  if (target.value === 'unit') {
+    const code = selectedCode()
+    if (code.length === 0) return null
+    return vocabStore.books.find((item: Book) => item.code === code) ?? null
+  }
+  return vocabStore.getCurrentBook
+})
 
 function stageOf(book: Book): string {
   const level = book.level || ''
@@ -317,7 +334,7 @@ const bookGroups = computed<BookGroup[]>(() => {
 })
 
 function isSelected(code: string): boolean {
-  return vocabStore.currentBookCode === code
+  return selectedCode() === code
 }
 
 function openUnits(book: Book): void {
@@ -349,17 +366,29 @@ function selectBook(book: Book): void {
     showLockedModal(book)
     return
   }
-  if (book.code === vocabStore.currentBookCode) return
-  const previous = vocabStore.getCurrentBook
-  const previousName = previous != null ? previous.name : '当前词书'
+  const isUnit = target.value === 'unit'
+  const selected = selectedCode()
+  if (book.code === selected) {
+    if (isUnit && vocabStore.unitBookCode.length === 0) {
+      vocabStore.setUnitBook(book.code)
+      uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
+      setTimeout(() => {
+        uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }) })
+      }, 400)
+    }
+    return
+  }
+  const previous = currentBook.value
+  const previousName = previous != null ? previous.name : (isUnit ? '当前课本词书' : '当前词书')
   uni.showModal({
-    title: '切换词汇练习词书？',
+    title: isUnit ? '切换课本词书？' : '切换词汇练习词书？',
     content: `从「${previousName}」改为「${book.name}」？`,
     confirmText: '确认',
     cancelText: '取消',
     success: (modal: any) => {
       if (!modal.confirm) return
-      vocabStore.setCurrentBook(book.code)
+      if (isUnit) vocabStore.setUnitBook(book.code)
+      else vocabStore.setCurrentBook(book.code)
       uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
       setTimeout(() => {
         uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }) })
@@ -375,6 +404,11 @@ function setMeaningType(type: MeaningType): void {
     icon: 'none'
   })
 }
+
+onLoad((query: any) => {
+  const raw = String(query?.target || '').trim()
+  target.value = raw === 'unit' ? 'unit' : 'practice'
+})
 
 onMounted(() => {
   readWindow()
@@ -401,11 +435,20 @@ onShow(async () => {
   }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
+  await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
   const code = vocabStore.currentBookCode
   const current = vocabStore.getCurrentBook
   if (current != null && !isBookAccessible(code, current.isFree)) {
     vocabStore.setCurrentBook('mse-ket')
     uni.showToast({ title: '当前词书未解锁，已切回 KET', icon: 'none' })
+  }
+  const unitCode = vocabStore.unitBookCode
+  if (unitCode.length > 0) {
+    const unitBook = vocabStore.getUnitBook
+    if (unitBook != null && !isBookAccessible(unitCode, unitBook.isFree)) {
+      vocabStore.setUnitBook('')
+      uni.showToast({ title: '课本词书未解锁，已恢复跟刷词词书一致', icon: 'none' })
+    }
   }
 })
 </script>

@@ -17,7 +17,7 @@
         <text class="settings-link" @tap="openSettings">设置</text>
       </view>
 
-      <BookSwitcher compact dense training-type="writing" />
+      <BookSwitcher v-if="unitCode.length === 0" compact dense training-type="writing" />
 
       <view class="summary">
         <text class="summary-item">总计 {{ bookWordCount }}</text>
@@ -228,6 +228,7 @@ import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, r
 import { vocabularyAPI } from '@/services/learning'
 import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, spellModesForScore, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
 import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
+import type { Book } from '@/types/learning'
 
 type Stage = 'setup' | 'practice' | 'done'
 
@@ -235,6 +236,7 @@ const vocabStore = useVocabularyStore()
 const stage = ref<Stage>('setup')
 const lane = ref<'words' | 'article'>('words')
 const unitCode = ref('')
+const sessionBookCode = ref('')
 const unitCount = ref(20)
 const unitNo = ref(0)
 const unitTitle = ref('')
@@ -257,7 +259,16 @@ const articleIndex = ref(0)
 const busy = ref(false)
 const finishing = ref(false)
 const writingStats = ref({ total: 0, mastered: 0, avgMastery: 0 })
-const bookWordCount = computed(() => vocabStore.getCurrentBook?.wordCount ?? 0)
+/** 单元会话用课本词书，其余用刷词词书 */
+const activeBookCode = computed(() =>
+  unitCode.value.length > 0 && sessionBookCode.value.length > 0 ? sessionBookCode.value : vocabStore.currentBookCode
+)
+const bookWordCount = computed(() => {
+  const code = activeBookCode.value
+  if (code.length === 0) return 0
+  const book = vocabStore.books.find((item: Book) => item.code === code)
+  return book != null ? book.wordCount : vocabStore.getCurrentBook?.wordCount ?? 0
+})
 const groupCounts = [5, 10, 20, 40]
 const words = ref<TypingQueueWord[]>([])
 const cards = ref<SpellCard[]>([])
@@ -430,6 +441,7 @@ onLoad((query: any) => {
   const count = Number(query?.count)
   const no = Number(query?.unitNo)
   unitCode.value = unit
+  sessionBookCode.value = String(query?.book || '').trim()
   unitCount.value = Number.isFinite(count) && count > 0 ? Math.min(100, Math.floor(count)) : 20
   unitNo.value = Number.isFinite(no) && no > 0 ? Math.floor(no) : 0
   unitTitle.value = String(query?.unitTitle || '').trim()
@@ -477,7 +489,7 @@ function setWordsPerGroup(count: number): void {
 
 async function loadSummary(): Promise<void> {
   try {
-    const result = await typingAPI.summary(vocabStore.currentBookCode, 'follow')
+    const result = await typingAPI.summary(activeBookCode.value, 'follow')
     summary.value = result.data ?? null
   } catch (_) {
     summary.value = null
@@ -487,8 +499,13 @@ async function loadSummary(): Promise<void> {
 async function ensureAccessibleCurrentBook(): Promise<boolean> {
   await vocabStore.loadBooks()
   if (!vocabStore.ensureBookSelected()) return false
-  const book = vocabStore.getCurrentBook
+  const code = activeBookCode.value
+  const book = vocabStore.books.find((item: Book) => item.code === code)
   if (book != null && !isBookAccessible(book.code, book.isFree)) {
+    if (unitCode.value.length > 0) {
+      uni.showToast({ title: '这本词书暂不可用', icon: 'none' })
+      return false
+    }
     vocabStore.setCurrentBook('mse-ket')
     uni.showToast({ title: '已切换到免费 KET 词书', icon: 'none' })
   }
@@ -510,7 +527,8 @@ async function startWords(): Promise<void> {
         unitCount.value,
         'writing',
         'unit',
-        unitCode.value
+        unitCode.value,
+        activeBookCode.value
       )
       words.value = loaded as unknown as TypingQueueWord[]
       if (words.value.length === 0) {
@@ -526,7 +544,7 @@ async function startWords(): Promise<void> {
       cardIndex.value = 0
     } else if (screenMode.value) {
       const screened = await screeningAPI.queue(
-        vocabStore.currentBookCode,
+        activeBookCode.value,
         'typing',
         vocabStore.studySettings.wordsPerGroup
       )
@@ -542,7 +560,7 @@ async function startWords(): Promise<void> {
       const result = await typingAPI.queue({
         source: 'smart',
         count: vocabStore.studySettings.wordsPerGroup,
-        bookCode: vocabStore.currentBookCode,
+        bookCode: activeBookCode.value,
         mode: 'follow'
       })
       words.value = result.data?.words ?? []
@@ -623,7 +641,7 @@ function submit(): void {
     try {
       if (screening) {
         await screeningAPI.answer({
-          bookCode: vocabStore.currentBookCode,
+          bookCode: activeBookCode.value,
           wordId,
           skill: 'typing',
           firstTryCorrect: correct,
@@ -659,7 +677,7 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
     try {
       if (screening) {
         await screeningAPI.answer({
-          bookCode: vocabStore.currentBookCode,
+          bookCode: activeBookCode.value,
           wordId,
           skill: 'typing',
           firstTryCorrect: correct,

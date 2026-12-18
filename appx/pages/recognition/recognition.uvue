@@ -10,7 +10,7 @@
         <text class="settings-link" @tap="openSettings">设置</text>
       </view>
 
-      <BookSwitcher compact dense />
+      <BookSwitcher v-if="unitCode.length === 0" compact dense />
 
       <view class="summary">
         <text class="summary-item">总计 {{ bookWordCount }}</text>
@@ -275,7 +275,7 @@ import {
   preloadWordAtlasIndex,
   resolveAtlasId
 } from '@/utils/wordAtlas'
-import type { SkillStat, Vocabulary, WordExampleItem } from '@/types/learning'
+import type { Book, SkillStat, Vocabulary, WordExampleItem } from '@/types/learning'
 
 type Phase = 'setup' | 'study' | 'quiz' | 'review' | 'done'
 
@@ -283,6 +283,7 @@ const vocabStore = useVocabularyStore()
 const phase = ref<Phase>('setup')
 const sourceMode = ref<'smart' | 'screen'>('smart')
 const unitCode = ref('')
+const sessionBookCode = ref('')
 const unitCount = ref(20)
 const unitNo = ref(0)
 const unitTitle = ref('')
@@ -338,7 +339,16 @@ const roundReport = ref<RoundRow[]>([])
 const speaking = ref(false)
 const thumb = ref('')
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
-const bookWordCount = computed(() => vocabStore.getCurrentBook?.wordCount ?? 0)
+/** 单元会话用课本词书，其余用刷词词书 */
+const activeBookCode = computed(() =>
+  unitCode.value.length > 0 && sessionBookCode.value.length > 0 ? sessionBookCode.value : vocabStore.currentBookCode
+)
+const bookWordCount = computed(() => {
+  const code = activeBookCode.value
+  if (code.length === 0) return 0
+  const book = vocabStore.books.find((item: Book) => item.code === code)
+  return book != null ? book.wordCount : vocabStore.getCurrentBook?.wordCount ?? 0
+})
 const groupCounts = [5, 10, 20, 40]
 const windowWidth = ref(0)
 const isWide = computed(() => windowWidth.value >= 768)
@@ -586,8 +596,13 @@ function optionClass(index: number): string {
 async function ensureAccessibleCurrentBook(): Promise<boolean> {
   await vocabStore.loadBooks()
   if (!vocabStore.ensureBookSelected()) return false
-  const book = vocabStore.getCurrentBook
+  const code = activeBookCode.value
+  const book = vocabStore.books.find((item: Book) => item.code === code)
   if (book != null && !isBookAccessible(book.code, book.isFree)) {
+    if (unitCode.value.length > 0) {
+      uni.showToast({ title: '这本词书暂不可用', icon: 'none' })
+      return false
+    }
     vocabStore.setCurrentBook('mse-ket')
     uni.showToast({ title: '已切换到免费 KET 词书', icon: 'none' })
   }
@@ -695,8 +710,9 @@ async function startTraining(): Promise<void> {
     const zhidou = await ensureCanPlay()
     if (zhidou == null || !zhidou.canPlay) return
     if (!(await ensureAccessibleCurrentBook())) return
-    await vocabStore.loadBookProgress()
-    await vocabStore.loadDueCount(vocabStore.currentBookCode, 'reading')
+    const bookCode = activeBookCode.value
+    await vocabStore.loadBookProgress(bookCode)
+    await vocabStore.loadDueCount(bookCode, 'reading')
     if (unitCode.value.length === 0) vocabStore.setSessionMode('smart')
     vocabStore.resetSessionTokens()
     pendingPractice = []
@@ -713,7 +729,7 @@ async function startTraining(): Promise<void> {
     screenMode.value = sourceMode.value === 'screen'
 
     if (screenMode.value) {
-      const result = await screeningAPI.queue(vocabStore.currentBookCode, 'reading', count)
+      const result = await screeningAPI.queue(bookCode, 'reading', count)
       words.value = result.data?.words ?? []
       if (words.value.length === 0) {
         uni.showToast({
@@ -727,8 +743,8 @@ async function startTraining(): Promise<void> {
     }
 
     const loaded = unitCode.value.length > 0
-      ? await vocabStore.loadSessionVocabulary(unitCount.value, 'reading', 'unit', unitCode.value)
-      : await vocabStore.loadSessionVocabulary(count, 'reading', 'smart')
+      ? await vocabStore.loadSessionVocabulary(unitCount.value, 'reading', 'unit', unitCode.value, bookCode)
+      : await vocabStore.loadSessionVocabulary(count, 'reading', 'smart', undefined, bookCode)
     words.value = loaded
     if (words.value.length === 0) {
       uni.showToast({ title: '暂无可用词汇，请换一本词书', icon: 'none' })
@@ -782,7 +798,7 @@ function selectOption(index: number): void {
   if (screenMode.value) {
     void screeningAPI
       .answer({
-        bookCode: vocabStore.currentBookCode,
+        bookCode: activeBookCode.value,
         wordId: current.id,
         skill: 'reading',
         firstTryCorrect: isCorrect.value,
@@ -845,7 +861,7 @@ function finishTraining(): void {
       const wordIds = words.value.map((word: Vocabulary) => word.id)
       let newIds: string[] = []
       if (!screenMode.value) {
-        const done = await vocabStore.completeSession(wordIds)
+        const done = await vocabStore.completeSession(wordIds, activeBookCode.value)
         newlyCovered.value = done.newlyCovered
         newIds = done.newWordIds
       }
@@ -936,11 +952,12 @@ function syncPageTitle(): void {
   }
 }
 
-onLoad((query: { unit?: string; count?: string; auto?: string; unitNo?: string; unitTitle?: string }) => {
+onLoad((query: { unit?: string; count?: string; auto?: string; unitNo?: string; unitTitle?: string; book?: string }) => {
   const unit = String(query?.unit || '').trim()
   const count = Number(query?.count)
   const no = Number(query?.unitNo)
   unitCode.value = unit
+  sessionBookCode.value = String(query?.book || '').trim()
   unitNo.value = Number.isFinite(no) && no > 0 ? Math.floor(no) : 0
   unitTitle.value = String(query?.unitTitle || '').trim()
   const auto = String(query?.auto || '').trim()

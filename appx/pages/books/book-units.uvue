@@ -109,7 +109,7 @@ const openUnits = ref<string[]>([])
 const loadingUnits = ref<string[]>([])
 const unitWords = ref<Record<string, Vocabulary[]>>({})
 
-const isCurrent = computed(() => data.value != null && data.value.book.code === vocabStore.currentBookCode)
+const isCurrent = computed(() => data.value != null && data.value.book.code === vocabStore.unitBookCode)
 
 function loadBook(): void {
   void (async () => {
@@ -476,29 +476,29 @@ function loadUnitWords(unitId: string): void {
 function learnUnit(unit: { id: string; wordCount: number; title?: string }, index: number): void {
   if (data.value == null) return
   stopAutoRead()
-  vocabStore.setCurrentBook(data.value.book.code)
   const count = unit.wordCount > 0 ? unit.wordCount : 20
   const title = unit.title || ''
+  const book = data.value.book.code
   uni.navigateTo({
-    url: `/pages/recognition/recognition?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}`
+    url: `/pages/recognition/recognition?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}&book=${encodeURIComponent(book)}`
   })
 }
 
 function chooseBook(): void {
   if (data.value == null) return
   stopAutoRead()
-  vocabStore.setCurrentBook(data.value.book.code)
-  uni.showToast({ title: '已选择该词书', icon: 'success' })
+  vocabStore.setUnitBook(data.value.book.code)
+  uni.showToast({ title: '已选择该课本', icon: 'success' })
 }
 
 function typeUnit(unit: { id: string; wordCount: number; title?: string }, index: number): void {
   if (data.value == null) return
   stopAutoRead()
-  vocabStore.setCurrentBook(data.value.book.code)
   const count = unit.wordCount > 0 ? Math.min(unit.wordCount, 100) : 20
   const title = unit.title || ''
+  const book = data.value.book.code
   uni.navigateTo({
-    url: `/pages/typing/typing?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}`
+    url: `/pages/typing/typing?unit=${encodeURIComponent(unit.id)}&count=${count}&auto=1&unitNo=${index + 1}&unitTitle=${encodeURIComponent(title)}&book=${encodeURIComponent(book)}`
   })
 }
 

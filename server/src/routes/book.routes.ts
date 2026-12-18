@@ -1,6 +1,8 @@
 import express from 'express'
 import {
   getBooksHandler,
+  getBookPreferencesHandler,
+  updateBookPreferencesHandler,
   getBookDetailHandler,
   getBookUnitHandler,
   getBookUnitsHandler,
@@ -10,9 +12,10 @@ import {
   getBookDueCountHandler
 } from '../controllers/book.controller'
 import { authMiddleware } from '../middleware/auth'
-import { validateParams, validateQuery } from '../validation/validate'
+import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   bookCodeParamsSchema,
+  bookPreferencesBodySchema,
   bookSessionQuerySchema,
   bookUnitParamsSchema,
   dueCountQuerySchema,
@@ -22,6 +25,8 @@ import {
 const router = express.Router()
 
 router.get('/', getBooksHandler)
+router.get('/preferences', authMiddleware, getBookPreferencesHandler)
+router.put('/preferences', authMiddleware, validateBody(bookPreferencesBodySchema), updateBookPreferencesHandler)
 router.get('/:code/due-count', authMiddleware, validateParams(bookCodeParamsSchema), validateQuery(dueCountQuerySchema), getBookDueCountHandler)
 router.get('/:code/progress', authMiddleware, validateParams(bookCodeParamsSchema), getBookProgressHandler)
 router.get('/:code/session', authMiddleware, validateParams(bookCodeParamsSchema), validateQuery(bookSessionQuerySchema), getBookSessionHandler)

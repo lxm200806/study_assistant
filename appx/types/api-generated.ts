@@ -954,6 +954,80 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/books/preferences": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 读取学习者词书偏好 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BookPreferencesResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        /** 更新学习者词书偏好 */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["BookPreferencesBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BookPreferencesResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/books/{code}": {
         parameters: {
             query?: never;
@@ -4725,6 +4799,10 @@ export interface components {
             unit?: string;
             exclude?: string;
         };
+        BookPreferencesBody: {
+            activeBookCode?: string;
+            unitBookCode?: string;
+        };
         BookMapQuery: {
             /** @enum {string} */
             type?: "listening" | "speaking" | "reading" | "writing";
@@ -5414,6 +5492,8 @@ export interface components {
                 word: string;
                 meaning: string;
                 phonetic?: string;
+                phoneticUk?: string;
+                phoneticUs?: string;
                 englishMeaning?: string;
                 example?: string;
                 examples?: string[];
@@ -5433,6 +5513,8 @@ export interface components {
                 word: string;
                 meaning: string;
                 phonetic?: string;
+                phoneticUk?: string;
+                phoneticUs?: string;
                 englishMeaning?: string;
                 example?: string;
                 examples?: string[];
@@ -5519,6 +5601,8 @@ export interface components {
                 word: string;
                 meaning: string;
                 phonetic?: string;
+                phoneticUk?: string;
+                phoneticUs?: string;
                 englishMeaning?: string;
                 example?: string;
                 examples?: string[];
@@ -5539,6 +5623,8 @@ export interface components {
                     word: string;
                     meaning: string;
                     phonetic?: string;
+                    phoneticUk?: string;
+                    phoneticUs?: string;
                     englishMeaning?: string;
                     example?: string;
                     examples?: string[];
@@ -5629,6 +5715,8 @@ export interface components {
                     word: string;
                     meaning: string;
                     phonetic?: string;
+                    phoneticUk?: string;
+                    phoneticUs?: string;
                     favorite?: boolean;
                     skipMastered?: boolean;
                     inWrongBook?: boolean;
@@ -5682,6 +5770,8 @@ export interface components {
                     word: string;
                     meaning: string;
                     phonetic?: string;
+                    phoneticUk?: string;
+                    phoneticUs?: string;
                     englishMeaning?: string;
                     example?: string;
                     examples?: string[];
@@ -5766,6 +5856,8 @@ export interface components {
                     word: string;
                     meaning: string;
                     phonetic?: string;
+                    phoneticUk?: string;
+                    phoneticUs?: string;
                     englishMeaning?: string;
                     example?: string;
                     examples?: string[];
@@ -5826,6 +5918,8 @@ export interface components {
                     word: string;
                     meaning: string;
                     phonetic?: string;
+                    phoneticUk?: string;
+                    phoneticUs?: string;
                     englishMeaning?: string;
                     example?: string;
                     examples?: string[];
@@ -5836,6 +5930,14 @@ export interface components {
                     display?: string;
                     wordClass?: string;
                 }[];
+            };
+        };
+        BookPreferencesResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                activeBookCode: string;
+                unitBookCode: string;
             };
         };
         ReviewResponse: {

@@ -505,6 +505,16 @@ export const bookUnitResponseSchema = z.object({
   data: bookUnitDataSchema
 })
 
+export const bookPreferencesDataSchema = z.object({
+  activeBookCode: z.string(),
+  unitBookCode: z.string()
+})
+
+export const bookPreferencesResponseSchema = z.object({
+  success: z.literal(true),
+  data: bookPreferencesDataSchema
+})
+
 export const reviewStatSchema = z
   .object({
     wordId: z.string(),

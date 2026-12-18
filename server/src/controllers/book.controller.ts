@@ -5,17 +5,59 @@ import { getSessionWords, getBookProgress } from '../services/coverage.service'
 import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
 import { assertBookAccess } from '../services/book-access.service'
+import { getBookPreferences, updateBookPreferences } from '../services/book-preference.service'
 import { assertCanPlay } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { formatBookWord } from '../utils/wordFormat'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
-import type { BookSessionQuery, DueCountQuery, RandomCountQuery } from '../validation/schemas'
+import type {
+  BookPreferencesBody,
+  BookSessionQuery,
+  DueCountQuery,
+  RandomCountQuery
+} from '../validation/schemas'
 
 export async function getBooksHandler(req: Request, res: Response) {
   try {
     const books = await getBooks()
     res.status(200).json({ success: true, data: books })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function getBookPreferencesHandler(req: Request, res: Response) {
+  try {
+    const userId = req.learnerId
+    if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
+    const preferences = await getBookPreferences(userId)
+    res.status(200).json({ success: true, data: preferences })
+  } catch (error) {
+    if ((error as Error).message === 'LEARNER_NOT_FOUND') {
+      return res.status(409).json({ success: false, error: '请先添加学生' })
+    }
+    internalError(res, error)
+  }
+}
+
+export async function updateBookPreferencesHandler(req: Request, res: Response) {
+  try {
+    const userId = req.learnerId
+    if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
+    const body = req.body as BookPreferencesBody
+    try {
+      const preferences = await updateBookPreferences(userId, body)
+      res.status(200).json({ success: true, data: preferences })
+    } catch (error) {
+      if ((error as Error).message === 'BOOK_NOT_FOUND') {
+        return res.status(400).json({ success: false, error: '词书不存在', code: 'INVALID_REQUEST' })
+      }
+      if ((error as Error).message === 'LEARNER_NOT_FOUND') {
+        return res.status(409).json({ success: false, error: '请先添加学生' })
+      }
+      throw error
+    }
   } catch (error) {
     internalError(res, error)
   }

@@ -883,6 +883,61 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(progress.status).toBe(200)
   })
 
+  it('stores book preferences per learner', async () => {
+    const initial = await authed(api.get('/api/books/preferences'))
+    expect(initial.status).toBe(200)
+    expect(initial.body.data).toEqual({ activeBookCode: '', unitBookCode: '' })
+
+    const activeOnly = await authed(api.put('/api/books/preferences')).send({
+      activeBookCode: bookCode
+    })
+    expect(activeOnly.status).toBe(200)
+    expect(activeOnly.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const withUnit = await authed(api.put('/api/books/preferences')).send({
+      unitBookCode: bookCode
+    })
+    expect(withUnit.status).toBe(200)
+    expect(withUnit.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: bookCode })
+
+    const clearedUnit = await authed(api.put('/api/books/preferences')).send({
+      unitBookCode: ''
+    })
+    expect(clearedUnit.status).toBe(200)
+    expect(clearedUnit.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const invalidCode = await authed(api.put('/api/books/preferences')).send({
+      activeBookCode: 'not-a-real-book'
+    })
+    expect(invalidCode.status).toBe(400)
+    expect(invalidCode.body.code).toBe('INVALID_REQUEST')
+
+    const emptyBody = await authed(api.put('/api/books/preferences')).send({})
+    expect(emptyBody.status).toBe(400)
+
+    const noAuth = await api.get('/api/books/preferences')
+    expect(noAuth.status).toBe(401)
+
+    const created = await authed(api.post('/api/auth/students')).send({ name: '偏好隔离学生' })
+    expect(created.status).toBe(201)
+    const otherLearnerId = String(created.body.learner.id)
+    const activated = await authed(api.put('/api/auth/students/active')).send({
+      studentId: otherLearnerId
+    })
+    expect(activated.status).toBe(200)
+    const otherLearnerPrefs = await authed(api.get('/api/books/preferences'))
+    expect(otherLearnerPrefs.status).toBe(200)
+    expect(otherLearnerPrefs.body.data).toEqual({ activeBookCode: '', unitBookCode: '' })
+    await authed(api.put('/api/auth/students/active')).send({ studentId: learnerId })
+
+    const restored = await authed(api.get('/api/books/preferences'))
+    expect(restored.status).toBe(200)
+    expect(restored.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const archived = await authed(api.delete(`/api/auth/students/${otherLearnerId}`))
+    expect(archived.status).toBe(200)
+  })
+
   it('creates, renames and archives a student', async () => {
     const created = await authed(api.post('/api/auth/students')).send({ name: '第二个学生' })
     expect(created.status).toBe(201)

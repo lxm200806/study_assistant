@@ -89,13 +89,17 @@ model AuthSession {
 
 // 学习者（孩子）。学习进度、课程、掌握度都挂在这里；一个账号下多个孩子仍在本表。
 model Learner {
-  id            String    @id @default(uuid())
-  accountId     String    @map("account_id")
-  name          String
-  activeSubject String    @default("english") @map("active_subject")
-  archivedAt    DateTime? @map("archived_at")
-  createdAt     DateTime  @default(now()) @map("created_at")
-  updatedAt     DateTime  @updatedAt @map("updated_at")
+  id             String    @id @default(uuid())
+  accountId      String    @map("account_id")
+  name           String
+  activeSubject  String    @default("english") @map("active_subject")
+  /// 刷词词书编码（认读/拼写练习），空串表示未选择
+  activeBookCode String    @default("") @map("active_book_code")
+  /// 课本词书编码（按单元学），空串表示跟随刷词词书
+  unitBookCode   String    @default("") @map("unit_book_code")
+  archivedAt     DateTime? @map("archived_at")
+  createdAt      DateTime  @default(now()) @map("created_at")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
 
   account             User                  @relation("AccountLearners", fields: [accountId], references: [id], onDelete: Cascade)
   selectedBy          User?                 @relation("ActiveLearner")

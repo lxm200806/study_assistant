@@ -240,6 +240,16 @@ export const bookCodeParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64)
 })
 
+export const bookPreferencesBodySchema = z
+  .object({
+    activeBookCode: z.string().trim().min(1, '缺少词书编码').max(64).optional(),
+    unitBookCode: z.string().trim().max(64).optional()
+  })
+  .refine(value => value.activeBookCode !== undefined || value.unitBookCode !== undefined, {
+    message: 'activeBookCode or unitBookCode is required',
+    path: ['activeBookCode']
+  })
+
 export const bookUnitParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64),
   unitId: z.string().trim().min(1, '缺少单元 ID').max(120)
@@ -547,6 +557,7 @@ export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>
 export type ChineseTodayQuery = z.infer<typeof chineseTodayQuerySchema>
 export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
 export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>
+export type BookPreferencesBody = z.infer<typeof bookPreferencesBodySchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>
 export type HistoryQuery = z.infer<typeof historyQuerySchema>
 export type PracticeBody = z.infer<typeof practiceBodySchema>

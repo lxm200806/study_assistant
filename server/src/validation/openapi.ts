@@ -12,6 +12,7 @@ import {
   asrStartBodySchema,
   assessBodySchema,
   bookMapQuerySchema,
+  bookPreferencesBodySchema,
   bookSessionQuerySchema,
   bookUnitParamsSchema,
   chatHistoryQuerySchema,
@@ -78,6 +79,7 @@ import {
   billingPlansResponseSchema,
   bookDetailResponseSchema,
   bookListResponseSchema,
+  bookPreferencesResponseSchema,
   bookUnitResponseSchema,
   bookUnitsResponseSchema,
   chineseArrayResponseSchema,
@@ -154,6 +156,7 @@ const randomCountQuery = registry.register('RandomCountQuery', randomCountQueryS
 const globalMapQuery = registry.register('GlobalMapQuery', globalMapQuerySchema)
 const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
 const bookSessionQuery = registry.register('BookSessionQuery', bookSessionQuerySchema)
+const bookPreferencesBody = registry.register('BookPreferencesBody', bookPreferencesBodySchema)
 const bookMapQuery = registry.register('BookMapQuery', bookMapQuerySchema)
 const typingQueueQuery = registry.register('TypingQueueQuery', typingQueueQuerySchema)
 const screeningQueueQuery = registry.register('ScreeningQueueQuery', screeningQueueQuerySchema)
@@ -354,6 +357,10 @@ const bookListResponse = registry.register('BookListResponse', bookListResponseS
 const bookDetailResponse = registry.register('BookDetailResponse', bookDetailResponseSchema)
 const bookUnitsResponse = registry.register('BookUnitsResponse', bookUnitsResponseSchema)
 const bookUnitResponse = registry.register('BookUnitResponse', bookUnitResponseSchema)
+const bookPreferencesResponse = registry.register(
+  'BookPreferencesResponse',
+  bookPreferencesResponseSchema
+)
 const reviewResponse = registry.register('ReviewResponse', reviewResponseSchema)
 const historyResponse = registry.register('HistoryResponse', historyResponseSchema)
 const typingSummaryResponse = registry.register('TypingSummaryResponse', typingSummaryResponseSchema)
@@ -612,6 +619,27 @@ registry.registerPath({
   tags: ['books'],
   summary: '词书列表',
   responses: { 200: success(bookListResponse) }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/books/preferences',
+  tags: ['books'],
+  summary: '读取学习者词书偏好',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(bookPreferencesResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'put',
+  path: '/api/books/preferences',
+  tags: ['books'],
+  summary: '更新学习者词书偏好',
+  security: [{ bearerAuth: [] }],
+  request: {
+    body: { content: { 'application/json': { schema: bookPreferencesBody } } }
+  },
+  responses: { 200: success(bookPreferencesResponse), 400: badRequest }
 })
 
 registry.registerPath({
