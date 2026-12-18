@@ -13,9 +13,9 @@ import { emojiMap } from '../../src/utils/emojiMap'
 import { completeWordData } from './book-word'
 import { BOOKS_DIR, TMP_DIR } from './kew-layout'
 import { loadCnexamMeaningLookup, cnexamGlossWords } from './cnexam-layout'
+import { ENGLISH_BUILD, ENGLISH_DOWNLOADS } from '../../src/data/paths'
 
-const ROOT = path.join(__dirname, '../..')
-const SOURCES = path.join(ROOT, 'data/sources')
+const SOURCES = path.join(ENGLISH_BUILD, 'sources')
 const OUT = BOOKS_DIR
 const REPORT_DIR = path.join(TMP_DIR, 'vocabulary')
 
@@ -53,7 +53,7 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true })
   loadEnCache()
 
-  const ecdict = await loadEcdictCsv(path.join(SOURCES, 'ecdict.csv'))
+  const ecdict = await loadEcdictCsv(path.join(ENGLISH_DOWNLOADS, 'dictionary', 'ecdict.csv'))
 
   // 释义优先级：ECDICT < 国内考试 gloss（中考覆盖高考/四六级）
   const cnLookup = new Map([

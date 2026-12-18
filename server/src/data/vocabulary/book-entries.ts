@@ -1,10 +1,14 @@
 import type { WordData, WordExample } from './types'
 import { asFlatSense, lookupSense, resolveSense, type GlobalSense } from './senses'
+import { identitySenseKey, lookupHeteronymSense } from './heteronyms'
+import { resolveWordDisplay } from './display'
 
 export interface BookWordEntry {
   word: string
   meaning: string
   phonetic: string
+  phoneticUk: string
+  phoneticUs: string
   englishMeaning: string
   examples: string[]
   /** 与 examples 对齐的例句条目，含中文翻译 */
@@ -14,8 +18,12 @@ export interface BookWordEntry {
   topic?: WordData['topic']
   tags: string[]
   sortOrder: number
-  senseKey?: string
-  senseLabel?: string
+  senseKey: string
+  senseLabel: string
+  /** 展示词形（May / Monday / YouTube）；空表示直接用 word。 */
+  display: string
+  /** 专有名词/语义类别。 */
+  wordClass: string
 }
 
 function pushUnique(list: string[], value?: string) {
@@ -122,6 +130,39 @@ function pickMeaningIndex(entry: GlobalSense, item: WordData): number {
 
 /** 用总表补齐瘦身词条；书内非空字段仍可作兜底 */
 export function hydrateBookWord(item: WordData): WordData {
+  // 注册表中的非默认义项（如 May 的月份义）不能被全局默认义项污染；
+  // KEW 等旧 senseKey 没有注册表定义，仍走全局义项选择逻辑。
+  const heteronym = lookupHeteronymSense(item.word, item.senseKey)
+  if (item.senseKey && heteronym) {
+    const examples = collectExampleStrings(item)
+    const structured = [...(item.examples || [])]
+    for (const example of heteronym.examples) {
+      pushUnique(examples, example.en)
+      if (!structured.some(row => row.en === example.en)) {
+        structured.push({
+          en: example.en,
+          role: example.role || 'basic',
+          ...(example.zh ? { zh: example.zh } : {})
+        })
+      }
+    }
+    return {
+      ...item,
+      word: item.word.trim().toLowerCase(),
+      senseKey: item.senseKey,
+      senseLabel: item.senseLabel?.trim() || heteronym.senseLabel,
+      meaning: item.meaning?.trim() || heteronym.meaning,
+      phonetic: item.phonetic?.trim() || heteronym.phonetic || '',
+      englishMeaning: item.englishMeaning?.trim() || heteronym.englishMeaning,
+      exampleSentence: item.exampleSentence?.trim() || examples[0] || '',
+      exampleSentences: examples.length > 1 ? examples.slice(1) : item.exampleSentences,
+      examples: structured.length ? structured : item.examples,
+      topic: (item.topic || heteronym.topic) as WordData['topic'],
+      cefr: (item.cefr || heteronym.cefr) as WordData['cefr'],
+      contentType: (item.contentType || heteronym.contentType) as WordData['contentType']
+    }
+  }
+
   const flat = flatSenseForBookWord(item)
   const examples = collectExampleStrings(item)
   if (flat.exampleSentence) pushUnique(examples, flat.exampleSentence)
@@ -148,6 +189,8 @@ export function hydrateBookWord(item: WordData): WordData {
     word: item.word.trim().toLowerCase(),
     meaning: item.meaning?.trim() || flat.meaning || item.word,
     phonetic: item.phonetic?.trim() || flat.phonetic || '',
+    phoneticUk: item.phoneticUk?.trim() || flat.phoneticUk || '',
+    phoneticUs: item.phoneticUs?.trim() || flat.phoneticUs || '',
     englishMeaning: item.englishMeaning?.trim() || flat.englishMeaning || '',
     exampleSentence: item.exampleSentence?.trim() || flat.exampleSentence || examples[0] || '',
     exampleSentences: examples.length > 1 ? examples.slice(1) : item.exampleSentences,
@@ -171,13 +214,22 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     const item = hydrateBookWord(words[i])
     const word = item.word.trim().toLowerCase()
     if (!word) continue
+    // hydrate 用原始 senseKey 选释义；身份只认注册表里的强异义项。
+    const senseKey = identitySenseKey(word, item.senseKey)
+    const senseLabel = senseKey ? item.senseLabel || '' : ''
+    const resolvedDisplay = resolveWordDisplay(word, senseKey)
+    const display = item.display?.trim() || resolvedDisplay.display
+    const wordClass = item.wordClass?.trim() || resolvedDisplay.wordClass
+    const key = `${word}#${senseKey}`
 
-    const existing = map.get(word)
+    const existing = map.get(key)
     if (!existing) {
-      map.set(word, {
+      map.set(key, {
         word,
         meaning: item.meaning || word,
         phonetic: item.phonetic || '',
+        phoneticUk: item.phoneticUk || '',
+        phoneticUs: item.phoneticUs || '',
         englishMeaning: item.englishMeaning || '',
         examples: collectExampleStrings(item),
         exampleItems: collectExampleItems(item),
@@ -186,8 +238,10 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
         topic: item.topics?.[0] || item.topic,
         tags: mergeTags(item),
         sortOrder: i,
-        senseKey: item.senseKey,
-        senseLabel: item.senseLabel
+        senseKey,
+        senseLabel,
+        display,
+        wordClass
       })
       continue
     }
@@ -203,12 +257,15 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     }
     existing.meaning = joinUnique(existing.meaning, item.meaning)
     existing.englishMeaning = joinUnique(existing.englishMeaning, item.englishMeaning, '; ')
+    if (!existing.phoneticUk && item.phoneticUk) existing.phoneticUk = item.phoneticUk
+    if (!existing.phoneticUs && item.phoneticUs) existing.phoneticUs = item.phoneticUs
     existing.tags = mergeTags(item, existing.tags)
     if (!existing.topic && (item.topics?.[0] || item.topic)) {
       existing.topic = item.topics?.[0] || item.topic
     }
-    if (!existing.senseKey && item.senseKey) existing.senseKey = item.senseKey
-    if (!existing.senseLabel && item.senseLabel) existing.senseLabel = item.senseLabel
+    if (senseKey && !existing.senseLabel) existing.senseLabel = senseLabel
+    if (!existing.display && display) existing.display = display
+    if (!existing.wordClass && wordClass) existing.wordClass = wordClass
   }
 
   return [...map.values()].sort((a, b) => a.sortOrder - b.sortOrder)

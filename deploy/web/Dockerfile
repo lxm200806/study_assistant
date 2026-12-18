@@ -1,23 +1,13 @@
 # syntax=docker/dockerfile:1
-FROM node:20-alpine AS builder
-
-WORKDIR /app
-
-COPY package.json package-lock.json ./
-RUN npm ci --no-audit --no-fund
-
-COPY index.html vite.config.ts tsconfig.json tsconfig.node.json ./
-COPY src ./src
-COPY assets ./assets
-
-RUN node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build
-
-# ---------------------------------------------------------------------------
+# 静态文件来自本机 HBuilderX：cli publish web --project appx
+# 产物目录：appx/unpackage/dist/build/web（该目录被 gitignore，不在 CI 上生成）
 FROM nginx:1.27-alpine
 
 COPY deploy/nginx/nginx.conf /etc/nginx/conf.d/default.conf
 COPY deploy/nginx/security-headers.conf /etc/nginx/security-headers.conf
-COPY --from=builder /app/dist/build/h5 /usr/share/nginx/html
+COPY appx/unpackage/dist/build/web /usr/share/nginx/html
+# 默认资源根地址；线上可用卷挂载覆盖，改完刷新即可，不必重打镜像
+COPY deploy/web/config.json /usr/share/nginx/html/config.json
 
 EXPOSE 80
 

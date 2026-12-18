@@ -1,12 +1,13 @@
 import path from 'path'
+import { ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../../src/data/paths'
 
 export type MseBook = 'mse-ket' | 'mse-pet'
 
 export const MSE_BOOKS: MseBook[] = ['mse-ket', 'mse-pet']
 
 export const SERVER_ROOT = path.join(__dirname, '../..')
-export const MSE_ROOT = path.join(SERVER_ROOT, 'data/sources/mse')
-export const BOOKS_DIR = path.join(SERVER_ROOT, 'data/vocabulary/books')
+export const MSE_ROOT = path.join(ENGLISH_DOWNLOADS, 'mse')
+export const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 export const TMP_DIR = path.join(SERVER_ROOT, 'tmp', 'mse')
 
 export const MSE_META: Record<MseBook, {

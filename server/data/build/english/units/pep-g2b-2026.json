@@ -1,0 +1,62 @@
+{
+  "code": "pep-g2b-2026",
+  "name": "人教 PEP 二下（新课标）",
+  "description": "义务教育教科书《英语（PEP）》二下（2026 新教材）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学二下",
+  "targetWordCount": 21,
+  "source": "zhiyuwords-sqlite:superword_book306",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "coat",
+        "sweater",
+        "t-shirt",
+        "skirt"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "push",
+        "jump",
+        "shout",
+        "climb"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "do sit ups",
+        "bounce a ball",
+        "jump rope"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "flower",
+        "lake",
+        "house",
+        "tree",
+        "hill"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5",
+      "words": [
+        "pass",
+        "use",
+        "head",
+        "arm",
+        "leg"
+      ]
+    }
+  ]
+}

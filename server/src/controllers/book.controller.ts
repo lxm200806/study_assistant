@@ -5,15 +5,59 @@ import { getSessionWords, getBookProgress } from '../services/coverage.service'
 import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
 import { assertBookAccess } from '../services/book-access.service'
-import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
+import { getBookPreferences, updateBookPreferences } from '../services/book-preference.service'
+import { assertCanPlay } from '../services/zhidou.service'
+import { noteStudying } from '../services/kv.service'
+import { formatBookWord } from '../utils/wordFormat'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
-import type { BookSessionQuery, DueCountQuery, RandomCountQuery } from '../validation/schemas'
+import type {
+  BookPreferencesBody,
+  BookSessionQuery,
+  DueCountQuery,
+  RandomCountQuery
+} from '../validation/schemas'
 
 export async function getBooksHandler(req: Request, res: Response) {
   try {
     const books = await getBooks()
     res.status(200).json({ success: true, data: books })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function getBookPreferencesHandler(req: Request, res: Response) {
+  try {
+    const userId = req.learnerId
+    if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
+    const preferences = await getBookPreferences(userId)
+    res.status(200).json({ success: true, data: preferences })
+  } catch (error) {
+    if ((error as Error).message === 'LEARNER_NOT_FOUND') {
+      return res.status(409).json({ success: false, error: '请先添加学生' })
+    }
+    internalError(res, error)
+  }
+}
+
+export async function updateBookPreferencesHandler(req: Request, res: Response) {
+  try {
+    const userId = req.learnerId
+    if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
+    const body = req.body as BookPreferencesBody
+    try {
+      const preferences = await updateBookPreferences(userId, body)
+      res.status(200).json({ success: true, data: preferences })
+    } catch (error) {
+      if ((error as Error).message === 'BOOK_NOT_FOUND') {
+        return res.status(400).json({ success: false, error: '词书不存在', code: 'INVALID_REQUEST' })
+      }
+      if ((error as Error).message === 'LEARNER_NOT_FOUND') {
+        return res.status(409).json({ success: false, error: '请先添加学生' })
+      }
+      throw error
+    }
   } catch (error) {
     internalError(res, error)
   }
@@ -125,10 +169,11 @@ export async function getRandomWordsFromBookHandler(req: Request, res: Response)
     }
     await assertBookAccess(accessUserId, code)
 
+    // getRandomWordsFromBook 已经按 formatBookWord 输出，不能再格式化一次，
+    // 否则 display / wordClass / 例句等已经展开的字段会被丢掉。
     const words = await getRandomWordsFromBook(code, count)
-    const formattedWords = words.map(word => formatWordForClient(word))
 
-    res.status(200).json({ success: true, data: formattedWords })
+    res.status(200).json({ success: true, data: words })
   } catch (error) {
     const message = (error as Error).message
     if (message === 'BOOK_LOCKED') {
@@ -158,7 +203,9 @@ export async function getBookSessionHandler(req: Request, res: Response) {
       .filter(Boolean)
 
     await assertBookAccess(userId, code)
+    await assertCanPlay(userId)
     const result = await getSessionWords(userId, code, count, mode, type, topic, { unitId, excludeIds })
+    noteStudying(userId, 'english')
     // 词表凭证：完成会话时只接受本次下发过的词，防止客户端伪造 wordIds。
     const sessionToken = signSessionToken(
       userId,
@@ -170,6 +217,9 @@ export async function getBookSessionHandler(req: Request, res: Response) {
     const message = (error as Error).message
     if (message === 'BOOK_LOCKED') {
       return res.status(403).json({ success: false, error: '当前词书需开通会员后使用' })
+    }
+    if (message === 'ZHI_DOU_EMPTY') {
+      return res.status(403).json({ success: false, error: '知豆用完了', code: 'ZHI_DOU_EMPTY' })
     }
     if (message === 'UNIT_REQUIRED') {
       return res.status(400).json({ success: false, error: '单元学习需指定 unit' })

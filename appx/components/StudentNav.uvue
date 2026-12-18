@@ -1,0 +1,199 @@
+<template>
+  <view v-if="visible">
+    <view :class="['student-nav', isWide ? 'is-wide' : '']">
+      <text v-if="isWide" class="rail-brand">知语</text>
+      <view
+        v-for="item in primaryItems"
+        :key="item.key"
+        :class="['nav-item', active === item.key ? 'is-on' : '']"
+        @tap="goPrimary(item)"
+      >
+        <text class="nav-label">{{ item.label }}</text>
+      </view>
+      <view :class="['nav-item', !isWide && active === 'mine' ? 'is-on' : '']" @tap="openTail">
+        <text class="nav-label">{{ isWide ? '更多' : '我的' }}</text>
+      </view>
+    </view>
+    <view :class="['student-nav-space', isWide ? 'is-wide' : '']" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+import { openMoreMenu } from '@/utils/more-menu'
+
+interface NavItem {
+  key: string
+  label: string
+  url: string
+}
+
+const props = defineProps<{ active?: string }>()
+const userStore = useUserStore()
+const windowWidth = ref(0)
+
+const ENGLISH_PRIMARY: NavItem[] = [
+  { key: 'vocab', label: '练习', url: '/pages/vocabulary-practice/index' },
+  { key: 'vocab-map', label: '知语', url: '/pages/vocabulary-map/vocabulary-map' },
+  { key: 'progress', label: '观己', url: '/pages/progress/progress' }
+]
+
+const CHINESE_PRIMARY: NavItem[] = [
+  { key: 'home', label: '今日', url: '/pages/home/home' },
+  { key: 'mastery', label: '掌握', url: '/pages/vocabulary/vocabulary' },
+  { key: 'vocab-map', label: '覆盖', url: '/pages/vocabulary-map/vocabulary-map' }
+]
+
+const primaryItems = computed<NavItem[]>(() =>
+  userStore.isChinese ? CHINESE_PRIMARY : ENGLISH_PRIMARY
+)
+const isWide = computed(() => windowWidth.value >= 768)
+// 窄屏用底部导航；宽屏在 PC 壳完成前先保留同样的入口，避免导航消失。
+const visible = computed(() => userStore.isStudentRole && windowWidth.value > 0)
+
+function readWindowWidth(): void {
+  try {
+    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
+    const info = uniAny.getWindowInfo?.()
+    const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
+    windowWidth.value = Number(width) || 0
+  } catch (_) {
+    windowWidth.value = 0
+  }
+}
+
+function hideNativeTabBar(): void {
+  if (typeof uni.hideTabBar === 'function') {
+    uni.hideTabBar({ animation: false, fail() {} })
+  }
+}
+
+onMounted(() => {
+  readWindowWidth()
+  if (visible.value) hideNativeTabBar()
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', readWindowWidth)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('resize', readWindowWidth)
+  }
+})
+
+function goPrimary(item: NavItem): void {
+  if (props.active === item.key) return
+  uni.reLaunch({ url: item.url })
+}
+
+function openTail(): void {
+  if (!isWide.value) {
+    if (props.active === 'mine') return
+    uni.reLaunch({ url: '/pages/mine/mine' })
+    return
+  }
+  openMoreMenu(true)
+}
+</script>
+
+<style>
+.student-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 900;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  height: 64px;
+  box-sizing: border-box;
+  padding-top: 10px;
+  /* 小程序下 env() 在部分基础库/模拟器返回 0；固定留出 Home 指示条空间。 */
+  padding-bottom: 22px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border-strong, rgba(31, 26, 20, 0.14));
+  box-shadow: 0 -6px 18px rgba(26, 32, 53, 0.08);
+}
+
+.student-nav.is-wide {
+  top: 44px;
+  bottom: 0;
+  left: 0;
+  right: auto;
+  width: 200px;
+  height: auto;
+  transform: none;
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: var(--appx-ink, #1f1a14);
+  border-top-width: 0;
+  border-right-width: 1px;
+  border-right-style: solid;
+  border-right-color: rgba(255, 255, 255, 0.08);
+}
+
+.rail-brand {
+  display: block;
+  padding: 0 22px 22px;
+  color: #f4f1ea;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.student-nav.is-wide .nav-item {
+  flex: 0 0 auto;
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 20px;
+  color: #c9c1b5;
+}
+
+.student-nav.is-wide .nav-item.is-on {
+  color: #ffffff;
+}
+
+.student-nav.is-wide .nav-label {
+  font-size: 15px;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.nav-item.is-on {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.nav-label {
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.nav-item.is-on .nav-label {
+  font-weight: bold;
+}
+
+.student-nav-space {
+  height: 64px;
+}
+
+.student-nav-space.is-wide {
+  height: 0;
+}
+</style>

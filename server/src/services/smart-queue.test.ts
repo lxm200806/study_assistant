@@ -61,6 +61,28 @@ describe('smart queue quotas', () => {
     expect(picked.filter(id => id.startsWith('wrong-')).length).toBeLessThanOrEqual(2)
   })
 
+  it('fills the group with new words when nothing is due or weak', () => {
+    const candidates = [
+      ...Array.from({ length: 10 }, (_, i) => candidate({ id: `old-${i}`, order: i, score: 500 - i })),
+      ...Array.from({ length: 10 }, (_, i) => candidate({ id: `new-${i}`, order: i, isNew: true, score: 100 - i }))
+    ]
+    const picked = pickSmartQueue(candidates, { count: 10, dailyNewRemaining: 10 })
+    expect(picked.filter(id => id.startsWith('new-'))).toHaveLength(10)
+    expect(picked.filter(id => id.startsWith('old-'))).toHaveLength(0)
+  })
+
+  it('keeps a few review words and gives the rest of the group to new words', () => {
+    const candidates = [
+      ...Array.from({ length: 2 }, (_, i) => candidate({ id: `weak-${i}`, order: i, weak: true, score: 900 - i })),
+      ...Array.from({ length: 10 }, (_, i) => candidate({ id: `old-${i}`, order: i, score: 400 - i })),
+      ...Array.from({ length: 10 }, (_, i) => candidate({ id: `new-${i}`, order: i, isNew: true, score: 100 - i }))
+    ]
+    const picked = pickSmartQueue(candidates, { count: 10, dailyNewRemaining: 10 })
+    expect(picked.filter(id => id.startsWith('weak-'))).toHaveLength(2)
+    expect(picked.filter(id => id.startsWith('new-'))).toHaveLength(8)
+    expect(picked.filter(id => id.startsWith('old-'))).toHaveLength(0)
+  })
+
   it('keeps the daily jitter stable within a day', () => {
     expect(stableUnit('2026-11-25:user:word')).toBe(stableUnit('2026-11-25:user:word'))
     expect(stableUnit('2026-11-25:user:word')).not.toBe(stableUnit('2026-11-26:user:word'))

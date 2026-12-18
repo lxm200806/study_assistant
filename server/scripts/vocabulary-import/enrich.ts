@@ -7,7 +7,9 @@ import {
   resolveMissingMeaning
 } from './meaning-lookup'
 
-const CACHE_PATH = path.join(__dirname, '../../data/sources/en-dict-cache.json')
+import { ENGLISH_DOWNLOADS } from '../../src/data/paths'
+
+const CACHE_PATH = path.join(ENGLISH_DOWNLOADS, 'dictionary', 'en-dict-cache.json')
 
 export interface EnrichedWord {
   word: string

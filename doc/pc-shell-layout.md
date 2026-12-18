@@ -13,21 +13,21 @@
 
 | 现象 | 常见原因 | 正确处理 |
 |------|----------|----------|
-| 浏览器连不上 `localhost:5173` | 前端 **进程挂了**（与布局代码无关） | `npm run dev:restart -- web`，再 `curl` 看是否 200 |
-| 页面白屏 / 报错，但 5173 能通 | 某页 JS/模板错误 | 看浏览器控制台 / `logs/client.log`，**回滚该页**，别乱改壳层 |
+| 浏览器连不上 `localhost:5273` | 前端 **进程挂了**（与布局代码无关） | `npm run dev:restart -- appx`，再 `curl` 看是否 200 |
+| 页面白屏 / 报错，但 5273 能通 | 某页 JS/模板错误 | 看浏览器控制台 / `logs/appx.log`，**回滚该页**，别乱改壳层 |
 | 左右一起滚、背景不统一 | 壳层被改坏 | 只查 `App.vue` 的 `pc-shell` 与 `pc-theme`，别改业务页 |
 
 自检命令：
 
 ```bash
-curl -s -o /dev/null -w "h5=%{http_code}\n" http://127.0.0.1:5173/
+curl.exe -s -o NUL -w "appx=%{http_code}\n" http://127.0.0.1:5273/
 curl -s -o /dev/null -w "api=%{http_code}\n" http://127.0.0.1:3005/api/books
 ```
 
 - `h5=200` → 服务是好的，刷新浏览器即可  
 - `h5=000` → **先重启前端**，不要当成「布局改坏了」去大改代码  
 
-访问地址：**http://localhost:5173/**（API 走 Vite 代理到 3005，不要直接当页面开 3005）
+访问地址：**http://localhost:5273/**（API 由 HBuilderX 代理到 3005，不要直接当页面开 3005）
 
 ---
 
@@ -43,15 +43,15 @@ curl -s -o /dev/null -w "api=%{http_code}\n" http://127.0.0.1:3005/api/books
 
 ### 壳层文件清单（非任务点名不要动）
 
-- `src/App.vue`（尤其 `@media` / `pc-shell` / `pc-chromeless`）
-- `src/windows/left-window.vue`
-- `src/utils/pc-route.ts`、`src/utils/pc-theme.ts`、`src/utils/subject.ts`（`applyAppShell`）
-- `src/pages.json` 的 `leftWindow` / `tabBar`（增页只加 path，别重排整份）
-- `npm run dev:h5` / `npm run dev:restart -- web` / `vite.config.*`（布局 UI **无关**）
+- `appx/App.uvue`（宽屏左栏）
+- `appx/components/StudentNav.uvue`
+- `appx/utils/theme.ts`、`appx/utils/subject.ts`
+- `appx/pages.json` 的 tabBar（增页只加 path，别重排整份）
+- `npm run dev:appx` / `npm run dev:restart -- appx`（布局 UI **无关**）
 
 ### 页面层
 
-- `src/pages/**`、`src/components/**`：只改任务相关文件的 **模板 + scoped 样式**
+- `appx/pages/**`、`appx/components/**`：只改任务相关文件的模板和样式
 - 禁止在业务页写全局选择器：`uni-left-window`、`uni-main`、`html`、`body`、`page { overflow… }`
 
 ---
@@ -96,7 +96,7 @@ html.pc-shell
 | 改动 | 要不要 `npm run dev:restart -- web` |
 |------|------------------------------|
 | 普通 `.vue` / `.ts`（含主题页、词书页） | **否**，HMR / 刷新即可 |
-| `pages.json`、`vite.config.*`、依赖 | **是**，重启后必须 `curl` 5173=200 |
+| `appx/pages.json`、`appx/manifest.json`、依赖 | **是**，重启后必须 `curl` 5273=200 |
 | 只改文档 / `.cursor/rules` | 否 |
 
 Agent：**不要**为 scoped 样式或主题色反复杀端口重启；重启后若进程又没了，用本仓库的 `npm run dev:restart -- web`（独立进程组，避免会话结束带走前端），再验证，而不是继续改布局代码。

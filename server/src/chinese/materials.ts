@@ -2,6 +2,7 @@ import { createHash } from 'crypto'
 import fs from 'fs'
 import path from 'path'
 import prisma from '../prisma/client'
+import { CHINESE_RUNTIME, DATA_ROOT } from '../data/paths'
 import { fillGroupFields, parseImport } from './cards'
 import { DEFAULT_COURSE_NAME } from './constants'
 import { GRADE_ORDER, LEVEL_ORDER, joinLabels, maybeExpandPackCards, mergeLabels, parseOptions } from './entries'
@@ -37,20 +38,19 @@ export const IDIOM_PACK: PackSpec = {
   title: '小学成语',
   jsonName: '小学成语_发布包.json',
   mdName: '小学成语.md',
-  sourceJson: path.join('idioms', 'generated', '小学成语_发布包.json'),
+  sourceJson: path.posix.join('idioms', 'generated', '小学成语_发布包.json'),
   attachToExistingDefault: false
 }
 
 export const PACKS = [...GRADE_PACKS, IDIOM_PACK]
 
-export function chineseDataRoot(): string {
-  return process.env.CHINESE_DATA_ROOT || path.resolve(__dirname, '../../data/chinese')
-}
+/** 官方包发布产物：相对 DATA_ROOT 放在 artifacts/chinese/official 下，不进仓库、不进镜像。 */
+const OFFICIAL_BUNDLED_REL = path.posix.join('artifacts', 'chinese', 'official', 'bundled')
 
-export function chineseRawRoot(): string {
-  const configured = (process.env.CHINESE_RAW_ROOT || '').trim()
-  if (configured) return configured
-  return path.join(chineseDataRoot(), 'raw')
+/** 语文运行时根目录：内容包在这里，可用 CHINESE_DATA_ROOT 覆盖。 */
+export function chineseDataRoot(): string {
+  const configured = (process.env.CHINESE_DATA_ROOT || '').trim()
+  return configured ? path.resolve(configured) : CHINESE_RUNTIME
 }
 
 export function findPack(slug: unknown): PackSpec | null {
@@ -60,11 +60,10 @@ export function findPack(slug: unknown): PackSpec | null {
 }
 
 function packJsonPath(spec: PackSpec): string {
-  if (spec.sourceJson) {
-    const fallback = path.join(chineseRawRoot(), spec.sourceJson)
-    if (fs.existsSync(fallback)) return fallback
-  }
-  return path.join(chineseRawRoot(), spec.jsonName)
+  const root = chineseDataRoot()
+  return spec.sourceJson
+    ? path.join(root, spec.sourceJson)
+    : path.join(root, 'packs', spec.jsonName)
 }
 
 function normalizeOriginal(text: string): string {
@@ -163,13 +162,18 @@ function dumpPack(pack: ReturnType<typeof loadPack>): string {
 }
 
 function writeOfficialFiles(pack: ReturnType<typeof loadPack>, spec: PackSpec): [string, string] {
-  const folder = path.join(chineseDataRoot(), 'official', 'bundled')
+  const folder = path.join(DATA_ROOT, OFFICIAL_BUNDLED_REL)
   fs.mkdirSync(folder, { recursive: true })
-  const jsonRel = path.posix.join('official', 'bundled', spec.jsonName)
-  const mdRel = path.posix.join('official', 'bundled', spec.mdName)
-  fs.writeFileSync(path.join(chineseDataRoot(), jsonRel), dumpPack(pack), 'utf8')
-  fs.writeFileSync(path.join(chineseDataRoot(), mdRel), pack.original || '', 'utf8')
+  const jsonRel = path.posix.join(OFFICIAL_BUNDLED_REL, spec.jsonName)
+  const mdRel = path.posix.join(OFFICIAL_BUNDLED_REL, spec.mdName)
+  fs.writeFileSync(path.join(DATA_ROOT, jsonRel), dumpPack(pack), 'utf8')
+  fs.writeFileSync(path.join(DATA_ROOT, mdRel), pack.original || '', 'utf8')
   return [jsonRel, mdRel]
+}
+
+function resourceFilePath(row: { ownerType: string; path: string }): string {
+  const base = row.ownerType === 'official' ? DATA_ROOT : chineseDataRoot()
+  return path.join(base, row.path)
 }
 
 async function ensureResource(relPath: string, filename: string, slug: string, mime: string, version = 0, contentHash = '') {
@@ -345,6 +349,31 @@ export async function attachDefaultCourse(pointIds: string[]) {
   }
 }
 
+/**
+ * 启动时确保官方包文件在 generated/ 下，并把数据库里的旧路径迁移过来。
+ * syncAllOfficial 会按 contentHash 跳过未变更包，这里补做文件与路径检查，
+ * 避免镜像/目录迁移后官方包下载路径失效。
+ */
+export async function ensureOfficialFiles() {
+  let ensured = 0
+  for (const spec of PACKS) {
+    const pack = loadPack(spec)
+    if (pack.missing) continue
+    const [jsonRel, mdRel] = writeOfficialFiles(pack, spec)
+    await ensureResource(
+      jsonRel,
+      spec.jsonName,
+      spec.slug,
+      'application/json',
+      pack.version || 1,
+      pack.contentHash || ''
+    )
+    await ensureResource(mdRel, spec.mdName, `${spec.slug}-original`, 'text/markdown')
+    ensured += 1
+  }
+  return ensured
+}
+
 export async function syncPack(spec: PackSpec, force = true) {
   const pack = loadPack(spec)
   if (pack.missing) {
@@ -487,7 +516,7 @@ export async function getResource(resourceId: string) {
   if (!row) throw new HttpError(404, '资源不存在')
   const linked = await prisma.chinesePublished.count({ where: { sourceResourceId: resourceId } })
   let original = ''
-  const dest = path.join(chineseDataRoot(), row.path)
+  const dest = resourceFilePath(row)
   if (fs.existsSync(dest) && fs.statSync(dest).isFile()) {
     const text = fs.readFileSync(dest, 'utf8')
     if (row.filename.endsWith('.json')) {
@@ -512,7 +541,7 @@ export async function syncResourceById(resourceId: string, force = true) {
     const result = await syncPack(spec, force)
     return { ...result, ok: Number(result.inserted || 0) + Number(result.updated || 0) + Number(result.unchanged || 0), filename: resource.filename }
   }
-  const dest = path.join(chineseDataRoot(), resource.path)
+  const dest = resourceFilePath(resource)
   if (!fs.existsSync(dest)) throw new HttpError(404, '资源文件不存在')
   const parsed = parseImport(fs.readFileSync(dest, 'utf8'))
   let inserted = 0
@@ -542,9 +571,10 @@ export async function seedChineseIfEmpty() {
   // 按每个内容包的 contentHash 判断是否同步；已有草稿/半次同步也不会再永久跳过，
   // 官方内容包更新后重启即可自动生效。
   const results = await syncAllOfficial(false)
+  const ensured = await ensureOfficialFiles()
   const summary = summarizeSync(results, 'seed')
   console.log(
-    `Chinese library sync: inserted ${summary.inserted}, updated ${summary.updated}, skipped packs ${summary.skipped}`
+    `Chinese library sync: inserted ${summary.inserted}, updated ${summary.updated}, skipped packs ${summary.skipped}, ensured files ${ensured}`
   )
   return summary
 }

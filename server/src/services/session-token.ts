@@ -21,7 +21,7 @@ export interface SessionSetPayload {
 
 export const SESSION_TOKEN_TTL_MS = 12 * 60 * 60 * 1000
 const SESSION_TOKEN_VERSION = 'v1'
-const SESSION_TOKEN_DOMAIN = 'study-assistant:session-set:v1'
+const SESSION_TOKEN_DOMAIN = 'zhiyu:session-set:v1'
 const MAX_WORD_IDS = 200
 const MAX_TOKEN_LENGTH = 16 * 1024
 

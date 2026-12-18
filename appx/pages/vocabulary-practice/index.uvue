@@ -1,0 +1,382 @@
+<template>
+  <view :class="['hub', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <view v-if="!hasChosen" class="first-card">
+      <text class="first-title">第一次使用，先选一本词汇书</text>
+      <text class="first-desc">选好后会记住这本书和进度，下次直接从这里继续。</text>
+      <button class="btn primary" @tap="pickBook">选择词汇书</button>
+    </view>
+
+    <template v-else>
+      <text v-if="zhidouText.length > 0" class="zhidou">{{ zhidouText }}</text>
+
+      <view class="group-card">
+        <view class="group-head">
+          <view class="group-side"></view>
+          <view class="group-title">
+            <text class="group-name">智能刷词</text>
+          </view>
+          <view class="group-side group-side-right">
+            <text class="swap" @tap="changeBook('practice')">换词书 ›</text>
+          </view>
+        </view>
+        <text class="book-name">{{ book ? book.name : '当前词汇书' }}</text>
+        <text class="book-meta">{{ book ? book.level + ' · ' + book.wordCount + ' 词' : '' }}</text>
+        <text class="book-progress">{{ progressText }}</text>
+
+        <view class="group-divider"></view>
+
+        <view class="practice-row" @tap="start('recognition')">
+          <view class="practice-main">
+            <view class="practice-top">
+              <text class="practice-name">认读练习</text>
+              <text v-if="lastMode === 'recognition'" class="last-tag">上次</text>
+            </view>
+            <text class="practice-desc">先学后测，认词义、听音辨词，按记忆曲线复习到期词。</text>
+          </view>
+          <text class="practice-go">进入 ›</text>
+        </view>
+
+        <view class="row-divider"></view>
+
+        <view class="practice-row" @tap="start('typing')">
+          <view class="practice-main">
+            <view class="practice-top">
+              <text class="practice-name">拼写练习</text>
+              <text v-if="lastMode === 'typing'" class="last-tag">上次</text>
+            </view>
+            <text class="practice-desc">键盘拼写，按拼写分走跟写、闪记、默写或听写。</text>
+          </view>
+          <text class="practice-go">进入 ›</text>
+        </view>
+      </view>
+
+      <view class="group-card">
+        <view class="group-head">
+          <view class="group-side"></view>
+          <view class="group-title">
+            <text class="group-name">课本刷词</text>
+          </view>
+          <view class="group-side group-side-right">
+            <text class="swap" @tap="changeBook('unit')">换课本 ›</text>
+          </view>
+        </view>
+        <text class="book-name">{{ unitBook ? unitBook.name : '请选择课本词书' }}</text>
+        <text class="book-meta">{{ unitBook ? unitBook.level + ' · ' + unitBook.wordCount + ' 词' : '按学校课本选择，用于按单元学习' }}</text>
+
+        <view class="group-divider"></view>
+
+        <view class="practice-row" @tap="studyByUnit">
+          <view class="practice-main">
+            <text class="practice-name">按单元学</text>
+            <text class="practice-desc">逐课学习课本单词，跟学校进度走；部分单元带音节与自然拼读。</text>
+          </view>
+          <text class="practice-go">选择单元 ›</text>
+        </view>
+      </view>
+    </template>
+
+    <StudentNav active="vocab" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { requireEnglishStudent } from '@/utils/subject'
+import { isBookAccessible } from '@/utils/book-access'
+import { ensureCanPlay, zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
+import type { Book } from '@/types/learning'
+
+type PracticeMode = 'recognition' | 'typing'
+type BookTarget = 'practice' | 'unit'
+
+const MODE_KEY = 'vocabPracticeMode'
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const hasChosen = ref(false)
+const zhidou = ref<ZhiDouStatus | null>(null)
+const zhidouText = computed(() => {
+  const data = zhidou.value
+  if (data == null) return ''
+  if (data.member) return '会员 · 不消耗知豆'
+  return `知豆 ${data.balance}`
+})
+const lastMode = ref<PracticeMode | ''>('')
+
+const book = computed<Book | null>(() => vocabStore.getCurrentBook)
+/** 课本词书未单独选择时，默认跟刷词词书一致 */
+const unitBook = computed<Book | null>(() => {
+  const code = vocabStore.unitBookCode.length > 0 ? vocabStore.unitBookCode : vocabStore.currentBookCode
+  if (code.length === 0) return null
+  return vocabStore.books.find((item: Book) => item.code === code) ?? null
+})
+const progressText = computed(() => {
+  const progress = vocabStore.bookProgress
+  if (progress == null || progress.wordCount === 0) return '还没有学习进度'
+  const pct = Math.round((progress.practicedCount / progress.wordCount) * 100)
+  const due = vocabStore.dueCount.dueCount
+  const dueText = due > 0 ? ` · 到期 ${due}` : ''
+  return `已学 ${progress.practicedCount}/${progress.wordCount}（${pct}%）${dueText}`
+})
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+  try {
+    const status = await zhidouAPI.status()
+    zhidou.value = status.data ?? null
+  } catch (_) {
+    zhidou.value = null
+  }
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
+  hasChosen.value = readChosenBook().length > 0
+  lastMode.value = readLastMode()
+  const current = vocabStore.getCurrentBook
+  if (current != null && !isBookAccessible(current.code, current.isFree)) {
+    vocabStore.setCurrentBook('mse-ket')
+  }
+  if (!hasChosen.value) return
+  await vocabStore.loadBookProgress()
+  await vocabStore.loadDueCount(vocabStore.currentBookCode, 'reading')
+})
+
+function readChosenBook(): string {
+  const raw = uni.getStorageSync('currentBookCode')
+  return typeof raw === 'string' ? raw.trim() : ''
+}
+
+function readLastMode(): PracticeMode | '' {
+  const raw = uni.getStorageSync(MODE_KEY)
+  return raw === 'recognition' || raw === 'typing' ? raw : ''
+}
+
+function pickBook(): void {
+  changeBook('practice')
+}
+
+function changeBook(target: BookTarget = 'practice'): void {
+  uni.setStorageSync('pickVocabularyBook', target)
+  uni.navigateTo({ url: `/pages/books/books?target=${target}` })
+}
+
+function studyByUnit(): void {
+  if (!hasChosen.value) {
+    uni.showToast({ title: '请先选择词汇书', icon: 'none' })
+    pickBook()
+    return
+  }
+  const code = vocabStore.unitBookCode.length > 0 ? vocabStore.unitBookCode : vocabStore.currentBookCode
+  if (code.length === 0) {
+    uni.showToast({ title: '请先选择课本词书', icon: 'none' })
+    changeBook('unit')
+    return
+  }
+  uni.navigateTo({
+    url: `/pages/books/book-units?code=${encodeURIComponent(code)}`
+  })
+}
+
+function start(mode: PracticeMode): void {
+  void (async () => {
+    if (!hasChosen.value) {
+      uni.showToast({ title: '请先选择词汇书', icon: 'none' })
+      pickBook()
+      return
+    }
+    const status = await ensureCanPlay()
+    zhidou.value = status
+    if (status == null || !status.canPlay) return
+    uni.setStorageSync(MODE_KEY, mode)
+    lastMode.value = mode
+    uni.navigateTo({
+      url: mode === 'recognition' ? '/pages/recognition/recognition' : '/pages/typing/typing'
+    })
+  })()
+}
+</script>
+
+<style>
+.hub {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 22px 18px 80px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.first-desc,
+.book-meta,
+.book-progress,
+.practice-desc {
+  display: block;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.first-card,
+.group-card {
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(31, 26, 20, 0.1);
+  border-radius: 14px;
+}
+
+.first-card {
+  padding: 22px 18px;
+}
+
+.first-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.first-desc {
+  margin-bottom: 14px;
+}
+
+.zhidou {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.group-card {
+  padding: 16px 18px 10px;
+  margin-bottom: 14px;
+}
+
+.group-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.group-side {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+
+.group-side-right {
+  justify-content: flex-end;
+}
+
+.group-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.group-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.swap {
+  flex-shrink: 0;
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 4px 0;
+  margin-left: 12px;
+}
+
+.book-name {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.35;
+  margin-top: 8px;
+}
+
+.book-meta {
+  margin-top: 3px;
+  font-size: 13px;
+}
+
+.book-progress {
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.group-divider {
+  height: 1px;
+  background-color: rgba(31, 26, 20, 0.08);
+  margin: 12px 0 2px;
+}
+
+.row-divider {
+  height: 1px;
+  background-color: rgba(31, 26, 20, 0.08);
+}
+
+.practice-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.practice-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.practice-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.practice-name {
+  display: block;
+  font-size: 17px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.practice-desc {
+  font-size: 13px;
+}
+
+.practice-go {
+  flex-shrink: 0;
+  margin-left: 12px;
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.last-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  margin-left: 8px;
+}
+
+.btn {
+  margin: 0;
+  padding: 0 18px;
+  height: 38px;
+  line-height: 38px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.btn.primary {
+  background-color: var(--appx-ink, #1f1a14);
+  color: #f4f1ea;
+}
+</style>

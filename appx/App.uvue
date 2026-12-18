@@ -1,0 +1,92 @@
+<script setup>
+	import { loadRuntimeConfig } from '@/config/env'
+	import { initTheme } from '@/utils/theme'
+	import { preloadWordAudioIndex } from '@/platform/audioAssets'
+
+	// #ifdef APP-ANDROID || APP-HARMONY
+	let firstBackTime = 0
+	// #endif
+
+	onLaunch(() => {
+		initTheme()
+		// 先读 /config.json（可改资源根地址），再预热音频索引。
+		void loadRuntimeConfig().finally(() => {
+			preloadWordAudioIndex()
+		})
+		console.log('App Launch')
+	})
+
+	onAppShow(() => {
+		console.log('App Show')
+	})
+
+	onAppHide(() => {
+		console.log('App Hide')
+	})
+
+	// #ifdef APP-ANDROID || APP-HARMONY
+	onLastPageBackPress(() => {
+		console.log('App LastPageBackPress')
+		if (firstBackTime == 0) {
+			uni.showToast({
+				title: '再按一次退出应用',
+				position: 'bottom',
+			})
+			firstBackTime = Date.now()
+			setTimeout(() => {
+				firstBackTime = 0
+			}, 2000)
+		} else if (Date.now() - firstBackTime < 2000) {
+			firstBackTime = Date.now()
+			uni.exit()
+		}
+	})
+
+	onExit(() => {
+		console.log('App Exit')
+	})
+	// #endif
+</script>
+
+<style>
+	/*每个页面公共css */
+	.uni-row {
+		flex-direction: row;
+	}
+
+	.uni-column {
+		flex-direction: column;
+	}
+
+	page {
+		/* 页面画在标题栏下面。根节点若用 100vh，会把标题栏高度再算一遍，每页都多出一截可滑空间。 */
+		min-height: calc(100vh - var(--window-top, 0px));
+		--appx-main-bg: #f4f1ea;
+		--appx-surface: #fffdf8;
+		--appx-surface-2: #ffffff;
+		--appx-ink: #1f1a14;
+		--appx-text-2: #6d645b;
+		--appx-text-3: #8a8175;
+		--appx-accent: #0f6e6a;
+		--appx-accent-soft: #e7f3ef;
+		--appx-border: #e0d7cb;
+		--appx-danger: #b91c1c;
+		--appx-danger-soft: #fdecec;
+		--appx-track: #efe7da;
+		--appx-line: #f0eee9;
+		--appx-border-strong: rgba(31, 26, 20, 0.1);
+	}
+
+	page > view {
+		min-height: calc(100vh - var(--window-top, 0px)) !important;
+		box-sizing: border-box;
+	}
+
+	/* 宽屏学生左栏；页面根节点带 appx-student-page 时让出 200px。 */
+	@media screen and (min-width: 768px) {
+		.appx-student-page {
+			padding-left: 216px !important;
+			box-sizing: border-box;
+		}
+	}
+</style>

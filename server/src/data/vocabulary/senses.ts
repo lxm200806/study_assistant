@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import { ENGLISH_RUNTIME } from '../paths'
 import type { CefrLevel, ContentType, TopicCategory } from './types'
 
 /** pending = 待校验；llm = 大模型已校验；verified = 人工已校验 */
@@ -78,9 +79,9 @@ export interface FlatSenseView {
 }
 
 /** 旧单文件（迁移后可删） */
-const LEGACY_SENSES_PATH = path.join(__dirname, '../../../data/sources/senses.json')
+const LEGACY_SENSES_PATH = path.join(ENGLISH_RUNTIME, 'senses.json')
 /** 字母分片目录：a.json … z.json + _.json（非字母开头） */
-const SENSES_DIR = path.join(__dirname, '../../../data/sources/senses')
+const SENSES_DIR = path.join(ENGLISH_RUNTIME, 'senses')
 
 let cached: Record<string, GlobalSense> | null = null
 
@@ -393,6 +394,21 @@ export function senseWithExamples(
     exampleSentence: examples[0] || sense.exampleSentence,
     examExample: sense.examExample || (examples.length > 1 ? examples[1] : undefined)
   })
+}
+
+/** 按字母分片顺序只读到够 limit 个词为止，再取字典序前 limit 个。 */
+export function loadSenseHeads(limit: number): Array<{ word: string; sense: GlobalSense }> {
+  const cap = Math.max(1, limit)
+  const files = listShardFiles().sort((left, right) => path.basename(left).localeCompare(path.basename(right)))
+  const collected: Record<string, GlobalSense> = {}
+  for (const file of files) {
+    Object.assign(collected, readShardFile(file))
+    if (Object.keys(collected).length >= cap) break
+  }
+  return Object.keys(collected)
+    .sort()
+    .slice(0, cap)
+    .map(word => ({ word, sense: collected[word] }))
 }
 
 export function loadGlobalSenses(): Record<string, GlobalSense> {

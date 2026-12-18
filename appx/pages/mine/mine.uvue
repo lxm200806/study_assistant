@@ -1,0 +1,250 @@
+<template>
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <view class="head">
+      <text class="eyebrow">我的</text>
+      <text class="title">{{ userStore.displayName || userStore.username }}</text>
+      <text class="desc">{{ userStore.isGuest ? '游客，学习记录记在这个账号上' : (userStore.isStudentRole ? '当前学习角色：' + userStore.learnerName : '家长账号') }}</text>
+    </view>
+
+    <view class="card">
+      <view class="row">
+        <text class="row-label">用户名</text>
+        <text class="row-value">{{ userStore.username }}</text>
+      </view>
+      <view class="row">
+        <text class="row-label">当前角色</text>
+        <text class="row-value">{{ userStore.learnerName }}</text>
+      </view>
+      <view class="row">
+        <text class="row-label">会员</text>
+        <text class="row-value">{{ planTitle }}</text>
+      </view>
+      <view class="row" @tap="goLedger">
+        <text class="row-label">知豆</text>
+        <text class="row-value">{{ zhidouText }} ›</text>
+      </view>
+    </view>
+
+    <view v-if="userStore.isGuest" class="card">
+      <text class="row-label">绑定手机号后不再是游客，练习记录仍在这个账号。游客不参与签到和活动赠送，知豆用完不再每天补充。</text>
+      <input class="field" type="number" v-model="phone" placeholder="手机号" />
+      <input class="field" type="number" v-model="smsCode" placeholder="验证码" />
+      <button class="ghost" @tap="sendCode">获取验证码</button>
+      <button class="primary" @tap="bindPhone">绑定手机号</button>
+    </view>
+
+    <button class="primary" @tap="goMembership">会员与套餐</button>
+    <button class="ghost" @tap="goTheme">主题</button>
+    <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
+    <button class="ghost" @tap="switchRole">切换角色</button>
+    <button class="danger" @tap="logout">退出登录</button>
+    <StudentNav active="mine" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { authAPI } from '@/services/auth'
+import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
+import { useEntitlementsStore } from '@/stores/entitlements'
+import { PERMISSIONS } from '@/utils/permissions'
+
+const userStore = useUserStore()
+const entitlements = useEntitlementsStore()
+const zhidou = ref<ZhiDouStatus | null>(null)
+const phone = ref('')
+const smsCode = ref('')
+const zhidouText = computed(() => {
+  const data = zhidou.value
+  if (data == null) return '…'
+  if (data.member) return '会员不消耗'
+  return String(data.balance)
+})
+const planTitle = computed(() => {
+  if (userStore.isAdmin) return '管理员'
+  if (entitlements.has(PERMISSIONS.ENGLISH_BOOKS_ALL)) return '英语会员'
+  if (entitlements.subscriptions.length > 0) return entitlements.subscriptions[0].planName
+  return '免费版'
+})
+
+function sendCode(): void {
+  void authAPI.sendSms(phone.value.trim()).then(() => {
+    uni.showToast({ title: '验证码已发送', icon: 'none' })
+  }).catch((error: unknown) => {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '发送失败'
+    uni.showToast({ title: message, icon: 'none' })
+  })
+}
+
+function bindPhone(): void {
+  void authAPI.bindPhone(phone.value.trim(), smsCode.value.trim()).then(result => {
+    if (result.user != null) userStore.applyProfile(result.user)
+    uni.showToast({ title: '已绑定', icon: 'none' })
+  }).catch((error: unknown) => {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '绑定失败'
+    uni.showToast({ title: message, icon: 'none' })
+  })
+}
+
+function goTheme(): void {
+  uni.navigateTo({ url: '/pages/theme/theme' })
+}
+
+function goLedger(): void {
+  uni.navigateTo({ url: '/pages/mine/zhidou' })
+}
+
+function goMembership(): void {
+  uni.navigateTo({ url: '/pages/membership/membership' })
+}
+
+function goAdmin(): void {
+  uni.navigateTo({ url: '/pages/admin/admin' })
+}
+
+function switchRole(): void {
+  userStore.goRoles()
+}
+
+function logout(): void {
+  uni.showModal({
+    title: '确认退出',
+    content: '确定要退出登录吗？',
+    success: (res: any) => {
+      if (res.confirm) userStore.logout()
+    }
+  })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await entitlements.load()
+  try {
+    const status = await zhidouAPI.status()
+    zhidou.value = status.data ?? null
+  } catch (_) {
+    zhidou.value = null
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 96px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.row-label {
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.row-value {
+  font-size: 14px;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.primary,
+.ghost,
+.danger {
+  width: 100%;
+  margin-top: 10px;
+  line-height: 44px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.field {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  font-size: 16px;
+}
+
+.danger {
+  background-color: transparent;
+  color: var(--appx-danger, #b91c1c);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+</style>

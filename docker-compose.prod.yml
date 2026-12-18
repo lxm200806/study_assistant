@@ -3,21 +3,21 @@
 #   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 
 # 线上环境：独立 project / volume / 容器名；与测试环境互不共享
-name: ${COMPOSE_PROJECT_NAME:-study_assistant_prod}
+name: ${COMPOSE_PROJECT_NAME:-zhiyu_prod}
 
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-db
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-study}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env.prod}
-      POSTGRES_DB: ${POSTGRES_DB:-study_assistant}
+      POSTGRES_DB: ${POSTGRES_DB:-zhiyu}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-study} -d ${POSTGRES_DB:-study_assistant}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-study} -d ${POSTGRES_DB:-zhiyu}"]
       interval: 5s
       timeout: 5s
       retries: 10
@@ -31,7 +31,7 @@ services:
 
   redis:
     image: redis:7-alpine
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-redis
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-redis
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
@@ -59,8 +59,8 @@ services:
       args:
         # Kokoro 的 spaCy 模型在构建期预装；国内网络可改成镜像/代理 URL
         SPACY_MODEL_URL: ${SPACY_MODEL_URL:-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl}
-    image: ${TTS_IMAGE:-study-assistant/tts:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-tts
+    image: ${TTS_IMAGE:-zhiyu/tts:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-tts
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -95,8 +95,8 @@ services:
     build:
       context: .
       dockerfile: server/Dockerfile
-    image: ${API_IMAGE:-ghcr.io/lxm200806/study_assistant/api:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-api
+    image: ${API_IMAGE:-zhiyu-api:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-api
     restart: unless-stopped
     env_file:
       - .env.prod
@@ -106,6 +106,7 @@ services:
       PORT: "3004"
       NODE_ENV: production
       REDIS_URL: redis://redis:6379
+      OPS_WEB_URL: http://web/
       OBJECT_STORAGE_DIR: /app/data/object-store
       # TTS_PROVIDER=local 时使用；docker compose 内 sidecar 的服务名是 tts
       TTS_SERVICE_URL: ${TTS_SERVICE_URL:-http://tts:8020}
@@ -118,10 +119,42 @@ services:
     expose:
       - "3004"
     volumes:
-      - tts_cache:/app/data/tts-cache
+      - tts_cache:/app/data/artifacts/english/tts-cache
       - audio_assets:/app/data/audio
       - object_store:/app/data/object-store
       # 微信支付商户证书/平台证书（目录已 gitignore，不进入镜像）
+      - ./server/certs:/app/certs:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
+  # 同一镜像、另一个进程：只提供管理接口，不跑词书初始化。
+  admin-api:
+    image: ${API_IMAGE:-zhiyu-api:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-admin-api
+    restart: unless-stopped
+    env_file:
+      - .env.prod
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL in .env.prod and URL-encode the password}
+      PORT: "3004"
+      NODE_ENV: production
+      REDIS_URL: redis://redis:6379
+      ZHIYU_PROCESS: admin
+      OPS_WEB_URL: http://web/
+      OPS_API_URL: http://api:3004/ready
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    expose:
+      - "3004"
+    volumes:
       - ./server/certs:/app/certs:ro
     logging:
       driver: json-file
@@ -135,11 +168,12 @@ services:
     build:
       context: .
       dockerfile: deploy/web/Dockerfile
-    image: ${WEB_IMAGE:-ghcr.io/lxm200806/study_assistant/web:${IMAGE_TAG:-latest}}
-    container_name: ${CONTAINER_PREFIX:-prod-}study-assistant-web
+    image: ${WEB_IMAGE:-zhiyu-web:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-web
     restart: unless-stopped
-    ports:
-      - "${HTTP_PORT:-80}:80"
+    volumes:
+      # 服务器上改此文件即可换图鉴/音频根地址，不必重打网页镜像
+      - ./config.json:/usr/share/nginx/html/config.json:ro
     depends_on:
       api:
         condition: service_started
@@ -156,21 +190,123 @@ services:
     networks:
       - internal
 
+  admin-web:
+    build:
+      context: .
+      dockerfile: deploy/admin/Dockerfile
+    image: ${ADMIN_WEB_IMAGE:-zhiyu-admin-web:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-admin-web
+    restart: unless-stopped
+    ports:
+      - "${ADMIN_HTTP_PORT:-5280}:80"
+    depends_on:
+      admin-api:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
+  ops-web:
+    build:
+      context: .
+      dockerfile: deploy/ops/Dockerfile
+    image: ${OPS_WEB_IMAGE:-zhiyu-ops-web:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-ops-web
+    restart: unless-stopped
+    ports:
+      - "${OPS_HTTP_PORT:-5281}:80"
+    depends_on:
+      admin-api:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
+  www:
+    build:
+      context: .
+      dockerfile: deploy/www/Dockerfile
+    image: ${WWW_IMAGE:-zhiyu-www:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-www
+    restart: unless-stopped
+    ports:
+      - "${WWW_HTTP_PORT:-5282}:80"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
+  gateway:
+    build:
+      context: .
+      dockerfile: deploy/gateway/Dockerfile
+    image: ${GATEWAY_IMAGE:-zhiyu-gateway:${IMAGE_TAG:-latest}}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-gateway
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-80}:80"
+    depends_on:
+      web:
+        condition: service_started
+      admin-web:
+        condition: service_started
+      ops-web:
+        condition: service_started
+      www:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
 volumes:
-  # 线上沿用现有数据卷名称，切换 project name 时不会创建空库
   postgres_data:
-    name: ${PROD_POSTGRES_VOLUME:-study_assistant_postgres_data}
+    name: ${PROD_POSTGRES_VOLUME:-zhiyu_postgres_data}
   tts_cache:
-    name: ${PROD_TTS_CACHE_VOLUME:-study_assistant_tts_cache}
+    name: ${PROD_TTS_CACHE_VOLUME:-zhiyu_tts_cache}
   # 预渲染词典/例句资产；本地生成后用 docker cp 灌入这个卷
   audio_assets:
-    name: ${PROD_AUDIO_ASSETS_VOLUME:-study_assistant_audio_assets}
+    name: ${PROD_AUDIO_ASSETS_VOLUME:-zhiyu_audio_assets}
   tts_models:
-    name: ${PROD_TTS_MODELS_VOLUME:-study_assistant_tts_models}
+    name: ${PROD_TTS_MODELS_VOLUME:-zhiyu_tts_models}
   object_store:
-    name: ${PROD_OBJECT_STORE_VOLUME:-study_assistant_object_store}
+    name: ${PROD_OBJECT_STORE_VOLUME:-zhiyu_object_store}
   redis_data:
-    name: ${PROD_REDIS_VOLUME:-study_assistant_redis_data}
+    name: ${PROD_REDIS_VOLUME:-zhiyu_redis_data}
 
 networks:
   internal:

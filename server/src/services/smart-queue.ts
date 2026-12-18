@@ -35,10 +35,12 @@ export function stableUnit(seed: string): number {
 
 /**
  * 智能组卷配比：
- * - 新词不超过 30%，并受当天剩余新词额度限制；
- * - 最近错词不超过 20%；
- * - 到期/薄弱词优先填满其余名额（≥50%）；
+ * - 有到期、不稳或最近错词时，这些复习词先占一组的约七成；
+ * - 剩下的位置给新词；没有复习词时，整组都是新词；
+ * - 没到期的熟词不拿来补满；
+ * - 新词仍受当天剩余额度限制；最近错词先占约两成；
  * - leech（累计遗忘 ≥3 次）每场最多 3 个，避免一场全是硬骨头。
+ * - 复习词不够七成时，空位给新词；新词额度用完后，再补真正的复习词。
  */
 export function pickSmartQueue(candidates: SmartQueueCandidate[], options: SmartQueueOptions): string[] {
   const count = Math.max(0, Math.floor(options.count))
@@ -85,27 +87,18 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
     take(candidate)
   }
 
-  // 新词先只用本场的 30% 额度，非新词池不够时再在每天额度内补。
-  const newLimit = Math.min(count, selected.length + newQuota)
   for (const candidate of sorted) {
-    if (selected.length >= newLimit) break
+    if (selected.length >= count || newTaken >= dailyNewRemaining) break
     if (!candidate.isNew) continue
     take(candidate)
   }
 
+  // 新词额度用完仍不满时，只补到期或不稳的词。最近错词停在前面的两成，没到期的熟词不补。
   for (const candidate of sorted) {
     if (selected.length >= count) break
-    if (candidate.isNew) continue
+    if (candidate.recentWrong) continue
+    if (!candidate.due && !candidate.weak) continue
     take(candidate)
-  }
-
-  // 非新词池不够时才动用剩余新词额度，仍然尊重当天上限。
-  if (selected.length < count && newTaken < dailyNewRemaining) {
-    for (const candidate of sorted) {
-      if (selected.length >= count || newTaken >= dailyNewRemaining) break
-      if (!candidate.isNew) continue
-      take(candidate)
-    }
   }
 
   return selected.map(candidate => candidate.id)

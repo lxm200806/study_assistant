@@ -9,7 +9,9 @@ Study Assistant (知语) is a Chinese-market learning app with two subjects:
 - **English**: vocabulary books (词书) and training/review, scheduled with FSRS.
 - **Chinese (语文)**: courses of dictation/recitation point cards (题卡), scheduled with SM-2.
 
-Frontend is UniApp 3 + Vue 3 + TypeScript + Pinia (H5 and WeChat mini-program). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `src/` frontend, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
+> **Active frontend:** `appx/` (uni-app x / UVue, built with HBuilderX) is the app under development (branch APPX). The legacy UniApp 3 frontend under `src/` (H5 + WeChat mini-program) is **abandoned** — do not add features or run it for development. Use `npm run dev` (API + APPX Web), `npm run appx:web`, `npm run appx:compile:web`, or `npm run appx:compile:mp-weixin`; the old H5 dev commands have been removed.
+
+Active frontend is `appx/` (uni-app x, UVue). Legacy frontend is UniApp 3 + Vue 3 + TypeScript + Pinia under `src/` (abandoned). Backend is Express + TypeScript + Prisma + PostgreSQL. Monorepo layout: `appx/` active app, `src/` legacy app, `server/` API, `server/data/` vocabulary and Chinese content, `tts-service/` optional Python TTS sidecar, `scripts/` dev tooling, `deploy/` production Nginx/Docker.
 
 ## Commands
 
@@ -26,14 +28,13 @@ cp server/.env.example server/.env   # fill DATABASE_URL, JWT_SECRET, PORT
 ### Development
 
 ```bash
-npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, H5 5173
+npm run dev                # one-shot: Postgres, prisma migrate deploy, API 3005, APPX Web 5273
 npm run dev:api            # API only, foreground
-npm run dev:h5             # H5 dev server, proxies /api -> 127.0.0.1:3005
-npm run dev:mp-weixin
-npm run build:h5
-npm run build:mp-weixin
-npm run gen:api          # export OpenAPI + regenerate src/types/api-generated.ts
-npm run dev:restart -- web   # restart H5 (after pages.json/vite.config/deps changes)
+npm run dev:appx           # APPX Web only, foreground
+npm run dev:status         # DB + API + APPX + atlas asset status
+npm run appx:test          # APPX unit tests
+npm run appx:compile:web   # compile-only validation for APPX Web
+npm run dev:restart -- appx  # restart APPX (also api / all)
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -41,7 +42,9 @@ npm run build              # tsc -> server/dist
 npm run start              # node dist/server.js
 ```
 
-API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/client.log`.
+Command discovery: `npm run help` prints the curated command catalog (legacy H5/CI commands hidden by default; `npm run help -- --all` shows everything, `-- --legacy` shows only legacy). When adding or removing a `package.json` script, update `scripts/help.mjs`; `npm run help:check` (also run in CI) fails on drift.
+
+API docs UI: `http://localhost:3005/api-docs` (dev only). The spec is generated from zod schemas registered in `server/src/validation/openapi.ts`; it currently covers the core auth/family/account/2fa/vocab/book/training/quiz/typing/articles/chat/Chinese/admin/speech/tts paths (88 operations), while the remaining endpoints are still route-only — treat the route files as the full endpoint reference. `npm run dev` writes `logs/server.log` and `logs/appx.log`.
 
 The API port is `PORT` from `server/.env`. The repo's dev scripts and Vite proxy assume **3005** locally; production compose forces **3004**.
 
@@ -52,19 +55,20 @@ Windows 10 + native Node 22, run from PowerShell or Git Bash. WSL is not require
 **Start / stop / restart** from the repo root:
 
 ```bash
-npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> H5 5173
-npm run dev:status          # ports + real PIDs
-npm run dev:restart -- api  # or web / all
-npm run dev:stop            # stop all; add -- api|web for one
+npm run dev                 # DB check -> prisma generate + migrate deploy -> API 3005 -> APPX Web 5273
+npm run dev:status          # DB + API + APPX + atlas asset (5174)
+npm run dev:restart -- api  # or appx / all
+npm run dev:stop -- appx    # stop APPX only (api/all also valid)
+npm run dev:stop -- all     # stop everything — all must be explicit
 npm run dev:api             # API only, foreground
-npm run dev:h5              # H5 only, foreground
+npm run dev:appx            # APPX Web only, foreground
 node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 ```
 
 `scripts/dev.mjs` remains the underlying manager; it also accepts `--foreground`, `--no-db`,
 `--no-migrate`, `--no-generate` when invoked directly.
 
-`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/client.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
+`start` accepts `--foreground`, `--no-db`, `--no-migrate`, `--no-generate`. Logs go to `logs/server.log` and `logs/appx.log`; if a log file is still locked by an old process the manager retries and falls back to `logs/<name>-<ts>.log`.
 
 **Verify — all five must be 200** (PowerShell / `curl.exe`, or `curl -s -o /dev/null -w "%{http_code}"` in Git Bash):
 
@@ -72,17 +76,17 @@ node scripts/dev.mjs migrate  # prisma generate + migrate deploy only
 curl.exe -s -o NUL -w "health %{http_code}`n" http://127.0.0.1:3005/health
 curl.exe -s -o NUL -w "ready  %{http_code}`n" http://127.0.0.1:3005/ready
 curl.exe -s -o NUL -w "books  %{http_code}`n" http://127.0.0.1:3005/api/books
-curl.exe -s -o NUL -w "h5     %{http_code}`n" http://127.0.0.1:5173/
-curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5173/api/books
+curl.exe -s -o NUL -w "appx   %{http_code}`n" http://127.0.0.1:5273/
+curl.exe -s -o NUL -w "proxy  %{http_code}`n" http://127.0.0.1:5273/api/books
 ```
 
-`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the Vite `/api` proxy are all healthy; `:3005/api/books` and `:5173/api/books` must return the same byte count.
+`/health` is liveness, `/ready` checks the database. `/api/books` returning ~2 KB of JSON with real book codes (`pep-g3a-2024`, …) proves API + Postgres + the APPX `/api` proxy are all healthy; `:3005/api/books` and `:5273/api/books` must return the same byte count.
 
 **Notes:**
 
 - `logs/server.pid` / `logs/client.pid` now contain the real launcher PID (nodemon for API, node for H5). `stop` kills the port listener *and* the recorded launcher, so nodemon cannot respawn the child behind your back. Do not kill pid files manually; use `stop`.
 - The Vite build needs `NODE_OPTIONS=--require scripts/patch-os-ni.cjs`; `dev.mjs` injects it with forward slashes (backslashes get eaten when Node re-parses `NODE_OPTIONS`).
-- Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches the H5 build at `http://<lan-ip>:5173/` (this machine: `192.168.1.30:5173`).
+- Both ports bind `0.0.0.0`, so a phone on the same Wi-Fi reaches APPX Web at `http://<lan-ip>:5273/`.
 - `.sh` files must stay LF. `.gitattributes` enforces `*.sh text eol=lf`; with `core.autocrlf=true` a stale CRLF checkout makes bash fail with `$'\r': command not found`.
 
 ### Local TTS sidecar (optional)
@@ -108,7 +112,7 @@ cd server && npm run prisma:generate
 cd server && npm run db:studio
 ```
 
-`bash scripts/start-db.sh` starts PostgreSQL via Docker or WSL. Dev DB default: `localhost:5432/study_assistant`.
+`bash scripts/start-db.sh` starts PostgreSQL via Docker or WSL. Dev DB default: `localhost:5432/zhiyu`.
 
 ### Tests
 
@@ -125,15 +129,13 @@ npm run test:e2e    # Playwright H5 smoke; starts or reuses the H5 dev server
 
 Frontend unit tests use Vitest + happy-dom + Vue plugin + a uni mock: `npm run test:frontend` runs 15 files / 55 tests covering `user`/`vocabulary` stores, `StateHint`, and pure utils (`storage`, `quiz-options`, `tts-text`, `speech-text`, `typing-engine/normalize-word`); config is `vitest.config.ts`. Playwright covers 15 H5 smoke cases in `e2e/smoke.spec.ts`: login form, API login error, unauthenticated redirect, mocked login → role page, quiz start + PC rail, authenticated book list, book switch confirmation, article textbook switch, unit-page book switch, rail article catalog escape, typing article catalog link, membership plans, recognition setup, Chinese drill card, and student typing setup → practice start. `e2e/real-api.spec.ts` is an opt-in real API + Postgres test (`E2E_REAL_API=1`), run by the `e2e-real` CI job. On Windows local runs use the system Edge channel (`PLAYWRIGHT_CHANNEL` overrides); CI installs Chromium. Root `npm run test` delegates to the backend. There are 47 Vitest files (46 unit + `src/integration/critical-flows.test.ts`). Without a test database: 291 tests pass and the 29 integration tests are skipped; `npm run test:db` creates a random `it_*` schema, runs `prisma migrate deploy`, executes all 320 tests, then drops the schema. The integration suite covers register/login/refresh → learner → book session → practice → session completion, quiz, Chinese course creation/today/review, typing queue/answer/mark/list/activity/history/session/articles, screening + daily review settlement, chat send/history/quota/SSE (forced deterministic fallback), profile/vocab/book helper endpoints, student create/rename/archive, Chinese/library/admin/speech/tts boundaries, 401/403/404/409 error paths, and `/api/v1` + idempotency replay.
 
-The README's pre-commit verification is: backend `npm run test` + `npm run build`, then root `npm run typecheck`, `npm run lint`, `npm run lint:server`, `npm run build:h5`, and optionally `npm run test:e2e`. Root `.eslintrc.cjs` covers `src/**` (Vue + TypeScript + Prettier); `server/.eslintrc.cjs` covers `server/src/**` and runs with `--max-warnings 0`. `npm run typecheck` runs `vue-tsc --noEmit`. CI sets `TEST_DATABASE_URL` against a PostgreSQL 16 service, so `npm test` runs the integration suite there too; it also builds H5 + mp-weixin, checks that `src/types/api-generated.ts` is up to date, and runs frontend unit + Playwright smoke suites. A separate `e2e-real` job starts the API against a PostgreSQL service and runs the real-backend Playwright test.
+The README's pre-commit verification is: backend `npm run test` + `npm run build`, then root `npm run appx:test` and `npm run lint:server`. `server/.eslintrc.cjs` covers `server/src/**` and runs with `--max-warnings 0`. CI sets `TEST_DATABASE_URL` against a PostgreSQL 16 service, so `npm test` runs the integration suite there too, and runs `npm run appx:test`. APPX Web compile stays on the machine that has HBuilderX (`npm run appx:compile:web`). The `e2e-real` job starts the API and checks `/ready`.
 
 ### Production
 
 ```bash
 cp .env.prod.example .env.prod
-SKIP_BACKUP=1 ./release.sh   # first deploy; subsequent releases: ./release.sh
-# equivalent:
-docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+./publish_remote.sh   # dev machine: build images, ship to the server, start containers
 docker compose -f docker-compose.prod.yml logs -f
 ```
 
@@ -145,11 +147,11 @@ Stack: nginx web (H5 + `/api` reverse proxy to `api:3004`) on port 80, Express A
 
 This is the most important cross-cutting concept:
 
-- `User` is the family login account. It owns plan/billing, admin flag, `activeLearnerId`, `activeSubject`, `activeRole`, book unlocks, and DAU (`account_daily_actives`).
+- `User` is the family login account. It owns plan/billing, admin flag, `activeLearnerId`, `activeSubject`, `activeRole`, book unlocks, and DAU (`zy_log_account_daily_active`).
 - `Learner` is a child/student. Every study record hangs off `Learner`: English `VocabularyStat`/`TrainingRecord`/`DailyStudyLog`, typing stats, Chinese courses/reviews, chat and speech usage.
 - `authMiddleware` verifies the JWT (`ver` + `sid` claims), checks `User.tokenVersion` and an active `AuthSession`, sets `req.userId`/`req.sessionId`, then resolves `req.learnerId` from `User.activeLearnerId` (falling back to the first non-archived learner) and records account activity.
 - Login/register create a device `AuthSession`; `/api/auth/refresh` rotates the refresh token (old token becomes invalid); `/api/auth/logout` revokes the current session; `/api/auth/logout-all` bumps `tokenVersion` and revokes every session; `/api/auth/sessions` lists active devices. Account export/delete live at `/api/auth/account/export` and `/api/auth/account/delete`.
-- Admin Chinese writes are recorded in `admin_audit_logs`; `GET /api/admin/audit` lists them. Admin TOTP 2FA is implemented (`/api/auth/2fa/status|setup|enable|disable`; login accepts `code`); settings live on the admin page. TTS requires a Bearer token or `?token=` because audio elements cannot set headers. Nginx has HSTS + CSP Report-Only; `.github/workflows/security.yml` runs gitleaks and `npm audit --omit=dev --audit-level=critical`. See `doc/security-compliance.md` for implemented controls and residual risks.
+- Admin Chinese writes are recorded in `zy_log_admin_audit_log`; `GET /api/admin/audit` lists them. Admin TOTP 2FA is implemented (`/api/auth/2fa/status|setup|enable|disable`; login accepts `code`); settings live on the admin page. TTS requires a Bearer token or `?token=` because audio elements cannot set headers. Nginx has HSTS + CSP Report-Only; `.github/workflows/security.yml` runs gitleaks and `npm audit --omit=dev --audit-level=critical`. See `doc/security-compliance.md` for implemented controls and residual risks.
 - **Naming gotcha:** controllers pass `req.learnerId` (via `studyUserId(req)`) into service functions whose parameter is named `userId`; those queries target learner-keyed tables. Account-level code (book access, billing) uses the real account id.
 - Study endpoints return 409 `请先添加学生` when the account has no learner.
 
@@ -167,54 +169,55 @@ This is the most important cross-cutting concept:
 
 ### English learning domain
 
-- `Vocabulary` has one row per spelling globally; `BookVocabulary` holds per-book order, meaning, English meaning, and example sentences.
+- `Vocabulary` has one row per spelling globally and carries the canonical book meaning/examples (`bookMeaning`, `exampleItems`); `BookVocabulary` is the per-book link with sort order and only optional per-book overrides (`meaning` / `exampleItems`, NULL means inherit). API `exampleSentences` is derived from `exampleItems[].en`.
 - Session selection modes live in `server/src/services/book.service.ts` (with scoring in `coverage.service.ts`): `coverage`, `smart`, `weak`, `review`, `unit`. `unit` order comes from the curriculum `units.json`.
 - FSRS is in `server/src/services/review-engine.service.ts` (ts-fsrs, retention 0.9, learning steps `10m`/`1d`). State is per `(learnerId, wordId, type)` in `VocabularyStat`, where `type` ∈ `listening | speaking | reading | writing`. `/api/training/practice` updates FSRS and appends `TrainingRecord`; the stat counters are display caches, `TrainingRecord` is the source-of-truth stream.
 - `/api/training/session/complete` updates `BookStudyProgress` and `DailyStudyLog` (daily word count + streak).
-- Daily review aggregation: `server/src/services/daily-review.service.ts` + `daily_word_reviews` aggregate per `(learnerId, wordId, skill, date)`. New-today words keep immediate FSRS; **review words** (prior practice before today) don't advance FSRS per answer—they settle once per day as Good (clean first try and last correct), Hard (corrected later), or Again (last attempt still wrong). Settlement runs at session completion, typing round end (`POST /api/typing/reviews/flush`), and lazily when a smart queue loads. Smart queues exclude words whose day's last attempt is correct and prioritize words still wrong that day, so a word answered right does not repeat the same day while a wrong one can be remediated. Screening answers write a pre-settled daily row: the screening itself applies FSRS once, Hard/Again remain in the remedial queue, and later same-day smart answers do not advance FSRS again.
+- Daily review aggregation: `server/src/services/daily-review.service.ts` + `zy_log_daily_word_review` aggregate per `(learnerId, wordId, skill, date)`. New-today words keep immediate FSRS; **review words** (prior practice before today) don't advance FSRS per answer—they settle once per day as Good (clean first try and last correct), Hard (corrected later), or Again (last attempt still wrong). Settlement runs at session completion, typing round end (`POST /api/typing/reviews/flush`), and lazily when a smart queue loads. Smart queues exclude words whose day's last attempt is correct and prioritize words still wrong that day, so a word answered right does not repeat the same day while a wrong one can be remediated. Screening answers write a pre-settled daily row: the screening itself applies FSRS once, Hard/Again remain in the remedial queue, and later same-day smart answers do not advance FSRS again.
+- User-facing word scores sit beside FSRS: `zy_usr_vocabulary_stat.score` / `zy_usr_typing_mode_stat.score` keep a 0–99 per-skill score (60 base, +10/+10/+5/+1, 2/3-strike forget rules), settled once per day from `zy_log_daily_word_review` (`daily_score` is the live 0–100 today score, `score_settled_at` gates the lifetime event). `zy_usr_word_score` caches the 60% writing / 40% recognition composite (typing boosts recognition, capped at 85) for the vocabulary map and `GET /api/vocab/scores`. Backfill with `cd server && npm run backfill:word-scores`; see `doc/word-score.md`.
 - Membership/access is in `book-access.service.ts` (admin OR active premium OR free book OR unlock).
 
 ### Typing / keyboard practice (拼读)
 
 - Deliberately separate from the four training types: FSRS cards live in `TypingModeStat` (modes `follow`, `dictation`, `self`, `recall`) and `ArticleSentenceCard` (sentences from articles), not `VocabularyStat.writing`.
-- `LearnerWordMark` stores favorite / skip-mastered / wrong-book flags. `PracticeList` + `PracticeListItem` are user word lists; spellings absent from books get learner-owned `Vocabulary` rows (`ownerLearnerId`). `PracticeArticle` stores user short texts.
-- Queue selection is pure logic in `server/src/services/typing-logic.ts` (sources: `smart`, `wrong`, `favorite`, `random`, `list`); scheduling reuses the FSRS engine via `typing-schedule.ts`. The frontend engine is in `src/typing-engine/` (token parsing, normalization, live char marks, sounds).
+- `LearnerWordMark` stores favorite / skip-mastered / wrong-book flags. User-created word lists/articles are **removed and their tables/fields dropped**: `PracticeList`, `PracticeListItem`, `PracticeArticle`, `BookWordCheck` and `Vocabulary.ownerLearnerId` no longer exist. Built-in `practice-articles` remain and use `ArticleSentenceCard` for sentence practice/review.
+- Queue selection is pure logic in `server/src/services/typing-logic.ts` (sources: `smart`, `wrong`, `favorite`, `random`); scheduling reuses the FSRS engine via `typing-schedule.ts`. The frontend engine is in `src/typing-engine/` (token parsing, normalization, live char marks, sounds).
 
 ### Chinese (语文) domain
 
-- Content packs in `server/data/chinese/raw/*.json` are registered in `server/src/chinese/materials.ts` and synced into `chinese_resources` → `chinese_published` point cards; user imports go through a draft/publish flow (`drafts.ts`, statuses `draft | published | discarded`). Entries and grade/level links use `chinese_entries`, `chinese_entry_grades`, `chinese_entry_levels`.
-- Courses (`chinese_courses`) filter published cards by kind/level/grade/difficulty. Daily planning/queue is in `course.service.ts` + `schedule.ts`; study modes `learn | test | recite | filter` are in `study-modes.ts` (test cannot reveal answers; recite does not update SM-2).
+- Content packs in `server/data/runtime/chinese/packs/*.json` are registered in `server/src/chinese/materials.ts` and synced into `zy_cf_chinese_resource` → `zy_cf_chinese_published` point cards; user imports go through a draft/publish flow (`drafts.ts`, statuses `draft | published | discarded`). Entries and grade/level links use `zy_cf_chinese_entry`, `zy_cf_chinese_entry_grade`, `zy_cf_chinese_entry_level`. Official bundles generated at startup live under `server/data/artifacts/chinese/official` (gitignored, not shipped).
+- Courses (`zy_usr_chinese_course`) filter published cards by kind/level/grade/difficulty. Daily planning/queue is in `course.service.ts` + `schedule.ts`; study modes `learn | test | recite | filter` are in `study-modes.ts` (test cannot reveal answers; recite does not update SM-2).
 - Scheduling uses SM-2 (`server/src/chinese/sm2.ts`), completely separate from English FSRS. Answer grading is Levenshtein-based in `grade.ts` (quality 1/3/5).
-- Idioms: `server/data/chinese/raw/idioms/` is the source of truth. Edit the split source files, run `cd server && npm run build:idioms`, then `npm run audit:idioms` (must be zero errors), then sync through `/api/chinese/resources/*` (`sync-all` / `sync-incremental` / `:id/sync`). `generated/小学成语_发布包.json` is generated — never hand-edit it.
+- Idioms: `server/data/build/chinese/idioms/` is the source of truth. Edit the split source files, run `cd server && npm run build:idioms`, then `npm run audit:idioms` (must be zero errors), then sync through `/api/chinese/resources/*` (`sync-all` / `sync-incremental` / `:id/sync`). The build writes the committed runtime release `server/data/runtime/chinese/idioms/generated/小学成语_发布包.json` — never hand-edit it.
 
 ### Frontend
 
-- `src/main.ts` creates the SSR-style UniApp app with Pinia and installs a global `errorHandler` (logs unhandled component errors). `src/pages.json` defines pages, tabBar, and the wide-screen `leftWindow`.
+- `appx/main.ts` creates the uni-app x app with Pinia. `appx/pages.json` defines pages and the tabBar.
 - **API client:** endpoint wrappers live in `src/api/` by domain (`client.ts` + `auth.ts`, `learning.ts`, `speech.ts`, `typing.ts`, `chinese.ts`); `src/utils/api.ts` is a compatibility re-export. Base URL is same-origin `/api` on H5 (Vite proxy in dev, Nginx in prod); non-H5 builds require `VITE_API_BASE`. The wrapper handles 401 refresh-and-retry, session-expired modal, 403 → `BOOK_LOCKED`, and a "backend not started" toast. Token storage goes through `src/platform/storage.ts`.
 - **Platform layer:** `src/platform/` is the cross-platform boundary: `runtime.ts` (H5 / mp-weixin / app detection), `storage.ts` (uni storage + token helpers), `audio.ts` (recorder / Web Audio), `stream.ts` (H5 SSE via fetch; WeChat mini-program via `uni.request` `enableChunked`; other non-H5 environments fall back to `/chat/send`). New code should import these adapters instead of calling `fetch`, `MediaRecorder`, `window`, or `uni.getSystemInfoSync` directly. `src/utils/audio-recording.ts` and `src/utils/chat-stream.ts` are compatibility re-exports. Layouts are still driven by `pages.json` + `App.vue` + `windows/left-window.vue`; extract `src/layouts/` only when a near-term App target is confirmed.
 - **Stores:** `src/stores/user.ts` (session, active learner, subject/role switching, `applyAppShell`) and `src/stores/vocabulary.ts` (current book, session loading, progress/due counts, maps).
-- Training pages share `src/composables/useTrainingFlow.ts`, `useTrainingStart.ts`, and `useDailySession.ts`; streaming audio is in `useStreamingAsr.ts` / `useStreamingTts.ts`. The large typing page keeps its styles in `src/pages/typing/typing.scss`, shared page types in `typing.types.ts`, and setup/history loading in `useTypingSetup.ts`; keep new pure logic out of the SFC where possible.
+- Training and typing pages live under `appx/pages/`. Keep new pure logic in `appx/utils/` when a page file is already large.
 - **Route guards:** `src/utils/subject.ts` exposes `requireReadySession()` / `requireSubject()`. Accounts without a chosen role or learners are redirected to `pages/family/students`. `activeSubject` switches English/Chinese UX (tab labels, landing pages) via `applyAppShell`.
-- **PC shell:** on wide screens the left rail (`src/windows/left-window.vue`) is the shell and only the right `uni-main` scrolls. Change only the task page's template and scoped styles; do not add global `html`/`body`/`uni-main`/`page` selectors in pages, and do not touch `App.vue` pc-shell rules or `pages.json` shell entries unless the task is about the shell. See `doc/pc-shell-layout.md`.
+- **PC shell:** on wide screens `appx/components/StudentNav.uvue` is the left rail and `appx/App.uvue` reserves 200px. Change only the task page unless the task is the shell. See `doc/pc-shell-layout.md`.
 - **Theming:** colors must come from `--pc-*` CSS variables (defaults in `App.vue`, applied by `src/utils/pc-theme.ts`). Do not hardcode `#fff`/`#000` or bypass layers; see `doc/theme-layers.md`.
-- Primary-school article pages (`src/pages/primary/*`) read bundled JSON from `src/data/primary/` (catalog + book JSON, overlaid by gitignored `local/*-textbook.json`); word training still goes through the API.
+- Primary-school article pages (`appx/pages/primary/*`) read bundled JSON from `appx/data/primary/`; word training still goes through the API.
 
 ### Content data pipelines
 
-- **English vocabulary:** sources in `server/data/sources` (dictionary/senses shards; some large downloads are gitignored) → `server/scripts/vocabulary-import/*` → `server/data/vocabulary/books/<code>.json`, which the server syncs at startup. Book order authority is `server/data/vocabulary/units/<code>.json`; after editing units run `cd server && npm run cishu:bianpai -- <code>`, then `npm run tongbu:cishu -- --force <code>`. `npm run build:vocabulary` rebuilds everything (`:fast` skips the enrichment API).
-- **Textbooks:** `npm run kb:rebuild` (Python PDF extraction + import) updates unit/textbook overlays from local PDFs in gitignored directories. Never commit extracted copyrighted textbook text; see `.gitignore` and `server/data/kb/README.md`.
+- **English vocabulary:** build inputs live in `server/data/build/english/sources`, the global lexicon in `server/data/runtime/english/senses`, and downloads/private dictionary caches in `server/data/downloads/english`; `server/scripts/vocabulary-import/*` writes `server/data/runtime/english/books/<code>.json`, which the server syncs at startup. Book order authority is `server/data/build/english/units/<code>.json`; after editing units run `cd server && npm run cishu:bianpai -- <code>`, then `npm run tongbu:cishu -- --force <code>`. `npm run build:vocabulary` rebuilds everything (`:fast` skips the enrichment API).
+- **Textbooks:** `npm run kb:rebuild` (Python PDF extraction + import) updates unit/textbook overlays from local PDFs in gitignored directories. Never commit extracted copyrighted textbook text; see `.gitignore` and `server/data/downloads/english/kb/README.md`.
 
 ### AI, TTS, ASR
 
 - Chat: `/api/chat/send` and `/api/chat/stream` (SSE, not WebSocket). The LLM is OpenAI-compatible, configured by `OPENAI_API_KEY`/`DEEPSEEK_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`; without a key a deterministic fallback reply is used. Chat context injects learner/book vocabulary; challenge mode records matched words.
-- TTS: `GET /api/tts?word=...` returns MP3, cached under `server/data/tts-cache` (gitignored). `TTS_PROVIDER=edge` (default) uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`. See `doc/tts-local.md`.
+- TTS: `GET /api/tts?word=...` returns MP3, cached under `server/data/artifacts/english/tts-cache` (gitignored). `TTS_PROVIDER=edge` (default) uses the existing Youdao/HaiCi/`edge-tts-universal` chain with `TTS_VOICE*`; `TTS_PROVIDER=local` calls the optional Python sidecar `tts-service/` (Kokoro-82M CPU or Qwen3-TTS GPU) via `TTS_SERVICE_URL` and caches under `.local.<backend>-<voice>.mp3` names. Batch generation: `cd server && npm run tts:pregenerate -- --source words|examples|articles|all`. See `doc/tts-local.md`.
 - ASR: streaming session API; uses iFlytek (讯飞) when `XFYUN_*` is configured, otherwise a Whisper-compatible endpoint. Speech assessment is gated by `SPEECH_PASS_THRESHOLD`.
 
 ## Repo-specific notes
 
 - All `server/src` sources, including `app.ts` and `server.ts`, are UTF-8 and editable normally. The old `app_new.ts` copy has been removed.
 - `doc/archive/PROJECT_PROGRESS*.md` are historical and stale (they describe a removed `mobile/` React Native app). Prefer `README.md`, `PROJECT_OVERVIEW.md`, and `doc/`.
-- Search exclusions: `.npm-cache/` (a local npm cache in the repo root), `node_modules`, `server/data/sources`, `server/data/kb/md|downloads`, and `logs`.
+- Search exclusions: `.npm-cache/` (a local npm cache in the repo root), `node_modules`, `server/data/build/english/sources`, `server/data/downloads/english/kb/md|downloads`, and `logs`.
 - Root `tsconfig.json` aliases `@/*` → `src/*`; `@vocab/*` also maps into `server/src/data/vocabulary/*` but is currently unused.
 - Vocabulary maps are served at `/api/vocab/maps/...`, not `/api/stats/...` (see `server/src/routes/vocab.routes.ts` and `statsAPI` in `src/utils/api.ts`).
 - Gitignored local data (textbook PDFs/Markdown, dictionary downloads, `.env*`, `tts-cache`) must stay out of commits.

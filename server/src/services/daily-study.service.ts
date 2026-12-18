@@ -2,6 +2,7 @@ import prisma from '../prisma/client'
 import { addDaysToKey, todayKey } from '../utils/date-key'
 import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
+import { getWordScoreSummary } from './word-score.service'
 
 /** 在调用方事务内累加当日学习量；返回写入后的当日记录。 */
 export async function recordDailyStudyInTx(
@@ -16,7 +17,7 @@ export async function recordDailyStudyInTx(
 
   if (existing) {
     return tx.dailyStudyLog.update({
-      where: { id: existing.id },
+      where: { learnerId_date: { learnerId: userId, date: today } },
       data: { wordCount: { increment: wordCount } }
     })
   }
@@ -76,6 +77,101 @@ async function computeStreak(userId: string): Promise<number> {
     expect = addDaysToKey(expect, -1)
   }
   return streak
+}
+
+export interface StudyHistoryDay {
+  date: string
+  wordCount: number
+  practiceScore: number
+  minutes: number
+  zhiyuScore: number
+}
+
+const MAX_SESSION_MS = 2 * 60 * 60 * 1000
+
+/** 把一轮练习的用时累加到当天。超过两小时按两小时计。 */
+export async function addDailyStudyDuration(userId: string, durationMs: number) {
+  const safe = Math.max(0, Math.min(MAX_SESSION_MS, Math.floor(durationMs)))
+  if (safe === 0) return null
+  const today = todayKey()
+  const existing = await prisma.dailyStudyLog.findUnique({
+    where: { learnerId_date: { learnerId: userId, date: today } }
+  })
+  if (existing) {
+    return prisma.dailyStudyLog.update({
+      where: { learnerId_date: { learnerId: userId, date: today } },
+      data: { durationMs: { increment: safe } }
+    })
+  }
+  return prisma.dailyStudyLog.create({
+    data: { learnerId: userId, date: today, wordCount: 0, streak: 0, durationMs: safe }
+  })
+}
+
+/** 把当天的知语分（已学单词综合分之和）记到当日记录上。 */
+export async function snapshotZhiyuScore(userId: string, score: number) {
+  const safe = Math.max(0, Math.floor(score))
+  const today = todayKey()
+  const existing = await prisma.dailyStudyLog.findUnique({
+    where: { learnerId_date: { learnerId: userId, date: today } }
+  })
+  if (existing) {
+    return prisma.dailyStudyLog.update({
+      where: { learnerId_date: { learnerId: userId, date: today } },
+      data: { zhiyuScore: safe }
+    })
+  }
+  return prisma.dailyStudyLog.create({
+    data: {
+      learnerId: userId,
+      date: today,
+      wordCount: 0,
+      streak: 0,
+      durationMs: 0,
+      zhiyuScore: safe
+    }
+  })
+}
+
+/** 近若干天的新覆盖词数、当天得分合计，以及记下来的知语分。没有记录的日期补 0。 */
+export async function getStudyHistory(userId: string, days = 30): Promise<{
+  streak: number
+  days: StudyHistoryDay[]
+}> {
+  const span = Math.max(7, Math.min(60, Math.floor(days)))
+  const today = todayKey()
+  const since = addDaysToKey(today, -(span - 1))
+  const summary = await getWordScoreSummary(userId)
+  await snapshotZhiyuScore(userId, summary.totalScore)
+  const [logs, scoreRows, stats] = await Promise.all([
+    prisma.dailyStudyLog.findMany({
+      where: { learnerId: userId, date: { gte: since, lte: today } }
+    }),
+    prisma.dailyWordReview.groupBy({
+      by: ['date'],
+      where: { learnerId: userId, date: { gte: since, lte: today }, attempts: { gt: 0 } },
+      _sum: { dailyScore: true }
+    }),
+    getDailyStats(userId)
+  ])
+  const wordsByDate = new Map(logs.map(log => [log.date, log.wordCount]))
+  const scoreByDate = new Map(
+    scoreRows.map(row => [row.date, row._sum.dailyScore ?? 0])
+  )
+  const zhiyuByDate = new Map(logs.map(log => [log.date, log.zhiyuScore]))
+  const series: StudyHistoryDay[] = []
+  for (let i = span - 1; i >= 0; i--) {
+    const date = addDaysToKey(today, -i)
+    const durationMs = logs.find(log => log.date === date)?.durationMs ?? 0
+    series.push({
+      date,
+      wordCount: wordsByDate.get(date) ?? 0,
+      practiceScore: scoreByDate.get(date) ?? 0,
+      minutes: Math.round(durationMs / 60000),
+      zhiyuScore: zhiyuByDate.get(date) ?? 0
+    })
+  }
+  return { streak: stats.streak, days: series }
 }
 
 export async function getWeeklyReport(userId: string) {

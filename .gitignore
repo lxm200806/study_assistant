@@ -1,11 +1,20 @@
 
-# public/atlas 若为构建拷贝则仍忽略，源文件在 assets/atlas/thumb/
+# public/atlas 若为构建拷贝则仍忽略
 # 个人课本 Markdown / PDF（版权文本，仅本机）
 # 小学页本地原文覆盖（由 kb 导入生成）
 # 已授权教材原文本地覆盖（勿提交版权文本）
 # 本地词典数据（体积大，需自行下载到 server/data/sources/）
 # 编译产物
-# 词光插画：thumb 已入库（约 84MB）；H5 构建拷贝到 /static/atlas，小程序/App 走 VITE_ASSET_BASE
+# 词光插画：4 档 WebP 约 0.5GB，不入库；发布时上传 CDN/OSS（VITE_ASSET_BASE），
+# 索引用 npm run atlas:index 本地生成
+assets/atlas/
+assets/audio/
+assets/audio_new/
+# compress-atlas / compress-audio 的输出包
+assets/*.tar
+assets/*.tar.gz
+deploy/atlas/audio/
+deploy/atlas/atlas/
 **/__pycache__/
 .npm-cache/
 server/.npm-cache/
@@ -27,32 +36,48 @@ server/.env
 server/certs/
 *.pem
 server/openapi.json
-server/data/chinese/official/
-server/data/kb/downloads/
-server/data/kb/md/
-server/data/sources/downloads/
-server/data/sources/ecdict.csv
-server/data/sources/ecdict.mini.csv
-server/data/sources/en-dict-cache.json
-server/data/sources/senses.json.bak
-# 剑桥官方词表 PDF 提取文本，仅本地生成，勿提交
-server/data/sources/mse/*.txt
-server/data/tts-cache/
-server/data/tts-export/
+# 本地参考词库（zhiyuwords.sqlite，约 360MB，不入库）
+server/data/build/english/*.sqlite
+# 下载/本地私有原始文件：不进仓库、不进镜像
+server/data/downloads/english/kb/downloads/
+server/data/downloads/english/kb/md/
+server/data/downloads/english/dictionary/
+server/data/downloads/english/mse/*.txt
+server/data/downloads/chinese/
 # 词典/例句音频资产库（npm run tts:assets 生成，按音色包部署）
 server/data/audio/
-# npm run publish:audio 的输出（tar.gz / sha256 / release.json）
-server/data/audio-releases/
+# 工具输出 / 运行时生成物：报告、发布包、TTS 导出、官方语文包等
+server/data/artifacts/
 # release.sh 的数据库备份
 backups/
 tts-service/.venv/
 tts-service/.pytest_cache/
 tts-service/.ruff_cache/
 tts-service/models/
-server/data/vocabulary/passages/*.local.json
+server/data/runtime/english/passages/*.local.json
 server/dist/
 server/materials/
 server/prisma/dev.db
 server/prisma/dev.db-journal
 server/tmp/
 src/data/primary/local/*.json
+
+# uni-app x branch build/cache
+appx/unpackage/
+appx/.hbuilderx/
+appx/node_modules/
+
+# 自然拼读音频（本地生成，不入库）
+appx/static/phonics/
+
+# 本地实验工具、试听页与中间产物（不入库）
+.cursor/settings.json
+dic/
+tools/phonics-review/
+appx/data/phonics/test-unit-cards.json
+appx/data/phonics/test-unit-cmu.json
+appx/data/phonics/test-unit-cmu-cues.json
+scripts/build-cmu-syllables.py
+scripts/build-phonics-test-unit.py
+scripts/gen-lesson1-syllable-audio.mjs
+scripts/gen-lesson1-syllable-audio.py

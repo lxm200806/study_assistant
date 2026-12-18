@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { hasPermission } from '../entitlements/entitlement.service'
 import { PERMISSIONS } from '../entitlements/permissions'
+import { getZhidouStatus } from './zhidou.service'
 
 type BillingAccount = {
   id: string
@@ -30,6 +31,8 @@ export async function canAccessBook(userId: string, bookCode: string): Promise<b
   const user = await resolveBillingAccount(userId)
   if (!user) return false
   if (await hasFullBookAccess(user)) return true
+  const zhidou = await getZhidouStatus(user.id)
+  if (zhidou.canPlay) return true
 
   const book = await prisma.book.findUnique({ where: { code: bookCode } })
   if (!book) return false
@@ -52,6 +55,8 @@ export async function getBookAccessScope(userId: string): Promise<BookAccessScop
   const user = await resolveBillingAccount(userId)
   if (!user) return { all: false, codes: new Set() }
   if (await hasFullBookAccess(user)) return { all: true, codes: new Set() }
+  const zhidou = await getZhidouStatus(user.id)
+  if (zhidou.canPlay) return { all: true, codes: new Set() }
 
   const [books, unlocks] = await Promise.all([
     prisma.book.findMany({ select: { id: true, code: true, isFree: true } }),

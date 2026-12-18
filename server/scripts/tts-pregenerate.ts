@@ -2,9 +2,11 @@ import 'dotenv/config'
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
+import { ENGLISH_ARTIFACTS } from '../src/data/paths'
 import prisma from '../src/prisma/client'
 import { listBuiltinArticles } from '../src/data/practice-articles'
 import { getWordAudioPath } from '../src/services/tts.service'
+import { bookWordExamples } from '../src/utils/wordFormat'
 import {
   getLocalBackend,
   getTtsProvider,
@@ -37,14 +39,14 @@ const USAGE = `
   --book <code>                        只处理指定词书（例句/短文也按词书过滤内置内容）
   --accent us|uk|both                  默认 us
   --gender female|male|both            默认 female
-  --out <dir>                          例句/短文导出目录，默认 server/data/tts-export
+  --out <dir>                          例句/短文导出目录，默认 server/data/artifacts/english/tts-export
   --limit <n>                          最多处理 n 条（所有来源合计，便于试跑）
   --dry-run                            只统计，不调用 sidecar、不写文件
   --force                              覆盖已存在的缓存/导出文件
   --help                               显示帮助
 
 说明：
-  - words 直接预热现有 /api/tts 缓存（server/data/tts-cache）。
+  - words 直接预热现有 /api/tts 缓存（server/data/artifacts/english/tts-cache）。
   - examples/articles 导出 MP3 到 --out，并写 manifest.jsonl。
 `
 
@@ -64,7 +66,7 @@ function parseArgs(argv: string[]): Options {
     source: 'all',
     accents: ['us'],
     genders: ['female'],
-    outDir: path.join(__dirname, '..', 'data', 'tts-export'),
+    outDir: path.join(ENGLISH_ARTIFACTS, 'tts-export'),
     dryRun: false,
     force: false
   }
@@ -157,8 +159,8 @@ async function main(): Promise<void> {
     ? await prisma.bookVocabulary.findMany({
         where: options.bookCode ? { book: { code: options.bookCode } } : undefined,
         select: {
-          exampleSentences: true,
-          word: { select: { word: true, exampleSentence: true } }
+          exampleItems: true,
+          word: { select: { word: true, exampleSentence: true, exampleItems: true } }
         }
       })
     : []
@@ -171,12 +173,10 @@ async function main(): Promise<void> {
 
   const examples = new Map<string, string>()
   for (const row of rows) {
-    for (const sentence of row.exampleSentences || []) {
+    for (const sentence of bookWordExamples(row)) {
       const text = sentence?.trim()
       if (text) examples.set(text.toLowerCase(), text)
     }
-    const sentence = row.word?.exampleSentence?.trim()
-    if (sentence) examples.set(sentence.toLowerCase(), sentence)
   }
 
   let articles: { source: string; text: string }[] = []
@@ -189,19 +189,6 @@ async function main(): Promise<void> {
         source: `builtin:${article.key}`,
         text: article.body.trim()
       }))
-
-    const dbArticles = options.bookCode
-      ? []
-      : (
-          await prisma.practiceArticle.findMany({
-            select: { id: true, title: true, body: true }
-          })
-        )
-          .filter(article => article.body?.trim())
-          .map(article => ({
-            source: `article:${article.id}:${article.title || ''}`,
-            text: article.body.trim()
-          }))
 
     const cards = options.bookCode
       ? []
@@ -217,7 +204,7 @@ async function main(): Promise<void> {
           }))
 
     const seen = new Set<string>()
-    articles = [...builtin, ...dbArticles, ...cards].filter(item => {
+    articles = [...builtin, ...cards].filter(item => {
       const key = item.text.toLowerCase()
       if (seen.has(key)) return false
       seen.add(key)

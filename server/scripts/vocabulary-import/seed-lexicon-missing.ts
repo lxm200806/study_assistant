@@ -11,6 +11,7 @@
  */
 import fs from 'fs'
 import path from 'path'
+import { ENGLISH_BUILD, ENGLISH_RUNTIME } from '../../src/data/paths'
 import {
   buildSenseFromFlat,
   clearSensesCache,
@@ -102,9 +103,9 @@ type GlossMap = Record<string, { phonetic?: string; meaning?: string; englishMea
 
 function loadGlosses(code: string): GlossMap {
   const candidates = [
-    path.join(SERVER_ROOT, 'data/sources/pep', `${code}-glosses.json`),
-    path.join(SERVER_ROOT, 'data/sources', code, 'glosses.json'),
-    path.join(SERVER_ROOT, 'data/vocabulary/glosses', `${code}.json`)
+    path.join(ENGLISH_BUILD, 'sources', 'pep', `${code}-glosses.json`),
+    path.join(ENGLISH_BUILD, 'sources', code, 'glosses.json'),
+    path.join(ENGLISH_RUNTIME, 'glosses', `${code}.json`)
   ]
   for (const file of candidates) {
     if (!fs.existsSync(file)) continue

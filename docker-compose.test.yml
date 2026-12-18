@@ -1,22 +1,22 @@
 # 测试/本地环境：独立 project / volume / 端口，不占用线上的 80/内部端口
-name: ${COMPOSE_PROJECT_NAME:-study_assistant_test}
+name: ${COMPOSE_PROJECT_NAME:-zhiyu_test}
 
 services:
   postgres:
     image: ${POSTGRES_IMAGE:-docker.m.daocloud.io/library/postgres:16-alpine}
     # 测试/本地版默认 test-；正式版使用 prod-，可在环境变量中覆盖
-    container_name: ${CONTAINER_PREFIX:-test-}study-assistant-db
+    container_name: ${CONTAINER_PREFIX:-test-}zhiyu-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: study
       POSTGRES_PASSWORD: study123
-      POSTGRES_DB: study_assistant
+      POSTGRES_DB: zhiyu
     ports:
       - "${TEST_POSTGRES_PORT:-5433}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U study -d study_assistant"]
+      test: ["CMD-SHELL", "pg_isready -U study -d zhiyu"]
       interval: 5s
       timeout: 5s
       retries: 5

@@ -2,12 +2,14 @@ import prisma from '../prisma/client'
 import { Prisma } from '@prisma/client'
 import { createHash } from 'crypto'
 import { VOCABULARY_BOOK_CODES, isFreeBookCode, loadBook } from '../data/vocabulary'
-import { collectBookWordEntries } from '../data/vocabulary/book-entries'
+import { collectBookWordEntries, type BookWordEntry } from '../data/vocabulary/book-entries'
+import { lookupHeteronymSense } from '../data/vocabulary/heteronyms'
 import { resolveSense } from '../data/vocabulary/senses'
 import { isWeakTopic, normalizeTopic } from '../data/taxonomy'
 import { resolveWordTaxonomy } from '../data/taxonomy/word-tags'
-import { formatBookWord, isPlaceholderExample } from '../utils/wordFormat'
+import { formatBookWord, isPlaceholderExample, wordExamplesEqual } from '../utils/wordFormat'
 import { TtlCache } from '../utils/ttl-cache'
+import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
 /** 全局词行主题：强主题不被弱主题覆盖，避免多书同步互相冲掉。 */
 function preferTopic(existing: string | null | undefined, next: string | null | undefined): string {
@@ -56,17 +58,21 @@ async function absorbBookInto(fromId: string, toId: string, fromCode: string, to
     if (existing) {
       const merged = [...new Set([...existing.practicedWordIds, ...row.practicedWordIds])]
       await prisma.bookStudyProgress.update({
-        where: { id: existing.id },
+        where: {
+          learnerId_bookId: { learnerId: existing.learnerId, bookId: existing.bookId }
+        },
         data: {
           practicedWordIds: merged,
           cycleStartedAt:
             existing.cycleStartedAt < row.cycleStartedAt ? existing.cycleStartedAt : row.cycleStartedAt
         }
       })
-      await prisma.bookStudyProgress.delete({ where: { id: row.id } })
+      await prisma.bookStudyProgress.delete({
+        where: { learnerId_bookId: { learnerId: row.learnerId, bookId: row.bookId } }
+      })
     } else {
       await prisma.bookStudyProgress.update({
-        where: { id: row.id },
+        where: { learnerId_bookId: { learnerId: row.learnerId, bookId: row.bookId } },
         data: { bookId: toId }
       })
     }
@@ -106,6 +112,213 @@ async function migrateLegacyBookCodes() {
   }
 }
 
+type ExistingWord = {
+  id: string
+  word: string
+  senseKey: string
+  meaning: string
+  bookMeaning: string
+  exampleItems: Prisma.JsonValue
+  exampleSentence: string | null
+  phonetic: string | null
+  phoneticUk: string | null
+  phoneticUs: string | null
+  englishMeaning: string | null
+  imageUrl: string | null
+  contentType: string | null
+  topic: string | null
+  tags: string[]
+  senseLabel: string
+  displayWord: string
+  wordClass: string
+}
+
+function pairKey(word: string, senseKey: string) {
+  return `${word}\0${senseKey}`
+}
+
+function buildWordWrite(entry: BookWordEntry, word?: ExistingWord) {
+  const sense = entry.senseKey
+    ? {
+        meaning: entry.meaning || '',
+        englishMeaning: entry.englishMeaning || '',
+        phonetic: entry.phonetic || '',
+        exampleSentence: entry.examples[0] || '',
+        examExample: entry.examples[1] || '',
+        topic: entry.topic,
+        contentType: entry.contentType
+      }
+    : resolveSense(entry.word, entry)
+  const taxonomy = resolveWordTaxonomy(entry.word, {
+    contentType: entry.contentType,
+    topic: entry.topic,
+    tags: entry.tags
+  })
+  const bookExamples = entry.examples.filter(ex => ex && !isPlaceholderExample(ex, entry.word))
+  const senseExamples = [sense.exampleSentence, sense.examExample].filter(
+    (ex): ex is string => !!ex && !isPlaceholderExample(ex, entry.word)
+  )
+  const examplesForBook = bookExamples.length
+    ? bookExamples
+    : senseExamples.length
+      ? senseExamples
+      : entry.examples.slice(0, 1)
+  const itemByEn = new Map(entry.exampleItems.map(item => [item.en, item]))
+  const exampleItemsForBook = examplesForBook.map((en, index) => {
+    const hit = itemByEn.get(en)
+    return hit
+      ? { en, role: hit.role, ...(hit.zh ? { zh: hit.zh } : {}) }
+      : { en, role: index === 0 ? 'basic' : 'exam' }
+  })
+  const bookMeaning = sense.meaning || entry.meaning
+  const canonicalBookMeaning = word?.bookMeaning?.trim() ? word.bookMeaning : bookMeaning
+  const existingExampleItems = word?.exampleItems
+  const canonicalExampleItems =
+    Array.isArray(existingExampleItems) && existingExampleItems.length > 0
+      ? existingExampleItems
+      : exampleItemsForBook
+  const wordFields = {
+    meaning: sense.meaning || entry.meaning,
+    bookMeaning: canonicalBookMeaning,
+    exampleItems: canonicalExampleItems as Prisma.InputJsonValue,
+    phonetic: sense.phonetic || entry.phonetic,
+    phoneticUk: entry.phoneticUk || word?.phoneticUk || null,
+    phoneticUs: entry.phoneticUs || word?.phoneticUs || null,
+    englishMeaning: sense.englishMeaning || entry.englishMeaning,
+    exampleSentence: preferExample(entry.word, word?.exampleSentence, [
+      sense.exampleSentence || '',
+      ...examplesForBook
+    ]),
+    imageUrl: entry.emoji || word?.imageUrl || null,
+    contentType: taxonomy.contentType || sense.contentType || word?.contentType || null,
+    topic: preferTopic(word?.topic, taxonomy.topic || sense.topic),
+    tags: [...new Set([...(word?.tags || []), ...(taxonomy.tags || []), ...entry.tags])],
+    senseKey: entry.senseKey || '',
+    senseLabel: entry.senseLabel || '',
+    displayWord: entry.display || '',
+    wordClass: entry.wordClass || ''
+  }
+  const meaningOverride = bookMeaning && bookMeaning !== canonicalBookMeaning ? bookMeaning : null
+  const exampleOverride = wordExamplesEqual(exampleItemsForBook, canonicalExampleItems)
+    ? null
+    : exampleItemsForBook
+  return { wordFields, meaningOverride, exampleOverride }
+}
+
+async function loadWordsByPair(entries: BookWordEntry[]) {
+  const spellings = [...new Set(entries.map(entry => entry.word))]
+  const rows = spellings.length
+    ? await prisma.vocabulary.findMany({ where: { word: { in: spellings } } })
+    : []
+  const byPair = new Map(rows.map(row => [pairKey(row.word, row.senseKey || ''), row as ExistingWord]))
+
+  const missingDefaults = entries.filter(entry => !entry.senseKey && !byPair.has(pairKey(entry.word, '')))
+  if (!missingDefaults.length) return byPair
+
+  const legacyRows = await prisma.vocabulary.findMany({
+    where: { id: { in: missingDefaults.map(entry => vocabularyContentId(entry.word)) } }
+  })
+  for (const row of legacyRows) {
+    const spelling = row.word.trim().toLowerCase()
+    if (spelling !== row.word || !missingDefaults.some(entry => entry.word === spelling)) continue
+    if (!row.senseKey || lookupHeteronymSense(row.word, row.senseKey)) continue
+    byPair.set(pairKey(spelling, ''), { ...(row as ExistingWord), senseKey: '' })
+  }
+  return byPair
+}
+
+async function replaceBookWords(bookId: string, code: string, entries: BookWordEntry[]) {
+  const byPair = await loadWordsByPair(entries)
+  const creates: Prisma.VocabularyCreateManyInput[] = []
+  const updates: Array<Prisma.VocabularyCreateManyInput & { id: string }> = []
+  const links: Prisma.BookVocabularyCreateManyInput[] = []
+
+  entries.forEach((entry, index) => {
+    const current = byPair.get(pairKey(entry.word, entry.senseKey || ''))
+    const { wordFields, meaningOverride, exampleOverride } = buildWordWrite(entry, current)
+    const id = current?.id || vocabularyContentId(entry.word, entry.senseKey)
+    const row = { id, word: entry.word, ...wordFields }
+    if (current) updates.push(row)
+    else creates.push(row)
+    links.push({
+      bookId,
+      wordId: id,
+      sortOrder: index,
+      meaning: meaningOverride,
+      exampleItems: exampleOverride ? (exampleOverride as Prisma.InputJsonValue) : Prisma.DbNull
+    })
+    if ((index + 1) % 500 === 0) console.log(`  … ${code} ${index + 1}/${entries.length}`)
+  })
+
+  if (creates.length) await prisma.vocabulary.createMany({ data: creates })
+  if (updates.length) {
+    const payload = JSON.stringify(
+      updates.map(row => ({
+        id: row.id,
+        meaning: row.meaning,
+        book_meaning: row.bookMeaning,
+        phonetic: row.phonetic,
+        phonetic_uk: row.phoneticUk,
+        phonetic_us: row.phoneticUs,
+        image_url: row.imageUrl,
+        example_sentence: row.exampleSentence,
+        example_items: row.exampleItems ?? null,
+        english_meaning: row.englishMeaning,
+        content_type: row.contentType,
+        topic: row.topic,
+        tags: row.tags,
+        sense_key: row.senseKey,
+        sense_label: row.senseLabel,
+        display_word: row.displayWord,
+        word_class: row.wordClass
+      }))
+    )
+    await prisma.$executeRawUnsafe(
+      `UPDATE "zy_cf_vocabulary" AS v SET
+         meaning = x.meaning,
+         book_meaning = x.book_meaning,
+         phonetic = x.phonetic,
+         phonetic_uk = x.phonetic_uk,
+         phonetic_us = x.phonetic_us,
+         image_url = x.image_url,
+         example_sentence = x.example_sentence,
+         example_items = x.example_items,
+         english_meaning = x.english_meaning,
+         content_type = x.content_type,
+         topic = x.topic,
+         tags = ARRAY(SELECT jsonb_array_elements_text(x.tags)),
+         sense_key = x.sense_key,
+         sense_label = x.sense_label,
+         display_word = x.display_word,
+         word_class = x.word_class
+       FROM jsonb_to_recordset($1::jsonb) AS x(
+         id text,
+         meaning text,
+         book_meaning text,
+         phonetic text,
+         phonetic_uk text,
+         phonetic_us text,
+         image_url text,
+         example_sentence text,
+         example_items jsonb,
+         english_meaning text,
+         content_type text,
+         topic text,
+         tags jsonb,
+         sense_key text,
+         sense_label text,
+         display_word text,
+         word_class text
+       )
+       WHERE v.id = x.id`,
+      payload
+    )
+  }
+
+  await prisma.bookVocabulary.deleteMany({ where: { bookId } })
+  if (links.length) await prisma.bookVocabulary.createMany({ data: links })
+}
+
 export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
   const bookData = loadBook(code)
   if (!bookData) {
@@ -131,6 +344,11 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
     const linked = await prisma.bookVocabulary.count({ where: { bookId: book.id } })
     const countsMatch = book.wordCount === entries.length && linked === entries.length
     if (countsMatch && book.contentHash === contentHash) {
+      const shouldBeFree = isFreeBookCode(bookData.code)
+      if (book.isFree !== shouldBeFree) {
+        await prisma.book.update({ where: { id: book.id }, data: { isFree: shouldBeFree } })
+        console.log(`Updated book access ${bookData.code}: ${shouldBeFree ? 'free' : 'paid'}`)
+      }
       console.log(`Skip sync ${bookData.code}: unchanged (${entries.length} words)`)
       return
     }
@@ -155,6 +373,7 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
     console.log(`Creating book: ${bookData.name}`)
     book = await prisma.book.create({
       data: {
+        id: bookContentId(bookData.code),
         name: bookData.name,
         code: bookData.code,
         description: bookData.description,
@@ -176,91 +395,7 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
     })
   }
 
-  const linkedWordIds: string[] = []
-
-  for (let i = 0; i < entries.length; i++) {
-    const entry = entries[i]
-    const sense = resolveSense(entry.word, entry)
-    const taxonomy = resolveWordTaxonomy(entry.word, {
-      contentType: entry.contentType,
-      topic: entry.topic,
-      tags: entry.tags
-    })
-    const bookExamples = entry.examples.filter(ex => ex && !isPlaceholderExample(ex, entry.word))
-    const senseExamples = [sense.exampleSentence, sense.examExample].filter(
-      (ex): ex is string => !!ex && !isPlaceholderExample(ex, entry.word)
-    )
-    const examplesForBook = bookExamples.length
-      ? bookExamples
-      : senseExamples.length
-        ? senseExamples
-        : entry.examples.slice(0, 1)
-    const itemByEn = new Map(entry.exampleItems.map(item => [item.en, item]))
-    const exampleItemsForBook = examplesForBook.map((en, index) => {
-      const hit = itemByEn.get(en)
-      return hit
-        ? { en, role: hit.role, ...(hit.zh ? { zh: hit.zh } : {}) }
-        : { en, role: index === 0 ? 'basic' : 'exam' }
-    })
-
-    let word = await prisma.vocabulary.findUnique({ where: { word: entry.word } })
-
-    const wordFields = {
-      meaning: sense.meaning || entry.meaning,
-      phonetic: sense.phonetic || entry.phonetic,
-      englishMeaning: sense.englishMeaning || entry.englishMeaning,
-      exampleSentence: preferExample(entry.word, word?.exampleSentence, [
-        sense.exampleSentence || '',
-        ...examplesForBook
-      ]),
-      imageUrl: entry.emoji || word?.imageUrl || null,
-      contentType: taxonomy.contentType || sense.contentType || word?.contentType || null,
-      topic: preferTopic(word?.topic, taxonomy.topic || sense.topic),
-      tags: [...new Set([...(word?.tags || []), ...(taxonomy.tags || []), ...entry.tags])],
-      senseKey: entry.senseKey || '',
-      senseLabel: entry.senseLabel || ''
-    }
-
-    if (!word) {
-      word = await prisma.vocabulary.create({
-        data: { word: entry.word, ...wordFields }
-      })
-    } else {
-      word = await prisma.vocabulary.update({
-        where: { id: word.id },
-        data: wordFields
-      })
-    }
-
-    await prisma.bookVocabulary.upsert({
-      where: { bookId_wordId: { bookId: book.id, wordId: word.id } },
-      create: {
-        bookId: book.id,
-        wordId: word.id,
-        sortOrder: i,
-        meaning: sense.meaning || entry.meaning,
-        englishMeaning: sense.englishMeaning || entry.englishMeaning,
-        exampleSentences: examplesForBook,
-        exampleItems: exampleItemsForBook as Prisma.InputJsonValue
-      },
-      update: {
-        sortOrder: i,
-        meaning: sense.meaning || entry.meaning,
-        englishMeaning: sense.englishMeaning || entry.englishMeaning,
-        exampleSentences: examplesForBook,
-        exampleItems: exampleItemsForBook as Prisma.InputJsonValue
-      }
-    })
-
-    linkedWordIds.push(word.id)
-    if ((i + 1) % 500 === 0) {
-      console.log(`  … ${bookData.code} ${i + 1}/${entries.length}`)
-    }
-  }
-
-  await prisma.bookVocabulary.deleteMany({
-    where: { bookId: book.id, wordId: { notIn: linkedWordIds } }
-  })
+  await replaceBookWords(book.id, bookData.code, entries)
 
   await prisma.book.update({ where: { id: book.id }, data: { contentHash } })
   console.log(`Book ${bookData.name} synced with ${entries.length} words`)

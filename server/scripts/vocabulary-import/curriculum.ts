@@ -1,15 +1,21 @@
 /**
  * 统一课表原料：每本书一份 units.json。
- * 路径：data/vocabulary/units/<code>.json
+ * 路径：data/build/english/units/<code>.json
  */
 import fs from 'fs'
 import path from 'path'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
+import { ENGLISH_BUILD } from '../../src/data/paths'
+import {
+  identitySenseKey,
+  lookupHeteronymSense,
+  wordRef
+} from '../../src/data/vocabulary/heteronyms'
 import type { WordData } from '../../src/data/vocabulary/types'
 import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
 
-export const UNITS_DIR = path.join(SERVER_ROOT, 'data/vocabulary/units')
+export const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
 export const BIANPAI_REPORT_DIR = path.join(TMP_DIR, 'bianpai')
 
 export interface SenseOverride {
@@ -47,19 +53,35 @@ export function defaultListSource(code: string): string {
     'pep-g4a-2025': 'pep-primary-ss-aihu',
     'pep-g4b-2026': 'pep-primary-ss-aihu',
     'pep-g5a-2026': 'pep-primary-ss-aihu',
-    'pep-g4b-legacy': 'kb-md',
-    'pep-g5a-legacy': 'kb-md',
-    'pep-g5b-legacy': 'kb-md',
-    'pep-g6a-legacy': 'kb-md',
-    'pep-g6b-legacy': 'kb-md',
+    'pep-g1a-2024': 'zhiyuwords-sqlite',
+    'pep-g1b-2025': 'zhiyuwords-sqlite',
+    'pep-g2a-2025': 'zhiyuwords-sqlite',
+    'pep-g2b-2026': 'zhiyuwords-sqlite',
+    'pep-g5b-2027': 'zhiyuwords-sqlite',
+    'pep-g6a-2027': 'zhiyuwords-sqlite',
+    'pep-j7a-2024': 'zhiyuwords-sqlite',
+    'pep-j7b-2025': 'zhiyuwords-sqlite',
+    'pep-j8a-2025': 'zhiyuwords-sqlite',
+    'pep-j8b-2026': 'zhiyuwords-sqlite',
+    'pep-j9a-2026': 'zhiyuwords-sqlite',
+    'pep-j9b-2027': 'zhiyuwords-sqlite',
+    'pep-s-b1': 'zhiyuwords-sqlite',
+    'pep-s-b2': 'zhiyuwords-sqlite',
+    'pep-s-b3': 'zhiyuwords-sqlite',
+    'pep-s-x1': 'zhiyuwords-sqlite',
+    'pep-s-x2': 'zhiyuwords-sqlite',
+    'pep-s-x3': 'zhiyuwords-sqlite',
+    'pep-s-x4': 'zhiyuwords-sqlite',
     'jt-g3a-2024': 'kb-md',
     'jt-g3b-2025': 'kb-md',
     'jt-g4a-2025': 'kb-md',
-    'jt-g4b': 'kb-md',
-    'jt-g5a': 'kb-md',
-    'jt-g5b': 'kb-md',
-    'jt-g6a': 'kb-md',
-    'jt-g6b': 'kb-md'
+    'jt-g1a-2024': 'zhiyuwords-sqlite',
+    'jt-g1b-2025': 'zhiyuwords-sqlite',
+    'jt-g2a-2025': 'zhiyuwords-sqlite',
+    'jt-g2b-2026': 'zhiyuwords-sqlite',
+    'jt-g4b-2026': 'zhiyuwords-sqlite',
+    'jt-g5a-2026': 'zhiyuwords-sqlite',
+    'jt-g6a-2027': 'zhiyuwords-sqlite'
   }
   return map[code] || code
 }
@@ -83,7 +105,18 @@ export function loadCurriculumBook(code: string): CurriculumBook {
   const book = raw as CurriculumBook
   if (!book.code) book.code = code
   if (!book.listSource) book.listSource = defaultListSource(code)
-  return book
+  return prependZhiyuTestUnits(code, book)
+}
+
+/** 测试单元不写进生成课表，避免下次 zhiyu:build 被冲掉。接口读取时放到最前面。 */
+function prependZhiyuTestUnits(code: string, book: CurriculumBook): CurriculumBook {
+  if (code !== 'zhiyu-a1' && book.code !== 'zhiyu-a1') return book
+  const testFile = path.join(UNITS_DIR, 'zhiyu-a1-test.json')
+  if (!fs.existsSync(testFile)) return book
+  const test = JSON.parse(fs.readFileSync(testFile, 'utf-8')) as { units?: CurriculumBook['units'] }
+  const extra = test.units || []
+  if (!extra.length) return book
+  return { ...book, units: [...extra, ...(book.units || [])] }
 }
 
 export function resolveBookCodes(argv: string[]): string[] {
@@ -100,11 +133,30 @@ export function curriculumToSlimWords(book: CurriculumBook): WordData[] {
     const o = overrides[w.word]
     const senseKey = o?.senseKey || w.senseKey
     const senseLabel = o?.senseLabel || w.senseLabel
+    const heteronym = lookupHeteronymSense(w.word, senseKey)
     const tags = [...w.tags.filter(t => !t.startsWith('src:list=') && !t.startsWith('sense:')), `src:list=${list}`]
     if (senseKey) tags.push(`sense:${senseKey}`)
     const row: WordData = { word: w.word, tags }
     if (senseKey) row.senseKey = senseKey
     if (senseLabel) row.senseLabel = senseLabel
+    if (heteronym) {
+      row.meaning = heteronym.meaning
+      row.englishMeaning = heteronym.englishMeaning
+      row.senseLabel = heteronym.senseLabel
+      if (heteronym.phonetic) row.phonetic = heteronym.phonetic
+      row.topic = heteronym.topic as WordData['topic']
+      row.contentType = heteronym.contentType as WordData['contentType']
+      row.cefr = heteronym.cefr as WordData['cefr']
+      row.examples = heteronym.examples.map(example => ({
+        en: example.en,
+        role: example.role || 'basic',
+        ...(example.zh ? { zh: example.zh } : {})
+      }))
+      row.exampleSentence = heteronym.examples[0]?.en
+    } else if (w.meaning || w.englishMeaning) {
+      if (w.meaning) row.meaning = w.meaning
+      if (w.englishMeaning) row.englishMeaning = w.englishMeaning
+    }
     return row
   })
 }
@@ -135,7 +187,6 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
   const words = book.words || []
   const hasUnitTags = words.some(w => unitIdFromTags(w.tags))
   const units: KewUnit[] = []
-  const senseOverrides: Record<string, SenseOverride> = {}
 
   if (hasUnitTags) {
     const order: string[] = []
@@ -149,10 +200,8 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
         order.push(id)
       }
       const list = map.get(id)!
-      if (!list.includes(word)) list.push(word)
-      if (item.senseKey) {
-        senseOverrides[word] = { senseKey: item.senseKey, senseLabel: item.senseLabel }
-      }
+      const ref = wordRef(word, identitySenseKey(word, item.senseKey))
+      if (!list.includes(ref)) list.push(ref)
     }
     for (const id of order) {
       units.push({ id, title: `Unit ${id}`, words: map.get(id)! })
@@ -164,11 +213,10 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
       const list: string[] = []
       for (const item of chunk) {
         const word = item.word.trim().toLowerCase()
-        if (!word || list.includes(word)) continue
-        list.push(word)
-        if (item.senseKey) {
-          senseOverrides[word] = { senseKey: item.senseKey, senseLabel: item.senseLabel }
-        }
+        if (!word) continue
+        const ref = wordRef(word, identitySenseKey(word, item.senseKey))
+        if (list.includes(ref)) continue
+        list.push(ref)
       }
       units.push({ id, title: `Unit ${Math.floor(i / unitSize) + 1}`, words: list })
     }
@@ -184,7 +232,6 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
     listSource: defaultListSource(code),
     units
   }
-  if (Object.keys(senseOverrides).length) out.senseOverrides = senseOverrides
   return out
 }
 

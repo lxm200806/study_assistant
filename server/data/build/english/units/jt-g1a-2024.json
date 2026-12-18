@@ -1,0 +1,70 @@
+{
+  "code": "jt-g1a-2024",
+  "name": "人教精通 一上（新课标）",
+  "description": "人教精通 一上。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学一上",
+  "targetWordCount": 35,
+  "source": "zhiyuwords-sqlite:superword_book125",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "book",
+        "pencil",
+        "ruler",
+        "schoolbag",
+        "this",
+        "is",
+        "a",
+        "an"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "bird",
+        "cat",
+        "dog",
+        "monkey",
+        "tiger",
+        "what",
+        "it"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "how",
+        "many",
+        "are",
+        "there"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "black",
+        "blue",
+        "green",
+        "red",
+        "yellow",
+        "colour"
+      ]
+    }
+  ]
+}

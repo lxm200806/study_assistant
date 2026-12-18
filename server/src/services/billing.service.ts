@@ -6,8 +6,10 @@ import { seedEntitlementCatalogOnce } from '../entitlements/seed'
 import {
   activatePlanInTx,
   addCreditsInTx,
+  invalidatePermissionCache,
   type PlanActivation
 } from '../entitlements/entitlement.service'
+import { TtlCache } from '../utils/ttl-cache'
 import {
   WechatPayError,
   getWechatPayClient,
@@ -55,13 +57,25 @@ export function ensureBillingPlansOnce(): Promise<void> {
   return seedEntitlementCatalogOnce()
 }
 
+type BillingPlanRow = Prisma.MembershipPlanGetPayload<{ include: { permissions: true } }>
+
+const billingPlansCache = new TtlCache<string, BillingPlanRow[]>(60_000)
+
+export function clearBillingPlansCache(): void {
+  billingPlansCache.clear()
+}
+
 export async function listBillingPlans() {
   await ensureBillingPlansOnce()
-  return prisma.membershipPlan.findMany({
+  const cached = billingPlansCache.get('active')
+  if (cached) return cached
+  const plans = await prisma.membershipPlan.findMany({
     where: { active: true, kind: { not: 'free' } },
     orderBy: [{ subject: 'asc' }, { sortOrder: 'asc' }, { priceCents: 'asc' }],
     include: { permissions: { orderBy: { permissionKey: 'asc' } } }
   })
+  billingPlansCache.set('active', plans)
+  return plans
 }
 
 /**
@@ -359,6 +373,7 @@ async function handleWechatRefundNotification(
  * refundedCents 在发起退款时已预占，这里不重复累加。
  */
 async function applyRefundSuccess(refundId: string, providerRefundId?: string): Promise<void> {
+  let revokedUserId: string | null = null
   await prisma.$transaction(async tx => {
     const refund = await tx.paymentRefund.findUnique({ where: { id: refundId } })
     if (!refund) throw new Error('REFUND_NOT_FOUND')
@@ -387,8 +402,12 @@ async function applyRefundSuccess(refundId: string, providerRefundId?: string): 
     if (!order) throw new Error('ORDER_NOT_FOUND')
     if (order.refundedCents >= order.amountCents) {
       await revokeOrderEntitlementsInTx(tx, order, refundId)
+      revokedUserId = order.userId
     }
   })
+  if (revokedUserId != null) {
+    await invalidatePermissionCache(revokedUserId)
+  }
 }
 
 /** 退款失败/关闭：释放发起时预占的退款金额。 */
@@ -506,7 +525,7 @@ export async function fulfillPaymentOrder(
   }
 
   const now = options.paidAt || new Date()
-  return prisma.$transaction(async tx => {
+  const fulfilled = await prisma.$transaction(async tx => {
     // 本地已过期的订单如果微信确认已付款，仍以资金为准补授权。
     const updated = await tx.paymentOrder.updateMany({
       where: { id: orderId, status: { in: ['pending', 'closed'] } },
@@ -534,6 +553,9 @@ export async function fulfillPaymentOrder(
       include: { plan: { include: { permissions: true } } }
     })
   })
+  // 支付成功后权限立即生效（避免权限短缓存让用户看到 403）
+  await invalidatePermissionCache(order.userId)
+  return fulfilled
 }
 
 /**

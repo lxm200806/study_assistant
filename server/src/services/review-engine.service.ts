@@ -147,6 +147,12 @@ export function computeDisplayMastery(reps: number, retrievability: number): num
   return Math.min(5, Math.max(0, Math.round(retrievability * depth * 5)))
 }
 
+/** mastery 是读取时计算的派生值，写入 Prisma 前去掉。 */
+export function fsrsWriteFields<T extends { mastery?: number }>(fields: T): Omit<T, 'mastery'> {
+  const { mastery: _mastery, ...rest } = fields
+  return rest
+}
+
 export function mapAnswerToRating(
   isCorrect: boolean,
   stat: VocabularyStatInput

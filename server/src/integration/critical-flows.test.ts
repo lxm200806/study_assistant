@@ -8,6 +8,7 @@ import { PrismaClient } from '@prisma/client'
 import { generateTotp } from '../utils/totp'
 import { hashPassword } from '../utils/password'
 import { todayKey } from '../utils/date-key'
+import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
 const TEST_BASE_URL = process.env.TEST_DATABASE_URL || process.env.DATABASE_URL || ''
 const DB_TESTS_ENABLED =
@@ -95,6 +96,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     bookCode = `it-book-${stamp}`
     const book = await prisma.book.create({
       data: {
+        id: bookContentId(bookCode),
         name: `集成测试词书 ${stamp}`,
         code: bookCode,
         level: 'test',
@@ -108,6 +110,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       ['apple', 'banana', 'cherry'].map((word, index) =>
         prisma.vocabulary.create({
           data: {
+            id: vocabularyContentId(`${word}-${stamp}`),
             word: `${word}-${stamp}`,
             meaning: `${word} 的测试释义 ${index + 1}`
           }
@@ -119,8 +122,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         bookId: book.id,
         wordId: word.id,
         sortOrder: index,
-        meaning: word.meaning,
-        exampleSentences: []
+        meaning: word.meaning
       }))
     })
 
@@ -151,15 +153,25 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     }
   }, 60_000)
 
+  async function registerAccount(username: string, password = 'TestPass123!') {
+    const phone = `138${String(Math.floor(Math.random() * 1e8)).padStart(8, '0')}`
+    const sent = await api.post('/api/auth/sms/send').send({ phone })
+    expect(sent.status).toBe(200)
+    return api.post('/api/auth/register').send({
+      username,
+      password,
+      phone,
+      code: sent.body.data.debugCode
+    })
+  }
+
   function authed(req: request.Test) {
     return req.set('Authorization', `Bearer ${accessToken}`)
   }
 
   it('registers, logs in and refreshes tokens', async () => {
     const username = `it_user_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
     expect(registered.body.accessToken).toBeTruthy()
     expect(registered.body.refreshToken).toBeTruthy()
@@ -258,6 +270,37 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       where: { learnerId_bookId: { learnerId, bookId } }
     })
     expect(progress?.practicedWordIds).toEqual(expect.arrayContaining(sessionWordIds))
+
+    // 第一次答对建立 60 基础分，并同步到词级综合分缓存。
+    const scoreStat = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: sessionWordIds[0],
+          type: 'reading'
+        }
+      }
+    })
+    expect(scoreStat?.score).toBe(60)
+    expect(scoreStat?.scoreSuccesses).toBe(1)
+
+    const wordScore = await prisma.wordScore.findUnique({
+      where: { learnerId_wordId: { learnerId, wordId: sessionWordIds[0] } }
+    })
+    expect(wordScore?.score).toBe(60)
+    expect(wordScore?.practiced).toBe(true)
+    expect(wordScore?.todayScore).toBe(60)
+
+    const scores = await authed(api.get('/api/vocab/scores'))
+    expect(scores.status).toBe(200)
+    expect(scores.body.data.summary.totalScore).toBe(60)
+    expect(scores.body.data.summary.practicedWords).toBe(1)
+    expect(scores.body.data.summary.todayWords).toBe(1)
+    expect(scores.body.data.words[0]).toMatchObject({
+      wordId: sessionWordIds[0],
+      score: 60,
+      label: '了解'
+    })
   })
 
   it('runs the fast screening queue and answer flow', async () => {
@@ -268,7 +311,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(queue.status).toBe(200)
     const words = queue.body.data.words as Array<{ id: string }>
-    expect(words.length).toBeGreaterThan(0)
+    expect(words.length).toBeGreaterThan(1)
     // Already practiced in reading, so screening must skip it.
     expect(words.every(word => word.id !== sessionWordIds[0])).toBe(true)
 
@@ -289,8 +332,8 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(mark?.skipMastered).toBe(false)
     expect(mark?.inWrongBook).toBe(false)
 
-    // 筛选已落过一次 FSRS：当天聚合行直接标记已结算；
-    // Hard/Again 仍留在智能队列里当天补救。
+    // 先错后对：分数按 Hard 记 60，调度走大约一天后的 Good。
+    // 当天可以再出现，但不强制；一次选对的词到期前不进智能推荐。
     const screenDaily = await prisma.dailyWordReview.findUnique({
       where: {
         learnerId_wordId_skill_date: {
@@ -302,7 +345,35 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       }
     })
     expect(screenDaily?.settledAt).not.toBeNull()
-    expect(screenDaily?.lastCorrect).toBe(false)
+    expect(screenDaily?.firstTryCorrect).toBe(false)
+    expect(screenDaily?.lastCorrect).toBe(true)
+    // 筛选按 Hard 立即落分，且不会再被每日结算重复计分。
+    expect(screenDaily?.scoreSettledAt).not.toBeNull()
+
+    const screenScoreStat = await prisma.vocabularyStat.findUnique({
+      where: {
+        learnerId_wordId_type: {
+          learnerId,
+          wordId: words[0].id,
+          type: 'reading'
+        }
+      }
+    })
+    expect(screenScoreStat?.score).toBe(60)
+    expect(screenScoreStat?.scoreSuccesses).toBe(1)
+    expect(screenScoreStat?.due).not.toBeNull()
+    expect((screenScoreStat?.due?.getTime() ?? 0) - Date.now()).toBeGreaterThan(60 * 60 * 1000)
+
+    const clean = await authed(api.post('/api/screening/answer')).send({
+      bookCode,
+      wordId: words[1].id,
+      skill: 'reading',
+      firstTryCorrect: true,
+      eventuallyCorrect: true
+    })
+    expect(clean.status).toBe(200)
+    expect(clean.body.data.grade).toBe('good')
+    expect(clean.body.data.skipMastered).toBe(false)
 
     const smartAfterScreen = await authed(
       api.get(`/api/books/${bookCode}/session`).query({
@@ -312,9 +383,9 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       })
     )
     expect(smartAfterScreen.status).toBe(200)
-    expect(
-      (smartAfterScreen.body.data.words as Array<{ id: string }>).map(word => word.id)
-    ).toContain(words[0].id)
+    const smartIds = (smartAfterScreen.body.data.words as Array<{ id: string }>).map(word => word.id)
+    expect(smartIds).toContain(words[0].id)
+    expect(smartIds).not.toContain(words[1].id)
 
     const typingQueue = await authed(api.get('/api/screening/queue')).query({
       bookCode,
@@ -330,6 +401,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const reviewBookCode = `it-daily-${stamp}`
     const reviewBook = await prisma.book.create({
       data: {
+        id: bookContentId(reviewBookCode),
         name: `每日聚合测试书 ${stamp}`,
         code: reviewBookCode,
         level: 'test',
@@ -341,6 +413,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       ['alpha', 'bravo', 'charlie', 'delta'].map((word, index) =>
         prisma.vocabulary.create({
           data: {
+            id: vocabularyContentId(`${word}-${stamp}`),
             word: `${word}-${stamp}`,
             meaning: `${word} 的每日聚合释义 ${index + 1}`
           }
@@ -352,8 +425,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         bookId: reviewBook.id,
         wordId: word.id,
         sortOrder: index,
-        meaning: word.meaning,
-        exampleSentences: []
+        meaning: word.meaning
       }))
     })
 
@@ -365,7 +437,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         type: 'reading',
         practiceCount: 3,
         correctCount: 3,
-        mastery: 3,
         due: yesterday,
         stability: 1,
         difficulty: 5,
@@ -448,7 +519,14 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(statAfter?.reps).toBe(3)
 
     const settledRow = await prisma.dailyWordReview.findUnique({
-      where: { id: dailyRow!.id }
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: dailyRow!.learnerId,
+          wordId: dailyRow!.wordId,
+          skill: dailyRow!.skill,
+          date: dailyRow!.date
+        }
+      }
     })
     expect(settledRow?.settledAt).not.toBeNull()
 
@@ -519,7 +597,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         mode: 'follow',
         practiceCount: 2,
         correctCount: 2,
-        mastery: 2,
         due: yesterday,
         stability: 1,
         difficulty: 5,
@@ -589,29 +666,6 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(typingLater?.reps).toBe(2)
   })
 
-  it('runs the quiz flow', async () => {
-    const quiz = await authed(api.get('/api/training/quiz/words')).query({
-      bookCode,
-      count: 2
-    })
-    expect(quiz.status).toBe(200)
-    const words = quiz.body.data as Array<{ id: string }>
-    expect(words.length).toBeGreaterThan(0)
-
-    const answers = words.map((word, index) => ({
-      wordId: word.id,
-      isCorrect: index === 0
-    }))
-    const submitted = await authed(api.post('/api/training/quiz/submit')).send({
-      bookCode,
-      items: answers
-    })
-    expect(submitted.status).toBe(200)
-    expect(submitted.body.data.total).toBe(words.length)
-    expect(submitted.body.data.correct).toBe(1)
-    expect(submitted.body.data.accuracy).toBe(Math.round((1 / words.length) * 100))
-  })
-
   it('creates a Chinese course through the API and runs today/review', async () => {
     const created = await authed(api.post('/api/chinese/courses')).send({
       name: '集成测试语文课',
@@ -679,22 +733,18 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(mark?.favorite).toBe(true)
 
-    const created = await authed(api.post('/api/typing/lists')).send({
+    // 用户自建词单已移除，接口不再存在。
+    const listCreate = await authed(api.post('/api/typing/lists')).send({
       name: '集成测试词表',
       text: 'zebra yellow'
     })
-    expect(created.status).toBe(201)
-    const listId = created.body.data.id
+    expect(listCreate.status).toBe(404)
 
     const lists = await authed(api.get('/api/typing/lists'))
-    expect(lists.status).toBe(200)
-    expect(lists.body.data.some((item: { id: string }) => item.id === listId)).toBe(true)
-
-    const deleted = await authed(api.delete(`/api/typing/lists/${listId}`))
-    expect(deleted.status).toBe(200)
+    expect(lists.status).toBe(404)
   })
 
-  it('runs the typing activity, history, session and article flow', async () => {
+  it('runs the typing activity, history, session and built-in article flow', async () => {
     const today = new Date().toISOString().slice(0, 10)
 
     const activity = await authed(api.post('/api/typing/activity')).send({ count: 1 })
@@ -718,33 +768,50 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(history.status).toBe(200)
 
-    const created = await authed(api.post('/api/typing/articles')).send({
-      title: '集成测试短文',
-      body: 'This is a test sentence.',
-      translation: ''
-    })
-    expect(created.status).toBe(201)
-    const articleId = String(created.body.data.id)
-
+    // 用户自建文章已移除：只保留内置短文列表、练习与复习。
     const articles = await authed(api.get('/api/typing/articles'))
     expect(articles.status).toBe(200)
-    expect(articles.body.data.some((item: { id: string }) => item.id === articleId)).toBe(true)
+    expect(articles.body.data.length).toBeGreaterThan(0)
+    expect(articles.body.data.every((item: { builtin?: boolean }) => item.builtin === true)).toBe(true)
+    const articleId = String(articles.body.data[0].id)
 
     const due = await authed(api.get('/api/typing/articles/due')).query({ count: 10 })
     expect(due.status).toBe(200)
 
-    const article = await authed(api.get(`/api/typing/articles/${articleId}`))
+    const article = await authed(api.get(`/api/typing/articles/${encodeURIComponent(articleId)}`))
     expect(article.status).toBe(200)
-    expect(article.body.data.body).toContain('test sentence')
+    expect(String(article.body.data.body).length).toBeGreaterThan(0)
 
-    const preview = await authed(api.post(`/api/typing/articles/${articleId}/preview`)).send({
+    const sentence = article.body.data.sentences[0]
+    const answeredArticle = await authed(api.post('/api/typing/articles/answer')).send({
+      articleKey: sentence.articleKey,
+      sentenceIndex: sentence.index,
+      isCorrect: true,
+      linear: true
+    })
+    expect(answeredArticle.status).toBe(200)
+
+    const createArticle = await authed(api.post('/api/typing/articles')).send({
+      title: '集成测试短文',
       body: 'This is a test sentence.',
       translation: ''
     })
-    expect(preview.status).toBe(200)
+    expect(createArticle.status).toBe(404)
 
-    const removed = await authed(api.delete(`/api/typing/articles/${articleId}`))
-    expect(removed.status).toBe(200)
+    const updateArticle = await authed(
+      api.put(`/api/typing/articles/${encodeURIComponent(articleId)}`)
+    ).send({ body: 'Changed sentence.', translation: '' })
+    expect(updateArticle.status).toBe(404)
+
+    const preview = await authed(
+      api.post(`/api/typing/articles/${encodeURIComponent(articleId)}/preview`)
+    ).send({ body: 'Changed sentence.', translation: '' })
+    expect(preview.status).toBe(404)
+
+    const removed = await authed(
+      api.delete(`/api/typing/articles/${encodeURIComponent(articleId)}`)
+    )
+    expect(removed.status).toBe(404)
   })
 
   it('runs the chat send, history, quota and SSE stream flow', async () => {
@@ -816,6 +883,61 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(progress.status).toBe(200)
   })
 
+  it('stores book preferences per learner', async () => {
+    const initial = await authed(api.get('/api/books/preferences'))
+    expect(initial.status).toBe(200)
+    expect(initial.body.data).toEqual({ activeBookCode: '', unitBookCode: '' })
+
+    const activeOnly = await authed(api.put('/api/books/preferences')).send({
+      activeBookCode: bookCode
+    })
+    expect(activeOnly.status).toBe(200)
+    expect(activeOnly.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const withUnit = await authed(api.put('/api/books/preferences')).send({
+      unitBookCode: bookCode
+    })
+    expect(withUnit.status).toBe(200)
+    expect(withUnit.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: bookCode })
+
+    const clearedUnit = await authed(api.put('/api/books/preferences')).send({
+      unitBookCode: ''
+    })
+    expect(clearedUnit.status).toBe(200)
+    expect(clearedUnit.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const invalidCode = await authed(api.put('/api/books/preferences')).send({
+      activeBookCode: 'not-a-real-book'
+    })
+    expect(invalidCode.status).toBe(400)
+    expect(invalidCode.body.code).toBe('INVALID_REQUEST')
+
+    const emptyBody = await authed(api.put('/api/books/preferences')).send({})
+    expect(emptyBody.status).toBe(400)
+
+    const noAuth = await api.get('/api/books/preferences')
+    expect(noAuth.status).toBe(401)
+
+    const created = await authed(api.post('/api/auth/students')).send({ name: '偏好隔离学生' })
+    expect(created.status).toBe(201)
+    const otherLearnerId = String(created.body.learner.id)
+    const activated = await authed(api.put('/api/auth/students/active')).send({
+      studentId: otherLearnerId
+    })
+    expect(activated.status).toBe(200)
+    const otherLearnerPrefs = await authed(api.get('/api/books/preferences'))
+    expect(otherLearnerPrefs.status).toBe(200)
+    expect(otherLearnerPrefs.body.data).toEqual({ activeBookCode: '', unitBookCode: '' })
+    await authed(api.put('/api/auth/students/active')).send({ studentId: learnerId })
+
+    const restored = await authed(api.get('/api/books/preferences'))
+    expect(restored.status).toBe(200)
+    expect(restored.body.data).toEqual({ activeBookCode: bookCode, unitBookCode: '' })
+
+    const archived = await authed(api.delete(`/api/auth/students/${otherLearnerId}`))
+    expect(archived.status).toBe(200)
+  })
+
   it('creates, renames and archives a student', async () => {
     const created = await authed(api.post('/api/auth/students')).send({ name: '第二个学生' })
     expect(created.status).toBe(201)
@@ -879,10 +1001,12 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const missingBook = await authed(api.get('/api/books/not-a-real-book'))
     expect(missingBook.status).toBe(404)
 
+    const lockedCode = `locked-${Date.now()}`
     const locked = await prisma.book.create({
       data: {
+        id: bookContentId(lockedCode),
         name: `锁定测试书 ${Date.now()}`,
-        code: `locked-${Date.now()}`,
+        code: lockedCode,
         level: 'test',
         wordCount: 1,
         isFree: false
@@ -892,9 +1016,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(lockedSession.status).toBe(403)
 
     const username = `no_learner_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     const noLearner = await api
       .get(`/api/books/${bookCode}/session`)
       .set('Authorization', `Bearer ${registered.body.accessToken}`)
@@ -914,8 +1036,13 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(v1Books.status).toBe(200)
     expect(v1Books.body.success).toBe(true)
 
+    const idemWord = `idem-${Date.now()}`
     const word = await prisma.vocabulary.create({
-      data: { word: `idem-${Date.now()}`, meaning: '幂等测试' }
+      data: {
+        id: vocabularyContentId(idemWord),
+        word: idemWord,
+        meaning: '幂等测试'
+      }
     })
     const key = `idem-${Date.now()}`
     const body = { wordId: word.id, type: 'reading', isCorrect: true }
@@ -940,9 +1067,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
   it('rotates refresh tokens and revokes device sessions', async () => {
     const username = `session_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
 
     const rotated = await api.post('/api/auth/refresh').send({
@@ -1108,9 +1233,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
   it('exports and deletes an account', async () => {
     const username = `delete_${Date.now()}`
-    const registered = await api
-      .post('/api/auth/register')
-      .send({ username, password: 'TestPass123!' })
+    const registered = await registerAccount(username)
     expect(registered.status).toBe(201)
     const token = registered.body.accessToken as string
 
@@ -1201,10 +1324,11 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
   })
 
   it('adds AI credits when purchasing a credit pack', async () => {
-    await prisma.membershipPlan.update({
-      where: { code: 'ai_voice_pack_small' },
-      data: { active: true }
+    // 走管理端接口激活，顺带验证套餐列表缓存失效
+    const activated = await authed(api.patch('/api/admin/plans/ai_voice_pack_small')).send({
+      active: true
     })
+    expect(activated.status).toBe(200)
     const plans = await api.get('/api/billing/plans')
     const pack = plans.body.data.find(
       (plan: { code: string }) => plan.code === 'ai_voice_pack_small'

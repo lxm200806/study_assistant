@@ -22,7 +22,9 @@ import {
   profileVoiceFor
 } from './audio-assets'
 
-const DEFAULT_CACHE_DIR = path.join(__dirname, '../../data/tts-cache')
+import { ENGLISH_ARTIFACTS } from '../data/paths'
+
+const DEFAULT_CACHE_DIR = path.join(ENGLISH_ARTIFACTS, 'tts-cache')
 const DEFAULT_MAX_CACHE_FILES = 3000
 const PRUNE_EVERY_WRITES = 25
 

@@ -1,3 +1,5 @@
+import type { WordPronunciation, WordSyllables } from '../data/vocabulary/enrichment'
+
 export type WordType = 'listening' | 'speaking' | 'reading' | 'writing'
 
 export interface LoginDto {
@@ -9,12 +11,16 @@ export interface LoginDto {
 export interface RegisterDto {
   username: string
   password: string
+  phone: string
+  code: string
 }
 
 export interface PracticeDto {
   wordId: string
   type: WordType
   isCorrect: boolean
+  /** 认读学习阶段自评。不传则按原来的当天去重。 */
+  familiar?: boolean
 }
 
 export interface ChatMessageDto {
@@ -70,6 +76,10 @@ export interface Vocabulary {
   word: string
   meaning: string
   phonetic: string
+  phoneticUk?: string
+  phoneticUs?: string
+  syllables?: WordSyllables
+  pronunciation?: WordPronunciation
   image?: string
   visual?: boolean
   example?: string
@@ -83,4 +93,8 @@ export interface Vocabulary {
   tags?: string[]
   senseKey?: string
   senseLabel?: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  /** 专有名词/语义类别：month | weekday | language | festival | country | place | brand | ... */
+  wordClass?: string
 }

@@ -1,0 +1,856 @@
+<template>
+  <view :class="['container', isNarrow ? 'is-narrow' : '', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <view v-if="currentBook" class="current-bar">
+      <text class="current-label">{{ target === 'unit' ? '当前课本' : '当前' }}</text>
+      <text class="current-name">{{ currentBook.name }}</text>
+      <text class="current-meta">{{ currentBook.level }} · {{ currentBook.wordCount }} 词</text>
+    </view>
+
+    <scroll-view v-if="isNarrow" class="grade-scroll" scroll-x enable-flex :show-scrollbar="false">
+      <view class="chips chips-line">
+        <text
+          v-for="opt in stageOptions"
+          :key="opt"
+          :class="['chip', stage === opt ? 'on' : '']"
+          @tap="stage = opt"
+        >{{ opt }}</text>
+      </view>
+    </scroll-view>
+
+    <view class="workspace">
+      <scroll-view v-if="isNarrow" class="cat-rail" scroll-y :style="{ height: splitHeight + 'px' }">
+        <view
+          v-for="opt in categoryOptions"
+          :key="opt.key"
+          :class="['cat-item', category === opt.key ? 'on' : '']"
+          @tap="category = opt.key"
+        >
+          <text class="cat-text">{{ opt.label }}</text>
+        </view>
+      </scroll-view>
+
+      <view class="workspace-main">
+        <view v-if="!isNarrow" class="filters">
+          <view class="filter-row">
+            <text class="filter-label">分类</text>
+            <view class="chips">
+              <text
+                v-for="opt in categoryOptions"
+                :key="opt.key"
+                :class="['chip', category === opt.key ? 'on' : '']"
+                @tap="category = opt.key"
+              >{{ opt.label }}</text>
+            </view>
+          </view>
+          <view class="filter-row">
+            <text class="filter-label">学段</text>
+            <view class="chips">
+              <text
+                v-for="opt in stageOptions"
+                :key="opt"
+                :class="['chip', stage === opt ? 'on' : '']"
+                @tap="stage = opt"
+              >{{ opt }}</text>
+            </view>
+          </view>
+        </view>
+
+        <scroll-view
+          class="book-pane"
+          :scroll-y="isNarrow"
+          :style="isNarrow ? { height: bookScrollHeight + 'px' } : {}"
+        >
+    <view v-if="bookGroups.length === 0" class="empty">没有匹配的词书</view>
+    <view v-for="group in bookGroups" :key="group.key" class="group">
+      <text v-if="!isNarrow || category === '全部'" class="group-title">{{ group.title }}</text>
+      <view class="books-grid">
+        <view
+          v-for="book in group.books"
+          :key="book.id"
+          :class="['book-card', isSelected(book.code) ? 'selected' : '', isLocked(book) ? 'locked' : '']"
+          @tap="selectBook(book)"
+        >
+          <view class="book-top">
+            <text class="book-name">{{ book.name }}</text>
+            <text v-if="isSelected(book.code)" class="badge on">✓</text>
+            <text v-else-if="isLocked(book)" class="badge lock">锁</text>
+          </view>
+          <text class="book-level">{{ book.level }}</text>
+          <text class="book-count">{{ book.wordCount }} 词</text>
+          <text class="book-desc">{{ book.description }}</text>
+          <view class="book-actions" @tap.stop>
+            <text class="map-link" @tap="openUnits(book)">单元</text>
+          </view>
+        </view>
+      </view>
+    </view>
+          <view v-if="isNarrow" class="section section-narrow">
+            <text class="section-title">解释方式</text>
+            <view class="options-group">
+              <view
+                :class="['option-item', vocabStore.meaningType === 'chinese' ? 'selected' : '']"
+                @tap="setMeaningType('chinese')"
+              >
+                <text class="option-label">中文解释</text>
+                <text v-if="vocabStore.meaningType === 'chinese'" class="check-mark">✓</text>
+              </view>
+              <view
+                :class="['option-item', vocabStore.meaningType === 'english' ? 'selected' : '']"
+                @tap="setMeaningType('english')"
+              >
+                <text class="option-label">英文解释</text>
+                <text v-if="vocabStore.meaningType === 'english'" class="check-mark">✓</text>
+              </view>
+            </view>
+          </view>
+        </scroll-view>
+      </view>
+    </view>
+
+    <view v-if="!isNarrow" class="section">
+      <text class="section-title">解释方式</text>
+      <view class="options-group">
+        <view
+          :class="['option-item', vocabStore.meaningType === 'chinese' ? 'selected' : '']"
+          @tap="setMeaningType('chinese')"
+        >
+          <text class="option-label">中文解释</text>
+          <text class="option-desc">用中文解释单词含义</text>
+          <text v-if="vocabStore.meaningType === 'chinese'" class="check-mark">✓</text>
+        </view>
+        <view
+          :class="['option-item', vocabStore.meaningType === 'english' ? 'selected' : '']"
+          @tap="setMeaningType('english')"
+        >
+          <text class="option-label">英文解释</text>
+          <text class="option-desc">用英文解释，练英文思维</text>
+          <text v-if="vocabStore.meaningType === 'english'" class="check-mark">✓</text>
+        </view>
+      </view>
+    </view>
+    <StudentNav active="books" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, onUnmounted, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { isBookAccessible } from '@/utils/book-access'
+import type { Book, MeaningType } from '@/types/learning'
+
+interface BookGroup {
+  key: string
+  title: string
+  books: Book[]
+}
+
+const GROUP_DEFS: BookGroup[] = [
+  {
+    key: 'zhiyu',
+    title: '知语主题词汇',
+    books: []
+  },
+  {
+    key: 'pep',
+    title: '人教 PEP',
+    books: []
+  },
+  {
+    key: 'jt',
+    title: '人教精通',
+    books: []
+  },
+  {
+    key: 'mse',
+    title: '剑桥 MSE',
+    books: []
+  },
+  {
+    key: 'cn',
+    title: '课标 · 考纲',
+    books: []
+  },
+  {
+    key: 'kew',
+    title: '高频词 KEW',
+    books: []
+  }
+]
+
+const GROUP_CODES: Record<string, string[]> = {
+  zhiyu: ['zhiyu-a1', 'zhiyu-a2', 'zhiyu-b1', 'zhiyu-b2', 'zhiyu-c1', 'zhiyu-c2'],
+  pep: [
+    'pep-g1a-2024',
+    'pep-g1b-2025',
+    'pep-g2a-2025',
+    'pep-g2b-2026',
+    'pep-g3a-2024',
+    'pep-g3b-2025',
+    'pep-g4a-2025',
+    'pep-g4b-2026',
+    'pep-g5a-2026',
+    'pep-g5b-2027',
+    'pep-g6a-2027',
+    'pep-j7a-2024',
+    'pep-j7b-2025',
+    'pep-j8a-2025',
+    'pep-j8b-2026',
+    'pep-j9a-2026',
+    'pep-j9b-2027',
+    'pep-s-b1',
+    'pep-s-b2',
+    'pep-s-b3',
+    'pep-s-x1',
+    'pep-s-x2',
+    'pep-s-x3',
+    'pep-s-x4'
+  ],
+  jt: [
+    'jt-g1a-2024',
+    'jt-g1b-2025',
+    'jt-g2a-2025',
+    'jt-g2b-2026',
+    'jt-g3a-2024',
+    'jt-g3b-2025',
+    'jt-g4a-2025',
+    'jt-g4b-2026',
+    'jt-g5a-2026',
+    'jt-g6a-2027'
+  ],
+  mse: ['mse-ket', 'mse-pet'],
+  cn: ['zhongkao', 'gaokao', 'cet4', 'cet6'],
+  kew: ['kew1200', 'kew4500', 'kew7200']
+}
+
+const STAGE_ORDER = ['小学', '初中', '高中', '其他']
+
+const NARROW_MAX = 768
+
+type BookTarget = 'practice' | 'unit'
+
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const target = ref<BookTarget>('practice')
+const category = ref('全部')
+const stage = ref('全部')
+const windowWidth = ref(0)
+const windowHeight = ref(0)
+
+function readWindow(): void {
+  try {
+    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number; windowHeight?: number } }
+    const info = uniAny.getWindowInfo?.()
+    const sys = uni.getSystemInfoSync()
+    const width = info?.windowWidth != null ? info.windowWidth : sys.windowWidth
+    const height = info?.windowHeight != null ? info.windowHeight : sys.windowHeight
+    windowWidth.value = Number(width) || 0
+    windowHeight.value = Number(height) || 0
+  } catch (_) {
+    windowWidth.value = 0
+    windowHeight.value = 0
+  }
+}
+
+readWindow()
+
+const isNarrow = computed(() => windowWidth.value > 0 && windowWidth.value < NARROW_MAX)
+const splitHeight = computed(() => {
+  const height = windowHeight.value > 0 ? windowHeight.value : 640
+  return Math.max(220, height - 196)
+})
+const bookScrollHeight = computed(() => splitHeight.value)
+
+const categoryOptions = computed(() => {
+  const options: Array<{ key: string; label: string }> = [{ key: '全部', label: '全部' }]
+  for (let i = 0; i < GROUP_DEFS.length; i++) {
+    options.push({ key: GROUP_DEFS[i].key, label: GROUP_DEFS[i].title })
+  }
+  return options
+})
+const stageOptions = computed(() => ['全部', ...STAGE_ORDER])
+/** 课本词书未单独选择时，默认跟刷词词书一致 */
+function selectedCode(): string {
+  if (target.value === 'unit') {
+    return vocabStore.unitBookCode.length > 0 ? vocabStore.unitBookCode : vocabStore.currentBookCode
+  }
+  return vocabStore.currentBookCode
+}
+const currentBook = computed(() => {
+  if (target.value === 'unit') {
+    const code = selectedCode()
+    if (code.length === 0) return null
+    return vocabStore.books.find((item: Book) => item.code === code) ?? null
+  }
+  return vocabStore.getCurrentBook
+})
+
+function stageOf(book: Book): string {
+  const level = book.level || ''
+  const code = book.code || ''
+  if (/^小学/.test(level) || /^(pep-g|jt-g)/.test(code)) return '小学'
+  if (/^初中/.test(level) || /^pep-j/.test(code)) return '初中'
+  if (/^高中/.test(level) || /^pep-s-/.test(code)) return '高中'
+  return '其他'
+}
+
+function matchBook(book: Book): boolean {
+  if (stage.value !== '全部' && stageOf(book) !== stage.value) return false
+  return true
+}
+
+const bookGroups = computed<BookGroup[]>(() => {
+  const allBooks = vocabStore.books
+  const groups: BookGroup[] = []
+  const usedCodes: string[] = []
+  const defs = category.value === '全部' ? GROUP_DEFS : GROUP_DEFS.filter((def: BookGroup) => def.key === category.value)
+
+  for (let i = 0; i < defs.length; i++) {
+    const def = defs[i]
+    const codes = GROUP_CODES[def.key] ?? []
+    const matched: Book[] = []
+    for (let j = 0; j < codes.length; j++) {
+      for (let k = 0; k < allBooks.length; k++) {
+        if (allBooks[k].code === codes[j] && matchBook(allBooks[k])) {
+          matched.push(allBooks[k])
+          usedCodes.push(allBooks[k].code)
+          break
+        }
+      }
+    }
+    if (matched.length > 0) groups.push({ key: def.key, title: def.title, books: matched })
+  }
+
+  if (category.value === '全部') {
+    const rest: Book[] = []
+    for (let i = 0; i < allBooks.length; i++) {
+      const book = allBooks[i]
+      if (usedCodes.indexOf(book.code) < 0 && matchBook(book)) rest.push(book)
+    }
+    if (rest.length > 0) groups.push({ key: 'other', title: '其他', books: rest })
+  }
+  return groups
+})
+
+function isSelected(code: string): boolean {
+  return selectedCode() === code
+}
+
+function openUnits(book: Book): void {
+  if (isLocked(book)) {
+    showLockedModal(book)
+    return
+  }
+  uni.navigateTo({ url: `/pages/books/book-units?code=${encodeURIComponent(book.code)}` })
+}
+
+function isLocked(book: Book): boolean {
+  return !isBookAccessible(book.code, book.isFree)
+}
+
+function showLockedModal(book: Book): void {
+  uni.showModal({
+    title: '词书未解锁',
+    content: `「${book.name}」需要会员。免费用户可使用 KET / PEP 等免费词书。`,
+    confirmText: '了解会员',
+    cancelText: '取消',
+    success: (modal: any) => {
+      if (modal.confirm) uni.navigateTo({ url: '/pages/membership/membership' })
+    }
+  })
+}
+
+function selectBook(book: Book): void {
+  if (isLocked(book)) {
+    showLockedModal(book)
+    return
+  }
+  const isUnit = target.value === 'unit'
+  const selected = selectedCode()
+  if (book.code === selected) {
+    if (isUnit && vocabStore.unitBookCode.length === 0) {
+      vocabStore.setUnitBook(book.code)
+      uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
+      setTimeout(() => {
+        uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }) })
+      }, 400)
+    }
+    return
+  }
+  const previous = currentBook.value
+  const previousName = previous != null ? previous.name : (isUnit ? '当前课本词书' : '当前词书')
+  uni.showModal({
+    title: isUnit ? '切换课本词书？' : '切换词汇练习词书？',
+    content: `从「${previousName}」改为「${book.name}」？`,
+    confirmText: '确认',
+    cancelText: '取消',
+    success: (modal: any) => {
+      if (!modal.confirm) return
+      if (isUnit) vocabStore.setUnitBook(book.code)
+      else vocabStore.setCurrentBook(book.code)
+      uni.showToast({ title: `已选择 ${book.name}`, icon: 'success' })
+      setTimeout(() => {
+        uni.navigateBack({ fail: () => uni.reLaunch({ url: '/pages/vocabulary-practice/index' }) })
+      }, 400)
+    }
+  })
+}
+
+function setMeaningType(type: MeaningType): void {
+  vocabStore.setMeaningType(type)
+  uni.showToast({
+    title: type === 'chinese' ? '已切换为中文解释' : '已切换为英文解释',
+    icon: 'none'
+  })
+}
+
+onLoad((query: any) => {
+  const raw = String(query?.target || '').trim()
+  target.value = raw === 'unit' ? 'unit' : 'practice'
+})
+
+onMounted(() => {
+  readWindow()
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', readWindow)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('resize', readWindow)
+  }
+})
+
+onShow(async () => {
+  readWindow()
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (userStore.isChinese) {
+    uni.showToast({ title: '词书页暂只支持英语', icon: 'none' })
+  }
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
+  const code = vocabStore.currentBookCode
+  const current = vocabStore.getCurrentBook
+  if (current != null && !isBookAccessible(code, current.isFree)) {
+    vocabStore.setCurrentBook('mse-ket')
+    uni.showToast({ title: '当前词书未解锁，已切回 KET', icon: 'none' })
+  }
+  const unitCode = vocabStore.unitBookCode
+  if (unitCode.length > 0) {
+    const unitBook = vocabStore.getUnitBook
+    if (unitBook != null && !isBookAccessible(unitCode, unitBook.isFree)) {
+      vocabStore.setUnitBook('')
+      uni.showToast({ title: '课本词书未解锁，已恢复跟刷词词书一致', icon: 'none' })
+    }
+  }
+})
+</script>
+
+<style>
+.container {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  padding: 16px 16px 40px;
+  box-sizing: border-box;
+}
+
+.current-bar {
+  background-color: var(--appx-accent, #0f6e6a);
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+}
+
+.current-label {
+  font-size: 12px;
+  color: #d9ece8;
+  margin-right: 8px;
+}
+
+.current-name {
+  font-size: 19px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-right: 10px;
+}
+
+.current-meta {
+  font-size: 12px;
+  color: #d9ece8;
+}
+
+.filters {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.filter-label {
+  width: 36px;
+  padding-top: 6px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.chip {
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: var(--appx-surface-2, #ffffff);
+  color: #555555;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.chip.on {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  border-color: var(--appx-accent, #0f6e6a);
+  font-weight: bold;
+}
+
+.empty {
+  padding: 30px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.group {
+  margin-bottom: 18px;
+}
+
+.group-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-text-2, #6d645b);
+  margin: 0 2px 10px;
+}
+
+.books-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  width: 50%;
+  box-sizing: border-box;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.book-card:nth-child(odd) {
+  margin-right: 10px;
+  width: calc(50% - 5px);
+}
+
+.book-card:nth-child(even) {
+  width: calc(50% - 5px);
+}
+
+.book-card.selected {
+  border-color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.book-card.locked {
+  opacity: 0.65;
+}
+
+.book-top {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+
+.book-name {
+  flex: 1;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+  line-height: 1.3;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  margin-left: 6px;
+}
+
+.badge.on {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.badge.lock {
+  background-color: #f0eee9;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.book-level {
+  display: block;
+  font-size: 12px;
+  color: var(--appx-accent, #0f6e6a);
+  margin-bottom: 3px;
+}
+
+.book-count {
+  display: block;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+  margin-bottom: 6px;
+}
+
+.book-desc {
+  display: block;
+  font-size: 12px;
+  color: #999999;
+  line-height: 1.35;
+  height: 48px;
+  overflow: hidden;
+}
+
+.book-actions {
+  margin-top: 8px;
+}
+
+.map-link {
+  font-size: 12px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.section {
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.section-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+  margin-bottom: 12px;
+}
+
+.options-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.option-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px;
+  background-color: #f8f6f1;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.option-item.selected {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.option-label {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+  margin-right: 8px;
+}
+
+.option-desc {
+  flex: 1;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.check-mark {
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  background-color: var(--appx-accent, #0f6e6a);
+  border-radius: 11px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.workspace {
+  display: flex;
+  flex-direction: column;
+}
+
+.workspace-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.container.is-narrow .workspace-main {
+  width: 0;
+  overflow: hidden;
+}
+
+.container.is-narrow .cat-rail {
+  flex-shrink: 0;
+}
+
+.container.is-narrow .book-pane {
+  width: 100%;
+}
+
+.container.is-narrow .book-name {
+  white-space: normal;
+}
+
+.cat-rail {
+  width: 32%;
+  margin-right: 8px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.cat-item {
+  padding: 8px 6px;
+  margin-bottom: 2px;
+  border-radius: 8px;
+}
+
+.cat-item.on {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.cat-text {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.cat-item.on .cat-text {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.grade-scroll {
+  height: 34px;
+  margin-bottom: 6px;
+  white-space: nowrap;
+}
+
+.chips-line {
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+.chips-line .chip {
+  margin-bottom: 0;
+  margin-right: 6px;
+  padding: 4px 8px;
+}
+
+.container.is-narrow {
+  padding: 8px 8px 0;
+  overflow: hidden;
+}
+
+.container.is-narrow .current-bar {
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+}
+
+.container.is-narrow .current-name {
+  font-size: 15px;
+}
+
+.container.is-narrow .workspace {
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 0;
+}
+
+.container.is-narrow .book-card,
+.container.is-narrow .book-card:nth-child(odd),
+.container.is-narrow .book-card:nth-child(even) {
+  width: 100%;
+  margin-right: 0;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+.container.is-narrow .book-desc {
+  display: none;
+}
+
+.container.is-narrow .book-count {
+  margin-bottom: 0;
+}
+
+.container.is-narrow .group {
+  margin-bottom: 8px;
+}
+
+.container.is-narrow .group-title {
+  margin-bottom: 6px;
+}
+
+.section-narrow {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  padding: 10px;
+}
+
+.section-narrow .section-title {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.section-narrow .option-item {
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+</style>

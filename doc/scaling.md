@@ -8,7 +8,7 @@
 | 幂等键缓存 | `server/src/middleware/idempotency.ts` → `kv.service.ts` | 已支持 Redis，TTL 10 分钟 |
 | ASR 会话 | `server/src/services/asr-session.service.ts` | 仍需粘性会话；Redis 只适合放元数据 |
 | SSE 连接 | `/api/chat/stream` | 负载均衡需支持长连接；避免无状态轮询 |
-| TTS 缓存 | `server/data/tts-cache` | 已提供本地/内存对象存储适配器；生产可接 S3/OSS |
+| TTS 缓存 | `server/data/artifacts/english/tts-cache` | 已提供本地/内存对象存储适配器；生产可接 S3/OSS |
 | 对象存储 | `server/src/services/object-storage.service.ts` | `local` 默认；`memory` 仅测试；S3/OSS 实现同一接口 |
 | 图书列表缓存 | `server/src/services/book.service.ts` | 60 秒 TTL；多实例各自缓存，可接受 |
 | 内容启动同步 | `server/src/bootstrap.ts` | 独立 job：`cd server && npm run content:sync` |
@@ -25,6 +25,6 @@
 ## 当前瓶颈
 
 - 图谱统计在应用内存聚合；当前数据量可接受，出现慢查询后再改 SQL 聚合/物化视图。
-- `GET /api/tts` 会实时合成并落盘；生产建议实现 S3/OSS 适配器并预热。
+- `GET /api/tts` 只返回预渲染资产（302/本地流式/404），不在请求时合成；音频资产需提前批量生成并同步到 NAS/CDN。
 - LLM/TTS/ASR 的外部配额通常比 Express 进程更早成为瓶颈。
-- 包体积暂未做专项拆分；以 `build:h5` 产物体积和首屏指标为准再拆 vendor chunk。
+- 包体积暂未做专项拆分；以 `npm run appx:compile:web` 的产物体积和首屏指标为准再拆。

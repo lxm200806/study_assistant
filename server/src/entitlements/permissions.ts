@@ -6,7 +6,6 @@ export const PERMISSIONS = {
   ENGLISH_WRITING: 'english.writing',
   ENGLISH_TYPING: 'english.typing',
   ENGLISH_ARTICLE: 'english.article',
-  ENGLISH_QUIZ: 'english.quiz',
   ENGLISH_GAMES: 'english.games',
   CHINESE_COURSES: 'chinese.courses',
   CHINESE_DICTATION: 'chinese.dictation',
@@ -91,14 +90,6 @@ export const PERMISSIONS_CATALOG: PermissionDefinition[] = [
     groupKey: 'english.features',
     kind: 'access',
     description: '短文/文章逐句练习'
-  },
-  {
-    key: PERMISSIONS.ENGLISH_QUIZ,
-    name: '英语阶段小测',
-    subject: 'english',
-    groupKey: 'english.features',
-    kind: 'access',
-    description: '阶段测验与结果'
   },
   {
     key: PERMISSIONS.ENGLISH_GAMES,
@@ -245,8 +236,7 @@ const FREE_ENGLISH_PERMISSIONS: PlanPermissionSeed[] = [
   { key: PERMISSIONS.ENGLISH_RECOGNITION },
   { key: PERMISSIONS.ENGLISH_WRITING },
   { key: PERMISSIONS.ENGLISH_TYPING },
-  { key: PERMISSIONS.ENGLISH_ARTICLE },
-  { key: PERMISSIONS.ENGLISH_QUIZ }
+  { key: PERMISSIONS.ENGLISH_ARTICLE }
 ]
 
 const CHINESE_PERMISSIONS: PlanPermissionSeed[] = [
@@ -287,13 +277,13 @@ export const PLAN_SEEDS: PlanSeed[] = [
   },
   {
     code: 'english_core_month',
-    name: '英语全科会员',
+    name: 'VIP月卡',
     kind: 'subscription',
     subject: 'english',
     groupKey: 'english.plan',
-    description: '全部英语词书 + 认读/拼读/文章/测验 + 高级统计',
+    description: '知豆不限，全部词书和功能开放',
     days: 30,
-    priceCents: 2_990,
+    priceCents: 990,
     active: true,
     sortOrder: 10,
     permissions: [
@@ -308,15 +298,36 @@ export const PLAN_SEEDS: PlanSeed[] = [
   },
   {
     code: 'english_core_year',
-    name: '英语全科会员（年卡）',
+    name: 'VIP年卡',
     kind: 'subscription',
     subject: 'english',
     groupKey: 'english.plan',
-    description: '英语全科会员年卡',
+    description: '知豆不限，全部词书和功能开放',
     days: 365,
-    priceCents: 19_900,
+    priceCents: 9_900,
     active: true,
     sortOrder: 11,
+    permissions: [
+      { key: PERMISSIONS.ENGLISH_BOOKS_ALL },
+      ...FREE_ENGLISH_PERMISSIONS,
+      { key: PERMISSIONS.STATS_WEEKLY },
+      { key: PERMISSIONS.STATS_ADVANCED },
+      { key: PERMISSIONS.FAMILY_SEATS, limitValue: 8, period: 'total' },
+      { key: PERMISSIONS.AI_CHAT_TEXT, limitValue: 300, period: 'month' },
+      { key: PERMISSIONS.AI_SPEECH_ASSESS, limitValue: 300, period: 'month' }
+    ]
+  },
+  {
+    code: 'english_core_5y',
+    name: 'VIP五年卡',
+    kind: 'subscription',
+    subject: 'english',
+    groupKey: 'english.plan',
+    description: '知豆不限，全部词书和功能开放',
+    days: 1825,
+    priceCents: 19_900,
+    active: true,
+    sortOrder: 12,
     permissions: [
       { key: PERMISSIONS.ENGLISH_BOOKS_ALL },
       ...FREE_ENGLISH_PERMISSIONS,

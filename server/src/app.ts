@@ -10,6 +10,7 @@ import chatRoutes from './routes/chat.routes'
 import bookRoutes from './routes/book.routes'
 import statsRoutes from './routes/stats.routes'
 import adminRoutes from './routes/admin.routes'
+import opsRoutes from './routes/ops.routes'
 import ttsRoutes from './routes/tts.routes'
 import speechRoutes from './routes/speech.routes'
 import typingRoutes from './routes/typing.routes'
@@ -18,6 +19,7 @@ import chineseRoutes from './chinese/chinese.routes'
 import billingRoutes from './routes/billing.routes'
 import pushRoutes from './routes/push.routes'
 import entitlementRoutes from './routes/entitlement.routes'
+import zhidouRoutes from './routes/zhidou.routes'
 import { errorMiddleware } from './middleware/error'
 import { requestContext } from './middleware/request-context'
 import { accessLog } from './middleware/access-log'
@@ -80,6 +82,7 @@ export function createApp() {
     app.use(`${base}/books`, bookRoutes)
     app.use(`${base}/stats`, statsRoutes)
     app.use(`${base}/admin`, adminRoutes)
+    app.use(`${base}/ops`, opsRoutes)
     app.use(`${base}/tts`, ttsRoutes)
     app.use(`${base}/speech`, speechRoutes)
     app.use(`${base}/typing`, typingRoutes)
@@ -88,6 +91,7 @@ export function createApp() {
     app.use(`${base}/billing`, billingRoutes)
     app.use(`${base}/push`, pushRoutes)
     app.use(`${base}/entitlements`, entitlementRoutes)
+    app.use(`${base}/zhidou`, zhidouRoutes)
   }
   mountApi('/api')
   mountApi('/api/v1')

@@ -2,8 +2,8 @@ import prisma from '../prisma/client'
 import { Prisma } from '@prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
-import { ensureListItems } from './typing-list.service'
 import { getBookByCode } from './book.service'
+import { dropSpellingScoreInTx } from './word-score.service'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
@@ -14,22 +14,22 @@ import {
   contentWords,
   parseHistoryDate,
   pickQueueIds,
-  presentListMeaning,
   recentDateKeys,
   nextWrongBookState,
+  typingDayFlags,
   wordsForWrongBook,
   type LexicalBits,
-  type ListEntry,
   type QueueCandidate,
-  type RejectedToken,
   type TypingMode,
   type TypingSessionInput,
   type TypingSource
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
+import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue } from './smart-queue'
 import {
   getTodayDailyReviews,
+  readAllowRepeat,
   recordDailyReviewAttemptInTx,
   settleDailyReviews
 } from './daily-review.service'
@@ -46,6 +46,10 @@ export interface TypingWord {
   exampleItems?: WordExample[]
   topic?: string
   tags?: string[]
+  senseKey?: string
+  senseLabel?: string
+  display?: string
+  wordClass?: string
   favorite: boolean
   skipMastered: boolean
   inWrongBook: boolean
@@ -60,6 +64,8 @@ export interface TypingWord {
   due?: string | null
   practiced?: boolean
   recentLapse?: boolean
+  /** 拼写分，用来决定跟写 / 闪记 / 默写 / 听写。 */
+  writeScore?: number
 }
 
 interface MarkFlags {
@@ -72,6 +78,15 @@ interface MarkFlags {
 
 function emptyFlags(): MarkFlags {
   return { favorite: false, skipMastered: false, inWrongBook: false, wrongSource: '', wrongStreak: 0 }
+}
+
+async function writeScoreByWord(learnerId: string, wordIds: string[]): Promise<Map<string, number>> {
+  if (wordIds.length === 0) return new Map()
+  const rows = await prisma.wordScore.findMany({
+    where: { learnerId, wordId: { in: wordIds }, practiced: true },
+    select: { wordId: true, writeScore: true }
+  })
+  return new Map(rows.map(row => [row.wordId, row.writeScore]))
 }
 
 function flagsFrom(mark?: {
@@ -139,7 +154,6 @@ function candidateFrom(
 
 interface LexicalSource {
   meaning?: string | null
-  ownerLearnerId?: string | null
   phoneticUk?: string | null
   phoneticUs?: string | null
   synonyms?: string | null
@@ -163,17 +177,13 @@ function toTypingWord(
   formatted: ReturnType<typeof formatWordForClient>,
   flags: MarkFlags,
   word?: LexicalSource | null,
-  item?: Pick<ListEntry, 'gloss' | 'phoneticUk' | 'phoneticUs' | 'synonyms' | 'roots' | 'etymology' | 'phrases'> | null,
-  meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean }
+  meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean; writeScore?: number }
 ): TypingWord {
-  const meaning = presentListMeaning(
-    { meaning: formatted.meaning, ownerLearnerId: word?.ownerLearnerId },
-    item?.gloss || ''
-  )
+  const meaning = formatted.meaning || word?.meaning || ''
   return {
     id: formatted.id,
     word: formatted.word,
-    meaning: meaning.meaning,
+    meaning,
     phonetic: formatted.phonetic,
     englishMeaning: formatted.englishMeaning,
     example: formatted.example,
@@ -181,14 +191,21 @@ function toTypingWord(
     exampleItems: formatted.exampleItems,
     topic: formatted.topic,
     tags: formatted.tags,
-    note: meaning.note,
-    ...mergeLexical(lexicalFrom(word), item || undefined),
+    senseKey: formatted.senseKey,
+    senseLabel: formatted.senseLabel,
+    display: formatted.display,
+    wordClass: formatted.wordClass,
+    ...mergeLexical(lexicalFrom(word), {
+      phoneticUk: formatted.phoneticUk,
+      phoneticUs: formatted.phoneticUs
+    }),
     ...flags,
     ...(meta
       ? {
           due: meta.due ? meta.due.toISOString() : null,
           practiced: meta.practiced ?? false,
-          recentLapse: meta.recentLapse ?? false
+          recentLapse: meta.recentLapse ?? false,
+          writeScore: meta.writeScore ?? 0
         }
       : {})
   }
@@ -261,7 +278,6 @@ export async function getTypingQueue(
     bookCode?: string
     source: TypingSource
     count: number
-    listId?: string
     mode: TypingMode
     includeMastered?: boolean
     allBooks?: boolean
@@ -308,9 +324,12 @@ export async function getTypingQueue(
     let ids: string[]
     if (source === 'smart') {
       const dailyRows = await getTodayDailyReviews(learnerId, wordIds, 'typing', new Date(now))
+      const dayFlags = new Map(
+        dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
+      )
       const eligible = book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered)
       const remedialLinks = dailyRows
-        .filter(row => !row.lastCorrect)
+        .filter(row => dayFlags.get(row.wordId)?.must)
         .map(row => linkById.get(row.wordId))
         .filter((link): link is (typeof book.vocabulary)[number] => !!link)
         .filter(link => !markById.get(link.wordId)?.skipMastered)
@@ -318,7 +337,7 @@ export async function getTypingQueue(
         .slice(0, count)
       const remedialIds = new Set(remedialLinks.map(link => link.wordId))
       const finishedIds = new Set(
-        dailyRows.filter(row => row.lastCorrect).map(row => row.wordId)
+        dailyRows.filter(row => dayFlags.get(row.wordId)?.exclude).map(row => row.wordId)
       )
       const remaining = Math.max(0, count - remedialLinks.length)
       const picked = remaining
@@ -347,7 +366,7 @@ export async function getTypingQueue(
                           : 0,
                   isNew: !candidate.practiced,
                   due: candidate.dueMs != null,
-                  weak: candidate.recentLapse,
+                  weak: candidate.recentLapse || !!dayFlags.get(link.wordId)?.weak,
                   recentWrong: candidate.inWrongBook,
                   lapses: 0
                 }
@@ -360,52 +379,18 @@ export async function getTypingQueue(
       ids = pickQueueIds(candidates, source, count)
     }
 
+    const writeScores = await writeScoreByWord(learnerId, ids)
     const words = ids.map(id => {
       const link = linkById.get(id)!
       const stat = statById.get(id)
-      return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, null, {
+      return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
-        recentLapse: !!stat?.recentLapse
+        recentLapse: !!stat?.recentLapse,
+        writeScore: writeScores.get(id) ?? 0
       })
     })
-    return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] as RejectedToken[] }
-  }
-
-  if (source === 'list') {
-    if (!options.listId) throw new Error('LIST_REQUIRED')
-    const list = await prisma.practiceList.findFirst({
-      where: { id: options.listId, learnerId }
-    })
-    if (!list) throw new Error('NOT_FOUND')
-    const materialized = await ensureListItems(learnerId, list.id, list.source)
-    const ids = materialized.items.map(item => item.wordId)
-    const marks = ids.length
-      ? await prisma.learnerWordMark.findMany({ where: { learnerId, wordId: { in: ids } } })
-      : []
-    const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
-    const overlays = await overlayFromBook(bookCode, ids)
-    const candidates = materialized.items.map((item, index) =>
-      candidateFrom(item.wordId, index, undefined, markById.get(item.wordId) || emptyFlags(), Date.now())
-    )
-    const picked = pickQueueIds(candidates, 'list', count, { listIds: ids })
-    const itemById = new Map(materialized.items.map(item => [item.wordId, item]))
-    const words = picked.map(id => {
-      const item = itemById.get(id)!
-      const overlay = overlays.get(id)
-      const base = overlay || formatWordForClient(item.word)
-      const lexicalWord = overlay ? { ...item.word, ownerLearnerId: null } : item.word
-      return toTypingWord(base, markById.get(id) || emptyFlags(), lexicalWord, item)
-    })
-    return {
-      source,
-      mode,
-      scopedToBook: false,
-      bookCode: bookCode || null,
-      words,
-      missing: materialized.rejected.map(item => item.token),
-      rejected: materialized.rejected
-    }
+    return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] }
   }
 
   let scopedWordIds: Set<string> | undefined
@@ -436,16 +421,18 @@ export async function getTypingQueue(
     candidateFrom(mark.wordId, index, statById.get(mark.wordId), flagsFrom(mark), now)
   )
   const picked = new Set(pickQueueIds(candidates, source, count, { includeMastered: options.includeMastered }))
+  const writeScores = await writeScoreByWord(learnerId, ids)
   const words = marks
     .filter(mark => picked.has(mark.wordId))
     .map(mark => {
       const overlay = overlays.get(mark.wordId)
       const base = overlay || formatWordForClient(mark.word)
       const stat = statById.get(mark.wordId)
-      return toTypingWord(base, flagsFrom(mark), mark.word, null, {
+      return toTypingWord(base, flagsFrom(mark), mark.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
-        recentLapse: !!stat?.recentLapse
+        recentLapse: !!stat?.recentLapse,
+        writeScore: writeScores.get(mark.wordId) ?? 0
       })
     })
   return {
@@ -455,7 +442,7 @@ export async function getTypingQueue(
     bookCode: bookCode || null,
     words,
     missing: [] as string[],
-    rejected: [] as RejectedToken[]
+    rejected: []
   }
 }
 
@@ -510,6 +497,10 @@ export async function submitTypingAnswer(
       wrongStreak: wrongState.wrongStreak
     })
 
+    if (mode === 'self' && !isCorrect) {
+      await dropSpellingScoreInTx(tx, learnerId, wordId)
+    }
+
     // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
     // 当天已经结算过（例如快速筛选）也不再改 FSRS。
     if (daily.wasReview || daily.settledAt) {
@@ -538,20 +529,21 @@ export async function submitTypingAnswer(
           : { practiceCount: 0, correctCount: 0 },
       isCorrect
     )
+    const schedule = fsrsWriteFields(review)
     if (existingStat) {
       await tx.typingModeStat.update({
-        where: { id: existingStat.id },
-        data: review
+        where: { learnerId_wordId_mode: { learnerId, wordId, mode } },
+        data: schedule
       })
     } else {
       await tx.typingModeStat.create({
-        data: { learnerId, wordId, mode, ...review }
+        data: { learnerId, wordId, mode, ...schedule }
       })
     }
     // 跟写、自测只记在拼读方式里。默写和听写同时把同一份调度写入「会写」统计，
     // 只镜像拼读算出的下次复习时间，不再单独跑一次 FSRS，避免两套到期时间互相打架。
     if (mode === 'recall' || mode === 'dictation') {
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...schedule } = review
+      const { practiceCount: _practiceCount, correctCount: _correctCount, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
         where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } },
         create: {
@@ -560,12 +552,12 @@ export async function submitTypingAnswer(
           type: 'writing',
           practiceCount: 1,
           correctCount: isCorrect ? 1 : 0,
-          ...schedule
+          ...writingSchedule
         },
         update: {
           practiceCount: { increment: 1 },
           ...(isCorrect ? { correctCount: { increment: 1 } } : {}),
-          ...schedule
+          ...writingSchedule
         }
       })
     }
@@ -603,10 +595,15 @@ export async function markSentenceContentWrong(
   if (!tokens.length) return []
   const found = await prisma.vocabulary.findMany({
     where: { word: { in: tokens } },
-    select: { id: true, word: true }
+    select: { id: true, word: true, senseKey: true }
   })
-  const bySpelling = new Map(found.map(word => [word.word.toLowerCase(), word]))
-  const ids = found.map(word => word.id)
+  const bySpelling = new Map<string, (typeof found)[number]>()
+  for (const word of found) {
+    const key = word.word.toLowerCase()
+    if (!bySpelling.has(key) || word.senseKey === '') bySpelling.set(key, word)
+  }
+  const selected = [...bySpelling.values()]
+  const ids = selected.map(word => word.id)
   const marks = ids.length
     ? await prisma.learnerWordMark.findMany({
         where: { learnerId, wordId: { in: ids }, inWrongBook: true },
@@ -709,5 +706,3 @@ export async function recordTypingActivity(learnerId: string, count: number) {
   await recordDailyStudy(learnerId, safe)
   return { recorded: safe }
 }
-
-export { createPracticeList, deletePracticeList, listPracticeLists } from './typing-list.service'

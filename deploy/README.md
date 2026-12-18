@@ -1,21 +1,20 @@
 # Docker 生产部署
 
+> 词光图鉴（约 0.5GB）不入镜像，可单独部署到极空间/NAS 或 CDN，
+> 见 [`deploy/atlas/README.md`](atlas/README.md)。
+
 服务器**只需安装 Docker**，无需 Node.js / npm / git clone 后手动装依赖。
 
 ## 快速开始
 
 ```bash
-# 1. 把项目放到服务器（git clone 或 scp 整个目录均可）
-git clone https://github.com/lxm200806/study_assistant.git
-cd study_assistant
+# 1. 服务器只放环境文件（已有则不要覆盖）
+#    mkdir -p /home/lixm/zhiyu
+#    cp .env.prod.example /home/lixm/zhiyu/.env.prod
 
-# 2. 配置环境变量
-cp .env.prod.example .env.prod
-nano .env.prod   # 改密码、JWT、百炼 Key、讯飞 Key 等
-
-# 3. 首次部署（构建在 Docker 内完成；后续发布用 ./release.sh）
-chmod +x release.sh
-SKIP_BACKUP=1 ./release.sh
+# 2. 开发机打网页包并发布镜像
+cli publish web --project appx
+./publish_remote.sh
 ```
 
 浏览器访问：`http://服务器IP`（默认 80 端口）
@@ -24,92 +23,69 @@ SKIP_BACKUP=1 ./release.sh
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
 > 否则 Prisma 会把连接串解析错。
 
-## 一键发布（推荐）
+## 发布
 
-首次部署完成后，日常发布只需在服务器执行：
-
-```bash
-./release.sh
-```
-
-如果服务器上的项目是代码快照（没有 `.git`），用：
+在开发机执行，服务器不拉代码、不编译、不访问外网拉镜像。分组发布只换这一组容器。
 
 ```bash
-SKIP_GIT=1 ./release.sh
+./publish_appx_web.sh      # 打学员网页包，并发布学员网页 + 学员接口
+./publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
+./publish_admin.sh         # 客户端后台 + 管理接口
+./publish_ops.sh           # 运维后台
+./publish_www.sh           # 官网
+./publish_gateway.sh       # 入口
+./publish_data.sh          # 数据库 + Redis（很少需要）
+./publish_remote.sh        # 以上全部
 ```
 
-它会依次：备份数据库（`backups/`，默认保留最近 10 份）→ `git pull --ff-only` →
-构建并重启容器 → 等待 API `/ready` 和 Web 健康检查通过。失败时打印容器状态与日志。
+第一次部署用 `./publish_remote.sh`。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
 
-常用参数：
-
-| 变量 | 说明 |
-| --- | --- |
-| `SKIP_GIT=1` | 代码已手动更新 / 当前目录不是 git 仓库 |
-| `SKIP_BACKUP=1` | 跳过数据库备份 |
-| `RELEASE_MODE=pull` | 拉 CI 预构建镜像而不是本地构建（需先 `docker login ghcr.io`） |
-| `HEALTH_TIMEOUT=1800` | 等待 `/ready` 的秒数；首次部署词书初始化/重同步可能 20–30 分钟 |
-| `BACKUP_KEEP=10` | 保留的备份份数 |
-
-示例：
-
-```bash
-RELEASE_MODE=pull ./release.sh
-SKIP_BACKUP=1 ./release.sh
-# 服务器不能访问 GitHub 时：只用 CI 镜像发布
-SKIP_GIT=1 RELEASE_MODE=pull ./release.sh
-```
-
-> 首次部署也可以直接用 `./release.sh`，但 `/ready` 需要等词书初始化（约 10–30 分钟，视服务器性能）才会通过。
-
-## 本地打包上传（无 git 快照）
-
-如果服务器上只有代码快照，没有 `.git`，可以在**本地仓库根目录**打包并上传：
-
-```bash
-./release_zip_scp.sh                     # 打包 + 上传 + 远程解压
-RUN_RELEASE=1 ./release_zip_scp.sh       # 解压后继续执行 SKIP_GIT=1 ./release.sh
-PACKAGE_ONLY=1 ./release_zip_scp.sh      # 只打包，不上传（包在 logs/）
-```
-
-脚本顶部/环境变量可配置：
+可用环境变量覆盖目标：
 
 ```bash
 REMOTE_HOST=192.168.31.42
 REMOTE_USER=lixm
-REMOTE_DIR=/home/lixm/study_assistant
-REMOTE_TMP=/home/lixm
+REMOTE_DIR=/home/lixm/zhiyu
+SSH_PORT=22
 ```
 
 - `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
-- 上传包不包含 `.env.prod`、`server/.env`、`logs`、`node_modules`、`backups`；远程解压不会覆盖服务器上的 `.env.prod` 和数据库 volume。
-- 解压会覆盖同名文件，但不会删除仓库中已删除的旧文件；需要严格同步时使用 git/rsync。
-- 默认上传后删除本地和远程临时包；`KEEP_LOCAL_ARCHIVE=1` / `KEEP_REMOTE_ARCHIVE=1` 可保留。
+- 分组脚本只上传这一组的镜像，并只重启对应容器。`./publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
+- 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
+- 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
 ## 架构
 
 | 容器 | 说明 |
 |------|------|
-| `prod-study-assistant-web` | Nginx，托管 H5 静态页，反代 `/api` |
-| `prod-study-assistant-api` | Express 后端，启动时自动 `prisma migrate deploy` |
-| `prod-study-assistant-db` | PostgreSQL 16，数据持久化在 volume |
-| `prod-study-assistant-tts` | 可选本地 TTS sidecar（Kokoro/Qwen3-TTS），仅 `--profile tts` 启动，不暴露公网 |
+| `prod-zhiyu-gateway` | 入口。80 端口按域名转发，本身不存放页面 |
+| `prod-zhiyu-web` | 学员 App 静态页，反代 `/api` 到学员接口。不对外映射端口 |
+| `prod-zhiyu-api` | 学员接口。启动时迁移数据库并同步词书 |
+| `prod-zhiyu-admin-api` | 管理接口（同一镜像的另一个进程）。登录、用户、知豆、机器状态。不跑词书同步 |
+| `prod-zhiyu-admin-web` | 客户端后台。域名 `admin.muxizhiyu.cn`，也可走 `5280` |
+| `prod-zhiyu-ops-web` | 运维后台。域名 `ops.muxizhiyu.cn`，也可走 `5281` |
+| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。域名 `muxizhiyu.cn`、`www.muxizhiyu.cn`，也可走 `5282` |
+| `prod-zhiyu-db` | PostgreSQL 16 |
+| `prod-zhiyu-redis` | Redis |
+| `prod-zhiyu-tts` | 可选语音合成，仅 `--profile tts`，不暴露公网 |
+
+域名 `muxizhiyu.cn`：根域名和 `www` 是天津沐兮科技有限公司官网，`/zhiyu/` 是知语观己宣传页；`app` 学员 App，`admin` 客户端后台，`ops` 运维后台。用 IP 打开 80 端口时仍是学员 App；官网也可走 `http://IP:5282/`。`cdn` 图鉴在另一台机器。
 
 ### 测试 / 线上两套环境
 
 | | 测试/本地 | 线上 |
 |---|---|---|
 | Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
-| Compose project | `study_assistant_test` | `study_assistant_prod` |
-| 容器名 | `test-study-assistant-db` | `prod-study-assistant-{db,redis,api,web,tts}` |
+| Compose project | `zhiyu_test` | `zhiyu_prod` |
+| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis,tts}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
-| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | Web `80`（`HTTP_PORT`）；API `3004`、Redis `6379` 仅内网 |
-| 数据库 volume | 自动前缀 `study_assistant_test_postgres_data` | 显式固定沿用现有 `study_assistant_postgres_data` 等 |
-| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | `./release.sh` / `docker compose -f docker-compose.prod.yml ...` |
+| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | 入口 `80`（`HTTP_PORT`）；后台 `5280`/`5281`，官网 `5282`；API `3004`、Redis `6379` 仅内网 |
+| 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data` 等 |
+| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | 开发机 `./publish_remote.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
-- 线上 volume 用 `name:` 固定为旧名称，切换 project 时不会创建空库；测试环境 volume 自动带 `study_assistant_test_` 前缀
-- 首次从旧版无前缀容器升级时，`release.sh` 会先备份，再移除旧容器（**保留数据卷**），然后启动 `prod-*` 新容器
+- 线上 volume 用 `name:` 固定为 zhiyu_*；测试环境 volume 自动带 `zhiyu_test_` 前缀
+- 线上容器名使用 `prod-` 前缀。数据卷名称固定，换发布方式不会清空数据库。
 - 两套 YAML 现在使用不同的 project/network/volume，端口也不重叠，可以在同一台机器并存
 - 测试环境不需要 Docker API/Web，API/H5 仍由 `scripts/dev.mjs` 在宿主机启动
 
@@ -152,8 +128,8 @@ CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建�
 
 ## HTTPS
 
-生产环境语音功能（麦克风）需要 HTTPS。API 容器不再映射宿主机端口，外部只能经
-`prod-study-assistant-web`（Nginx）访问，TLS 建议在这一层或宿主机反向代理上终止。
+生产环境语音功能（麦克风）需要 HTTPS。API 容器不映射宿主机端口，外部经
+`prod-zhiyu-gateway` 按域名进入。证书加在入口容器上，不要加到学员网页容器。
 可在宿主机 Nginx/Caddy 前再加一层，或使用 certbot：
 
 ```bash
@@ -166,23 +142,17 @@ Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础�
 
 ## 更新版本
 
-推荐：
+在开发机执行：
 
 ```bash
-./release.sh
-```
-
-手动方式（不使用 release 脚本）：
-
-```bash
-git pull
-docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+cli publish web --project appx
+./publish_remote.sh
 ```
 
 ## GitHub Actions 自动构建镜像（可选）
 
-推送 `main` 分支后，`.github/workflows/docker.yml` 会构建镜像并推到 GitHub Container Registry。
-PR 只做类型检查、测试和镜像构建，不推送；`main` 推送 `latest` 与 `sha-*` 标签。
+推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
+开发机先 `cli publish web --project appx`。只更新学员端用 `./publish_app.sh`；全部容器用 `./publish_remote.sh`。
 
 服务器拉取预构建镜像（无需本地 build）：
 
@@ -194,8 +164,8 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod up -d
 ```
 
 compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构建，
-`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `WEB_IMAGE` 覆盖，默认是
-`ghcr.io/lxm200806/study_assistant/{api,web}:${IMAGE_TAG:-latest}`。
+`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `WEB_IMAGE` 覆盖；
+本地发布默认是 `zhiyu-api:publish` / `zhiyu-web:publish`，CI 仍按 GitHub 仓库路径推 GHCR。
 若服务器只允许使用预构建镜像，可把 compose 里的 `build:` 段删掉，避免误触发本地构建。
 
 ## 备份与恢复
@@ -203,14 +173,14 @@ compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构�
 发布前先备份数据库：
 
 ```bash
-docker exec prod-study-assistant-db pg_dump -U study -d study_assistant -Fc > backup-$(date +%F).dump
+docker exec prod-zhiyu-db pg_dump -U study -d zhiyu -Fc > backup-$(date +%F).dump
 ```
 
 恢复（会覆盖现有数据，先停 API）：
 
 ```bash
 docker compose -f docker-compose.prod.yml stop api
-cat backup-YYYY-MM-DD.dump | docker exec -i prod-study-assistant-db pg_restore -U study -d study_assistant --clean --if-exists
+cat backup-YYYY-MM-DD.dump | docker exec -i prod-zhiyu-db pg_restore -U study -d zhiyu --clean --if-exists
 docker compose -f docker-compose.prod.yml start api
 ```
 

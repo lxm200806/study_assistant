@@ -4,11 +4,17 @@ import { runSerializable } from '../prisma/tx'
 import { todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
+  fsrsWriteFields,
   processPracticeWithRating,
   type FsrsStatFields,
   type VocabularyStatInput
 } from './review-engine.service'
 import { gradeDailyReview } from './screening-logic'
+import { normalizeModeStats, type ModeAttempt, type ModeStats } from './mode-stats'
+import { nextDailyScore } from './word-score'
+import { applyScoreForDailyRowInTx, refreshWordScoreInTx } from './word-score.service'
+
+export type { ModeAttempt, ModeStats }
 
 /** 认读类技能沿用 VocabularyStat.type；拼读固定为 typing。 */
 export type DailyReviewSkill =
@@ -17,13 +23,6 @@ export type DailyReviewSkill =
   | 'speaking'
   | 'writing'
   | 'typing'
-
-export interface ModeAttempt {
-  attempts: number
-  correct: number
-}
-
-export type ModeStats = Record<string, ModeAttempt>
 
 export interface RecordDailyReviewParams {
   learnerId: string
@@ -34,7 +33,38 @@ export interface RecordDailyReviewParams {
   hadPriorPractice: boolean
   /** 拼读模式；认读类不传。 */
   mode?: string
+  /**
+   * 认读自评「不熟悉」且答对、或筛选先错后对时为 true：当天可以再出现，但不强制。
+   * 不传则保持原标记。答错的「必须再出现」由 lastCorrect 决定，不靠这个标记。
+   */
+  allowRepeat?: boolean
+  /** 当天第一次是否做对。不传则与 isCorrect 相同。 */
+  firstTryCorrect?: boolean
   now?: Date
+}
+
+const ALLOW_REPEAT_KEY = '__allowRepeat'
+
+export function readAllowRepeat(raw: unknown): boolean {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false
+  return (raw as Record<string, unknown>)[ALLOW_REPEAT_KEY] === true
+}
+
+export function withAllowRepeat(raw: unknown, allow: boolean): Prisma.InputJsonValue {
+  const base: Record<string, unknown> =
+    raw && typeof raw === 'object' && !Array.isArray(raw) ? { ...(raw as Record<string, unknown>) } : {}
+  if (allow) base[ALLOW_REPEAT_KEY] = true
+  else delete base[ALLOW_REPEAT_KEY]
+  return base as Prisma.InputJsonValue
+}
+
+/** 答错必须再出现；熟悉且答对排除；不熟悉但答对可以再出现。 */
+export function sameDayRepeatRole(
+  lastCorrect: boolean,
+  allowRepeat: boolean
+): 'must' | 'eligible' | 'exclude' {
+  if (!lastCorrect) return 'must'
+  return allowRepeat ? 'eligible' : 'exclude'
 }
 
 export interface SettleDailyReviewsOptions {
@@ -49,21 +79,7 @@ export interface SettleDailyReviewsOptions {
 
 const TYPING_MODE_ORDER = ['follow', 'self', 'recall', 'dictation'] as const
 
-export function normalizeModeStats(raw: Prisma.JsonValue | null | undefined): ModeStats {
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {}
-  const out: ModeStats = {}
-  for (const [mode, value] of Object.entries(raw)) {
-    if (!value || typeof value !== 'object' || Array.isArray(value)) continue
-    const attempts = Number((value as { attempts?: unknown }).attempts)
-    const correct = Number((value as { correct?: unknown }).correct)
-    if (!Number.isFinite(attempts) || attempts <= 0) continue
-    out[mode] = {
-      attempts: Math.floor(attempts),
-      correct: Number.isFinite(correct) ? Math.max(0, Math.floor(correct)) : 0
-    }
-  }
-  return out
-}
+export { normalizeModeStats }
 
 function mergeModeStats(
   raw: Prisma.JsonValue | null | undefined,
@@ -99,23 +115,39 @@ export async function recordDailyReviewAttemptInTx(
       }
     }
   })
-  const modeStats = params.mode
-    ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
-    : undefined
+  const modeStats =
+    params.mode || params.allowRepeat !== undefined
+      ? withAllowRepeat(
+          params.mode
+            ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
+            : existing?.modeStats,
+          params.allowRepeat === true
+        )
+      : undefined
 
   if (existing) {
-    return tx.dailyWordReview.update({
-      where: { id: existing.id },
+    const updated = await tx.dailyWordReview.update({
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: existing.learnerId,
+          wordId: existing.wordId,
+          skill: existing.skill,
+          date: existing.date
+        }
+      },
       data: {
         attempts: { increment: 1 },
         ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
         lastCorrect: params.isCorrect,
+        dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
         ...(modeStats ? { modeStats } : {})
       }
     })
+    await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
+    return updated
   }
 
-  return tx.dailyWordReview.create({
+  const created = await tx.dailyWordReview.create({
     data: {
       learnerId: params.learnerId,
       wordId: params.wordId,
@@ -123,12 +155,15 @@ export async function recordDailyReviewAttemptInTx(
       date,
       attempts: 1,
       correctCount: params.isCorrect ? 1 : 0,
-      firstTryCorrect: params.isCorrect,
+      firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
       lastCorrect: params.isCorrect,
+      dailyScore: nextDailyScore(0, params.isCorrect, 0),
       wasReview: params.hadPriorPractice,
       modeStats: modeStats ?? {}
     }
   })
+  await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
+  return created
 }
 
 /** 延迟结算期间返回给客户端的展示值：当前 FSRS 状态 + 当天未落库的计数。 */
@@ -180,12 +215,17 @@ async function settleVocabularyRowInTx(
   const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
   const fields = processPracticeWithRating(stat, grade, row.lastCorrect, now)
   await tx.vocabularyStat.update({
-    where: { id: stat.id },
+    where: {
+      learnerId_wordId_type: {
+        learnerId: stat.learnerId,
+        wordId: stat.wordId,
+        type: stat.type
+      }
+    },
     data: {
-      ...fields,
+      ...fsrsWriteFields(fields),
       practiceCount: stat.practiceCount + row.attempts,
-      correctCount: stat.correctCount + row.correctCount,
-      ...(row.lastCorrect ? { needsReconfirm: false } : {})
+      correctCount: stat.correctCount + row.correctCount
     }
   })
   return true
@@ -241,6 +281,7 @@ async function settleTypingRowInTx(
 
     const input = await typingStatInputForMode(tx, row.learnerId, row.wordId, mode)
     const fields = processPracticeWithRating(input, grade, row.lastCorrect, now)
+    const schedule = fsrsWriteFields(fields)
     const practiceCount = (input.practiceCount ?? 0) + attempt.attempts
     const correctCount = (input.correctCount ?? 0) + attempt.correct
 
@@ -256,16 +297,16 @@ async function settleTypingRowInTx(
         learnerId: row.learnerId,
         wordId: row.wordId,
         mode,
-        ...fields,
+        ...schedule,
         practiceCount,
         correctCount
       },
-      update: { ...fields, practiceCount, correctCount }
+      update: { ...schedule, practiceCount, correctCount }
     })
 
     // 和现有拼读逻辑一致：默写/听写同步到「会写」统计。
     if (mode === 'recall' || mode === 'dictation') {
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...schedule } = fields
+      const { practiceCount: _p, correctCount: _c, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
         where: {
           learnerId_wordId_type: {
@@ -280,12 +321,12 @@ async function settleTypingRowInTx(
           type: 'writing',
           practiceCount: attempt.attempts,
           correctCount: attempt.correct,
-          ...schedule
+          ...writingSchedule
         },
         update: {
           practiceCount: { increment: attempt.attempts },
           ...(attempt.correct ? { correctCount: { increment: attempt.correct } } : {}),
-          ...schedule
+          ...writingSchedule
         }
       })
     }
@@ -329,11 +370,35 @@ export async function settleDailyReviewsInTx(
         : await settleVocabularyRowInTx(tx, row, now)
     if (!applied) continue
     await tx.dailyWordReview.update({
-      where: { id: row.id },
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: row.learnerId,
+          wordId: row.wordId,
+          skill: row.skill,
+          date: row.date
+        }
+      },
       data: { settledAt: now }
     })
     settled++
   }
+
+  // 终身掌握分每天也只结算一次；新词没有 FSRS 延迟结算，同样在这里落分。
+  const scoreRows = await tx.dailyWordReview.findMany({
+    where: {
+      learnerId,
+      scoreSettledAt: null,
+      ...(options.skill ? { skill: options.skill } : {}),
+      ...(options.wordIds?.length ? { wordId: { in: options.wordIds } } : {}),
+      date: includeToday ? { lte: today } : { lt: today }
+    },
+    orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
+  })
+  for (const row of scoreRows) {
+    if (row.date === today && settleOnlyFinished && !row.lastCorrect) continue
+    await applyScoreForDailyRowInTx(tx, row, now)
+  }
+
   return settled
 }
 
@@ -364,6 +429,7 @@ export async function getTodayDailyReviews(
       wordId: true,
       firstTryCorrect: true,
       lastCorrect: true,
+      modeStats: true,
       settledAt: true,
       attempts: true,
       correctCount: true,

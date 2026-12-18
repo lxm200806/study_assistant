@@ -1,0 +1,1037 @@
+<template>
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <view v-if="userStore.isChinese" class="shell">
+      <text class="eyebrow">覆盖</text>
+      <text class="title">全库覆盖</text>
+      <text class="desc">语文覆盖请到课程侧的「全库覆盖」查看。</text>
+      <StudentNav active="vocab-map" />
+    </view>
+
+    <view v-else class="shell">
+      <view class="head">
+        <view class="search">
+          <input
+            class="search-input"
+            v-model="query"
+            type="text"
+            confirm-type="search"
+            placeholder="搜索单词"
+            :adjust-position="false"
+          />
+          <text v-if="query.length > 0" class="clear" @tap="query = ''">×</text>
+        </view>
+        <view class="scope">
+          <text :class="['scope-btn', scope === 'book' ? 'on' : '']" @tap="switchScope('book')">本书</text>
+          <text :class="['scope-btn', scope === 'mine' ? 'on' : '']" @tap="switchScope('mine')">足迹</text>
+        </view>
+      </view>
+
+      <BookSwitcher v-if="scope === 'book'" compact dense :show-due="false" />
+
+      <view v-if="loading" class="state">加载中…</view>
+      <view v-else-if="loadError.length > 0" class="state">
+        <text>{{ loadError }}</text>
+        <text class="retry" @tap="loadMap">重试</text>
+      </view>
+
+      <template v-else-if="mapData">
+        <view class="summary-card">
+          <view v-if="scope === 'book'" class="summary-grid">
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.learning }}</text>
+              <text class="summary-label">在学</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.mastered }}</text>
+              <text class="summary-label">掌握</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.fresh }}</text>
+              <text class="summary-label">未学</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ bookTotal }}</text>
+              <text class="summary-label">词数</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.coverage }}%</text>
+              <text class="summary-label">覆盖</text>
+            </view>
+          </view>
+          <view v-else class="summary-grid">
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.learning }}</text>
+              <text class="summary-label">在学</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.mastered }}</text>
+              <text class="summary-label">掌握</text>
+            </view>
+            <view class="summary-item">
+              <text class="summary-value">{{ tally.learned }}</text>
+              <text class="summary-label">学过</text>
+            </view>
+          </view>
+        </view>
+
+        <view v-if="scope === 'mine' && mapData.words.length === 0" class="state">还没有学过的单词</view>
+
+        <view v-if="scope === 'mine' && themeOptions.length > 0" class="filters">
+          <text :class="['filter-chip', themeId === 'all' ? 'on' : '']" @tap="themeId = 'all'">全部</text>
+          <text
+            v-for="item in themeOptions"
+            :key="item.id"
+            :class="['filter-chip', themeId === item.id ? 'on' : '']"
+            @tap="themeId = item.id"
+          >{{ item.label }}</text>
+        </view>
+
+        <view v-if="scope === 'book' || mapData.words.length > 0" class="filters">
+          <text
+            v-for="item in filterOptions"
+            :key="item.key"
+            :class="['filter-chip', wordFilter === item.key ? 'on' : '']"
+            @tap="wordFilter = item.key"
+          >{{ item.label }}</text>
+          <text class="result-count">{{ resultLabel }}</text>
+        </view>
+
+        <view v-if="scope === 'book' || mapData.words.length > 0" class="word-list">
+          <view v-for="word in pagedWords" :key="word.wordId" class="word-row" @tap="showWord(word)">
+            <image v-if="thumbOf(word.wordId).length > 0" class="word-icon" :src="thumbOf(word.wordId)" mode="aspectFill" />
+            <view v-else class="word-icon empty" />
+            <view class="word-main">
+              <view class="word-line">
+                <text class="word-text">{{ displayHeadword(word) }}</text>
+                <text class="speaker" @tap.stop="playWord(word.word)">🔊</text>
+              </view>
+              <text v-if="hasPhonetics(word)" class="word-phonetic">{{ formatPhonetics(word) }}</text>
+              <text class="word-meaning">{{ word.meaning }}</text>
+            </view>
+            <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
+          </view>
+        </view>
+
+        <view v-if="pageCount > 1" class="pager">
+          <text :class="['pager-btn', page <= 1 ? 'disabled' : '']" @tap="goPage(page - 1)">上一页</text>
+          <text class="pager-info">第 {{ page }} / {{ pageCount }} 页</text>
+          <text :class="['pager-btn', page >= pageCount ? 'disabled' : '']" @tap="goPage(page + 1)">下一页</text>
+        </view>
+      </template>
+    </view>
+
+    <StudentNav v-if="!userStore.isChinese" active="vocab-map" />
+
+    <view v-if="activeWord != null" class="word-mask" @tap="closeWord">
+      <view class="word-sheet" @tap.stop>
+        <view class="sheet-head">
+          <image v-if="thumbOf(activeWord.wordId).length > 0" class="sheet-icon" :src="thumbOf(activeWord.wordId)" mode="aspectFill" />
+          <view v-else class="sheet-icon empty" />
+          <view class="sheet-title">
+            <view class="word-line">
+              <text class="sheet-word">{{ displayHeadword(activeWord) }}</text>
+              <text class="speaker" @tap.stop="playWord(activeWord.word)">🔊</text>
+            </view>
+            <text v-if="hasPhonetics(activeWord)" class="sheet-phonetic">{{ formatPhonetics(activeWord) }}</text>
+            <text class="sheet-meaning">{{ activeWord.meaning }}</text>
+          </view>
+        </view>
+        <view class="sheet-scores">
+          <view class="sheet-score">
+            <text :class="['sheet-score-num', scoreClass(activeWord)]">{{ scoreText(activeWord) }}</text>
+            <text class="sheet-score-label">分数</text>
+          </view>
+          <view class="sheet-score">
+            <text class="sheet-score-num">{{ todayText(activeWord) }}</text>
+            <text class="sheet-score-label">今日</text>
+          </view>
+        </view>
+        <view class="sheet-skills">
+          <view class="sheet-skill">
+            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.recognizeScore) }}</text>
+            <text class="sheet-skill-label">认读</text>
+          </view>
+          <view class="sheet-skill">
+            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.writeScore) }}</text>
+            <text class="sheet-skill-label">拼写</text>
+          </view>
+        </view>
+        <view v-if="hasEnrichment" class="sheet-extra">
+          <view v-if="formGroups.length > 0" class="extra-block">
+            <text class="extra-title">词形变化</text>
+            <view class="extra-chips">
+              <text v-for="group in formGroups" :key="group.kind" class="extra-chip">{{ group.label }} {{ group.values.join(' / ') }}</text>
+            </view>
+          </view>
+          <view v-if="syllableLine.length > 0" class="extra-block">
+            <text class="extra-title">音节</text>
+            <text class="extra-text">{{ syllableLine }}</text>
+          </view>
+          <view v-if="phraseItems.length > 0" class="extra-block">
+            <text class="extra-title">常用短语</text>
+            <view v-for="(item, idx) in phraseItems" :key="idx" class="phrase-row">
+              <text class="phrase-text">{{ item.text }}</text>
+              <text v-if="item.meanings.length > 0" class="phrase-mean">{{ item.meanings.join('；') }}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref, watch } from 'vue'
+import BookSwitcher from '@/components/BookSwitcher.uvue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { vocabularyAPI } from '@/services/learning'
+import { requireEnglishStudent } from '@/utils/subject'
+import { type MapWordEntry, type VocabularyMapData, type WordEnrichmentData } from '@/types/map'
+import { displayHeadword } from '@/utils/headword'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
+import { displayAtlasUrl, getAtlasThumbUrl } from '@/utils/wordAtlas'
+import { isTtsSupported, speakTts, unlockTtsPlayback } from '@/platform/tts'
+
+type Scope = 'book' | 'mine'
+type WordFilter = 'all' | 'new' | 'learning' | 'mastered'
+
+const PAGE_SIZE = 50
+const userStore = useUserStore()
+const vocabStore = useVocabularyStore()
+const scope = ref<Scope>('book')
+const loading = ref(false)
+const loadError = ref('')
+const query = ref('')
+const wordFilter = ref<WordFilter>('all')
+const themeId = ref('all')
+const page = ref(1)
+let bookSeq = 0
+let searchTimer: ReturnType<typeof setTimeout> | null = null
+const thumbs = ref<Record<string, string>>({})
+const activeWord = ref<MapWordEntry | null>(null)
+const activeEnrichment = ref<WordEnrichmentData | null>(null)
+let enrichmentSeq = 0
+
+const formGroups = computed(() => activeEnrichment.value?.wordForms ?? [])
+const phraseItems = computed(() => (activeEnrichment.value?.phrases ?? []).slice(0, 6))
+const syllableLine = computed(() => {
+  const syllables = activeEnrichment.value?.syllables
+  if (syllables == null) return ''
+  const parts: string[] = []
+  if (syllables.spelling) parts.push(syllables.spelling)
+  if (syllables.uk) parts.push(`英 ${syllables.uk}`)
+  if (syllables.us) parts.push(`美 ${syllables.us}`)
+  return parts.join(' · ')
+})
+const hasEnrichment = computed(
+  () => formGroups.value.length > 0 || syllableLine.value.length > 0 || phraseItems.value.length > 0
+)
+
+const filterOptions = computed<Array<{ key: WordFilter; label: string }>>(() => {
+  const items: Array<{ key: WordFilter; label: string }> = [
+    { key: 'all', label: '全部' },
+    { key: 'learning', label: '在学' },
+    { key: 'mastered', label: '掌握' }
+  ]
+  if (scope.value === 'book') items.splice(1, 0, { key: 'new', label: '未学' })
+  return items
+})
+
+const mapData = computed<VocabularyMapData | null>(() =>
+  scope.value === 'mine' ? vocabStore.mineMapData : vocabStore.bookMapData
+)
+const themeOptions = computed(() => mapData.value?.themes ?? [])
+const scopeWords = computed<MapWordEntry[]>(() => {
+  const words = mapData.value?.words ?? []
+  if (scope.value !== 'mine' || themeId.value === 'all') return words
+  return words.filter((word: MapWordEntry) => word.theme === themeId.value)
+})
+function isPracticed(word: MapWordEntry): boolean {
+  if (word.scorePracticed === true) return true
+  return (word.score ?? 0) > 0
+}
+
+function isMastered(word: MapWordEntry): boolean {
+  return isPracticed(word) && (word.score ?? 0) >= 90
+}
+
+const bookTotal = computed(() => {
+  if (scope.value === 'book') {
+    const book = vocabStore.getCurrentBook
+    if (book != null && book.wordCount > 0) return book.wordCount
+  }
+  return mapData.value?.words.length ?? 0
+})
+
+const tally = computed(() => {
+  if (scope.value === 'book') {
+    const summary = mapData.value?.summary
+    const learning = summary?.learning ?? 0
+    const mastered = summary?.mastered ?? 0
+    const fresh = summary?.unpracticed ?? 0
+    return {
+      learning,
+      mastered,
+      fresh,
+      learned: learning + mastered,
+      coverage: summary?.coverageRate ?? 0
+    }
+  }
+  const words = scopeWords.value
+  let learning = 0
+  let mastered = 0
+  let fresh = 0
+  for (let i = 0; i < words.length; i++) {
+    if (!isPracticed(words[i])) fresh++
+    else if (isMastered(words[i])) mastered++
+    else learning++
+  }
+  const total = words.length
+  const coverage = total === 0 ? 0 : Math.round(((learning + mastered) / total) * 100)
+  return { learning, mastered, fresh, learned: learning + mastered, coverage }
+})
+
+const filteredWords = computed<MapWordEntry[]>(() => {
+  if (mapData.value == null) return []
+  if (scope.value === 'book') return mapData.value.words
+  const q = query.value.trim().toLowerCase()
+  return scopeWords.value.filter((word: MapWordEntry) => {
+    const practiced = isPracticed(word)
+    const mastered = isMastered(word)
+    if (wordFilter.value === 'new' && practiced) return false
+    if (wordFilter.value === 'learning' && (!practiced || mastered)) return false
+    if (wordFilter.value === 'mastered' && !mastered) return false
+    if (q.length > 0) {
+      const hay = `${word.word} ${word.meaning}`.toLowerCase()
+      if (hay.indexOf(q) < 0) return false
+    }
+    return true
+  })
+})
+
+const pageCount = computed(() => {
+  const total = scope.value === 'book' ? (mapData.value?.matchCount ?? 0) : filteredWords.value.length
+  return Math.max(1, Math.ceil(total / PAGE_SIZE))
+})
+const pagedWords = computed(() => {
+  if (scope.value === 'book') return filteredWords.value
+  const start = (page.value - 1) * PAGE_SIZE
+  return filteredWords.value.slice(start, start + PAGE_SIZE)
+})
+const resultLabel = computed(() => {
+  const total = scope.value === 'book' ? (mapData.value?.matchCount ?? 0) : filteredWords.value.length
+  if (total === 0) return '0 个结果'
+  const start = (page.value - 1) * PAGE_SIZE + 1
+  const end = Math.min(page.value * PAGE_SIZE, total)
+  return `${start}–${end} / 共 ${total} 词`
+})
+
+function thumbOf(wordId: string): string {
+  return thumbs.value[wordId] ?? ''
+}
+
+async function fillThumbs(words: MapWordEntry[]): Promise<void> {
+  const next: Record<string, string> = { ...thumbs.value }
+  let changed = false
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i]
+    if (next[word.wordId] != null) continue
+    const url = await displayAtlasUrl(await getAtlasThumbUrl(word.word, 64))
+    next[word.wordId] = url
+    changed = true
+  }
+  if (changed) thumbs.value = next
+}
+
+function playWord(word: string): void {
+  void unlockTtsPlayback()
+  if (!isTtsSupported() || word.trim().length === 0) return
+  void speakTts(word).catch(() => {
+    uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+  })
+}
+
+function scoreText(word: MapWordEntry): string {
+  return word.scorePracticed ? String(word.score ?? 0) : '—'
+}
+
+function scoreClass(word: MapWordEntry): string {
+  if (!word.scorePracticed) return 'is-empty'
+  const score = word.score ?? 0
+  if (score >= 90) return 'is-mastered'
+  if (score >= 80) return 'is-proficient'
+  if (score >= 70) return 'is-familiar'
+  if (score >= 60) return 'is-understanding'
+  return 'is-weak'
+}
+
+async function goPage(next: number): Promise<void> {
+  if (next < 1 || next > pageCount.value) return
+  page.value = next
+  if (scope.value === 'book') await loadBookSlice(false)
+  uni.pageScrollTo({ scrollTop: 0, duration: 200 })
+}
+
+async function loadBookSlice(reset: boolean): Promise<void> {
+  if (scope.value !== 'book') return
+  if (reset) page.value = 1
+  const seq = ++bookSeq
+  const blocking = vocabStore.bookMapData == null
+  if (blocking) {
+    loading.value = true
+    loadError.value = ''
+  }
+  try {
+    await vocabStore.loadBookMap(vocabStore.currentBookCode, undefined, {
+      page: page.value,
+      filter: wordFilter.value,
+      q: query.value.trim()
+    })
+    if (seq !== bookSeq) return
+    if (vocabStore.bookMapData == null) loadError.value = '词汇数据加载失败，请确认已选择角色'
+    else loadError.value = ''
+  } catch (error) {
+    if (seq !== bookSeq) return
+    loadError.value = errorMessage(error, '词汇数据加载失败')
+  } finally {
+    if (seq === bookSeq) loading.value = false
+  }
+}
+
+async function loadMap(): Promise<void> {
+  if (scope.value === 'book') {
+    await loadBookSlice(true)
+    return
+  }
+  loading.value = true
+  loadError.value = ''
+  page.value = 1
+  try {
+    await vocabStore.loadMineMap()
+    if (themeId.value !== 'all' && !themeOptions.value.some(item => item.id === themeId.value)) {
+      themeId.value = 'all'
+    }
+    if (mapData.value == null) loadError.value = '词汇数据加载失败，请确认已选择角色'
+  } catch (error) {
+    loadError.value = errorMessage(error, '词汇数据加载失败')
+  } finally {
+    loading.value = false
+  }
+}
+
+async function switchScope(next: Scope): Promise<void> {
+  if (scope.value === next) return
+  scope.value = next
+  themeId.value = 'all'
+  if (searchTimer != null) {
+    clearTimeout(searchTimer)
+    searchTimer = null
+  }
+  if (next === 'mine' && wordFilter.value === 'new') wordFilter.value = 'all'
+  await loadMap()
+}
+
+async function loadEnrichment(word: string, seq: number): Promise<void> {
+  try {
+    const result = await vocabularyAPI.enrichment(word)
+    if (seq !== enrichmentSeq) return
+    activeEnrichment.value = result.data ?? null
+  } catch (_) {
+    if (seq === enrichmentSeq) activeEnrichment.value = null
+  }
+}
+
+function showWord(word: MapWordEntry): void {
+  activeWord.value = word
+  activeEnrichment.value = null
+  enrichmentSeq += 1
+  void loadEnrichment(word.word, enrichmentSeq)
+}
+
+function closeWord(): void {
+  enrichmentSeq += 1
+  activeWord.value = null
+  activeEnrichment.value = null
+}
+
+function skillText(word: MapWordEntry, value: number | null | undefined): string {
+  if (!word.scorePracticed) return '—'
+  return String(value ?? 0)
+}
+
+function todayText(word: MapWordEntry): string {
+  if (word.todayScore == null) return '—'
+  return String(word.todayScore)
+}
+
+onShow(async () => {
+  if (userStore.isChinese) return
+  if (!(await requireEnglishStudent())) return
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await loadMap()
+})
+
+watch(query, () => {
+  if (scope.value !== 'book') {
+    page.value = 1
+    return
+  }
+  if (searchTimer != null) clearTimeout(searchTimer)
+  searchTimer = setTimeout(() => { void loadBookSlice(true) }, 300)
+})
+watch(wordFilter, () => {
+  if (scope.value === 'book') {
+    void loadBookSlice(true)
+    return
+  }
+  page.value = 1
+})
+watch(themeId, () => {
+  page.value = 1
+})
+watch(pagedWords, (words: MapWordEntry[]) => {
+  void fillThumbs(words)
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: #1a2035;
+  padding-bottom: 80px;
+}
+
+.shell {
+  padding: 2px 16px 40px;
+}
+
+.head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.desc {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.scope {
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  background-color: #eee7d9;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.scope-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #7a7d8a;
+}
+
+.scope-btn.on {
+  background-color: var(--appx-surface, #fffdf8);
+  color: #1a2035;
+  font-weight: bold;
+}
+
+.search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 999px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.15);
+  padding: 0 10px;
+  height: 30px;
+  margin-right: 8px;
+}
+
+.search-input {
+  flex: 1;
+  height: 30px;
+  font-size: 13px;
+  color: #1a2035;
+}
+
+.clear {
+  font-size: 20px;
+  color: #7a7d8a;
+  padding-left: 8px;
+}
+
+.state {
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #7a7d8a;
+}
+
+.retry {
+  display: block;
+  margin-top: 10px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.summary-card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 12px;
+  padding: 4px 8px;
+  margin-top: 4px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.1);
+}
+
+.summary-grid {
+  display: flex;
+  flex-direction: row;
+}
+
+.summary-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-value {
+  font-size: 15px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.summary-label {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.filters {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 4px 0 2px;
+}
+
+.filter-chip {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: var(--appx-surface, #fffdf8);
+  color: #434b65;
+  font-size: 12px;
+  margin-right: 6px;
+  margin-bottom: 2px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.15);
+}
+
+.filter-chip.on {
+  background-color: #1a2035;
+  color: #f6f1e7;
+  border-color: #1a2035;
+}
+
+.result-count {
+  margin-left: auto;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.word-list {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(26, 32, 53, 0.1);
+  overflow: hidden;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 2px 10px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgba(26, 32, 53, 0.08);
+}
+
+.word-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  margin-right: 8px;
+  background-color: #f0eee9;
+  flex-shrink: 0;
+}
+
+.word-icon.empty {
+  background-color: #f0eee9;
+}
+
+.word-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.word-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.word-text {
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #1a2035;
+}
+
+.speaker {
+  margin-left: 6px;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.word-phonetic {
+  display: block;
+  margin-top: 0;
+  font-size: 11px;
+  line-height: 1.2;
+  color: #7a7d8a;
+}
+
+.word-meaning {
+  display: block;
+  margin-top: 0;
+  font-size: 12px;
+  line-height: 1.25;
+  color: #434b65;
+}
+
+.word-side {
+  align-items: flex-end;
+  margin-left: 8px;
+}
+
+.status-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #f0eee9;
+  color: #7a7d8a;
+}
+
+.status-tag.mastered {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.status-tag.learning {
+  background-color: #edf2fb;
+  color: #3563a8;
+}
+
+.mastery {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #7a7d8a;
+}
+
+.word-score-row {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.word-score {
+  font-size: 16px;
+  font-weight: bold;
+  color: #7a7d8a;
+  margin-left: 8px;
+}
+
+.word-score-label {
+  margin-left: 3px;
+  font-size: 10px;
+  color: #7a7d8a;
+}
+
+.word-score.is-mastered {
+  color: #4f7a4a;
+}
+
+.word-score.is-proficient {
+  color: #0f6e6a;
+}
+
+.word-score.is-familiar {
+  color: #8a6a1f;
+}
+
+.word-score.is-understanding {
+  color: #8a5a3a;
+}
+
+.word-score.is-weak {
+  color: #a34a3a;
+}
+
+.pager {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.pager-btn {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 6px 10px;
+}
+
+.pager-btn.disabled {
+  color: #b8b2a8;
+}
+
+.pager-info {
+  font-size: 12px;
+  color: #7a7d8a;
+}
+
+.word-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(26, 32, 53, 0.35);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 20;
+}
+
+.word-sheet {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.sheet-head {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.sheet-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  margin-right: 12px;
+  background-color: #f0eee9;
+  flex-shrink: 0;
+}
+
+.sheet-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.sheet-word {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #1a2035;
+}
+
+.sheet-phonetic {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: #7a7d8a;
+}
+
+.sheet-meaning {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #434b65;
+}
+
+.sheet-scores {
+  display: flex;
+  flex-direction: row;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(26, 32, 53, 0.08);
+}
+
+.sheet-score {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sheet-score-num {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: #7a7d8a;
+}
+
+.sheet-score-num.is-mastered {
+  color: #4f7a4a;
+}
+
+.sheet-score-num.is-proficient {
+  color: #0f6e6a;
+}
+
+.sheet-score-num.is-familiar {
+  color: #8a6a1f;
+}
+
+.sheet-score-num.is-understanding {
+  color: #8a5a3a;
+}
+
+.sheet-score-num.is-weak {
+  color: #a34a3a;
+}
+
+.sheet-score-label {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #7a7d8a;
+}
+
+.sheet-skills {
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  background-color: #f6f3ec;
+  border-radius: 12px;
+  padding: 10px 0;
+}
+
+.sheet-skill {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sheet-skill-num {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a2035;
+}
+
+.sheet-skill-label {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #7a7d8a;
+}
+
+.sheet-extra {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: rgba(26, 32, 53, 0.08);
+}
+
+.extra-block {
+  margin-bottom: 8px;
+}
+
+.extra-title {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #434b65;
+  margin-bottom: 4px;
+}
+
+.extra-chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.extra-chip {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #1a2035;
+  background-color: #f6f3ec;
+  border-radius: 6px;
+  padding: 3px 7px;
+  margin-right: 6px;
+  margin-bottom: 4px;
+}
+
+.extra-text {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #434b65;
+}
+
+.phrase-row {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  padding: 2px 0;
+}
+
+.phrase-text {
+  font-size: 12px;
+  color: #1a2035;
+  margin-right: 8px;
+}
+
+.phrase-mean {
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #7a7d8a;
+}
+</style>

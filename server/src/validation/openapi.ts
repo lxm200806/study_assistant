@@ -12,6 +12,7 @@ import {
   asrStartBodySchema,
   assessBodySchema,
   bookMapQuerySchema,
+  bookPreferencesBodySchema,
   bookSessionQuerySchema,
   bookUnitParamsSchema,
   chatHistoryQuerySchema,
@@ -44,8 +45,6 @@ import {
   wechatPayBodySchema,
   pointIdParamsSchema,
   practiceBodySchema,
-  quizSubmitBodySchema,
-  quizWordsQuerySchema,
   randomCountQuerySchema,
   refreshBodySchema,
   registerPushTokenBodySchema,
@@ -58,16 +57,14 @@ import {
   studentNameBodySchema,
   subjectBodySchema,
   transcribeBodySchema,
+  wordScoresQuerySchema,
   ttsQuerySchema,
   twoFactorCodeBodySchema,
   typingActivityBodySchema,
   typingAnswerBodySchema,
   typingArticleAnswerBodySchema,
-  typingArticleCreateBodySchema,
-  typingArticleUpdateBodySchema,
   typingDueQuerySchema,
   typingHistoryQuerySchema,
-  typingListBodySchema,
   typingMarkBodySchema,
   typingQueueQuerySchema,
   typingSessionBodySchema,
@@ -82,6 +79,7 @@ import {
   billingPlansResponseSchema,
   bookDetailResponseSchema,
   bookListResponseSchema,
+  bookPreferencesResponseSchema,
   bookUnitResponseSchema,
   bookUnitsResponseSchema,
   chineseArrayResponseSchema,
@@ -105,9 +103,7 @@ import {
   profileResponseSchema,
   pushTokenRegistrationResponseSchema,
   pushTokenRemovalResponseSchema,
-  quizSubmitResponseSchema,
   wechatPaymentResponseSchema,
-  quizWordsResponseSchema,
   refreshResponseSchema,
   reloginRequiredResponseSchema,
   reviewResponseSchema,
@@ -127,18 +123,15 @@ import {
   vocabDetailResponseSchema,
   vocabListResponseSchema,
   vocabStatsResponseSchema,
+  wordScoresResponseSchema,
   typingActivityResponseSchema,
   typingAnswerResponseSchema,
   typingArticleAnswerResponseSchema,
   typingArticleResponseSchema,
   typingArticlesResponseSchema,
-  typingCreateListResponseSchema,
-  typingDeleteListResponseSchema,
-  typingDeleteResponseSchema,
   typingDueArticlesResponseSchema,
   typingFlushReviewsResponseSchema,
   typingHistoryResponseSchema,
-  typingListsResponseSchema,
   typingMarkResponseSchema,
   typingQueueResponseSchema,
   typingSessionResponseSchema,
@@ -158,10 +151,12 @@ const subjectBody = registry.register('SubjectBody', subjectBodySchema)
 const studentNameBody = registry.register('StudentNameBody', studentNameBodySchema)
 const roleBody = registry.register('RoleBody', roleBodySchema)
 const vocabListQuery = registry.register('VocabListQuery', vocabListQuerySchema)
+const wordScoresQuery = registry.register('WordScoresQuery', wordScoresQuerySchema)
 const randomCountQuery = registry.register('RandomCountQuery', randomCountQuerySchema)
 const globalMapQuery = registry.register('GlobalMapQuery', globalMapQuerySchema)
 const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
 const bookSessionQuery = registry.register('BookSessionQuery', bookSessionQuerySchema)
+const bookPreferencesBody = registry.register('BookPreferencesBody', bookPreferencesBodySchema)
 const bookMapQuery = registry.register('BookMapQuery', bookMapQuerySchema)
 const typingQueueQuery = registry.register('TypingQueueQuery', typingQueueQuerySchema)
 const screeningQueueQuery = registry.register('ScreeningQueueQuery', screeningQueueQuerySchema)
@@ -172,22 +167,11 @@ const screeningAnswerBody = registry.register(
 const chineseTodayQuery = registry.register('ChineseTodayQuery', chineseTodayQuerySchema)
 const reviewQuery = registry.register('ReviewQuery', reviewQuerySchema)
 const historyQuery = registry.register('HistoryQuery', historyQuerySchema)
-const quizWordsQuery = registry.register('QuizWordsQuery', quizWordsQuerySchema)
-const quizSubmitBody = registry.register('QuizSubmitBody', quizSubmitBodySchema)
 const typingSummaryQuery = registry.register('TypingSummaryQuery', typingSummaryQuerySchema)
-const typingListBody = registry.register('TypingListBody', typingListBodySchema)
 const typingMarkBody = registry.register('TypingMarkBody', typingMarkBodySchema)
 const typingActivityBody = registry.register('TypingActivityBody', typingActivityBodySchema)
 const typingHistoryQuery = registry.register('TypingHistoryQuery', typingHistoryQuerySchema)
 const typingSessionBody = registry.register('TypingSessionBody', typingSessionBodySchema)
-const typingArticleCreateBody = registry.register(
-  'TypingArticleCreateBody',
-  typingArticleCreateBodySchema
-)
-const typingArticleUpdateBody = registry.register(
-  'TypingArticleUpdateBody',
-  typingArticleUpdateBodySchema
-)
 const typingArticleAnswerBody = registry.register(
   'TypingArticleAnswerBody',
   typingArticleAnswerBodySchema
@@ -341,6 +325,7 @@ const userMutationResponse = registry.register('UserMutationResponse', userMutat
 const vocabListResponse = registry.register('VocabListResponse', vocabListResponseSchema)
 const vocabDetailResponse = registry.register('VocabDetailResponse', vocabDetailResponseSchema)
 const vocabStatsResponse = registry.register('VocabStatsResponse', vocabStatsResponseSchema)
+const wordScoresResponse = registry.register('WordScoresResponse', wordScoresResponseSchema)
 const globalMapResponse = registry.register('GlobalMapResponse', globalMapResponseSchema)
 const bookProgressResponse = registry.register('BookProgressResponse', bookProgressResponseSchema)
 const dueCountResponse = registry.register('DueCountResponse', dueCountResponseSchema)
@@ -372,20 +357,13 @@ const bookListResponse = registry.register('BookListResponse', bookListResponseS
 const bookDetailResponse = registry.register('BookDetailResponse', bookDetailResponseSchema)
 const bookUnitsResponse = registry.register('BookUnitsResponse', bookUnitsResponseSchema)
 const bookUnitResponse = registry.register('BookUnitResponse', bookUnitResponseSchema)
+const bookPreferencesResponse = registry.register(
+  'BookPreferencesResponse',
+  bookPreferencesResponseSchema
+)
 const reviewResponse = registry.register('ReviewResponse', reviewResponseSchema)
 const historyResponse = registry.register('HistoryResponse', historyResponseSchema)
-const quizWordsResponse = registry.register('QuizWordsResponse', quizWordsResponseSchema)
-const quizSubmitResponse = registry.register('QuizSubmitResponse', quizSubmitResponseSchema)
 const typingSummaryResponse = registry.register('TypingSummaryResponse', typingSummaryResponseSchema)
-const typingListsResponse = registry.register('TypingListsResponse', typingListsResponseSchema)
-const typingCreateListResponse = registry.register(
-  'TypingCreateListResponse',
-  typingCreateListResponseSchema
-)
-const typingDeleteListResponse = registry.register(
-  'TypingDeleteListResponse',
-  typingDeleteListResponseSchema
-)
 const chatSendResponse = registry.register('ChatSendResponse', chatSendResponseSchema)
 const chatHistoryResponse = registry.register('ChatHistoryResponse', chatHistoryResponseSchema)
 const chatQuotaResponse = registry.register('ChatQuotaResponse', chatQuotaResponseSchema)
@@ -409,7 +387,6 @@ const typingArticleAnswerResponse = registry.register(
   'TypingArticleAnswerResponse',
   typingArticleAnswerResponseSchema
 )
-const typingDeleteResponse = registry.register('TypingDeleteResponse', typingDeleteResponseSchema)
 const chineseObjectResponse = registry.register(
   'ChineseObjectResponse',
   chineseObjectResponseSchema
@@ -646,6 +623,27 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
+  path: '/api/books/preferences',
+  tags: ['books'],
+  summary: '读取学习者词书偏好',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(bookPreferencesResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'put',
+  path: '/api/books/preferences',
+  tags: ['books'],
+  summary: '更新学习者词书偏好',
+  security: [{ bearerAuth: [] }],
+  request: {
+    body: { content: { 'application/json': { schema: bookPreferencesBody } } }
+  },
+  responses: { 200: success(bookPreferencesResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
   path: '/api/books/{code}',
   tags: ['books'],
   summary: '词书详情',
@@ -745,6 +743,16 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
+  path: '/api/vocab/scores',
+  tags: ['vocab'],
+  summary: '单词掌握分总览',
+  security: [{ bearerAuth: [] }],
+  request: { query: wordScoresQuery },
+  responses: { 200: success(wordScoresResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
   path: '/api/vocab/maps/global',
   tags: ['vocab'],
   summary: '全局词汇图谱',
@@ -815,26 +823,6 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
-  path: '/api/training/quiz/words',
-  tags: ['training'],
-  summary: '测验题目',
-  security: [{ bearerAuth: [] }],
-  request: { query: quizWordsQuery },
-  responses: { 200: success(quizWordsResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'post',
-  path: '/api/training/quiz/submit',
-  tags: ['training'],
-  summary: '提交测验',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: quizSubmitBody } } } },
-  responses: { 200: success(quizSubmitResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'get',
   path: '/api/screening/queue',
   tags: ['training'],
   summary: '快速筛选队列',
@@ -861,35 +849,6 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { query: typingSummaryQuery },
   responses: { 200: success(typingSummaryResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'get',
-  path: '/api/typing/lists',
-  tags: ['typing'],
-  summary: '练习词表列表',
-  security: [{ bearerAuth: [] }],
-  responses: { 200: success(typingListsResponse) }
-})
-
-registry.registerPath({
-  method: 'post',
-  path: '/api/typing/lists',
-  tags: ['typing'],
-  summary: '创建练习词表',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: typingListBody } } } },
-  responses: { 201: success(typingCreateListResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'delete',
-  path: '/api/typing/lists/{id}',
-  tags: ['typing'],
-  summary: '删除练习词表',
-  security: [{ bearerAuth: [] }],
-  request: { params: idParams },
-  responses: { 200: success(typingDeleteListResponse), 400: badRequest }
 })
 
 registry.registerPath({
@@ -971,16 +930,6 @@ registry.registerPath({
 })
 
 registry.registerPath({
-  method: 'post',
-  path: '/api/typing/articles',
-  tags: ['typing'],
-  summary: '创建短文',
-  security: [{ bearerAuth: [] }],
-  request: { body: { content: { 'application/json': { schema: typingArticleCreateBody } } } },
-  responses: { 201: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
   method: 'get',
   path: '/api/typing/articles/due',
   tags: ['typing'],
@@ -1001,32 +950,6 @@ registry.registerPath({
 })
 
 registry.registerPath({
-  method: 'post',
-  path: '/api/typing/articles/{id}/preview',
-  tags: ['typing'],
-  summary: '预览短文编辑影响',
-  security: [{ bearerAuth: [] }],
-  request: {
-    params: idParams,
-    body: { content: { 'application/json': { schema: typingArticleUpdateBody } } }
-  },
-  responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'put',
-  path: '/api/typing/articles/{id}',
-  tags: ['typing'],
-  summary: '更新短文',
-  security: [{ bearerAuth: [] }],
-  request: {
-    params: idParams,
-    body: { content: { 'application/json': { schema: typingArticleUpdateBody } } }
-  },
-  responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
   method: 'get',
   path: '/api/typing/articles/{id}',
   tags: ['typing'],
@@ -1034,16 +957,6 @@ registry.registerPath({
   security: [{ bearerAuth: [] }],
   request: { params: idParams },
   responses: { 200: success(typingArticleResponse), 400: badRequest }
-})
-
-registry.registerPath({
-  method: 'delete',
-  path: '/api/typing/articles/{id}',
-  tags: ['typing'],
-  summary: '删除短文',
-  security: [{ bearerAuth: [] }],
-  request: { params: idParams },
-  responses: { 200: success(typingDeleteResponse), 400: badRequest }
 })
 
 registry.registerPath({
@@ -1443,14 +1356,16 @@ registry.registerPath({
   method: 'get',
   path: '/api/tts',
   tags: ['tts'],
-  summary: '文本转语音',
+  summary: '预渲染音频',
   request: { query: ttsQuery },
   responses: {
     200: {
-      description: 'MP3 音频',
+      description: 'MP3 音频（未配置外部静态地址时本地流式返回）',
       content: { 'audio/mpeg': { schema: z.string().openapi({ format: 'binary' }) } }
     },
-    400: badRequest
+    302: { description: '命中外部静态音频（NAS/CDN）时重定向' },
+    400: badRequest,
+    404: { description: '没有预渲染音频（不播放，不再实时合成）' }
   }
 })
 

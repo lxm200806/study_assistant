@@ -1,11 +1,14 @@
 import { Router } from 'express'
 import {
   registerHandler,
+  sendSmsHandler,
+  checkUsernameHandler,
   loginHandler,
   refreshHandler,
   profileHandler,
   onboardHandler,
   wechatLoginHandler,
+  bindGuestPhoneHandler,
   setSubjectHandler,
   listStudentsHandler,
   createStudentHandler,
@@ -36,13 +39,16 @@ import {
   onboardBodySchema,
   refreshBodySchema,
   registerBodySchema,
+  smsSendBodySchema,
+  usernameCheckBodySchema,
+  wechatCodeBodySchema,
+  guestPhoneBodySchema,
   roleBodySchema,
   setActiveStudentBodySchema,
   studentNameBodySchema,
   subjectBodySchema,
   twoFactorCodeBodySchema
 } from '../validation/schemas'
-import { isProduction } from '../config/env'
 import { RATE_LIMITS } from '../config/rate-limits'
 
 const router = Router()
@@ -56,6 +62,10 @@ const loginLimit = rateLimit({
 const refreshLimit = rateLimit({ ...RATE_LIMITS.authRefresh, keyPrefix: 'auth-refresh' })
 const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-password' })
 
+const smsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-sms' })
+
+router.post('/username/check', validateBody(usernameCheckBodySchema), checkUsernameHandler)
+router.post('/sms/send', smsLimit, validateBody(smsSendBodySchema), sendSmsHandler)
 router.post('/register', registerLimit, validateBody(registerBodySchema), registerHandler)
 router.post('/login', loginLimit, validateBody(credentialsBodySchema), loginHandler)
 router.post('/refresh', refreshLimit, validateBody(refreshBodySchema), refreshHandler)
@@ -78,12 +88,18 @@ router.put('/role', authMiddleware, validateBody(roleBodySchema), setRoleHandler
 router.put('/students/active', authMiddleware, validateBody(setActiveStudentBodySchema), setActiveStudentHandler)
 router.put('/students/:id', authMiddleware, validateParams(idParamsSchema), validateBody(studentNameBodySchema), renameStudentHandler)
 router.delete('/students/:id', authMiddleware, validateParams(idParamsSchema), archiveStudentHandler)
-if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {
-  router.post(
-    '/wechat',
-    rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
-    wechatLoginHandler
-  )
-}
+router.post(
+  '/wechat',
+  rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
+  validateBody(wechatCodeBodySchema),
+  wechatLoginHandler
+)
+router.post(
+  '/guest/phone',
+  authMiddleware,
+  smsLimit,
+  validateBody(guestPhoneBodySchema),
+  bindGuestPhoneHandler
+)
 
 export default router

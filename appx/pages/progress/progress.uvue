@@ -1,0 +1,360 @@
+<template>
+  <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <text v-if="loading" class="state">正在读取记录…</text>
+    <template v-else>
+      <view class="zhiyu-head">
+        <text class="zhiyu-label">知语分</text>
+        <text class="zhiyu-num">{{ zhiyuScore }}</text>
+        <text class="streak">连续学习 {{ streak }} 天</text>
+      </view>
+
+      <view class="section-row">
+        <text class="section">知语分</text>
+        <text class="readout">{{ zhiyuReadout }}</text>
+      </view>
+      <view class="plot">
+        <view class="y-axis">
+          <text class="y-label">{{ maxZhiyu }}</text>
+          <text class="y-label">{{ midZhiyu }}</text>
+          <text class="y-label">0</text>
+        </view>
+        <view class="chart">
+          <view
+            v-for="(day, index) in days"
+            :key="'z-' + day.date"
+            class="col"
+            @tap="selectedIndex = index"
+          >
+            <view :class="['bar', 'zhiyu', selectedIndex === index ? 'on' : '']" :style="{ height: barPx(day.zhiyuScore, maxZhiyu) }" />
+          </view>
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+
+      <view class="section-row">
+        <text class="section">新学的词</text>
+        <text class="readout">{{ wordReadout }}</text>
+      </view>
+      <view class="plot">
+        <view class="y-axis">
+          <text class="y-label">{{ maxWords }}</text>
+          <text class="y-label">{{ midWords }}</text>
+          <text class="y-label">0</text>
+        </view>
+        <view class="chart">
+          <view
+            v-for="(day, index) in days"
+            :key="'w-' + day.date"
+            class="col"
+            @tap="selectedIndex = index"
+          >
+            <view :class="['bar', selectedIndex === index ? 'on' : '']" :style="{ height: barPx(day.wordCount, maxWords) }" />
+          </view>
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+
+      <view class="section-row">
+        <text class="section">当天得分</text>
+        <text class="readout">{{ scoreReadout }}</text>
+      </view>
+      <view class="plot">
+        <view class="y-axis">
+          <text class="y-label">{{ maxScore }}</text>
+          <text class="y-label">{{ midScore }}</text>
+          <text class="y-label">0</text>
+        </view>
+        <view class="chart">
+          <view
+            v-for="(day, index) in days"
+            :key="'s-' + day.date"
+            class="col"
+            @tap="selectedIndex = index"
+          >
+            <view :class="['bar', 'score', selectedIndex === index ? 'on' : '']" :style="{ height: barPx(day.practiceScore, maxScore) }" />
+          </view>
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+
+      <view class="section-row">
+        <text class="section">学习时间</text>
+        <text class="readout">{{ timeReadout }}</text>
+      </view>
+      <view class="plot">
+        <view class="y-axis">
+          <text class="y-label">{{ maxMinutes }}</text>
+          <text class="y-label">{{ midMinutes }}</text>
+          <text class="y-label">0</text>
+        </view>
+        <view class="chart">
+          <view
+            v-for="(day, index) in days"
+            :key="'m-' + day.date"
+            class="col"
+            @tap="selectedIndex = index"
+          >
+            <view :class="['bar', 'time', selectedIndex === index ? 'on' : '']" :style="{ height: barPx(day.minutes, maxMinutes) }" />
+          </view>
+        </view>
+      </view>
+      <view class="axis">
+        <text class="axis-label">{{ startLabel }}</text>
+        <text class="axis-label">{{ endLabel }}</text>
+      </view>
+    </template>
+    <StudentNav active="progress" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { statsAPI, vocabularyAPI, type StudyHistoryDay } from '@/services/learning'
+import { requireEnglishStudent } from '@/utils/subject'
+
+const userStore = useUserStore()
+const loading = ref(true)
+const streak = ref(0)
+const days = ref<StudyHistoryDay[]>([])
+const selectedIndex = ref(-1)
+const zhiyuScore = ref('—')
+
+const maxMinutes = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].minutes > max) max = days.value[i].minutes
+  }
+  return max
+})
+const maxWords = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].wordCount > max) max = days.value[i].wordCount
+  }
+  return max
+})
+const maxScore = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].practiceScore > max) max = days.value[i].practiceScore
+  }
+  return max
+})
+const midScore = computed(() => Math.round(maxScore.value / 2))
+const maxZhiyu = computed(() => {
+  let max = 1
+  for (let i = 0; i < days.value.length; i++) {
+    if (days.value[i].zhiyuScore > max) max = days.value[i].zhiyuScore
+  }
+  return max
+})
+const midZhiyu = computed(() => Math.round(maxZhiyu.value / 2))
+const midWords = computed(() => Math.round(maxWords.value / 2))
+const midMinutes = computed(() => Math.round(maxMinutes.value / 2))
+const startLabel = computed(() => shortDate(days.value[0]?.date ?? ''))
+const endLabel = computed(() => shortDate(days.value[days.value.length - 1]?.date ?? ''))
+const selected = computed(() => {
+  const index = selectedIndex.value
+  if (index < 0 || index >= days.value.length) return null
+  return days.value[index]
+})
+const zhiyuReadout = computed(() => {
+  const day = selected.value
+  if (day == null) return '点一根柱子看当天知语分'
+  return `${shortDate(day.date)}　${day.zhiyuScore} 分`
+})
+const wordReadout = computed(() => {
+  const day = selected.value
+  if (day == null) return '点一根柱子看当天数量'
+  return `${shortDate(day.date)}　${day.wordCount} 词`
+})
+const scoreReadout = computed(() => {
+  const day = selected.value
+  if (day == null) return '点一根柱子看当天分数'
+  return `${shortDate(day.date)}　${day.practiceScore} 分`
+})
+const timeReadout = computed(() => {
+  const day = selected.value
+  if (day == null) return '点一根柱子看当天时间'
+  return `${shortDate(day.date)}　${day.minutes} 分钟`
+})
+
+function shortDate(value: string): string {
+  const parts = value.split('-')
+  if (parts.length < 3) return value
+  return `${Number(parts[1])}/${Number(parts[2])}`
+}
+
+function barPx(value: number, max: number): string {
+  const height = max <= 0 || value <= 0 ? 2 : Math.max(4, Math.round((value / max) * 72))
+  return `${height}px`
+}
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+  loading.value = true
+  try {
+    const result = await statsAPI.history(30)
+    streak.value = result.data?.streak ?? 0
+    days.value = result.data?.days ?? []
+    selectedIndex.value = days.value.length - 1
+    try {
+      const scores = await vocabularyAPI.scores(1)
+      const summary = scores.data?.summary
+      zhiyuScore.value = summary != null ? String(summary.totalScore) : '—'
+    } catch (_) {
+      zhiyuScore.value = '—'
+    }
+  } catch (_) {
+    uni.showToast({ title: '进度没读出来', icon: 'none' })
+  } finally {
+    loading.value = false
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: calc(100vh - var(--window-top, 0px));
+  box-sizing: border-box;
+  padding: 8px 16px 96px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.state {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.zhiyu-head {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.zhiyu-label,
+.streak {
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.zhiyu-num {
+  margin-left: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.streak {
+  margin-left: 16px;
+}
+
+.section-row {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 2px 0 4px;
+}
+
+.section {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.readout {
+  margin-left: 12px;
+  font-size: 13px;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.plot {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.y-axis {
+  width: 28px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-right: 6px;
+}
+
+.y-label {
+  font-size: 10px;
+  line-height: 1;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.chart {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  height: 72px;
+}
+
+.col {
+  flex: 1;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin: 0 1px;
+}
+
+.bar {
+  width: 100%;
+  border-radius: 2px;
+  background-color: var(--appx-accent, #0f6e6a);
+  opacity: 0.45;
+}
+
+.bar.on {
+  opacity: 1;
+}
+
+.bar.zhiyu {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.bar.score {
+  background-color: var(--appx-ink, #1f1a14);
+}
+
+.bar.time {
+  background-color: var(--appx-text-2, #6d645b);
+}
+
+.axis {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+.axis-label {
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

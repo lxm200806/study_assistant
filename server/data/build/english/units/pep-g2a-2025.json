@@ -1,0 +1,72 @@
+{
+  "code": "pep-g2a-2025",
+  "name": "人教 PEP 二上（新课标）",
+  "description": "义务教育教科书《英语（PEP）》二上（2025 新教材）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学二上",
+  "targetWordCount": 31,
+  "source": "zhiyuwords-sqlite:superword_book122",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "red",
+        "green",
+        "blue",
+        "yellow",
+        "orange",
+        "brown"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "clean",
+        "floor",
+        "table",
+        "feed",
+        "help"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "happy",
+        "sad",
+        "angry",
+        "hungry",
+        "tired"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5",
+      "words": [
+        "toy",
+        "car",
+        "doll",
+        "ball",
+        "boat"
+      ]
+    }
+  ]
+}

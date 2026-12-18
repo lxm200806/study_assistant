@@ -2,6 +2,7 @@ import 'dotenv/config'
 import fs from 'node:fs'
 import path from 'node:path'
 import { loadGlobalSenses, sensesDirPath } from '../src/data/vocabulary/senses'
+import { loadHeteronyms } from '../src/data/vocabulary/heteronyms'
 import {
   ASSET_EXAMPLE_MAX_CHARS,
   audioAssetRoot,
@@ -12,6 +13,7 @@ import {
   getAudioProfile,
   listAudioProfiles,
   prepareAssetText,
+  wordSynthesisOverride,
   type AudioProfile
 } from '../src/services/audio-assets'
 import { synthesizeLocalAudio } from '../src/services/tts-local'
@@ -25,7 +27,7 @@ const KOKORO_SECONDS_PER_WORD = 0.65
 const KOKORO_SECONDS_PER_EXAMPLE = 1.1
 
 const USAGE = `
-词典音频资产生成（senses 单词 + 例句 → data/audio/<profile>）
+词典音频资产生成（senses 单词 + 例句 → assets/audio/<profile>）
 
 用法：
   npm run tts:assets -- [options]
@@ -39,19 +41,21 @@ const USAGE = `
   --manifest-only              只扫描目录并重建 manifest，不生成音频
   --force                      已有音频也重新生成
   --retry <n>                  单条失败重试次数，默认 ${DEFAULT_RETRY}
-  --asset-dir <dir>            资产根目录，默认 TTS_ASSET_DIR 或 server/data/audio
+  --asset-dir <dir>            资产根目录，默认 TTS_ASSET_DIR 或 assets/audio
   --verbose                    每条都打印进度
   --help                       显示帮助
 
 目录：
-  data/audio/<profile>/words/<首字母>/<slug>.mp3
-  data/audio/<profile>/examples/<hash前两位>/<hash>.mp3
-  data/audio/<profile>/manifest.json     每次运行后重建的清单/报告
-  data/audio/profiles.json               音色档案快照
+  assets/audio/<profile>/words/<首字母>/<slug>.mp3
+  assets/audio/<profile>/examples/<hash前两位>/<hash>.mp3
+  assets/audio/<profile>/manifest.json     每次运行后重建的清单/报告
+  assets/audio/<profile>/word-index.json   客户端单词直连索引
+  assets/audio/<profile>/examples-index/   客户端例句直连索引（按哈希分桶）
+  assets/audio/profiles.json               音色档案快照
 
 说明：
   - 直接调用 tts-service sidecar（默认 http://127.0.0.1:8020）。
-  - /api/tts 会优先读取本资产库；没有命中再走旧 tts-cache / 实时合成。
+  - /api/tts 只读取本资产库；没有命中直接 404，不再实时合成。
   - 例句按清洗后的文本哈希命名，最长 ${ASSET_EXAMPLE_MAX_CHARS} 字符（与 /api/tts 查询上限一致）。
   - 目录是“有没有音频”的权威来源；manifest 只是清单和审计。
   - H5 女声短词仍直接走有道，资产库主要服务 App/小程序、男声和 native 路径。
@@ -343,6 +347,30 @@ function buildSources(): {
   const unsupportedExamples: Array<{ text: string; reason: string }> = []
   const unsupportedExampleKeys = new Set<string>()
 
+  const addExample = (rawText: string, sourceWord: string) => {
+    const raw = rawText.trim()
+    if (!raw) return
+    const example = prepareAssetText(raw, 'example')
+    if (!example) {
+      if (!unsupportedExampleKeys.has(raw.toLowerCase())) {
+        unsupportedExampleKeys.add(raw.toLowerCase())
+        unsupportedExamples.push({ text: raw, reason: unsupportedReason(raw) })
+      }
+      return
+    }
+    const existing = exampleMap.get(example.key)
+    if (existing) {
+      if (!existing.sources.includes(sourceWord)) existing.sources.push(sourceWord)
+      return
+    }
+    exampleMap.set(example.key, {
+      text: example.display,
+      key: example.key,
+      relative: buildExampleAssetRelativePath(example.key),
+      sources: [sourceWord]
+    })
+  }
+
   for (const word of Object.keys(senses).sort()) {
     const prepared = prepareAssetText(word, 'word')
     if (!prepared) {
@@ -359,28 +387,17 @@ function buildSources(): {
     const entry = senses[word]
     for (const meaning of entry.meanings || []) {
       for (const sentence of meaning.sentences || []) {
-        const raw = (sentence.en || '').trim()
-        if (!raw) continue
-        const example = prepareAssetText(raw, 'example')
-        if (!example) {
-          if (!unsupportedExampleKeys.has(raw.toLowerCase())) {
-            unsupportedExampleKeys.add(raw.toLowerCase())
-            unsupportedExamples.push({ text: raw, reason: unsupportedReason(raw) })
-          }
-          continue
-        }
-        const existing = exampleMap.get(example.key)
-        if (existing) {
-          if (!existing.sources.includes(word)) existing.sources.push(word)
-        } else {
-          exampleMap.set(example.key, {
-            text: example.display,
-            key: example.key,
-            relative: buildExampleAssetRelativePath(example.key),
-            sources: [word]
-          })
-        }
+        addExample(sentence.en || '', word)
       }
+    }
+  }
+
+  // 注册表中的强异义项例句（月份义、KEW 分义等）不一定在全局 senses 里，
+  // 也必须进入音频资产库，否则月份卡的例句会静默无音。
+  for (const sense of loadHeteronyms().values()) {
+    const sourceWord = sense.word.trim().toLowerCase()
+    for (const example of sense.examples || []) {
+      addExample(example.en || '', sourceWord)
     }
   }
 
@@ -464,7 +481,12 @@ async function main(): Promise<void> {
         continue
       }
       plannedPaths.add(item.relative)
-      jobs.push({ kind: 'words', text: item.text, relative: item.relative, label: item.word })
+      jobs.push({
+        kind: 'words',
+        text: wordSynthesisOverride(item.word) ?? item.text,
+        relative: item.relative,
+        label: item.word
+      })
       plannedWords += 1
     }
   }
@@ -754,6 +776,59 @@ async function main(): Promise<void> {
 
   writeJsonAtomic(path.join(options.assetDir, 'profiles.json'), listAudioProfiles())
   writeJsonAtomic(path.join(profileDir, 'manifest.json'), manifest)
+
+  // 客户端单词直连 NAS 的轻量索引：单词 → 相对路径。
+  // 只收单词/短语，不包含例句；例句仍由 /api/tts 解析 hash。
+  // 路径与 manifest 保持同一来源，重新生成后自动更新。
+  const wordIndex: Record<string, string> = {}
+  for (const item of finalPresentWords) {
+    wordIndex[item.word] = item.relative
+    const lower = item.word.trim().toLowerCase().replace(/\s+/g, ' ')
+    if (lower.length > 0 && wordIndex[lower] == null) {
+      wordIndex[lower] = item.relative
+    }
+  }
+  writeJsonAtomic(path.join(profileDir, 'word-index.json'), {
+    version: 1,
+    profile: profile.id,
+    words: wordIndex
+  })
+  console.log(`word-index：${path.join(profileDir, 'word-index.json')}`)
+
+  // 客户端例句直连索引：按归一化文本做 FNV-1a 哈希分桶。
+  // 按首字母/第二字母分片会被 "The ..." 这类高频句首拖垮（th 仍有 742KB raw），
+  // 所以改成均匀哈希桶，首播一个句子只拉一个很小的桶。
+  const EXAMPLE_INDEX_BUCKETS = 64
+  function exampleBucket(key: string): number {
+    let hash = 0x811c9dc5
+    for (let i = 0; i < key.length; i += 1) {
+      hash ^= key.charCodeAt(i)
+      hash = Math.imul(hash, 0x01000193)
+    }
+    return (hash >>> 0) % EXAMPLE_INDEX_BUCKETS
+  }
+  const exampleIndexDir = path.join(profileDir, 'examples-index')
+  fs.rmSync(exampleIndexDir, { recursive: true, force: true })
+  const exampleBuckets = new Map<number, Record<string, string>>()
+  for (const item of finalPresentExamples) {
+    const bucket = exampleBucket(item.key)
+    let entries = exampleBuckets.get(bucket)
+    if (!entries) {
+      entries = {}
+      exampleBuckets.set(bucket, entries)
+    }
+    entries[item.key] = item.relative
+  }
+  for (let index = 0; index < EXAMPLE_INDEX_BUCKETS; index += 1) {
+    const shard = `bucket-${String(index).padStart(2, '0')}`
+    writeJsonAtomic(path.join(exampleIndexDir, `${shard}.json`), {
+      version: 1,
+      profile: profile.id,
+      shard,
+      entries: exampleBuckets.get(index) || {}
+    })
+  }
+  console.log(`examples-index：${exampleIndexDir}（${EXAMPLE_INDEX_BUCKETS} 个哈希分桶）`)
   console.log(`manifest：${path.join(profileDir, 'manifest.json')}`)
 
   if (orphanWords.length || orphanExamples.length) {

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  bookPreferencesBodySchema,
   bookSessionQuerySchema,
   chineseReviewBodySchema,
   completeSessionBodySchema,
@@ -39,6 +40,7 @@ describe('validation schemas', () => {
 
   it('validates practice and typing answers', () => {
     expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'reading', isCorrect: true }).success).toBe(true)
+    expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'reading', isCorrect: true, familiar: false }).success).toBe(true)
     expect(practiceBodySchema.safeParse({ wordId: 'w1', type: 'all', isCorrect: true }).success).toBe(false)
     expect(typingAnswerBodySchema.safeParse({ wordId: 'w1', isCorrect: true }).success).toBe(true)
     expect(typingAnswerBodySchema.safeParse({ wordId: 'w1', isCorrect: true, mode: 'x' }).success).toBe(false)
@@ -48,5 +50,12 @@ describe('validation schemas', () => {
     expect(chineseReviewBodySchema.safeParse({ pointId: 'p1', selfRating: 'known' }).success).toBe(true)
     expect(chineseReviewBodySchema.safeParse({ pointId: 'p1', selfRating: '' }).success).toBe(true)
     expect(chineseReviewBodySchema.safeParse({ pointId: 'p1', selfRating: 'maybe' }).success).toBe(false)
+  })
+
+  it('validates book preferences payloads', () => {
+    expect(bookPreferencesBodySchema.safeParse({ activeBookCode: 'mse-ket' }).success).toBe(true)
+    expect(bookPreferencesBodySchema.safeParse({ unitBookCode: '' }).success).toBe(true)
+    expect(bookPreferencesBodySchema.safeParse({ activeBookCode: '' }).success).toBe(false)
+    expect(bookPreferencesBodySchema.safeParse({}).success).toBe(false)
   })
 })

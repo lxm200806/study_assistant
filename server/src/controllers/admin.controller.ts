@@ -4,7 +4,7 @@ import { auditAdminAction, listAdminAudit } from '../services/audit.service'
 import { addCredits, getEntitlements, grantPermissions, revokePermissions } from '../entitlements/entitlement.service'
 import { PERMISSIONS_CATALOG } from '../entitlements/permissions'
 import prisma from '../prisma/client'
-import { refundPaymentOrder } from '../services/billing.service'
+import { clearBillingPlansCache, refundPaymentOrder } from '../services/billing.service'
 import { internalError } from '../utils/http-errors'
 import { validatedParams, validatedQuery } from '../validation/validate'
 import type {
@@ -253,6 +253,7 @@ export async function patchPlanHandler(req: Request, res: Response) {
       data: body,
       include: { permissions: { orderBy: { permissionKey: 'asc' } } }
     })
+    clearBillingPlansCache()
     await auditAdminAction({
       actorId: req.userId,
       action: 'admin.plan.patch',

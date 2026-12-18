@@ -1,0 +1,113 @@
+{
+  "x-ray": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "X-raying"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "X-rays"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "X-rayed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "X-rayed"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "X-rays"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "x-ray",
+      "uk": "ˈeks-reɪ",
+      "us": "ˈeks-ˌreɪ"
+    },
+    "pronunciation": {
+      "wordAudio": "word/x-ray.mp3",
+      "slowAudio": "split/x-ray.mp3",
+      "phonemes": [
+        {
+          "symbol": "eks",
+          "audio": "phonemes/22.mp3",
+          "letterIndexes": [
+            0
+          ]
+        },
+        {
+          "symbol": "r",
+          "audio": "phonemes/78.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "eɪ",
+          "audio": "phonemes/28.mp3",
+          "letterIndexes": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "xerox": {
+    "pronunciation": {
+      "wordAudio": "word/xerox.mp3"
+    }
+  },
+  "xi'an": {
+    "syllables": {
+      "spelling": "Xi-'an",
+      "uk": "ˈʃiː-ˈæn",
+      "us": "ˈʃi-ˈæn"
+    },
+    "pronunciation": {
+      "wordAudio": "word/xi'an.mp3",
+      "slowAudio": "split/xi'an.mp3",
+      "syllableClips": [
+        {
+          "startMs": 1925,
+          "durationMs": 757
+        },
+        {
+          "startMs": 2922,
+          "durationMs": 710
+        }
+      ],
+      "phonemes": [
+        {
+          "symbol": "ks",
+          "audio": "phonemes/53.mp3"
+        },
+        {
+          "symbol": "aɪ",
+          "audio": "phonemes/2.mp3"
+        },
+        {
+          "symbol": "eɪ",
+          "audio": "phonemes/28.mp3"
+        },
+        {
+          "symbol": "n",
+          "audio": "phonemes/69.mp3"
+        }
+      ]
+    }
+  }
+}

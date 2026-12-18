@@ -1,0 +1,1855 @@
+<template>
+  <view class="desk">
+    <view v-if="phase === 'setup' && autoStarting" class="setup">
+      <view class="auto-starting">
+        <text class="auto-starting-text">正在进入{{ unitLabel }}…</text>
+      </view>
+    </view>
+    <view v-else-if="phase === 'setup'" class="setup">
+      <view class="setup-head">
+        <text class="settings-link" @tap="openSettings">设置</text>
+      </view>
+
+      <BookSwitcher v-if="unitCode.length === 0" compact dense />
+
+      <view class="summary">
+        <text class="summary-item">总计 {{ bookWordCount }}</text>
+        <text class="summary-item">已学 {{ readingStats.total }}</text>
+        <text class="summary-item">掌握 {{ readingStats.mastered }}</text>
+        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
+      </view>
+
+      <template v-if="unitCode.length > 0">
+        <text class="hint">只学这一单元的词。知语主题词汇 A1 第 1 课会显示音节和自然拼读。</text>
+      </template>
+      <template v-else>
+        <text class="label">词从哪来</text>
+        <view class="chips">
+          <view :class="['chip', sourceMode === 'smart' ? 'on' : '']" @tap="sourceMode = 'smart'">智能推荐</view>
+          <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
+        </view>
+        <text class="hint">{{ sourceMode === 'screen'
+          ? '快速筛选只测不学：看英文选中文，一次选择直接写筛选结果，不再学习一遍。'
+          : '智能推荐：优先到期、薄弱词；先学后测，检测为看英文选中文。' }}</text>
+
+        <text class="label">本组词数</text>
+        <view class="chips">
+          <view
+            v-for="count in groupCounts"
+            :key="count"
+            :class="['chip', vocabStore.studySettings.wordsPerGroup === count ? 'on' : '']"
+            @tap="setWordsPerGroup(count)"
+          >{{ count }}</view>
+        </view>
+      </template>
+
+      <button class="start" :disabled="starting" @tap="startTraining">{{ starting ? '加载中…' : '开始' }}</button>
+    </view>
+
+    <view v-else-if="phase === 'study'" class="practice">
+      <view class="progress-track">
+        <view class="progress-fill" :style="{ width: progressPct + '%' }" />
+      </view>
+      <view class="topbar">
+        <text class="top-meta">{{ studyTitle }} · {{ studyIndex + 1 }}/{{ words.length }}</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+        </view>
+      </view>
+
+      <view class="stage">
+        <view class="intro-art">
+          <image v-if="thumb.length > 0" class="intro-art-img" :src="thumb" mode="aspectFill" />
+        </view>
+        <view class="word-row">
+          <view v-if="studyPhonics" class="syllable-word">
+            <text
+              v-for="(part, index) in studyPhonics.syllables"
+              :key="'sy-' + index"
+              :class="['syllable', syllableState(index)]"
+              :style="{ color: syllableColor(index) }"
+              @tap.stop="playStudySyllable(index)"
+            >{{ syllableText(part, index) }}</text>
+          </view>
+          <text v-else class="big-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
+          <text class="speaker" @tap.stop="playCurrent">🔊</text>
+        </view>
+        <view v-if="studyPhonics && studyPhonics.sounds.length > 0" class="ipa-row">
+          <text class="ipa-slash">/</text>
+          <text
+            v-for="(sound, index) in studyPhonics.sounds"
+            :key="'ipa-' + index"
+            :class="['ipa-box', syllableState(index)]"
+            :style="{ color: syllableColor(index) }"
+            @tap.stop="playStudySyllable(index)"
+          >{{ sound }}</text>
+          <text class="ipa-slash">/</text>
+        </view>
+        <text v-else-if="hasPhonetics(currentWord)" class="phonetic">{{ formatPhonetics(currentWord) }}</text>
+        <text class="intro-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
+        <text v-if="currentWord && currentWord.englishMeaning" class="intro-en">{{ currentWord.englishMeaning }}</text>
+        <view v-if="exampleList.length > 0" class="example-list">
+          <view v-for="(item, idx) in exampleList" :key="'study-' + idx" class="example-row">
+            <view class="example-copy">
+              <text class="example-en">{{ item.en }}</text>
+              <text v-if="showExampleZh && item.zh" class="example-zh">{{ item.zh }}</text>
+            </view>
+            <text class="speaker" @tap.stop="playSentence(item.en)">🔊</text>
+          </view>
+        </view>
+      </view>
+      <view class="study-actions">
+        <button class="study-btn plain" @tap="markStudy(false)">不熟悉</button>
+        <button class="study-btn solid" @tap="markStudy(true)">熟悉</button>
+      </view>
+    </view>
+
+    <view v-else-if="phase === 'quiz'" class="practice">
+      <view class="progress-track">
+        <view class="progress-fill" :style="{ width: progressPct + '%' }" />
+      </view>
+      <view class="topbar">
+        <text class="top-meta">{{ quizTitle }} · {{ quizIndex + 1 }}/{{ words.length }}</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+        </view>
+      </view>
+
+      <view class="stage quiz-stage">
+        <view class="intro-art">
+          <image v-if="thumb.length > 0" class="intro-art-img" :src="thumb" mode="aspectFill" />
+        </view>
+        <text class="quiz-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
+        <text v-if="currentWord && currentWord.senseLabel" class="sense-chip">{{ currentWord.senseLabel }}</text>
+      </view>
+
+      <view :class="isWide ? 'options-wide' : 'options'">
+        <view
+          v-for="(option, index) in options"
+          :key="quizIndex + '-' + option.id"
+          :class="['option', isWide ? 'option-wide' : '', optionClass(index)]"
+          @tap="selectOption(index)"
+        >
+          <text class="kbd">{{ index + 1 }}</text>
+          <text class="option-label">{{ option.label }}</text>
+        </view>
+      </view>
+      <text v-if="missed" class="retry-hint">选错了，请再选。选对才能继续。</text>
+    </view>
+
+    <view v-else-if="phase === 'review'" class="practice review-page">
+      <view class="progress-track">
+        <view class="progress-fill" :style="{ width: progressPct + '%' }" />
+      </view>
+      <view class="topbar review-topbar">
+        <text class="top-meta">{{ reviewTitle }} · {{ quizIndex + 1 }}/{{ words.length }}</text>
+        <view class="top-actions">
+          <text class="settings-link" @tap="openSettings">设置</text>
+        </view>
+      </view>
+
+      <view class="stage review-stage">
+        <text :class="['review-verdict', isCorrect ? 'good' : 'bad']">
+          {{ isCorrect ? '答对了' : '再记一下' }}
+        </text>
+        <image v-if="thumb.length > 0" class="review-art" :src="thumb" mode="aspectFill" />
+        <view class="word-row">
+          <text class="big-word review-word">{{ currentWord ? displayHeadword(currentWord) : '' }}</text>
+          <text class="speaker" @tap.stop="playCurrent">🔊</text>
+        </view>
+        <text v-if="hasPhonetics(currentWord)" class="phonetic">{{ formatPhonetics(currentWord) }}</text>
+        <text class="review-zh">{{ currentWord ? currentWord.meaning : '' }}</text>
+        <text v-if="currentWord && currentWord.englishMeaning" class="review-en">
+          {{ currentWord.englishMeaning }}
+        </text>
+
+        <view v-if="exampleList.length > 0" class="review-section">
+          <text class="review-title">例句</text>
+          <view v-for="(item, idx) in exampleList" :key="idx" class="review-example">
+            <view class="example-row">
+              <view class="example-copy">
+                <text class="review-example-en">{{ item.en }}</text>
+                <text v-if="showExampleZh && item.zh" class="review-example-zh">{{ item.zh }}</text>
+              </view>
+              <text class="speaker" @tap.stop="playSentence(item.en)">🔊</text>
+            </view>
+          </view>
+        </view>
+
+        <view v-if="reviewMeta.length > 0" class="review-meta">
+          <text v-for="(item, idx) in reviewMeta" :key="idx" class="meta-chip">{{ item }}</text>
+        </view>
+      </view>
+
+      <button class="start review-next" :disabled="finishing" @tap="nextAfterReview">
+        {{ isLastQuiz ? (finishing ? '结算中…' : '完成训练') : '下一题' }}
+      </button>
+    </view>
+
+    <view v-else class="setup done">
+      <text class="eyebrow">这一局</text>
+      <text class="score">{{ accuracy }}%</text>
+      <text class="lede">第一次就答对 {{ correctCount }}/{{ answeredCount }}</text>
+      <view class="summary done-summary">
+        <text class="summary-item">综合 {{ roundAvgScore }}</text>
+        <text class="summary-item">今日 {{ roundAvgToday }}</text>
+      </view>
+      <view class="round-entry" @tap="reportOpen = !reportOpen">
+        <text class="round-entry-title">{{ roundEntryTitle }}</text>
+        <text class="round-entry-go">{{ reportOpen ? '收起' : '查看每个词' }}</text>
+      </view>
+      <view v-if="reportOpen" class="round-list">
+        <view v-for="item in roundReport" :key="item.id" class="round-row">
+          <view class="round-main">
+            <view class="round-name-line">
+              <text class="round-word">{{ item.word }}</text>
+              <text v-if="item.isNew" class="round-new">新</text>
+            </view>
+            <text class="round-meaning">{{ item.meaning }}</text>
+          </view>
+          <view class="round-side">
+            <text :class="['round-result', item.correct ? 'ok' : 'bad']">{{ item.correct ? '答对' : '答错' }}</text>
+            <text class="round-score">综合 {{ item.score }} · 今日 {{ item.todayScore }}</text>
+          </view>
+        </view>
+      </view>
+      <button class="start" @tap="restart">再练一组</button>
+      <button class="ghost" @tap="openProgress">每天的进度</button>
+      <button class="ghost" @tap="exitToHub">返回词汇练习</button>
+    </view>
+
+    <view v-if="settingsOpen" class="settings-mask" @tap="closeSettings">
+      <view class="settings-panel" @tap.stop>
+        <view class="settings-head">
+          <text class="settings-title">认读设置</text>
+          <text class="settings-close" @tap="closeSettings">×</text>
+        </view>
+        <view class="settings-row" @tap="toggleSound">
+          <view class="settings-copy">
+            <text class="settings-name">播放音效</text>
+            <text class="settings-desc">答题时自动播放单词发音</text>
+          </view>
+          <view :class="['toggle', soundEnabled ? 'on' : '']">
+            <view :class="['toggle-thumb', soundEnabled ? 'on' : '']" />
+          </view>
+        </view>
+        <view class="settings-row" @tap="toggleExampleZh">
+          <view class="settings-copy">
+            <text class="settings-name">例句汉语</text>
+            <text class="settings-desc">在例句下面显示中文</text>
+          </view>
+          <view :class="['toggle', showExampleZh ? 'on' : '']">
+            <view :class="['toggle-thumb', showExampleZh ? 'on' : '']" />
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import BookSwitcher from '@/components/BookSwitcher.uvue'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { requireEnglishStudent } from '@/utils/subject'
+import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
+import { isBookAccessible } from '@/utils/book-access'
+import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
+import { displayHeadword } from '@/utils/headword'
+import {
+  loadRecognitionExampleZhEnabled,
+  loadRecognitionSoundEnabled,
+  saveRecognitionExampleZhEnabled,
+  saveRecognitionSoundEnabled
+} from '@/utils/recognition-settings'
+import { screeningAPI } from '@/services/screening'
+import { statsAPI, vocabularyAPI } from '@/services/learning'
+import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
+import { splitWordSyllables, syllableColor } from '@/utils/syllables'
+import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
+import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
+import {
+  atlasThumbUrl,
+  displayAtlasUrl,
+  pickAtlasSize,
+  preloadWordAtlasIndex,
+  resolveAtlasId
+} from '@/utils/wordAtlas'
+import type { Book, SkillStat, Vocabulary, WordExampleItem } from '@/types/learning'
+
+type Phase = 'setup' | 'study' | 'quiz' | 'review' | 'done'
+
+const vocabStore = useVocabularyStore()
+const phase = ref<Phase>('setup')
+const sourceMode = ref<'smart' | 'screen'>('smart')
+const unitCode = ref('')
+const sessionBookCode = ref('')
+const unitCount = ref(20)
+const unitNo = ref(0)
+const unitTitle = ref('')
+const unitLabel = computed(() => {
+  if (unitCode.value.length === 0) return ''
+  if (unitNo.value > 0) return `第${unitNo.value}单元`
+  return unitTitle.value || '单元学习'
+})
+const studyTitle = computed(() =>
+  unitCode.value.length > 0 ? `${unitLabel.value} · 学习` : '学习'
+)
+const quizTitle = computed(() =>
+  unitCode.value.length > 0 ? `${unitLabel.value} · 检测` : '检测'
+)
+const reviewTitle = computed(() =>
+  unitCode.value.length > 0 ? `${unitLabel.value} · 回顾` : '回顾'
+)
+const screenMode = ref(false)
+const starting = ref(false)
+const finishing = ref(false)
+const autoStart = ref(false)
+const enteringAuto = ref(false)
+const autoStarting = computed(() => enteringAuto.value && phase.value === 'setup')
+const studyIndex = ref(0)
+const familiarity = ref<Record<string, boolean>>({})
+const quizIndex = ref(0)
+const quizOrder = ref<number[]>([])
+const words = ref<Vocabulary[]>([])
+const options = ref<QuizOption[]>([])
+const selectedIndex = ref(-1)
+const answered = ref(false)
+const isCorrect = ref(false)
+const zhidouEmpty = ref(false)
+const missed = ref(false)
+const wrongIndexes = ref<number[]>([])
+const correctCount = ref(0)
+const answeredCount = ref(0)
+const newlyCovered = ref(0)
+const reportOpen = ref(false)
+const roundCorrect = ref<Record<string, boolean>>({})
+
+interface RoundRow {
+  id: string
+  word: string
+  meaning: string
+  correct: boolean
+  isNew: boolean
+  score: number
+  todayScore: number
+}
+
+const roundReport = ref<RoundRow[]>([])
+const speaking = ref(false)
+const thumb = ref('')
+const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
+/** 单元会话用课本词书，其余用刷词词书 */
+const activeBookCode = computed(() =>
+  unitCode.value.length > 0 && sessionBookCode.value.length > 0 ? sessionBookCode.value : vocabStore.currentBookCode
+)
+const bookWordCount = computed(() => {
+  const code = activeBookCode.value
+  if (code.length === 0) return 0
+  const book = vocabStore.books.find((item: Book) => item.code === code)
+  return book != null ? book.wordCount : vocabStore.getCurrentBook?.wordCount ?? 0
+})
+const groupCounts = [5, 10, 20, 40]
+const windowWidth = ref(0)
+const isWide = computed(() => windowWidth.value >= 768)
+const soundEnabled = ref(loadRecognitionSoundEnabled())
+const showExampleZh = ref(loadRecognitionExampleZhEnabled())
+const settingsOpen = ref(false)
+let pendingPractice: Array<Promise<unknown>> = []
+let roundStartedAt = 0
+
+function openSettings(): void {
+  settingsOpen.value = true
+}
+
+function closeSettings(): void {
+  settingsOpen.value = false
+}
+
+function toggleSound(): void {
+  soundEnabled.value = !soundEnabled.value
+  saveRecognitionSoundEnabled(soundEnabled.value)
+  if (soundEnabled.value) autoPlayCurrent()
+  else stopTts()
+}
+
+function toggleExampleZh(): void {
+  showExampleZh.value = !showExampleZh.value
+  saveRecognitionExampleZhEnabled(showExampleZh.value)
+}
+
+function readWindowWidth(): void {
+  try {
+    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
+    const info = uniAny.getWindowInfo?.()
+    const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
+    windowWidth.value = Number(width) || 0
+  } catch (_) {
+    windowWidth.value = 0
+  }
+}
+
+onMounted(() => {
+  readWindowWidth()
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('resize', readWindowWidth)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+    window.removeEventListener('resize', readWindowWidth)
+  }
+})
+
+const currentWord = computed<Vocabulary | null>(() => {
+  if (phase.value === 'study') return words.value[studyIndex.value] ?? null
+  if (phase.value === 'quiz' || phase.value === 'review') {
+    const index = quizOrder.value[quizIndex.value]
+    return index != null ? words.value[index] ?? null : null
+  }
+  return null
+})
+
+watch(currentWord, (word: Vocabulary | null) => {
+  if (word == null || word.word.length === 0) {
+    thumb.value = ''
+    return
+  }
+  const token = word.id
+  void (async () => {
+    const id = await resolveAtlasId(word.word, word.senseKey)
+    const local = await displayAtlasUrl(atlasThumbUrl(id, pickAtlasSize(360)))
+    if (currentWord.value?.id !== token) return
+    thumb.value = local
+    const next = phase.value === 'study' ? words.value[studyIndex.value + 1] : null
+    if (next == null) return
+    const nextId = await resolveAtlasId(next.word, next.senseKey)
+    await displayAtlasUrl(atlasThumbUrl(nextId, pickAtlasSize(360)))
+  })()
+})
+
+const studyPhonics = computed(() => {
+  if (phase.value !== 'study') return null
+  const word = currentWord.value
+  if (word == null) return null
+  if (!word.syllables?.spelling && !word.pronunciation?.slowAudio) return null
+  const syllables = splitWordSyllables(displayHeadword(word), word.syllables?.spelling || '')
+  const sounds = syllablePhonetics(word, syllables.length)
+  return { syllables, sounds }
+})
+const activeSyllable = ref(-1)
+let syllableToken = 0
+
+function syllablePhonetics(word: Vocabulary, count: number): string[] {
+  const raw = String(word.syllables?.uk || word.syllables?.us || '').trim()
+  if (!raw) return []
+  const parts = raw.split('-').map(part => part.trim()).filter(Boolean)
+  return parts.length === count ? parts : []
+}
+
+function syllableText(part: string, index: number): string {
+  if (index !== 0 || part.length === 0) return part
+  return part.charAt(0).toUpperCase() + part.slice(1)
+}
+
+function syllableState(index: number): string {
+  if (activeSyllable.value < 0) return 'is-all'
+  return activeSyllable.value === index ? 'is-on' : 'is-dim'
+}
+
+async function playWordAudio(word: Vocabulary): Promise<void> {
+  const pronunciation = word.pronunciation
+  if (pronunciation?.wordAudio) {
+    await playNewAudio(pronunciation.wordAudio)
+    return
+  }
+  if (pronunciation?.slowAudio) {
+    await playNewAudio(pronunciation.slowAudio)
+    return
+  }
+  if (isTtsSupported()) await speakTts(word.word)
+}
+
+async function playSyllables(word: Vocabulary, count: number, token: number): Promise<void> {
+  stopTts()
+  const pronunciation = word.pronunciation
+  const clips = pronunciation?.syllableClips ?? []
+  if (pronunciation?.slowAudio && clips.length > 0) {
+    const cueStarts = clips.map(clip => clip.startMs)
+    const lastClip = clips[clips.length - 1]
+    const lastEnd = lastClip.startMs + lastClip.durationMs
+    activeSyllable.value = 0
+    await playNewAudio(pronunciation.slowAudio, {
+      startMs: cueStarts[0],
+      onTimeUpdate: (currentMs: number) => {
+        if (token !== syllableToken) return
+        let index = 0
+        for (let i = 0; i < cueStarts.length; i++) {
+          if (currentMs + 30 >= cueStarts[i]) index = i
+        }
+        activeSyllable.value = currentMs > lastEnd ? -1 : Math.min(index, count - 1)
+      }
+    })
+    if (token === syllableToken) activeSyllable.value = -1
+    return
+  }
+  activeSyllable.value = -1
+  await playWordAudio(word)
+}
+
+function playStudySyllable(index: number): void {
+  const word = currentWord.value
+  if (word == null) return
+  const token = ++syllableToken
+  stopTts()
+  stopNewAudio()
+  const pronunciation = word.pronunciation
+  const clip = pronunciation?.syllableClips?.[index]
+  activeSyllable.value = index
+  void (async () => {
+    try {
+      if (pronunciation?.slowAudio && clip) {
+        await playNewAudio(pronunciation.slowAudio, clip)
+      } else if (pronunciation?.wordAudio) {
+        await playNewAudio(pronunciation.wordAudio)
+      } else if (pronunciation?.slowAudio) {
+        await playNewAudio(pronunciation.slowAudio)
+      } else if (isTtsSupported()) {
+        await speakTts(word.word)
+      }
+    } catch (_) {
+      if (token === syllableToken) {
+        uni.showToast({ title: '播放失败，请再试一次', icon: 'none' })
+      }
+    } finally {
+      if (token === syllableToken) activeSyllable.value = -1
+    }
+  })()
+}
+
+const isLastQuiz = computed(() => quizIndex.value >= words.value.length - 1)
+
+/** 答题回顾页：优先展示带中文翻译的例句，缺失时逐级降级。 */
+const exampleList = computed<WordExampleItem[]>(() => {
+  const word = currentWord.value
+  if (word == null) return []
+  const items = (word.exampleItems ?? []).filter(item => item.en.trim().length > 0)
+  if (items.length > 0) return items
+  if (word.examples != null && word.examples.length > 0) {
+    return word.examples.filter(en => en.trim().length > 0).map(en => ({ en }))
+  }
+  if (word.example != null && word.example.trim().length > 0) {
+    return [{ en: word.example }]
+  }
+  return []
+})
+
+const reviewMeta = computed<string[]>(() => {
+  const word = currentWord.value
+  if (word == null) return []
+  const parts: string[] = []
+  if (word.senseLabel != null && word.senseLabel.length > 0) parts.push(word.senseLabel)
+  if (word.cefr != null && word.cefr.length > 0) parts.push(`CEFR ${word.cefr}`)
+  if (word.topics != null && word.topics.length > 0) parts.push(word.topics.join(' / '))
+  if (word.contentType != null && word.contentType.length > 0) parts.push(word.contentType)
+  return parts
+})
+const accuracy = computed(() =>
+  answeredCount.value > 0 ? Math.round((correctCount.value / answeredCount.value) * 100) : 0
+)
+const roundAvgScore = computed(() => averageScore(roundReport.value, 'score'))
+const roundAvgToday = computed(() => averageScore(roundReport.value, 'todayScore'))
+const roundEntryTitle = computed(() => {
+  const base = `本组 ${words.value.length} 词`
+  return screenMode.value ? base : `${base} · 新 ${newlyCovered.value}`
+})
+
+function averageScore(rows: RoundRow[], key: 'score' | 'todayScore'): number {
+  if (rows.length === 0) return 0
+  let sum = 0
+  for (let i = 0; i < rows.length; i++) sum += rows[i][key]
+  return Math.round(sum / rows.length)
+}
+const progressPct = computed(() => {
+  const total = Math.max(1, words.value.length * 2)
+  if (phase.value === 'study') return Math.min(100, Math.round((studyIndex.value / total) * 100))
+  if (phase.value === 'quiz' || phase.value === 'review') {
+    return Math.min(100, Math.round(((words.value.length + quizIndex.value + (answered.value ? 1 : 0)) / total) * 100))
+  }
+  return 100
+})
+
+function setWordsPerGroup(count: number): void {
+  vocabStore.setStudySettings({ wordsPerGroup: count, groupCount: 1 })
+}
+
+function optionClass(index: number): string {
+  if (wrongIndexes.value.indexOf(index) >= 0) return 'wrong'
+  if (!answered.value) return ''
+  const option = options.value[index]
+  const current = currentWord.value
+  if (option != null && current != null && option.id === current.id) return 'correct'
+  return ''
+}
+
+async function ensureAccessibleCurrentBook(): Promise<boolean> {
+  await vocabStore.loadBooks()
+  if (!vocabStore.ensureBookSelected()) return false
+  const code = activeBookCode.value
+  const book = vocabStore.books.find((item: Book) => item.code === code)
+  if (book != null && !isBookAccessible(book.code, book.isFree)) {
+    if (unitCode.value.length > 0) {
+      uni.showToast({ title: '这本词书暂不可用', icon: 'none' })
+      return false
+    }
+    vocabStore.setCurrentBook('mse-ket')
+    uni.showToast({ title: '已切换到免费 KET 词书', icon: 'none' })
+  }
+  return true
+}
+
+function playSentence(text: string): void {
+  void unlockTtsPlayback()
+  void (async () => {
+    if (text.trim().length === 0) return
+    if (!isTtsSupported()) {
+      uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+      return
+    }
+    try {
+      await speakTts(text)
+    } catch (_) {
+      uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+    }
+  })()
+}
+
+function playCurrent(): void {
+  void (async () => {
+    const word = currentWord.value
+    if (word == null) return
+    if (!isTtsSupported()) {
+      uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+      return
+    }
+    speaking.value = true
+    const token = ++syllableToken
+    stopNewAudio()
+    try {
+      const phonics = studyPhonics.value
+      if (phonics != null && phonics.syllables.length > 0) {
+        await playSyllables(word, phonics.syllables.length, token)
+      } else {
+        await playWordAudio(word)
+      }
+    } catch (_) {
+      uni.showToast({ title: '播放失败，请再点一次', icon: 'none' })
+    } finally {
+      if (token === syllableToken) activeSyllable.value = -1
+      speaking.value = false
+    }
+  })()
+}
+
+/** 自动发音：受设置开关控制；失败不打扰用户，听按钮仍可重试。 */
+function autoPlayCurrent(): void {
+  if (!soundEnabled.value) return
+  const word = currentWord.value
+  if (word == null || !isTtsSupported()) return
+  const token = ++syllableToken
+  stopNewAudio()
+  const phonics = studyPhonics.value
+  if (phonics != null && phonics.syllables.length > 0) {
+    void playSyllables(word, phonics.syllables.length, token).catch(() => undefined)
+    return
+  }
+  void playWordAudio(word).catch(() => undefined)
+}
+
+onUnload(() => {
+  syllableToken += 1
+  activeSyllable.value = -1
+  stopNewAudio()
+  stopTts()
+})
+
+function prepareQuizCard(): void {
+  selectedIndex.value = -1
+  answered.value = false
+  isCorrect.value = false
+  missed.value = false
+  wrongIndexes.value = []
+  options.value = []
+  const current = currentWord.value
+  options.value = current != null ? buildMeaningOptions(current, words.value, 4) : []
+  autoPlayCurrent()
+}
+
+function startQuiz(): void {
+  const order: number[] = []
+  for (let i = 0; i < words.value.length; i++) order.push(i)
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    const temp = order[i]
+    order[i] = order[j]
+    order[j] = temp
+  }
+  quizOrder.value = order
+  quizIndex.value = 0
+  phase.value = 'quiz'
+  prepareQuizCard()
+}
+
+async function startTraining(): Promise<void> {
+  void unlockTtsPlayback()
+  if (starting.value) return
+  starting.value = true
+  try {
+    if (!(await requireEnglishStudent())) return
+    const zhidou = await ensureCanPlay()
+    if (zhidou == null || !zhidou.canPlay) return
+    if (!(await ensureAccessibleCurrentBook())) return
+    const bookCode = activeBookCode.value
+    await vocabStore.loadBookProgress(bookCode)
+    await vocabStore.loadDueCount(bookCode, 'reading')
+    if (unitCode.value.length === 0) vocabStore.setSessionMode('smart')
+    vocabStore.resetSessionTokens()
+    pendingPractice = []
+    familiarity.value = {}
+    roundCorrect.value = {}
+    roundReport.value = []
+    reportOpen.value = false
+    correctCount.value = 0
+    answeredCount.value = 0
+    newlyCovered.value = 0
+    roundStartedAt = Date.now()
+    studyIndex.value = 0
+    const count = vocabStore.studySettings.wordsPerGroup
+    screenMode.value = sourceMode.value === 'screen'
+
+    if (screenMode.value) {
+      const result = await screeningAPI.queue(bookCode, 'reading', count)
+      words.value = result.data?.words ?? []
+      if (words.value.length === 0) {
+        uni.showToast({
+          title: result.data?.total ? '这一本书已经筛完了' : '暂无可筛选的词',
+          icon: 'none'
+        })
+        return
+      }
+      startQuiz()
+      return
+    }
+
+    const loaded = unitCode.value.length > 0
+      ? await vocabStore.loadSessionVocabulary(unitCount.value, 'reading', 'unit', unitCode.value, bookCode)
+      : await vocabStore.loadSessionVocabulary(count, 'reading', 'smart', undefined, bookCode)
+    words.value = loaded
+    if (words.value.length === 0) {
+      uni.showToast({ title: '暂无可用词汇，请换一本词书', icon: 'none' })
+      return
+    }
+    phase.value = 'study'
+    autoPlayCurrent()
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '加载失败'), icon: 'none' })
+  } finally {
+    starting.value = false
+  }
+}
+
+function markStudy(familiar: boolean): void {
+  void unlockTtsPlayback()
+  const word = currentWord.value
+  if (word != null) {
+    familiarity.value = { ...familiarity.value, [word.id]: familiar }
+  }
+  if (studyIndex.value + 1 >= words.value.length) {
+    startQuiz()
+    return
+  }
+  studyIndex.value += 1
+  autoPlayCurrent()
+}
+
+function selectOption(index: number): void {
+  if (answered.value || phase.value !== 'quiz') return
+  if (wrongIndexes.value.indexOf(index) >= 0) return
+  const current = currentWord.value
+  const option = options.value[index]
+  if (current == null || option == null) return
+
+  if (option.id !== current.id) {
+    missed.value = true
+    wrongIndexes.value = wrongIndexes.value.concat(index)
+    return
+  }
+
+  selectedIndex.value = index
+  // 中途选错过，就算最后选对，这题也记为答错。
+  isCorrect.value = !missed.value
+  roundCorrect.value = { ...roundCorrect.value, [current.id]: isCorrect.value }
+  answered.value = true
+  answeredCount.value += 1
+  if (isCorrect.value) correctCount.value += 1
+  phase.value = 'review'
+
+  if (screenMode.value) {
+    void screeningAPI
+      .answer({
+        bookCode: activeBookCode.value,
+        wordId: current.id,
+        skill: 'reading',
+        firstTryCorrect: isCorrect.value,
+        eventuallyCorrect: true
+      })
+      .then(() => {
+        if (!isCorrect.value) return markZhidouAfterWrong()
+      })
+      .catch(() => uni.showToast({ title: '这题的筛选结果没保存', icon: 'none' }))
+    return
+  }
+
+  const familiar = familiarity.value[current.id]
+  pendingPractice.push(
+    vocabStore.practiceWord(
+      current.id,
+      'reading',
+      isCorrect.value,
+      typeof familiar === 'boolean' ? familiar : undefined
+    ).then(() => {
+      if (!isCorrect.value) return markZhidouAfterWrong()
+      return null
+    }).catch(() => {
+      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+      return null
+    })
+  )
+}
+
+function advanceQuiz(): void {
+  if (quizIndex.value + 1 >= words.value.length) return
+  quizIndex.value += 1
+  phase.value = 'quiz'
+  prepareQuizCard()
+}
+
+async function markZhidouAfterWrong(): Promise<void> {
+  try {
+    const status = await zhidouAPI.status()
+    if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
+  } catch (_) {
+    // 余额没刷新不影响这题的对错。
+  }
+}
+
+function nextAfterReview(): void {
+  if (isLastQuiz.value || zhidouEmpty.value) {
+    finishTraining()
+    return
+  }
+  advanceQuiz()
+}
+
+function finishTraining(): void {
+  void (async () => {
+    if (finishing.value) return
+    finishing.value = true
+    try {
+      await Promise.all(pendingPractice)
+      const wordIds = words.value.map((word: Vocabulary) => word.id)
+      let newIds: string[] = []
+      if (!screenMode.value) {
+        const done = await vocabStore.completeSession(wordIds, activeBookCode.value)
+        newlyCovered.value = done.newlyCovered
+        newIds = done.newWordIds
+      }
+      await vocabStore.loadServerStats()
+      await vocabStore.loadDailyStats()
+      const durationMs = roundStartedAt > 0 ? Date.now() - roundStartedAt : 0
+      roundStartedAt = 0
+      if (durationMs >= 1000) {
+        try {
+          await statsAPI.recordDuration(durationMs)
+        } catch (_) {
+          // 用时没记上不影响这一局的成绩单。
+        }
+      }
+      roundReport.value = await buildRoundReport(newIds)
+      phase.value = 'done'
+    } catch (error) {
+      uni.showToast({ title: errorMessage(error, '结算失败'), icon: 'none' })
+    } finally {
+      finishing.value = false
+    }
+  })()
+}
+
+async function buildRoundReport(newIds: string[]): Promise<RoundRow[]> {
+  const ids = words.value.map((word: Vocabulary) => word.id)
+  const scoreById = new Map<string, { score: number; todayScore: number }>()
+  if (ids.length > 0) {
+    try {
+      const result = await vocabularyAPI.scores(ids.length, 0, undefined, ids.join(','))
+      const rows = result.data?.words ?? []
+      for (let i = 0; i < rows.length; i++) {
+        scoreById.set(rows[i].wordId, { score: rows[i].score, todayScore: rows[i].todayScore })
+      }
+    } catch (_) {
+      // 分数暂时读不到时，列表仍显示这一局对错。
+    }
+  }
+  const fresh = new Set(newIds)
+  return words.value.map((word: Vocabulary) => {
+    const score = scoreById.get(word.id)
+    return {
+      id: word.id,
+      word: displayHeadword(word),
+      meaning: word.meaning,
+      correct: roundCorrect.value[word.id] === true,
+      isNew: fresh.has(word.id),
+      score: score?.score ?? 0,
+      todayScore: score?.todayScore ?? 0
+    }
+  })
+}
+
+function restart(): void {
+  phase.value = 'setup'
+  familiarity.value = {}
+  roundCorrect.value = {}
+  roundReport.value = []
+  reportOpen.value = false
+  words.value = []
+  options.value = []
+  quizOrder.value = []
+  answered.value = false
+  correctCount.value = 0
+  answeredCount.value = 0
+  newlyCovered.value = 0
+}
+
+function exitToHub(): void {
+  uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+}
+
+function openProgress(): void {
+  uni.navigateTo({ url: '/pages/progress/progress' })
+}
+
+function syncPageTitle(): void {
+  const title =
+    unitCode.value.length > 0
+      ? unitNo.value > 0
+        ? `第${unitNo.value}单元`
+        : unitTitle.value || '单元学习'
+      : '认读练习'
+  try {
+    uni.setNavigationBarTitle({ title })
+  } catch (_) {
+    // ignore
+  }
+}
+
+onLoad((query: { unit?: string; count?: string; auto?: string; unitNo?: string; unitTitle?: string; book?: string }) => {
+  const unit = String(query?.unit || '').trim()
+  const count = Number(query?.count)
+  const no = Number(query?.unitNo)
+  unitCode.value = unit
+  sessionBookCode.value = String(query?.book || '').trim()
+  unitNo.value = Number.isFinite(no) && no > 0 ? Math.floor(no) : 0
+  unitTitle.value = String(query?.unitTitle || '').trim()
+  const auto = String(query?.auto || '').trim()
+  autoStart.value = unit.length > 0 && (auto === '1' || auto === 'true')
+  if (autoStart.value) enteringAuto.value = true
+  if (Number.isFinite(count) && count > 0) unitCount.value = Math.min(100, Math.floor(count))
+  syncPageTitle()
+})
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+  syncPageTitle()
+  preloadWordAtlasIndex()
+  vocabStore.loadSettings()
+  await vocabStore.loadBooks()
+  await vocabStore.loadServerStats()
+  readingStats.value = vocabStore.getTypeStats('reading')
+  if (groupCounts.indexOf(vocabStore.studySettings.wordsPerGroup) < 0) {
+    vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
+  }
+  if (autoStart.value) {
+    autoStart.value = false
+    void startTraining().finally(() => {
+      enteringAuto.value = false
+    })
+  }
+})
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.desk {
+  min-height: calc(100vh - var(--window-top, 0px));
+  box-sizing: border-box;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.setup {
+  padding: 10px 16px 48px;
+}
+
+.auto-starting {
+  padding: 100px 16px;
+  text-align: center;
+}
+
+.auto-starting-text {
+  font-size: 14px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.setup-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.lede {
+  display: block;
+  margin: 10px 0 18px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.summary {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 4px 0 8px;
+}
+
+.summary-item {
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--appx-text-2, #6d645b);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 999px;
+  padding: 3px 10px;
+  margin-right: 6px;
+  margin-bottom: 4px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background-color: var(--appx-surface-2, #ffffff);
+  color: #555555;
+  font-size: 14px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.chip.on {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+  border-color: var(--appx-accent, #0f6e6a);
+  font-weight: bold;
+}
+
+.hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.start {
+  width: 100%;
+  margin-top: 24px;
+  line-height: 46px;
+  border-radius: 999px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 46px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  font-size: 16px;
+}
+
+.practice {
+  padding: 0 18px 16px;
+}
+
+.progress-track {
+  height: 6px;
+  background-color: #e7dfd2;
+}
+
+.progress-fill {
+  height: 6px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.topbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.top-meta {
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.top-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.settings-link {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 4px 0;
+}
+
+.settings-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: rgba(20, 24, 36, 0.38);
+}
+
+.settings-panel {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 20px 20px 0 0;
+  padding: 20px 20px 28px;
+}
+
+.settings-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.settings-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.settings-close {
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--appx-text-3, #8a8175);
+  padding: 0 6px;
+}
+
+.settings-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.settings-copy {
+  flex: 1;
+  margin-right: 16px;
+}
+
+.settings-name {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.settings-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.toggle {
+  width: 46px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 13px;
+  background-color: #d8d0c4;
+  box-sizing: border-box;
+}
+
+.toggle.on {
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.toggle-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background-color: #ffffff;
+}
+
+.toggle-thumb.on {
+  margin-left: 20px;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 16px;
+  padding: 16px 16px 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  margin-top: 2px;
+}
+
+.intro-art {
+  width: 148px;
+  height: 148px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+  background-color: var(--appx-surface, #fffdf8);
+  overflow: hidden;
+}
+
+.intro-art-img {
+  width: 148px;
+  height: 148px;
+}
+
+.feedback-art {
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background-color: var(--appx-surface, #fffdf8);
+}
+
+.quiz-stage {
+  padding: 12px 14px;
+}
+
+.quiz-stage .intro-art {
+  margin-bottom: 4px;
+}
+
+.review-page {
+  padding-bottom: 20px;
+}
+
+.review-topbar {
+  padding: 6px 0 8px;
+}
+
+.review-stage {
+  padding: 14px 16px 16px;
+}
+
+.review-verdict {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.review-verdict.good {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.review-verdict.bad {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.review-art {
+  width: 132px;
+  height: 132px;
+  border-radius: 14px;
+  margin-bottom: 4px;
+  background-color: var(--appx-surface, #fffdf8);
+}
+
+.review-word {
+  font-size: 32px;
+}
+
+.review-zh {
+  display: block;
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.review-en {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.review-section {
+  width: 100%;
+  margin-top: 6px;
+  text-align: left;
+}
+
+.review-title {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.review-example {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  background-color: var(--appx-surface, #fffdf8);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.review-example-en {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.review-example-zh {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.meta-chip {
+  margin-right: 4px;
+  margin-bottom: 4px;
+  margin-left: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.review-next {
+  margin-top: 14px;
+  line-height: 42px;
+  font-size: 15px;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.big-word {
+  flex: 1;
+  display: block;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.example-list {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.example-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.example-copy {
+  flex: 1;
+}
+
+.example-en {
+  display: block;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+  text-align: left;
+}
+
+.example-zh {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+  text-align: left;
+}
+
+.speaker {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  margin-left: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.phonetic {
+  display: block;
+  margin-top: 2px;
+  font-size: 15px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.syllable-word {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.syllable {
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.15;
+}
+
+.syllable.is-dim {
+  opacity: 0.28;
+}
+
+.ipa-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.ipa-slash {
+  font-size: 22px;
+  color: var(--appx-ink, #1f1a14);
+  margin: 0 4px;
+}
+
+.ipa-box {
+  margin: 0 4px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: #f6f1e8;
+  font-size: 18px;
+}
+
+.ipa-box.is-on {
+  background-color: #fff4cc;
+}
+
+.ipa-box.is-dim {
+  opacity: 0.28;
+}
+
+.intro-zh {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.intro-en {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.study-actions {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+.study-btn {
+  flex: 1;
+  margin: 0;
+  line-height: 46px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.study-btn.solid {
+  margin-left: 10px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.study-btn.plain {
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.quiz-stage {
+  text-align: center;
+}
+
+.quiz-word {
+  display: block;
+  margin-top: 6px;
+  font-size: 38px;
+  font-weight: bold;
+  line-height: 1.25;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.sense-chip {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.options {
+  margin-top: 14px;
+}
+
+.options-wide {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.option-wide {
+  width: 49%;
+  box-sizing: border-box;
+}
+
+.option.correct {
+  border-color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.option.wrong {
+  border-color: var(--appx-danger, #b91c1c);
+  background-color: var(--appx-danger-soft, #fdecec);
+}
+
+.option.wrong .option-label,
+.option.wrong .kbd {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.retry-hint {
+  display: block;
+  margin-top: 2px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--appx-danger, #b91c1c);
+}
+
+.kbd {
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 6px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-text-3, #8a8175);
+  font-size: 12px;
+  margin-right: 12px;
+}
+
+.option-label {
+  flex: 1;
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.feedback {
+  margin-top: 6px;
+  border-radius: 16px;
+  padding: 16px 18px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+}
+
+.feedback.good {
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.feedback.bad {
+  border-color: var(--appx-danger, #b91c1c);
+}
+
+.verdict {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.feedback-word {
+  display: block;
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.feedback-zh {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.next,
+.end-btn {
+  margin-top: 14px;
+}
+
+.next {
+  width: 100%;
+  line-height: 42px;
+  border-radius: 999px;
+  background-color: var(--appx-ink, #1f1a14);
+  color: #f4f1ea;
+}
+
+.done {
+  text-align: center;
+  padding-top: 28px;
+}
+
+.round-entry {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.round-entry-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.round-entry-go {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.round-list {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.round-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.round-main {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.round-name-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.round-word {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.round-new {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.round-meaning {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.round-side {
+  align-items: flex-end;
+}
+
+.round-result {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.round-result.ok {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.round-result.bad {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.round-score {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  text-align: right;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.score,
+.score-soft {
+  display: block;
+  margin-top: 14px;
+  font-size: 64px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.done-summary {
+  justify-content: center;
+}
+</style>

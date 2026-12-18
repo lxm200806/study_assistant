@@ -1,0 +1,41 @@
+<template>
+  <view v-if="isWrong" class="word-space wrong" />
+  <view v-else-if="isCorrect" class="word-space correct" />
+  <view v-else :class="['word-space', 'wait', isWait ? 'show' : 'hide']" />
+</template>
+
+<script setup lang="ts">
+defineProps<{
+  isWrong?: boolean
+  isCorrect?: boolean
+  isWait?: boolean
+}>()
+</script>
+
+<style>
+.word-space {
+  display: inline-block;
+  width: 12px;
+  height: 52px;
+  margin: 0 2px;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color: transparent;
+}
+
+.word-space.wrong {
+  border-bottom-color: #dc2626;
+}
+
+.word-space.correct {
+  border-bottom-color: #16a34a;
+}
+
+.word-space.wait {
+  border-bottom-color: #94a3b8;
+}
+
+.word-space.wait.hide {
+  opacity: 0;
+}
+</style>

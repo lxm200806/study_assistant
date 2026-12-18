@@ -233,11 +233,17 @@ export const bookWordSchema = z
     word: z.string(),
     meaning: z.string(),
     phonetic: z.string().optional(),
+    phoneticUk: z.string().optional(),
+    phoneticUs: z.string().optional(),
     englishMeaning: z.string().optional(),
     example: z.string().optional(),
     examples: z.array(z.string()).optional(),
     topic: z.string().optional(),
-    tags: z.array(z.string()).optional()
+    tags: z.array(z.string()).optional(),
+    senseKey: z.string().optional(),
+    senseLabel: z.string().optional(),
+    display: z.string().optional(),
+    wordClass: z.string().optional()
   })
   .passthrough()
 
@@ -313,7 +319,6 @@ export const practiceDataSchema = z
     lastReview: z.string().nullable().optional(),
     retrievability: z.number().optional(),
     recentLapse: z.boolean().optional(),
-    needsReconfirm: z.boolean().optional(),
     learningSteps: z.number().optional(),
     scheduledDays: z.number().optional(),
     status: z.string().optional(),
@@ -328,6 +333,7 @@ export const practiceResponseSchema = z.object({
 
 export const completeSessionDataSchema = z.object({
   newlyCovered: z.number(),
+  newWordIds: z.array(z.string()),
   cycleReset: z.boolean(),
   dailyWordCount: z.number().nullable(),
   streak: z.number().nullable()
@@ -345,12 +351,18 @@ export const typingWordSchema = z
     word: z.string(),
     meaning: z.string(),
     phonetic: z.string().optional(),
+    phoneticUk: z.string().optional(),
+    phoneticUs: z.string().optional(),
     favorite: z.boolean().optional(),
     skipMastered: z.boolean().optional(),
     inWrongBook: z.boolean().optional(),
     due: z.string().nullable().optional(),
     practiced: z.boolean().optional(),
-    recentLapse: z.boolean().optional()
+    recentLapse: z.boolean().optional(),
+    senseKey: z.string().optional(),
+    senseLabel: z.string().optional(),
+    display: z.string().optional(),
+    wordClass: z.string().optional()
   })
   .passthrough()
 
@@ -493,6 +505,16 @@ export const bookUnitResponseSchema = z.object({
   data: bookUnitDataSchema
 })
 
+export const bookPreferencesDataSchema = z.object({
+  activeBookCode: z.string(),
+  unitBookCode: z.string()
+})
+
+export const bookPreferencesResponseSchema = z.object({
+  success: z.literal(true),
+  data: bookPreferencesDataSchema
+})
+
 export const reviewStatSchema = z
   .object({
     wordId: z.string(),
@@ -525,22 +547,6 @@ export const trainingHistoryItemSchema = z
 export const historyResponseSchema = z.object({
   success: z.literal(true),
   data: z.array(trainingHistoryItemSchema)
-})
-
-export const quizWordsResponseSchema = z.object({
-  success: z.literal(true),
-  data: z.array(bookWordSchema)
-})
-
-export const quizSubmitResponseSchema = z.object({
-  success: z.literal(true),
-  data: z.object({
-    bookCode: z.string(),
-    total: z.number(),
-    correct: z.number(),
-    accuracy: z.number(),
-    wrongCount: z.number()
-  })
 })
 
 export const typingSummaryResponseSchema = z.object({
@@ -665,6 +671,46 @@ export const vocabDetailResponseSchema = z.object({
 export const vocabStatsResponseSchema = z.object({
   success: z.literal(true),
   data: anyObject
+})
+
+export const wordScoreEntrySchema = z.object({
+  wordId: z.string(),
+  word: z.string(),
+  meaning: z.string(),
+  score: z.number(),
+  label: z.string(),
+  recognizeScore: z.number(),
+  writeScore: z.number(),
+  typingScore: z.number(),
+  todayScore: z.number(),
+  practiced: z.boolean(),
+  updatedAt: z.string()
+})
+
+export const wordScoresResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    summary: z.object({
+      totalScore: z.number(),
+      todayScore: z.number(),
+      practicedWords: z.number(),
+      todayWords: z.number(),
+      masteredWords: z.number(),
+      bands: z.object({
+        mastered: z.number(),
+        proficient: z.number(),
+        familiar: z.number(),
+        understanding: z.number(),
+        weak: z.number()
+      })
+    }),
+    words: z.array(wordScoreEntrySchema),
+    pagination: z.object({
+      total: z.number(),
+      limit: z.number(),
+      offset: z.number()
+    })
+  })
 })
 
 export const globalMapResponseSchema = z.object({

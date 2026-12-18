@@ -1,0 +1,64 @@
+{
+  "code": "jt-g2b-2026",
+  "name": "人教精通 二下（新课标）",
+  "description": "人教精通 二下。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学二下",
+  "targetWordCount": 29,
+  "source": "zhiyuwords-sqlite:superword_book337",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "playtime",
+        "play football",
+        "fly a kite",
+        "ride a bike",
+        "swim",
+        "make a snowman",
+        "can't"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "season",
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "favourite"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "time",
+        "eleven",
+        "twelve",
+        "twenty",
+        "thirty",
+        "forty",
+        "fifty",
+        "o'clock"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "day",
+        "get up",
+        "go to school",
+        "go home",
+        "go to bed",
+        "when",
+        "every day",
+        "at"
+      ]
+    }
+  ]
+}

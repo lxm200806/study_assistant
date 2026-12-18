@@ -51,7 +51,7 @@ TTS 一键工具箱
   node scripts/tts-toolbox.mjs words --limit 200
   node scripts/tts-toolbox.mjs examples --limit 500
   node scripts/tts-toolbox.mjs publish --dry-run
-  node scripts/tts-toolbox.mjs publish --docker prod-study-assistant-api
+  node scripts/tts-toolbox.mjs publish --docker prod-zhiyu-api
 `
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
@@ -343,7 +343,7 @@ async function statusServer(port) {
 
   const profiles = listProfiles()
   if (!profiles.length) {
-    console.log('资产库：还没有音色包（server/data/audio）。')
+    console.log('资产库：还没有音色包（assets/audio）。')
     return
   }
   for (const profile of profiles) {
@@ -479,7 +479,7 @@ async function publishMenu(rl) {
     return
   }
   if (choice === '3') {
-    const container = (await rl.question('容器名（例如 prod-study-assistant-api）: ')).trim()
+    const container = (await rl.question('容器名（例如 prod-zhiyu-api）: ')).trim()
     if (!container) return console.log('已取消：容器名为空。')
     publish(['--docker', container])
     return

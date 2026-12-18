@@ -1,9 +1,10 @@
 import fs from 'fs'
 import path from 'path'
 import type { BookData, WordData } from './types'
+import { ENGLISH_RUNTIME } from '../paths'
 
-// JSON 词库在 server/data/vocabulary/books（构建脚本输出）
-const BOOKS_DIR = path.join(__dirname, '../../../data/vocabulary/books')
+// JSON 词库在 server/data/runtime/english/books（构建脚本输出）
+const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
 
 function loadBookJson(code: string): BookData | null {
   const file = path.join(BOOKS_DIR, `${code}.json`)
@@ -29,26 +30,42 @@ const fallbacks: Record<string, BookData> = {
   gaokao: gaokaoFallback
 }
 
-/** 注册顺序：小学 PEP/精通 → MSE → 中高考 → 四六级 → KEW */
+/** 注册顺序：人教 PEP 小学 → 人教 PEP 初中 → 人教 PEP 高中 → 人教精通小学 → MSE → 中高考 → 四六级 → KEW */
 export const VOCABULARY_BOOK_CODES = [
+  'pep-g1a-2024',
+  'pep-g1b-2025',
+  'pep-g2a-2025',
+  'pep-g2b-2026',
   'pep-g3a-2024',
   'pep-g3b-2025',
   'pep-g4a-2025',
   'pep-g4b-2026',
   'pep-g5a-2026',
-  'pep-g4b-legacy',
-  'pep-g5a-legacy',
-  'pep-g5b-legacy',
-  'pep-g6a-legacy',
-  'pep-g6b-legacy',
+  'pep-g5b-2027',
+  'pep-g6a-2027',
+  'pep-j7a-2024',
+  'pep-j7b-2025',
+  'pep-j8a-2025',
+  'pep-j8b-2026',
+  'pep-j9a-2026',
+  'pep-j9b-2027',
+  'pep-s-b1',
+  'pep-s-b2',
+  'pep-s-b3',
+  'pep-s-x1',
+  'pep-s-x2',
+  'pep-s-x3',
+  'pep-s-x4',
+  'jt-g1a-2024',
+  'jt-g1b-2025',
+  'jt-g2a-2025',
+  'jt-g2b-2026',
   'jt-g3a-2024',
   'jt-g3b-2025',
   'jt-g4a-2025',
-  'jt-g4b',
-  'jt-g5a',
-  'jt-g5b',
-  'jt-g6a',
-  'jt-g6b',
+  'jt-g4b-2026',
+  'jt-g5a-2026',
+  'jt-g6a-2027',
   'mse-ket',
   'mse-pet',
   'zhongkao',
@@ -67,27 +84,51 @@ export const VOCABULARY_BOOK_CODES = [
   'zhiyu-c2'
 ] as const
 
-/** 免费开放的词书（无需会员） */
+/** 所有词书免费开放（无需会员） */
 export const FREE_BOOK_CODES = [
+  'pep-g1a-2024',
+  'pep-g1b-2025',
+  'pep-g2a-2025',
+  'pep-g2b-2026',
   'pep-g3a-2024',
   'pep-g3b-2025',
   'pep-g4a-2025',
   'pep-g4b-2026',
   'pep-g5a-2026',
-  'pep-g4b-legacy',
-  'pep-g5a-legacy',
-  'pep-g5b-legacy',
-  'pep-g6a-legacy',
-  'pep-g6b-legacy',
+  'pep-g5b-2027',
+  'pep-g6a-2027',
+  'pep-j7a-2024',
+  'pep-j7b-2025',
+  'pep-j8a-2025',
+  'pep-j8b-2026',
+  'pep-j9a-2026',
+  'pep-j9b-2027',
+  'pep-s-b1',
+  'pep-s-b2',
+  'pep-s-b3',
+  'pep-s-x1',
+  'pep-s-x2',
+  'pep-s-x3',
+  'pep-s-x4',
+  'jt-g1a-2024',
+  'jt-g1b-2025',
+  'jt-g2a-2025',
+  'jt-g2b-2026',
   'jt-g3a-2024',
   'jt-g3b-2025',
   'jt-g4a-2025',
-  'jt-g4b',
-  'jt-g5a',
-  'jt-g5b',
-  'jt-g6a',
-  'jt-g6b',
+  'jt-g4b-2026',
+  'jt-g5a-2026',
+  'jt-g6a-2027',
   'mse-ket',
+  'mse-pet',
+  'zhongkao',
+  'gaokao',
+  'cet4',
+  'cet6',
+  'kew1200',
+  'kew4500',
+  'kew7200',
   'ket',
   // 知语主题词汇全系列免费
   'zhiyu-a1',

@@ -70,6 +70,38 @@ export async function kvIncrWindow(
   return { count, resetAt: existing.expiresAt }
 }
 
+function parseValue<T>(value: string | null | undefined): T | null {
+  if (value == null) return null
+  try {
+    return JSON.parse(value) as T
+  } catch {
+    return value as unknown as T
+  }
+}
+
+/** 一次取多个键；Redis 下用 MGET 合并往返，内存模式逐键读取。 */
+export async function kvMget<T>(keys: string[]): Promise<Array<T | null>> {
+  if (keys.length === 0) return []
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const values = await redis.mget(...keys)
+      return values.map(value => parseValue<T>(value))
+    } catch {
+      // fall through
+    }
+  }
+  return keys.map(key => {
+    const entry = memory.get(key)
+    if (!entry) return null
+    if (entry.expiresAt <= Date.now()) {
+      memory.delete(key)
+      return null
+    }
+    return parseValue<T>(entry.value)
+  })
+}
+
 export async function kvGet<T>(key: string): Promise<T | null> {
   const redis = await readyClient()
   if (redis) {
@@ -120,7 +152,131 @@ export async function kvDelete(key: string): Promise<void> {
   memory.delete(key)
 }
 
+/** 近 5 分钟内有过鉴权活动的账号。同一账号 60 秒内只记一次。 */
+const PRESENCE_KEY = 'ops:presence'
+const PRESENCE_WINDOW_MS = 5 * 60 * 1000
+const PRESENCE_TOUCH_MS = 60 * 1000
+const presence = new Map<string, number>()
+const presenceTouched = new Map<string, number>()
+
+function prunePresence(now: number) {
+  for (const [id, seen] of presence) {
+    if (now - seen >= PRESENCE_WINDOW_MS) presence.delete(id)
+  }
+}
+
+export async function touchPresence(userId: string, now = Date.now()): Promise<void> {
+  const touched = presenceTouched.get(userId)
+  if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
+  presenceTouched.set(userId, now)
+
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      await redis.zadd(PRESENCE_KEY, now, userId)
+      await redis.zremrangebyscore(PRESENCE_KEY, 0, now - PRESENCE_WINDOW_MS)
+      return
+    } catch {
+      // 退回本进程内存
+    }
+  }
+  presence.set(userId, now)
+}
+
+export async function countPresence(now = Date.now()): Promise<number | null> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      await redis.zremrangebyscore(PRESENCE_KEY, 0, now - PRESENCE_WINDOW_MS)
+      return await redis.zcard(PRESENCE_KEY)
+    } catch {
+      return null
+    }
+  }
+  if (redisEnabled) return null
+  prunePresence(now)
+  return presence.size
+}
+
+export async function kvPing(): Promise<'ok' | 'down' | 'unconfigured'> {
+  if (!redisEnabled) return 'unconfigured'
+  const redis = await readyClient()
+  if (!redis) return 'down'
+  try {
+    const reply = await redis.ping()
+    return reply === 'PONG' ? 'ok' : 'down'
+  } catch {
+    return 'down'
+  }
+}
+
 /** 测试/运维使用。 */
+export type StudyKind = 'english' | 'typing' | 'chinese'
+
+const STUDY_KINDS: StudyKind[] = ['english', 'typing', 'chinese']
+const studyingSeen = new Map<string, number>()
+const studyingTouched = new Map<string, number>()
+
+function studyingKey(kind: StudyKind, learnerId: string) {
+  return `${kind}:${learnerId}`
+}
+
+/** 进入练习或交过题后记一笔。60 秒内不重复写，但下一次写入会把 5 分钟窗口往后推。 */
+export async function touchStudying(learnerId: string, kind: StudyKind, now = Date.now()): Promise<void> {
+  const key = studyingKey(kind, learnerId)
+  const touched = studyingTouched.get(key)
+  if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
+  studyingTouched.set(key, now)
+
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const redisKey = `ops:studying:${kind}`
+      await redis.zadd(redisKey, now, learnerId)
+      await redis.zremrangebyscore(redisKey, 0, now - PRESENCE_WINDOW_MS)
+      return
+    } catch {
+      // 退回本进程内存
+    }
+  }
+  studyingSeen.set(key, now)
+}
+
+export async function countStudyingPresence(now = Date.now()): Promise<{ english: number; typing: number; chinese: number } | null> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const counts = await Promise.all(STUDY_KINDS.map(async kind => {
+        const redisKey = `ops:studying:${kind}`
+        await redis.zremrangebyscore(redisKey, 0, now - PRESENCE_WINDOW_MS)
+        return redis.zcard(redisKey)
+      }))
+      return { english: counts[0], typing: counts[1], chinese: counts[2] }
+    } catch {
+      return null
+    }
+  }
+  if (redisEnabled) return null
+  const totals = { english: 0, typing: 0, chinese: 0 }
+  for (const [key, seen] of studyingSeen) {
+    if (now - seen >= PRESENCE_WINDOW_MS) {
+      studyingSeen.delete(key)
+      continue
+    }
+    const kind = key.slice(0, key.indexOf(':')) as StudyKind
+    totals[kind] += 1
+  }
+  return totals
+}
+
+export function noteStudying(learnerId: string, kind: StudyKind) {
+  void touchStudying(learnerId, kind).catch(() => undefined)
+}
+
 export function resetKvMemory(): void {
   memory.clear()
+  presence.clear()
+  presenceTouched.clear()
+  studyingSeen.clear()
+  studyingTouched.clear()
 }

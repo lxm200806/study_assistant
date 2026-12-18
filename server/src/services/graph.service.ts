@@ -7,9 +7,14 @@ import {
   buildTypeStatsFromEntry,
   type WordStatEntry
 } from './mastery-aggregate.service'
-import { getContentTypeLabel, normalizeTopic, TOPIC_CATEGORIES } from '../data/taxonomy'
-import { asFlatSense, loadGlobalSenses } from '../data/vocabulary/senses'
+import { scoreLabel } from './word-score'
+import { loadWordScoreMap, type WordScoreSnapshot } from './word-score.service'
+import { computeDisplayMastery } from './review-engine.service'
+import { todayKey } from '../utils/date-key'
+import { coarseTheme, getContentTypeLabel, normalizeTopic, presentCoarseThemes, TOPIC_CATEGORIES } from '../data/taxonomy'
+import { asFlatSense, loadSenseHeads } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
+import { resolveWordDisplay } from '../data/vocabulary/display'
 
 /* ═══════════════════════════════════════════
  *  Type Definitions
@@ -18,6 +23,9 @@ import type { ContentType, TopicCategory } from '../data/vocabulary/types'
 export interface MapWordEntry {
   wordId: string
   word: string
+  /** 展示词形（May / Monday / YouTube）；空则用 word。 */
+  display?: string
+  wordClass?: string
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -32,6 +40,18 @@ export interface MapWordEntry {
   skillLabel: string
   lastPractice: string | null
   byType: Record<string, number>
+  /** 用户可理解的综合掌握分（0–99）。 */
+  score: number
+  scoreLabel: string
+  /** 今天练过才有值；0 表示今天练了但表现很差。 */
+  todayScore: number | null
+  recognizeScore: number
+  writeScore: number
+  typingScore: number
+  scorePracticed: boolean
+  /** 足迹粗主题；本书词表不填。 */
+  theme?: string
+  themeLabel?: string
   typeStats?: {
     practiceCount: number
     correctCount: number
@@ -88,7 +108,7 @@ function statToWordEntry(stat: any): WordStatEntry {
     type: stat.type as WordStatEntry['type'],
     practiceCount: stat.practiceCount,
     correctCount: stat.correctCount,
-    mastery: stat.mastery,
+    mastery: computeDisplayMastery(stat.reps ?? 0, stat.retrievability ?? 0),
     lastPractice: stat.lastPractice,
     due: stat.due,
     stability: stat.stability,
@@ -98,8 +118,7 @@ function statToWordEntry(stat: any): WordStatEntry {
     fsrsState: stat.fsrsState,
     lastReview: stat.lastReview,
     retrievability: stat.retrievability,
-    recentLapse: stat.recentLapse,
-    needsReconfirm: stat.needsReconfirm
+    recentLapse: stat.recentLapse
   }
 }
 
@@ -117,6 +136,25 @@ function buildSummary(words: MapWordEntry[]) {
     unpracticed,
     practiced,
     coverageRate: words.length > 0 ? Math.round((practiced / words.length) * 100) : 0
+  }
+}
+
+/** 总和展示：总计分 = 已学单词平均综合分；今日分 = 今天练过的单词平均分。 */
+function buildScoreSummary(words: MapWordEntry[]) {
+  const practiced = words.filter(w => w.scorePracticed)
+  const todayWords = words.filter(w => w.todayScore != null)
+  const totalScore = practiced.length
+    ? Math.round(practiced.reduce((sum, w) => sum + w.score, 0) / practiced.length)
+    : 0
+  const todayScore = todayWords.length
+    ? Math.round(todayWords.reduce((sum, w) => sum + (w.todayScore ?? 0), 0) / todayWords.length)
+    : 0
+  return {
+    totalScore,
+    todayScore,
+    practicedWords: practiced.length,
+    todayWords: todayWords.length,
+    masteredWords: practiced.filter(w => w.score >= 90).length
   }
 }
 
@@ -170,6 +208,8 @@ function buildTopicStats(words: MapWordEntry[]): TopicStats[] {
 interface WordRow {
   id: string
   word: string
+  displayWord?: string | null
+  wordClass?: string | null
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -190,7 +230,6 @@ function emptyAggregated(wordId: string): NonNullable<ReturnType<typeof aggregat
     write: null,
     skill: 'none',
     skillLabel: '未练习',
-    needsReconfirm: false,
     lastPractice: null
   }
 }
@@ -205,6 +244,8 @@ function combinedStatus(aggregated: NonNullable<ReturnType<typeof aggregateWordM
 function toWordRow(word: {
   id: string
   word: string
+  displayWord?: string | null
+  wordClass?: string | null
   meaning: string
   phonetic?: string | null
   phoneticUk?: string | null
@@ -216,6 +257,8 @@ function toWordRow(word: {
   return {
     id: word.id,
     word: word.word,
+    displayWord: word.displayWord || '',
+    wordClass: word.wordClass || '',
     meaning: word.meaning,
     phonetic: word.phonetic || null,
     phoneticUk: word.phoneticUk || null,
@@ -226,10 +269,18 @@ function toWordRow(word: {
   }
 }
 
-function toMapWord(word: WordRow, aggregated: NonNullable<ReturnType<typeof aggregateWordMastery>>): MapWordEntry {
+function toMapWord(
+  word: WordRow,
+  aggregated: NonNullable<ReturnType<typeof aggregateWordMastery>>,
+  score?: WordScoreSnapshot
+): MapWordEntry {
+  // 今日分只在 today_date 等于今天时有效，避免跨天残留。
+  const todayScore = score && score.todayDate === todayKey() ? score.todayScore : null
   return {
     wordId: word.id,
     word: word.word,
+    display: word.displayWord || undefined,
+    wordClass: word.wordClass || undefined,
     meaning: word.meaning,
     phonetic: word.phonetic || null,
     phoneticUk: word.phoneticUk || null,
@@ -243,7 +294,14 @@ function toMapWord(word: WordRow, aggregated: NonNullable<ReturnType<typeof aggr
     byType: aggregated.byType as Record<string, number>,
     recognize: aggregated.recognize,
     write: aggregated.write,
-    skillLabel: aggregated.skillLabel
+    skillLabel: aggregated.skillLabel,
+    score: score?.score ?? 0,
+    scoreLabel: score?.practiced ? scoreLabel(score.score) : '未练习',
+    todayScore,
+    recognizeScore: score?.recognizeScore ?? 0,
+    writeScore: score?.writeScore ?? 0,
+    typingScore: score?.typingScore ?? 0,
+    scorePracticed: score?.practiced ?? false
   }
 }
 
@@ -260,11 +318,18 @@ export async function getBookMap(userId: string, bookCode: string) {
 
   const bookWords = book.vocabulary.sort((a, b) => a.sortOrder - b.sortOrder)
   const wordIds = bookWords.map(bv => bv.wordId)
-  const statsMap = await loadStatsMap(userId, wordIds)
+  const [statsMap, scoreMap] = await Promise.all([
+    loadStatsMap(userId, wordIds),
+    loadWordScoreMap(userId, wordIds)
+  ])
   const aggregated = aggregateBookWordStats(wordIds, statsMap)
 
   const words: MapWordEntry[] = bookWords.map(bv =>
-    toMapWord(toWordRow(bv.word), aggregated.get(bv.wordId) || emptyAggregated(bv.wordId))
+    toMapWord(
+      toWordRow(bv.word),
+      aggregated.get(bv.wordId) || emptyAggregated(bv.wordId),
+      scoreMap.get(bv.wordId)
+    )
   )
 
   const byTopic = buildTopicStats(words)
@@ -276,6 +341,7 @@ export async function getBookMap(userId: string, bookCode: string) {
   return {
     book: { code: book.code, name: book.name, wordCount: book.wordCount },
     summary: buildSummary(words),
+    scoreSummary: buildScoreSummary(words),
     byContentType: buildContentTypeStats(words),
     byTopic,
     words,
@@ -288,27 +354,37 @@ export async function getBookMap(userId: string, bookCode: string) {
  * Mastery comes from learner stats when present; lexicon-only words are unpracticed.
  */
 export async function getGlobalMap(userId: string, limit = 20_000) {
-  const senses = loadGlobalSenses()
-  const lexiconWords = Object.keys(senses).sort()
-  const targetWords = lexiconWords.slice(0, Math.max(1, limit))
+  const heads = loadSenseHeads(limit)
+  const senseByWord = new Map(heads.map(item => [item.word, item.sense]))
+  const targetWords = heads.map(item => item.word)
 
   const dbRows = targetWords.length
     ? await prisma.vocabulary.findMany({
         where: { word: { in: targetWords } },
-        select: { id: true, word: true }
+        select: { id: true, word: true, senseKey: true }
       })
     : []
-  const idByWord = new Map(dbRows.map(row => [row.word.toLowerCase(), row.id]))
+  const idByWord = new Map<string, string>()
+  for (const row of dbRows) {
+    const key = row.word.toLowerCase()
+    if (!idByWord.has(key) || row.senseKey === '') idByWord.set(key, row.id)
+  }
   const dbIds = dbRows.map(row => row.id)
-  const statsMap = await loadStatsMap(userId, dbIds)
+  const [statsMap, scoreMap] = await Promise.all([
+    loadStatsMap(userId, dbIds),
+    loadWordScoreMap(userId, dbIds)
+  ])
   const aggregatedMap = aggregateBookWordStats(dbIds, statsMap)
 
   const words: MapWordEntry[] = targetWords.map(word => {
-    const flat = asFlatSense(senses[word])
+    const flat = asFlatSense(senseByWord.get(word))
     const id = idByWord.get(word) || `senses:${word}`
+    const display = resolveWordDisplay(word)
     const row: WordRow = {
       id,
       word,
+      displayWord: display.display || '',
+      wordClass: display.wordClass || '',
       meaning: flat.meaning,
       phonetic: flat.phonetic || null,
       phoneticUk: flat.phoneticUk || null,
@@ -317,7 +393,11 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
       topic: normalizeTopic(flat.topic),
       tags: []
     }
-    return toMapWord(row, aggregatedMap.get(id) || emptyAggregated(id))
+    return toMapWord(
+      row,
+      aggregatedMap.get(id) || emptyAggregated(id),
+      scoreMap.get(id)
+    )
   })
 
   const byTopic = buildTopicStats(words)
@@ -329,10 +409,61 @@ export async function getGlobalMap(userId: string, limit = 20_000) {
       totalUniqueWords: words.length,
       masteredWords: words.filter(w => w.status === 'mastered').length
     },
+    scoreSummary: buildScoreSummary(words),
     byContentType: buildContentTypeStats(words),
     byTopic,
     words,
     weakestTopics
+  }
+}
+
+/** 当前学生学过的词，按粗主题归类。不扫全库。 */
+export async function getMineMap(learnerId: string) {
+  const rows = await prisma.wordScore.findMany({
+    where: { learnerId, practiced: true },
+    include: {
+      word: {
+        select: {
+          id: true,
+          word: true,
+          displayWord: true,
+          wordClass: true,
+          meaning: true,
+          phonetic: true,
+          phoneticUk: true,
+          phoneticUs: true,
+          contentType: true,
+          topic: true,
+          tags: true
+        }
+      }
+    }
+  })
+
+  const words: MapWordEntry[] = rows.map(row => {
+    const theme = coarseTheme(row.word.topic)
+    const entry = toMapWord(toWordRow(row.word), emptyAggregated(row.word.id), {
+      wordId: row.wordId,
+      score: row.score,
+      recognizeScore: row.recognizeScore,
+      writeScore: row.writeScore,
+      typingScore: row.typingScore,
+      todayScore: row.todayScore,
+      todayDate: row.todayDate,
+      practiced: true
+    })
+    entry.status = entry.score >= 90 ? 'mastered' : 'learning'
+    entry.theme = theme.id
+    entry.themeLabel = theme.label
+    return entry
+  })
+  words.sort((a, b) => b.score - a.score || a.word.localeCompare(b.word))
+
+  return {
+    summary: buildSummary(words),
+    scoreSummary: buildScoreSummary(words),
+    themes: presentCoarseThemes(rows.map(row => row.word.topic)),
+    words
   }
 }
 
@@ -381,6 +512,7 @@ export async function getBookWordStats(userId: string, bookCode: string, trainin
   return {
     book: map.book,
     summary: filteredSummary,
+    scoreSummary: buildScoreSummary(words),
     byContentType: filteredByContentType,
     byTopic: filteredByTopic,
     words,

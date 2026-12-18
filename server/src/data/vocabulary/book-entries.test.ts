@@ -17,11 +17,31 @@ const appleSense: GlobalSense = {
   origin: 'test'
 }
 
+const pairSense: GlobalSense = {
+  meanings: [
+    {
+      pos: 'adv.',
+      meaning: { zh: '不', en: 'used to give a negative answer' },
+      sentences: [{ en: 'No, I am not hungry.', zh: '不，我不饿。', role: 'basic' }]
+    }
+  ],
+  phonetic: { uk: '/nəʊ/', us: '/noʊ/' },
+  topic: 'daily',
+  level: 'A1',
+  status: 'llm',
+  origin: 'test'
+}
+
 vi.mock('./senses', async importOriginal => {
   const actual = await importOriginal<typeof import('./senses')>()
   return {
     ...actual,
-    lookupSense: (word: string) => (word.trim().toLowerCase() === 'apple' ? appleSense : undefined)
+    lookupSense: (word: string) => {
+      const key = word.trim().toLowerCase()
+      if (key === 'apple') return appleSense
+      if (key === 'zzno') return pairSense
+      return undefined
+    }
   }
 })
 
@@ -30,7 +50,36 @@ describe('collectBookWordEntries', () => {
     vi.clearAllMocks()
   })
 
-  it('merges the same spelling and keeps both examples', () => {
+  it('splits identity only for registry heteronym senses', () => {
+    const rows = collectBookWordEntries([
+      {
+        word: 'may',
+        meaning: '可能，也许',
+        englishMeaning: 'used to say something is possible',
+        exampleSentence: 'It may rain today.'
+      },
+      {
+        word: 'may',
+        senseKey: 'month',
+        meaning: '五月',
+        exampleSentence: 'We will go on a trip in May.'
+      }
+    ])
+
+    expect(rows).toHaveLength(2)
+    const everyday = rows.find(row => row.senseKey === '')!
+    const month = rows.find(row => row.senseKey === 'month')!
+    expect(everyday.word).toBe('may')
+    expect(everyday.meaning).toBe('可能，也许')
+    expect(everyday.display).toBe('')
+    expect(month.meaning).toBe('五月')
+    expect(month.senseLabel).toBe('月份')
+    expect(month.display).toBe('May')
+    expect(month.wordClass).toBe('month')
+    expect(month.examples).toContain('We will go on a trip in May.')
+  })
+
+  it('keeps legacy senseKeys as gloss hints without splitting identity', () => {
     // 用总表里不存在的拼写，避免 hydrate 掺进真实 senses
     const rows = collectBookWordEntries([
       {
@@ -53,12 +102,35 @@ describe('collectBookWordEntries', () => {
 
     expect(rows).toHaveLength(1)
     expect(rows[0].word).toBe('zzflyx')
+    expect(rows[0].senseKey).toBe('')
     expect(rows[0].meaning).toBe('飞；苍蝇')
-    expect(rows[0].englishMeaning).toBe('to move through the air; a small insect')
     expect(rows[0].examples).toEqual([
       'Birds zzflyx over the school.',
       'A zzflyx sits on the window.'
     ])
+  })
+
+  it('resolves proper-noun display for default senses', () => {
+    const rows = collectBookWordEntries([{ word: 'monday' }])
+    expect(rows[0].display).toBe('Monday')
+    expect(rows[0].wordClass).toBe('weekday')
+  })
+
+  it('resolves country China without changing porcelain china', () => {
+    const country = collectBookWordEntries([{ word: 'china', senseKey: 'country' }])
+    expect(country[0].display).toBe('China')
+    expect(country[0].wordClass).toBe('country')
+
+    const porcelain = collectBookWordEntries([{ word: 'china' }])
+    expect(porcelain[0].display).toBe('')
+    expect(porcelain[0].wordClass).toBe('')
+  })
+
+  it('carries UK/US phonetics from the lexicon into book entries', () => {
+    const rows = collectBookWordEntries([{ word: 'zzno' }])
+    expect(rows[0].phonetic).toBe('/nəʊ/')
+    expect(rows[0].phoneticUk).toBe('/nəʊ/')
+    expect(rows[0].phoneticUs).toBe('/noʊ/')
   })
 
   it('keeps different spellings apart', () => {

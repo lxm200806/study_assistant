@@ -14,25 +14,29 @@ alwaysApply: true
 验证：
 
 ```bash
-curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3005/api/books   # 期望 200
+curl.exe -s -o NUL -w "%{http_code}" http://127.0.0.1:3005/api/books
 ```
 
-## 前端（端口 5173）
+期望 200。
 
-- 大部分 `src/**/*.vue` / `.ts`：**HMR，不要重启**；让用户刷新即可  
-- 仅这些才 `npm run dev:restart -- web`：`pages.json`、`vite.config.*`、`manifest.json`、根 `package.json`/新依赖
-- 重启必须用仓库的 `scripts/dev.mjs` 入口（独立进程组），重启后 **curl 5173**；失败看 `logs/client.log`
-- **禁止**为改一点布局/主题色反复 stop 5173；进程挂了再重启，不要当成要改更多代码  
+## 前端（端口 5273）
+
+- 大部分 `appx/**/*.uvue` / `.ts`：HBuilderX 热更新，不要重启；让用户刷新即可
+- 仅这些才 `npm run dev:restart -- appx`：`appx/pages.json`、`appx/manifest.json`、根 `package.json` 的新依赖
+- 重启必须用仓库的 `scripts/dev.mjs` 入口，重启后 curl 5273；失败看 `logs/appx.log`
+- **禁止**为改一点布局/主题色反复 stop 5273；进程挂了再重启，不要当成要改更多代码
 
 验证：
 
 ```bash
-curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:5173/   # 期望 200
+curl.exe -s -o NUL -w "%{http_code}" http://127.0.0.1:5273/
 ```
+
+期望 200。
 
 ## 工作流摘要
 
-1. 只改 `server/` → 重启后端 + curl 3005  
-2. 只改普通页面 → 不重启，刷新  
-3. 改了 `pages.json` 等 → `npm run dev:restart -- web` + curl 5173
-4. 用户说打不开 → **先 curl**，再重启，最后才查代码  
+1. 只改 `server/` → 重启后端 + curl 3005
+2. 只改普通页面 → 不重启，刷新
+3. 改了 `appx/pages.json` 或 `appx/manifest.json` → `npm run dev:restart -- appx` + curl 5273
+4. 用户说打不开 → **先 curl**，再重启，最后才查代码

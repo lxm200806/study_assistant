@@ -1,8 +1,11 @@
 import { Request, Response } from 'express'
-import { register, login, refreshToken, getProfile, completeOnboarding, wechatLoginStub, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { register, login, refreshToken, getProfile, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { checkRegisterUsername, sendRegisterSms } from '../services/sms.service'
+import { RegisterWaitError } from '../services/register-throttle'
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
 import { listSessions, revokeAllSessions, revokeSession, type SessionContext } from '../services/auth-session.service'
 import { deleteAccount, exportAccount } from '../services/account.service'
+import { dropSessionCache, dropUserCache } from '../services/auth-cache.service'
 
 function sessionContext(req: Request): SessionContext {
   return {
@@ -11,15 +14,38 @@ function sessionContext(req: Request): SessionContext {
   }
 }
 
+/** 学生增删/切换后清掉当前会话缓存，让下一次请求重新解析 activeLearnerId。 */
+async function invalidateLearnerCache(req: Request): Promise<void> {
+  await Promise.all([dropSessionCache(req.sessionId), dropUserCache(req.userId)])
+}
+
+function waitBody(error: unknown) {
+  if (!(error instanceof RegisterWaitError)) return {}
+  return { waitMs: error.waitMs, tomorrow: error.tomorrow }
+}
+
+export async function checkUsernameHandler(req: Request, res: Response) {
+  try {
+    const data = await checkRegisterUsername(req.body.username, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
+export async function sendSmsHandler(req: Request, res: Response) {
+  try {
+    const data = await sendRegisterSms(req.body.phone, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
 export async function registerHandler(req: Request, res: Response) {
   try {
-    const { username, password } = req.body
-
-    if (!username || !password) {
-      return res.status(400).json({ error: 'Username and password are required' })
-    }
-
-    const result = await register({ username, password }, sessionContext(req))
+    const { username, password, phone, code } = req.body
+    const result = await register({ username, password, phone, code }, sessionContext(req))
     res.status(201).json(result)
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -191,6 +217,7 @@ export async function createStudentHandler(req: Request, res: Response) {
   try {
     const learner = await createChild(req.userId!, String(req.body?.name || ''))
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(201).json({ success: true, learner, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -211,6 +238,7 @@ export async function archiveStudentHandler(req: Request, res: Response) {
   try {
     await archiveChild(req.userId!, req.params.id)
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(200).json({ success: true, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -221,6 +249,7 @@ export async function setActiveStudentHandler(req: Request, res: Response) {
   try {
     const learner = await setActiveLearner(req.userId!, String(req.body?.studentId || req.body?.id || ''))
     const user = await getProfile(req.userId!)
+    await invalidateLearnerCache(req)
     res.status(200).json({ success: true, learner, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -230,6 +259,16 @@ export async function setActiveStudentHandler(req: Request, res: Response) {
 export async function setRoleHandler(req: Request, res: Response) {
   try {
     const user = await setActiveRole(req.userId!, String(req.body?.role || ''), String(req.body?.studentId || req.body?.id || ''))
+    await invalidateLearnerCache(req)
+    res.status(200).json({ success: true, user })
+  } catch (error) {
+    res.status(400).json({ error: (error as Error).message })
+  }
+}
+
+export async function bindGuestPhoneHandler(req: Request, res: Response) {
+  try {
+    const user = await bindGuestPhone(req.userId!, String(req.body?.phone || ''), String(req.body?.code || ''))
     res.status(200).json({ success: true, user })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
@@ -239,7 +278,7 @@ export async function setRoleHandler(req: Request, res: Response) {
 export async function wechatLoginHandler(req: Request, res: Response) {
   try {
     const { code } = req.body
-    const result = await wechatLoginStub(code, sessionContext(req))
+    const result = await wechatGuestLogin(code, sessionContext(req))
     res.status(200).json(result)
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })

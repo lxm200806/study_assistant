@@ -1,0 +1,402 @@
+<template>
+  <view v-if="showHome" :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
+    <view class="header" @tap="switchRole">
+      <view class="user-info">
+        <view class="avatar">
+          <text class="avatar-text">{{ headerName.slice(0, 1) }}</text>
+        </view>
+        <view class="greeting">
+          <text class="greeting-text">你好，{{ headerName }}</text>
+          <text class="date-text">{{ roleLabel }} · {{ dateText }}</text>
+        </view>
+      </view>
+      <text class="header-link">切换 ›</text>
+    </view>
+
+    <template v-if="userStore.isStudentRole">
+      <template v-if="userStore.isChinese">
+        <view v-if="chineseCourses.length === 0" class="card">
+          <text class="action-title">还没有语文课程</text>
+          <text class="action-desc">先由家长在账号里组课，课程会出现在这里。</text>
+        </view>
+        <view
+          v-for="course in chineseCourses"
+          :key="course.id"
+          class="card course-card"
+          @tap="goChineseDrill(course.id)"
+        >
+          <text class="action-title">{{ course.name }}</text>
+          <text class="action-desc">
+            {{ course.progress && course.progress.title ? course.progress.title : '今日默写' }}
+            · {{ course.itemCount || course.item_count || 0 }} 条
+          </text>
+        </view>
+        <view class="quick-actions">
+          <view class="action-card" @tap="switchRole">
+            <text class="action-icon">👤</text>
+            <text class="action-title">切换角色</text>
+            <text class="action-desc">回到角色列表</text>
+          </view>
+          <view class="action-card" @tap="refreshChinese">
+            <text class="action-icon">🔄</text>
+            <text class="action-title">刷新课程</text>
+            <text class="action-desc">重新读取今日课程</text>
+          </view>
+        </view>
+      </template>
+
+    </template>
+
+    <template v-else>
+      <text class="section-title">孩子角色</text>
+      <view class="children">
+        <view
+          v-for="item in userStore.children"
+          :key="item.id"
+          :class="['child-chip', item.id === userStore.activeLearnerId ? 'active' : '']"
+          @tap="enterChild(item.id)"
+        >
+          <text>{{ item.name }}</text>
+        </view>
+        <view class="child-chip add" @tap="switchRole">+ 管理</view>
+      </view>
+      <view v-if="!userStore.children.length" class="card">
+        <text class="action-title">还没有角色</text>
+        <text class="action-desc">先到角色页添加一个孩子，再开始学习。</text>
+      </view>
+    </template>
+
+    <button class="logout" @tap="logout">退出登录</button>
+    <StudentNav active="home" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import StudentNav from '@/components/StudentNav.uvue'
+import { useUserStore } from '@/stores/user'
+import { chineseAPI, type ChineseCourse } from '@/services/chinese'
+
+const userStore = useUserStore()
+const showHome = computed(() => !(userStore.isStudentRole && !userStore.isChinese))
+const dateText = ref('')
+const chineseCourses = ref<ChineseCourse[]>([])
+
+const headerName = computed(() =>
+  userStore.isStudentRole ? userStore.learnerName : userStore.displayName || userStore.username
+)
+const roleLabel = computed(() => (userStore.isStudentRole ? '学生' : '家长'))
+
+function updateDate(): void {
+  const now = new Date()
+  const week = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
+  dateText.value = `${now.getMonth() + 1}月${now.getDate()}日 ${week[now.getDay()]}`
+}
+
+onShow(async () => {
+  updateDate()
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (!userStore.roleChosen && userStore.isStudentRole) {
+    uni.reLaunch({ url: '/pages/family/students' })
+    return
+  }
+  if (userStore.isStudentRole && !userStore.isChinese) {
+    uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+    return
+  }
+  if (userStore.isStudentRole && userStore.isChinese) {
+    await loadChineseHome()
+  }
+})
+
+async function loadChineseHome(): Promise<void> {
+  try {
+    const list = await chineseAPI.courses()
+    chineseCourses.value = Array.isArray(list) ? list : []
+  } catch (_) {
+    chineseCourses.value = []
+  }
+}
+
+function refreshChinese(): void {
+  void loadChineseHome()
+}
+
+function goChineseDrill(id: string): void {
+  uni.navigateTo({ url: `/pages/chinese/drill?id=${encodeURIComponent(id)}` })
+}
+
+function switchRole(): void {
+  userStore.goRoles()
+}
+
+async function enterChild(id: string): Promise<void> {
+  try {
+    await userStore.chooseStudentRole(id)
+    userStore.goHome()
+  } catch (error) {
+    uni.showToast({ title: errorMessage(error, '进入失败'), icon: 'none' })
+  }
+}
+
+function logout(): void {
+  userStore.logout()
+}
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object') {
+    const message = (error as { message?: unknown }).message
+    if (typeof message === 'string' && message.length > 0) return message
+  }
+  return fallback
+}
+</script>
+
+<style>
+.container {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 20px 18px 80px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 20px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  background-color: var(--appx-ink, #1f1a14);
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.avatar-text {
+  font-size: 18px;
+  color: #f4f1ea;
+  font-weight: bold;
+}
+
+.greeting {
+  display: flex;
+  flex-direction: column;
+}
+
+.greeting-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.date-text {
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+  margin-top: 3px;
+}
+
+.header-link {
+  font-size: 14px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.stats-card,
+.skills-card,
+.card {
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.stats-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.stats-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.stats-subtitle {
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: var(--appx-track, #efe7da);
+  border-radius: 4px;
+}
+
+.progress-fill {
+  height: 8px;
+  background-color: var(--appx-accent, #0f6e6a);
+  border-radius: 4px;
+}
+
+.rail-hint {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.section-link {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.skill-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.skill-item {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-icon {
+  font-size: 22px;
+}
+
+.skill-label {
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+  margin-top: 4px;
+}
+
+.skill-value {
+  font-size: 17px;
+  color: var(--appx-ink, #1f1a14);
+  margin-top: 2px;
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 16px;
+}
+
+.action-card {
+  flex: 1;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  border-radius: 14px;
+  padding: 14px;
+  margin-right: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.action-card:last-child {
+  margin-right: 0;
+}
+
+.action-icon {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.action-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.action-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.children {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.child-chip {
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 999px;
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #555555;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.child-chip.active {
+  color: #ffffff;
+  background-color: var(--appx-ink, #1f1a14);
+  border-color: var(--appx-ink, #1f1a14);
+}
+
+.child-chip.add {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.logout {
+  margin-top: 16px;
+  background-color: transparent;
+  color: var(--appx-danger, #b91c1c);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  border-radius: 999px;
+}
+</style>

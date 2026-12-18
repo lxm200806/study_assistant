@@ -3,7 +3,7 @@ import { z } from 'zod'
 export const wordTypeSchema = z.enum(['listening', 'speaking', 'reading', 'writing'])
 export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit'])
 export const typingModeSchema = z.enum(['follow', 'dictation', 'self', 'recall'])
-export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list'])
+export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random'])
 
 export const credentialsBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
@@ -41,9 +41,30 @@ export const disableTwoFactorBodySchema = z.object({
   password: z.string().min(1, '请输入密码').max(200)
 })
 
+const mainlandPhoneSchema = z.string().trim().regex(/^1[3-9]\d{9}$/, '请输入正确的手机号')
+
+export const smsSendBodySchema = z.object({
+  phone: mainlandPhoneSchema
+})
+
+export const usernameCheckBodySchema = z.object({
+  username: z.string().trim().min(1, '请输入用户名').max(64, '用户名过长')
+})
+
+export const wechatCodeBodySchema = z.object({
+  code: z.string().trim().min(1, '缺少微信 code').max(128)
+})
+
+export const guestPhoneBodySchema = z.object({
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
+})
+
 export const registerBodySchema = z.object({
   username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
-  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长')
+  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
 })
 
 export const changePasswordBodySchema = z.object({
@@ -129,6 +150,20 @@ export const adminRefundOrderBodySchema = z.object({
   reason: z.string().trim().max(200).optional()
 })
 
+export const adminUserQuerySchema = z.object({
+  q: z.string().trim().max(64).optional().default('')
+})
+
+export const adminUserPatchBodySchema = z.object({
+  displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长')
+})
+
+export const adminZhidouAdjustBodySchema = z.object({
+  amount: z.number().int().min(1, '数量必须是正整数').max(100_000),
+  reason: z.enum(['gift', 'consume', 'deduct']),
+  note: z.string().trim().max(200).optional().default('')
+})
+
 export const adminGrantCreditsBodySchema = z
   .object({
     accountId: z.string().trim().min(1).optional(),
@@ -164,6 +199,12 @@ export const bookMapQuerySchema = z.object({
   type: wordTypeSchema.optional()
 })
 
+export const bookMapPageQuerySchema = z.object({
+  page: z.coerce.number().int().min(1).max(10_000).default(1),
+  filter: z.enum(['all', 'new', 'learning', 'mastered']).default('all'),
+  q: z.string().trim().max(64).optional()
+})
+
 export const screeningSkillSchema = z.enum(['reading', 'typing'])
 
 export const screeningQueueQuerySchema = z.object({
@@ -185,7 +226,6 @@ export const typingQueueQuerySchema = z.object({
   mode: typingModeSchema.default('follow'),
   count: z.coerce.number().int().min(1).max(50).default(20),
   bookCode: z.string().trim().min(1).max(64).optional(),
-  listId: z.string().trim().min(1).max(64).optional(),
   includeMastered: z.enum(['0', '1', 'true', 'false']).optional(),
   allBooks: z.enum(['0', '1', 'true', 'false']).optional()
 })
@@ -199,6 +239,16 @@ export const chineseTodayQuerySchema = z.object({
 export const bookCodeParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64)
 })
+
+export const bookPreferencesBodySchema = z
+  .object({
+    activeBookCode: z.string().trim().min(1, '缺少词书编码').max(64).optional(),
+    unitBookCode: z.string().trim().max(64).optional()
+  })
+  .refine(value => value.activeBookCode !== undefined || value.unitBookCode !== undefined, {
+    message: 'activeBookCode or unitBookCode is required',
+    path: ['activeBookCode']
+  })
 
 export const bookUnitParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64),
@@ -216,28 +266,11 @@ export const historyQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(20)
 })
 
-export const quizWordsQuerySchema = z.object({
-  bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
-  count: z.coerce.number().int().min(1).max(200).default(30)
-})
-
-export const quizSubmitBodySchema = z.object({
-  bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
-  items: z
-    .array(
-      z.object({
-        wordId: z.string().min(1),
-        isCorrect: z.boolean()
-      })
-    )
-    .min(1, 'items 不能为空')
-    .max(200)
-})
-
 export const practiceBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
   type: wordTypeSchema,
-  isCorrect: z.boolean()
+  isCorrect: z.boolean(),
+  familiar: z.boolean().optional()
 })
 
 export const completeSessionBodySchema = z
@@ -251,6 +284,10 @@ export const completeSessionBodySchema = z
     message: 'sessionToken is required',
     path: ['sessionToken']
   })
+
+export const studyDurationBodySchema = z.object({
+  durationMs: z.number().int().min(0).max(2 * 60 * 60 * 1000)
+})
 
 export const typingAnswerBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
@@ -293,6 +330,13 @@ export const vocabListQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(50).default(20)
 })
 
+export const wordScoresQuerySchema = z.object({
+  limit: z.coerce.number().int().min(1).max(200).default(50),
+  offset: z.coerce.number().int().min(0).max(1_000_000).default(0),
+  search: z.string().trim().max(64).optional(),
+  ids: z.string().trim().max(4000).optional()
+})
+
 export const randomCountQuerySchema = z.object({
   count: z.coerce.number().int().min(1).max(50).default(10)
 })
@@ -308,11 +352,6 @@ export const dueCountQuerySchema = z.object({
 export const typingSummaryQuerySchema = z.object({
   bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
   mode: typingModeSchema.default('follow')
-})
-
-export const typingListBodySchema = z.object({
-  name: z.string().trim().max(40).optional(),
-  text: z.string().trim().min(1, '词表内容不能为空').max(20_000)
 })
 
 export const chatSendBodySchema = z.object({
@@ -350,18 +389,6 @@ export const typingSessionBodySchema = z.object({
   itemCount: z.coerce.number().int().min(1).max(200),
   correctCount: z.coerce.number().int().min(0).max(200),
   kind: z.enum(['words', 'article'])
-})
-
-export const typingArticleCreateBodySchema = z.object({
-  title: z.string().trim().max(40).optional(),
-  body: z.string().trim().min(1, '短文内容不能为空').max(20_000),
-  translation: z.string().max(20_000).optional()
-})
-
-export const typingArticleUpdateBodySchema = z.object({
-  title: z.string().trim().max(40).optional(),
-  body: z.string().trim().min(1).max(20_000).optional(),
-  translation: z.string().max(20_000).optional()
 })
 
 export const typingArticleAnswerBodySchema = z.object({
@@ -513,6 +540,9 @@ export type AdminAccountQuery = z.infer<typeof adminAccountQuerySchema>
 export type AdminGrantEntitlementBody = z.infer<typeof adminGrantEntitlementBodySchema>
 export type AdminRevokeEntitlementBody = z.infer<typeof adminRevokeEntitlementBodySchema>
 export type AdminPlanPatchBody = z.infer<typeof adminPlanPatchBodySchema>
+export type AdminUserQuery = z.infer<typeof adminUserQuerySchema>
+export type AdminUserPatchBody = z.infer<typeof adminUserPatchBodySchema>
+export type AdminZhidouAdjustBody = z.infer<typeof adminZhidouAdjustBodySchema>
 export type AdminGrantCreditsBody = z.infer<typeof adminGrantCreditsBodySchema>
 export type AdminRefundOrderBody = z.infer<typeof adminRefundOrderBodySchema>
 export type PlanCodeParams = z.infer<typeof planCodeParamsSchema>
@@ -520,16 +550,16 @@ export type RefreshBody = z.infer<typeof refreshBodySchema>
 export type SetActiveStudentBody = z.infer<typeof setActiveStudentBodySchema>
 export type BookSessionQuery = z.infer<typeof bookSessionQuerySchema>
 export type BookMapQuery = z.infer<typeof bookMapQuerySchema>
+export type BookMapPageQuery = z.infer<typeof bookMapPageQuerySchema>
 export type TypingQueueQuery = z.infer<typeof typingQueueQuerySchema>
 export type ScreeningQueueQuery = z.infer<typeof screeningQueueQuerySchema>
 export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>
 export type ChineseTodayQuery = z.infer<typeof chineseTodayQuerySchema>
 export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
 export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>
+export type BookPreferencesBody = z.infer<typeof bookPreferencesBodySchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>
 export type HistoryQuery = z.infer<typeof historyQuerySchema>
-export type QuizWordsQuery = z.infer<typeof quizWordsQuerySchema>
-export type QuizSubmitBody = z.infer<typeof quizSubmitBodySchema>
 export type PracticeBody = z.infer<typeof practiceBodySchema>
 export type CompleteSessionBody = z.infer<typeof completeSessionBodySchema>
 export type TypingAnswerBody = z.infer<typeof typingAnswerBodySchema>
@@ -540,19 +570,17 @@ export type OnboardBody = z.infer<typeof onboardBodySchema>
 export type SubjectBody = z.infer<typeof subjectBodySchema>
 export type RoleBody = z.infer<typeof roleBodySchema>
 export type VocabListQuery = z.infer<typeof vocabListQuerySchema>
+export type WordScoresQuery = z.infer<typeof wordScoresQuerySchema>
 export type RandomCountQuery = z.infer<typeof randomCountQuerySchema>
 export type GlobalMapQuery = z.infer<typeof globalMapQuerySchema>
 export type DueCountQuery = z.infer<typeof dueCountQuerySchema>
 export type TypingSummaryQuery = z.infer<typeof typingSummaryQuerySchema>
-export type TypingListBody = z.infer<typeof typingListBodySchema>
 export type ChatSendBody = z.infer<typeof chatSendBodySchema>
 export type ChatHistoryQuery = z.infer<typeof chatHistoryQuerySchema>
 export type TypingMarkBody = z.infer<typeof typingMarkBodySchema>
 export type TypingActivityBody = z.infer<typeof typingActivityBodySchema>
 export type TypingHistoryQuery = z.infer<typeof typingHistoryQuerySchema>
 export type TypingSessionBody = z.infer<typeof typingSessionBodySchema>
-export type TypingArticleCreateBody = z.infer<typeof typingArticleCreateBodySchema>
-export type TypingArticleUpdateBody = z.infer<typeof typingArticleUpdateBodySchema>
 export type TypingArticleAnswerBody = z.infer<typeof typingArticleAnswerBodySchema>
 export type TypingDueQuery = z.infer<typeof typingDueQuerySchema>
 export type ChineseCourseBody = z.infer<typeof chineseCourseBodySchema>

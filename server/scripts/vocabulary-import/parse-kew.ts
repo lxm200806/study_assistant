@@ -1,5 +1,7 @@
 import fs from 'fs'
 import path from 'path'
+import { identitySenseKey } from '../../src/data/vocabulary/heteronyms'
+import { ENGLISH_BUILD } from '../../src/data/paths'
 
 export interface KewUnitEntry {
   word: string
@@ -54,7 +56,7 @@ export interface KewWordRef {
   tags: string[]
 }
 
-const SOURCE_PATH = path.join(__dirname, '../../data/sources/kew/kew1200/units.json')
+const SOURCE_PATH = path.join(ENGLISH_BUILD, 'sources', 'kew', 'kew1200', 'units.json')
 
 /** 教材明确分义项教的同形词。键：bookCode:unitId:word */
 export const KEW_SENSE_OVERRIDES: Record<string, KewSenseOverride> = {
@@ -166,6 +168,17 @@ export function normalizeKewWord(raw: string): string {
   return raw.trim().toLowerCase().replace(/\s+/g, ' ')
 }
 
+/** units 词条可写成 `word#senseKey`；默认义项不带 #。 */
+export function parseWordRef(raw: string): { word: string; senseKey: string } {
+  const text = raw.trim()
+  const index = text.lastIndexOf('#')
+  if (index <= 0) return { word: normalizeKewWord(text), senseKey: '' }
+  return {
+    word: normalizeKewWord(text.slice(0, index)),
+    senseKey: text.slice(index + 1).trim()
+  }
+}
+
 export function kewSenseLookupKey(bookCode: string, unitId: string, word: string): string {
   return `${bookCode}:${unitId}:${normalizeKewWord(word)}`
 }
@@ -190,8 +203,10 @@ export function validateKewBook(book: KewBookSource): string[] {
   return errors
 }
 
-function identityKey(word: string): string {
-  return word
+/** 只有注册表强异义项拆身份；旧 senseKey 仍保留为选义提示。 */
+function identityKey(word: string, senseKey: string): string {
+  const id = identitySenseKey(word, senseKey)
+  return id ? `${word}#${id}` : word
 }
 
 /** 按单元顺序展开主题词；同一拼写只保留第一次出现。 */
@@ -205,14 +220,15 @@ export function flattenKewBook(book: KewBookSource): {
 
   for (const unit of book.units) {
     for (const item of unitItems(unit)) {
-      const word = normalizeKewWord(item.word)
+      const ref = parseWordRef(item.word)
+      const word = ref.word
       if (!word) continue
       const override = KEW_SENSE_OVERRIDES[kewSenseLookupKey(book.code, unit.id, word)]
-      const senseKey = override?.senseKey || ''
-      const id = identityKey(word)
+      const senseKey = ref.senseKey || override?.senseKey || ''
+      const id = identityKey(word, senseKey)
       const firstUnit = seen.get(id)
       if (firstUnit) {
-        duplicates.push({ word, firstUnit, skippedUnit: unit.title })
+        duplicates.push({ word: senseKey ? `${word}#${senseKey}` : word, firstUnit, skippedUnit: unit.title })
         continue
       }
       seen.set(id, unit.title)

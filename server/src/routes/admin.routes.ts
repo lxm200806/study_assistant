@@ -13,6 +13,13 @@ import {
   refundOrderHandler,
   revokeEntitlementsHandler
 } from '../controllers/admin.controller'
+import { getOpsBoardHandler } from '../controllers/ops.controller'
+import {
+  adjustAdminZhidouHandler,
+  getAdminUserHandler,
+  patchAdminUserHandler,
+  searchAdminUsersHandler
+} from '../controllers/admin-users.controller'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   adminAccountQuerySchema,
@@ -23,6 +30,10 @@ import {
   adminPlanPatchBodySchema,
   adminRefundOrderBodySchema,
   adminRevokeEntitlementBodySchema,
+  adminUserPatchBodySchema,
+  adminUserQuerySchema,
+  adminZhidouAdjustBodySchema,
+  idParamsSchema,
   paymentOrderParamsSchema,
   planCodeParamsSchema
 } from '../validation/schemas'
@@ -30,6 +41,17 @@ import {
 const router = Router()
 
 router.use(authMiddleware, adminMiddleware)
+
+router.get('/ops', getOpsBoardHandler)
+router.get('/users', validateQuery(adminUserQuerySchema), searchAdminUsersHandler)
+router.get('/users/:id', validateParams(idParamsSchema), getAdminUserHandler)
+router.patch('/users/:id', validateParams(idParamsSchema), validateBody(adminUserPatchBodySchema), patchAdminUserHandler)
+router.post(
+  '/users/:id/zhidou',
+  validateParams(idParamsSchema),
+  validateBody(adminZhidouAdjustBodySchema),
+  adjustAdminZhidouHandler
+)
 
 router.get('/vocabulary/missing/summary', getMissingSummaryHandler)
 router.get('/vocabulary/missing', validateQuery(adminMissingWordsQuerySchema), getMissingWordsHandler)

@@ -1,5 +1,24 @@
-import { describe, expect, it } from 'vitest'
-import { asFlatSense, normalizeSenseEntry, senseWithExamples } from './senses'
+import fs from 'fs'
+import { describe, expect, it, vi } from 'vitest'
+import { asFlatSense, clearSensesCache, loadSenseHeads, normalizeSenseEntry, sensesDirPath, senseWithExamples } from './senses'
+
+describe('loadSenseHeads', () => {
+  it('limit 20 returns 20 words without reading every sense shard', () => {
+    clearSensesCache()
+    const spy = vi.spyOn(fs, 'readFileSync')
+    const heads = loadSenseHeads(20)
+    const shardReads = spy.mock.calls
+      .map(call => String(call[0]).replace(/\\/g, '/'))
+      .filter(file => file.includes('/senses/') && file.endsWith('.json'))
+    const shardCount = fs.readdirSync(sensesDirPath()).filter(name => name.endsWith('.json')).length
+    spy.mockRestore()
+    clearSensesCache()
+
+    expect(heads).toHaveLength(20)
+    expect(shardReads.length).toBeGreaterThan(0)
+    expect(shardReads.length).toBeLessThan(shardCount)
+  })
+})
 
 describe('senseWithExamples / nested senses', () => {
   it('stores one example as basic sentence under meanings[0]', () => {
