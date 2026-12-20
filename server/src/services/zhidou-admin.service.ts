@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { planZhidouAdjust } from './zhidou-admin-logic'
 import { zhidouEntryTitle } from './zhidou-ledger'
+import { getClassDefaultGroupQuota } from './settings.service'
 
 const userSelect = {
   id: true,
@@ -9,7 +10,8 @@ const userSelect = {
   zhidou: true,
   plan: true,
   isAdmin: true,
-  classOwnerEnabled: true
+  classOwnerEnabled: true,
+  classGroupQuota: true
 } as const
 
 export async function searchAdminUsers(q: string) {
@@ -31,23 +33,30 @@ export async function searchAdminUsers(q: string) {
 export async function getAdminUser(id: string) {
   const user = await prisma.user.findUnique({ where: { id }, select: userSelect })
   if (!user) return null
-  const entries = await prisma.zhiDouLedger.findMany({
-    where: { accountId: id },
-    orderBy: { createdAt: 'desc' },
-    take: 30,
-    select: {
-      id: true,
-      delta: true,
-      balanceAfter: true,
-      reason: true,
-      note: true,
-      wordLabel: true,
-      createdAt: true,
-      actor: { select: { username: true } }
-    }
-  })
+  const [entries, classGroupCount, classGroupDefaultQuota] = await Promise.all([
+    prisma.zhiDouLedger.findMany({
+      where: { accountId: id },
+      orderBy: { createdAt: 'desc' },
+      take: 30,
+      select: {
+        id: true,
+        delta: true,
+        balanceAfter: true,
+        reason: true,
+        note: true,
+        wordLabel: true,
+        createdAt: true,
+        actor: { select: { username: true } }
+      }
+    }),
+    prisma.classGroup.count({ where: { ownerId: id } }),
+    getClassDefaultGroupQuota()
+  ])
   return {
     ...user,
+    classGroupQuotaEffective: user.classGroupQuota ?? classGroupDefaultQuota,
+    classGroupDefaultQuota,
+    classGroupCount,
     entries: entries.map(row => ({
       id: row.id,
       delta: row.delta,
@@ -106,6 +115,17 @@ export async function setUserClassOwner(id: string, enabled: boolean) {
   return prisma.user.update({
     where: { id },
     data: { classOwnerEnabled: enabled },
+    select: userSelect
+  })
+}
+
+/** 设置用户可创建班级数；传 null 恢复使用全局默认。 */
+export async function setUserClassGroupQuota(id: string, quota: number | null) {
+  const existing = await prisma.user.findUnique({ where: { id }, select: { id: true } })
+  if (!existing) throw new Error('USER_NOT_FOUND')
+  return prisma.user.update({
+    where: { id },
+    data: { classGroupQuota: quota },
     select: userSelect
   })
 }

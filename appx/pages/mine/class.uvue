@@ -41,6 +41,7 @@
       <text class="card-title">我创建的班级</text>
       <text v-if="!ownerEnabled" class="muted">班级群主资格由官方商务合作开通，请联系官方开启。</text>
       <template v-else>
+        <text class="item-meta">已创建 {{ groupUsed }} / {{ groupLimit }} 个班级</text>
         <text v-if="ownedGroups.length === 0" class="muted">还没有创建班级</text>
         <view v-for="group in ownedGroups" :key="group.id" class="item" @tap="openGroup(group.id)">
           <view class="item-head">
@@ -50,10 +51,11 @@
           <text class="item-meta">邀请码 {{ group.inviteCode }} · 成员 {{ group.memberCount }} / {{ group.capacity }}</text>
           <text class="item-meta">班级VIP激活码额度 月卡 {{ group.vipMonthQuota }} · 年卡 {{ group.vipYearQuota }}</text>
         </view>
-        <view class="create-box">
+        <view v-if="groupUsed < groupLimit" class="create-box">
           <input class="field" v-model="groupName" placeholder="新班级名称" maxlength="30" />
           <button class="primary" :disabled="busy" @tap="createGroup">创建班级</button>
         </view>
+        <text v-else class="muted">班级数量已达上限，如需创建更多班级请联系官方增加额度。</text>
       </template>
     </view>
   </view>
@@ -63,10 +65,13 @@
 import { ref } from 'vue'
 import { classAPI, type ClassGroupSummary, type ClassMembershipSummary } from '@/services/class'
 import { useUserStore } from '@/stores/user'
+import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
 const ownerEnabled = ref(false)
 const ownedGroups = ref<ClassGroupSummary[]>([])
+const groupLimit = ref(0)
+const groupUsed = ref(0)
 const memberships = ref<ClassMembershipSummary[]>([])
 const inviteCode = ref('')
 const vipCode = ref('')
@@ -99,6 +104,8 @@ async function load(): Promise<void> {
     if (data == null) return
     ownerEnabled.value = data.ownerEnabled
     ownedGroups.value = data.ownedGroups ?? []
+    groupUsed.value = data.groupUsed ?? ownedGroups.value.length
+    groupLimit.value = data.groupLimit ?? 0
     memberships.value = data.memberships ?? []
   } catch (err) {
     error.value = errorMessage(err, '加载班级信息失败')
@@ -119,7 +126,7 @@ function joinClass(): void {
       uni.showToast({ title: '已加入班级', icon: 'success' })
       await load()
     } catch (err) {
-      uni.showToast({ title: errorMessage(err, '加入失败'), icon: 'none' })
+      showErrorDialog(errorMessage(err, '加入失败'), '加入失败')
     } finally {
       busy.value = false
     }
@@ -145,7 +152,7 @@ function redeemVip(): void {
       })
       await load()
     } catch (err) {
-      uni.showToast({ title: errorMessage(err, '兑换失败'), icon: 'none' })
+      showErrorDialog(errorMessage(err, '兑换失败'), '兑换失败')
     } finally {
       busy.value = false
     }
@@ -170,7 +177,7 @@ function leaveClass(item: ClassMembershipSummary): void {
           uni.showToast({ title: '已退出班级', icon: 'none' })
           await load()
         } catch (err) {
-          uni.showToast({ title: errorMessage(err, '退出失败'), icon: 'none' })
+          showErrorDialog(errorMessage(err, '退出失败'), '退出失败')
         } finally {
           busy.value = false
         }
@@ -187,13 +194,16 @@ function createGroup(): void {
   }
   void (async () => {
     busy.value = true
+    error.value = ''
     try {
       await classAPI.createGroup(name)
       groupName.value = ''
       uni.showToast({ title: '班级已创建', icon: 'success' })
       await load()
     } catch (err) {
-      uni.showToast({ title: errorMessage(err, '创建失败'), icon: 'none' })
+      const message = errorMessage(err, '创建失败')
+      error.value = message
+      showErrorDialog(message, '创建失败')
     } finally {
       busy.value = false
     }

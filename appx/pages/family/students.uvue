@@ -3,8 +3,8 @@
     <view class="setup">
       <text class="eyebrow">账号</text>
       <text class="title">{{ accountName }}</text>
-      <text class="section">角色</text>
-      <text class="lede">点一个名字就进入这个角色。需要改名可以在这里改。</text>
+      <text class="section">学习角色</text>
+      <text class="lede">给学习角色起个昵称，学习记录会记在这个角色名下；需要改名可以在这里改。</text>
 
       <view
         v-for="item in userStore.children"
@@ -21,13 +21,20 @@
         </view>
       </view>
 
-      <text v-if="userStore.children.length === 0" class="muted">还没有角色。先添加一个，学习记录会记在这个角色名下。</text>
+      <text v-if="userStore.children.length === 0" class="muted">还没有学习角色，添加一个后就可以开始学习。</text>
 
-      <view class="card add-card">
-        <text class="label">添加角色</text>
+      <view v-if="userStore.children.length === 0" class="card add-card">
+        <text class="label">添加学习角色昵称</text>
         <input class="input" v-model="name" placeholder="例如：小明" />
-        <button class="btn-primary" :disabled="busy" @tap="addStudent">{{ busy ? '添加中…' : '添加' }}</button>
+        <button class="btn-primary" :disabled="busy" @tap="addStudent">{{ busy ? '添加中…' : '添加学习角色' }}</button>
       </view>
+
+      <button
+        v-if="userStore.children.length > 0"
+        class="btn-primary enter-btn"
+        :disabled="entering"
+        @tap="enterStudent"
+      >{{ entering ? '进入中…' : '进入' }}</button>
 
       <button class="btn-logout" @tap="logout">退出登录</button>
     </view>
@@ -43,6 +50,13 @@ const userStore = useUserStore()
 const accountName = computed(() => userStore.displayName || userStore.username || '未命名账号')
 const name = ref('')
 const busy = ref(false)
+const entering = ref(false)
+const enterTargetId = computed(() => {
+  const list = userStore.children
+  if (list.length === 0) return ''
+  const active = list.find((item: LearnerInfo) => item.id === userStore.activeLearnerId)
+  return (active ?? list[0]).id
+})
 
 onShow(async () => {
   const loggedIn = await userStore.checkLogin()
@@ -68,20 +82,39 @@ onShow(async () => {
 })
 
 async function addStudent(): Promise<void> {
+  // 暂时只支持添加一个学习角色，后期再开放添加其他角色
+  if (userStore.children.length >= 1) {
+    uni.showToast({ title: '暂时只支持添加一个学习角色', icon: 'none' })
+    return
+  }
   const value = name.value.trim()
   if (value.length === 0) {
-    uni.showToast({ title: '请填写角色名称', icon: 'none' })
+    uni.showToast({ title: '请填写学习角色昵称', icon: 'none' })
     return
   }
   busy.value = true
   try {
     await userStore.createStudent(value)
     name.value = ''
-    uni.showToast({ title: '已添加', icon: 'success' })
+    uni.showToast({ title: '已添加，点击下方「进入」开始学习', icon: 'none' })
   } catch (error) {
     uni.showToast({ title: errorMessage(error, '添加失败'), icon: 'none' })
   } finally {
     busy.value = false
+  }
+}
+
+async function enterStudent(): Promise<void> {
+  const id = enterTargetId.value
+  if (id.length === 0) {
+    uni.showToast({ title: '请先添加学习角色', icon: 'none' })
+    return
+  }
+  entering.value = true
+  try {
+    await selectStudent(id)
+  } finally {
+    entering.value = false
   }
 }
 
@@ -250,6 +283,10 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 999px;
   line-height: 42px;
   font-size: 15px;
+}
+
+.enter-btn {
+  margin-top: 16px;
 }
 
 .btn-logout {

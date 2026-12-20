@@ -1,6 +1,6 @@
 import { Request, Response } from 'express'
 import { auditAdminAction } from '../services/audit.service'
-import { adjustUserZhidou, getAdminUser, renameAdminUser, searchAdminUsers, setUserClassOwner } from '../services/zhidou-admin.service'
+import { adjustUserZhidou, getAdminUser, renameAdminUser, searchAdminUsers, setUserClassGroupQuota, setUserClassOwner } from '../services/zhidou-admin.service'
 import { internalError } from '../utils/http-errors'
 import { validatedParams, validatedQuery } from '../validation/validate'
 import type { AdminUserPatchBody, AdminUserQuery, AdminZhidouAdjustBody, IdParams } from '../validation/schemas'
@@ -57,6 +57,16 @@ export async function patchAdminUserHandler(req: Request, res: Response) {
         action: 'user.class_owner',
         target: id,
         detail: { classOwnerEnabled: body.classOwnerEnabled },
+        ip: req.ip
+      })
+    }
+    if (body.classGroupQuota !== undefined) {
+      data = await setUserClassGroupQuota(id, body.classGroupQuota)
+      await auditAdminAction({
+        actorId: req.userId,
+        action: 'user.class_group_quota',
+        target: id,
+        detail: { classGroupQuota: body.classGroupQuota },
         ip: req.ip
       })
     }

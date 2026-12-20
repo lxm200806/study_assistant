@@ -93,6 +93,7 @@ import {
   type ClassVipCodeView
 } from '@/services/class'
 import { useUserStore } from '@/stores/user'
+import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
 const groupId = ref('')
@@ -212,7 +213,7 @@ function confirmCreateVip(): void {
       createdDays.value = type === 'year' ? 365 : 30
       await load()
     } catch (err) {
-      uni.showToast({ title: errorMessage(err, '生成失败'), icon: 'none' })
+      showErrorDialog(errorMessage(err, '生成失败'), '生成失败')
     } finally {
       busy.value = false
     }
@@ -233,7 +234,7 @@ function removeMember(member: ClassMemberView): void {
           uni.showToast({ title: '已移出', icon: 'none' })
           await load()
         } catch (err) {
-          uni.showToast({ title: errorMessage(err, '移出失败'), icon: 'none' })
+          showErrorDialog(errorMessage(err, '移出失败'), '移出失败')
         } finally {
           busy.value = false
         }

@@ -62,6 +62,7 @@ import {
 import { billingAPI, type PaymentOrder } from '@/services/billing'
 import { isBrowserH5 } from '@/platform/runtime'
 import { useUserStore } from '@/stores/user'
+import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
 const groupId = ref('')
@@ -237,7 +238,7 @@ function buyPackage(plan: ClassVipCodePackage): void {
             uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
           }
         } catch (err) {
-          uni.showToast({ title: errorMessage(err, '支付失败'), icon: 'none' })
+          showErrorDialog(errorMessage(err, '支付失败'), '支付失败')
         } finally {
           paying.value = false
         }

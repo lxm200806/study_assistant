@@ -167,12 +167,20 @@ export const adminUserQuerySchema = z.object({
 export const adminUserPatchBodySchema = z
   .object({
     displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长').optional(),
-    classOwnerEnabled: z.boolean().optional()
+    classOwnerEnabled: z.boolean().optional(),
+    /// null 表示恢复使用全局默认可创建班级数
+    classGroupQuota: z.number().int().min(0).max(1000).nullable().optional()
   })
-  .refine(value => value.displayName !== undefined || value.classOwnerEnabled !== undefined, {
-    message: 'displayName or classOwnerEnabled is required',
-    path: ['displayName']
-  })
+  .refine(
+    value =>
+      value.displayName !== undefined ||
+      value.classOwnerEnabled !== undefined ||
+      value.classGroupQuota !== undefined,
+    {
+      message: 'displayName, classOwnerEnabled or classGroupQuota is required',
+      path: ['displayName']
+    }
+  )
 
 export const createClassGroupBodySchema = z.object({
   name: z.string().trim().min(1, '请填写班级名称').max(30, '班级名称过长')
@@ -233,6 +241,7 @@ export const adminSettingsPutBodySchema = z
   .object({
     classDailyZhidou: z.number().int().min(0).max(100_000).optional(),
     classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
+    classDefaultGroupQuota: z.number().int().min(0).max(100).optional(),
     classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional(),
     classVipCodePackages: classVipCodePackagesBodySchema.optional()
   })
@@ -240,6 +249,7 @@ export const adminSettingsPutBodySchema = z
     value =>
       value.classDailyZhidou !== undefined ||
       value.classDefaultCapacity !== undefined ||
+      value.classDefaultGroupQuota !== undefined ||
       value.classCapacityPrices !== undefined ||
       value.classVipCodePackages !== undefined,
     { message: 'at least one setting is required', path: ['classDailyZhidou'] }

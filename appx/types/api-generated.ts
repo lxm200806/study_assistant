@@ -5578,6 +5578,7 @@ export interface components {
         AdminSettingsPutBody: {
             classDailyZhidou?: number;
             classDefaultCapacity?: number;
+            classDefaultGroupQuota?: number;
             classCapacityPrices?: {
                 members: number;
                 priceCents: number;

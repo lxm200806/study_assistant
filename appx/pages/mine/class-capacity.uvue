@@ -71,6 +71,7 @@ import {
 import { billingAPI, type PaymentOrder } from '@/services/billing'
 import { isBrowserH5 } from '@/platform/runtime'
 import { useUserStore } from '@/stores/user'
+import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
 const groupId = ref('')
@@ -264,7 +265,7 @@ function redeemCode(): void {
       uni.showToast({ title: added > 0 ? `扩容成功 +${added} 人` : '扩容成功', icon: 'success' })
       await load()
     } catch (err) {
-      uni.showToast({ title: errorMessage(err, '扩容失败'), icon: 'none' })
+      showErrorDialog(errorMessage(err, '扩容失败'), '扩容失败')
     } finally {
       busyCode.value = false
     }
@@ -294,7 +295,7 @@ function buyCapacity(plan: ClassCapacityPackage): void {
             uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
           }
         } catch (err) {
-          uni.showToast({ title: errorMessage(err, '支付失败'), icon: 'none' })
+          showErrorDialog(errorMessage(err, '支付失败'), '支付失败')
         } finally {
           paying.value = false
         }

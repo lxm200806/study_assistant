@@ -1421,6 +1421,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const initialSettings = await authed(api.get('/api/admin/settings'))
     expect(initialSettings.status).toBe(200)
     expect(initialSettings.body.data.classDefaultCapacity).toBe(10)
+    expect(initialSettings.body.data.classDefaultGroupQuota).toBe(1)
     expect(initialSettings.body.data.classCapacityPrices).toEqual([
       { members: 50, priceCents: 280 },
       { members: 100, priceCents: 980 },
@@ -1446,6 +1447,17 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     })
     expect(putCapacity.status).toBe(200)
     expect(putCapacity.body.data.classDefaultCapacity).toBe(60)
+
+    const putGroupQuota = await authed(api.put('/api/admin/settings')).send({
+      classDefaultGroupQuota: 2
+    })
+    expect(putGroupQuota.status).toBe(200)
+    expect(putGroupQuota.body.data.classDefaultGroupQuota).toBe(2)
+    const resetGroupQuota = await authed(api.put('/api/admin/settings')).send({
+      classDefaultGroupQuota: 1
+    })
+    expect(resetGroupQuota.status).toBe(200)
+    expect(resetGroupQuota.body.data.classDefaultGroupQuota).toBe(1)
 
     const putPrice = await authed(api.put('/api/admin/settings')).send({
       classCapacityPrices: [{ members: 100, priceCents: 150 }]
@@ -1505,6 +1517,27 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(createdGroup.status).toBe(201)
     expect(createdGroup.body.data.capacity).toBe(60)
     const groupId = String(createdGroup.body.data.id)
+
+    // 默认每个群主只能创建 1 个班级；满额后提示，后台可单独给用户提高额度
+    const overQuota = await ownerAuth(api.post('/api/class/groups')).send({ name: '超额班级' })
+    expect(overQuota.status).toBe(409)
+    expect(overQuota.body.error).toBe('创建的班级数量已达上限，请联系官方增加班级额度')
+    const ownerAdmin = await authed(api.get(`/api/admin/users/${owner.userId}`))
+    expect(ownerAdmin.status).toBe(200)
+    expect(ownerAdmin.body.data).toMatchObject({
+      classGroupQuota: null,
+      classGroupQuotaEffective: 1,
+      classGroupDefaultQuota: 1,
+      classGroupCount: 1
+    })
+    const ownerMe = await ownerAuth(api.get('/api/class/me'))
+    expect(ownerMe.status).toBe(200)
+    expect(ownerMe.body.data).toMatchObject({ groupUsed: 1, groupLimit: 1 })
+    const raiseQuota = await authed(api.patch(`/api/admin/users/${owner.userId}`)).send({
+      classGroupQuota: 2
+    })
+    expect(raiseQuota.status).toBe(200)
+    expect(raiseQuota.body.data.classGroupQuota).toBe(2)
 
     const noGroup = await ownerAuth(api.post('/api/billing/orders')).send({
       planCode: 'class_capacity_100'
@@ -1729,6 +1762,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
     const restore = await authed(api.put('/api/admin/settings')).send({
       classDefaultCapacity: 10,
+      classDefaultGroupQuota: 1,
       classCapacityPrices: [
         { members: 50, priceCents: 280 },
         { members: 100, priceCents: 980 },

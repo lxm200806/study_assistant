@@ -32,6 +32,10 @@ export const CLASS_DEFAULT_CAPACITY_KEY = 'class.default_capacity'
 export const DEFAULT_CLASS_DEFAULT_CAPACITY = 10
 export const MAX_CLASS_DEFAULT_CAPACITY = 1_000_000
 
+export const CLASS_DEFAULT_GROUP_QUOTA_KEY = 'class.default_group_quota'
+export const DEFAULT_CLASS_DEFAULT_GROUP_QUOTA = 1
+export const MAX_CLASS_DEFAULT_GROUP_QUOTA = 100
+
 const settingsCache = new TtlCache<string, number>(30_000)
 
 export function clearSettingsCache(): void {
@@ -64,6 +68,11 @@ export async function getClassDailyZhidou(): Promise<number> {
 
 export async function getClassDefaultCapacity(): Promise<number> {
   return getNumberSetting(CLASS_DEFAULT_CAPACITY_KEY, DEFAULT_CLASS_DEFAULT_CAPACITY)
+}
+
+/** 每位群主默认可创建的班级数量（用户单独配置 classGroupQuota 时以用户配置为准）。 */
+export async function getClassDefaultGroupQuota(): Promise<number> {
+  return getNumberSetting(CLASS_DEFAULT_GROUP_QUOTA_KEY, DEFAULT_CLASS_DEFAULT_GROUP_QUOTA)
 }
 
 export interface ClassCapacityPrice {
@@ -141,6 +150,7 @@ export async function listClassVipCodePackages(): Promise<ClassVipCodePackage[]>
 export interface AppSettings {
   classDailyZhidou: number
   classDefaultCapacity: number
+  classDefaultGroupQuota: number
   classCapacityPrices: ClassCapacityPrice[]
   classVipCodePackages: ClassVipCodePackageList
 }
@@ -173,20 +183,29 @@ export async function getAppSettings(): Promise<AppSettings> {
   const [
     classDailyZhidou,
     classDefaultCapacity,
+    classDefaultGroupQuota,
     classCapacityPrices,
     classVipCodePackages
   ] = await Promise.all([
     getClassDailyZhidou(),
     getClassDefaultCapacity(),
+    getClassDefaultGroupQuota(),
     getClassCapacityPrices(),
     getClassVipCodePackages()
   ])
-  return { classDailyZhidou, classDefaultCapacity, classCapacityPrices, classVipCodePackages }
+  return {
+    classDailyZhidou,
+    classDefaultCapacity,
+    classDefaultGroupQuota,
+    classCapacityPrices,
+    classVipCodePackages
+  }
 }
 
 export interface AppSettingsPatch {
   classDailyZhidou?: number
   classDefaultCapacity?: number
+  classDefaultGroupQuota?: number
   classCapacityPrices?: ClassCapacityPrice[]
   classVipCodePackages?: ClassVipCodePackageList
 }
@@ -229,6 +248,13 @@ export async function updateAppSettings(patch: AppSettingsPatch): Promise<AppSet
       Math.min(MAX_CLASS_DEFAULT_CAPACITY, Math.trunc(patch.classDefaultCapacity))
     )
     await setNumberSetting(CLASS_DEFAULT_CAPACITY_KEY, value)
+  }
+  if (patch.classDefaultGroupQuota != null) {
+    const value = Math.max(
+      0,
+      Math.min(MAX_CLASS_DEFAULT_GROUP_QUOTA, Math.trunc(patch.classDefaultGroupQuota))
+    )
+    await setNumberSetting(CLASS_DEFAULT_GROUP_QUOTA_KEY, value)
   }
   if (patch.classCapacityPrices != null) {
     for (const item of patch.classCapacityPrices) {

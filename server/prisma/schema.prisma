@@ -55,6 +55,8 @@ model User {
   zhidouGrantedOn   String           @default("") @map("zhidou_granted_on")
   /// 商务合作开通的班级群主资格，可创建班级群
   classOwnerEnabled Boolean          @default(false) @map("class_owner_enabled")
+  /// 可创建班级数量上限；为空时使用全局默认（后台可配置，默认 1）
+  classGroupQuota   Int?             @map("class_group_quota")
 
   @@map("zy_usr_user")
 }

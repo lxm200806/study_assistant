@@ -12,6 +12,7 @@ type UserRow = {
   plan: string
   isAdmin: boolean
   classOwnerEnabled: boolean
+  classGroupQuota: number | null
 }
 
 type Entry = {
@@ -26,7 +27,12 @@ type Entry = {
   actor: string
 }
 
-type UserDetail = UserRow & { entries: Entry[] }
+type UserDetail = UserRow & {
+  classGroupQuotaEffective: number
+  classGroupDefaultQuota: number
+  classGroupCount: number
+  entries: Entry[]
+}
 
 const reasons = [
   { code: 'gift', label: '活动赠送' },
@@ -38,6 +44,7 @@ const query = ref('')
 const results = ref<UserRow[]>([])
 const user = ref<UserDetail | null>(null)
 const displayName = ref('')
+const classGroupQuotaInput = ref('')
 const amount = ref(10)
 const reason = ref('gift')
 const note = ref('')
@@ -77,8 +84,37 @@ async function openUser(id: string) {
   try {
     user.value = await api<UserDetail>(`/api/admin/users/${id}`)
     displayName.value = user.value.displayName || user.value.username
+    classGroupQuotaInput.value =
+      user.value.classGroupQuota == null ? '' : String(user.value.classGroupQuota)
   } catch (err) {
     fail(err)
+  }
+}
+
+async function saveClassGroupQuota() {
+  if (!user.value) return
+  const raw = String(classGroupQuotaInput.value ?? '').trim()
+  let quota: number | null = null
+  if (raw.length > 0) {
+    const parsed = Math.trunc(Number(raw))
+    if (!Number.isFinite(parsed) || parsed < 0) {
+      error.value = '可创建班级数需为 0 或正整数（留空使用默认）'
+      return
+    }
+    quota = parsed
+  }
+  busy.value = true
+  error.value = ''
+  try {
+    await api(`/api/admin/users/${user.value.id}`, {
+      method: 'PATCH',
+      body: JSON.stringify({ classGroupQuota: quota })
+    })
+    await openUser(user.value.id)
+  } catch (err) {
+    fail(err)
+  } finally {
+    busy.value = false
   }
 }
 
@@ -168,10 +204,26 @@ async function toggleClassOwner() {
       班级群主资格
       <strong>{{ user.classOwnerEnabled ? '已开通' : '未开通' }}</strong>
     </p>
+    <p class="muted">
+      已创建班级 {{ user.classGroupCount }} / {{ user.classGroupQuotaEffective }}（全局默认 {{ user.classGroupDefaultQuota }}）
+    </p>
     <div class="actions">
       <button type="button" :disabled="busy" @click="toggleClassOwner">
         {{ user.classOwnerEnabled ? '关闭班级群主资格' : '开通班级群主资格' }}
       </button>
+    </div>
+    <label>可创建班级数（留空使用全局默认）
+      <input
+        v-model="classGroupQuotaInput"
+        type="number"
+        min="0"
+        max="1000"
+        step="1"
+        :placeholder="`默认 ${user.classGroupDefaultQuota}`"
+      />
+    </label>
+    <div class="actions">
+      <button type="button" :disabled="busy" @click="saveClassGroupQuota">保存可创建班级数</button>
     </div>
     <label>显示名 <input v-model="displayName" maxlength="32" /></label>
     <div class="actions"><button class="ghost" type="button" :disabled="busy" @click="saveName">保存显示名</button></div>

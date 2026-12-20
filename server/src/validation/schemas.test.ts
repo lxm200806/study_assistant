@@ -89,6 +89,8 @@ describe('validation schemas', () => {
     expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: 200 }).success).toBe(true)
     expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: -1 }).success).toBe(false)
     expect(adminSettingsPutBodySchema.safeParse({ classDefaultCapacity: 50 }).success).toBe(true)
+    expect(adminSettingsPutBodySchema.safeParse({ classDefaultGroupQuota: 2 }).success).toBe(true)
+    expect(adminSettingsPutBodySchema.safeParse({ classDefaultGroupQuota: -1 }).success).toBe(false)
     expect(
       adminSettingsPutBodySchema.safeParse({
         classCapacityPrices: [{ members: 100, priceCents: 150 }]
@@ -123,6 +125,9 @@ describe('validation schemas', () => {
     expect(adminClassPatchBodySchema.safeParse({}).success).toBe(false)
     expect(adminUserPatchBodySchema.safeParse({ classOwnerEnabled: true }).success).toBe(true)
     expect(adminUserPatchBodySchema.safeParse({ displayName: '小明' }).success).toBe(true)
+    expect(adminUserPatchBodySchema.safeParse({ classGroupQuota: 2 }).success).toBe(true)
+    expect(adminUserPatchBodySchema.safeParse({ classGroupQuota: null }).success).toBe(true)
+    expect(adminUserPatchBodySchema.safeParse({ classGroupQuota: -1 }).success).toBe(false)
     expect(adminUserPatchBodySchema.safeParse({}).success).toBe(false)
   })
 })

@@ -27,6 +27,7 @@ import type {
 const CLASS_ERRORS: Record<string, { status: number; error: string }> = {
   USER_NOT_FOUND: { status: 404, error: '没有这个用户' },
   CLASS_OWNER_REQUIRED: { status: 403, error: '尚未开通班级群主资格，请联系官方商务合作' },
+  CLASS_GROUP_QUOTA_FULL: { status: 409, error: '创建的班级数量已达上限，请联系官方增加班级额度' },
   GROUP_NOT_FOUND: { status: 404, error: '班级不存在' },
   GROUP_FORBIDDEN: { status: 403, error: '无权管理该班级' },
   INVITE_INVALID: { status: 400, error: '邀请码无效' },

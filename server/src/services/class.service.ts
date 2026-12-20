@@ -15,7 +15,7 @@ import {
   isVipActive,
   normalizeClassCode
 } from './class-logic'
-import { getClassDefaultCapacity } from './settings.service'
+import { getClassDefaultCapacity, getClassDefaultGroupQuota } from './settings.service'
 
 /** 班级 VIP 权限来源标记，挂在 EntitlementGrant.sourceType 上 */
 export const CLASS_VIP_SOURCE = 'class_vip'
@@ -46,6 +46,9 @@ export interface ClassMembershipSummary {
 export interface ClassMeData {
   ownerEnabled: boolean
   ownedGroups: ClassGroupSummary[]
+  /// 可创建班级数量上限（用户单独额度优先，否则用全局默认）
+  groupLimit: number
+  groupUsed: number
   memberships: ClassMembershipSummary[]
 }
 
@@ -218,10 +221,10 @@ async function countActiveMembers(groupIds: string[]): Promise<Map<string, numbe
 export async function getClassMe(accountId: string): Promise<ClassMeData> {
   const user = await prisma.user.findUnique({
     where: { id: accountId },
-    select: { classOwnerEnabled: true }
+    select: { classOwnerEnabled: true, classGroupQuota: true }
   })
   if (!user) throw new Error('USER_NOT_FOUND')
-  const [groups, memberships] = await Promise.all([
+  const [groups, memberships, defaultQuota] = await Promise.all([
     prisma.classGroup.findMany({
       where: { ownerId: accountId },
       orderBy: { createdAt: 'asc' }
@@ -234,13 +237,16 @@ export async function getClassMe(accountId: string): Promise<ClassMeData> {
           include: { owner: { select: { username: true, displayName: true } } }
         }
       }
-    })
+    }),
+    getClassDefaultGroupQuota()
   ])
   const counts = await countActiveMembers(groups.map(group => group.id))
   const now = new Date()
   return {
     ownerEnabled: user.classOwnerEnabled,
     ownedGroups: groups.map(group => toGroupSummary(group, counts.get(group.id) ?? 0)),
+    groupLimit: user.classGroupQuota ?? defaultQuota,
+    groupUsed: groups.length,
     memberships: memberships.map(member => ({
       id: member.id,
       groupId: member.groupId,
@@ -257,10 +263,13 @@ export async function getClassMe(accountId: string): Promise<ClassMeData> {
 export async function createClassGroup(accountId: string, name: string): Promise<ClassGroupSummary> {
   const user = await prisma.user.findUnique({
     where: { id: accountId },
-    select: { classOwnerEnabled: true }
+    select: { classOwnerEnabled: true, classGroupQuota: true }
   })
   if (!user) throw new Error('USER_NOT_FOUND')
   if (!user.classOwnerEnabled) throw new Error('CLASS_OWNER_REQUIRED')
+  const limit = user.classGroupQuota ?? (await getClassDefaultGroupQuota())
+  const ownedCount = await prisma.classGroup.count({ where: { ownerId: accountId } })
+  if (ownedCount >= limit) throw new Error('CLASS_GROUP_QUOTA_FULL')
   const trimmed = name.trim()
   if (trimmed.length === 0) throw new Error('INVALID_NAME')
 

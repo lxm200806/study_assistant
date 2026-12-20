@@ -25,6 +25,8 @@ export interface ClassMembershipSummary {
 export interface ClassMeData {
   ownerEnabled: boolean
   ownedGroups: ClassGroupSummary[]
+  groupLimit: number
+  groupUsed: number
   memberships: ClassMembershipSummary[]
 }
 
