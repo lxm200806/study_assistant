@@ -18,10 +18,12 @@
       <view v-for="plan in plans" :key="plan.code" class="card">
         <text class="card-title">{{ plan.name }}</text>
         <text class="muted">{{ plan.description }}</text>
-        <view class="row">
-          <text class="row-label">团购总价</text>
-          <text class="row-value">{{ priceText(plan.priceCents) }}（约 {{ perPersonText(plan) }}/人）</text>
+        <view class="price-line">
+          <text class="price-now">{{ priceText(plan.priceCents) }}</text>
+          <text v-if="hasDiscount(plan)" class="discount-tag">{{ discountLabel(plan) }}</text>
         </view>
+        <text v-if="hasDiscount(plan)" class="price-origin">原价 {{ priceText(plan.originalPriceCents) }}（{{ originalUnitText(plan) }}/人 × {{ plan.quantity }} 人）</text>
+        <text class="muted">折合 {{ perPersonText(plan) }}/人</text>
         <button class="primary" :disabled="paying" @tap="buyPackage(plan)">
           {{ paying ? '处理中…' : '购买团购包' }}
         </button>
@@ -125,6 +127,21 @@ function perPersonText(plan: ClassVipCodePackage): string {
   return priceText(Math.round(plan.priceCents / plan.quantity))
 }
 
+function hasDiscount(plan: ClassVipCodePackage): boolean {
+  return plan.originalPriceCents > 0 && plan.priceCents < plan.originalPriceCents
+}
+
+function discountLabel(plan: ClassVipCodePackage): string {
+  if (!hasDiscount(plan)) return ''
+  const zhe = Math.round((plan.priceCents / plan.originalPriceCents) * 100) / 10
+  return `${Number.isInteger(zhe) ? String(zhe) : zhe.toFixed(1)}折`
+}
+
+function originalUnitText(plan: ClassVipCodePackage): string {
+  if (plan.quantity <= 0) return ''
+  return priceText(Math.round(plan.originalPriceCents / plan.quantity))
+}
+
 async function load(): Promise<void> {
   if (groupId.value.length === 0) {
     error.value = '缺少班级 ID'
@@ -218,7 +235,7 @@ function closeQr(): void {
 function buyPackage(plan: ClassVipCodePackage): void {
   uni.showModal({
     title: '购买班级VIP团购包',
-    content: `${plan.name} · ${priceText(plan.priceCents)}`,
+    content: `${plan.name} · ${priceText(plan.priceCents)}${hasDiscount(plan) ? `（原价 ${priceText(plan.originalPriceCents)}，${discountLabel(plan)}）` : ''}`,
     confirmText: '购买',
     success: (modal: any) => {
       if (!modal.confirm) return
@@ -313,6 +330,37 @@ onShow(async () => {
   font-size: 16px;
   font-weight: bold;
   margin-bottom: 4px;
+}
+
+.price-line {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  margin-top: 8px;
+}
+
+.price-now {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.discount-tag {
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--appx-danger, #b91c1c);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-danger, #b91c1c);
+}
+
+.price-origin {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .row {

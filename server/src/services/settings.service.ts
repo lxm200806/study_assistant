@@ -11,8 +11,10 @@ import {
   CLASS_VIP_CODE_MAX_QUANTITY,
   CLASS_VIP_CODE_MIN_QUANTITY,
   CLASS_VIP_CODE_TYPES,
+  CLASS_VIP_NORMAL_PLAN_CODES,
   DEFAULT_CLASS_CAPACITY_PRICES,
   DEFAULT_CLASS_VIP_CODE_PACKAGES,
+  DEFAULT_NORMAL_VIP_UNIT_PRICES,
   classCapacityPlanCode,
   classVipCodePlanCode,
   classVipPackageDescription,
@@ -124,14 +126,28 @@ export interface ClassVipCodePackage {
   name: string
   description: string
   days: number
+  /** 实付总价（后台配置的团购价） */
   priceCents: number
+  /** 原价总价：普通VIP单价（月卡 9.9 元/人、年卡 99 元/人）× 人数 */
+  originalPriceCents: number
 }
 
-/** 班级 VIP 团购包列表（给 App 购买页展示）。 */
+/** 班级 VIP 团购包列表（给 App 购买页展示，含原价用于显示折扣）。 */
 export async function listClassVipCodePackages(): Promise<ClassVipCodePackage[]> {
-  const packages = await getClassVipCodePackages()
+  const normalCodes = CLASS_VIP_CODE_TYPES.map(type => CLASS_VIP_NORMAL_PLAN_CODES[type])
+  const [packages, normalRows] = await Promise.all([
+    getClassVipCodePackages(),
+    prisma.membershipPlan.findMany({
+      where: { code: { in: normalCodes } },
+      select: { code: true, priceCents: true }
+    })
+  ])
+  const normalPriceMap = new Map(normalRows.map(row => [row.code, row.priceCents]))
   const list: ClassVipCodePackage[] = []
   for (const type of CLASS_VIP_CODE_TYPES) {
+    const unitPrice =
+      normalPriceMap.get(CLASS_VIP_NORMAL_PLAN_CODES[type]) ??
+      DEFAULT_NORMAL_VIP_UNIT_PRICES[type]
     for (const item of packages[type]) {
       list.push({
         type,
@@ -140,7 +156,8 @@ export async function listClassVipCodePackages(): Promise<ClassVipCodePackage[]>
         name: classVipPackageName(type, item.quantity),
         description: classVipPackageDescription(type, item.quantity),
         days: CLASS_VIP_CODE_DAYS[type],
-        priceCents: item.priceCents
+        priceCents: item.priceCents,
+        originalPriceCents: unitPrice * item.quantity
       })
     }
   }

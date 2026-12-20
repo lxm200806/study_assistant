@@ -1431,14 +1431,14 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     ])
     expect(initialSettings.body.data.classVipCodePackages).toEqual({
       month: [
-        { quantity: 10, priceCents: 8900 },
-        { quantity: 30, priceCents: 24900 },
-        { quantity: 50, priceCents: 39900 }
+        { quantity: 10, priceCents: 6930 },
+        { quantity: 30, priceCents: 17820 },
+        { quantity: 50, priceCents: 24750 }
       ],
       year: [
-        { quantity: 10, priceCents: 89900 },
-        { quantity: 30, priceCents: 249900 },
-        { quantity: 50, priceCents: 399900 }
+        { quantity: 10, priceCents: 69300 },
+        { quantity: 30, priceCents: 178200 },
+        { quantity: 50, priceCents: 247500 }
       ]
     })
 
@@ -1640,7 +1640,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(vipPlans.status).toBe(200)
     expect(
       vipPlans.body.data.find((plan: { code: string }) => plan.code === 'class_vip_code_month_10')
-    ).toMatchObject({ type: 'month', quantity: 10, priceCents: 8800, days: 30 })
+    ).toMatchObject({ type: 'month', quantity: 10, priceCents: 8800, originalPriceCents: 9900, days: 30 })
     expect(
       vipPlans.body.data.some((plan: { code: string }) => plan.code === 'class_vip_code_month')
     ).toBe(false)
@@ -1772,14 +1772,14 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       ],
       classVipCodePackages: {
         month: [
-          { quantity: 10, priceCents: 8900 },
-          { quantity: 30, priceCents: 24900 },
-          { quantity: 50, priceCents: 39900 }
+          { quantity: 10, priceCents: 6930 },
+          { quantity: 30, priceCents: 17820 },
+          { quantity: 50, priceCents: 24750 }
         ],
         year: [
-          { quantity: 10, priceCents: 89900 },
-          { quantity: 30, priceCents: 249900 },
-          { quantity: 50, priceCents: 399900 }
+          { quantity: 10, priceCents: 69300 },
+          { quantity: 30, priceCents: 178200 },
+          { quantity: 50, priceCents: 247500 }
         ]
       }
     })

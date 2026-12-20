@@ -108,6 +108,7 @@ export interface ClassVipCodePackage {
   description: string
   days: number
   priceCents: number
+  originalPriceCents: number
 }
 
 export interface ClassRedeemResult {

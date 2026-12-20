@@ -22,7 +22,7 @@
 
     <view class="card">
       <text class="card-title">我加入的班级</text>
-      <text v-if="memberships.length === 0" class="muted">还没有加入班级</text>
+      <text v-if="memberships.length === 0" class="muted">还没有加入班级，加入班级可以每日免费领取知豆。</text>
       <view v-for="item in memberships" :key="item.id" class="item">
         <view class="item-head">
           <text class="item-name">{{ item.groupName }}</text>

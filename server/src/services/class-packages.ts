@@ -57,17 +57,37 @@ export interface ClassVipCodePackageConfig {
 
 export type ClassVipCodePackageList = Record<ClassVipCodeType, ClassVipCodePackageConfig[]>
 
-/** 默认团购包（人数 + 总价，分），批量价低于普通 VIP 月卡 9.9 元 / 年卡 99 元。 */
+/** 普通 VIP 套餐（作为班级VIP团购包的原价基准：月卡 9.9 元/人、年卡 99 元/人）。 */
+export const CLASS_VIP_NORMAL_PLAN_CODES: Record<ClassVipCodeType, string> = {
+  month: 'english_core_month',
+  year: 'english_core_year'
+}
+export const DEFAULT_NORMAL_VIP_UNIT_PRICES: Record<ClassVipCodeType, number> = {
+  month: 990,
+  year: 9900
+}
+
+/**
+ * 默认团购包（人数 + 实付总价，分）：
+ * 原价 = 普通VIP单价 × 人数；默认折扣 10人 7折、30人 6折、50人 5折（月卡/年卡同折扣）。
+ * 月卡：990×10×0.7=6930 / 990×30×0.6=17820 / 990×50×0.5=24750
+ * 年卡：9900×10×0.7=69300 / 9900×30×0.6=178200 / 9900×50×0.5=247500
+ */
+export const DEFAULT_CLASS_VIP_DISCOUNTS: Record<number, number> = {
+  10: 70,
+  30: 60,
+  50: 50
+}
 export const DEFAULT_CLASS_VIP_CODE_PACKAGES: ClassVipCodePackageList = {
   month: [
-    { quantity: 10, priceCents: 8900 },
-    { quantity: 30, priceCents: 24900 },
-    { quantity: 50, priceCents: 39900 }
+    { quantity: 10, priceCents: 6930 },
+    { quantity: 30, priceCents: 17820 },
+    { quantity: 50, priceCents: 24750 }
   ],
   year: [
-    { quantity: 10, priceCents: 89900 },
-    { quantity: 30, priceCents: 249900 },
-    { quantity: 50, priceCents: 399900 }
+    { quantity: 10, priceCents: 69300 },
+    { quantity: 30, priceCents: 178200 },
+    { quantity: 50, priceCents: 247500 }
   ]
 }
 
