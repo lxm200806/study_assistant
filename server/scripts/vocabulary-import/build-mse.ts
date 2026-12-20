@@ -134,7 +134,7 @@ async function main() {
   saveEnCache()
   fs.writeFileSync(path.join(TMP_DIR, 'build-report.json'), `${JSON.stringify(report, null, 2)}\n`)
   console.log(`\n完成。报告: ${path.join(TMP_DIR, 'build-report.json')}`)
-  console.log('同步数据库: bash ../scripts/sync-vocabulary.sh && npm run dev:restart -- api（仓库根目录）')
+  console.log('同步数据库: bash ../scripts/content/sync-vocabulary.sh && npm run dev:restart -- api（仓库根目录）')
 }
 
 main().catch(err => {

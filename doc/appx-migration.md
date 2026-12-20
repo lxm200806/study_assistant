@@ -4,7 +4,7 @@
 
 - 目标框架：uni-app x，蒸汽模式（`manifest.json` → `"uni-app-x": { "vapor": true }`）
 - 当前工具链：HBuilderX 5.33（仅本机），`appx/` 由 HBuilderX CLI 创建
-- Web 开发端口：`5273`
+- Web 开发端口：`8088`
 - API 约定：复用现有 Express API；H5 走本机 `:3005`，App / 微信小程序走局域网 `:3005`
 
 ## 迁移原则
@@ -41,7 +41,7 @@
 ## 当前进度（Web/MP 页面覆盖完成）
 
 - **33 个页面都在 `appx/pages`**；旧前端目录已删除，回滚看 Git 历史
-- HBuilderX 5.33 Web 编译：通过（`http://localhost:5273`）
+- HBuilderX 5.33 Web 编译：通过（`http://localhost:8088`）
 - HBuilderX 5.33 微信小程序编译：通过（`appx/unpackage/dist/dev/mp-weixin`，33 个页面）
 - 微信开发者工具运行：登录 → 角色页 → 学生首页，0 console error；首页数据与底部导航正常渲染
 - 单元测试：`npm run appx:test`，7 个文件 / 17 个用例
@@ -93,7 +93,7 @@ npm run appx:assets
 "/d/tool/HBuilderX/HBuilderX/cli.exe" launch web \
   --project "D:/lixm/study_assistant/appx" --compile true
 
-# 运行 Web 开发服务器（端口 5273）
+# 运行 Web 开发服务器（端口 8088）
 "/d/tool/HBuilderX/HBuilderX/cli.exe" launch web \
   --project "D:/lixm/study_assistant/appx"
 

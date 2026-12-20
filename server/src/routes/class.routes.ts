@@ -9,11 +9,13 @@ import {
   getOwnedClassGroupHandler,
   joinClassHandler,
   leaveClassHandler,
+  redeemClassCapacityCodeHandler,
   redeemClassVipCodeHandler,
   removeClassMemberHandler
 } from '../controllers/class.controller'
 import { validateBody, validateParams } from '../validation/validate'
 import {
+  classCapacityCodeRedeemBodySchema,
   classGroupMemberParamsSchema,
   classGroupParamsSchema,
   classJoinBodySchema,
@@ -46,5 +48,10 @@ router.delete(
 router.post('/join', validateBody(classJoinBodySchema), joinClassHandler)
 router.post('/leave', validateBody(classLeaveBodySchema), leaveClassHandler)
 router.post('/vip-codes/redeem', validateBody(classVipCodeRedeemBodySchema), redeemClassVipCodeHandler)
+router.post(
+  '/capacity-codes/redeem',
+  validateBody(classCapacityCodeRedeemBodySchema),
+  redeemClassCapacityCodeHandler
+)
 
 export default router

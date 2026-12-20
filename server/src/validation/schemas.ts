@@ -64,12 +64,18 @@ export const guestPhoneBodySchema = z.object({
   code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
 })
 
-export const registerBodySchema = z.object({
-  username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
-  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
-  phone: mainlandPhoneSchema,
-  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
-})
+export const registerBodySchema = z
+  .object({
+    username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
+    password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
+    // 短信验证码暂未申请通过：phone/code 可不传；传了 phone 才需要校验验证码。
+    phone: mainlandPhoneSchema.optional(),
+    code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码').optional()
+  })
+  .refine(value => value.phone == null || value.code != null, {
+    message: '请输入 6 位验证码',
+    path: ['code']
+  })
 
 export const changePasswordBodySchema = z.object({
   currentPassword: z.string().min(1, '请输入当前密码').max(200, '密码过长'),
@@ -198,14 +204,29 @@ export const classVipCodeRedeemBodySchema = z.object({
   code: z.string().trim().min(1, '请输入激活码').max(64)
 })
 
+export const classCapacityCodeRedeemBodySchema = z.object({
+  groupId: z.string().trim().min(1, '缺少班级 ID').max(64),
+  code: z.string().trim().min(1, '请输入扩容码').max(64)
+})
+
+export const adminClassCapacityCodeCreateBodySchema = z.object({
+  groupId: z.string().trim().min(1, '请选择班级').max(64),
+  members: z.number().int().min(1).max(100_000)
+})
+
 export const classCapacityPriceBodySchema = z.object({
   members: z.number().int().min(1).max(100_000),
   priceCents: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
 })
 
-export const classVipCodePriceBodySchema = z.object({
-  month: z.number().int().min(1, '价格必须大于 0').max(10_000_000),
-  year: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
+export const classVipCodePackageBodySchema = z.object({
+  quantity: z.number().int().min(2, '团购包至少 2 人').max(1000),
+  priceCents: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
+})
+
+export const classVipCodePackagesBodySchema = z.object({
+  month: z.array(classVipCodePackageBodySchema).min(1, '至少一个团购包').max(20),
+  year: z.array(classVipCodePackageBodySchema).min(1, '至少一个团购包').max(20)
 })
 
 export const adminSettingsPutBodySchema = z
@@ -213,14 +234,14 @@ export const adminSettingsPutBodySchema = z
     classDailyZhidou: z.number().int().min(0).max(100_000).optional(),
     classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
     classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional(),
-    classVipCodePrices: classVipCodePriceBodySchema.optional()
+    classVipCodePackages: classVipCodePackagesBodySchema.optional()
   })
   .refine(
     value =>
       value.classDailyZhidou !== undefined ||
       value.classDefaultCapacity !== undefined ||
       value.classCapacityPrices !== undefined ||
-      value.classVipCodePrices !== undefined,
+      value.classVipCodePackages !== undefined,
     { message: 'at least one setting is required', path: ['classDailyZhidou'] }
   )
 
@@ -629,6 +650,8 @@ export type ClassGroupParams = z.infer<typeof classGroupParamsSchema>
 export type ClassGroupMemberParams = z.infer<typeof classGroupMemberParamsSchema>
 export type ClassVipCodeCreateBody = z.infer<typeof classVipCodeCreateBodySchema>
 export type ClassVipCodeRedeemBody = z.infer<typeof classVipCodeRedeemBodySchema>
+export type ClassCapacityCodeRedeemBody = z.infer<typeof classCapacityCodeRedeemBodySchema>
+export type AdminClassCapacityCodeCreateBody = z.infer<typeof adminClassCapacityCodeCreateBodySchema>
 export type AdminSettingsPutBody = z.infer<typeof adminSettingsPutBodySchema>
 export type AdminClassPatchBody = z.infer<typeof adminClassPatchBodySchema>
 export type AdminZhidouAdjustBody = z.infer<typeof adminZhidouAdjustBodySchema>

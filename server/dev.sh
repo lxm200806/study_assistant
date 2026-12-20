@@ -4,4 +4,4 @@
 set -e
 cd "$(dirname "$0")"
 
-exec node ../scripts/dev.mjs start api --foreground --no-db --no-migrate
+exec node ../scripts/dev/dev.mjs start api --foreground --no-db --no-migrate

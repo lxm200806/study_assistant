@@ -15,7 +15,8 @@ import {
   CLASS_CAPACITY_KIND,
   CLASS_VIP_CODE_KIND,
   classVipCodeTypeFromPlan,
-  parseClassCapacityMembers
+  parseClassCapacityMembers,
+  parseClassVipCodePlan
 } from './class-packages'
 
 import {
@@ -145,6 +146,7 @@ export async function createPaymentOrder(
   const capacityMembers = parseClassCapacityMembers(plan.code)
   const isCapacityPlan = plan.kind === CLASS_CAPACITY_KIND || capacityMembers != null
   const vipCodeType = classVipCodeTypeFromPlan(plan.code)
+  const vipCodePlan = parseClassVipCodePlan(plan.code)
   const isVipCodePlan = plan.kind === CLASS_VIP_CODE_KIND || vipCodeType != null
   if (isCapacityPlan || isVipCodePlan) {
     const targetId = (groupId || '').trim()
@@ -157,9 +159,18 @@ export async function createPaymentOrder(
     if (group.ownerId !== userId) throw new Error('CLASS_GROUP_FORBIDDEN')
     classGroupId = group.id
     if (isVipCodePlan) {
-      const qty = quantity == null ? 1 : Math.trunc(quantity)
-      if (!Number.isInteger(qty) || qty < 1 || qty > 1000) throw new Error('INVALID_QUANTITY')
-      classVipQuantity = qty
+      if (vipCodePlan != null) {
+        // 团购包：人数由套餐固定（不支持单个购买，也不能改数量）
+        if (quantity != null && Math.trunc(quantity) !== vipCodePlan.quantity) {
+          throw new Error('INVALID_QUANTITY')
+        }
+        classVipQuantity = vipCodePlan.quantity
+      } else {
+        // 兼容旧版单人激活码套餐（已停用，仅兜底）
+        const qty = quantity == null ? 1 : Math.trunc(quantity)
+        if (!Number.isInteger(qty) || qty < 1 || qty > 1000) throw new Error('INVALID_QUANTITY')
+        classVipQuantity = qty
+      }
     } else {
       if (quantity != null && quantity !== 1) throw new Error('INVALID_QUANTITY')
       // 每个班级每个档位只能购买一次（全额退款后可再次购买）
@@ -208,7 +219,7 @@ export async function createPaymentOrder(
       planCode: plan.code,
       classGroupId,
       classVipQuantity,
-      amountCents: plan.priceCents * (classVipQuantity ?? 1),
+      amountCents: plan.priceCents * (vipCodePlan != null ? 1 : (classVipQuantity ?? 1)),
       provider,
       outTradeNo: provider === 'wechat' ? randomWechatNo() : null,
       payExpiresAt: new Date(now.getTime() + PAY_TTL_MS),
@@ -522,7 +533,8 @@ async function revokeOrderEntitlementsInTx(
         select: { id: true, vipMonthQuota: true, vipYearQuota: true }
       })
       if (group) {
-        const quantity = order.classVipQuantity ?? 1
+        const quantity =
+          order.classVipQuantity ?? parseClassVipCodePlan(order.planCode)?.quantity ?? 1
         if (vipCodeType === 'month') {
           const next = Math.max(0, group.vipMonthQuota - quantity)
           if (next !== group.vipMonthQuota) {
@@ -694,7 +706,8 @@ export async function fulfillPaymentOrder(
         data: { capacity: { increment: members } }
       })
     } else if (vipCodeType != null) {
-      const quantity = order.classVipQuantity ?? 1
+      const quantity =
+        order.classVipQuantity ?? parseClassVipCodePlan(order.planCode)?.quantity ?? 1
       if (!order.classGroupId) throw new Error('CLASS_GROUP_REQUIRED')
       const group = await tx.classGroup.findUnique({
         where: { id: order.classGroupId },

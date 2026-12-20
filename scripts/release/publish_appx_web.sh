@@ -4,10 +4,10 @@
 #   2. publish_app.sh 只发布学员网页和学员接口
 #
 # 用法：
-#   ./publish_appx_web.sh                 # 构建 + 发布
-#   ./publish_appx_web.sh --build-only    # 只构建，不发布
-#   ./publish_appx_web.sh --deploy-only   # 跳过构建，发布已有产物
-#   REMOTE_HOST=192.168.31.42 ./publish_appx_web.sh
+#   ./scripts/release/publish_appx_web.sh                 # 构建 + 发布
+#   ./scripts/release/publish_appx_web.sh --build-only    # 只构建，不发布
+#   ./scripts/release/publish_appx_web.sh --deploy-only   # 跳过构建，发布已有产物
+#   REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_appx_web.sh
 #
 # 注意：
 # - HBuilderX 需要先启动，否则 CLI publish 会失败。
@@ -17,7 +17,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-APPX_DIR="$ROOT/appx"
+REPO_ROOT="$(cd "$ROOT/../.." && pwd)"
+APPX_DIR="$REPO_ROOT/appx"
 WEB_DIR="${APPX_WEB_DIR:-$APPX_DIR/unpackage/dist/build/web}"
 INDEX_FILE="$WEB_DIR/index.html"
 
@@ -28,31 +29,34 @@ REMOTE_HOST_ARG=""
 REMOTE_USER_ARG=""
 REMOTE_DIR_ARG=""
 SSH_PORT_ARG=""
+STAGE_ARG=""
 
 usage() {
   cat <<'EOF'
-用法：./publish_appx_web.sh [选项]
+用法：./scripts/release/publish_appx_web.sh [选项]
 
 选项：
   --build-only        只生成 Web 包，不发布
   --deploy-only       跳过 HBuilderX 构建，直接发布已有产物
   --allow-stale       允许 index.html 时间戳未更新（默认会报错）
-  --host HOST         覆盖 REMOTE_HOST（默认 192.168.31.42）
-  --user USER         覆盖 REMOTE_USER（默认 lixm）
-  --dir DIR           覆盖 REMOTE_DIR（默认 /home/lixm/zhiyu）
+  --host HOST         覆盖 REMOTE_HOST（默认 tx.muxizhiyu.cn）
+  --user USER         覆盖 REMOTE_USER（默认 zhiyu）
+  --dir DIR           覆盖 REMOTE_DIR（默认 /opt/zhiyuguanji）
   --ssh-port PORT     覆盖 SSH_PORT（默认 22）
+  --stage STAGE       传给 publish_app.sh：build（只打包镜像）/ upload（只上传）/ deploy（只运行）；
+                      upload / deploy 阶段会跳过 HBuilderX 构建
   -h, --help          显示帮助
 
 环境变量：
-  HBUILDERX_CLI       HBuilderX CLI 路径（默认 scripts/appx-hx.mjs 内置路径）
+  HBUILDERX_CLI       HBuilderX CLI 路径（默认 scripts/dev/appx-hx.mjs 内置路径）
   APPX_WEB_DIR        Web 产物目录（默认 appx/unpackage/dist/build/web）
   REMOTE_HOST / REMOTE_USER / REMOTE_DIR / SSH_PORT   传给 publish_app.sh
 
 示例：
-  ./publish_appx_web.sh
-  ./publish_appx_web.sh --build-only
-  ./publish_appx_web.sh --deploy-only
-  REMOTE_HOST=192.168.31.42 ./publish_appx_web.sh
+  ./scripts/release/publish_appx_web.sh
+  ./scripts/release/publish_appx_web.sh --build-only
+  ./scripts/release/publish_appx_web.sh --deploy-only
+  REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_appx_web.sh
 EOF
 }
 
@@ -98,6 +102,14 @@ while [ "$#" -gt 0 ]; do
       SSH_PORT_ARG="$2"
       shift
       ;;
+    --stage)
+      [ "$#" -ge 2 ] || die "--stage 需要参数：build / upload / deploy"
+      case "$2" in
+        build|upload|deploy) STAGE_ARG="$2" ;;
+        *) die "未知阶段：$2（可选 build / upload / deploy）" ;;
+      esac
+      shift
+      ;;
     -h|--help)
       usage
       exit 0
@@ -109,16 +121,20 @@ while [ "$#" -gt 0 ]; do
   shift
 done
 
+case "$STAGE_ARG" in
+  upload|deploy) DO_BUILD=0 ;;
+esac
+
 [ "$DO_BUILD" -eq 1 ] || [ "$DO_DEPLOY" -eq 1 ] || die "构建和发布不能同时跳过"
 [ -d "$APPX_DIR" ] || die "找不到 APPX 项目目录：$APPX_DIR"
-[ -f "$APPX_DIR/manifest.json" ] || die "找不到 appx/manifest.json，确认当前目录是仓库根目录"
+[ -f "$APPX_DIR/manifest.json" ] || die "找不到 appx/manifest.json，确认仓库完整且脚本位于 scripts/release/"
 
 if [ "$DO_BUILD" -eq 1 ]; then
   command -v node >/dev/null 2>&1 || die "未找到 node，无法调用 HBuilderX CLI 包装脚本"
 
   log "HBuilderX 生成 Web 生产包"
   START_TS="$(date +%s)"
-  if ! node "$ROOT/scripts/appx-hx.mjs" publish web --project "$APPX_DIR"; then
+  if ! node "$REPO_ROOT/scripts/dev/appx-hx.mjs" publish web --project "$APPX_DIR"; then
     HX_CLI="${HBUILDERX_CLI:-D:/tool/HBuilderX/HBuilderX/cli.exe}"
     die "HBuilderX 发布失败。先启动 HBuilderX 再重试：\"$HX_CLI\" open"
   fi
@@ -133,13 +149,19 @@ if [ "$DO_BUILD" -eq 1 ]; then
   fi
   log "Web 产物：$INDEX_FILE"
 else
-  [ -f "$INDEX_FILE" ] || die "没有已有 Web 产物：$INDEX_FILE（先执行 --build-only 或去掉 --deploy-only）"
-  log "跳过构建，使用已有 Web 产物：$INDEX_FILE"
+  if [ -z "$STAGE_ARG" ] || [ "$STAGE_ARG" = "build" ]; then
+    [ -f "$INDEX_FILE" ] || die "没有已有 Web 产物：$INDEX_FILE（先执行 --build-only 或去掉 --deploy-only）"
+    log "跳过构建，使用已有 Web 产物：$INDEX_FILE"
+  else
+    log "跳过构建（--stage $STAGE_ARG 不需要重新生成 Web 包）"
+  fi
 fi
 
 if [ "$DO_DEPLOY" -eq 1 ]; then
-  command -v docker >/dev/null 2>&1 || die "未找到 docker"
-  docker info >/dev/null 2>&1 || die "Docker 未运行，请先启动 Docker Desktop"
+  if [ -z "$STAGE_ARG" ] || [ "$STAGE_ARG" = "build" ]; then
+    command -v docker >/dev/null 2>&1 || die "未找到 docker"
+    docker info >/dev/null 2>&1 || die "Docker 未运行，请先启动 Docker Desktop"
+  fi
   [ -f "$ROOT/publish_app.sh" ] || die "缺少 publish_app.sh"
 
   if [ -n "$REMOTE_HOST_ARG" ]; then export REMOTE_HOST="$REMOTE_HOST_ARG"; fi
@@ -148,10 +170,14 @@ if [ "$DO_DEPLOY" -eq 1 ]; then
   if [ -n "$SSH_PORT_ARG" ]; then export SSH_PORT="$SSH_PORT_ARG"; fi
 
   log "发布学员网页和学员接口"
-  ( cd "$ROOT" && bash ./publish_app.sh )
+  if [ -n "$STAGE_ARG" ]; then
+    ( cd "$ROOT" && bash ./publish_app.sh --stage "$STAGE_ARG" )
+  else
+    ( cd "$ROOT" && bash ./publish_app.sh )
+  fi
 
-  HOST="${REMOTE_HOST:-192.168.31.42}"
-  log "发布完成：http://$HOST/"
+  HOST="${REMOTE_HOST:-tx.muxizhiyu.cn}"
+  log "发布完成：http://$HOST:8088/"
   log "提醒：外网/HTTPS 访问前，确认 appx/config/env.ts 的资源地址对客户端可达"
 else
   log "只构建，不发布。产物目录：$WEB_DIR"

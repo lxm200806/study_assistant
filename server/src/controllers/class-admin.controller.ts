@@ -1,7 +1,9 @@
 import { Request, Response } from 'express'
 import { auditAdminAction } from '../services/audit.service'
 import {
+  createClassCapacityCode,
   getClassGroupAdmin,
+  listClassCapacityCodes,
   searchClassGroups,
   updateClassGroupAdmin
 } from '../services/class-admin.service'
@@ -10,6 +12,7 @@ import { internalError } from '../utils/http-errors'
 import { validatedParams, validatedQuery } from '../validation/validate'
 import { sendClassError } from './class.controller'
 import type {
+  AdminClassCapacityCodeCreateBody,
   AdminClassPatchBody,
   AdminSettingsPutBody,
   AdminUserQuery,
@@ -38,10 +41,49 @@ export async function putAdminSettingsHandler(req: Request, res: Response) {
     })
     res.status(200).json({ success: true, data })
   } catch (error) {
-    if ((error as Error).message === 'INVALID_CAPACITY_TIER') {
-      return res.status(400).json({ success: false, error: '扩容档位只能是 100/200/500/1000/2000', code: 'INVALID_REQUEST' })
+    const message = (error as Error).message
+    if (message === 'INVALID_CAPACITY_TIER') {
+      return res.status(400).json({ success: false, error: '扩容档位只能是 50/100/200/500/1000 人', code: 'INVALID_REQUEST' })
+    }
+    if (message === 'INVALID_VIP_CODE_PACKAGES') {
+      return res.status(400).json({ success: false, error: '月卡和年卡都至少需要一个团购包', code: 'INVALID_REQUEST' })
+    }
+    if (message === 'INVALID_VIP_CODE_QUANTITY') {
+      return res.status(400).json({ success: false, error: '团购包人数需在 2-1000 之间', code: 'INVALID_REQUEST' })
+    }
+    if (message === 'DUPLICATE_VIP_CODE_QUANTITY') {
+      return res.status(400).json({ success: false, error: '同一类型下团购包人数不能重复', code: 'INVALID_REQUEST' })
+    }
+    if (message === 'INVALID_VIP_CODE_PRICE') {
+      return res.status(400).json({ success: false, error: '团购包价格必须大于 0', code: 'INVALID_REQUEST' })
     }
     internalError(res, error)
+  }
+}
+
+export async function listClassCapacityCodesHandler(_req: Request, res: Response) {
+  try {
+    const items = await listClassCapacityCodes()
+    res.status(200).json({ success: true, data: { items } })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function createClassCapacityCodeHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as AdminClassCapacityCodeCreateBody
+    const data = await createClassCapacityCode(req.userId!, body.groupId, body.members)
+    await auditAdminAction({
+      actorId: req.userId,
+      action: 'class.capacity_code.create',
+      target: body.groupId,
+      detail: { codeId: data.id, code: data.code, members: data.members },
+      ip: req.ip
+    })
+    res.status(201).json({ success: true, data })
+  } catch (error) {
+    if (!sendClassError(res, error)) internalError(res, error)
   }
 }
 

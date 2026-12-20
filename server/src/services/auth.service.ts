@@ -5,7 +5,7 @@ import { LoginDto, RegisterDto, TokenResponse } from '../types'
 import { assertRegisterSms } from './sms.service'
 import { createChild, ensureActiveLearner, listChildren, setActiveLearner, type LearnerSummary } from './family.service'
 import { todayKey } from '../utils/date-key'
-import { isProduction } from '../config/env'
+import { isProduction, isRegisterSmsRequired } from '../config/env'
 import {
   issueSessionTokens,
   rotateSessionTokens,
@@ -79,13 +79,21 @@ export async function register(
     throw new Error('Username already exists')
   }
 
-  const phoneTaken = await prisma.user.findUnique({
-    where: { phone: dto.phone },
-    select: { id: true }
-  })
-  if (phoneTaken) throw new Error('这个手机号已经注册')
+  // 短信验证码开关：REGISTER_REQUIRE_SMS=true 时强制要求手机号 + 验证码；
+  // 默认关闭（短信审核未通过）：没传手机号就不做手机号/验证码校验；传了手机号仍验证验证码。
+  if (isRegisterSmsRequired() && !dto.phone) {
+    throw new Error('请输入正确的手机号')
+  }
+  let phone: string | null = null
+  if (dto.phone) {
+    const phoneTaken = await prisma.user.findUnique({
+      where: { phone: dto.phone },
+      select: { id: true }
+    })
+    if (phoneTaken) throw new Error('这个手机号已经注册')
 
-  const phone = await assertRegisterSms(dto.phone, dto.code)
+    phone = await assertRegisterSms(dto.phone, dto.code ?? '')
+  }
   const passwordHash = await hashPassword(dto.password)
 
   const user = await prisma.user.create({

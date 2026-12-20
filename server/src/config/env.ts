@@ -13,6 +13,15 @@ export function isProduction(): boolean {
   return process.env.NODE_ENV === 'production'
 }
 
+/**
+ * 注册是否强制要求手机号 + 短信验证码。
+ * 腾讯云短信暂未申请通过，默认关闭；审核通过后设置 REGISTER_REQUIRE_SMS=true 打开。
+ */
+export function isRegisterSmsRequired(): boolean {
+  const value = process.env.REGISTER_REQUIRE_SMS?.trim().toLowerCase()
+  return value === '1' || value === 'true' || value === 'yes'
+}
+
 export function getJwtAccessSecret(): string {
   if (!cachedAccessSecret) {
     const value = process.env.JWT_SECRET?.trim()

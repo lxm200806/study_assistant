@@ -1,33 +1,14 @@
 import prisma from '../prisma/client'
 import { formatBookWord } from '../utils/wordFormat'
 import { splitWordRef } from '../data/vocabulary/heteronyms'
+import { loadCurriculumUnits, type CurriculumUnit } from '../data/vocabulary/curriculum-units'
 import { getBookMetaByCode } from './book.service'
-
-interface CurriculumUnit {
-  id: string
-  title: string
-  theme?: string
-  words: string[]
-}
 
 export interface BookUnitSummary {
   id: string
   title: string
   theme?: string
   wordCount: number
-}
-
-/** 单元顺序以 units/<code>.json 为权威；没有单元表时返回空列表，而不是编造单元。 */
-function loadCurriculumUnits(code: string): CurriculumUnit[] {
-  try {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { loadCurriculumBook } = require('../../scripts/vocabulary-import/curriculum') as {
-      loadCurriculumBook: (bookCode: string) => { units?: CurriculumUnit[] }
-    }
-    return loadCurriculumBook(code).units || []
-  } catch {
-    return []
-  }
 }
 
 function normalizeWord(word: string): string {

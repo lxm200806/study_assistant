@@ -9,10 +9,10 @@ import {
 } from './heteronyms'
 import { vocabularyContentId } from '../../utils/content-id'
 
-import { ENGLISH_BUILD, ENGLISH_RUNTIME } from '../paths'
+import { ENGLISH_RUNTIME } from '../paths'
 
 const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
-const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
+const UNITS_DIR = path.join(ENGLISH_RUNTIME, 'units')
 const SENSES_FILE = path.join(ENGLISH_RUNTIME, 'senses', 't.json')
 
 const MONTHS = [

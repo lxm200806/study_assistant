@@ -14,7 +14,7 @@
 
 ## 文件
 
-- 单元词表：`data/build/english/units/<code>.json`
+- 单元词表：`data/runtime/english/units/<code>.json`
 - 释义种子：`data/build/english/sources/pep/<code>-glosses.json`
 - 自编课文：`data/runtime/english/passages/<code>.json`
 - 原文槽位：`data/runtime/english/passages/<code>-textbook.json`

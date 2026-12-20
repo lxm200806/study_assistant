@@ -1,10 +1,11 @@
 #!/bin/bash
 # 启动 PostgreSQL（优先使用已有 Docker 容器/镜像，无需重新拉取）
-# 用法: ./scripts/start-db.sh
+# 用法: ./scripts/db/start-db.sh
 
 set -e
-cd "$(dirname "$0")/.."
-source ./scripts/postgres-common.sh
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR/../.."
+source "$SCRIPT_DIR/postgres-common.sh"
 load_pg_from_env "server/.env"
 
 CONTAINER="${CONTAINER_PREFIX:-test-}zhiyu-db"
@@ -72,6 +73,6 @@ echo ""
 echo "  2. 核对 server/.env 中的 DATABASE_URL"
 echo "     当前期望: postgresql://${PG_USER}:***@${PG_HOST}:${PG_PORT}/${PG_DB}"
 echo ""
-echo "  3. 无 Docker 镜像时可运行: ./scripts/setup-postgres-wsl.sh"
+echo "  3. 无 Docker 镜像时可运行: ./scripts/db/setup-postgres-wsl.sh"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 exit 1

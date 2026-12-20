@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 const prismaMock = vi.hoisted(() => ({
-  membershipPlan: { findFirst: vi.fn(), findMany: vi.fn(), upsert: vi.fn() },
+  membershipPlan: { findFirst: vi.fn(), findMany: vi.fn(), upsert: vi.fn(), updateMany: vi.fn() },
   paymentOrder: {
     create: vi.fn(),
     findFirst: vi.fn(),
@@ -459,10 +459,11 @@ describe('billing plans', () => {
     await listBillingPlans()
     await listBillingPlans()
     expect(seedMock.seedEntitlementCatalogOnce).toHaveBeenCalled()
-    expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(1)
+    // 一次在 ensureClassCapacityPlans 里查询已有班级团购包，一次是列表本身
+    expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(2)
 
     clearBillingPlansCache()
     await listBillingPlans()
-    expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(2)
+    expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(3)
   })
 })

@@ -9,7 +9,7 @@ const LAN_API_BASE = 'http://192.168.31.245:3005/api'
 // 资源根：COS 上的 /zhiyu 前缀（图鉴 atlas/...、音频 audio/us-female/...）
 const LAN_ASSET_BASE = 'https://zhiyuguanji-1558810284.cos.ap-beijing.myqcloud.com/zhiyu'
 /**
- * 本地 H5 开发（5273 端口）资源开关：
+ * 本地 H5 开发（8088 端口）资源开关：
  *   false = 直接访问 LAN_ASSET_BASE（当前 COS，需 COS 配好 CORS）
  *   true  = 走本机 5174 资源服务（读取本地 assets/）
  */
@@ -24,6 +24,13 @@ const RUNTIME_CONFIG_URL = '/config.json'
  *   us-female → audio_v2/us-female 等。
  */
 export const AUDIO_ROOT = 'us-female'
+
+/**
+ * 注册是否要求手机号 + 短信验证码。
+ * 腾讯云短信暂未申请通过，先关闭（注册页不显示/不校验手机号和验证码）。
+ * 审核通过后改成 true，并同时在服务端环境变量设置 REGISTER_REQUIRE_SMS=true。
+ */
+export const REGISTER_REQUIRE_SMS = false
 
 export const REQUEST_TIMEOUT = 30000
 
@@ -126,11 +133,11 @@ export function getAssetBaseUrl(): string {
   }
   let base = LAN_ASSET_BASE
   // #ifdef H5
-  // 本地 HBuilderX 开发端口 5273：由 DEV_USE_LOCAL_ASSET_SERVER 决定走 COS 还是本机 5174。
+  // 本地 HBuilderX 开发端口 8088：由 DEV_USE_LOCAL_ASSET_SERVER 决定走 COS 还是本机 5174。
   if (
     DEV_USE_LOCAL_ASSET_SERVER &&
     typeof location !== 'undefined' &&
-    location.port === '5273'
+    location.port === '8088'
   ) {
     base = `${location.protocol}//${location.hostname}:5174`
   }

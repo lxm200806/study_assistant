@@ -6,14 +6,14 @@
  * 记录真实子进程 PID，停止时按进程树 / 进程组回收，端口查找做跨平台回退。
  *
  * 用法:
- *   node scripts/dev.mjs start  [all|api|appx|admin] [--foreground] [--no-db] [--no-migrate] [--no-generate]
- *   node scripts/dev.mjs stop   [all|api|appx|admin]
- *   node scripts/dev.mjs restart[all|api|appx|admin] [...start flags]
- *   node scripts/dev.mjs status [all|api|appx|admin]
- *   node scripts/dev.mjs migrate
- *   node scripts/dev.mjs kill-port <port> [label]
+ *   node scripts/dev/dev.mjs start  [all|api|appx|admin|ops] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+ *   node scripts/dev/dev.mjs stop   [all|api|appx|admin|ops]
+ *   node scripts/dev/dev.mjs restart[all|api|appx|admin|ops] [...start flags]
+ *   node scripts/dev/dev.mjs status [all|api|appx|admin|ops]
+ *   node scripts/dev/dev.mjs migrate
+ *   node scripts/dev/dev.mjs kill-port <port> [label]
  *
- * `all` = API + APPX Web + Admin Web；旧版 H5 已放弃，不再支持启动或状态检查。
+ * `all` = API + APPX Web + Admin Web + Ops Web；旧版 H5 已放弃，不再支持启动或状态检查。
  */
 
 import { spawn, spawnSync } from 'node:child_process'
@@ -24,7 +24,7 @@ import os from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 const SERVER_DIR = join(ROOT, 'server')
 const LOGS_DIR = join(ROOT, 'logs')
 const IS_WIN = process.platform === 'win32'
@@ -46,9 +46,10 @@ function readEnvPort() {
 }
 
 const API_PORT = readEnvPort()
-const APPX_WEB_PORT = Number(process.env.APPX_WEB_PORT || 5273)
+const APPX_WEB_PORT = Number(process.env.APPX_WEB_PORT || 8088)
 const APPX_ASSET_PORT = Number(process.env.APPX_ASSET_PORT || 5174)
-const ADMIN_WEB_PORT = Number(process.env.ADMIN_WEB_PORT || 5280)
+const ADMIN_WEB_PORT = Number(process.env.ADMIN_WEB_PORT || 5081)
+const OPS_WEB_PORT = Number(process.env.OPS_WEB_PORT || 5082)
 
 const TARGETS = {
   api: {
@@ -78,6 +79,15 @@ const TARGETS = {
     pidFile: join(LOGS_DIR, 'admin.pid'),
     logFile: join(LOGS_DIR, 'admin.log'),
     readyUrl: `http://127.0.0.1:${ADMIN_WEB_PORT}/`
+  },
+  ops: {
+    key: 'ops',
+    name: '运维后台',
+    port: OPS_WEB_PORT,
+    cwd: ROOT,
+    pidFile: join(LOGS_DIR, 'ops.pid'),
+    logFile: join(LOGS_DIR, 'ops.log'),
+    readyUrl: `http://127.0.0.1:${OPS_WEB_PORT}/`
   }
 }
 
@@ -343,7 +353,7 @@ function printUrls(target) {
     console.log(`  API 代理: /api -> http://127.0.0.1:${API_PORT}`)
     console.log(`  资源服务: http://127.0.0.1:${APPX_ASSET_PORT}/static/atlas/`)
   }
-  if (target.key === 'admin') {
+  if (target.key === 'admin' || target.key === 'ops') {
     console.log(`  API 代理: /api -> http://127.0.0.1:${API_PORT}`)
   }
   console.log('────────────────────────────────────')
@@ -364,9 +374,16 @@ function buildCommand(target) {
       env: { ...process.env, ADMIN_WEB_PORT: String(target.port) }
     }
   }
+  if (target.key === 'ops') {
+    return {
+      command: process.execPath,
+      args: [join(ROOT, 'scripts', 'dev', 'ops-web.mjs')],
+      env: { ...process.env, OPS_WEB_PORT: String(target.port), API_PORT: String(API_PORT) }
+    }
+  }
   return {
     command: process.execPath,
-    args: [join(ROOT, 'scripts', 'appx-hx.mjs'), 'launch', 'web', '--project', 'appx'],
+    args: [join(ROOT, 'scripts', 'dev', 'appx-hx.mjs'), 'launch', 'web', '--project', 'appx'],
     env: process.env
   }
 }
@@ -390,7 +407,7 @@ async function ensureDatabase() {
     console.log(`🐘 数据库已就绪 (${db.host}:${db.port})`)
     return true
   }
-  const script = join(ROOT, 'scripts', 'start-db.sh')
+  const script = join(ROOT, 'scripts', 'db', 'start-db.sh')
   if (!existsSync(script)) return true
   const bash = resolveBash()
   if (!bash) {
@@ -399,7 +416,7 @@ async function ensureDatabase() {
   }
   console.log('🐘 检查数据库…')
   // Git Bash 会吞掉 Windows 反斜杠路径，这里统一用仓库内相对路径
-  const result = spawnSync(bash, ['scripts/start-db.sh'], { cwd: ROOT, stdio: 'inherit' })
+  const result = spawnSync(bash, ['scripts/db/start-db.sh'], { cwd: ROOT, stdio: 'inherit' })
   if (!result.error && result.status === 0) return true
   if (await isPortOpen(db.port, db.host)) {
     console.warn('⚠️  start-db.sh 返回非 0，但数据库端口已就绪，继续启动')
@@ -551,31 +568,32 @@ async function startTarget(target, options) {
 }
 
 function resolveTargets(name) {
-  if (name === 'all' || !name) return [TARGETS.api, TARGETS.appx, TARGETS.admin]
+  if (name === 'all' || !name) return [TARGETS.api, TARGETS.appx, TARGETS.admin, TARGETS.ops]
   const target = TARGETS[name]
   if (!target) {
-    console.error(`未知目标: ${name}（可选 all|api|appx|admin）`)
+    console.error(`未知目标: ${name}（可选 all|api|appx|admin|ops）`)
     process.exit(2)
   }
   return [target]
 }
 
 function printDevHelp() {
-  console.log(`dev.mjs · API / APPX / 管理后台进程管理
+  console.log(`dev.mjs · API / APPX / 管理后台 / 运维后台 进程管理
 
 用法:
-  node scripts/dev.mjs start   [all|api|appx|admin] [--foreground] [--no-db] [--no-migrate] [--no-generate]
-  node scripts/dev.mjs stop    [all|api|appx|admin]
-  node scripts/dev.mjs restart [all|api|appx|admin] [...start flags]
-  node scripts/dev.mjs status  [all|api|appx|admin]
-  node scripts/dev.mjs migrate
-  node scripts/dev.mjs kill-port <port> [label]
+  node scripts/dev/dev.mjs start   [all|api|appx|admin|ops] [--foreground] [--no-db] [--no-migrate] [--no-generate]
+  node scripts/dev/dev.mjs stop    [all|api|appx|admin|ops]
+  node scripts/dev/dev.mjs restart [all|api|appx|admin|ops] [...start flags]
+  node scripts/dev/dev.mjs status  [all|api|appx|admin|ops]
+  node scripts/dev/dev.mjs migrate
+  node scripts/dev/dev.mjs kill-port <port> [label]
 
 目标（只接受位置参数；不接受 --appx 这种写法）:
-  all       API + APPX Web + 管理后台（必须显式写 all 才会停止全部）
+  all       API + APPX Web + 管理后台 + 运维后台（必须显式写 all 才会停止全部）
   api       后端 API（3005）
-  appx      APPX Web（5273）+ 图鉴资源服务（5174）
-  admin     管理后台网页（5280）
+  appx      APPX Web（8088）+ 图鉴资源服务（5174）
+  admin     管理后台网页（5081）
+  ops       运维后台网页（5082）
 
 唯一用法:
   npm run dev                      启动全部（内部等价于 start all）
@@ -586,7 +604,7 @@ function printDevHelp() {
   npm run dev:stop -- all          停止全部（必须显式写 all）
 
 注意:
-  - npm 的参数分隔符是 --，之后只写目标：appx / api / all。
+  - npm 的参数分隔符是 --，之后只写目标：appx / api / admin / ops / all。
   - 参数缺失或拼错时不会执行，并会提示最接近的参数和所有支持项。
   - 不支持 --appx、--api 等开关式写法，也不支持停止全部时省略 all。
 
@@ -594,7 +612,7 @@ function printDevHelp() {
 维护命令目录:       npm run help:check`)
 }
 
-const VALID_TARGETS = ['all', 'api', 'appx', 'admin']
+const VALID_TARGETS = ['all', 'api', 'appx', 'admin', 'ops']
 const OPTION_FLAGS = new Set(['--foreground', '--no-db', '--no-migrate', '--no-generate'])
 
 function levenshtein(a, b) {
@@ -637,7 +655,7 @@ function failTarget(command, raw) {
   } else {
     console.error('缺少目标参数')
   }
-  console.error('支持的参数: all | api | appx | admin')
+  console.error('支持的参数: all | api | appx | admin | ops')
   console.error('用法:')
   console.error('  npm run dev:stop -- appx')
   console.error('  npm run dev:stop -- api')
@@ -722,12 +740,12 @@ async function main() {
   const { command, targetName, rest, options } = parseArgs(rawArgs)
 
   if (command === 'kill-port') {
-    const port = Number(rest[0] ?? targetName)
+    const port = Number(targetName)
     if (!Number.isInteger(port) || port <= 0) {
-      console.error('用法: node scripts/dev.mjs kill-port <port> [label]')
+      console.error('用法: node scripts/dev/dev.mjs kill-port <port> [label]')
       process.exit(2)
     }
-    const label = rest[1] || '服务'
+    const label = rest[0] || '服务'
     const target = {
       key: 'port',
       name: label,

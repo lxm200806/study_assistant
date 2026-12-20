@@ -4,9 +4,10 @@ import { setToken, token } from './api'
 import Board from './Board.vue'
 import Users from './Users.vue'
 import Classes from './Classes.vue'
+import Config from './Config.vue'
 
 const signedIn = ref(Boolean(token()))
-const page = ref<'board' | 'users' | 'classes'>('board')
+const page = ref<'board' | 'users' | 'classes' | 'config'>('board')
 const username = ref('')
 const password = ref('')
 const code = ref('')
@@ -59,6 +60,7 @@ function logout() {
         <button type="button" :class="{ on: page === 'board', ghost: page !== 'board' }" @click="page = 'board'">机器状态</button>
         <button type="button" :class="{ on: page === 'users', ghost: page !== 'users' }" @click="page = 'users'">用户</button>
         <button type="button" :class="{ on: page === 'classes', ghost: page !== 'classes' }" @click="page = 'classes'">班级</button>
+        <button type="button" :class="{ on: page === 'config', ghost: page !== 'config' }" @click="page = 'config'">配置</button>
         <button class="ghost" type="button" @click="logout">退出</button>
       </nav>
     </header>
@@ -76,7 +78,8 @@ function logout() {
 
     <Board v-else-if="page === 'board'" @logout="logout" />
     <Users v-else-if="page === 'users'" @logout="logout" />
-    <Classes v-else @logout="logout" />
+    <Classes v-else-if="page === 'classes'" @logout="logout" />
+    <Config v-else @logout="logout" />
 
   </main>
 </template>

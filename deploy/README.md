@@ -1,7 +1,7 @@
 # Docker 生产部署
 
-> 词光图鉴（约 0.5GB）不入镜像，可单独部署到极空间/NAS 或 CDN，
-> 见 [`deploy/atlas/README.md`](atlas/README.md)。
+> 词光图鉴（约 0.5GB）和音频资产不入镜像，由前端 `assetBase`（当前 COS）加载；
+> 见 [`doc/asset-loading.md`](../doc/asset-loading.md)。
 
 服务器**只需安装 Docker**，无需 Node.js / npm / git clone 后手动装依赖。
 
@@ -9,79 +9,76 @@
 
 ```bash
 # 1. 服务器只放环境文件（已有则不要覆盖）
-#    mkdir -p /home/lixm/zhiyu
-#    cp .env.prod.example /home/lixm/zhiyu/.env.prod
+#    mkdir -p /opt/zhiyuguanji
+#    cp .env.prod.example /opt/zhiyuguanji/.env.prod
 
 # 2. 开发机打网页包并发布镜像
 cli publish web --project appx
-./publish_remote.sh
+./scripts/release/publish_remote.sh
 ```
 
-浏览器访问：`http://服务器IP`（默认 80 端口）
+浏览器访问：`http://服务器IP:8088`（学员端，默认对外端口）；官网 `:8089`；客户端后台 `:5081`、运维后台 `:5082`（仅内网）。端口由服务器 `.env.prod` 的 `WEB_HTTP_PORT` / `WWW_HTTP_PORT` / `ADMIN_HTTP_PORT` / `OPS_HTTP_PORT` 控制。
 
 > `DATABASE_URL` 必须显式填写，compose 不再用 `POSTGRES_PASSWORD` 拼接连接串。
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
 > 否则 Prisma 会把连接串解析错。
 
-## 资源打包（人工上传 NAS 并解压）
+## 静态资源（图鉴 / 音频）
 
-音频/图鉴文件碎（3.4 万+ 小文件），不要直接逐个拷到 `Z:` 共享盘（SMB 小文件很慢）。只提供打包脚本：本地打成一个归档 → 手工上传 → NAS 上解压。NAS 映射盘 `Z:\static` 对应容器内 `/srv/static`（nginx `/static/...`）。
+图鉴和音频资产不进镜像、也不放在服务器上，由客户端直接按资源根地址加载：
 
-| 内容 | 打包命令 | 产物 | 解压目标 |
-|------|----------|------|----------|
-| 音频 `assets/audio/us-female` | `npm run compress:audio` | `assets/audio-<时间戳>.tar`（约 2.9GB，包内顶层 `us-female/...`） | `static/audio/`（`Z:\static\audio` / `/vol1/1000/docker/study-assets/audio`） |
-| 图鉴 `assets/atlas` | `npm run compress:atlas` | `assets/atlas-<时间戳>.tar.gz`（包内顶层 `64/128/256/512/word-to-id.json`） | `static/atlas/`（`/vol1/1000/docker/study-assets/atlas`） |
-
-```bash
-npm run compress:audio        # 打包 assets/audio 的内容 → assets/audio-<时间戳>.tar（顶层 us-female/...，无外层 audio）
-npm run compress:atlas        # 打包 assets/atlas 的内容 → assets/atlas-<时间戳>.tar.gz（顶层 64/128/256/512/word-to-id.json）
-```
-
-手工上传：复制 tar 到 `Z:\static\`（或极空间文件管理上传），在 NAS 上解压到对应原目录直接覆盖（压缩包本身不含外层 `audio/`、`atlas/` 目录）：
-
-```bash
-cd /vol1/1000/docker/study-assets
-tar -xf ../audio-<时间戳>.tar -C audio      # 覆盖 audio/us-female/...
-tar -xzf ../atlas-<时间戳>.tar.gz -C atlas  # 覆盖 atlas/...
-```
-
-用极空间文件管理解压时，选择解压到 `audio` / `atlas` 原目录，不要按压缩包名新建一层文件夹。
-
-- 音频根 `assets/audio/us-female` 内含 `word/`、`split/`、`phonemes/`、`examples/`、`examples-index/`、`word-index.json`、`manifest.json`
-- 前端访问地址 = `assetBase` + `/static/audio/us-female/...`；`AUDIO_ROOT`（`appx/config/env.ts`）与 `DEFAULT_AUDIO_SUBDIR`（`server/src/services/audio-assets.ts`）控制目录根，`/config.json` 的 `audioRoot` / 环境变量 `TTS_AUDIO_SUBDIR` 可覆盖
-- 上传后验证：`curl -I http://192.168.31.184:18090/static/audio/us-female/word/a.mp3` 应为 200；NAS 的 nginx 配置在 `Z:\static\nginx.conf`
-- 生产服务器 `config.json` 的 `assetBase` 需指向 NAS（当前 `http://192.168.31.184:18090`）
+- 前端资源根：`appx/config/env.ts` 的默认 `LAN_ASSET_BASE`（当前 COS），部署后可改服务器 `$REMOTE_DIR/config.json` 的 `assetBase` / `audioRoot` 覆盖，不必重打网页镜像。
+- 服务端回退：`/api/tts` 只读预渲染资产；设置 `TTS_ASSET_BASE_URL` 后命中返回 302 到静态根，未命中 404。`audio_assets` 卷（`/app/data/audio`）是本地资产目录。
+- 本地开发如需自建资源目录，可把 `assets/atlas`、`assets/audio` 放回仓库根，并用 `npm run appx:assets`（5174）提供；索引重建用 `npm run atlas:index`。
 
 ## 发布
 
 在开发机执行，服务器不拉代码、不编译、不访问外网拉镜像。分组发布只换这一组容器。
 
 ```bash
-./publish_appx_web.sh      # HBuilderX 打学员网页包，并发布学员网页 + 学员接口
-./publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
-./publish_admin.sh         # 客户端后台 + 管理接口
-./publish_ops.sh           # 运维后台
-./publish_www.sh           # 官网
-./publish_gateway.sh       # 入口
-./publish_data.sh          # 数据库 + Redis（很少需要）
-./publish_remote.sh        # 以上全部（首次 / 全量用这个）
+./scripts/release/publish_appx_web.sh      # HBuilderX 打学员网页包，并发布学员网页 + 学员接口
+./scripts/release/publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
+./scripts/release/publish_admin.sh         # 客户端后台 + 管理接口
+./scripts/release/publish_ops.sh           # 运维后台
+./scripts/release/publish_www.sh           # 官网
+./scripts/release/publish_gateway.sh       # 入口
+./scripts/release/publish_data.sh          # 数据库 + Redis（很少需要）
+./scripts/release/publish_remote.sh        # 以上全部（首次 / 全量用这个）
 ```
 
-第一次部署、或服务器容器全部处于停止状态时用 `./publish_remote.sh`（全量会按依赖拉起 db/redis 等）。分组脚本带 `--no-deps`，只重启点名的容器，不会启动没运行的 db/redis；如果只用分组脚本发布过，可能 API 因连不上数据库反复重启。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
-
-可用环境变量覆盖目标（发布到其他服务器同理）：
+每个脚本默认依次执行三个阶段：**打包 → 上传 → 运行**。可以用 `--stage` 只执行其中一个（例如服务器 Docker 权限修好后，只需重新运行）：
 
 ```bash
-REMOTE_HOST=192.168.31.42
-REMOTE_USER=lixm
-REMOTE_DIR=/home/lixm/zhiyu
-SSH_PORT=22
-# 例：发布学员端到另一台服务器
-REMOTE_HOST=192.168.31.99 ./publish_app.sh
+./scripts/release/publish_app.sh --stage build     # 只打包：构建镜像 → logs/zhiyu-publish.tar
+./scripts/release/publish_app.sh --stage upload    # 只上传：镜像 tar + docker-compose.prod.yml + config.json
+./scripts/release/publish_app.sh --stage deploy    # 只运行：服务器上 docker load + compose up + 健康检查
 ```
 
-- `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密（或先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<key>`）
-- 分组脚本只上传这一组的镜像，并只重启对应容器。`./publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
+同一组服务请用同一个脚本依次执行各阶段（`upload` / `deploy` 会校验 `logs/zhiyu-publish.meta` 与当前脚本的服务列表是否一致）。本地打包产物固定为 `logs/zhiyu-publish.tar`，上传后保留以便重复上传；服务器端镜像包在 `/tmp/zhiyu-publish.tar`，部署成功后才删除。`publish_appx_web.sh` 也支持 `--stage`（`upload` / `deploy` 会跳过 HBuilderX 构建）；`<脚本> --help` 可查看阶段说明。
+
+第一次部署、或服务器容器全部处于停止状态时用 `./scripts/release/publish_remote.sh`（全量会按依赖拉起 db/redis 等）。分组脚本带 `--no-deps`，只重启点名的容器，不会启动没运行的 db/redis；如果只用分组脚本发布过，可能 API 因连不上数据库反复重启。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
+
+运行发布脚本时会依次提示输入「远程主机 / SSH 用户名 / 远程目录」，直接回车使用默认值：
+
+```bash
+远程主机 [tx.muxizhiyu.cn]:
+SSH 用户名 [zhiyu]:
+远程目录 [/opt/zhiyuguanji]:
+```
+
+也可以提前用环境变量（或 `publish_appx_web.sh` 的 `--host` / `--user` / `--dir` / `--ssh-port`）指定，指定后该项不再提示：
+
+```bash
+REMOTE_HOST=tx.muxizhiyu.cn
+REMOTE_USER=zhiyu
+REMOTE_DIR=/opt/zhiyuguanji
+SSH_PORT=22
+# 例：发布学员端到另一台服务器
+REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
+```
+
+- 每次发布只建立一次 SSH 连接（上传和运行在同一条连接里完成，文件通过 tar 流传输），密码只需输入一次；脚本不保存密码，配置 SSH key 后可完全免密（或先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<key>`）
+- 分组脚本只上传这一组的镜像，并只重启对应容器。`./scripts/release/publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。
 - 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
 - 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
@@ -89,18 +86,17 @@ REMOTE_HOST=192.168.31.99 ./publish_app.sh
 
 | 容器 | 说明 |
 |------|------|
-| `prod-zhiyu-gateway` | 入口。80 端口按域名转发，本身不存放页面 |
-| `prod-zhiyu-web` | 学员 App 静态页，反代 `/api` 到学员接口。不对外映射端口 |
+| `prod-zhiyu-gateway` | 入口（按域名转发）。默认不发布宿主机端口；直接用 IP 访问返回 444，什么都不返回 |
+| `prod-zhiyu-web` | 学员端静态页，反代 `/api` 到学员接口。宿主机 `8088`（对外） |
 | `prod-zhiyu-api` | 学员接口。启动时迁移数据库并同步词书 |
 | `prod-zhiyu-admin-api` | 管理接口（同一镜像的另一个进程）。登录、用户、知豆、机器状态。不跑词书同步 |
-| `prod-zhiyu-admin-web` | 客户端后台。域名 `admin.muxizhiyu.cn`，也可走 `5280` |
-| `prod-zhiyu-ops-web` | 运维后台。域名 `ops.muxizhiyu.cn`，也可走 `5281` |
-| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。域名 `muxizhiyu.cn`、`www.muxizhiyu.cn`，也可走 `5282` |
+| `prod-zhiyu-admin-web` | 客户端后台。宿主机 `5081`（仅内网） |
+| `prod-zhiyu-ops-web` | 运维后台。宿主机 `5082`（仅内网） |
+| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（对外） |
 | `prod-zhiyu-db` | PostgreSQL 16 |
 | `prod-zhiyu-redis` | Redis |
-| `prod-zhiyu-tts` | 可选语音合成，仅 `--profile tts`，不暴露公网 |
 
-域名 `muxizhiyu.cn`：根域名和 `www` 是天津沐兮科技有限公司官网，`/zhiyu/` 是知语观己宣传页；`app` 学员 App，`admin` 客户端后台，`ops` 运维后台。用 IP 打开 80 端口时仍是学员 App；官网也可走 `http://IP:5282/`。`cdn` 图鉴在另一台机器。
+默认按 IP:端口 访问，不走 80 端口/域名转发：学员端 `8088`、官网 `8089` 对外；客户端后台 `5081`、运维后台 `5082` 仅内网。服务器防火墙/安全组对外只需放开 `8088`、`8089`，`5081`/`5082` 只对内网放开；80 端口不发布，直接用 IP 不带端口什么都进不去。入口容器仍保留按域名转发配置（`app` / `admin` / `ops` / `www`），需要域名访问时自行在 compose 的 gateway 服务加回 `ports` 并完成 DNS/备案。`cdn` 图鉴在另一台机器。
 
 ### 测试 / 线上两套环境
 
@@ -108,23 +104,23 @@ REMOTE_HOST=192.168.31.99 ./publish_app.sh
 |---|---|---|
 | Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
 | Compose project | `zhiyu_test` | `zhiyu_prod` |
-| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis,tts}` |
+| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
-| 其他端口 | API `3005`、H5 `5173`（宿主机进程） | 入口 `80`（`HTTP_PORT`）；后台 `5280`/`5281`，官网 `5282`；API `3004`、Redis `6379` 仅内网 |
+| 其他端口 | API `3005`、APPX Web `8088`、管理后台 `5081`、运维后台 `5082`（宿主机进程） | 学员端 `8088`、官网 `8089`（对外，默认值）；后台 `5081`/`5082`（仅内网）；API `3004`、Redis `6379` 仅内网 |
 | 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data` 等 |
-| 启动入口 | `node scripts/dev.mjs start all` / `scripts/start-db.sh` | 开发机 `./publish_remote.sh` |
+| 启动入口 | `node scripts/dev/dev.mjs start all` / `scripts/db/start-db.sh` | 开发机 `./scripts/release/publish_remote.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
 - 线上 volume 用 `name:` 固定为 zhiyu_*；测试环境 volume 自动带 `zhiyu_test_` 前缀
 - 线上容器名使用 `prod-` 前缀。数据卷名称固定，换发布方式不会清空数据库。
 - 两套 YAML 现在使用不同的 project/network/volume，端口也不重叠，可以在同一台机器并存
-- 测试环境不需要 Docker API/Web，API/H5 仍由 `scripts/dev.mjs` 在宿主机启动
+- 测试环境不需要 Docker API/Web，API 和 APPX Web 仍由 `scripts/dev/dev.mjs` 在宿主机启动
 
 ## 常用命令
 
 ```bash
 # 测试/本地
-node scripts/dev.mjs start all
+node scripts/dev/dev.mjs start all
 docker compose -f docker-compose.test.yml up -d postgres
 
 # 线上日志
@@ -140,32 +136,14 @@ docker compose -f docker-compose.prod.yml down
 docker compose -f docker-compose.prod.yml down -v
 ```
 
-### 可选：本地 TTS sidecar
-
-```bash
-# CPU / Kokoro
-docker compose -f docker-compose.prod.yml --env-file .env.prod \
-  --profile tts up -d --build
-
-# GPU / Qwen3（需要 NVIDIA 驱动 + nvidia-container-toolkit）
-docker compose -f docker-compose.prod.yml -f docker-compose.tts-gpu.yml \
-  --env-file .env.prod --profile tts up -d --build
-```
-
-启用时在 `.env.prod` 设置 `TTS_PROVIDER=local`、`TTS_SERVICE_URL=http://tts:8020`，
-并在 API 容器重启后生效。模型缓存使用 `tts_models` volume（容器内 `/models`）。
-CI 只发布 api/web 镜像，TTS 镜像由 `--build` 在服务器本地构建；不要给 tts 服务加
-`ports`，它只需要在 `internal` 网络内被 API 访问。详见 [doc/tts-local.md](../doc/tts-local.md)。
-
 ## HTTPS
 
-生产环境语音功能（麦克风）需要 HTTPS。API 容器不映射宿主机端口，外部经
-`prod-zhiyu-gateway` 按域名进入。证书加在入口容器上，不要加到学员网页容器。
-可在宿主机 Nginx/Caddy 前再加一层，或使用 certbot：
+生产环境语音功能（麦克风）需要 HTTPS。API 容器不映射宿主机端口；默认学员端在 `8088`、官网在 `8089`。
+需要 HTTPS/域名时，推荐在宿主机用 Nginx/Caddy 终止 TLS 再反代到 `127.0.0.1:8088`（学员端）等端口，
+不要把证书加进学员网页容器。例如使用 certbot：
 
 ```bash
-# 示例：宿主机 certbot + 反代到 8080，把 docker-compose 里 HTTP_PORT 改为 8080
-sudo certbot --nginx -d your-domain.com
+sudo certbot --nginx -d app.muxizhiyu.cn
 ```
 
 Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础安全头；
@@ -177,13 +155,13 @@ Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础�
 
 ```bash
 cli publish web --project appx
-./publish_remote.sh
+./scripts/release/publish_remote.sh
 ```
 
 ## GitHub Actions 自动构建镜像（可选）
 
 推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
-开发机先 `cli publish web --project appx`。只更新学员端用 `./publish_app.sh`；全部容器用 `./publish_remote.sh`。
+开发机先 `cli publish web --project appx`。只更新学员端用 `./scripts/release/publish_app.sh`；全部容器用 `./scripts/release/publish_remote.sh`。
 
 服务器拉取预构建镜像（无需本地 build）：
 

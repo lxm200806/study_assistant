@@ -4,8 +4,8 @@
   "description": "知语服务端",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node ../scripts/dev.mjs start api --foreground --no-db --no-migrate",
-    "db:migrate": "node ../scripts/dev.mjs migrate",
+    "dev": "node ../scripts/dev/dev.mjs start api --foreground --no-db --no-migrate",
+    "db:migrate": "node ../scripts/dev/dev.mjs migrate",
     "db:studio": "node ./node_modules/prisma/build/index.js studio",
     "build": "node ./node_modules/typescript/bin/tsc",
     "start": "node dist/server.js",

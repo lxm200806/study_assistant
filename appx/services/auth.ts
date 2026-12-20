@@ -35,8 +35,11 @@ export const authAPI = {
     return requestDirect('/auth/sms/send', 'POST', { phone })
   },
 
-  register(username: string, password: string, phone: string, code: string): Promise<TokenResponse> {
-    return requestDirect<TokenResponse>('/auth/register', 'POST', { username, password, phone, code })
+  register(username: string, password: string, phone?: string, code?: string): Promise<TokenResponse> {
+    const body: Record<string, string> = { username, password }
+    if (phone != null && phone.length > 0) body.phone = phone
+    if (code != null && code.length > 0) body.code = code
+    return requestDirect<TokenResponse>('/auth/register', 'POST', body)
   },
 
   profile(): Promise<ApiResponse<AuthUser>> {

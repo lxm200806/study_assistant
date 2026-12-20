@@ -11,6 +11,7 @@ import {
   completeSessionBodySchema,
   credentialsBodySchema,
   practiceBodySchema,
+  registerBodySchema,
   typingAnswerBodySchema,
   typingQueueQuerySchema
 } from './schemas'
@@ -19,6 +20,20 @@ describe('validation schemas', () => {
   it('rejects missing credentials', () => {
     expect(credentialsBodySchema.safeParse({ username: 'a' }).success).toBe(false)
     expect(credentialsBodySchema.safeParse({ username: 'a', password: 'b' }).success).toBe(true)
+  })
+
+  it('treats phone verification as optional on register, but requires code when phone is present', () => {
+    expect(registerBodySchema.safeParse({ username: 'a', password: '12345678' }).success).toBe(true)
+    expect(
+      registerBodySchema.safeParse({ username: 'a', password: '12345678', phone: '13800138000', code: '123456' })
+        .success
+    ).toBe(true)
+    expect(
+      registerBodySchema.safeParse({ username: 'a', password: '12345678', phone: '13800138000' }).success
+    ).toBe(false)
+    expect(registerBodySchema.safeParse({ username: 'a', password: '12345678', phone: '12345', code: '123456' }).success).toBe(
+      false
+    )
   })
 
   it('applies book session defaults and rejects unknown modes', () => {
@@ -81,12 +96,26 @@ describe('validation schemas', () => {
     ).toBe(true)
     expect(
       adminSettingsPutBodySchema.safeParse({
-        classVipCodePrices: { month: 990, year: 9900 }
+        classVipCodePackages: {
+          month: [{ quantity: 10, priceCents: 8900 }],
+          year: [{ quantity: 10, priceCents: 89900 }]
+        }
       }).success
     ).toBe(true)
     expect(
       adminSettingsPutBodySchema.safeParse({
-        classVipCodePrices: { month: 0, year: 9900 }
+        classVipCodePackages: {
+          month: [{ quantity: 1, priceCents: 990 }],
+          year: [{ quantity: 10, priceCents: 89900 }]
+        }
+      }).success
+    ).toBe(false)
+    expect(
+      adminSettingsPutBodySchema.safeParse({
+        classVipCodePackages: {
+          month: [{ quantity: 10, priceCents: 0 }],
+          year: [{ quantity: 10, priceCents: 89900 }]
+        }
       }).success
     ).toBe(false)
     expect(adminSettingsPutBodySchema.safeParse({}).success).toBe(false)

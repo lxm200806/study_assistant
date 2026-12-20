@@ -10,7 +10,7 @@ export default defineConfig({
   retries: 0,
   reporter: 'list',
   use: {
-    baseURL: 'http://127.0.0.1:5273',
+    baseURL: 'http://127.0.0.1:8088',
     channel: process.platform === 'win32' ? 'msedge' : undefined,
     viewport: { width: 390, height: 844 },
     isMobile: true,
@@ -19,8 +19,8 @@ export default defineConfig({
     screenshot: 'only-on-failure'
   },
   webServer: {
-    command: 'node scripts/appx-hx.mjs launch web --project appx',
-    url: 'http://127.0.0.1:5273',
+    command: 'node scripts/dev/appx-hx.mjs launch web --project appx',
+    url: 'http://127.0.0.1:8088',
     reuseExistingServer: true,
     timeout: 180_000
   }

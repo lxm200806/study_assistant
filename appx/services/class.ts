@@ -59,6 +59,23 @@ export interface ClassCapacityOrder {
   paidAt: string | null
 }
 
+export interface ClassCapacityCode {
+  id: string
+  code: string
+  groupId: string
+  members: number
+  status: string
+  createdAt: string
+  redeemedAt: string | null
+}
+
+export interface ClassCapacityRedeemResult {
+  groupId: string
+  code: string
+  members: number
+  capacity: number
+}
+
 export interface ClassVipCodeOrder {
   id: string
   planCode: string
@@ -76,12 +93,14 @@ export interface OwnedClassGroupData {
   members: ClassMemberView[]
   codes: ClassVipCodeView[]
   capacityOrders: ClassCapacityOrder[]
+  capacityCodes: ClassCapacityCode[]
   vipCodeOrders: ClassVipCodeOrder[]
   purchasedCapacityMembers: number[]
 }
 
 export interface ClassVipCodePackage {
   type: 'month' | 'year'
+  quantity: number
   code: string
   name: string
   description: string
@@ -157,5 +176,12 @@ export const classAPI = {
 
   redeem(code: string): Promise<ApiResponse<ClassRedeemResult>> {
     return request<ClassRedeemResult>('/class/vip-codes/redeem', 'POST', { code })
+  },
+
+  redeemCapacityCode(groupId: string, code: string): Promise<ApiResponse<ClassCapacityRedeemResult>> {
+    return request<ClassCapacityRedeemResult>('/class/capacity-codes/redeem', 'POST', {
+      groupId,
+      code
+    })
   }
 }

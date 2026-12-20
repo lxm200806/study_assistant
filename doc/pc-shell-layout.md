@@ -13,21 +13,21 @@
 
 | 现象 | 常见原因 | 正确处理 |
 |------|----------|----------|
-| 浏览器连不上 `localhost:5273` | 前端 **进程挂了**（与布局代码无关） | `npm run dev:restart -- appx`，再 `curl` 看是否 200 |
-| 页面白屏 / 报错，但 5273 能通 | 某页 JS/模板错误 | 看浏览器控制台 / `logs/appx.log`，**回滚该页**，别乱改壳层 |
+| 浏览器连不上 `localhost:8088` | 前端 **进程挂了**（与布局代码无关） | `npm run dev:restart -- appx`，再 `curl` 看是否 200 |
+| 页面白屏 / 报错，但 8088 能通 | 某页 JS/模板错误 | 看浏览器控制台 / `logs/appx.log`，**回滚该页**，别乱改壳层 |
 | 左右一起滚、背景不统一 | 壳层被改坏 | 只查 `App.vue` 的 `pc-shell` 与 `pc-theme`，别改业务页 |
 
 自检命令：
 
 ```bash
-curl.exe -s -o NUL -w "appx=%{http_code}\n" http://127.0.0.1:5273/
+curl.exe -s -o NUL -w "appx=%{http_code}\n" http://127.0.0.1:8088/
 curl -s -o /dev/null -w "api=%{http_code}\n" http://127.0.0.1:3005/api/books
 ```
 
 - `h5=200` → 服务是好的，刷新浏览器即可  
 - `h5=000` → **先重启前端**，不要当成「布局改坏了」去大改代码  
 
-访问地址：**http://localhost:5273/**（API 由 HBuilderX 代理到 3005，不要直接当页面开 3005）
+访问地址：**http://localhost:8088/**（API 由 HBuilderX 代理到 3005，不要直接当页面开 3005）
 
 ---
 
@@ -96,7 +96,7 @@ html.pc-shell
 | 改动 | 要不要 `npm run dev:restart -- web` |
 |------|------------------------------|
 | 普通 `.vue` / `.ts`（含主题页、词书页） | **否**，HMR / 刷新即可 |
-| `appx/pages.json`、`appx/manifest.json`、依赖 | **是**，重启后必须 `curl` 5273=200 |
+| `appx/pages.json`、`appx/manifest.json`、依赖 | **是**，重启后必须 `curl` 8088=200 |
 | 只改文档 / `.cursor/rules` | 否 |
 
 Agent：**不要**为 scoped 样式或主题色反复杀端口重启；重启后若进程又没了，用本仓库的 `npm run dev:restart -- web`（独立进程组，避免会话结束带走前端），再验证，而不是继续改布局代码。

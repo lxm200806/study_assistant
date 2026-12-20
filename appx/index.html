@@ -9,8 +9,40 @@
 				'<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' +
 				(coverSupport ? ', viewport-fit=cover' : '') + '" />')
 		</script>
-		<link rel="icon" href="data:," />
-		<title></title>
+		<meta name="application-name" content="知语观己" />
+		<meta name="apple-mobile-web-app-title" content="知语观己" />
+		<meta name="description" content="知语观己，科学背单词，看见你的记忆曲线。" />
+		<link rel="icon" type="image/png" href="/static/logo.png" />
+		<title>知语观己</title>
+		<script>
+			// H5 页面标题统一带产品名：uni-app x 会把 document.title 设成 pages.json 里的页面标题（如「登录」），
+			// 这里拦截 title 写入，统一变成「页面标题 - 知语观己」，让浏览器标签、书签、保存网页的默认名字都带产品名。
+			// 小程序 / App 不加载这个 index.html，标题不受影响。
+			;(function () {
+				var BRAND = '知语观己'
+				var desc = null
+				var proto = document
+				while (proto && !desc) {
+					desc = Object.getOwnPropertyDescriptor(proto, 'title')
+					proto = Object.getPrototypeOf(proto)
+				}
+				if (!desc || typeof desc.get !== 'function' || typeof desc.set !== 'function') return
+				Object.defineProperty(document, 'title', {
+					configurable: true,
+					enumerable: desc.enumerable,
+					get: function () {
+						return desc.get.call(this)
+					},
+					set: function (value) {
+						var text = value == null ? '' : String(value)
+						if (text.length === 0) text = BRAND
+						else if (text.indexOf(BRAND) === -1) text = text + ' - ' + BRAND
+						desc.set.call(this, text)
+					}
+				})
+				document.title = BRAND
+			})()
+		</script>
 		<!--preload-links-->
 		<!--app-context-->
 	</head>

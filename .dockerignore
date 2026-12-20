@@ -25,7 +25,7 @@ logs
 *.log
 *.pid
 
-# 词光图鉴（约 0.5GB）与音频资产（约 2GB）走 CDN/NAS，不进镜像、不传构建上下文
+# 词光图鉴（约 0.5GB）与音频资产（约 2GB）走 CDN/OSS，不进镜像、不传构建上下文
 assets/atlas
 assets/audio
 assets/audio_new
@@ -39,8 +39,7 @@ server/data/runtime/english/passages/*.local.json
 # 旧本地音频库（生产走 audio_assets 卷，源在 assets/audio）
 server/data/audio/
 
-# Python TTS sidecar is built from its own ./tts-service context
-tts-service
+# Python caches
 **/__pycache__
 *.py[cod]
 

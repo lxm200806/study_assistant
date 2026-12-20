@@ -13,7 +13,7 @@ import { ENGLISH_BUILD, ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../../src/dat
 
 const ROOT = path.resolve(__dirname, '../..')
 const MD_ROOT = path.join(ENGLISH_DOWNLOADS, 'kb', 'md')
-const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
+const UNITS_DIR = path.join(ENGLISH_RUNTIME, 'units')
 const PASSAGES_DIR = path.join(ENGLISH_RUNTIME, 'passages')
 const GLOSSES_DIR = path.join(ENGLISH_BUILD, 'sources', 'pep')
 const PRIMARY_DIR = path.join(ROOT, '../src/data/primary')

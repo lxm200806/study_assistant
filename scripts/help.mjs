@@ -21,22 +21,23 @@ const ACTIVE = 'active'
 
 const CATALOG = [
   {
-    title: '日常开发（API + APPX Web）',
+    title: '日常开发（API + APPX Web + 管理后台 + 运维后台）',
     entries: [
-      ['dev', '一键启动：DB 检查 + Prisma + API 3005 + APPX Web 5273 + 管理后台 5280', ACTIVE],
-      ['dev:status', '查看数据库、API、APPX Web、图鉴资源、管理后台状态', ACTIVE],
+      ['dev', '一键启动：DB 检查 + Prisma + API 3005 + APPX Web 8088 + 管理后台 5081 + 运维后台 5082', ACTIVE],
+      ['dev:status', '查看数据库、API、APPX Web、图鉴资源、管理后台、运维后台状态', ACTIVE],
       ['dev:api', '只启动后端 API（前台）', ACTIVE],
       ['dev:appx', '只启动 APPX Web（前台，走 dev.mjs 管理）', ACTIVE],
-      ['dev:admin', '启动后台管理网页（5280，代理到 API 3005）', ACTIVE],
+      ['dev:admin', '启动后台管理网页（5081，代理到 API 3005）', ACTIVE],
+      ['dev:ops', '启动运维后台网页（5082，代理到 API 3005）', ACTIVE],
       ['build:admin', '构建客户端后台静态页（admin/dist，供发布镜像）', ACTIVE],
-      ['dev:stop', '停止指定目标；必须显式写 appx/api/admin/all，例如 npm run dev:stop -- appx', ACTIVE],
-      ['dev:restart', '重启指定目标；必须显式写 appx/api/admin/all，例如 npm run dev:restart -- appx', ACTIVE]
+      ['dev:stop', '停止指定目标；必须显式写 appx/api/admin/ops/all，例如 npm run dev:stop -- appx', ACTIVE],
+      ['dev:restart', '重启指定目标；必须显式写 appx/api/admin/ops/all，例如 npm run dev:restart -- appx', ACTIVE]
     ]
   },
   {
     title: 'APPX（uni-app x / HBuilderX）',
     entries: [
-      ['appx:web', 'HBuilderX 启动 APPX Web 开发服务器（5273）', ACTIVE],
+      ['appx:web', 'HBuilderX 启动 APPX Web 开发服务器（8088）', ACTIVE],
       ['appx:compile:web', '编译校验 APPX Web', ACTIVE],
       ['appx:compile:mp-weixin', '编译 APPX 微信小程序', ACTIVE],
       ['appx:test', 'APPX 单元测试', ACTIVE],
@@ -56,16 +57,9 @@ const CATALOG = [
     ]
   },
   {
-    title: '音频 / TTS / 静态资源',
+    title: '音频 / 静态资源',
     entries: [
-      ['tts:menu', '本地 TTS 工具箱菜单', ACTIVE],
-      ['tts:server', '启动本地 TTS sidecar（可选）', ACTIVE],
-      ['tts:server:status', '查看 TTS sidecar 状态', ACTIVE],
-      ['tts:server:stop', '停止 TTS sidecar', ACTIVE],
-      ['publish:audio', '校验并发布预渲染音频资产', ACTIVE],
-      ['atlas:index', '重建图鉴索引', ACTIVE],
-      ['compress:atlas', '压缩图鉴资源', ACTIVE],
-      ['compress:audio', '压缩音频资源', ACTIVE]
+      ['atlas:index', '重建图鉴索引', ACTIVE]
     ]
   },
   {
@@ -117,9 +111,9 @@ function print() {
   }
 
   console.log('底层进程管理器（需要更精细控制时使用）')
-  console.log('  node scripts/dev.mjs start|stop|restart|status [all|api|appx]')
-  console.log('  node scripts/dev.mjs migrate           # prisma generate + migrate deploy')
-  console.log('  node scripts/dev.mjs kill-port <端口> [名称]')
+  console.log('  node scripts/dev/dev.mjs start|stop|restart|status [all|api|appx|admin|ops]')
+  console.log('  node scripts/dev/dev.mjs migrate           # prisma generate + migrate deploy')
+  console.log('  node scripts/dev/dev.mjs kill-port <端口> [名称]')
   console.log('')
   console.log('维护：新增或删除 npm script 后，同步更新 scripts/help.mjs 并运行 npm run help:check。')
 }

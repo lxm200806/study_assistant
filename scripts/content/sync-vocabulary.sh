@@ -1,8 +1,9 @@
 #!/bin/bash
 # 将词库 JSON 同步到 PostgreSQL
 set -e
-cd "$(dirname "$0")/.."
-source ./scripts/node-env.sh
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR/../.."
+source "$SCRIPT_DIR/../db/node-env.sh"
 
 echo "📚 同步词库到数据库..."
 cd server

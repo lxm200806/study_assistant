@@ -21,8 +21,10 @@ import {
   searchAdminUsersHandler
 } from '../controllers/admin-users.controller'
 import {
+  createClassCapacityCodeHandler,
   getAdminSettingsHandler,
   getClassGroupAdminHandler,
+  listClassCapacityCodesHandler,
   listClassGroupsHandler,
   patchClassGroupAdminHandler,
   putAdminSettingsHandler
@@ -31,6 +33,7 @@ import { validateBody, validateParams, validateQuery } from '../validation/valid
 import {
   adminAccountQuerySchema,
   adminAuditQuerySchema,
+  adminClassCapacityCodeCreateBodySchema,
   adminClassPatchBodySchema,
   adminGrantCreditsBodySchema,
   adminGrantEntitlementBodySchema,
@@ -71,6 +74,12 @@ router.patch(
   validateParams(idParamsSchema),
   validateBody(adminClassPatchBodySchema),
   patchClassGroupAdminHandler
+)
+router.get('/class-capacity-codes', listClassCapacityCodesHandler)
+router.post(
+  '/class-capacity-codes',
+  validateBody(adminClassCapacityCodeCreateBodySchema),
+  createClassCapacityCodeHandler
 )
 
 router.get('/vocabulary/missing/summary', getMissingSummaryHandler)

@@ -3,7 +3,7 @@
  * 轻量 HTTP 压测（无第三方依赖，keep-alive 连接池）。
  *
  * 用法：
- *   node scripts/bench-http.mjs --url http://127.0.0.1:3005/api/auth/sessions \
+ *   node scripts/dev/bench-http.mjs --url http://127.0.0.1:3005/api/auth/sessions \
  *     --token "$TOKEN" --duration 10 --concurrency 100
  *
  * 输出：总请求数、RPS、错误数、p50/p95/p99 延迟。

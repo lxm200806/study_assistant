@@ -48,7 +48,7 @@
             <text class="chevron">›</text>
           </view>
           <text class="item-meta">邀请码 {{ group.inviteCode }} · 成员 {{ group.memberCount }} / {{ group.capacity }}</text>
-          <text class="item-meta">VIP 激活码 月卡 {{ group.vipMonthQuota }} · 年卡 {{ group.vipYearQuota }}</text>
+          <text class="item-meta">班级VIP激活码额度 月卡 {{ group.vipMonthQuota }} · 年卡 {{ group.vipYearQuota }}</text>
         </view>
         <view class="create-box">
           <input class="field" v-model="groupName" placeholder="新班级名称" maxlength="30" />

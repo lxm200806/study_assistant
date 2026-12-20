@@ -1,9 +1,9 @@
 #!/bin/bash
 # 在 WSL 中安装并配置原生 PostgreSQL（无需 Docker）
-# 用法: ./scripts/setup-postgres-wsl.sh
+# 用法: ./scripts/db/setup-postgres-wsl.sh
 
 set -e
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 
 PG_USER="study"
 PG_PASSWORD="study123"
@@ -29,4 +29,4 @@ echo ""
 echo "✅ PostgreSQL 安装完成"
 echo "   连接: postgresql://${PG_USER}:${PG_PASSWORD}@localhost:5432/${PG_DB}"
 echo ""
-echo "下一步: ./scripts/db-migrate.sh && npm run dev:api"
+echo "下一步: ./scripts/db/db-migrate.sh && npm run dev:api"

@@ -3,7 +3,7 @@ import { invalidatePermissionCache } from '../entitlements/entitlement.service'
 import {
   CLASS_CAPACITY_PLAN_PREFIX,
   CLASS_VIP_CODE_DAYS,
-  CLASS_VIP_CODE_PLAN_CODES,
+  CLASS_VIP_CODE_PLAN_PREFIX,
   classVipCodeTypeFromPlan,
   parseClassCapacityMembers,
   type ClassVipCodeType
@@ -91,20 +91,30 @@ export interface ClassVipCodeOrderView {
   paidAt: Date | null
 }
 
+export interface ClassCapacityCodeView {
+  id: string
+  code: string
+  groupId: string
+  members: number
+  status: string
+  createdAt: Date
+  redeemedAt: Date | null
+}
+
 export interface OwnedClassGroupData {
   group: ClassGroupSummary
   ownerEnabled: boolean
   members: ClassMemberView[]
   codes: ClassVipCodeView[]
   capacityOrders: ClassCapacityOrderView[]
+  capacityCodes: ClassCapacityCodeView[]
   vipCodeOrders: ClassVipCodeOrderView[]
   purchasedCapacityMembers: number[]
 }
 
 export async function listClassVipCodeOrders(groupId: string): Promise<ClassVipCodeOrderView[]> {
-  const codes = Object.values(CLASS_VIP_CODE_PLAN_CODES)
   const orders = await prisma.paymentOrder.findMany({
-    where: { classGroupId: groupId, planCode: { in: codes } },
+    where: { classGroupId: groupId, planCode: { startsWith: CLASS_VIP_CODE_PLAN_PREFIX } },
     orderBy: { createdAt: 'desc' },
     take: 20,
     select: {
@@ -354,7 +364,7 @@ export async function getOwnedClassGroup(
   if (!group) throw new Error('GROUP_NOT_FOUND')
   if (group.ownerId !== ownerId) throw new Error('GROUP_FORBIDDEN')
 
-  const [owner, members, codes, capacityOrders, vipCodeOrders, purchasedCapacityMembers] =
+  const [owner, members, codes, capacityOrders, capacityCodes, vipCodeOrders, purchasedCapacityMembers] =
     await Promise.all([
       prisma.user.findUnique({
         where: { id: ownerId },
@@ -373,6 +383,10 @@ export async function getOwnedClassGroup(
         }
       }),
       listClassCapacityOrders(groupId),
+      prisma.classCapacityCode.findMany({
+        where: { groupId },
+        orderBy: { createdAt: 'desc' }
+      }),
       listClassVipCodeOrders(groupId),
       listPurchasedCapacityMembers(groupId)
     ])
@@ -400,8 +414,55 @@ export async function getOwnedClassGroup(
       redeemedAt: code.redeemedAt
     })),
     capacityOrders,
+    capacityCodes: capacityCodes.map(row => ({
+      id: row.id,
+      code: row.code,
+      groupId: row.groupId,
+      members: row.members,
+      status: row.status,
+      createdAt: row.createdAt,
+      redeemedAt: row.redeemedAt
+    })),
     vipCodeOrders,
     purchasedCapacityMembers
+  }
+}
+
+/** 群主输入后台发放的班级扩容码：绑定班级校验通过后增加容量，并记录兑换人/时间。 */
+export async function redeemClassCapacityCode(ownerId: string, groupId: string, rawCode: string) {
+  const group = await prisma.classGroup.findUnique({
+    where: { id: groupId },
+    select: { id: true, ownerId: true }
+  })
+  if (!group) throw new Error('GROUP_NOT_FOUND')
+  if (group.ownerId !== ownerId) throw new Error('GROUP_FORBIDDEN')
+
+  const code = normalizeClassCode(rawCode)
+  if (code.length === 0) throw new Error('CAPACITY_CODE_INVALID')
+  const row = await prisma.classCapacityCode.findUnique({ where: { code } })
+  if (!row) throw new Error('CAPACITY_CODE_INVALID')
+  if (row.status === 'redeemed') throw new Error('CAPACITY_CODE_USED')
+  if (row.status !== 'unused') throw new Error('CAPACITY_CODE_INVALID')
+  if (row.groupId !== groupId) throw new Error('CAPACITY_CODE_GROUP_MISMATCH')
+
+  const now = new Date()
+  const updated = await prisma.$transaction(async tx => {
+    const marked = await tx.classCapacityCode.updateMany({
+      where: { id: row.id, status: 'unused' },
+      data: { status: 'redeemed', redeemedBy: ownerId, redeemedAt: now }
+    })
+    if (marked.count !== 1) throw new Error('CAPACITY_CODE_USED')
+    return tx.classGroup.update({
+      where: { id: groupId },
+      data: { capacity: { increment: row.members } },
+      select: { capacity: true }
+    })
+  })
+  return {
+    groupId,
+    code: row.code,
+    members: row.members,
+    capacity: updated.capacity
   }
 }
 

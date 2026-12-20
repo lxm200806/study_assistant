@@ -1,5 +1,6 @@
 import prisma from '../prisma/client'
-import { isVipActive } from './class-logic'
+import { generateClassCode, isVipActive } from './class-logic'
+import { isClassCapacityTier } from './class-packages'
 import { listClassCapacityOrders, listClassVipCodeOrders } from './class.service'
 
 export interface AdminClassGroupRow {
@@ -15,6 +16,97 @@ export interface AdminClassGroupRow {
   ownerDisplayName: string
   ownerEnabled: boolean
   createdAt: Date
+}
+
+export interface AdminClassCapacityCodeRow {
+  id: string
+  code: string
+  groupId: string
+  groupName: string
+  ownerUsername: string
+  members: number
+  status: string
+  createdBy: string
+  createdByName: string
+  createdAt: Date
+  redeemedBy: string | null
+  redeemedByName: string | null
+  redeemedAt: Date | null
+}
+
+/** 后台生成班级扩容码：只能选已配置的扩容档位，必须绑定班级，并写入记录。 */
+export async function createClassCapacityCode(adminId: string, groupId: string, members: number) {
+  if (!isClassCapacityTier(members)) throw new Error('INVALID_CAPACITY_TIER')
+  const group = await prisma.classGroup.findUnique({ where: { id: groupId }, select: { id: true } })
+  if (!group) throw new Error('GROUP_NOT_FOUND')
+
+  let code = ''
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const candidate = generateClassCode(10)
+    const exists = await prisma.classCapacityCode.findUnique({
+      where: { code: candidate },
+      select: { id: true }
+    })
+    if (!exists) {
+      code = candidate
+      break
+    }
+  }
+  if (code.length === 0) throw new Error('CODE_GENERATION_FAILED')
+
+  const created = await prisma.classCapacityCode.create({
+    data: { code, groupId, members, createdBy: adminId }
+  })
+  return {
+    id: created.id,
+    code: created.code,
+    groupId: created.groupId,
+    members: created.members,
+    status: created.status,
+    createdBy: created.createdBy,
+    createdAt: created.createdAt,
+    redeemedBy: created.redeemedBy,
+    redeemedAt: created.redeemedAt
+  }
+}
+
+/** 后台扩容码记录（最近 100 条），含班级/群主/生成人/兑换人用户名。 */
+export async function listClassCapacityCodes(take = 100): Promise<AdminClassCapacityCodeRow[]> {
+  const rows = await prisma.classCapacityCode.findMany({
+    orderBy: { createdAt: 'desc' },
+    take,
+    include: {
+      group: { include: { owner: { select: { username: true } } } }
+    }
+  })
+  const userIds = [
+    ...new Set(
+      rows.flatMap(row => [row.createdBy, row.redeemedBy]).filter((value): value is string => !!value)
+    )
+  ]
+  const users =
+    userIds.length > 0
+      ? await prisma.user.findMany({
+          where: { id: { in: userIds } },
+          select: { id: true, username: true }
+        })
+      : []
+  const names = new Map(users.map(user => [user.id, user.username]))
+  return rows.map(row => ({
+    id: row.id,
+    code: row.code,
+    groupId: row.groupId,
+    groupName: row.group.name,
+    ownerUsername: row.group.owner.username,
+    members: row.members,
+    status: row.status,
+    createdBy: row.createdBy,
+    createdByName: names.get(row.createdBy) || row.createdBy,
+    createdAt: row.createdAt,
+    redeemedBy: row.redeemedBy,
+    redeemedByName: row.redeemedBy ? names.get(row.redeemedBy) || row.redeemedBy : null,
+    redeemedAt: row.redeemedAt
+  }))
 }
 
 async function activeMemberCounts(groupIds: string[]): Promise<Map<string, number>> {
@@ -77,7 +169,7 @@ export async function getClassGroupAdmin(id: string) {
     }
   })
   if (!group) throw new Error('GROUP_NOT_FOUND')
-  const [members, codes, capacityOrders, vipCodeOrders] = await Promise.all([
+  const [members, codes, capacityOrders, capacityCodes, vipCodeOrders] = await Promise.all([
     prisma.classMember.findMany({
       where: { groupId: id, removedAt: null },
       orderBy: { joinedAt: 'asc' },
@@ -89,6 +181,10 @@ export async function getClassGroupAdmin(id: string) {
       include: { member: { include: { account: { select: { username: true } } } } }
     }),
     listClassCapacityOrders(id),
+    prisma.classCapacityCode.findMany({
+      where: { groupId: id },
+      orderBy: { createdAt: 'desc' }
+    }),
     listClassVipCodeOrders(id)
   ])
   const now = new Date()
@@ -128,6 +224,17 @@ export async function getClassGroupAdmin(id: string) {
       redeemedAt: code.redeemedAt
     })),
     capacityOrders,
+    capacityCodes: capacityCodes.map(row => ({
+      id: row.id,
+      code: row.code,
+      groupId: row.groupId,
+      members: row.members,
+      status: row.status,
+      createdBy: row.createdBy,
+      createdAt: row.createdAt,
+      redeemedBy: row.redeemedBy,
+      redeemedAt: row.redeemedAt
+    })),
     vipCodeOrders,
     createdAt: group.createdAt
   }

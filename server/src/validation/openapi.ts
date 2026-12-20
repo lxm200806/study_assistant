@@ -6,6 +6,7 @@ import {
 import { z } from 'zod'
 import {
   adminAuditQuerySchema,
+  adminClassCapacityCodeCreateBodySchema,
   adminClassPatchBodySchema,
   adminMissingWordsQuerySchema,
   adminSettingsPutBodySchema,
@@ -18,6 +19,7 @@ import {
   bookPreferencesBodySchema,
   bookSessionQuerySchema,
   bookUnitParamsSchema,
+  classCapacityCodeRedeemBodySchema,
   classGroupMemberParamsSchema,
   classGroupParamsSchema,
   classJoinBodySchema,
@@ -182,6 +184,14 @@ const classVipCodeCreateBody = registry.register(
 const classVipCodeRedeemBody = registry.register(
   'ClassVipCodeRedeemBody',
   classVipCodeRedeemBodySchema
+)
+const classCapacityCodeRedeemBody = registry.register(
+  'ClassCapacityCodeRedeemBody',
+  classCapacityCodeRedeemBodySchema
+)
+const adminClassCapacityCodeCreateBody = registry.register(
+  'AdminClassCapacityCodeCreateBody',
+  adminClassCapacityCodeCreateBodySchema
 )
 const adminSettingsPutBody = registry.register('AdminSettingsPutBody', adminSettingsPutBodySchema)
 const adminClassPatchBody = registry.register('AdminClassPatchBody', adminClassPatchBodySchema)
@@ -1641,6 +1651,16 @@ registry.registerPath({
 })
 
 registry.registerPath({
+  method: 'post',
+  path: '/api/class/capacity-codes/redeem',
+  tags: ['class'],
+  summary: '兑换班级扩容码（后台生成并绑定班级）',
+  security: [{ bearerAuth: [] }],
+  request: { body: { content: { 'application/json': { schema: classCapacityCodeRedeemBody } } } },
+  responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
   method: 'get',
   path: '/api/admin/settings',
   tags: ['admin'],
@@ -1690,6 +1710,27 @@ registry.registerPath({
     body: { content: { 'application/json': { schema: adminClassPatchBody } } }
   },
   responses: { 200: success(anyDataResponse), 400: badRequest }
+})
+
+registry.registerPath({
+  method: 'get',
+  path: '/api/admin/class-capacity-codes',
+  tags: ['admin'],
+  summary: '后台班级扩容码记录列表',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(anyDataResponse) }
+})
+
+registry.registerPath({
+  method: 'post',
+  path: '/api/admin/class-capacity-codes',
+  tags: ['admin'],
+  summary: '后台生成班级扩容码（绑定班级，档位与扩容套餐一致）',
+  security: [{ bearerAuth: [] }],
+  request: {
+    body: { content: { 'application/json': { schema: adminClassCapacityCodeCreateBody } } }
+  },
+  responses: { 201: success(anyDataResponse), 400: badRequest }
 })
 
 const generator = new OpenApiGeneratorV3(registry.definitions)

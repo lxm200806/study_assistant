@@ -6,7 +6,7 @@ import { lesson1Cues, ZHIYU_A1_LESSON_1 } from '@/data/phonics/zhiyu-a1-u1'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const units = JSON.parse(
-  readFileSync(path.join(root, 'server/data/build/english/units/zhiyu-a1.json'), 'utf8')
+  readFileSync(path.join(root, 'server/data/runtime/english/units/zhiyu-a1.json'), 'utf8')
 ) as { units: Array<{ id: string; words: string[] }> }
 
 describe('知语主题词汇 A1 第一课拼读', () => {

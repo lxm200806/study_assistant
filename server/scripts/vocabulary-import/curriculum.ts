@@ -1,21 +1,21 @@
 /**
  * 统一课表原料：每本书一份 units.json。
- * 路径：data/build/english/units/<code>.json
+ * 路径：data/runtime/english/units/<code>.json（随 Docker 镜像发布，运行时接口直接读取）
  */
 import fs from 'fs'
 import path from 'path'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
-import { ENGLISH_BUILD } from '../../src/data/paths'
 import {
   identitySenseKey,
   lookupHeteronymSense,
   wordRef
 } from '../../src/data/vocabulary/heteronyms'
 import type { WordData } from '../../src/data/vocabulary/types'
+import { UNITS_DIR, unitsPath } from '../../src/data/vocabulary/curriculum-units'
 import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
 
-export const UNITS_DIR = path.join(ENGLISH_BUILD, 'units')
+export { UNITS_DIR, unitsPath }
 export const BIANPAI_REPORT_DIR = path.join(TMP_DIR, 'bianpai')
 
 export interface SenseOverride {
@@ -27,10 +27,6 @@ export interface CurriculumBook extends KewBookSource {
   listSource?: string
   source?: string
   senseOverrides?: Record<string, SenseOverride>
-}
-
-export function unitsPath(code: string): string {
-  return path.join(UNITS_DIR, `${code}.json`)
 }
 
 export function bookJsonPath(code: string): string {

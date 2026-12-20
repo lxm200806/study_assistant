@@ -968,9 +968,10 @@ model ClassGroup {
   createdAt     DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
 
-  owner   User          @relation("ClassGroupOwner", fields: [ownerId], references: [id], onDelete: Cascade)
-  members ClassMember[]
-  codes   ClassVipCode[]
+  owner          User                @relation("ClassGroupOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+  members        ClassMember[]
+  codes          ClassVipCode[]
+  capacityCodes  ClassCapacityCode[]
 
   @@index([ownerId])
   @@map("zy_grp_class_group")
@@ -1016,4 +1017,24 @@ model ClassVipCode {
   @@index([groupId])
   @@index([memberId])
   @@map("zy_grp_vip_code")
+}
+
+/// 班级扩容码：后台生成时绑定到指定班级，群主兑换后给该班级增加成员容量。
+model ClassCapacityCode {
+  id         String    @id @default(uuid())
+  code       String    @unique
+  groupId    String    @map("group_id")
+  /// 扩容人数，必须是扩容档位之一（50/100/200/500/1000）
+  members    Int
+  /// unused / redeemed / revoked
+  status     String    @default("unused")
+  createdBy  String    @map("created_by")
+  createdAt  DateTime  @default(now()) @map("created_at")
+  redeemedBy String?   @map("redeemed_by")
+  redeemedAt DateTime? @map("redeemed_at")
+
+  group ClassGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+
+  @@index([groupId])
+  @@map("zy_grp_capacity_code")
 }

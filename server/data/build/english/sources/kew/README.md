@@ -7,10 +7,10 @@
 | 文件 | 作用 |
 | --- | --- |
 | `data/runtime/english/senses/{a-z}.json` | 总词典（按字母分片） |
-| `data/build/english/units/kew1200.json` 等 | **单元顺序**（权威） |
+| `data/runtime/english/units/kew1200.json` 等 | **单元顺序**（权威） |
 | `data/runtime/english/books/kew1200.json` 等 | 编排生成的课表 |
 
-旧路径 `data/build/english/sources/kew/*/units.json` 仅作迁移来源；首次 `cishu:bianpai` 会拷到 `data/build/english/units/`。
+旧路径 `data/build/english/sources/kew/*/units.json` 仅作迁移来源；首次 `cishu:bianpai` 会拷到 `data/runtime/english/units/`。
 
 ```bash
 # 改单元顺序后编排课表

@@ -8,14 +8,14 @@
  *   与 src/utils/wordAtlas.ts 的 normalizeAtlasKey 对齐
  * - 精确 id 优先：先写连字符键，再补紧凑键，冲突时保留先写入的值
  *
- * 用法：node scripts/build-atlas-index.mjs [--size 512]
+ * 用法：node scripts/content/build-atlas-index.mjs [--size 512]
  */
 import fs from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 
-const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const atlasRoot = path.join(repoRoot, 'assets', 'atlas')
 const SIZES = [64, 128, 256, 512]
 const INDEX_NAME = 'word-to-id.json'

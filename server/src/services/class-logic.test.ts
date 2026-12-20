@@ -3,8 +3,10 @@ import { generateClassCode, extendVipExpiry, isVipActive, normalizeClassCode } f
 import {
   CLASS_CAPACITY_TIERS,
   classCapacityPlanCode,
+  classVipCodePlanCode,
   classVipCodeTypeFromPlan,
-  parseClassCapacityMembers
+  parseClassCapacityMembers,
+  parseClassVipCodePlan
 } from './class-packages'
 
 describe('class logic', () => {
@@ -39,5 +41,16 @@ describe('class logic', () => {
     expect(classVipCodeTypeFromPlan('class_vip_code_month')).toBe('month')
     expect(classVipCodeTypeFromPlan('class_vip_code_year')).toBe('year')
     expect(classVipCodeTypeFromPlan('class_capacity_100')).toBeNull()
+  })
+
+  it('班级VIP团购包编码与单人购买拦截', () => {
+    expect(classVipCodePlanCode('month', 10)).toBe('class_vip_code_month_10')
+    expect(classVipCodePlanCode('year', 30)).toBe('class_vip_code_year_30')
+    expect(parseClassVipCodePlan('class_vip_code_month_10')).toEqual({ type: 'month', quantity: 10 })
+    expect(parseClassVipCodePlan('class_vip_code_year_50')).toEqual({ type: 'year', quantity: 50 })
+    expect(parseClassVipCodePlan('class_vip_code_month_1')).toBeNull()
+    expect(parseClassVipCodePlan('class_vip_code_month')).toBeNull()
+    expect(classVipCodeTypeFromPlan('class_vip_code_month_10')).toBe('month')
+    expect(classVipCodeTypeFromPlan('class_vip_code_year_30')).toBe('year')
   })
 })

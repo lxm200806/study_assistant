@@ -10,10 +10,10 @@ function readJson(relative: string) {
 }
 
 describe('知语 A1 最前面的测试单元', () => {
-  const book = readJson('server/data/build/english/units/zhiyu-a1.json') as {
+  const book = readJson('server/data/runtime/english/units/zhiyu-a1.json') as {
     units: Array<{ words: string[] }>
   }
-  const test = readJson('server/data/build/english/units/zhiyu-a1-test.json') as {
+  const test = readJson('server/data/runtime/english/units/zhiyu-a1-test.json') as {
     units: Array<{ id: string; words: string[] }>
   }
   const phonics = readJson('appx/data/phonics/test-unit.json') as {

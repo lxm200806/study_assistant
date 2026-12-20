@@ -13,7 +13,7 @@
     "quickapp" : {},
     "h5" : {
         "devServer" : {
-            "port" : 5273,
+            "port" : 8088,
             "https" : false,
             "proxy" : {
                 "/api" : {

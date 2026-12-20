@@ -20,13 +20,13 @@
           </view>
         </view>
         <view class="row">
-          <text class="row-label">VIP 激活码剩余</text>
+          <text class="row-label">班级VIP激活码额度</text>
           <view class="row-right">
             <text class="row-value">月卡 {{ group.vipMonthQuota }} · 年卡 {{ group.vipYearQuota }}</text>
-            <text class="expand-link" @tap="openVipCodes">购买 ›</text>
+            <text class="expand-link" @tap="openVipCodes">购买团购包 ›</text>
           </view>
         </view>
-        <text class="muted">容量可点成员右侧「扩容」购买，也可由官方后台调整；生成 1 个激活码占用 1 个名额。</text>
+        <text class="muted">容量可购买扩容套餐或输入官方发放的班级扩容码；班级VIP激活码额度即还可激活的成员数（1 个码激活 1 名成员）。</text>
       </view>
 
       <view class="card">
@@ -39,7 +39,7 @@
           </view>
           <text class="item-meta">账号 {{ member.username }} · 加入于 {{ dateText(member.joinedAt) }}</text>
           <view class="item-actions">
-            <text class="action-link" @tap="openVipDialog(member)">生成VIP码</text>
+            <text class="action-link" @tap="openVipDialog(member)">生成VIP激活码</text>
             <text v-if="member.vipActive" class="action-note">VIP 未到期不可移出</text>
             <text v-else class="danger-link" @tap="removeMember(member)">移出班级</text>
           </view>
@@ -62,7 +62,7 @@
     <view v-if="dialogMember" class="mask">
       <view class="dialog" @tap.stop>
         <text class="dialog-title">为 {{ dialogMember.displayName }} 生成 VIP 激活码</text>
-        <text class="muted">选择类型，生成扣减对应额度；兑换后从当期到期时间起累加。</text>
+        <text class="muted">生成 1 个激活码扣减 1 个额度；成员兑换后即可激活 30 天或 365 天 VIP，从当前到期时间起累加。</text>
         <view class="type-row">
           <text :class="['type-btn', vipType === 'month' ? 'on' : '']" @tap="vipType = 'month'">月卡 30天（余 {{ group ? group.vipMonthQuota : 0 }}）</text>
           <text :class="['type-btn', vipType === 'year' ? 'on' : '']" @tap="vipType = 'year'">年卡 365天（余 {{ group ? group.vipYearQuota : 0 }}）</text>

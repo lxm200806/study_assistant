@@ -6,6 +6,7 @@ import {
   getOwnedClassGroup,
   joinClassByInviteCode,
   leaveClass,
+  redeemClassCapacityCode,
   redeemClassVipCode,
   removeClassMember
 } from '../services/class.service'
@@ -13,6 +14,7 @@ import { listClassCapacityPackages, listClassVipCodePackages } from '../services
 import { internalError } from '../utils/http-errors'
 import { validatedParams } from '../validation/validate'
 import type {
+  ClassCapacityCodeRedeemBody,
   ClassGroupMemberParams,
   ClassGroupParams,
   ClassJoinBody,
@@ -41,6 +43,10 @@ const CLASS_ERRORS: Record<string, { status: number; error: string }> = {
   INVALID_VIP_CODE_TYPE: { status: 400, error: 'VIP 激活码类型只能是月卡或年卡' },
   VIP_PLAN_NOT_READY: { status: 500, error: '会员权益未初始化，请稍后再试' },
   INVALID_NAME: { status: 400, error: '请填写班级名称' },
+  CAPACITY_CODE_INVALID: { status: 400, error: '扩容码无效' },
+  CAPACITY_CODE_USED: { status: 409, error: '扩容码已使用' },
+  CAPACITY_CODE_GROUP_MISMATCH: { status: 400, error: '该扩容码不属于当前班级' },
+  INVALID_CAPACITY_TIER: { status: 400, error: '扩容档位只能是 50/100/200/500/1000 人' },
   CODE_GENERATION_FAILED: { status: 500, error: '生成编码失败，请重试' }
 }
 
@@ -123,6 +129,18 @@ export async function redeemClassVipCodeHandler(req: Request, res: Response) {
     if (!accountId) return res.status(401).json({ success: false, error: 'Unauthorized' })
     const body = req.body as ClassVipCodeRedeemBody
     const data = await redeemClassVipCode(accountId, body.code)
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    if (!sendClassError(res, error)) internalError(res, error)
+  }
+}
+
+export async function redeemClassCapacityCodeHandler(req: Request, res: Response) {
+  try {
+    const accountId = req.userId
+    if (!accountId) return res.status(401).json({ success: false, error: 'Unauthorized' })
+    const body = req.body as ClassCapacityCodeRedeemBody
+    const data = await redeemClassCapacityCode(accountId, body.groupId, body.code)
     res.status(200).json({ success: true, data })
   } catch (error) {
     if (!sendClassError(res, error)) internalError(res, error)

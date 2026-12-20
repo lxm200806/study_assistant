@@ -192,6 +192,16 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(refreshed.body.accessToken).toBeTruthy()
   })
 
+  it('registers without phone verification while SMS is pending', async () => {
+    const username = `it_nophone_${Date.now()}`
+    const registered = await api.post('/api/auth/register').send({
+      username,
+      password: 'TestPass123!'
+    })
+    expect(registered.status).toBe(201)
+    expect(registered.body.accessToken).toBeTruthy()
+  })
+
   it('returns the free baseline entitlements', async () => {
     const result = await authed(api.get('/api/entitlements'))
     expect(result.status).toBe(200)
@@ -1418,9 +1428,17 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       { members: 500, priceCents: 4980 },
       { members: 1000, priceCents: 8800 }
     ])
-    expect(initialSettings.body.data.classVipCodePrices).toEqual({
-      month: 990,
-      year: 9900
+    expect(initialSettings.body.data.classVipCodePackages).toEqual({
+      month: [
+        { quantity: 10, priceCents: 8900 },
+        { quantity: 30, priceCents: 24900 },
+        { quantity: 50, priceCents: 39900 }
+      ],
+      year: [
+        { quantity: 10, priceCents: 89900 },
+        { quantity: 30, priceCents: 249900 },
+        { quantity: 50, priceCents: 399900 }
+      ]
     })
 
     const putCapacity = await authed(api.put('/api/admin/settings')).send({
@@ -1447,6 +1465,10 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(
       plans.body.data.some((plan: { code: string }) => plan.code.startsWith('class_vip_code_'))
     ).toBe(false)
+    // 普通 VIP 与班级 VIP 分开：普通月卡仍是 9.9 元
+    expect(
+      plans.body.data.find((plan: { code: string }) => plan.code === 'english_core_month')
+    ).toMatchObject({ priceCents: 990 })
     const capacityPlans = await authed(api.get('/api/class/capacity-plans'))
     expect(capacityPlans.status).toBe(200)
     const plan100 = capacityPlans.body.data.find(
@@ -1556,51 +1578,81 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(afterRefund.body.data.group.capacity).toBe(260)
     expect(afterRefund.body.data.purchasedCapacityMembers).toEqual([200])
 
-    const vipPrice = await authed(api.put('/api/admin/settings')).send({
-      classVipCodePrices: { month: 1200, year: 12000 }
+    const vipPackages = await authed(api.put('/api/admin/settings')).send({
+      classVipCodePackages: {
+        month: [
+          { quantity: 5, priceCents: 4500 },
+          { quantity: 10, priceCents: 8800 }
+        ],
+        year: [{ quantity: 5, priceCents: 45000 }]
+      }
     })
-    expect(vipPrice.status).toBe(200)
-    expect(vipPrice.body.data.classVipCodePrices).toEqual({ month: 1200, year: 12000 })
+    expect(vipPackages.status).toBe(200)
+    expect(vipPackages.body.data.classVipCodePackages).toEqual({
+      month: [
+        { quantity: 5, priceCents: 4500 },
+        { quantity: 10, priceCents: 8800 }
+      ],
+      year: [{ quantity: 5, priceCents: 45000 }]
+    })
+    const badSingle = await authed(api.put('/api/admin/settings')).send({
+      classVipCodePackages: {
+        month: [{ quantity: 1, priceCents: 990 }],
+        year: [{ quantity: 5, priceCents: 45000 }]
+      }
+    })
+    expect(badSingle.status).toBe(400)
+
     const vipPlans = await authed(api.get('/api/class/vip-code-plans'))
     expect(vipPlans.status).toBe(200)
     expect(
-      vipPlans.body.data.find((plan: { type: string }) => plan.type === 'month')
-    ).toMatchObject({ code: 'class_vip_code_month', priceCents: 1200, days: 30 })
+      vipPlans.body.data.find((plan: { code: string }) => plan.code === 'class_vip_code_month_10')
+    ).toMatchObject({ type: 'month', quantity: 10, priceCents: 8800, days: 30 })
+    expect(
+      vipPlans.body.data.some((plan: { code: string }) => plan.code === 'class_vip_code_month')
+    ).toBe(false)
+
+    // 不支持逐个购买：不存在 1 人团购包
+    const singleOrder = await ownerAuth(api.post('/api/billing/orders')).send({
+      planCode: 'class_vip_code_month_1',
+      groupId
+    })
+    expect(singleOrder.status).toBe(400)
+    expect(singleOrder.body.error).toBe('PLAN_NOT_FOUND')
 
     const badQty = await ownerAuth(api.post('/api/billing/orders')).send({
-      planCode: 'class_vip_code_month',
+      planCode: 'class_vip_code_month_5',
       groupId,
-      quantity: 0
+      quantity: 10
     })
     expect(badQty.status).toBe(400)
+    expect(badQty.body.error).toBe('INVALID_QUANTITY')
     const vipNoGroup = await ownerAuth(api.post('/api/billing/orders')).send({
-      planCode: 'class_vip_code_month',
-      quantity: 1
+      planCode: 'class_vip_code_month_5'
     })
     expect(vipNoGroup.status).toBe(400)
     expect(vipNoGroup.body.error).toBe('CLASS_GROUP_REQUIRED')
 
     const vipOrder = await ownerAuth(api.post('/api/billing/orders')).send({
-      planCode: 'class_vip_code_month',
-      groupId,
-      quantity: 2
+      planCode: 'class_vip_code_month_5',
+      groupId
     })
     expect(vipOrder.status).toBe(201)
-    expect(vipOrder.body.data.amountCents).toBe(2400)
-    expect(vipOrder.body.data.classVipQuantity).toBe(2)
+    expect(vipOrder.body.data.amountCents).toBe(4500)
+    expect(vipOrder.body.data.classVipQuantity).toBe(5)
     const vipOrderId = String(vipOrder.body.data.id)
     const vipPaid = await ownerAuth(api.post(`/api/billing/orders/${vipOrderId}/pay`)).send({
       provider: 'mock'
     })
     expect(vipPaid.status).toBe(200)
     const afterVipBuy = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
-    expect(afterVipBuy.body.data.group.vipMonthQuota).toBe(2)
+    expect(afterVipBuy.body.data.group.vipMonthQuota).toBe(5)
     expect(afterVipBuy.body.data.group.vipYearQuota).toBe(0)
     expect(afterVipBuy.body.data.vipCodeOrders[0]).toMatchObject({
       id: vipOrderId,
       type: 'month',
-      quantity: 2,
-      amountCents: 2400,
+      quantity: 5,
+      amountCents: 4500,
       status: 'paid'
     })
     const adminVipDetail = await authed(api.get(`/api/admin/classes/${groupId}`))
@@ -1613,6 +1665,68 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const afterVipRefund = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
     expect(afterVipRefund.body.data.group.vipMonthQuota).toBe(0)
 
+    // 班级扩容码：后台生成（绑定班级，只能选扩容档位），群主兑换扩容
+    const badCapacityCode = await authed(api.post('/api/admin/class-capacity-codes')).send({
+      groupId,
+      members: 123
+    })
+    expect(badCapacityCode.status).toBe(400)
+    expect(badCapacityCode.body.error).toContain('50/100/200/500/1000')
+
+    const createdCapacityCode = await authed(api.post('/api/admin/class-capacity-codes')).send({
+      groupId,
+      members: 100
+    })
+    expect(createdCapacityCode.status).toBe(201)
+    const capacityCode = String(createdCapacityCode.body.data.code)
+    expect(capacityCode).toHaveLength(10)
+
+    const adminCapacityCodes = await authed(api.get('/api/admin/class-capacity-codes'))
+    expect(adminCapacityCodes.status).toBe(200)
+    expect(adminCapacityCodes.body.data.items[0]).toMatchObject({
+      code: capacityCode,
+      groupId,
+      members: 100,
+      status: 'unused'
+    })
+
+    const otherRedeem = await otherAuth(api.post('/api/class/capacity-codes/redeem')).send({
+      groupId,
+      code: capacityCode
+    })
+    expect(otherRedeem.status).toBe(403)
+    const secondGroup = await ownerAuth(api.post('/api/class/groups')).send({ name: '扩容二班' })
+    expect(secondGroup.status).toBe(201)
+    const wrongGroupRedeem = await ownerAuth(api.post('/api/class/capacity-codes/redeem')).send({
+      groupId: secondGroup.body.data.id,
+      code: capacityCode
+    })
+    expect(wrongGroupRedeem.status).toBe(400)
+    expect(wrongGroupRedeem.body.error).toBe('该扩容码不属于当前班级')
+
+    const redeemCapacity = await ownerAuth(api.post('/api/class/capacity-codes/redeem')).send({
+      groupId,
+      code: capacityCode
+    })
+    expect(redeemCapacity.status).toBe(200)
+    expect(redeemCapacity.body.data.members).toBe(100)
+    const afterCapacityCode = await ownerAuth(api.get(`/api/class/groups/${groupId}`))
+    expect(afterCapacityCode.body.data.group.capacity).toBe(360)
+    expect(afterCapacityCode.body.data.capacityCodes[0]).toMatchObject({
+      code: capacityCode,
+      members: 100,
+      status: 'redeemed'
+    })
+    const adminCapacityDetail = await authed(api.get(`/api/admin/classes/${groupId}`))
+    expect(adminCapacityDetail.body.data.capacityCodes[0].code).toBe(capacityCode)
+
+    const reuseCapacity = await ownerAuth(api.post('/api/class/capacity-codes/redeem')).send({
+      groupId,
+      code: capacityCode
+    })
+    expect(reuseCapacity.status).toBe(409)
+    expect(reuseCapacity.body.error).toBe('扩容码已使用')
+
     const restore = await authed(api.put('/api/admin/settings')).send({
       classDefaultCapacity: 10,
       classCapacityPrices: [
@@ -1622,7 +1736,18 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
         { members: 500, priceCents: 4980 },
         { members: 1000, priceCents: 8800 }
       ],
-      classVipCodePrices: { month: 990, year: 9900 }
+      classVipCodePackages: {
+        month: [
+          { quantity: 10, priceCents: 8900 },
+          { quantity: 30, priceCents: 24900 },
+          { quantity: 50, priceCents: 39900 }
+        ],
+        year: [
+          { quantity: 10, priceCents: 89900 },
+          { quantity: 30, priceCents: 249900 },
+          { quantity: 50, priceCents: 399900 }
+        ]
+      }
     })
     expect(restore.status).toBe(200)
   })

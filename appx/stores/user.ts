@@ -260,7 +260,7 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
-  async function register(user: string, password: string, phone: string, code: string): Promise<void> {
+  async function register(user: string, password: string, phone?: string, code?: string): Promise<void> {
     try {
       const result = await authAPI.register(user, password, phone, code)
       if (result.accessToken != null && result.accessToken.length > 0) {

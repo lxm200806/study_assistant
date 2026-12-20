@@ -16,6 +16,7 @@ import {
 } from './review-engine.service'
 import { pickSmartQueue, stableUnit, type SmartQueueCandidate } from './smart-queue'
 import { getBookByCode } from './book.service'
+import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
@@ -195,31 +196,19 @@ function resolveUnitBookWords<T extends { wordId: string; word: { word: string; 
   unitId: string
 ): T[] {
   const uid = normalizeUnitId(unitId)
-  try {
-    // lazy require，避免 coverage 被前端无关路径拖进课表脚本
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { loadCurriculumBook } = require('../../scripts/vocabulary-import/curriculum') as {
-      loadCurriculumBook: (code: string) => {
-        units: Array<{ id: string; words: string[] }>
-      }
+  const unit = loadCurriculumUnits(bookCode).find(u => normalizeUnitId(u.id) === uid)
+  if (unit?.words?.length) {
+    const bySpelling = new Map(bookWordsAll.map(bv => [bv.word.word.trim().toLowerCase(), bv] as const))
+    const ordered: T[] = []
+    const seen = new Set<string>()
+    for (const raw of unit.words) {
+      const key = raw.trim().toLowerCase()
+      const hit = bySpelling.get(key)
+      if (!hit || seen.has(hit.wordId)) continue
+      seen.add(hit.wordId)
+      ordered.push(hit)
     }
-    const curriculum = loadCurriculumBook(bookCode)
-    const unit = curriculum.units.find(u => normalizeUnitId(u.id) === uid)
-    if (unit?.words?.length) {
-      const bySpelling = new Map(bookWordsAll.map(bv => [bv.word.word.trim().toLowerCase(), bv] as const))
-      const ordered: T[] = []
-      const seen = new Set<string>()
-      for (const raw of unit.words) {
-        const key = raw.trim().toLowerCase()
-        const hit = bySpelling.get(key)
-        if (!hit || seen.has(hit.wordId)) continue
-        seen.add(hit.wordId)
-        ordered.push(hit)
-      }
-      if (ordered.length) return ordered
-    }
-  } catch {
-    /* no units file */
+    if (ordered.length) return ordered
   }
 
   const tag = `kew-unit:${uid}`
@@ -259,16 +248,7 @@ export async function getSessionWords(
     const progressInfo = await getBookProgress(userId, bookCode)
     const now = new Date()
 
-    let unitIds: string[] = []
-    try {
-      // eslint-disable-next-line @typescript-eslint/no-var-requires
-      const { loadCurriculumBook } = require('../../scripts/vocabulary-import/curriculum') as {
-        loadCurriculumBook: (code: string) => { units: Array<{ id: string }> }
-      }
-      unitIds = loadCurriculumBook(bookCode).units.map(u => normalizeUnitId(u.id)).filter(Boolean)
-    } catch {
-      unitIds = []
-    }
+    const unitIds = loadCurriculumUnits(bookCode).map(u => normalizeUnitId(u.id)).filter(Boolean)
     const idx = unitIds.indexOf(uid)
     const nextUnitId = idx >= 0 && idx < unitIds.length - 1 ? unitIds[idx + 1] : null
     return {

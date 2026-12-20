@@ -10,7 +10,7 @@ import path from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 
-const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const cliPath = process.env.HBUILDERX_CLI || 'D:\\tool\\HBuilderX\\HBuilderX\\cli.exe'
 const args = process.argv.slice(2)
 
@@ -23,7 +23,7 @@ for (let i = 0; i < args.length; i++) {
 let assetServer = null
 const isWebLaunch = args[0] === 'launch' && args[1] === 'web'
 if (isWebLaunch) {
-  assetServer = spawn(process.execPath, [path.join(repoRoot, 'scripts', 'appx-assets.mjs')], {
+  assetServer = spawn(process.execPath, [path.join(repoRoot, 'scripts', 'dev', 'appx-assets.mjs')], {
     cwd: repoRoot,
     stdio: 'inherit',
     windowsHide: false

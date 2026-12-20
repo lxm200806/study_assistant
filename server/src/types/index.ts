@@ -11,8 +11,8 @@ export interface LoginDto {
 export interface RegisterDto {
   username: string
   password: string
-  phone: string
-  code: string
+  phone?: string
+  code?: string
 }
 
 export interface PracticeDto {

@@ -9,7 +9,7 @@ alwaysApply: true
 
 ## 打不开 ≠ 布局写坏了
 
-1. 先：`curl` `http://127.0.0.1:5273/` → 不是 200 则 `npm run dev:restart -- appx`，再 curl
+1. 先：`curl` `http://127.0.0.1:8088/` → 不是 200 则 `npm run dev:restart -- appx`，再 curl
 2. API：`http://127.0.0.1:3005/api/books`（注意端口 **3005**）
 3. **禁止**在「页面打不开」时去大改 `appx/App.uvue` / `appx/components/StudentNav.uvue` / 启动脚本「碰运气」
 
@@ -22,7 +22,7 @@ alwaysApply: true
 | 侧栏菜单项 | `appx/components/StudentNav.uvue`（+ 新页时 `appx/pages.json` 一条） |
 | 左右滚动隔离 | `appx/App.uvue` 的宽屏左栏规则 |
 
-壳层文件非任务点名 **不要动**：`appx/App.uvue` 壳层 CSS、`StudentNav.uvue`、`appx/pages.json` 的 tabBar 结构、`scripts/dev.mjs` / `npm run dev:*`。
+壳层文件非任务点名 **不要动**：`appx/App.uvue` 壳层 CSS、`StudentNav.uvue`、`appx/pages.json` 的 tabBar 结构、`scripts/dev/dev.mjs` / `npm run dev:*`。
 
 业务页 **禁止** 写 `html`/`body`/`uni-main` 全局样式。
 整页底色用主题变量；官方主题 4 套只读，自定义只能增删选用。
@@ -30,4 +30,4 @@ alwaysApply: true
 ## 重启
 
 - 改普通 `.uvue`：刷新即可，**不要**无故重启前端
-- 仅 `appx/pages.json` / `appx/manifest.json` / 依赖：才 `npm run dev:restart -- appx`，且必须确认 5273=200
+- 仅 `appx/pages.json` / `appx/manifest.json` / 依赖：才 `npm run dev:restart -- appx`，且必须确认 8088=200

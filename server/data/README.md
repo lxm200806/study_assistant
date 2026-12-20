@@ -7,6 +7,7 @@ server/data/
   runtime/                 # 服务端运行时读取；提交，进 Docker 镜像
     english/
       books/               # 成品词书（构建生成后提交，启动时同步数据库）
+      units/               # 词书单元表（单元顺序权威；单元接口与单元组卷直接读取，随镜像发布）
       passages/            # 内置文章；*.local.json 是本地教材叠加（gitignore，不进镜像）
       senses/              # 全局词典义项分片
       heteronyms.json      # 强异义项注册表
@@ -17,7 +18,6 @@ server/data/
 
   build/                   # 构建输入；提交，不进 Docker 镜像
     english/
-      units/               # 单元顺序权威来源（cishu:bianpai 的输入）
       sources/
         pep/ mse/ kew/ cnexam/
     chinese/
@@ -35,7 +35,6 @@ server/data/
     english/
       migration-reports/   # content:id-preflight
       audio-reports/       # tts:audit
-      audio-releases/      # publish:audio
       tts-export/          # tts:pregenerate
       tts-cache/           # TTS_CACHE_DIR 默认值
     chinese/

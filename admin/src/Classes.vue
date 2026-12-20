@@ -50,6 +50,25 @@ type CapacityOrderRow = {
   paidAt: string | null
 }
 
+type CapacityCodeRow = {
+  id: string
+  code: string
+  groupId: string
+  members: number
+  status: string
+  createdAt: string
+  redeemedAt: string | null
+}
+
+type AdminCapacityCodeRow = CapacityCodeRow & {
+  groupName: string
+  ownerUsername: string
+  createdBy: string
+  createdByName: string
+  redeemedBy: string | null
+  redeemedByName: string | null
+}
+
 type VipCodeOrderRow = {
   id: string
   planCode: string
@@ -75,17 +94,13 @@ type GroupDetail = {
   members: MemberRow[]
   codes: CodeRow[]
   capacityOrders: CapacityOrderRow[]
+  capacityCodes: CapacityCodeRow[]
   vipCodeOrders: VipCodeOrderRow[]
   createdAt: string
 }
 
-type PriceRow = { members: number; yuan: number }
+type CapacityTier = { members: number; priceCents: number }
 
-const dailyZhidou = ref(200)
-const defaultCapacity = ref(10)
-const priceRows = ref<PriceRow[]>([])
-const vipMonthYuan = ref(9.9)
-const vipYearYuan = ref(99)
 const query = ref('')
 const groups = ref<GroupRow[]>([])
 const detail = ref<GroupDetail | null>(null)
@@ -95,6 +110,12 @@ const vipYearQuota = ref(0)
 const error = ref('')
 const notice = ref('')
 const busy = ref(false)
+
+const capacityTiers = ref<CapacityTier[]>([])
+const capacityCodes = ref<AdminCapacityCodeRow[]>([])
+const newGroupId = ref('')
+const newMembers = ref(0)
+const generatedCode = ref('')
 
 function orderStatusText(status: string) {
   if (status === 'paid') return '已支付'
@@ -114,7 +135,7 @@ function when(value: string | null) {
 }
 
 function codeStatus(status: string) {
-  if (status === 'redeemed') return '已兑换'
+  if (status === 'redeemed') return '已使用'
   if (status === 'revoked') return '已作废'
   return '未使用'
 }
@@ -127,59 +148,57 @@ function fail(err: unknown) {
   error.value = err instanceof Error ? err.message : '请求失败'
 }
 
-type SettingsResponse = {
-  classDailyZhidou: number
-  classDefaultCapacity: number
-  classCapacityPrices: Array<{ members: number; priceCents: number }>
-  classVipCodePrices: { month: number; year: number }
-}
-
-async function loadSettings() {
-  error.value = ''
+async function loadCapacityTiers() {
   try {
-    const data = await api<SettingsResponse>('/api/admin/settings')
-    dailyZhidou.value = data.classDailyZhidou
-    defaultCapacity.value = data.classDefaultCapacity
-    priceRows.value = (data.classCapacityPrices || []).map(item => ({
-      members: item.members,
-      yuan: item.priceCents / 100
-    }))
-    vipMonthYuan.value = data.classVipCodePrices.month / 100
-    vipYearYuan.value = data.classVipCodePrices.year / 100
+    const data = await api<{ classCapacityPrices: CapacityTier[] }>('/api/admin/settings')
+    capacityTiers.value = data.classCapacityPrices || []
+    if (
+      capacityTiers.value.length > 0 &&
+      !capacityTiers.value.some(tier => tier.members === newMembers.value)
+    ) {
+      newMembers.value = capacityTiers.value[0].members
+    }
   } catch (err) {
     fail(err)
   }
 }
 
-async function saveSettings() {
-  busy.value = true
+async function loadCapacityCodes() {
+  try {
+    const data = await api<{ items: AdminCapacityCodeRow[] }>('/api/admin/class-capacity-codes')
+    capacityCodes.value = data.items || []
+  } catch (err) {
+    fail(err)
+  }
+}
+
+async function generateCapacityCode() {
   error.value = ''
   notice.value = ''
+  generatedCode.value = ''
+  if (!newGroupId.value) {
+    error.value = '请选择班级'
+    return
+  }
+  const members = Number(newMembers.value)
+  if (!Number.isInteger(members) || members <= 0) {
+    error.value = '请选择扩容档位'
+    return
+  }
+  busy.value = true
   try {
-    const data = await api<SettingsResponse>('/api/admin/settings', {
-      method: 'PUT',
-      body: JSON.stringify({
-        classDailyZhidou: Number(dailyZhidou.value),
-        classDefaultCapacity: Number(defaultCapacity.value),
-        classCapacityPrices: priceRows.value.map(row => ({
-          members: Number(row.members),
-          priceCents: Math.round(Number(row.yuan) * 100)
-        })),
-        classVipCodePrices: {
-          month: Math.round(Number(vipMonthYuan.value) * 100),
-          year: Math.round(Number(vipYearYuan.value) * 100)
-        }
-      })
-    })
-    dailyZhidou.value = data.classDailyZhidou
-    defaultCapacity.value = data.classDefaultCapacity
-    priceRows.value = (data.classCapacityPrices || []).map(item => ({
-      members: item.members,
-      yuan: item.priceCents / 100
-    }))
-    vipMonthYuan.value = data.classVipCodePrices.month / 100
-    vipYearYuan.value = data.classVipCodePrices.year / 100
-    notice.value = `已保存：每日额外 +${data.classDailyZhidou} 知豆，默认容量 ${data.classDefaultCapacity} 人`
+    const data = await api<{ code: string; members: number; groupId: string }>(
+      '/api/admin/class-capacity-codes',
+      {
+        method: 'POST',
+        body: JSON.stringify({ groupId: newGroupId.value, members })
+      }
+    )
+    generatedCode.value = data.code
+    notice.value = `已生成班级扩容码（+${data.members} 人），已绑定所选班级`
+    await loadCapacityCodes()
+    if (detail.value?.group.id === newGroupId.value) await openGroup(newGroupId.value)
+    await searchGroups()
   } catch (err) {
     fail(err)
   } finally {
@@ -238,38 +257,55 @@ async function saveQuota() {
 }
 
 onMounted(() => {
-  loadSettings()
-  searchGroups()
+  void loadCapacityTiers()
+  void loadCapacityCodes()
+  void searchGroups()
 })
 </script>
 
 <template>
   <section>
-    <h2>班级每日知豆</h2>
-    <label>额外知豆（非会员班级成员每天在 50 基础上额外获得）
-      <input v-model.number="dailyZhidou" type="number" min="0" step="1" />
-    </label>
-    <label>新建班级默认容量（人）
-      <input v-model.number="defaultCapacity" type="number" min="0" step="1" />
-    </label>
-    <h2 style="margin-top: 1rem">扩容价格（元，购买后立即增加对应名额）</h2>
-    <div v-for="row in priceRows" :key="row.members" class="row">
-      <span>+{{ row.members }} 人</span>
-      <input v-model.number="row.yuan" type="number" min="0.01" step="0.01" />
+    <h2>班级扩容码</h2>
+    <p class="muted">
+      后台生成班级扩容码并绑定班级；人数只能从扩容套餐档位里选（50/100/200/500/1000）。
+      群主在 App 的「班级扩容」页输入扩容码即可直接扩容，不需要购买。
+    </p>
+    <form @submit.prevent="generateCapacityCode">
+      <label>选择班级
+        <select v-model="newGroupId">
+          <option value="">请选择班级</option>
+          <option v-for="row in groups" :key="row.id" :value="row.id">
+            {{ row.name }} · 群主 {{ row.ownerUsername }} · 成员 {{ row.memberCount }}/{{ row.capacity }}
+          </option>
+        </select>
+      </label>
+      <label>扩容档位
+        <select v-model.number="newMembers">
+          <option v-for="tier in capacityTiers" :key="tier.members" :value="tier.members">
+            +{{ tier.members }} 人（对应套餐 {{ yuanText(tier.priceCents) }} 元）
+          </option>
+        </select>
+      </label>
+      <div class="actions">
+        <button type="submit" :disabled="busy">生成扩容码</button>
+      </div>
+    </form>
+    <p v-if="generatedCode" class="muted">
+      已生成扩容码：<strong>{{ generatedCode }}</strong>（发给所选班级的群主兑换）
+    </p>
+    <p v-if="notice && !generatedCode" class="muted">{{ notice }}</p>
+
+    <h2 style="margin-top: 1.2rem">扩容码记录</h2>
+    <p v-if="!capacityCodes.length" class="muted">还没有生成扩容码</p>
+    <div v-for="row in capacityCodes" :key="row.id" class="entry">
+      <span>{{ row.code }} · +{{ row.members }} 人</span>
+      <span>{{ codeStatus(row.status) }}</span>
+      <span>{{ row.groupName }} · {{ row.ownerUsername }}</span>
+      <span>
+        生成 {{ row.createdByName }} {{ when(row.createdAt) }}
+        <template v-if="row.redeemedAt"> · 兑换于 {{ when(row.redeemedAt) }}</template>
+      </span>
     </div>
-    <h2 style="margin-top: 1rem">班级 VIP 激活码单价（元）</h2>
-    <div class="row">
-      <span>月卡（30 天）</span>
-      <input v-model.number="vipMonthYuan" type="number" min="0.01" step="0.01" />
-    </div>
-    <div class="row">
-      <span>年卡（365 天）</span>
-      <input v-model.number="vipYearYuan" type="number" min="0.01" step="0.01" />
-    </div>
-    <div class="actions">
-      <button type="button" :disabled="busy" @click="saveSettings">保存配置</button>
-    </div>
-    <p v-if="notice" class="muted">{{ notice }}</p>
   </section>
 
   <section>
@@ -289,7 +325,7 @@ onMounted(() => {
         :class="{ picked: detail?.group.id === row.id }"
         @click="openGroup(row.id)"
       >
-        {{ row.name }} · 群主 {{ row.ownerUsername }} · 成员 {{ row.memberCount }}/{{ row.capacity }} · 激活码 月卡{{ row.vipMonthQuota }}/年卡{{ row.vipYearQuota }}
+        {{ row.name }} · 群主 {{ row.ownerUsername }} · 成员 {{ row.memberCount }}/{{ row.capacity }} · 班级VIP激活码 月卡{{ row.vipMonthQuota }}/年卡{{ row.vipYearQuota }}
       </button>
     </div>
   </section>
@@ -300,8 +336,8 @@ onMounted(() => {
       群主 {{ detail.owner.username }}（{{ detail.owner.displayName }}）· 邀请码 {{ detail.group.inviteCode }} · 成员 {{ detail.group.memberCount }} 人
     </p>
     <label>成员容量 <input v-model.number="capacity" type="number" min="0" step="1" /></label>
-    <label>月卡激活码额度 <input v-model.number="vipMonthQuota" type="number" min="0" step="1" /></label>
-    <label>年卡激活码额度 <input v-model.number="vipYearQuota" type="number" min="0" step="1" /></label>
+    <label>月卡VIP激活码额度 <input v-model.number="vipMonthQuota" type="number" min="0" step="1" /></label>
+    <label>年卡VIP激活码额度 <input v-model.number="vipYearQuota" type="number" min="0" step="1" /></label>
     <div class="actions">
       <button type="button" :disabled="busy" @click="saveQuota">保存容量与额度</button>
     </div>
@@ -322,10 +358,10 @@ onMounted(() => {
       <span>{{ when(code.createdAt) }}</span>
     </div>
 
-    <h2 style="margin-top: 1.2rem">激活码购买记录</h2>
-    <p v-if="!(detail.vipCodeOrders || []).length" class="muted">还没有激活码订单</p>
+    <h2 style="margin-top: 1.2rem">班级VIP团购包购买记录</h2>
+    <p v-if="!(detail.vipCodeOrders || []).length" class="muted">还没有团购包订单</p>
     <div v-for="order in detail.vipCodeOrders || []" :key="order.id" class="entry">
-      <span>{{ order.type === 'year' ? '年卡' : '月卡' }} ×{{ order.quantity }} · {{ yuanText(order.amountCents) }} 元</span>
+      <span>{{ order.type === 'year' ? '年卡' : '月卡' }} · {{ order.quantity }}人团购包 · {{ yuanText(order.amountCents) }} 元</span>
       <span>{{ orderStatusText(order.status) }}</span>
       <span>{{ when(order.paidAt || order.createdAt) }}</span>
     </div>
@@ -333,9 +369,17 @@ onMounted(() => {
     <h2 style="margin-top: 1.2rem">扩容记录</h2>
     <p v-if="!(detail.capacityOrders || []).length" class="muted">还没有扩容订单</p>
     <div v-for="order in detail.capacityOrders || []" :key="order.id" class="entry">
-      <span>+{{ order.members }} 人 · {{ yuanText(order.amountCents) }} 元</span>
+      <span>+{{ order.members }} 人 · 购买 · {{ yuanText(order.amountCents) }} 元</span>
       <span>{{ orderStatusText(order.status) }}</span>
       <span>{{ when(order.paidAt || order.createdAt) }}</span>
+    </div>
+
+    <h2 style="margin-top: 1.2rem">扩容码记录</h2>
+    <p v-if="!(detail.capacityCodes || []).length" class="muted">这个班级还没有扩容码</p>
+    <div v-for="row in detail.capacityCodes || []" :key="row.id" class="entry">
+      <span>{{ row.code }} · +{{ row.members }} 人</span>
+      <span>{{ codeStatus(row.status) }}</span>
+      <span>{{ when(row.redeemedAt || row.createdAt) }}</span>
     </div>
   </section>
 </template>
