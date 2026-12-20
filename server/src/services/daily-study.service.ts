@@ -4,11 +4,12 @@ import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
 import { getWordScoreSummary } from './word-score.service'
 
-/** 在调用方事务内累加当日学习量；返回写入后的当日记录。 */
+/** 在调用方事务内累加当日学习量；单词和短语分开累计。 */
 export async function recordDailyStudyInTx(
   tx: Prisma.TransactionClient,
   userId: string,
-  wordCount: number
+  wordCount: number,
+  phraseCount = 0
 ) {
   const today = todayKey()
   const existing = await tx.dailyStudyLog.findUnique({
@@ -18,7 +19,10 @@ export async function recordDailyStudyInTx(
   if (existing) {
     return tx.dailyStudyLog.update({
       where: { learnerId_date: { learnerId: userId, date: today } },
-      data: { wordCount: { increment: wordCount } }
+      data: {
+        wordCount: { increment: wordCount },
+        phraseCount: { increment: phraseCount }
+      }
     })
   }
 
@@ -27,21 +31,23 @@ export async function recordDailyStudyInTx(
     where: { learnerId_date: { learnerId: userId, date: yesterday } }
   })
 
-  const streak = prev && prev.wordCount > 0 ? prev.streak + 1 : 1
+  const hadStudy = prev != null && prev.wordCount + prev.phraseCount > 0
+  const streak = hadStudy && prev ? prev.streak + 1 : 1
 
   return tx.dailyStudyLog.create({
-    data: { learnerId: userId, date: today, wordCount, streak }
+    data: { learnerId: userId, date: today, wordCount, phraseCount, streak }
   })
 }
 
-export async function recordDailyStudy(userId: string, wordCount: number) {
+export async function recordDailyStudy(userId: string, wordCount: number, phraseCount = 0) {
   const safe = Math.max(0, Math.floor(wordCount))
-  if (safe === 0) {
+  const safePhrases = Math.max(0, Math.floor(phraseCount))
+  if (safe === 0 && safePhrases === 0) {
     return prisma.dailyStudyLog.findUnique({
       where: { learnerId_date: { learnerId: userId, date: todayKey() } }
     })
   }
-  return runSerializable(tx => recordDailyStudyInTx(tx, userId, safe))
+  return runSerializable(tx => recordDailyStudyInTx(tx, userId, safe, safePhrases))
 }
 
 export async function getDailyStats(userId: string) {
@@ -52,11 +58,13 @@ export async function getDailyStats(userId: string) {
 
   const goal = 30
   const wordCount = todayLog?.wordCount || 0
+  const phraseCount = todayLog?.phraseCount || 0
   const streak = todayLog?.streak || await computeStreak(userId)
 
   return {
     date: today,
     wordCount,
+    phraseCount,
     goal,
     streak,
     progress: Math.min(100, Math.round((wordCount / goal) * 100))
@@ -72,7 +80,7 @@ async function computeStreak(userId: string): Promise<number> {
   let streak = 0
   let expect = todayKey()
   for (const log of logs) {
-    if (log.date !== expect || log.wordCount <= 0) break
+    if (log.date !== expect || log.wordCount + log.phraseCount <= 0) break
     streak++
     expect = addDaysToKey(expect, -1)
   }
@@ -82,6 +90,7 @@ async function computeStreak(userId: string): Promise<number> {
 export interface StudyHistoryDay {
   date: string
   wordCount: number
+  phraseCount: number
   practiceScore: number
   minutes: number
   zhiyuScore: number
@@ -155,6 +164,7 @@ export async function getStudyHistory(userId: string, days = 30): Promise<{
     getDailyStats(userId)
   ])
   const wordsByDate = new Map(logs.map(log => [log.date, log.wordCount]))
+  const phrasesByDate = new Map(logs.map(log => [log.date, log.phraseCount]))
   const scoreByDate = new Map(
     scoreRows.map(row => [row.date, row._sum.dailyScore ?? 0])
   )
@@ -166,6 +176,7 @@ export async function getStudyHistory(userId: string, days = 30): Promise<{
     series.push({
       date,
       wordCount: wordsByDate.get(date) ?? 0,
+      phraseCount: phrasesByDate.get(date) ?? 0,
       practiceScore: scoreByDate.get(date) ?? 0,
       minutes: Math.round(durationMs / 60000),
       zhiyuScore: zhiyuByDate.get(date) ?? 0
@@ -182,7 +193,8 @@ export async function getWeeklyReport(userId: string) {
   })
 
   const totalWords = logs.reduce((s, l) => s + l.wordCount, 0)
-  const activeDays = logs.filter(l => l.wordCount > 0).length
+  const totalPhrases = logs.reduce((s, l) => s + l.phraseCount, 0)
+  const activeDays = logs.filter(l => l.wordCount + l.phraseCount > 0).length
   const streak = logs.length ? logs[logs.length - 1].streak : 0
 
   const records = await prisma.trainingRecord.findMany({
@@ -193,6 +205,7 @@ export async function getWeeklyReport(userId: string) {
 
   return {
     totalWords,
+    totalPhrases,
     activeDays,
     streak,
     accuracy,

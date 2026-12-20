@@ -1,0 +1,1923 @@
+{
+  "code": "re-2",
+  "name": "Reading Explorer 2",
+  "description": "国家地理学习 Reading Explorer 2。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "国家地理",
+  "targetWordCount": 239,
+  "wordCount": 239,
+  "source": "zhiyuwords-sqlite:superword_book199",
+  "words": [
+    {
+      "word": "addiction",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "advertise",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "battle",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cut down on",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "drug",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "efficient",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "facilities",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "obvious",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "recommend",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "store",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "continent",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "crop",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "flavor",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "historic",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "produce",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "quality",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "scale",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "seed",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "suggest",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "variety",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "apparently",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "aware",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "complex",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "curiously",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "experience",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "interact",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "record",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "season",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "single",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "unknown",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "accurate",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "aspect",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "combination",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "create",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cultural",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "evolve",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "exchange",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "human",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "impact",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "standard",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "analyze",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "attached",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cause",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "conduct",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "effective",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "infection",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "injury",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "murder",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "offer",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "take control of",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "attack",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "beneath",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "chase",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cruelly",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "enable",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "flee",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "frozen",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "indicate",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "leader",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "likely",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "approve",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "ceremony",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "craft",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "diverse",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "identity",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "promote",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "site",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "symbol",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "wedding",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "wrap",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "accept",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "basis",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "convince",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "ensure",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "inspire",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "publicity",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "remind",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "respect",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "series",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "violence",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "arrange",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "continue",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "contribution",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "credit",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "debt",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "display",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "extraordinary",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "major",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "notice",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "talent",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "access",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "collection",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "entire",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "eventually",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "individual",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "preparation",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "productive",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "remote",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "remove",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "soften",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "brilliant",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "chemical",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "conservation",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "construct",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "negative",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "occupy",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "pollution",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "release",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "remarkable",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "shallow",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bite",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "confusion",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "flow",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "force",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "frightening",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "gather",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "horror",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "inaccurate",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "tempting",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "victim",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "assume",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "claim",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "considerable",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "dominate",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "export",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "handle",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "industry",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "invest",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "predictable",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "prevent",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "attitude",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "authority",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "budget",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "celebrity",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "derive",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "distinctively",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "emphasis",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "guard",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "obtain",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "profits",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "admire",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "consider",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "informal",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "journal",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "objective",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "observation",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "perceive",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "permission",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "undertake",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "voyage",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "abandon",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "belongings",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "consent",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "finance",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "intention",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "misfortune",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "prior",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "regard",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "translate",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "wisdom",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "conclude",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "deal with",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "excitement",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "go through",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "intense",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "pleasure",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "realize",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "reward",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "risk",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "upgrade",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "admit",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "adopt",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "boundary",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "coincidence",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "colleague",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "divorce",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "genetic",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "raise",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "severe",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "tell apart",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "absorb",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "consequence",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "crack",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "critical",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "exceed",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "host",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "shift",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "slide",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "terrifying",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "unexpected",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "appeal",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "debate",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "economic",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "encourage",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "exception",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "gathering",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "give up",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "government",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "lifestyle",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "manage",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "average",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "concept",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "encounter",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "experiment",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "media",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "norm",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "rely on",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "researcher",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "volunteer",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cheat",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "excuse",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "honest",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "justify",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "lie",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "participate",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "presumably",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "report",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "score",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sum",
+      "tags": [
+        "kew-unit:u11",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cliff",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "courage",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "engine",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "fantastic",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "motivate",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "steer",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "thrill",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "tightly",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "unlike",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "wing",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "block",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "conquer",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "depth",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "disappointed",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "ease",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "emerge",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "necessity",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "out of time",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "relatively",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "supplies",
+      "tags": [
+        "kew-unit:u12",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { WordType } from '../types'
 import { computeDisplayMastery } from './review-engine.service'
+import { isPhraseWord } from '../utils/word-kind'
 
 export async function getVocabulary(page: number = 1, limit: number = 20) {
   const skip = (page - 1) * limit
@@ -39,26 +40,49 @@ export async function getVocabularyStats(userId: string, type?: WordType) {
 export async function getTrainingStats(userId: string) {
   const stats = await prisma.vocabularyStat.findMany({
     where: { learnerId: userId },
-    select: { type: true, practiceCount: true, reps: true, retrievability: true }
+    select: {
+      type: true,
+      practiceCount: true,
+      reps: true,
+      retrievability: true,
+      word: { select: { word: true } }
+    }
   })
 
-  const result: Record<string, { total: number; mastered: number; avgMastery: number }> = {
-    listening: { total: 0, mastered: 0, avgMastery: 0 },
-    speaking: { total: 0, mastered: 0, avgMastery: 0 },
-    reading: { total: 0, mastered: 0, avgMastery: 0 },
-    writing: { total: 0, mastered: 0, avgMastery: 0 }
+  type TrainingStatRow = (typeof stats)[number]
+  type SkillSummary = {
+    total: number
+    mastered: number
+    avgMastery: number
+    phraseTotal: number
+    phraseMastered: number
   }
+  const result: Record<string, SkillSummary> = {
+    listening: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    speaking: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    reading: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    writing: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 }
+  }
+  const masteryOf = (stat: TrainingStatRow) =>
+    computeDisplayMastery(stat.reps, stat.retrievability)
 
   for (const key of Object.keys(result)) {
     const typeStats = stats.filter(s => s.type === key)
-    const total = typeStats.length
-    const masteryOf = (stat: (typeof typeStats)[number]) =>
-      computeDisplayMastery(stat.reps, stat.retrievability)
-    const mastered = typeStats.filter(s => masteryOf(s) >= 4).length
+    // 「词汇统计」只数单词，短语单独统计，避免单词数虚高。
+    const wordStats = typeStats.filter(s => !isPhraseWord(s.word?.word))
+    const phraseStats = typeStats.filter(s => isPhraseWord(s.word?.word))
+    const total = wordStats.length
+    const mastered = wordStats.filter(s => masteryOf(s) >= 4).length
     const avgMastery = total > 0
-      ? Math.round(typeStats.reduce((sum, s) => sum + masteryOf(s), 0) / total)
+      ? Math.round(wordStats.reduce((sum, s) => sum + masteryOf(s), 0) / total)
       : 0
-    result[key] = { total, mastered, avgMastery }
+    result[key] = {
+      total,
+      mastered,
+      avgMastery,
+      phraseTotal: phraseStats.length,
+      phraseMastered: phraseStats.filter(s => masteryOf(s) >= 4).length
+    }
   }
 
   return result

@@ -12,7 +12,7 @@
         <text class="title">{{ data.book.name }}</text>
         <text class="desc">{{ data.book.description }}</text>
         <view class="stats">
-          <text class="stat">{{ data.book.wordCount }} 词</text>
+          <text class="stat">{{ countLabel(data.book) }}</text>
           <text class="stat">{{ data.unitCount }} 个单元</text>
           <text class="stat">{{ data.book.isFree ? '免费' : '会员' }}</text>
         </view>
@@ -27,7 +27,7 @@
           <text class="unit-no">{{ index + 1 }}</text>
           <view class="unit-copy">
             <text class="unit-title">{{ unit.title }}</text>
-            <text class="unit-meta">{{ unit.wordCount }} 词</text>
+            <text class="unit-meta">{{ countLabel(unit) }}</text>
           </view>
           <text
             :class="['auto-unit', autoMode === 'unit' && autoUnitId === unit.id ? 'is-on' : '']"
@@ -91,6 +91,7 @@ import { bookAPI } from '@/services/learning'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { useUserStore } from '@/stores/user'
 import { requireEnglishStudent } from '@/utils/subject'
+import { countLabel } from '@/utils/wordKind'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { splitWordSyllables, syllableColor } from '@/utils/syllables'

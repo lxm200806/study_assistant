@@ -3,7 +3,7 @@
     <view v-if="currentBook" class="current-bar">
       <text class="current-label">{{ target === 'unit' ? '当前课本' : '当前' }}</text>
       <text class="current-name">{{ currentBook.name }}</text>
-      <text class="current-meta">{{ currentBook.level }} · {{ currentBook.wordCount }} 词</text>
+      <text class="current-meta">{{ currentBook.level }} · {{ countLabel(currentBook) }}</text>
     </view>
 
     <scroll-view v-if="isNarrow" class="grade-scroll" scroll-x enable-flex :show-scrollbar="false">
@@ -76,7 +76,7 @@
             <text v-else-if="isLocked(book)" class="badge lock">锁</text>
           </view>
           <text class="book-level">{{ book.level }}</text>
-          <text class="book-count">{{ book.wordCount }} 词</text>
+          <text class="book-count">{{ countLabel(book) }}</text>
           <text class="book-desc">{{ book.description }}</text>
           <view class="book-actions" @tap.stop>
             <text class="map-link" @tap="openUnits(book)">单元</text>
@@ -138,6 +138,7 @@ import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isBookAccessible } from '@/utils/book-access'
+import { countLabel } from '@/utils/wordKind'
 import type { Book, MeaningType } from '@/types/learning'
 
 interface BookGroup {
@@ -160,6 +161,31 @@ const GROUP_DEFS: BookGroup[] = [
   {
     key: 'jt',
     title: '人教精通',
+    books: []
+  },
+  {
+    key: 'jj',
+    title: '冀教版',
+    books: []
+  },
+  {
+    key: 'xsw',
+    title: '外研新思维',
+    books: []
+  },
+  {
+    key: 're',
+    title: 'Reading Explorer',
+    books: []
+  },
+  {
+    key: 'od',
+    title: 'Oxford Discover',
+    books: []
+  },
+  {
+    key: 'pu',
+    title: 'Power Up',
     books: []
   },
   {
@@ -219,6 +245,44 @@ const GROUP_CODES: Record<string, string[]> = {
     'jt-g5a-2026',
     'jt-g6a-2027'
   ],
+  jj: [
+    'jj-y1a',
+    'jj-y1b',
+    'jj-y2a',
+    'jj-y2b',
+    'jj-y3a',
+    'jj-y3b',
+    'jj-y4a',
+    'jj-y4b',
+    'jj-y5a',
+    'jj-y5b',
+    'jj-y6a',
+    'jj-y6b',
+    'jj-s3a',
+    'jj-s3b',
+    'jj-s4a',
+    'jj-s4b',
+    'jj-s5a',
+    'jj-s5b',
+    'jj-s6a',
+    'jj-s6b',
+    'jj-j7a',
+    'jj-j7b',
+    'jj-j8a',
+    'jj-j8b',
+    'jj-j9a',
+    'jj-s-b1',
+    'jj-s-b2',
+    'jj-s-b3',
+    'jj-s-x1',
+    'jj-s-x2',
+    'jj-s-x3',
+    'jj-s-x4'
+  ],
+  xsw: ['xsw-0', 'xsw-1', 'xsw-2', 'xsw-3', 'xsw-4', 'xsw-5', 'xsw-6'],
+  re: ['re-f', 're-1', 're-2', 're-3', 're-4', 're-5'],
+  od: ['od-f', 'od-1', 'od-2', 'od-3', 'od-4', 'od-5', 'od-6'],
+  pu: ['pu-0', 'pu-1', 'pu-2', 'pu-3', 'pu-4'],
   mse: ['mse-ket', 'mse-pet'],
   cn: ['zhongkao', 'gaokao', 'cet4', 'cet6'],
   kew: ['kew1200', 'kew4500', 'kew7200']
@@ -289,9 +353,9 @@ const currentBook = computed(() => {
 function stageOf(book: Book): string {
   const level = book.level || ''
   const code = book.code || ''
-  if (/^小学/.test(level) || /^(pep-g|jt-g)/.test(code)) return '小学'
-  if (/^初中/.test(level) || /^pep-j/.test(code)) return '初中'
-  if (/^高中/.test(level) || /^pep-s-/.test(code)) return '高中'
+  if (/^小学/.test(level) || /^(pep-g|jt-g|jj-(?:y|s[3-6]))/.test(code)) return '小学'
+  if (/^初中/.test(level) || /^(pep-j|jj-j)/.test(code)) return '初中'
+  if (/^高中/.test(level) || /^(pep-s-|jj-s-)/.test(code)) return '高中'
   return '其他'
 }
 

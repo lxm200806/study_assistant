@@ -1,10 +1,12 @@
-import type { WordData, WordExample } from './types'
+import type { EntryKind, WordData, WordExample } from './types'
 import { asFlatSense, lookupSense, resolveSense, type GlobalSense } from './senses'
 import { identitySenseKey, lookupHeteronymSense } from './heteronyms'
 import { resolveWordDisplay } from './display'
+import { entryKindOf } from '../../utils/word-kind'
 
 export interface BookWordEntry {
   word: string
+  kind: EntryKind
   meaning: string
   phonetic: string
   phoneticUk: string
@@ -149,6 +151,7 @@ export function hydrateBookWord(item: WordData): WordData {
     return {
       ...item,
       word: item.word.trim().toLowerCase(),
+      kind: item.kind || entryKindOf(item.word),
       senseKey: item.senseKey,
       senseLabel: item.senseLabel?.trim() || heteronym.senseLabel,
       meaning: item.meaning?.trim() || heteronym.meaning,
@@ -187,6 +190,7 @@ export function hydrateBookWord(item: WordData): WordData {
   return {
     ...item,
     word: item.word.trim().toLowerCase(),
+    kind: item.kind || entryKindOf(item.word),
     meaning: item.meaning?.trim() || flat.meaning || item.word,
     phonetic: item.phonetic?.trim() || flat.phonetic || '',
     phoneticUk: item.phoneticUk?.trim() || flat.phoneticUk || '',
@@ -226,6 +230,7 @@ export function collectBookWordEntries(words: WordData[]): BookWordEntry[] {
     if (!existing) {
       map.set(key, {
         word,
+        kind: item.kind || entryKindOf(word),
         meaning: item.meaning || word,
         phonetic: item.phonetic || '',
         phoneticUk: item.phoneticUk || '',

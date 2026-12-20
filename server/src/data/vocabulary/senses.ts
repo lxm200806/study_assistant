@@ -1,7 +1,8 @@
 import fs from 'fs'
 import path from 'path'
 import { ENGLISH_RUNTIME } from '../paths'
-import type { CefrLevel, ContentType, TopicCategory } from './types'
+import { entryKindOf } from '../../utils/word-kind'
+import type { CefrLevel, ContentType, EntryKind, TopicCategory } from './types'
 
 /** pending = 待校验；llm = 大模型已校验；verified = 人工已校验 */
 export type LexiconStatus = 'pending' | 'llm' | 'verified'
@@ -44,6 +45,8 @@ export interface LexiconMeaning {
 
 /** 全局词典条目（磁盘存储形态） */
 export interface GlobalSense {
+  /** 单词 / 短语（按拼写是否含空白区分） */
+  kind?: EntryKind
   meanings: LexiconMeaning[]
   phonetic?: PhoneticSet
   topic?: TopicCategory | string
@@ -122,7 +125,9 @@ function readShardFile(file: string): Record<string, GlobalSense> {
   for (const [key, value] of Object.entries(raw)) {
     const word = key.trim().toLowerCase()
     if (!word) continue
-    out[word] = normalizeSenseEntry(value)
+    const entry = normalizeSenseEntry(value)
+    entry.kind = entryKindOf(word)
+    out[word] = entry
   }
   return out
 }
@@ -131,7 +136,9 @@ function writeShardFile(shard: string, entries: Record<string, GlobalSense>) {
   fs.mkdirSync(SENSES_DIR, { recursive: true })
   const sorted: Record<string, GlobalSense> = {}
   for (const key of Object.keys(entries).sort()) {
-    sorted[key] = normalizeSenseEntry(entries[key])
+    const entry = normalizeSenseEntry(entries[key])
+    entry.kind = entryKindOf(key)
+    sorted[key] = entry
   }
   fs.writeFileSync(senseShardPath(shard), `${JSON.stringify(sorted, null, 2)}\n`)
 }
@@ -237,6 +244,7 @@ export function normalizeSenseEntry(raw: any): GlobalSense {
     const phonetic = normalizePhonetic(raw.phonetic)
     const status = normalizeLexiconStatus(raw.status)
     const out: GlobalSense = { meanings, status }
+    if (raw.kind === 'word' || raw.kind === 'phrase') out.kind = raw.kind
     if (phonetic) out.phonetic = phonetic
     if (trimStr(raw.topic)) out.topic = trimStr(raw.topic)
     if (trimStr(raw.level || raw.cefr)) out.level = trimStr(raw.level || raw.cefr)
@@ -280,6 +288,7 @@ export function normalizeSenseEntry(raw: any): GlobalSense {
 
   const status = normalizeLexiconStatus(raw.status)
   const out: GlobalSense = { meanings, status }
+  if (raw.kind === 'word' || raw.kind === 'phrase') out.kind = raw.kind
   if (phonetic) out.phonetic = phonetic
   if (trimStr(raw.topic)) out.topic = trimStr(raw.topic)
   if (trimStr(raw.level || raw.cefr)) out.level = trimStr(raw.level || raw.cefr)
@@ -430,7 +439,9 @@ export function loadGlobalSenses(): Record<string, GlobalSense> {
     for (const [key, value] of Object.entries(raw)) {
       const word = key.trim().toLowerCase()
       if (!word) continue
-      normalized[word] = normalizeSenseEntry(value)
+      const entry = normalizeSenseEntry(value)
+      entry.kind = entryKindOf(word)
+      normalized[word] = entry
     }
   }
 
@@ -455,7 +466,9 @@ function refreshCache(map: Record<string, GlobalSense>) {
   for (const [key, value] of Object.entries(map)) {
     const word = key.trim().toLowerCase()
     if (!word) continue
-    next[word] = normalizeSenseEntry(value)
+    const entry = normalizeSenseEntry(value)
+    entry.kind = entryKindOf(word)
+    next[word] = entry
   }
   cached = next
 }

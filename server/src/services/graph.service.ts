@@ -11,6 +11,7 @@ import { scoreLabel } from './word-score'
 import { loadWordScoreMap, type WordScoreSnapshot } from './word-score.service'
 import { computeDisplayMastery } from './review-engine.service'
 import { todayKey } from '../utils/date-key'
+import { countWordKinds } from '../utils/word-kind'
 import { coarseTheme, getContentTypeLabel, normalizeTopic, presentCoarseThemes, TOPIC_CATEGORIES } from '../data/taxonomy'
 import { asFlatSense, loadSenseHeads } from '../data/vocabulary/senses'
 import type { ContentType, TopicCategory } from '../data/vocabulary/types'
@@ -339,7 +340,12 @@ export async function getBookMap(userId: string, bookCode: string) {
     .map(t => t.topic)
 
   return {
-    book: { code: book.code, name: book.name, wordCount: book.wordCount },
+    book: {
+      code: book.code,
+      name: book.name,
+      wordCount: book.wordCount,
+      ...countWordKinds(bookWords.map(bv => bv.word.word))
+    },
     summary: buildSummary(words),
     scoreSummary: buildScoreSummary(words),
     byContentType: buildContentTypeStats(words),

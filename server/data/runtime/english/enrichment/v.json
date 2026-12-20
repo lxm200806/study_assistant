@@ -1,4 +1,60 @@
 {
+  "v": {
+    "phrases": [
+      {
+        "text": "V belt",
+        "meanings": [
+          "三角皮带；V 型皮带"
+        ]
+      },
+      {
+        "text": "V sign",
+        "meanings": [
+          "表赞成之 V 形记号"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "v",
+      "uk": "viː",
+      "us": "viː"
+    }
+  },
+  "v-neck": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "V-necks"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "V-necked"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "V-neck",
+      "uk": "ˈviː-nek",
+      "us": "ˈviː-nek"
+    }
+  },
+  "v-shaped": {
+    "syllables": {
+      "spelling": "V-shaped",
+      "uk": "viː-ʃeɪpt",
+      "us": "viː-ʃeɪpt"
+    }
+  },
+  "v-sign": {
+    "syllables": {
+      "spelling": "V-sign",
+      "uk": "ˈviː saɪn",
+      "us": "ˈviː saɪn"
+    }
+  },
   "vacancy": {
     "wordForms": [
       {
@@ -643,6 +699,66 @@
       ]
     }
   },
+  "vacillate": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vacillating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vacillates"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vacillated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vacillated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "vacillation"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-ci-llate",
+      "uk": "ˈvæ-sə-leɪt",
+      "us": "ˈvæ-sə-leɪt"
+    }
+  },
+  "vacuous": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "vacuousness"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "vacuously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-cu-ous",
+      "uk": "ˈvæ-kju-əs",
+      "us": "ˈvæ-kju-əs"
+    }
+  },
   "vacuum": {
     "wordForms": [
       {
@@ -792,6 +908,125 @@
       ]
     }
   },
+  "vacuuming": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "vacuum"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vacuum pump",
+        "meanings": [
+          "[机]真空泵"
+        ]
+      },
+      {
+        "text": "in a vacuum",
+        "meanings": [
+          "似在真空中"
+        ]
+      },
+      {
+        "text": "high vacuum",
+        "meanings": [
+          "高度真空，高真空"
+        ]
+      },
+      {
+        "text": "vacuum distillation",
+        "meanings": [
+          "真空蒸馏"
+        ]
+      },
+      {
+        "text": "vacuum cleaner",
+        "meanings": [
+          "吸尘器；真空吸尘器；真空清洁器"
+        ]
+      },
+      {
+        "text": "vacuum system",
+        "meanings": [
+          "真空系统"
+        ]
+      },
+      {
+        "text": "vacuum degree",
+        "meanings": [
+          "真空度"
+        ]
+      },
+      {
+        "text": "vacuum drying",
+        "meanings": [
+          "真空干燥"
+        ]
+      },
+      {
+        "text": "vacuum packaging",
+        "meanings": [
+          "真空包装"
+        ]
+      },
+      {
+        "text": "vacuum furnace",
+        "meanings": [
+          "真空炉；退火炉"
+        ]
+      },
+      {
+        "text": "vacuum filter",
+        "meanings": [
+          "真空滤器"
+        ]
+      },
+      {
+        "text": "vacuum tube",
+        "meanings": [
+          "真空管；电子管"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-cuu-ming",
+      "uk": "ˈvæ-kjuː-mɪŋ",
+      "us": "ˈvæ-kjuː-mɪŋ"
+    }
+  },
+  "vagary": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vagaries"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-ga-ry",
+      "uk": "ˈveɪ-ɡə-ri",
+      "us": "ˈveɪ-ɡə-ri"
+    }
+  },
+  "vagrant": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vagrants"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-grant",
+      "uk": "ˈveɪ-ɡrənt",
+      "us": "ˈveɪ-ɡrənt"
+    }
+  },
   "vague": {
     "wordForms": [
       {
@@ -831,6 +1066,28 @@
           "audio": "phonemes/28.mp3"
         }
       ]
+    }
+  },
+  "vaguely": {
+    "syllables": {
+      "spelling": "vague-ly",
+      "uk": "ˈveɪɡ-li",
+      "us": "ˈveɪɡ-li"
+    }
+  },
+  "vagueness": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "vague"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vague-ness",
+      "uk": "ˈveɪɡ-nəs",
+      "us": "ˈveɪɡ-nəs"
     }
   },
   "vain": {
@@ -899,6 +1156,51 @@
   "vainly": {
     "pronunciation": {
       "wordAudio": "word/vainly.mp3"
+    }
+  },
+  "vale": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vales"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vale",
+      "uk": "veɪl",
+      "us": "veɪl"
+    }
+  },
+  "valediction": {
+    "syllables": {
+      "spelling": "va-le-dic-tion",
+      "uk": "ˌvæ-lɪ-ˈdɪk-ʃ(ə)n",
+      "us": "ˌvæ-lɪ-ˈdɪk-ʃ(ə)n"
+    }
+  },
+  "valentine": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "valentines"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "Valentine's Day",
+        "meanings": [
+          "情人节"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-len-tine",
+      "uk": "ˈvæ-lən-taɪn",
+      "us": "ˈvæ-lən-taɪn"
     }
   },
   "valiant": {
@@ -1437,6 +1739,20 @@
       "wordAudio": "word/valor.mp3"
     }
   },
+  "valorous": {
+    "syllables": {
+      "spelling": "valorous",
+      "uk": "ˈvælərəs",
+      "us": "ˈvælərəs"
+    }
+  },
+  "valour": {
+    "syllables": {
+      "spelling": "va-lour",
+      "uk": "ˈvæ-lə(r)",
+      "us": "ˈvæ-lər"
+    }
+  },
   "valuable": {
     "wordForms": [
       {
@@ -1546,6 +1862,59 @@
           ]
         }
       ]
+    }
+  },
+  "valuation": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "valuations"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "market valuation",
+        "meanings": [
+          "上市公司股票市值；市场估价"
+        ]
+      },
+      {
+        "text": "asset valuation",
+        "meanings": [
+          "资产估价，资产估值"
+        ]
+      },
+      {
+        "text": "business valuation",
+        "meanings": [
+          "经济评价，企业评估"
+        ]
+      },
+      {
+        "text": "stock valuation",
+        "meanings": [
+          "股票估价"
+        ]
+      },
+      {
+        "text": "inventory valuation",
+        "meanings": [
+          "存货估价"
+        ]
+      },
+      {
+        "text": "customs valuation",
+        "meanings": [
+          "海关估值"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-lu-a-tion",
+      "uk": "ˌvæ-lju-ˈeɪ-ʃ(ə)n",
+      "us": "ˌvæ-lju-ˈeɪ-ʃ(ə)n"
     }
   },
   "value": {
@@ -1686,6 +2055,47 @@
           ]
         }
       ]
+    }
+  },
+  "value-added": {
+    "syllables": {
+      "spelling": "value-added",
+      "uk": "ˈvæljuː ˈædɪd",
+      "us": "ˈvæljuː ˈædɪd"
+    }
+  },
+  "valued": {
+    "phrases": [
+      {
+        "text": "valued customer",
+        "meanings": [
+          "重要客户"
+        ]
+      },
+      {
+        "text": "valued member",
+        "meanings": [
+          "尊贵的成员"
+        ]
+      },
+      {
+        "text": "single valued",
+        "meanings": [
+          "单值的"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "val-ued",
+      "uk": "ˈvæl-juːd",
+      "us": "ˈvæl-juːd"
+    }
+  },
+  "valueless": {
+    "syllables": {
+      "spelling": "va-lue-less",
+      "uk": "ˈvæ-ljuː-ləs",
+      "us": "ˈvæ-ljuː-ləs"
     }
   },
   "valve": {
@@ -1836,6 +2246,13 @@
       ]
     }
   },
+  "valves": {
+    "syllables": {
+      "spelling": "valves",
+      "uk": "vælvz",
+      "us": "vælvz"
+    }
+  },
   "vampire": {
     "syllables": {
       "spelling": "vam-pire",
@@ -1964,6 +2381,45 @@
       ]
     }
   },
+  "vanadium": {
+    "phrases": [
+      {
+        "text": "vanadium steel",
+        "meanings": [
+          "钒钢"
+        ]
+      },
+      {
+        "text": "vanadium pentoxide",
+        "meanings": [
+          "五氧化二钒"
+        ]
+      },
+      {
+        "text": "vanadium oxide",
+        "meanings": [
+          "氧化钒"
+        ]
+      },
+      {
+        "text": "vanadium slag",
+        "meanings": [
+          "n. 钒渣"
+        ]
+      },
+      {
+        "text": "vanadium dioxide",
+        "meanings": [
+          "二氧化钒"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-na-dium",
+      "uk": "və-ˈneɪ-diəm",
+      "us": "və-ˈneɪ-diəm"
+    }
+  },
   "vancouver": {
     "phrases": [
       {
@@ -1988,6 +2444,36 @@
   "vandal": {
     "pronunciation": {
       "wordAudio": "word/vandal.mp3"
+    }
+  },
+  "vanessa": {
+    "syllables": {
+      "spelling": "Vanessa",
+      "uk": "ˈvəˈnesə",
+      "us": "ˈvəˈnesə"
+    }
+  },
+  "vanguard": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vanguards"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vanguard technology",
+        "meanings": [
+          "先进技术，先进生产工艺；万古科技"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "van-guard",
+      "uk": "ˈvæn-ɡɑːd",
+      "us": "ˈvæn-ɡɑːrd"
     }
   },
   "vanilla": {
@@ -2187,6 +2673,35 @@
       ]
     }
   },
+  "vanished": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "vanish"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vanish from",
+        "meanings": [
+          "从…失去；从…消失"
+        ]
+      },
+      {
+        "text": "vanish away",
+        "meanings": [
+          "消失"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-nished",
+      "uk": "ˈvæ-nɪʃt",
+      "us": "ˈvæ-nɪʃt"
+    }
+  },
   "vanity": {
     "wordForms": [
       {
@@ -2365,6 +2880,21 @@
       ]
     }
   },
+  "vapid": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "vapidity"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-pid",
+      "uk": "ˈvæ-pɪd",
+      "us": "ˈvæ-pɪd"
+    }
+  },
   "vapor": {
     "wordForms": [
       {
@@ -2455,6 +2985,45 @@
           ]
         }
       ]
+    }
+  },
+  "vaporize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vaporizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vaporizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vaporized"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vaporized"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "vaporization"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-po-rize",
+      "uk": "ˈveɪ-pə-raɪz",
+      "us": "ˈveɪ-pə-raɪz"
     }
   },
   "vapour": {
@@ -2554,6 +3123,13 @@
           ]
         }
       ]
+    }
+  },
+  "vaqueros": {
+    "syllables": {
+      "spelling": "vaqueros",
+      "uk": "væˈkeərəʊz",
+      "us": "væˈkeroʊz"
     }
   },
   "variable": {
@@ -3024,6 +3600,46 @@
       ]
     }
   },
+  "varied": {
+    "phrases": [
+      {
+        "text": "vary with",
+        "meanings": [
+          "随…而变化"
+        ]
+      },
+      {
+        "text": "vary from",
+        "meanings": [
+          "不同"
+        ]
+      },
+      {
+        "text": "vary in",
+        "meanings": [
+          "在……方面变化；在……方面有差异"
+        ]
+      },
+      {
+        "text": "vary in size",
+        "meanings": [
+          "大小不同"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "va-ried",
+      "uk": "ˈveə-rid",
+      "us": "ˈveə-rid"
+    }
+  },
+  "variegated": {
+    "syllables": {
+      "spelling": "va-rie-ga-ted",
+      "uk": "ˈveə-rɪə-ɡeɪ-tɪd",
+      "us": "ˈve-rɪ-ɡeɪ-tɪd"
+    }
+  },
   "variety": {
     "wordForms": [
       {
@@ -3254,6 +3870,81 @@
       ]
     }
   },
+  "variously": {
+    "syllables": {
+      "spelling": "va-rious-ly",
+      "uk": "ˈveə-riəs-li",
+      "us": "ˈve-riəs-li"
+    }
+  },
+  "varnish": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "varnishing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "varnishes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "varnished"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "varnished"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "baking varnish",
+        "meanings": [
+          "烘干清漆，烤干清漆"
+        ]
+      },
+      {
+        "text": "nail varnish",
+        "meanings": [
+          "指甲油（等于nail polish）"
+        ]
+      },
+      {
+        "text": "gloss varnish",
+        "meanings": [
+          "上光漆；有光清漆"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "var-nish",
+      "uk": "ˈvɑː-nɪʃ",
+      "us": "ˈvɑːr-nɪʃ"
+    }
+  },
+  "varsity": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "varsities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "var-si-ty",
+      "uk": "ˈvɑː-sə-ti",
+      "us": "ˈvɑːr-sə-ti"
+    }
+  },
   "vary": {
     "wordForms": [
       {
@@ -3355,6 +4046,33 @@
           ]
         }
       ]
+    }
+  },
+  "varying": {
+    "phrases": [
+      {
+        "text": "time varying",
+        "meanings": [
+          "adj. 随时间变化的"
+        ]
+      },
+      {
+        "text": "varying load",
+        "meanings": [
+          "变动负荷；不定负荷"
+        ]
+      },
+      {
+        "text": "varying measures",
+        "meanings": [
+          "不同的方法；多种手段"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "varying",
+      "uk": "ˈveəriɪŋ",
+      "us": "ˈveriɪŋ"
     }
   },
   "vase": {
@@ -3475,6 +4193,66 @@
       ]
     }
   },
+  "vastness": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vastnesses"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "vast"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vast-ness",
+      "uk": "ˈvɑːst-nəs",
+      "us": "ˈvæst-nəs"
+    }
+  },
+  "vat": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vatting"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vats"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vatted"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vatted"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "vats"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vat",
+      "uk": "væt",
+      "us": "væt"
+    }
+  },
   "vault": {
     "wordForms": [
       {
@@ -3549,6 +4327,53 @@
           ]
         }
       ]
+    }
+  },
+  "vaultings": {
+    "syllables": {
+      "spelling": "vaultings",
+      "uk": "ˈvɔːltɪŋz",
+      "us": "ˈvɔːltɪŋz"
+    }
+  },
+  "vaunt": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vaunting"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vaunts"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vaunted"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vaunted"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vaunt",
+      "uk": "vɔːnt",
+      "us": "vɔːnt"
+    }
+  },
+  "vaunted": {
+    "syllables": {
+      "spelling": "vaun-ted",
+      "uk": "ˈvɔːn-tɪd",
+      "us": "ˈvɔn-tɪd"
     }
   },
   "vcd": {
@@ -3806,6 +4631,13 @@
       ]
     }
   },
+  "vega": {
+    "syllables": {
+      "spelling": "Vega",
+      "uk": "ˈviːɡə",
+      "us": "ˈveɪɡə"
+    }
+  },
   "vegan": {
     "pronunciation": {
       "wordAudio": "word/vegan.mp3"
@@ -3963,6 +4795,27 @@
           ]
         }
       ]
+    }
+  },
+  "vegetables": {
+    "phrases": [
+      {
+        "text": "frozen vegetables",
+        "meanings": [
+          "冷冻蔬菜，速冻蔬菜"
+        ]
+      },
+      {
+        "text": "grow vegetables",
+        "meanings": [
+          "种蔬菜"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vege-ta-bles",
+      "uk": "ˈvedʒ-tə-b(ə)lz",
+      "us": "ˈvedʒ-tə-b(ə)lz"
     }
   },
   "vegetarian": {
@@ -4501,6 +5354,21 @@
       ]
     }
   },
+  "veiled": {
+    "phrases": [
+      {
+        "text": "under the veil of",
+        "meanings": [
+          "以…为借口"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "veiled",
+      "uk": "veɪld",
+      "us": "veɪld"
+    }
+  },
   "vein": {
     "wordForms": [
       {
@@ -4598,6 +5466,27 @@
           ]
         }
       ]
+    }
+  },
+  "velarium": {
+    "syllables": {
+      "spelling": "velarium",
+      "uk": "vɪˈleəriəm",
+      "us": "vɪˈleriəm"
+    }
+  },
+  "velcro": {
+    "syllables": {
+      "spelling": "vel-cro",
+      "uk": "ˈvel-krəʊ",
+      "us": "ˈvel-kroʊ"
+    }
+  },
+  "velociraptor": {
+    "syllables": {
+      "spelling": "Ve-lo-ci-rap-tor",
+      "uk": "və-ˈlɒ-sɪ-ræp-tə(r)",
+      "us": "və-ˈlɑː-sɪ-ræp-tər"
     }
   },
   "velocity": {
@@ -4814,6 +5703,77 @@
       ]
     }
   },
+  "venal": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "venality"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ve-nal",
+      "uk": "ˈviː-n(ə)l",
+      "us": "ˈviː-n(ə)l"
+    }
+  },
+  "vend": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vending"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vends"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vended"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vended"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vend",
+      "uk": "vend",
+      "us": "vend"
+    }
+  },
+  "vending": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "vend"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vending machine",
+        "meanings": [
+          "自动贩卖机，自动售货机"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ven-ding",
+      "uk": "ˈven-dɪŋ",
+      "us": "ˈven-dɪŋ"
+    }
+  },
   "vendor": {
     "wordForms": [
       {
@@ -4893,6 +5853,48 @@
           ]
         }
       ]
+    }
+  },
+  "veneer": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "veneers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "wood veneer",
+        "meanings": [
+          "薄木片"
+        ]
+      },
+      {
+        "text": "veneer board",
+        "meanings": [
+          "胶合板"
+        ]
+      },
+      {
+        "text": "core veneer",
+        "meanings": [
+          "中心单板"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ve-neer",
+      "uk": "və-ˈnɪə(r)",
+      "us": "və-ˈnɪr"
+    }
+  },
+  "venerable": {
+    "syllables": {
+      "spelling": "ve-ne-ra-ble",
+      "uk": "ˈve-nə-rə-b(ə)l",
+      "us": "ˈve-nə-rə-b(ə)l"
     }
   },
   "venerate": {
@@ -4986,6 +5988,20 @@
       ]
     }
   },
+  "venetian": {
+    "syllables": {
+      "spelling": "Venetian",
+      "uk": "vɪˈniːʃən",
+      "us": "vəˈniʃən"
+    }
+  },
+  "venezuela": {
+    "syllables": {
+      "spelling": "Ve-ne-zue-la",
+      "uk": "ˌve-nə-ˈzweɪ-lə",
+      "us": "ˌve-nə-ˈzweɪ-lə"
+    }
+  },
   "vengeance": {
     "syllables": {
       "spelling": "ven-geance",
@@ -5046,6 +6062,28 @@
           ]
         }
       ]
+    }
+  },
+  "vengeful": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "vengefully"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "venge-ful",
+      "uk": "ˈvendʒ-f(ə)l",
+      "us": "ˈvendʒ-f(ə)l"
+    }
+  },
+  "venice": {
+    "syllables": {
+      "spelling": "Ve-nice",
+      "uk": "ˈve-nɪs",
+      "us": "ˈve-nɪs"
     }
   },
   "venom": {
@@ -5162,6 +6200,21 @@
           ]
         }
       ]
+    }
+  },
+  "venomous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "venomously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ve-no-mous",
+      "uk": "ˈve-nə-məs",
+      "us": "ˈve-nə-məs"
     }
   },
   "vent": {
@@ -5349,6 +6402,102 @@
       ]
     }
   },
+  "ventilation": {
+    "wordForms": [
+      {
+        "kind": "verb",
+        "values": [
+          "ventilate"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ventilation system",
+        "meanings": [
+          "通风系统"
+        ]
+      },
+      {
+        "text": "mine ventilation",
+        "meanings": [
+          "矿井通风；矿山通风"
+        ]
+      },
+      {
+        "text": "natural ventilation",
+        "meanings": [
+          "自然通风"
+        ]
+      },
+      {
+        "text": "mechanical ventilation",
+        "meanings": [
+          "机械通风；强制通风"
+        ]
+      },
+      {
+        "text": "ventilation equipment",
+        "meanings": [
+          "通风设备；空调设备"
+        ]
+      },
+      {
+        "text": "air ventilation",
+        "meanings": [
+          "空气通风"
+        ]
+      },
+      {
+        "text": "ventilation shaft",
+        "meanings": [
+          "通风井，通风井道"
+        ]
+      },
+      {
+        "text": "ventilation rate",
+        "meanings": [
+          "通风率；换气次数"
+        ]
+      },
+      {
+        "text": "ventilation fan",
+        "meanings": [
+          "通风设备"
+        ]
+      },
+      {
+        "text": "forced ventilation",
+        "meanings": [
+          "强制通风；机械通风"
+        ]
+      },
+      {
+        "text": "ventilation quantity",
+        "meanings": [
+          "通风量"
+        ]
+      },
+      {
+        "text": "exhaust ventilation",
+        "meanings": [
+          "抽出通风；排气通风"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ven-ti-la-tion",
+      "uk": "ˌven-tɪ-ˈleɪ-ʃ(ə)n",
+      "us": "ˌven-tɪ-ˈleɪ-ʃ(ə)n"
+    }
+  },
+  "ventriloquism": {
+    "syllables": {
+      "spelling": "ventriloquism",
+      "uk": "venˈtrɪləkwɪzəm",
+      "us": "venˈtrɪləkwɪzəm"
+    }
+  },
   "venture": {
     "wordForms": [
       {
@@ -5509,6 +6658,13 @@
       ]
     }
   },
+  "venturesome": {
+    "syllables": {
+      "spelling": "ven-ture-some",
+      "uk": "ˈven-tʃə-səm",
+      "us": "ˈven-tʃər-səm"
+    }
+  },
   "venue": {
     "wordForms": [
       {
@@ -5641,6 +6797,28 @@
       ]
     }
   },
+  "vera": {
+    "syllables": {
+      "spelling": "Vera",
+      "uk": "ˈvɪərə",
+      "us": "ˈvɪrə"
+    }
+  },
+  "veranda": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "verandas"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ve-ran-da",
+      "uk": "və-ˈræn-də",
+      "us": "və-ˈræn-də"
+    }
+  },
   "verb": {
     "wordForms": [
       {
@@ -5758,6 +6936,20 @@
       ]
     }
   },
+  "verb-ed": {
+    "syllables": {
+      "spelling": "verb-ed",
+      "uk": "vɜːb ed",
+      "us": "vɜːrb ed"
+    }
+  },
+  "verb-ing": {
+    "syllables": {
+      "spelling": "verb-ing",
+      "uk": "ˈvɜːb ɪŋ",
+      "us": "ˈvɜːrb ɪŋ"
+    }
+  },
   "verbal": {
     "phrases": [
       {
@@ -5849,6 +7041,28 @@
       ]
     }
   },
+  "verbose": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "verbosity"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ver-bose",
+      "uk": "vɜː-ˈbəʊs",
+      "us": "vɜːr-ˈboʊs"
+    }
+  },
+  "verdant": {
+    "syllables": {
+      "spelling": "ver-dant",
+      "uk": "ˈvɜː-d(ə)nt",
+      "us": "ˈvɜːr-d(ə)nt"
+    }
+  },
   "verdict": {
     "wordForms": [
       {
@@ -5915,6 +7129,13 @@
           ]
         }
       ]
+    }
+  },
+  "verdure": {
+    "syllables": {
+      "spelling": "ver-dure",
+      "uk": "ˈvɜː-dʒə(r)",
+      "us": "ˈvɜːr-dʒər"
     }
   },
   "verge": {
@@ -6107,6 +7328,20 @@
       ]
     }
   },
+  "veritable": {
+    "syllables": {
+      "spelling": "ve-ri-ta-ble",
+      "uk": "ˈve-rɪ-tə-b(ə)l",
+      "us": "ˈve-rɪ-tə-b(ə)l"
+    }
+  },
+  "vermeer": {
+    "syllables": {
+      "spelling": "Vermeer",
+      "uk": "vɜːˈmɪə(r)",
+      "us": "vərˈmɪr"
+    }
+  },
   "vernacular": {
     "wordForms": [
       {
@@ -6196,6 +7431,20 @@
           ]
         }
       ]
+    }
+  },
+  "versa": {
+    "syllables": {
+      "spelling": "ver-sa",
+      "uk": "ˈvɜː-sə",
+      "us": "ˈvɜːr-sə"
+    }
+  },
+  "versailles": {
+    "syllables": {
+      "spelling": "Ver-sailles",
+      "uk": "və-ˈsaɪ",
+      "us": "vər-ˈsaɪ"
     }
   },
   "versatile": {
@@ -6290,6 +7539,21 @@
           ]
         }
       ]
+    }
+  },
+  "versatility": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "versatile"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ver-sa-ti-li-ty",
+      "uk": "ˌvɜː-sə-ˈtɪ-lə-ti",
+      "us": "ˌvɜːr-sə-ˈtɪ-lə-ti"
     }
   },
   "verse": {
@@ -6551,6 +7815,28 @@
       ]
     }
   },
+  "vertebrate": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vertebrates"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ver-te-brate",
+      "uk": "ˈvɜː-tɪ-brət",
+      "us": "ˈvɜːr-tɪ-brət"
+    }
+  },
+  "vertex": {
+    "syllables": {
+      "spelling": "vertex",
+      "uk": "ˈvɜː.teks",
+      "us": "ˈvɜːr.teks"
+    }
+  },
   "vertical": {
     "wordForms": [
       {
@@ -6702,6 +7988,59 @@
           ]
         }
       ]
+    }
+  },
+  "verticality": {
+    "syllables": {
+      "spelling": "ver-ti-ca-li-ty",
+      "uk": "ˌvɜː-tɪ-ˈkæ-lɪ-ti",
+      "us": "ˌvɜːr-tɪ-ˈkæ-lɪ-ti"
+    }
+  },
+  "vertically": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "vertical"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ver-tica-lly",
+      "uk": "ˈvɜː-tɪk-li",
+      "us": "ˈvɜːr-tɪk-li"
+    }
+  },
+  "vertigo": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vertigoes",
+          "vertigines"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "cervical vertigo",
+        "meanings": [
+          "颈性眩晕，颈椎性眩晕"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ver-ti-go",
+      "uk": "ˈvɜː-tɪ-ɡəʊ",
+      "us": "ˈvɜːr-tɪ-ɡoʊ"
+    }
+  },
+  "verve": {
+    "syllables": {
+      "spelling": "verve",
+      "uk": "vɜːv",
+      "us": "vɜːrv"
     }
   },
   "very": {
@@ -7011,6 +8350,36 @@
       ]
     }
   },
+  "vestige": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vestiges"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ve-stige",
+      "uk": "ˈve-stɪdʒ",
+      "us": "ˈve-stɪdʒ"
+    }
+  },
+  "vestment": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vestments"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vest-ment",
+      "uk": "ˈvest-mənt",
+      "us": "ˈvest-mənt"
+    }
+  },
   "vet": {
     "wordForms": [
       {
@@ -7244,6 +8613,13 @@
       ]
     }
   },
+  "veterinarians": {
+    "syllables": {
+      "spelling": "veterinarians",
+      "uk": "ˌvetərɪˈneəriənz",
+      "us": "ˌvetərɪˈneriənz"
+    }
+  },
   "veto": {
     "wordForms": [
       {
@@ -7389,6 +8765,21 @@
       ]
     }
   },
+  "vexed": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "vex"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vexed",
+      "uk": "vekst",
+      "us": "vekst"
+    }
+  },
   "vexing": {
     "pronunciation": {
       "wordAudio": "word/vexing.mp3"
@@ -7481,6 +8872,13 @@
           ]
         }
       ]
+    }
+  },
+  "viands": {
+    "syllables": {
+      "spelling": "viands",
+      "uk": "ˈvaɪəndz",
+      "us": "ˈvaɪəndz"
     }
   },
   "vibrant": {
@@ -7631,6 +9029,147 @@
       ]
     }
   },
+  "vibration": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vibrations"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vibration control",
+        "meanings": [
+          "振动控制；防振"
+        ]
+      },
+      {
+        "text": "vibration isolation",
+        "meanings": [
+          "[机]隔振"
+        ]
+      },
+      {
+        "text": "vibration frequency",
+        "meanings": [
+          "频率；振动频率；波动频率"
+        ]
+      },
+      {
+        "text": "vibration analysis",
+        "meanings": [
+          "振动分析"
+        ]
+      },
+      {
+        "text": "random vibration",
+        "meanings": [
+          "随机振动"
+        ]
+      },
+      {
+        "text": "torsional vibration",
+        "meanings": [
+          "扭转振动"
+        ]
+      },
+      {
+        "text": "free vibration",
+        "meanings": [
+          "自由振动，自由振荡"
+        ]
+      },
+      {
+        "text": "vibration mode",
+        "meanings": [
+          "振型；振动模；振动方式"
+        ]
+      },
+      {
+        "text": "vibration test",
+        "meanings": [
+          "[物]振动试验"
+        ]
+      },
+      {
+        "text": "mechanical vibration",
+        "meanings": [
+          "机械振动"
+        ]
+      },
+      {
+        "text": "nonlinear vibration",
+        "meanings": [
+          "非线性振动"
+        ]
+      },
+      {
+        "text": "forced vibration",
+        "meanings": [
+          "强迫振动；强制振动"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-bra-tion",
+      "uk": "vaɪ-ˈbreɪ-ʃ(ə)n",
+      "us": "vaɪ-ˈbreɪ-ʃ(ə)n"
+    }
+  },
+  "vibrator": {
+    "syllables": {
+      "spelling": "vi-bra-tor",
+      "uk": "vaɪ-ˈbreɪ-tə(r)",
+      "us": "ˈvaɪ-breɪ-tər"
+    }
+  },
+  "vicar": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vicars"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-car",
+      "uk": "ˈvɪ-kə(r)",
+      "us": "ˈvɪ-kər"
+    }
+  },
+  "vicarage": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vicarages"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vicarage",
+      "uk": "ˈvɪ-kə-rɪdʒ",
+      "us": "ˈvɪ-kə-rɪdʒ"
+    }
+  },
+  "vicarious": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "vicariously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-ca-rious",
+      "uk": "vɪ-ˈkeə-riəs",
+      "us": "vaɪ-ˈke-riəs"
+    }
+  },
   "vice": {
     "wordForms": [
       {
@@ -7692,6 +9231,35 @@
           ]
         }
       ]
+    }
+  },
+  "vice-": {
+    "syllables": {
+      "spelling": "vice-",
+      "uk": "vaɪs",
+      "us": "vaɪs"
+    }
+  },
+  "vice-president": {
+    "phrases": [
+      {
+        "text": "executive vice-president",
+        "meanings": [
+          "执行副总裁"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vice-president",
+      "uk": "ˌvaɪs ˈprezɪdənt",
+      "us": "ˌvaɪs ˈprezɪdənt"
+    }
+  },
+  "vice-principal": {
+    "syllables": {
+      "spelling": "vice-principal",
+      "uk": "vaɪs ˈprɪnsɪpəl",
+      "us": "vaɪs ˈprɪnsəpəl"
     }
   },
   "vicinity": {
@@ -7901,6 +9469,28 @@
           ]
         }
       ]
+    }
+  },
+  "vicissitude": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vicissitudes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-ci-ssi-tude",
+      "uk": "vɪ-ˈsɪ-sɪ-tjuːd",
+      "us": "vɪ-ˈsɪ-sɪ-tuːd"
+    }
+  },
+  "vicky": {
+    "syllables": {
+      "spelling": "Vi-cky",
+      "uk": "ˈvɪ-ki",
+      "us": "ˈvɪ-ki"
     }
   },
   "victim": {
@@ -8167,6 +9757,42 @@
       ]
     }
   },
+  "victoria": {
+    "phrases": [
+      {
+        "text": "Victoria Peak",
+        "meanings": [
+          "（香港）太平山"
+        ]
+      },
+      {
+        "text": "Victoria Harbour",
+        "meanings": [
+          "（香港）维多利亚港"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Vic-to-ria",
+      "uk": "vɪk-ˈtɔː-riə",
+      "us": "vɪk-ˈtɔː-riə"
+    }
+  },
+  "victorian": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Victorians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vic-to-rian",
+      "uk": "vɪk-ˈtɔː-rɪən",
+      "us": "vɪk-ˈtɔː-riən"
+    }
+  },
   "victorious": {
     "wordForms": [
       {
@@ -8344,6 +9970,13 @@
           ]
         }
       ]
+    }
+  },
+  "victuals": {
+    "syllables": {
+      "spelling": "victuals",
+      "uk": "ˈvɪt ə lz",
+      "us": "ˈvɪt ə lz"
     }
   },
   "video": {
@@ -8823,6 +10456,13 @@
       "us": "ˌviːet-ˈnɑːm"
     }
   },
+  "vietnamese": {
+    "syllables": {
+      "spelling": "Vietnamese",
+      "uk": "ˌvjetnəˈmiːz",
+      "us": "ˌvjetnəˈmiːz"
+    }
+  },
   "view": {
     "wordForms": [
       {
@@ -9015,6 +10655,28 @@
       ]
     }
   },
+  "viewership": {
+    "syllables": {
+      "spelling": "viewership",
+      "uk": "ˈvjuːəʃɪp",
+      "us": "ˈvjuːərʃɪp"
+    }
+  },
+  "viewfinder": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "viewfinders"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "view-fin-der",
+      "uk": "ˈvjuː-faɪn-də(r)",
+      "us": "ˈvjuː-faɪn-dər"
+    }
+  },
   "viewing": {
     "pronunciation": {
       "wordAudio": "word/viewing.mp3"
@@ -9142,6 +10804,63 @@
       ]
     }
   },
+  "vigilant": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "vigilance"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "vigilantly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-gi-lant",
+      "uk": "ˈvɪ-dʒɪ-lənt",
+      "us": "ˈvɪ-dʒɪ-lənt"
+    }
+  },
+  "vignette": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vignettes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vign-ette",
+      "uk": "vɪn-ˈjet",
+      "us": "vɪn-ˈjet"
+    }
+  },
+  "vigor": {
+    "phrases": [
+      {
+        "text": "vigor and vitality",
+        "meanings": [
+          "生机与活力"
+        ]
+      },
+      {
+        "text": "seed vigor",
+        "meanings": [
+          "种子生活力"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-gor",
+      "uk": "ˈvɪ-ɡə(r)",
+      "us": "ˈvɪ-ɡər"
+    }
+  },
   "vigorous": {
     "wordForms": [
       {
@@ -9191,6 +10910,13 @@
           "audio": "phonemes/119.mp3"
         }
       ]
+    }
+  },
+  "vigorously": {
+    "syllables": {
+      "spelling": "vi-go-rous-ly",
+      "uk": "ˈvɪ-ɡə-rəs-li",
+      "us": "ˈvɪ-ɡə-rəs-li"
     }
   },
   "vigour": {
@@ -9252,6 +10978,11 @@
           ]
         }
       ]
+    }
+  },
+  "vihuela": {
+    "syllables": {
+      "spelling": "vihuela"
     }
   },
   "viking": {
@@ -9328,6 +11059,45 @@
           ]
         }
       ]
+    }
+  },
+  "vilify": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vilifying"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vilifies"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vilified"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vilified"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "vilification"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-li-fy",
+      "uk": "ˈvɪ-lɪ-faɪ",
+      "us": "ˈvɪ-lɪ-faɪ"
     }
   },
   "villa": {
@@ -9587,6 +11357,13 @@
       ]
     }
   },
+  "villages": {
+    "syllables": {
+      "spelling": "vi-lla-ges",
+      "uk": "ˈvɪ-lɪ-dʒɪz",
+      "us": "ˈvɪ-lɪ-dʒɪz"
+    }
+  },
   "villain": {
     "wordForms": [
       {
@@ -9653,6 +11430,28 @@
           ]
         }
       ]
+    }
+  },
+  "vinaigrette": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vinaigrettes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-nai-grette",
+      "uk": "ˌvɪ-nɪ-ˈɡret",
+      "us": "ˌvɪ-nɪ-ˈɡret"
+    }
+  },
+  "vince": {
+    "syllables": {
+      "spelling": "Vince",
+      "uk": "vɪns",
+      "us": "vins"
     }
   },
   "vincent": {
@@ -10066,6 +11865,29 @@
           ]
         }
       ]
+    }
+  },
+  "vineyard": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vineyards"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "martha's vineyard",
+        "meanings": [
+          "马沙文雅岛；马撒葡萄园岛（岛屿名，位于美国马萨诸塞州东南海岸附近）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vine-yard",
+      "uk": "ˈvɪn-jəd",
+      "us": "ˈvɪn-jərd"
     }
   },
   "vintage": {
@@ -10623,6 +12445,13 @@
       ]
     }
   },
+  "violently": {
+    "syllables": {
+      "spelling": "vio-lent-ly",
+      "uk": "ˈvaɪə-lənt-li",
+      "us": "ˈvaɪə-lənt-li"
+    }
+  },
   "violet": {
     "wordForms": [
       {
@@ -10909,6 +12738,88 @@
       ]
     }
   },
+  "violoncello": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "violoncellos"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vio-lon-ce-llo",
+      "uk": "ˌvaɪə-lən-ˈtʃe-ləʊ",
+      "us": "ˌvaɪə-lən-ˈtʃe-loʊ"
+    }
+  },
+  "viper": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vipers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-per",
+      "uk": "ˈvaɪ-pə(r)",
+      "us": "ˈvaɪ-pər"
+    }
+  },
+  "viperine": {
+    "syllables": {
+      "spelling": "vi-pe-rine",
+      "uk": "ˈvaɪ-pə-rɪn",
+      "us": "ˈvaɪ-pə-rɪn"
+    }
+  },
+  "viral": {
+    "phrases": [
+      {
+        "text": "viral hepatitis",
+        "meanings": [
+          "病毒性肝炎"
+        ]
+      },
+      {
+        "text": "viral infection",
+        "meanings": [
+          "病毒性感染"
+        ]
+      },
+      {
+        "text": "viral myocarditis",
+        "meanings": [
+          "病毒性心肌炎"
+        ]
+      },
+      {
+        "text": "viral encephalitis",
+        "meanings": [
+          "病毒性脑炎"
+        ]
+      },
+      {
+        "text": "viral marketing",
+        "meanings": [
+          "病毒式营销；传染式营销"
+        ]
+      },
+      {
+        "text": "viral genome",
+        "meanings": [
+          "病毒基因组"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-ral",
+      "uk": "ˈvaɪ-rəl",
+      "us": "ˈvaɪ-rəl"
+    }
+  },
   "virgin": {
     "wordForms": [
       {
@@ -11018,6 +12929,53 @@
           ]
         }
       ]
+    }
+  },
+  "virginal": {
+    "syllables": {
+      "spelling": "vir-gi-nal",
+      "uk": "ˈvɜː-dʒɪ-n(ə)l",
+      "us": "ˈvɜːr-dʒɪ-n(ə)l"
+    }
+  },
+  "virginia": {
+    "phrases": [
+      {
+        "text": "university of virginia",
+        "meanings": [
+          "美国弗吉尼亚大学"
+        ]
+      },
+      {
+        "text": "virginia tech",
+        "meanings": [
+          "弗吉尼亚理工学院（位于美国弗吉尼亚州布莱克斯堡市）"
+        ]
+      },
+      {
+        "text": "virginia beach",
+        "meanings": [
+          "维珍尼亚滩（美国弗吉尼亚州东南部城市）"
+        ]
+      },
+      {
+        "text": "virginia creeper",
+        "meanings": [
+          "[植]五叶地锦；美国藤"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Vir-gi-nia",
+      "uk": "və-ˈdʒɪ-niə",
+      "us": "vər-ˈdʒɪ-niə"
+    }
+  },
+  "virgo": {
+    "syllables": {
+      "spelling": "vir-go",
+      "uk": "ˈvɜː-gəʊ",
+      "us": "ˈvɜːr-ɡoʊ"
     }
   },
   "virile": {
@@ -11300,6 +13258,79 @@
       ]
     }
   },
+  "virtuosity": {
+    "syllables": {
+      "spelling": "vir-tu-o-si-ty",
+      "uk": "ˌvɜː-tʃu-ˈɒ-sə-ti",
+      "us": "ˌvɜr-tʃu-ˈɑː-sə-ti"
+    }
+  },
+  "virtuoso": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "virtuosos",
+          "virtuosi"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vir-tu-o-so",
+      "uk": "ˌvɜː-tʃu-ˈəʊ-səʊ",
+      "us": "ˌvɜːr-tʃu-ˈoʊ-soʊ"
+    }
+  },
+  "virtuous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "virtuously"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "virtuous circle",
+        "meanings": [
+          "良性循环"
+        ]
+      },
+      {
+        "text": "virtuous cycle",
+        "meanings": [
+          "良性循环"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vir-tu-ous",
+      "uk": "ˈvɜː-tʃu-əs",
+      "us": "ˈvɜːr-tʃu-əs"
+    }
+  },
+  "virulent": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "virulence"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "virulently"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-ru-lent",
+      "uk": "ˈvɪ-rə-lənt",
+      "us": "ˈvɪ-rə-lənt"
+    }
+  },
   "virus": {
     "wordForms": [
       {
@@ -11558,6 +13589,20 @@
   "visceral": {
     "pronunciation": {
       "wordAudio": "word/visceral.mp3"
+    }
+  },
+  "viscerally": {
+    "syllables": {
+      "spelling": "viscerally",
+      "uk": "ˈvɪsərəli",
+      "us": "ˈvɪsərəli"
+    }
+  },
+  "viscid": {
+    "syllables": {
+      "spelling": "vi-scid",
+      "uk": "ˈvɪ-sɪd",
+      "us": "ˈvɪ-sɪd"
     }
   },
   "viscous": {
@@ -12022,6 +14067,21 @@
       ]
     }
   },
+  "visionary": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "visionaries"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-sio-nary",
+      "uk": "ˈvɪ-ʒə-nri",
+      "us": "ˈvɪ-ʒə-neri"
+    }
+  },
   "visit": {
     "wordForms": [
       {
@@ -12174,6 +14234,132 @@
       ]
     }
   },
+  "visited": {
+    "phrases": [
+      {
+        "text": "pay a visit",
+        "meanings": [
+          "进行访问"
+        ]
+      },
+      {
+        "text": "visit with",
+        "meanings": [
+          "聊天；与……闲谈"
+        ]
+      },
+      {
+        "text": "state visit",
+        "meanings": [
+          "国事访问（国家元首至其他国的官式访问）"
+        ]
+      },
+      {
+        "text": "official visit",
+        "meanings": [
+          "正式访问；官式访问"
+        ]
+      },
+      {
+        "text": "visit on",
+        "meanings": [
+          "迁怒于某人"
+        ]
+      },
+      {
+        "text": "return visit",
+        "meanings": [
+          "回访；复诊"
+        ]
+      },
+      {
+        "text": "on a visit",
+        "meanings": [
+          "在访问中"
+        ]
+      },
+      {
+        "text": "site visit",
+        "meanings": [
+          "实地视察；现场参观"
+        ]
+      },
+      {
+        "text": "have a visit",
+        "meanings": [
+          "参观；访问"
+        ]
+      },
+      {
+        "text": "an official visit",
+        "meanings": [
+          "官方访问"
+        ]
+      },
+      {
+        "text": "home visit",
+        "meanings": [
+          "家访；出诊"
+        ]
+      },
+      {
+        "text": "personal visit",
+        "meanings": [
+          "个人访问"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-si-ted",
+      "uk": "ˈvɪ-zɪ-tɪd",
+      "us": "ˈvɪ-zɪ-tɪd"
+    }
+  },
+  "visiting": {
+    "phrases": [
+      {
+        "text": "visiting professor",
+        "meanings": [
+          "客座教授"
+        ]
+      },
+      {
+        "text": "visiting scholar",
+        "meanings": [
+          "访问学者"
+        ]
+      },
+      {
+        "text": "visiting team",
+        "meanings": [
+          "客队；巡查班"
+        ]
+      },
+      {
+        "text": "visiting card",
+        "meanings": [
+          "名片"
+        ]
+      },
+      {
+        "text": "visiting hours",
+        "meanings": [
+          "（医院的）探望时间"
+        ]
+      },
+      {
+        "text": "home visiting",
+        "meanings": [
+          "家访"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-si-ting",
+      "uk": "ˈvɪ-zɪ-tɪŋ",
+      "us": "ˈvɪ-zɪ-tɪŋ"
+    }
+  },
   "visitor": {
     "wordForms": [
       {
@@ -12264,6 +14450,13 @@
           ]
         }
       ]
+    }
+  },
+  "visor": {
+    "syllables": {
+      "spelling": "vi-sor",
+      "uk": "ˈvaɪ-zə(r)",
+      "us": "ˈvaɪ-zər"
     }
   },
   "vista": {
@@ -12425,6 +14618,13 @@
       ]
     }
   },
+  "visualise": {
+    "syllables": {
+      "spelling": "vi-sua-lise",
+      "uk": "ˈvɪ-ʒuə-laɪz",
+      "us": "ˈvɪ-ʒuə-laɪz"
+    }
+  },
   "visualize": {
     "wordForms": [
       {
@@ -12527,6 +14727,102 @@
           ]
         }
       ]
+    }
+  },
+  "visually": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "visual"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-sua-lly",
+      "uk": "ˈvɪ-ʒuə-li",
+      "us": "ˈvɪ-ʒuə-li"
+    }
+  },
+  "visuals": {
+    "phrases": [
+      {
+        "text": "visual angle",
+        "meanings": [
+          "n. 视界，视角"
+        ]
+      },
+      {
+        "text": "visual effect",
+        "meanings": [
+          "视觉效果；视觉特效，视觉效应"
+        ]
+      },
+      {
+        "text": "visual field",
+        "meanings": [
+          "视野"
+        ]
+      },
+      {
+        "text": "visual acuity",
+        "meanings": [
+          "视敏度"
+        ]
+      },
+      {
+        "text": "visual system",
+        "meanings": [
+          "n. 视觉系统，目视（光学）系统"
+        ]
+      },
+      {
+        "text": "visual communication",
+        "meanings": [
+          "视觉通讯；可视通信"
+        ]
+      },
+      {
+        "text": "visual information",
+        "meanings": [
+          "视觉信息"
+        ]
+      },
+      {
+        "text": "visual impact",
+        "meanings": [
+          "视觉冲击，视觉震撼；视觉效果"
+        ]
+      },
+      {
+        "text": "visual image",
+        "meanings": [
+          "视觉影像"
+        ]
+      },
+      {
+        "text": "visual language",
+        "meanings": [
+          "视觉语言"
+        ]
+      },
+      {
+        "text": "visual art",
+        "meanings": [
+          "视觉艺术"
+        ]
+      },
+      {
+        "text": "visual inspection",
+        "meanings": [
+          "目测；目检；外观检验"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-su-als",
+      "uk": "ˈvɪ-ʒʊr-lz",
+      "us": "ˈvɪ-ʒʊr-lz"
     }
   },
   "vital": {
@@ -12877,6 +15173,81 @@
       ]
     }
   },
+  "vitamins": {
+    "syllables": {
+      "spelling": "vi-ta-mins",
+      "uk": "ˈvɪ-tə-minz",
+      "us": "ˈvaɪ-tə-mɪnz"
+    }
+  },
+  "vitiate": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vitiating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vitiates"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vitiated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vitiated"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-ti-ate",
+      "uk": "ˈvɪ-ʃi-eɪt",
+      "us": "ˈvɪ-ʃi-eɪt"
+    }
+  },
+  "vitriolic": {
+    "syllables": {
+      "spelling": "vi-tri-o-lic",
+      "uk": "ˌvɪ-tri-ˈɒ-lɪk",
+      "us": "ˌvɪ-tri-ˈɑː-lɪk"
+    }
+  },
+  "vivacious": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "vivacity"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "vivaciously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-va-cious",
+      "uk": "vɪ-ˈveɪ-ʃəs",
+      "us": "vɪ-ˈveɪ-ʃəs"
+    }
+  },
+  "vivian": {
+    "syllables": {
+      "spelling": "Vi-vi-an",
+      "uk": "ˈvɪ-vi-ən",
+      "us": "ˈvɪ-vi-ən"
+    }
+  },
   "vivid": {
     "wordForms": [
       {
@@ -12979,6 +15350,108 @@
           ]
         }
       ]
+    }
+  },
+  "vividly": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "vividness"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "vivid"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-vid-ly",
+      "uk": "ˈvɪ-vɪd-li",
+      "us": "ˈvɪ-vɪd-li"
+    }
+  },
+  "vivify": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "vivifying"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "vivifies"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "vivified"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "vivified"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vi-vi-fy",
+      "uk": "ˈvɪ-vɪ-ˌfaɪ",
+      "us": "ˈvɪ-və-ˌfaɪ"
+    }
+  },
+  "viviparous": {
+    "syllables": {
+      "spelling": "viviparous",
+      "uk": "vɪˈvɪpərəs",
+      "us": "vɪˈvɪpərəs"
+    }
+  },
+  "vizards": {
+    "syllables": {
+      "spelling": "vizards",
+      "uk": "ˈvɪzədz",
+      "us": "ˈvɪzərdz"
+    }
+  },
+  "vizier": {
+    "syllables": {
+      "spelling": "vizier",
+      "uk": "vɪˈzɪə r",
+      "us": "vɪˈzɪr"
+    }
+  },
+  "vlog": {
+    "syllables": {
+      "spelling": "vlog",
+      "uk": "vlɒɡ",
+      "us": "vlɑːɡ"
+    }
+  },
+  "vlogger": {
+    "syllables": {
+      "spelling": "vlogger",
+      "uk": "ˈvlɒɡə r"
+    }
+  },
+  "voa": {
+    "syllables": {
+      "spelling": "VOA",
+      "uk": "ˌviː əʊ ˈeɪ",
+      "us": "ˌviː oʊ ˈeɪ"
+    }
+  },
+  "vocable": {
+    "syllables": {
+      "spelling": "vo-cable",
+      "uk": "ˈvəʊ-kəb(ə)l",
+      "us": "ˈvoʊ-kəb(ə)l"
     }
   },
   "vocabulary": {
@@ -13186,6 +15659,13 @@
           ]
         }
       ]
+    }
+  },
+  "vocalisation": {
+    "syllables": {
+      "spelling": "vo-ca-li-sa-tion",
+      "uk": "ˌvəʊ-kə-laɪ-ˈzeɪ-ʃən",
+      "us": "ˌvoʊ-kə-lə-ˈzeɪ-ʃən"
     }
   },
   "vocalist": {
@@ -13417,6 +15897,43 @@
       ]
     }
   },
+  "vociferous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "vociferously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-ci-fe-rous",
+      "uk": "və-ˈsɪ-fə-rəs",
+      "us": "voʊ-ˈsɪ-fə-rəs"
+    }
+  },
+  "vodcast": {
+    "syllables": {
+      "spelling": "vod-cast",
+      "uk": "ˈvɒd-kɑːst",
+      "us": "ˈvɑːd-kæst"
+    }
+  },
+  "vodka": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vodkas"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vod-ka",
+      "uk": "ˈvɒd-kə",
+      "us": "ˈvɑːd-kə"
+    }
+  },
   "vogue": {
     "wordForms": [
       {
@@ -13599,6 +16116,102 @@
       ]
     }
   },
+  "voiced": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "voice"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "voice mail",
+        "meanings": [
+          "语音邮件"
+        ]
+      },
+      {
+        "text": "with one voice",
+        "meanings": [
+          "异口同声地"
+        ]
+      },
+      {
+        "text": "passive voice",
+        "meanings": [
+          "[语]被动态，被动式"
+        ]
+      },
+      {
+        "text": "voice communication",
+        "meanings": [
+          "电话通信；音频通信"
+        ]
+      },
+      {
+        "text": "voice recognition",
+        "meanings": [
+          "语音识别；声音识别"
+        ]
+      },
+      {
+        "text": "voice over",
+        "meanings": [
+          "声过滤；声过渡；话外音"
+        ]
+      },
+      {
+        "text": "in a low voice",
+        "meanings": [
+          "低声地，低声说"
+        ]
+      },
+      {
+        "text": "sweet voice",
+        "meanings": [
+          "甜美的声音"
+        ]
+      },
+      {
+        "text": "tone of voice",
+        "meanings": [
+          "语调；声调；口吻"
+        ]
+      },
+      {
+        "text": "singing voice",
+        "meanings": [
+          "歌喉；歌声"
+        ]
+      },
+      {
+        "text": "voice quality",
+        "meanings": [
+          "音质；话音质量；语音品质；声音的质量"
+        ]
+      },
+      {
+        "text": "female voice",
+        "meanings": [
+          "女声"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "voiced",
+      "uk": "vɔɪst",
+      "us": "vɔɪst"
+    }
+  },
+  "voicemail": {
+    "syllables": {
+      "spelling": "voice-mail",
+      "uk": "ˈvɔɪs-meɪl",
+      "us": "ˈvɔɪs-meɪl"
+    }
+  },
   "void": {
     "wordForms": [
       {
@@ -13702,6 +16315,13 @@
           ]
         }
       ]
+    }
+  },
+  "vol": {
+    "syllables": {
+      "spelling": "vol",
+      "uk": "vɒl",
+      "us": "ˈvɑːl"
     }
   },
   "volatile": {
@@ -14082,6 +16702,49 @@
       ]
     }
   },
+  "volcanologist": {
+    "syllables": {
+      "spelling": "vol-ca-no-lo-gist",
+      "uk": "vɒl-kə-ˈnɒ-lə-dʒɪst",
+      "us": "ˌvɒl-kən-ˈɒ-lə-dʒɪst"
+    }
+  },
+  "volcanologists": {
+    "syllables": {
+      "spelling": "volcanologists",
+      "uk": "ˌvɒlkəˈnɒlədʒɪsts",
+      "us": "ˌvɑːlkəˈnɑːlədʒɪsts"
+    }
+  },
+  "volcanology": {
+    "syllables": {
+      "spelling": "vol-ca-no-lo-gy",
+      "uk": "ˌvɒl-kə-ˈnɒ-lə-dʒi",
+      "us": "ˌvɑːl-kə-ˈnɑː-lə-dʒi"
+    }
+  },
+  "vole": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "voles"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vole",
+      "uk": "vəʊl",
+      "us": "voʊl"
+    }
+  },
+  "volition": {
+    "syllables": {
+      "spelling": "vo-li-tion",
+      "uk": "və-ˈlɪ-ʃ(ə)n",
+      "us": "voʊ-ˈlɪ-ʃ(ə)n"
+    }
+  },
   "volley": {
     "pronunciation": {
       "wordAudio": "word/volley.mp3"
@@ -14377,6 +17040,13 @@
       ]
     }
   },
+  "voltaire": {
+    "syllables": {
+      "spelling": "Voltaire",
+      "uk": "vɒlˈteə",
+      "us": "voʊlˈtɛr"
+    }
+  },
   "volume": {
     "wordForms": [
       {
@@ -14510,6 +17180,35 @@
           ]
         }
       ]
+    }
+  },
+  "voluminous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "voluminously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-lu-mi-nous",
+      "uk": "və-ˈluː-mɪ-nəs",
+      "us": "və-ˈluː-mɪ-nəs"
+    }
+  },
+  "volumn": {
+    "syllables": {
+      "spelling": "volumn",
+      "uk": "ˈvɒljuːm",
+      "us": "ˈvɑːljuːm"
+    }
+  },
+  "voluntarily": {
+    "syllables": {
+      "spelling": "vo-lun-tari-ly",
+      "uk": "ˈvɒ-lən-trə-li",
+      "us": "ˌvɑː-lən-ˈterə-li"
     }
   },
   "voluntary": {
@@ -14765,6 +17464,41 @@
       ]
     }
   },
+  "volunteerism": {
+    "syllables": {
+      "spelling": "vo-lun-tee-rism",
+      "uk": "ˌvɒ-lən-ˈtɪə-rɪzəm",
+      "us": "ˌvɑː-lən-ˈtɪ-rɪzəm"
+    }
+  },
+  "voluptuous": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "voluptuousness"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "voluptuously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-lup-tu-ous",
+      "uk": "və-ˈlʌp-tʃu-əs",
+      "us": "və-ˈlʌp-tʃu-əs"
+    }
+  },
+  "volvo": {
+    "syllables": {
+      "spelling": "Vol-vo",
+      "uk": "ˈvɒl-vəʊ",
+      "us": "ˈvɑːl-voʊ"
+    }
+  },
   "vomit": {
     "wordForms": [
       {
@@ -14853,6 +17587,34 @@
           ]
         }
       ]
+    }
+  },
+  "voodoo": {
+    "syllables": {
+      "spelling": "voo-doo",
+      "uk": "ˈvuː-duː",
+      "us": "ˈvuː-duː"
+    }
+  },
+  "voracious": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "voracity"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "voraciously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-ra-cious",
+      "uk": "və-ˈreɪ-ʃəs",
+      "us": "və-ˈreɪ-ʃəs"
     }
   },
   "vortex": {
@@ -14977,6 +17739,21 @@
           ]
         }
       ]
+    }
+  },
+  "votary": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "votaries"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-ta-ry",
+      "uk": "ˈvəʊ-tə-ri",
+      "us": "ˈvoʊ-tə-ri"
     }
   },
   "vote": {
@@ -15174,6 +17951,71 @@
           ]
         }
       ]
+    }
+  },
+  "voting": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "vote"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "voting right",
+        "meanings": [
+          "投票权"
+        ]
+      },
+      {
+        "text": "voting power",
+        "meanings": [
+          "表决权，投票权"
+        ]
+      },
+      {
+        "text": "voting trust",
+        "meanings": [
+          "委托表决权；委托股票权"
+        ]
+      },
+      {
+        "text": "voting stock",
+        "meanings": [
+          "有投票权的股票"
+        ]
+      },
+      {
+        "text": "cumulative voting",
+        "meanings": [
+          "选民所领票数与候选人数相同的制度"
+        ]
+      },
+      {
+        "text": "abstain from voting",
+        "meanings": [
+          "放弃表决，投票时弃权"
+        ]
+      },
+      {
+        "text": "voting rights act",
+        "meanings": [
+          "选举权法；投票权法案（美国专为保证黑人等少数民族选举权的法案）"
+        ]
+      },
+      {
+        "text": "proxy voting",
+        "meanings": [
+          "代理投票"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vo-ting",
+      "uk": "ˈvəʊ-tɪŋ",
+      "us": "ˈvoʊ-tɪŋ"
     }
   },
   "vouch": {
@@ -15588,6 +18430,27 @@
       "us": "ˌviː ˈɑːr"
     }
   },
+  "vroom": {
+    "syllables": {
+      "spelling": "vroom",
+      "uk": "vruːm",
+      "us": "vruːm"
+    }
+  },
+  "vs": {
+    "syllables": {
+      "spelling": "vs",
+      "uk": "ˈvɜːsəs",
+      "us": "ˈvɜːrsəs"
+    }
+  },
+  "vsa": {
+    "syllables": {
+      "spelling": "VSA",
+      "uk": "viː es eɪ",
+      "us": "viː es eɪ"
+    }
+  },
   "vulgar": {
     "wordForms": [
       {
@@ -15896,6 +18759,35 @@
           ]
         }
       ]
+    }
+  },
+  "vulture": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "vultures"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "vul-ture",
+      "uk": "ˈvʌl-tʃə(r)",
+      "us": "ˈvʌl-tʃər"
+    }
+  },
+  "vultures": {
+    "syllables": {
+      "spelling": "vul-tures",
+      "uk": "ˈvʌl-tʃəz",
+      "us": "ˈvʌl-tʃərz"
+    }
+  },
+  "vv": {
+    "syllables": {
+      "spelling": "Vv",
+      "uk": "viː",
+      "us": "viː"
     }
   }
 }

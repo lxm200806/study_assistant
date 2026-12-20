@@ -1,0 +1,763 @@
+{
+  "code": "pu-0",
+  "name": "Power Up 0",
+  "description": "剑桥 Power Up 0 级（参考版）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "剑桥",
+  "targetWordCount": 94,
+  "wordCount": 94,
+  "source": "zhiyuwords-sqlite:superword_book49",
+  "words": [
+    {
+      "word": "bus",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "book",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bird",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cat",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "boat",
+      "tags": [
+        "kew-unit:u1",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "mum",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "dad",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "brother",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sister",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "girl",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "boy",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "man",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "woman",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "family",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "pet",
+      "tags": [
+        "kew-unit:u2",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bookcase",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "chair",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "teacher",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "board",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "pencil",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "playground",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bag",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "classroom",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "cupboard",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "table",
+      "tags": [
+        "kew-unit:u3",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "egg",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "hamburger",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "carrot",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "watermelon",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "beans",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "grapes",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "orange",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "apple",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "banana",
+      "tags": [
+        "kew-unit:u4",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "computer",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "lamp",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bed",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "clock",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "mirror",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "living room",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "bathroom",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bedroom",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "garden",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "kitchen",
+      "tags": [
+        "kew-unit:u5",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "hair",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "eye",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "ear",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "leg",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "mouse",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "small",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "big",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "beautiful",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "long",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "short",
+      "tags": [
+        "kew-unit:u6",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "car",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "balloon",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "bike",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "train",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "ball",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "doll",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "teddy",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "board game",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "camera",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "plane",
+      "tags": [
+        "kew-unit:u7",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "jump",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "climb",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "run",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "swim",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "walk",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "play basketball",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "fly a plane",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "play football",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "catch a ball",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "play the piano",
+      "tags": [
+        "kew-unit:u8",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "beach",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "take a photo",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "phrase"
+    },
+    {
+      "word": "eat",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sleep",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "clean",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "drink",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "tree",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sun",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sea",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "flower",
+      "tags": [
+        "kew-unit:u9",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "jacket",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "jeans",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "shoes",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "socks",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "t-shirt",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "sheep",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "dog",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "duck",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "goat",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    },
+    {
+      "word": "horse",
+      "tags": [
+        "kew-unit:u10",
+        "src:list=zhiyuwords-sqlite"
+      ],
+      "kind": "word"
+    }
+  ]
+}

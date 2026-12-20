@@ -1,4 +1,11 @@
 {
+  "l.a": {
+    "syllables": {
+      "spelling": "L.A.",
+      "uk": "el eɪ",
+      "us": "el eɪ"
+    }
+  },
   "lab": {
     "wordForms": [
       {
@@ -248,6 +255,13 @@
       ]
     }
   },
+  "labile": {
+    "syllables": {
+      "spelling": "la-bile",
+      "uk": "ˈleɪ-b(ə)l",
+      "us": "ˈleɪ-bəl"
+    }
+  },
   "labor": {
     "wordForms": [
       {
@@ -362,6 +376,13 @@
           ]
         }
       ]
+    }
+  },
+  "labor-saving": {
+    "syllables": {
+      "spelling": "labor-saving",
+      "uk": "ˈleɪbə- seɪvɪŋ",
+      "us": "ˈleɪbər- seɪvɪŋ"
     }
   },
   "laboratory": {
@@ -614,6 +635,13 @@
       ]
     }
   },
+  "laborers": {
+    "syllables": {
+      "spelling": "laborers",
+      "uk": "ˈleɪbrəz",
+      "us": "ˈleɪbərərz"
+    }
+  },
   "laborious": {
     "wordForms": [
       {
@@ -667,6 +695,13 @@
           "audio": "phonemes/135.mp3"
         }
       ]
+    }
+  },
+  "labors": {
+    "syllables": {
+      "spelling": "labors",
+      "uk": "ˈleɪbəz",
+      "us": "ˈleɪbərz"
     }
   },
   "labour": {
@@ -826,6 +861,13 @@
     "pronunciation": {
       "wordAudio": "word/labour day.mp3",
       "slowAudio": "split/labour day.mp3"
+    }
+  },
+  "labour-saving": {
+    "syllables": {
+      "spelling": "labour-saving",
+      "uk": "ˈleɪbə seɪvɪŋ",
+      "us": "ˈleɪbər seɪvɪŋ"
     }
   },
   "labourer": {
@@ -1080,6 +1122,45 @@
       ]
     }
   },
+  "lacerate": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "lacerating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "lacerates"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "lacerated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "lacerated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "laceration"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-ce-rate",
+      "uk": "ˈlæ-sə-reɪt",
+      "us": "ˈlæ-sə-reɪt"
+    }
+  },
   "lack": {
     "wordForms": [
       {
@@ -1221,6 +1302,58 @@
       ]
     }
   },
+  "lacking": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "lack"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lacking in",
+        "meanings": [
+          "缺乏"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lack-ing",
+      "uk": "ˈlæk-ɪŋ",
+      "us": "ˈlæk-ɪŋ"
+    }
+  },
+  "lackluster": {
+    "syllables": {
+      "spelling": "lack-luster",
+      "uk": "ˈlæk-ˌlʌstə(r)",
+      "us": "ˈlæk-ˌlʌstər"
+    }
+  },
+  "laconic": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "laconically"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-co-nic",
+      "uk": "lə-ˈkɒ-nɪk",
+      "us": "lə-ˈkɑː-nɪk"
+    }
+  },
+  "lacquerware": {
+    "syllables": {
+      "spelling": "la-cquer-ware",
+      "uk": "ˈlæ-kə-weə",
+      "us": "ˈlæ-kər-weər"
+    }
+  },
   "lacrosse": {
     "syllables": {
       "spelling": "la-crosse",
@@ -1286,6 +1419,13 @@
           ]
         }
       ]
+    }
+  },
+  "lacy": {
+    "syllables": {
+      "spelling": "la-cy",
+      "uk": "ˈleɪ-si",
+      "us": "ˈleɪ-si"
     }
   },
   "lad": {
@@ -1503,6 +1643,60 @@
           ]
         }
       ]
+    }
+  },
+  "ladies'": {
+    "syllables": {
+      "spelling": "Ladies'",
+      "uk": "ˈleɪdɪz",
+      "us": "ˈleɪdɪz"
+    }
+  },
+  "ladle": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "ladling"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "ladles"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "ladled"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "ladled"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "ladles"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ladle out",
+        "meanings": [
+          "舀出；提供；（过于）慷慨地给予（金钱、建议等）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-dle",
+      "uk": "ˈleɪ-d(ə)l",
+      "us": "ˈleɪ-d(ə)l"
     }
   },
   "lady": {
@@ -1803,6 +1997,20 @@
       ]
     }
   },
+  "ladylike": {
+    "syllables": {
+      "spelling": "la-dy-like",
+      "uk": "ˈleɪ-di-laɪk",
+      "us": "ˈleɪ-di-laɪk"
+    }
+  },
+  "ladyship": {
+    "syllables": {
+      "spelling": "la-dy-ship",
+      "uk": "ˈleɪ-di-ʃɪp",
+      "us": "ˈleɪ-di-ʃɪp"
+    }
+  },
   "lag": {
     "wordForms": [
       {
@@ -1966,6 +2174,109 @@
           ]
         }
       ]
+    }
+  },
+  "lagos": {
+    "syllables": {
+      "spelling": "La-gos",
+      "uk": "ˈleɪ-ɡɒs",
+      "us": "ˈleɪ-ɡɒs"
+    }
+  },
+  "laid": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "lay"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lay in",
+        "meanings": [
+          "贮存"
+        ]
+      },
+      {
+        "text": "lay down",
+        "meanings": [
+          "放下；制定；铺设；主张"
+        ]
+      },
+      {
+        "text": "lay a foundation",
+        "meanings": [
+          "奠定基础；奠基；打下基础"
+        ]
+      },
+      {
+        "text": "lay eggs",
+        "meanings": [
+          "产蛋"
+        ]
+      },
+      {
+        "text": "lay on",
+        "meanings": [
+          "涂抹（颜料等）；猛攻；加……于人"
+        ]
+      },
+      {
+        "text": "lay out",
+        "meanings": [
+          "展示；安排；花钱；为……划样；提议"
+        ]
+      },
+      {
+        "text": "lay stress on",
+        "meanings": [
+          "注意，重视；把重点放在"
+        ]
+      },
+      {
+        "text": "lay off",
+        "meanings": [
+          "解雇；休息；停止工作"
+        ]
+      },
+      {
+        "text": "lay emphasis on",
+        "meanings": [
+          "强调；把重点放在"
+        ]
+      },
+      {
+        "text": "lay claim to",
+        "meanings": [
+          "要求；自以为"
+        ]
+      },
+      {
+        "text": "lay the foundation of",
+        "meanings": [
+          "打下……的基础；奠定了……的基础"
+        ]
+      },
+      {
+        "text": "lay at",
+        "meanings": [
+          "攻击；将……放置在……前面"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "laid",
+      "uk": "leɪd",
+      "us": "leɪd"
+    }
+  },
+  "laid-back": {
+    "syllables": {
+      "spelling": "laid-back",
+      "uk": "ˌleɪd-ˈbæk",
+      "us": "ˌleɪd-ˈbæk"
     }
   },
   "lain": {
@@ -2273,6 +2584,13 @@
       ]
     }
   },
+  "lameness": {
+    "syllables": {
+      "spelling": "lame-ness",
+      "uk": "ˈleɪm-nəs",
+      "us": "ˈleɪm-nəs"
+    }
+  },
   "lament": {
     "wordForms": [
       {
@@ -2364,6 +2682,21 @@
           ]
         }
       ]
+    }
+  },
+  "lamentable": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "lamentably"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-men-ta-ble",
+      "uk": "lə-ˈmen-tə-b(ə)l",
+      "us": "lə-ˈmen-tə-bəl"
     }
   },
   "lamp": {
@@ -2483,6 +2816,34 @@
       ]
     }
   },
+  "lamp-post": {
+    "syllables": {
+      "spelling": "lamp-post",
+      "uk": "læmp-pəʊst",
+      "us": "læmp-poʊst"
+    }
+  },
+  "lamppost": {
+    "syllables": {
+      "spelling": "lamp-post",
+      "uk": "ˈlæmp-ˌpəʊst",
+      "us": "ˈlæmp-ˌpoʊst"
+    }
+  },
+  "lampreys": {
+    "syllables": {
+      "spelling": "lam-preys",
+      "uk": "ˈlæm-priːz",
+      "us": "ˈlæm-priːz"
+    }
+  },
+  "lancaster": {
+    "syllables": {
+      "spelling": "Lan-cas-ter",
+      "uk": "ˈlæŋ-kəs-tə(r)",
+      "us": "ˈlæŋ-kərs-tər"
+    }
+  },
   "lance": {
     "wordForms": [
       {
@@ -2575,6 +2936,13 @@
           ]
         }
       ]
+    }
+  },
+  "lancet": {
+    "syllables": {
+      "spelling": "lan-cet",
+      "uk": "ˈlɑːn-sɪt",
+      "us": "ˈlæn-sɪt"
     }
   },
   "land": {
@@ -2718,6 +3086,43 @@
       ]
     }
   },
+  "landau": {
+    "syllables": {
+      "spelling": "lan-dau",
+      "uk": "ˈlæn-dɔː",
+      "us": "ˈlæn-dɔː"
+    }
+  },
+  "lander": {
+    "phrases": [
+      {
+        "text": "lunar lander",
+        "meanings": [
+          "登月飞行器"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lan-der",
+      "uk": "ˈlæn-də(r)",
+      "us": "ˈlæn-dər"
+    }
+  },
+  "landfall": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "landfalls"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "land-fall",
+      "uk": "ˈlænd-fɔːl",
+      "us": "ˈlænd-fɔːl"
+    }
+  },
   "landfill": {
     "phrases": [
       {
@@ -2803,6 +3208,11 @@
           ]
         }
       ]
+    }
+  },
+  "landform": {
+    "syllables": {
+      "spelling": "land-form"
     }
   },
   "landing": {
@@ -3014,6 +3424,13 @@
       ]
     }
   },
+  "landline": {
+    "syllables": {
+      "spelling": "land-line",
+      "uk": "ˈlænd-laɪn",
+      "us": "ˈlænd-laɪn"
+    }
+  },
   "landlord": {
     "wordForms": [
       {
@@ -3162,6 +3579,42 @@
           ]
         }
       ]
+    }
+  },
+  "landmine": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "landmines"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "land-mine",
+      "uk": "ˈlænd-maɪn",
+      "us": "ˈlænd-maɪn"
+    }
+  },
+  "landowner": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "landowners"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "landowning"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "land-ow-ner",
+      "uk": "ˈlænd-əʊ-nə(r)",
+      "us": "ˈlænd-oʊ-nər"
     }
   },
   "landscape": {
@@ -3426,6 +3879,20 @@
           ]
         }
       ]
+    }
+  },
+  "landward": {
+    "syllables": {
+      "spelling": "land-ward",
+      "uk": "ˈlænd-wəd",
+      "us": "ˈlænd-wərd"
+    }
+  },
+  "landwards": {
+    "syllables": {
+      "spelling": "land-wards",
+      "uk": "ˈlænd-wədz",
+      "us": "ˈlænd-wərdz"
     }
   },
   "lane": {
@@ -3831,6 +4298,41 @@
       ]
     }
   },
+  "languor": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "languorous"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "languorously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lan-guor",
+      "uk": "ˈlæŋ-ɡə(r)",
+      "us": "ˈlæŋ-ɡər"
+    }
+  },
+  "lank": {
+    "syllables": {
+      "spelling": "lank",
+      "uk": "læŋk",
+      "us": "læŋk"
+    }
+  },
+  "lansing": {
+    "syllables": {
+      "spelling": "Lansing",
+      "uk": "ˈlænsɪŋ",
+      "us": "ˈlænsɪŋ"
+    }
+  },
   "lantern": {
     "wordForms": [
       {
@@ -3929,6 +4431,42 @@
           ]
         }
       ]
+    }
+  },
+  "lao-tzu": {
+    "syllables": {
+      "spelling": "Lao-Tzu",
+      "uk": "laʊ 'tsuː",
+      "us": "laʊ 'tsuː"
+    }
+  },
+  "laos": {
+    "syllables": {
+      "spelling": "Laos",
+      "uk": "laʊs",
+      "us": "laʊs"
+    }
+  },
+  "laotian": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Laotians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "La-o-tian",
+      "uk": "ˈlaʊ-ʃ(ə)n",
+      "us": "leɪ-ˈoʊ-ʃ(ə)n"
+    }
+  },
+  "laozi": {
+    "syllables": {
+      "spelling": "Laozi",
+      "uk": "ˈlaʊdzə",
+      "us": "ˈlaʊdzə"
     }
   },
   "lap": {
@@ -4033,6 +4571,20 @@
           ]
         }
       ]
+    }
+  },
+  "lap1": {
+    "syllables": {
+      "spelling": "LAP1",
+      "uk": "læp wʌn",
+      "us": "læp wʌn"
+    }
+  },
+  "lapidaries": {
+    "syllables": {
+      "spelling": "lapidaries",
+      "uk": "ˈlæpɪdəriz",
+      "us": "ˈlæpəˌdɛriz"
     }
   },
   "lapse": {
@@ -4228,6 +4780,13 @@
       ]
     }
   },
+  "lara": {
+    "syllables": {
+      "spelling": "La-ra",
+      "uk": "ˈlɑː-rə",
+      "us": "ˈlɑː-rə"
+    }
+  },
   "large": {
     "wordForms": [
       {
@@ -4358,6 +4917,13 @@
       ]
     }
   },
+  "large-scale": {
+    "syllables": {
+      "spelling": "large-scale",
+      "uk": "ˌlɑːdʒ ˈskeɪl",
+      "us": "ˌlɑːrdʒ ˈskeɪl"
+    }
+  },
   "largely": {
     "syllables": {
       "spelling": "large-ly",
@@ -4416,6 +4982,13 @@
           ]
         }
       ]
+    }
+  },
+  "larger-than-life": {
+    "syllables": {
+      "spelling": "larger-than-life",
+      "uk": "ˌlɑːdʒə ðən ˈlaɪf",
+      "us": "ˌlɑːrdʒər ðən ˈlaɪf"
     }
   },
   "lark": {
@@ -4497,6 +5070,13 @@
           ]
         }
       ]
+    }
+  },
+  "larry": {
+    "syllables": {
+      "spelling": "La-rry",
+      "uk": "ˈlæ-rɪ",
+      "us": "ˈlæ-ri"
     }
   },
   "larva": {
@@ -4794,6 +5374,21 @@
       ]
     }
   },
+  "lass": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lasses"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lass",
+      "uk": "læs",
+      "us": "læs"
+    }
+  },
   "last": {
     "wordForms": [
       {
@@ -4929,6 +5524,13 @@
       ]
     }
   },
+  "last,": {
+    "syllables": {
+      "spelling": "Last,",
+      "uk": "læst",
+      "us": "læst"
+    }
+  },
   "lasting": {
     "wordForms": [
       {
@@ -5016,6 +5618,59 @@
       "spelling": "last-ly",
       "uk": "ˈlɑːst-li",
       "us": "ˈlæst-li"
+    }
+  },
+  "latch": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "latching"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "latches"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "latched"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "latched"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "latches"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "latch on",
+        "meanings": [
+          "占有；抓住；理解"
+        ]
+      },
+      {
+        "text": "on the latch",
+        "meanings": [
+          "关着但不上锁"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "latch",
+      "uk": "lætʃ",
+      "us": "lætʃ"
     }
   },
   "late": {
@@ -5226,6 +5881,29 @@
           ]
         }
       ]
+    }
+  },
+  "latency": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "latent"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "latency time",
+        "meanings": [
+          "延迟时间，等待时间"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-ten-cy",
+      "uk": "ˈleɪ-tən-si",
+      "us": "ˈleɪ-tən-si"
     }
   },
   "latent": {
@@ -5936,6 +6614,13 @@
       ]
     }
   },
+  "latina": {
+    "syllables": {
+      "spelling": "Latina",
+      "uk": "læˈtiːnə",
+      "us": "læˈtiːnə"
+    }
+  },
   "latitude": {
     "wordForms": [
       {
@@ -6065,6 +6750,21 @@
       ]
     }
   },
+  "latte": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lattes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-tte",
+      "uk": "ˈlɑː-teɪ",
+      "us": "ˈlɑː-teɪ"
+    }
+  },
   "latter": {
     "syllables": {
       "spelling": "la-tter",
@@ -6116,6 +6816,13 @@
           ]
         }
       ]
+    }
+  },
+  "latterly": {
+    "syllables": {
+      "spelling": "la-tter-ly",
+      "uk": "ˈlæ-tə-li",
+      "us": "ˈlæ-tər-li"
     }
   },
   "lattice": {
@@ -6401,6 +7108,21 @@
       ]
     }
   },
+  "laughable": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "laughably"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "laugh-a-ble",
+      "uk": "ˈlɑːf-ə-b(ə)l",
+      "us": "ˈlæf-ə-b(ə)l"
+    }
+  },
   "laughed": {
     "syllables": {
       "spelling": "laughed",
@@ -6443,6 +7165,48 @@
           ]
         }
       ]
+    }
+  },
+  "laughing": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "laugh"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "laughing matter",
+        "meanings": [
+          "无关紧要的事；好笑的事"
+        ]
+      },
+      {
+        "text": "laughing stock",
+        "meanings": [
+          "笑柄"
+        ]
+      },
+      {
+        "text": "laughing gas",
+        "meanings": [
+          "笑气；一氧化氮"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "laugh-ing",
+      "uk": "ˈlɑːf-ɪŋ",
+      "us": "ˈlæf-ɪŋ"
+    }
+  },
+  "laughingstock": {
+    "syllables": {
+      "spelling": "laughingstock",
+      "uk": "ˈlɑːfɪŋstɒk",
+      "us": "ˈlæfɪŋstɑːk"
     }
   },
   "laughter": {
@@ -6663,6 +7427,54 @@
       ]
     }
   },
+  "launcher": {
+    "phrases": [
+      {
+        "text": "rocket launcher",
+        "meanings": [
+          "火箭发射装置，火箭发射器；火箭筒，火箭发射车"
+        ]
+      },
+      {
+        "text": "missile launcher",
+        "meanings": [
+          "导弹发射器；火箭发射装置"
+        ]
+      },
+      {
+        "text": "grenade launcher",
+        "meanings": [
+          "枪榴弹发射器"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "laun-cher",
+      "uk": "ˈlɔːn-tʃə(r)",
+      "us": "ˈlɔːn-tʃər"
+    }
+  },
+  "launderette": {
+    "syllables": {
+      "spelling": "laun-de-rette",
+      "uk": "ˌlɔːn-də-ˈret",
+      "us": "ˌlɔːn-də-ˈret"
+    }
+  },
+  "laundress": {
+    "syllables": {
+      "spelling": "laundress",
+      "uk": "ˈlɔːndrəs",
+      "us": "ˈlɔːndrəs"
+    }
+  },
+  "laundromat": {
+    "syllables": {
+      "spelling": "laun-dro-mat",
+      "uk": "ˈlɔːn-drəʊ-mæt",
+      "us": "ˈlɔːn-droʊ-mæt"
+    }
+  },
   "laundry": {
     "wordForms": [
       {
@@ -6787,9 +7599,66 @@
       ]
     }
   },
+  "laura": {
+    "syllables": {
+      "spelling": "Lau-ra",
+      "uk": "ˈlɔː-rə",
+      "us": "ˈlɔː-rə"
+    }
+  },
+  "laureate": {
+    "phrases": [
+      {
+        "text": "poet laureate",
+        "meanings": [
+          "桂冠诗人；优秀的诗人"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lau-reate",
+      "uk": "ˈlɒ-riət",
+      "us": "ˈlɔː-riət"
+    }
+  },
+  "laureates": {
+    "syllables": {
+      "spelling": "laureates",
+      "uk": "ˈlɒriəts",
+      "us": "ˈlɔːrieɪts"
+    }
+  },
   "laurel": {
     "pronunciation": {
       "wordAudio": "word/laurel.mp3"
+    }
+  },
+  "laurene": {
+    "syllables": {
+      "spelling": "Laurene",
+      "uk": "lɔːˈriːn",
+      "us": "lɔːˈriːn"
+    }
+  },
+  "laurent": {
+    "syllables": {
+      "spelling": "Laurent",
+      "uk": "ˈlɒrənt",
+      "us": "lɔːˈrɑːnt"
+    }
+  },
+  "laurie": {
+    "syllables": {
+      "spelling": "Laurie",
+      "uk": "ˈlɔːri",
+      "us": "ˈlɔːri"
+    }
+  },
+  "lausanne": {
+    "syllables": {
+      "spelling": "Lau-sanne",
+      "uk": "ləʊ-ˈzæn",
+      "us": "loʊ-ˈzæn"
     }
   },
   "lava": {
@@ -7127,6 +7996,13 @@
       ]
     }
   },
+  "lavishly": {
+    "syllables": {
+      "spelling": "la-vish-ly",
+      "uk": "ˈlæ-vɪʃ-li",
+      "us": "ˈlæ-vɪʃ-li"
+    }
+  },
   "law": {
     "wordForms": [
       {
@@ -7261,6 +8137,13 @@
       ]
     }
   },
+  "law-abiding": {
+    "syllables": {
+      "spelling": "law-abid-ing",
+      "uk": "ˈlɔː-əbaɪ-dɪŋ",
+      "us": "ˈlɔː-əbaɪ-dɪŋ"
+    }
+  },
   "lawful": {
     "wordForms": [
       {
@@ -7312,6 +8195,28 @@
           "audio": "phonemes/135.mp3"
         }
       ]
+    }
+  },
+  "lawless": {
+    "syllables": {
+      "spelling": "law-less",
+      "uk": "ˈlɔː-ləs",
+      "us": "ˈlɔː-ləs"
+    }
+  },
+  "lawmaker": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lawmakers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "law-ma-ker",
+      "uk": "ˈlɔː-meɪ-kə(r)",
+      "us": "ˈlɔː-meɪ-kər"
     }
   },
   "lawn": {
@@ -7381,6 +8286,28 @@
           ]
         }
       ]
+    }
+  },
+  "lawnmower": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lawnmowers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lawn-mower",
+      "uk": "ˈlɔːn-məʊə(r)",
+      "us": "ˈlɔːn-moʊər"
+    }
+  },
+  "laws": {
+    "syllables": {
+      "spelling": "laws",
+      "uk": "lɔːz",
+      "us": "lɔːz"
     }
   },
   "lawsuit": {
@@ -7694,6 +8621,13 @@
           ]
         }
       ]
+    }
+  },
+  "lay-off": {
+    "syllables": {
+      "spelling": "lay-off",
+      "uk": "ˈleɪ-ɒf",
+      "us": "ˈleɪ-ɔːf"
     }
   },
   "layer": {
@@ -8111,6 +9045,34 @@
       ]
     }
   },
+  "lazily": {
+    "syllables": {
+      "spelling": "la-zi-ly",
+      "uk": "ˈleɪ-zɪ-li",
+      "us": "ˈleɪ-zɪ-li"
+    }
+  },
+  "laziness": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "lazy"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "lazily"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "la-zi-ness",
+      "uk": "ˈleɪ-zi-nəs",
+      "us": "ˈleɪ-zi-nəs"
+    }
+  },
   "lazy": {
     "wordForms": [
       {
@@ -8218,6 +9180,74 @@
           ]
         }
       ]
+    }
+  },
+  "lazybones": {
+    "syllables": {
+      "spelling": "lazybones",
+      "uk": "ˈleɪzibəʊnz",
+      "us": "ˈleɪziboʊnz"
+    }
+  },
+  "lazyitis": {
+    "syllables": {
+      "spelling": "lazyitis",
+      "uk": "ˌleɪziˈaɪtɪs",
+      "us": "ˌleɪziˈaɪtɪs"
+    }
+  },
+  "lb": {
+    "syllables": {
+      "spelling": "lb",
+      "uk": "el bi",
+      "us": "el bi"
+    }
+  },
+  "lcd": {
+    "phrases": [
+      {
+        "text": "lcd display",
+        "meanings": [
+          "n. 液晶显示器；液晶屏幕"
+        ]
+      },
+      {
+        "text": "lcd screen",
+        "meanings": [
+          "abbr. 液晶屏幕（liquid crystal display screen）"
+        ]
+      },
+      {
+        "text": "lcd monitor",
+        "meanings": [
+          "液晶显示器"
+        ]
+      },
+      {
+        "text": "lcd panel",
+        "meanings": [
+          "液晶显示屏幕"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "LCD",
+      "uk": "ˌelsiːˈdiː",
+      "us": "ˌelsiːˈdiː"
+    }
+  },
+  "ld": {
+    "syllables": {
+      "spelling": "Ld.",
+      "uk": "ˈlɪmɪtɪd",
+      "us": "ˈlɪmɪtɪd"
+    }
+  },
+  "ldc": {
+    "syllables": {
+      "spelling": "LDC",
+      "uk": "elˈdiːsiː",
+      "us": "elˈdiːsiː"
     }
   },
   "lead": {
@@ -8359,6 +9389,20 @@
           ]
         }
       ]
+    }
+  },
+  "lead ... into": {
+    "syllables": {
+      "spelling": "lead...into",
+      "uk": "liːd ˈɪntəʊ",
+      "us": "ˈliːd ˈɪntʊ"
+    }
+  },
+  "lead ... to": {
+    "syllables": {
+      "spelling": "lead...to",
+      "uk": "li:d tu:",
+      "us": "li:d tu:"
     }
   },
   "leader": {
@@ -8848,6 +9892,13 @@
       ]
     }
   },
+  "leafcutter": {
+    "syllables": {
+      "spelling": "leafcutter",
+      "uk": "ˈliːfkʌtə r",
+      "us": "ˈliːfkʌtər"
+    }
+  },
   "leaflet": {
     "wordForms": [
       {
@@ -9099,6 +10150,13 @@
           ]
         }
       ]
+    }
+  },
+  "leah": {
+    "syllables": {
+      "spelling": "Leah",
+      "uk": "ˈliːə",
+      "us": "ˈliːə"
     }
   },
   "leak": {
@@ -9384,6 +10442,40 @@
       ]
     }
   },
+  "leaked": {
+    "syllables": {
+      "spelling": "leaked",
+      "uk": "liːkt",
+      "us": "liːkt"
+    }
+  },
+  "leaky": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "leakier"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "leakiest"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "leakiest"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lea-ky",
+      "uk": "ˈliː-ki",
+      "us": "ˈliː-ki"
+    }
+  },
   "lean": {
     "wordForms": [
       {
@@ -9539,6 +10631,47 @@
       ]
     }
   },
+  "leaning": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "leanings"
+        ]
+      },
+      {
+        "kind": "base",
+        "values": [
+          "lean"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "leaning tower",
+        "meanings": [
+          "斜塔"
+        ]
+      },
+      {
+        "text": "leaning tower of pisa",
+        "meanings": [
+          "比萨斜塔（位于意大利比萨古城内的教堂广场上）"
+        ]
+      },
+      {
+        "text": "cushion for leaning on",
+        "meanings": [
+          "靠垫"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lea-ning",
+      "uk": "ˈliː-nɪŋ",
+      "us": "ˈliː-nɪŋ"
+    }
+  },
   "leap": {
     "wordForms": [
       {
@@ -9682,6 +10815,103 @@
       ]
     }
   },
+  "leaped": {
+    "phrases": [
+      {
+        "text": "by leaps and bounds",
+        "meanings": [
+          "adv. 飞跃地，突飞猛进地"
+        ]
+      },
+      {
+        "text": "leap forward",
+        "meanings": [
+          "跃进；向前跳；快速发展"
+        ]
+      },
+      {
+        "text": "great leap",
+        "meanings": [
+          "大跃进，大步前进"
+        ]
+      },
+      {
+        "text": "great leap forward",
+        "meanings": [
+          "大跃进（中国于1958～1960年执行的经济计划）"
+        ]
+      },
+      {
+        "text": "leap year",
+        "meanings": [
+          "闰年"
+        ]
+      },
+      {
+        "text": "with a leap",
+        "meanings": [
+          "(收入等)猛增"
+        ]
+      },
+      {
+        "text": "leap in the dark",
+        "meanings": [
+          "◎轻举妄动；不顾后果的行动；盲目冒险的举动",
+          "◎死[英国哲学家汤玛斯霍伯斯用语]"
+        ]
+      },
+      {
+        "text": "look before you leap",
+        "meanings": [
+          "三思而后行"
+        ]
+      },
+      {
+        "text": "leap out",
+        "meanings": [
+          "v. 引人注意"
+        ]
+      },
+      {
+        "text": "leap over",
+        "meanings": [
+          "跳过"
+        ]
+      },
+      {
+        "text": "quantum leap",
+        "meanings": [
+          "[物]量子跃迁；[喻]巨大突破"
+        ]
+      },
+      {
+        "text": "leap of faith",
+        "meanings": [
+          "一百八十度转变"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "leaped",
+      "uk": "liːpt",
+      "us": "liːpt"
+    }
+  },
+  "leapt": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "leap"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "leapt",
+      "uk": "lept",
+      "us": "lept"
+    }
+  },
   "learn": {
     "wordForms": [
       {
@@ -9818,6 +11048,13 @@
           ]
         }
       ]
+    }
+  },
+  "learn ... from ...": {
+    "syllables": {
+      "spelling": "learn...from...",
+      "uk": "'ls:n from",
+      "us": "'lɜːn 'frəm"
     }
   },
   "learn from each other": {
@@ -10046,6 +11283,102 @@
           ]
         }
       ]
+    }
+  },
+  "learns": {
+    "syllables": {
+      "spelling": "learns",
+      "uk": "lɜːnz",
+      "us": "lɜːrnz"
+    }
+  },
+  "learnt": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "learn"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "learn from",
+        "meanings": [
+          "向……学习"
+        ]
+      },
+      {
+        "text": "learn english",
+        "meanings": [
+          "学习英语"
+        ]
+      },
+      {
+        "text": "learn about",
+        "meanings": [
+          "了解；学习"
+        ]
+      },
+      {
+        "text": "learn by oneself",
+        "meanings": [
+          "自学"
+        ]
+      },
+      {
+        "text": "learn of",
+        "meanings": [
+          "听说，听到；获悉"
+        ]
+      },
+      {
+        "text": "learn to do",
+        "meanings": [
+          "做事；学会做某事；学习做……"
+        ]
+      },
+      {
+        "text": "learn how to learn",
+        "meanings": [
+          "学习如何学习"
+        ]
+      },
+      {
+        "text": "learn by heart",
+        "meanings": [
+          "记住；默记；背诵"
+        ]
+      },
+      {
+        "text": "learn a lesson",
+        "meanings": [
+          "受到教训"
+        ]
+      },
+      {
+        "text": "motivation to learn",
+        "meanings": [
+          "学习的动机"
+        ]
+      },
+      {
+        "text": "learn the ropes",
+        "meanings": [
+          "摸到门道；弄清内幕"
+        ]
+      },
+      {
+        "text": "learn the hard way",
+        "meanings": [
+          "通过艰难困苦而学到"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "learnt",
+      "uk": "lɜːnt",
+      "us": "lɜːrnt"
     }
   },
   "lease": {
@@ -10480,6 +11813,13 @@
       ]
     }
   },
+  "leathery": {
+    "syllables": {
+      "spelling": "lea-the-ry",
+      "uk": "ˈle-ðə-ri",
+      "us": "ˈle-ðə-ri"
+    }
+  },
   "leave": {
     "wordForms": [
       {
@@ -10616,6 +11956,46 @@
       ]
     }
   },
+  "leave ... alone": {
+    "syllables": {
+      "spelling": "leave…alone",
+      "uk": "liːv əˈləʊn",
+      "us": "liːv əˈloʊn"
+    }
+  },
+  "leaven": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "leavening"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "leavens"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "leavened"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "leavened"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lea-ven",
+      "uk": "ˈle-v(ə)n",
+      "us": "ˈle-v(ə)n"
+    }
+  },
   "leaves": {
     "phrases": [
       {
@@ -10695,6 +12075,20 @@
           ]
         }
       ]
+    }
+  },
+  "lebanon": {
+    "syllables": {
+      "spelling": "Le-ba-non",
+      "uk": "ˈle-bə-nən",
+      "us": "ˈle-bə-nɑːn"
+    }
+  },
+  "leblanc": {
+    "syllables": {
+      "spelling": "LeBlanc",
+      "uk": "ləˈblɑːŋ",
+      "us": "ləˈblɑːŋ"
     }
   },
   "lecture": {
@@ -11025,6 +12419,71 @@
       "us": "liː"
     }
   },
+  "leeches": {
+    "syllables": {
+      "spelling": "lee-ches",
+      "uk": "liː-tʃɪz",
+      "us": "liː-tʃɪz"
+    }
+  },
+  "leeming": {
+    "syllables": {
+      "spelling": "Leeming",
+      "uk": "ˈliːmɪŋ",
+      "us": "ˈliːmɪŋ"
+    }
+  },
+  "leer": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "leering"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "leers"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "leered"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "leered"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "leers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "leer",
+      "uk": "lɪə(r)",
+      "us": "lɪr"
+    }
+  },
+  "leeward": {
+    "syllables": {
+      "spelling": "leeward"
+    }
+  },
+  "leeway": {
+    "syllables": {
+      "spelling": "lee-way",
+      "uk": "ˈliː-weɪ",
+      "us": "ˈliː-weɪ"
+    }
+  },
   "left": {
     "wordForms": [
       {
@@ -11169,6 +12628,64 @@
           "durationMs": 514
         }
       ]
+    }
+  },
+  "left-handed": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "left-handedness"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "left-handed",
+      "uk": "ˌleft-ˈhændɪd",
+      "us": "ˌleft-ˈhændɪd"
+    }
+  },
+  "left-hander": {
+    "syllables": {
+      "spelling": "left-hand-er",
+      "uk": "ˌleft- ˈhæn-də(r)",
+      "us": "ˌleft- ˈhæn-dər"
+    }
+  },
+  "left-handness": {
+    "syllables": {
+      "spelling": "left-hand-ness",
+      "uk": "ˈleft-ˈhænd-nɪs",
+      "us": "ˈleft-ˈhænd-nɪs"
+    }
+  },
+  "left-of-centre": {
+    "syllables": {
+      "spelling": "left-of-centre",
+      "uk": "ˌlɛft əv ˈsɛntə",
+      "us": "ˌlɛft əv ˈsɛntər"
+    }
+  },
+  "left-wing": {
+    "syllables": {
+      "spelling": "left-wing",
+      "uk": "ˌleft ˈwɪŋ",
+      "us": "ˌleft ˈwɪŋ"
+    }
+  },
+  "leftist": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "leftists"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lef-tist",
+      "uk": "ˈlef-tɪst",
+      "us": "ˈlef-tɪst"
     }
   },
   "leftover": {
@@ -11579,6 +13096,28 @@
       ]
     }
   },
+  "legalise": {
+    "syllables": {
+      "spelling": "le-ga-lise",
+      "uk": "ˈliː-ɡə-laɪz",
+      "us": "ˈliː-ɡə-laɪz"
+    }
+  },
+  "legalization": {
+    "wordForms": [
+      {
+        "kind": "verb",
+        "values": [
+          "legalize"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-ga-li-za-tion",
+      "uk": "ˌliː-ɡə-laɪ-ˈzeɪ-ʃ(ə)n",
+      "us": "ˌliː-ɡə-lə-ˈzeɪ-ʃ(ə)n"
+    }
+  },
   "legalize": {
     "wordForms": [
       {
@@ -11676,6 +13215,28 @@
       ]
     }
   },
+  "legally": {
+    "phrases": [
+      {
+        "text": "legally binding",
+        "meanings": [
+          "有法律约束力；受法律约束"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-ga-lly",
+      "uk": "ˈliː-ɡə-li",
+      "us": "ˈliː-ɡə-li"
+    }
+  },
+  "legatee": {
+    "syllables": {
+      "spelling": "legatee",
+      "uk": "ˌleɡəˈtiː",
+      "us": "ˌleɡəˈtiː"
+    }
+  },
   "legend": {
     "wordForms": [
       {
@@ -11757,9 +13318,31 @@
       ]
     }
   },
+  "legendary": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "legendaries"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-gen-dary",
+      "uk": "ˈle-dʒən-dri",
+      "us": "ˈle-dʒən-deri"
+    }
+  },
   "legible": {
     "pronunciation": {
       "wordAudio": "word/legible.mp3"
+    }
+  },
+  "legibly": {
+    "syllables": {
+      "spelling": "le-gi-bly",
+      "uk": "ˈle-dʒə-bli",
+      "us": "ˈle-dʒə-bli"
     }
   },
   "legion": {
@@ -12248,6 +13831,28 @@
       ]
     }
   },
+  "legislature": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "legislatures"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-gi-sla-ture",
+      "uk": "ˈle-dʒɪ-slə-tʃə(r)",
+      "us": "ˈle-dʒɪ-sleɪ-tʃər"
+    }
+  },
+  "legitimacy": {
+    "syllables": {
+      "spelling": "le-gi-ti-ma-cy",
+      "uk": "lɪ-ˈdʒɪ-tɪ-mə-si",
+      "us": "lɪ-ˈdʒɪ-tɪ-mə-si"
+    }
+  },
   "legitimate": {
     "wordForms": [
       {
@@ -12383,6 +13988,34 @@
       ]
     }
   },
+  "lego": {
+    "syllables": {
+      "spelling": "Lego",
+      "uk": "ˈlɛɡoʊ",
+      "us": "ˈlɛɡoʊ"
+    }
+  },
+  "legs": {
+    "syllables": {
+      "spelling": "legs",
+      "uk": "leɡz",
+      "us": "leɡz"
+    }
+  },
+  "leif": {
+    "syllables": {
+      "spelling": "Leif",
+      "uk": "liːf",
+      "us": "liːf"
+    }
+  },
+  "leila": {
+    "syllables": {
+      "spelling": "Leila",
+      "uk": "ˈleɪlə",
+      "us": "ˈleɪlə"
+    }
+  },
   "leisure": {
     "phrases": [
       {
@@ -12479,6 +14112,27 @@
           ]
         }
       ]
+    }
+  },
+  "leisurely": {
+    "syllables": {
+      "spelling": "lei-sure-ly",
+      "uk": "ˈle-ʒə-li",
+      "us": "ˈliː-ʒər-li"
+    }
+  },
+  "lek": {
+    "syllables": {
+      "spelling": "lek",
+      "uk": "lek",
+      "us": "lek"
+    }
+  },
+  "lekker": {
+    "syllables": {
+      "spelling": "lekker",
+      "uk": "ˈlekə",
+      "us": "ˈlekər"
     }
   },
   "lemon": {
@@ -12690,6 +14344,42 @@
       ]
     }
   },
+  "lemons": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "lemon"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-mons",
+      "uk": "ˈle-mənz",
+      "us": "ˈle-mənz"
+    }
+  },
+  "lempira": {
+    "syllables": {
+      "spelling": "lempira",
+      "uk": "lemˈpɪərə",
+      "us": "lemˈpɪrə"
+    }
+  },
+  "lemur": {
+    "syllables": {
+      "spelling": "le-mur",
+      "uk": "ˈliː-mə(r)",
+      "us": "ˈliː-mər"
+    }
+  },
+  "lena": {
+    "syllables": {
+      "spelling": "Lena",
+      "uk": "ˈliːnə",
+      "us": "ˈliːnə"
+    }
+  },
   "lend": {
     "wordForms": [
       {
@@ -12787,6 +14477,41 @@
           ]
         }
       ]
+    }
+  },
+  "lender": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lenders"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lender of last resort",
+        "meanings": [
+          "最后贷款者"
+        ]
+      },
+      {
+        "text": "mortgage lender",
+        "meanings": [
+          "抵押放贷者"
+        ]
+      },
+      {
+        "text": "money lender",
+        "meanings": [
+          "放款人"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "len-der",
+      "uk": "ˈlen-də(r)",
+      "us": "ˈlen-dər"
     }
   },
   "length": {
@@ -13071,6 +14796,13 @@
       ]
     }
   },
+  "leniency": {
+    "syllables": {
+      "spelling": "le-ni-en-cy",
+      "uk": "ˈliː-nɪ-ən-si",
+      "us": "ˈliː-nɪ-ən-si"
+    }
+  },
   "lenient": {
     "wordForms": [
       {
@@ -13139,11 +14871,25 @@
       ]
     }
   },
+  "leningrad": {
+    "syllables": {
+      "spelling": "Le-ning-rad",
+      "uk": "ˈle-nɪnɡ-ræd",
+      "us": "ˈle-nɪnɡ-ræd"
+    }
+  },
   "lennox": {
     "syllables": {
       "spelling": "Lennox",
       "uk": "ˈˈlenəks",
       "us": "ˈˈlenəks"
+    }
+  },
+  "lenny": {
+    "syllables": {
+      "spelling": "Le-nny",
+      "uk": "ˈle-ni",
+      "us": "ˈle-ni"
     }
   },
   "lens": {
@@ -13269,6 +15015,85 @@
       ]
     }
   },
+  "lense": {
+    "syllables": {
+      "spelling": "lense",
+      "uk": "lenz",
+      "us": "lenz"
+    }
+  },
+  "lent": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "lend"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lent out",
+        "meanings": [
+          "借出（lend out 的过去式）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lent",
+      "uk": "lent",
+      "us": "lent"
+    }
+  },
+  "lentil": {
+    "syllables": {
+      "spelling": "len-til",
+      "uk": "lɛn-tɪl",
+      "us": "lɛn-tɪl"
+    }
+  },
+  "leo": {
+    "phrases": [
+      {
+        "text": "Leo Tolstoy",
+        "meanings": [
+          "列夫·托尔斯泰（俄国文学家）"
+        ]
+      },
+      {
+        "text": "Leo Minor",
+        "meanings": [
+          "小狮座"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Leo",
+      "uk": "ˈliːəʊ",
+      "us": "ˈliːoʊ"
+    }
+  },
+  "leon": {
+    "syllables": {
+      "spelling": "Leon",
+      "uk": "ˈliːən",
+      "us": "ˈliːən"
+    }
+  },
+  "leonardo": {
+    "syllables": {
+      "spelling": "Leonardo",
+      "uk": "ˌliːəˈnɑːrdəʊ",
+      "us": "liːoˈnɑːrdoʊ"
+    }
+  },
+  "leone": {
+    "syllables": {
+      "spelling": "leone",
+      "uk": "liˈəʊni",
+      "us": "liˈoʊni"
+    }
+  },
   "leopard": {
     "wordForms": [
       {
@@ -13355,6 +15180,28 @@
           ]
         }
       ]
+    }
+  },
+  "leprechaun": {
+    "syllables": {
+      "spelling": "leprechaun",
+      "uk": "ˈleprəkɔːn",
+      "us": "ˈleprəkɑːn"
+    }
+  },
+  "lesbian": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lesbians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "les-bian",
+      "uk": "ˈlez-biən",
+      "us": "ˈlez-biən"
     }
   },
   "less": {
@@ -13701,6 +15548,20 @@
       ]
     }
   },
+  "lester": {
+    "syllables": {
+      "spelling": "Les-ter",
+      "uk": "ˈles-tə(r)",
+      "us": "ˈles-tər"
+    }
+  },
+  "lestrade": {
+    "syllables": {
+      "spelling": "Lestrade",
+      "uk": "ˈlestrɪd",
+      "us": "ˈlestrɪd"
+    }
+  },
   "let": {
     "wordForms": [
       {
@@ -13835,6 +15696,13 @@
       ]
     }
   },
+  "let ... down": {
+    "syllables": {
+      "spelling": "let...down",
+      "uk": "let daʊn",
+      "us": "let daʊn"
+    }
+  },
   "let's": {
     "syllables": {
       "spelling": "let's",
@@ -13955,6 +15823,21 @@
           ]
         }
       ]
+    }
+  },
+  "lethargic": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "lethargy"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-thar-gic",
+      "uk": "lə-ˈθɑː-dʒɪk",
+      "us": "lə-ˈθɑːr-dʒɪk"
     }
   },
   "letter": {
@@ -14116,6 +15999,28 @@
       ]
     }
   },
+  "letter-box": {
+    "syllables": {
+      "spelling": "letter-box",
+      "uk": "ˈletə bɒks",
+      "us": "ˈletər bɑːks"
+    }
+  },
+  "letterbox": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "letterboxes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-tter-box",
+      "uk": "ˈle-tə-bɒks",
+      "us": "ˈle-tər-bɑːks"
+    }
+  },
   "lettuce": {
     "wordForms": [
       {
@@ -14208,6 +16113,34 @@
           ]
         }
       ]
+    }
+  },
+  "let’s": {
+    "syllables": {
+      "spelling": "let’s",
+      "uk": "lets",
+      "us": "lets"
+    }
+  },
+  "leu": {
+    "syllables": {
+      "spelling": "leu",
+      "uk": "leɪuː",
+      "us": "leɪuː"
+    }
+  },
+  "lev": {
+    "syllables": {
+      "spelling": "lev",
+      "uk": "lev",
+      "us": "lev"
+    }
+  },
+  "levees": {
+    "syllables": {
+      "spelling": "levees",
+      "uk": "ˈleviːz",
+      "us": "ˈleviːz"
     }
   },
   "level": {
@@ -14368,6 +16301,13 @@
       ]
     }
   },
+  "levelheaded": {
+    "syllables": {
+      "spelling": "le-vel-hea-ded",
+      "uk": "ˈle-vəl-ˈhe-dɪd",
+      "us": "ˈle-vəl-ˌhe-dɪd"
+    }
+  },
   "lever": {
     "wordForms": [
       {
@@ -14520,6 +16460,28 @@
       ]
     }
   },
+  "leverage": {
+    "syllables": {
+      "spelling": "le-ve-rage",
+      "uk": "ˈliː-və-rɪdʒ",
+      "us": "ˈle-və-rɪdʒ"
+    }
+  },
+  "levity": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "levities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "le-vi-ty",
+      "uk": "ˈle-və-ti",
+      "us": "ˈle-və-ti"
+    }
+  },
   "levy": {
     "wordForms": [
       {
@@ -14610,6 +16572,13 @@
           ]
         }
       ]
+    }
+  },
+  "lewis": {
+    "syllables": {
+      "spelling": "Lewis",
+      "uk": "ˈluːɪs",
+      "us": "ˈluːɪs"
     }
   },
   "lexical": {
@@ -14710,11 +16679,68 @@
       "wordAudio": "word/lexicography.mp3"
     }
   },
+  "lexicon": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lexicons"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mental lexicon",
+        "meanings": [
+          "心理词汇库"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lexi-con",
+      "uk": "ˈleksɪ-kən",
+      "us": "ˈleksɪ-kɑːn"
+    }
+  },
   "lhasa": {
     "syllables": {
       "spelling": "Lhasa",
       "uk": "ˈlɑːsə",
       "us": "ˈlɑːsə"
+    }
+  },
+  "li": {
+    "phrases": [
+      {
+        "text": "Jet Li",
+        "meanings": [
+          "李连杰（中国演员）"
+        ]
+      },
+      {
+        "text": "Li Po",
+        "meanings": [
+          "李白（中国唐代诗人）"
+        ]
+      },
+      {
+        "text": "Doctor Li",
+        "meanings": [
+          "李医生（护肤品牌）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li",
+      "uk": "li",
+      "us": "li"
+    }
+  },
+  "lia": {
+    "syllables": {
+      "spelling": "Lia",
+      "uk": "liə",
+      "us": "liə"
     }
   },
   "liability": {
@@ -15044,6 +17070,13 @@
       ]
     }
   },
+  "liam": {
+    "syllables": {
+      "spelling": "Liam",
+      "uk": "ˈliːəm",
+      "us": "ˈliːəm"
+    }
+  },
   "liar": {
     "wordForms": [
       {
@@ -15085,6 +17118,13 @@
           ]
         }
       ]
+    }
+  },
+  "liars": {
+    "syllables": {
+      "spelling": "liars",
+      "uk": "ˈlaɪəz",
+      "us": "ˈlaɪərz"
     }
   },
   "libel": {
@@ -15254,6 +17294,85 @@
           ]
         }
       ]
+    }
+  },
+  "liberalise": {
+    "syllables": {
+      "spelling": "libe-ra-lise",
+      "uk": "ˈlɪb-rə-laɪz",
+      "us": "ˈlɪb-rə-laɪz"
+    }
+  },
+  "liberality": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "liberalities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-be-ra-li-ty",
+      "uk": "ˌlɪ-bə-ˈræ-lə-ti",
+      "us": "ˌlɪ-bə-ˈræ-lə-ti"
+    }
+  },
+  "liberalization": {
+    "wordForms": [
+      {
+        "kind": "verb",
+        "values": [
+          "liberalize"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "trade liberalization",
+        "meanings": [
+          "贸易自由化"
+        ]
+      },
+      {
+        "text": "financial liberalization",
+        "meanings": [
+          "金融自由化"
+        ]
+      },
+      {
+        "text": "bourgeois liberalization",
+        "meanings": [
+          "[法]资产阶级自由化"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-bera-li-za-tion",
+      "uk": "ˌlɪ-brə-laɪˈ-zeɪ-ʃ(ə)n",
+      "us": "ˌlɪ-brə-lə-ˈzeɪ-ʃ(ə)n"
+    }
+  },
+  "liberalize": {
+    "syllables": {
+      "spelling": "li-be-ra-lize",
+      "uk": "ˈlɪ-bə-rə-laɪz",
+      "us": "ˈlɪ-bə-rə-laɪz"
+    }
+  },
+  "liberally": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "liberal"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "libe-ra-lly",
+      "uk": "ˈlɪbə-rə-li",
+      "us": "ˈlɪbə-rə-li"
     }
   },
   "liberate": {
@@ -15462,9 +17581,31 @@
       ]
     }
   },
+  "liberia": {
+    "syllables": {
+      "spelling": "Liberia",
+      "uk": "laɪˈbɪəriə",
+      "us": "laɪˈbɪriə"
+    }
+  },
   "libertarian": {
     "pronunciation": {
       "wordAudio": "word/libertarian.mp3"
+    }
+  },
+  "libertine": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "libertines"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-ber-tine",
+      "uk": "ˈlɪ-bə-tiːn",
+      "us": "ˈlɪ-bər-tiːn"
     }
   },
   "liberty": {
@@ -15853,6 +17994,20 @@
       ]
     }
   },
+  "libya": {
+    "syllables": {
+      "spelling": "Libya",
+      "uk": "ˈlɪbiə",
+      "us": "ˈlɪbiə"
+    }
+  },
+  "lice": {
+    "syllables": {
+      "spelling": "lice",
+      "uk": "laɪs",
+      "us": "laɪs"
+    }
+  },
   "licence": {
     "wordForms": [
       {
@@ -16142,6 +18297,51 @@
       "us": "ˈlaɪ-snst"
     }
   },
+  "licentious": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "licentiousness"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-cen-tious",
+      "uk": "laɪ-ˈsen-ʃəs",
+      "us": "laɪ-ˈsen-ʃəs"
+    }
+  },
+  "lichee": {
+    "syllables": {
+      "spelling": "li-chee",
+      "uk": "ˈlaɪ-tʃi",
+      "us": "ˌlaɪ-ˈtʃiː"
+    }
+  },
+  "lichen": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lichens"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lichen planus",
+        "meanings": [
+          "扁平苔癣"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-chen",
+      "uk": "ˈlaɪ-kən",
+      "us": "ˈlaɪ-kən"
+    }
+  },
   "lick": {
     "wordForms": [
       {
@@ -16364,6 +18564,13 @@
       ]
     }
   },
+  "lidar": {
+    "syllables": {
+      "spelling": "li-dar",
+      "uk": "ˈlaɪ-dɑː(r)",
+      "us": "ˈlaɪ-ˌdɑːr"
+    }
+  },
   "lie": {
     "wordForms": [
       {
@@ -16504,6 +18711,41 @@
     "pronunciation": {
       "wordAudio": "word/lie down.mp3",
       "slowAudio": "split/lie down.mp3"
+    }
+  },
+  "lie-lying-lay / lied": {
+    "syllables": {
+      "spelling": "lie-lying-lay/lied",
+      "uk": "laɪ - ˈlaɪɪŋ - leɪ laɪd",
+      "us": "laɪ - ˈlaɪɪŋ - leɪ laɪd"
+    }
+  },
+  "lied": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lieder"
+        ]
+      },
+      {
+        "kind": "base",
+        "values": [
+          "lie"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lied",
+      "uk": "laɪd",
+      "us": "laɪd"
+    }
+  },
+  "liege": {
+    "syllables": {
+      "spelling": "liege",
+      "uk": "liːdʒ",
+      "us": "liːdʒ"
     }
   },
   "lieutenant": {
@@ -16736,6 +18978,41 @@
       ]
     }
   },
+  "life-altering": {
+    "syllables": {
+      "spelling": "life-altering",
+      "uk": "laɪf ˈɔːltərɪŋ",
+      "us": "laɪf ˈɔːltərɪŋ"
+    }
+  },
+  "life-enriching": {
+    "syllables": {
+      "spelling": "life-enriching",
+      "uk": "ˈlaɪf ɪnˈrɪtʃɪŋ",
+      "us": "ˈlaɪf ɪnˈrɪtʃɪŋ"
+    }
+  },
+  "life-jacket": {
+    "syllables": {
+      "spelling": "life-jacket",
+      "uk": "ˈlaɪf dʒækɪt",
+      "us": "ˈlaɪf dʒækɪt"
+    }
+  },
+  "life-saving": {
+    "syllables": {
+      "spelling": "life-saving",
+      "uk": "ˈlaɪf-seɪvɪŋ",
+      "us": "ˈlaɪf-seɪvɪŋ"
+    }
+  },
+  "lifeblood": {
+    "syllables": {
+      "spelling": "life-blood",
+      "uk": "ˈlaɪf-blʌd",
+      "us": "ˈlaɪf-blʌd"
+    }
+  },
   "lifeboat": {
     "wordForms": [
       {
@@ -16811,11 +19088,54 @@
       ]
     }
   },
+  "lifebuoy": {
+    "syllables": {
+      "spelling": "lifebuoy",
+      "uk": "ˈlaɪf-bɔɪ",
+      "us": "ˈlaɪf-bɔɪ"
+    }
+  },
+  "lifeguard": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lifeguards"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "life-guard",
+      "uk": "ˈlaɪf-ɡɑːd",
+      "us": "ˈlaɪf-ɡɑːrd"
+    }
+  },
+  "lifejacket": {
+    "syllables": {
+      "spelling": "lifejacket",
+      "uk": "ˈlaɪfdʒækɪt",
+      "us": "ˈlaɪfdʒækɪt"
+    }
+  },
+  "lifeless": {
+    "syllables": {
+      "spelling": "life-less",
+      "uk": "ˈlaɪf-ləs",
+      "us": "ˈlaɪf-ləs"
+    }
+  },
   "lifelike": {
     "syllables": {
       "spelling": "life-like",
       "uk": "ˈlaɪf-laɪk",
       "us": "ˈlaɪf-laɪk"
+    }
+  },
+  "lifeline": {
+    "syllables": {
+      "spelling": "life-line",
+      "uk": "ˈlaɪf-laɪn",
+      "us": "ˈlaɪf-laɪn"
     }
   },
   "lifelong": {
@@ -16837,6 +19157,21 @@
       "spelling": "life-long",
       "uk": "ˈlaɪf-lɒŋ",
       "us": "ˈlaɪf-lɔːŋ"
+    }
+  },
+  "lifespan": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lifespans"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "life-span",
+      "uk": "ˈlaɪf-spæn",
+      "us": "ˈlaɪf-spæn"
     }
   },
   "lifestyle": {
@@ -17183,6 +19518,55 @@
       ]
     }
   },
+  "lift-off": {
+    "syllables": {
+      "spelling": "lift-off",
+      "uk": "ˈlɪft-ɒf",
+      "us": "ˈlɪft-ɔːf"
+    }
+  },
+  "ligament": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "ligaments"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "anterior cruciate ligament",
+        "meanings": [
+          "前交叉韧带"
+        ]
+      },
+      {
+        "text": "periodontal ligament",
+        "meanings": [
+          "n. 牙周韧带"
+        ]
+      },
+      {
+        "text": "collateral ligament",
+        "meanings": [
+          "侧韧带"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-ga-ment",
+      "uk": "ˈlɪ-ɡə-mənt",
+      "us": "ˈlɪ-ɡə-mənt"
+    }
+  },
+  "liger": {
+    "syllables": {
+      "spelling": "liger",
+      "uk": "ˈlaɪdʒə r",
+      "us": "ˈlaɪdʒər"
+    }
+  },
   "light": {
     "wordForms": [
       {
@@ -17345,6 +19729,57 @@
       "slowAudio": "split/light the candles.mp3"
     }
   },
+  "light-colored": {
+    "syllables": {
+      "spelling": "light-colored",
+      "uk": "ˈlaɪt-ˈkʌləd",
+      "us": "ˌlaɪt-ˈkʌlərd"
+    }
+  },
+  "light-headedness": {
+    "syllables": {
+      "spelling": "light-head-ed-ness",
+      "uk": "laɪt-ˈhe-dɪd-nəs",
+      "us": "laɪt-ˈhe-dɪd-nəs"
+    }
+  },
+  "light-hearted": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "light-heartedly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "light-hear-ted",
+      "uk": "ˌlaɪt-ˈhɑː-tɪd",
+      "us": "ˌlaɪt-ˈhɑːr-tɪd"
+    }
+  },
+  "light-up": {
+    "syllables": {
+      "spelling": "light-up",
+      "uk": "ˈlaɪtʌp",
+      "us": "ˈlaɪtʌp"
+    }
+  },
+  "lighted": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "light"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "light-ed",
+      "uk": "ˈlaɪt-ɪd",
+      "us": "ˈlaɪt-ɪd"
+    }
+  },
   "lighten": {
     "wordForms": [
       {
@@ -17427,6 +19862,29 @@
       ]
     }
   },
+  "lightening": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "lighten"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lighten up",
+        "meanings": [
+          "放松，不要生气"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ligh-ten-ing",
+      "uk": "ˈlaɪ-tn-ɪŋ",
+      "us": "ˈlaɪ-tn-ɪŋ"
+    }
+  },
   "lighter": {
     "wordForms": [
       {
@@ -17501,6 +19959,13 @@
           ]
         }
       ]
+    }
+  },
+  "lighthearted": {
+    "syllables": {
+      "spelling": "lighthearted",
+      "uk": "ˌlaɪtˈhɑːtɪd",
+      "us": "ˌlaɪtˈhɑːrtɪd"
     }
   },
   "lighthouse": {
@@ -17759,6 +20224,13 @@
       ]
     }
   },
+  "lightness": {
+    "syllables": {
+      "spelling": "light-ness",
+      "uk": "ˈlaɪt-nəs",
+      "us": "ˈlaɪt-nəs"
+    }
+  },
   "lightning": {
     "wordForms": [
       {
@@ -17974,6 +20446,54 @@
       ]
     }
   },
+  "lightship": {
+    "syllables": {
+      "spelling": "light-ship",
+      "uk": "ˈlaɪt-ʃɪp",
+      "us": "ˈlaɪt-ʃɪp"
+    }
+  },
+  "lightweight": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lightweights"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lightweight aggregate",
+        "meanings": [
+          "轻骨料；轻砂石"
+        ]
+      },
+      {
+        "text": "lightweight aggregate concrete",
+        "meanings": [
+          "轻骨料混凝土；轻质集料混凝土"
+        ]
+      },
+      {
+        "text": "lightweight concrete",
+        "meanings": [
+          "轻质混凝土"
+        ]
+      },
+      {
+        "text": "lightweight construction",
+        "meanings": [
+          "轻型结构；轻量构造"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "light-weight",
+      "uk": "ˈlaɪt-weɪt",
+      "us": "ˈlaɪt-weɪt"
+    }
+  },
   "like": {
     "wordForms": [
       {
@@ -18113,6 +20633,27 @@
           ]
         }
       ]
+    }
+  },
+  "like-minded": {
+    "syllables": {
+      "spelling": "like-minded",
+      "uk": "ˌlaɪk-ˈmaɪndɪd",
+      "us": "ˌlaɪk-ˈmaɪndɪd"
+    }
+  },
+  "likeability": {
+    "syllables": {
+      "spelling": "like-a-bi-li-ty",
+      "uk": "ˌlaɪk-ə-ˈbɪ-lɪ-ti",
+      "us": "ˌlaɪk-ə-ˈbɪ-lɪ-ti"
+    }
+  },
+  "likeable": {
+    "syllables": {
+      "spelling": "like-able",
+      "uk": "ˈlaɪk-əb(ə)l",
+      "us": "ˈlaɪk-əb(ə)l"
     }
   },
   "likelihood": {
@@ -18594,6 +21135,50 @@
       "wordAudio": "word/liking.mp3"
     }
   },
+  "lila": {
+    "syllables": {
+      "spelling": "Lila",
+      "uk": "larls",
+      "us": "ˈlaɪlə"
+    }
+  },
+  "lilac": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lilac",
+          "lilacs"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-lac",
+      "uk": "ˈlaɪ-lək",
+      "us": "ˈlaɪ-lək"
+    }
+  },
+  "lille": {
+    "syllables": {
+      "spelling": "Lille",
+      "uk": "ˈlɪl",
+      "us": "ˈlɪl"
+    }
+  },
+  "lilliput": {
+    "syllables": {
+      "spelling": "Lilliput",
+      "uk": "ˈlɪlɪpʌt",
+      "us": "ˈlɪlɪpʌt"
+    }
+  },
+  "lilliputian": {
+    "syllables": {
+      "spelling": "lilliputian",
+      "uk": "ˌlɪlɪˈpjuːʃən",
+      "us": "ˌlɪlɪˈpjuːʃən"
+    }
+  },
   "lily": {
     "wordForms": [
       {
@@ -18701,6 +21286,13 @@
           ]
         }
       ]
+    }
+  },
+  "lima": {
+    "syllables": {
+      "spelling": "Li-ma",
+      "uk": "ˈliː-mə",
+      "us": "ˈliː-mə"
     }
   },
   "limb": {
@@ -18812,6 +21404,68 @@
           ]
         }
       ]
+    }
+  },
+  "limber": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "limbering"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "limbers"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "limbered"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "limbered"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "limber up",
+        "meanings": [
+          "（使）变柔软；在剧烈运动前作准备活动"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lim-ber",
+      "uk": "ˈlɪm-bə(r)",
+      "us": "ˈlɪm-bər"
+    }
+  },
+  "limbic": {
+    "syllables": {
+      "spelling": "lim-bic",
+      "uk": "ˈlɪm-bɪk",
+      "us": "ˈlɪm-bɪk"
+    }
+  },
+  "limbkins": {
+    "syllables": {
+      "spelling": "Limb-kins",
+      "uk": "ˈlɪmb-kɪnz",
+      "us": "ˈlɪmb-ˌkɪnz"
+    }
+  },
+  "limbs": {
+    "syllables": {
+      "spelling": "limbs",
+      "uk": "lɪmz",
+      "us": "lɪmz"
     }
   },
   "lime": {
@@ -18953,6 +21607,64 @@
           ]
         }
       ]
+    }
+  },
+  "limelight": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "limelighting"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "limelights"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "limelighted",
+          "limelit"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "limelighted",
+          "limelit"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "in the limelight",
+        "meanings": [
+          "引人注目"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lime-light",
+      "uk": "ˈlaɪm-laɪt",
+      "us": "ˈlaɪm-laɪt"
+    }
+  },
+  "limerick": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "limericks"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-me-rick",
+      "uk": "ˈlɪ-mə-rɪk",
+      "us": "ˈlɪ-mə-rɪk"
     }
   },
   "limestone": {
@@ -19476,6 +22188,87 @@
       ]
     }
   },
+  "limiting": {
+    "phrases": [
+      {
+        "text": "limiting factor",
+        "meanings": [
+          "限制因素"
+        ]
+      },
+      {
+        "text": "current limiting",
+        "meanings": [
+          "限流；限流的"
+        ]
+      },
+      {
+        "text": "limiting current",
+        "meanings": [
+          "极限电流"
+        ]
+      },
+      {
+        "text": "limiting temperature",
+        "meanings": [
+          "限定温度"
+        ]
+      },
+      {
+        "text": "limiting distribution",
+        "meanings": [
+          "极限分布；极限分配"
+        ]
+      },
+      {
+        "text": "limiting value",
+        "meanings": [
+          "极限值；限度；极限与配合"
+        ]
+      },
+      {
+        "text": "limiting speed",
+        "meanings": [
+          "限制速度；极限速度"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-mi-ting",
+      "uk": "ˈlɪ-mɪ-tɪŋ",
+      "us": "ˈlɪ-mɪ-tɪŋ"
+    }
+  },
+  "limitless": {
+    "syllables": {
+      "spelling": "li-mit-less",
+      "uk": "ˈlɪ-mɪt-ləs",
+      "us": "ˈlɪ-mɪt-ləs"
+    }
+  },
+  "limousine": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "limousines"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "limousine service",
+        "meanings": [
+          "豪华轿车服务"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-mou-sine",
+      "uk": "lɪ-mə-ˈziːn",
+      "us": "ˌlɪ-mə-ˈziːn"
+    }
+  },
   "limp": {
     "wordForms": [
       {
@@ -19555,6 +22348,42 @@
       ]
     }
   },
+  "limpid": {
+    "syllables": {
+      "spelling": "lim-pid",
+      "uk": "ˈlɪm-pɪd",
+      "us": "ˈlɪm-pɪd"
+    }
+  },
+  "limply": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "limp"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "limp-ly",
+      "uk": "ˈlɪmp-li",
+      "us": "ˈlɪmp-li"
+    }
+  },
+  "limulus": {
+    "syllables": {
+      "spelling": "limulus",
+      "uk": "ˈlɪmjʊləs",
+      "us": "ˈlɪmjʊləs"
+    }
+  },
+  "lin": {
+    "syllables": {
+      "spelling": "Lin",
+      "uk": "lɪn",
+      "us": "lɪn"
+    }
+  },
   "lincoln": {
     "syllables": {
       "spelling": "Lin-coln",
@@ -19620,6 +22449,13 @@
       "spelling": "Lin-da",
       "uk": "ˈlɪn-də",
       "us": "ˈlɪn-də"
+    }
+  },
+  "lindbrow": {
+    "syllables": {
+      "spelling": "Lind-brow",
+      "uk": "ˈlɪn-brəʊ",
+      "us": "ˈlɪn-broʊ"
     }
   },
   "line": {
@@ -19825,6 +22661,13 @@
           ]
         }
       ]
+    }
+  },
+  "lineage-specific": {
+    "syllables": {
+      "spelling": "li-ne-age-spe-cific",
+      "uk": "ˈlɪ-nɪ-ɪdʒ-spə-ˈsɪfɪk",
+      "us": "ˈlɪ-ni-ɪdʒ-spə-ˈsɪfɪk"
     }
   },
   "linear": {
@@ -20194,6 +23037,96 @@
       ]
     }
   },
+  "lines": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "line"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "between the lines",
+        "meanings": [
+          "字里行间；言外之意"
+        ]
+      },
+      {
+        "text": "lines of business",
+        "meanings": [
+          "业务范围，主要业务；营业种类"
+        ]
+      },
+      {
+        "text": "Behind Enemy Lines",
+        "meanings": [
+          "《深入敌后》（电影名）"
+        ]
+      },
+      {
+        "text": "number of lines",
+        "meanings": [
+          "行数"
+        ]
+      },
+      {
+        "text": "lines of credit",
+        "meanings": [
+          "信贷额度"
+        ]
+      },
+      {
+        "text": "drawing lines",
+        "meanings": [
+          "型线图；线道"
+        ]
+      },
+      {
+        "text": "lines of force",
+        "meanings": [
+          "力线"
+        ]
+      },
+      {
+        "text": "intersecting lines",
+        "meanings": [
+          "相交线"
+        ]
+      },
+      {
+        "text": "method of lines",
+        "meanings": [
+          "直线法"
+        ]
+      },
+      {
+        "text": "Delta Air Lines",
+        "meanings": [
+          "德尔塔航空公司，达美航空公司（世界500强公司之一，总部在美国）"
+        ]
+      },
+      {
+        "text": "behind the lines",
+        "meanings": [
+          "在后方；绳子的背后"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lines",
+      "uk": "laɪnz",
+      "us": "laɪnz"
+    }
+  },
+  "lineup": {
+    "syllables": {
+      "spelling": "lineup",
+      "uk": "ˈlaɪnʌp",
+      "us": "ˈlaɪnˌʌp"
+    }
+  },
   "linger": {
     "wordForms": [
       {
@@ -20336,6 +23269,71 @@
           ]
         }
       ]
+    }
+  },
+  "linguistic": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "linguistics"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "linguistically"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "linguistic competence",
+        "meanings": [
+          "语言能力"
+        ]
+      },
+      {
+        "text": "linguistic context",
+        "meanings": [
+          "语言语境；语言的前后关系"
+        ]
+      },
+      {
+        "text": "linguistic form",
+        "meanings": [
+          "语言形态"
+        ]
+      },
+      {
+        "text": "linguistic analysis",
+        "meanings": [
+          "语言分析"
+        ]
+      },
+      {
+        "text": "linguistic expression",
+        "meanings": [
+          "语言表达式"
+        ]
+      },
+      {
+        "text": "linguistic meaning",
+        "meanings": [
+          "言内意义；语学意义；语言学意义"
+        ]
+      },
+      {
+        "text": "applied linguistic",
+        "meanings": [
+          "应用语言学"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lin-guis-tic",
+      "uk": "lɪŋ-ˈɡwɪs-tɪk",
+      "us": "lɪŋ-ˈɡwɪs-tɪk"
     }
   },
   "linguistics": {
@@ -20853,6 +23851,21 @@
       ]
     }
   },
+  "lioness": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lionesses"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lio-ness",
+      "uk": "ˈlaɪə-nes",
+      "us": "ˈlaɪə-nes"
+    }
+  },
   "lip": {
     "wordForms": [
       {
@@ -20967,6 +23980,13 @@
           ]
         }
       ]
+    }
+  },
+  "lips": {
+    "syllables": {
+      "spelling": "lips",
+      "uk": "lɪps",
+      "us": "lɪps"
     }
   },
   "lipstick": {
@@ -21403,6 +24423,13 @@
       "us": "ˈliːsə"
     }
   },
+  "lissome": {
+    "syllables": {
+      "spelling": "lissome",
+      "uk": "ˈlɪsəm",
+      "us": "ˈlɪsəm"
+    }
+  },
   "list": {
     "wordForms": [
       {
@@ -21834,9 +24861,38 @@
       "slowAudio": "split/listening to music.mp3"
     }
   },
+  "listeria": {
+    "syllables": {
+      "spelling": "li-ste-ria",
+      "uk": "lɪ-ˈstɪə-riə",
+      "us": "lɪ-ˈstɪ-riə"
+    }
+  },
+  "listicle": {
+    "syllables": {
+      "spelling": "listicle",
+      "uk": "ˈlɪstɪkəl",
+      "us": "ˈlɪstɪkəl"
+    }
+  },
   "listless": {
     "pronunciation": {
       "wordAudio": "word/listless.mp3"
+    }
+  },
+  "lit": {
+    "phrases": [
+      {
+        "text": "lit on",
+        "meanings": [
+          "偶然碰见（light on 的过去式）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lit",
+      "uk": "lɪt",
+      "us": "lɪt"
     }
   },
   "liter": {
@@ -22543,6 +25599,109 @@
       ]
     }
   },
+  "lithe": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "lithely"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lithe",
+      "uk": "laɪð",
+      "us": "laɪð"
+    }
+  },
+  "lithium": {
+    "phrases": [
+      {
+        "text": "lithium battery",
+        "meanings": [
+          "锂电池；锂蓄电池"
+        ]
+      },
+      {
+        "text": "lithium ion battery",
+        "meanings": [
+          "锂离子电池"
+        ]
+      },
+      {
+        "text": "lithium bromide",
+        "meanings": [
+          "[化]溴化锂"
+        ]
+      },
+      {
+        "text": "lithium niobate",
+        "meanings": [
+          "铌酸锂"
+        ]
+      },
+      {
+        "text": "lithium carbonate",
+        "meanings": [
+          "[化]碳酸锂"
+        ]
+      },
+      {
+        "text": "lithium chloride",
+        "meanings": [
+          "氯化锂；无水氯化锂"
+        ]
+      },
+      {
+        "text": "lithium salts",
+        "meanings": [
+          "锂盐"
+        ]
+      },
+      {
+        "text": "lithium cell",
+        "meanings": [
+          "锂电池"
+        ]
+      },
+      {
+        "text": "lithium grease",
+        "meanings": [
+          "[化]锂基润滑脂"
+        ]
+      },
+      {
+        "text": "lithium hydroxide",
+        "meanings": [
+          "氢氧化锂"
+        ]
+      },
+      {
+        "text": "lithium metaborate",
+        "meanings": [
+          "偏硼酸锂"
+        ]
+      },
+      {
+        "text": "lithium fluoride",
+        "meanings": [
+          "氟化锂"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "li-thi-um",
+      "uk": "ˈlɪ-θi-əm",
+      "us": "ˈlɪ-θi-əm"
+    }
+  },
+  "lithops": {
+    "syllables": {
+      "spelling": "lithops",
+      "uk": "ˈlɪθɒps",
+      "us": "ˈlɪθɑːps"
+    }
+  },
   "litigate": {
     "pronunciation": {
       "wordAudio": "word/litigate.mp3"
@@ -22707,6 +25866,20 @@
       ]
     }
   },
+  "litterbin": {
+    "syllables": {
+      "spelling": "litter-bin",
+      "uk": "ˈlɪtə-bɪn",
+      "us": "ˈlɪtər-bɪn"
+    }
+  },
+  "litterbug": {
+    "syllables": {
+      "spelling": "li-tter-bug",
+      "uk": "ˈlɪ-tə-bʌɡ",
+      "us": "ˈlɪ-tər-ˌbʌɡ"
+    }
+  },
   "little": {
     "wordForms": [
       {
@@ -22854,6 +26027,20 @@
       ]
     }
   },
+  "little-known": {
+    "syllables": {
+      "spelling": "little-known",
+      "uk": "ˈlɪt(ə)l nˈəʊn",
+      "us": "ˈlɪt(ə)lnˈoʊn"
+    }
+  },
+  "livable": {
+    "syllables": {
+      "spelling": "li-va-ble",
+      "uk": "ˈlɪ-və-b(ə)l",
+      "us": "ˈlɪ-və-b(ə)l"
+    }
+  },
   "live": {
     "wordForms": [
       {
@@ -22987,6 +26174,58 @@
           ]
         }
       ]
+    }
+  },
+  "liveable": {
+    "syllables": {
+      "spelling": "live-able",
+      "uk": "ˈlɪv-əb(ə)l",
+      "us": "ˈlɪv-əb(ə)l"
+    }
+  },
+  "lived": {
+    "syllables": {
+      "spelling": "lived",
+      "uk": "lɪvd",
+      "us": "lɪvd"
+    }
+  },
+  "livelihood": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "livelihoods"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "means of livelihood",
+        "meanings": [
+          "生活资料"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "live-li-hood",
+      "uk": "ˈlaɪv-li-hʊd",
+      "us": "ˈlaɪv-li-hʊd"
+    }
+  },
+  "liveliness": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "lively"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "live-li-ness",
+      "uk": "ˈlaɪv-li-nəs",
+      "us": "ˈlaɪv-li-nəs"
     }
   },
   "lively": {
@@ -23216,6 +26455,34 @@
       ]
     }
   },
+  "liverpool": {
+    "syllables": {
+      "spelling": "Li-ver-pool",
+      "uk": "ˈlɪ-və-puːl",
+      "us": "ˈlɪ-vər-puːl"
+    }
+  },
+  "lives": {
+    "phrases": [
+      {
+        "text": "the lives of others",
+        "meanings": [
+          "窃听风暴（电影名，又名窃听者、别人的生活）"
+        ]
+      },
+      {
+        "text": "marine lives",
+        "meanings": [
+          "海产，水产"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lives",
+      "uk": "laɪvz",
+      "us": "laɪvz"
+    }
+  },
   "livestock": {
     "phrases": [
       {
@@ -23302,6 +26569,20 @@
           ]
         }
       ]
+    }
+  },
+  "livestream": {
+    "syllables": {
+      "spelling": "livestream",
+      "uk": "ˈlaɪvˌstriːm",
+      "us": "ˈlaɪvˌstriːm"
+    }
+  },
+  "livid": {
+    "syllables": {
+      "spelling": "li-vid",
+      "uk": "ˈlɪ-vɪd",
+      "us": "ˈlɪ-vɪd"
     }
   },
   "living": {
@@ -23482,6 +26763,20 @@
       ]
     }
   },
+  "liz": {
+    "syllables": {
+      "spelling": "Liz",
+      "uk": "ˈlɪz",
+      "us": "ˈlɪz"
+    }
+  },
+  "liza": {
+    "syllables": {
+      "spelling": "Liza",
+      "uk": "ˈlaɪzə",
+      "us": "ˈlaɪzə"
+    }
+  },
   "lizard": {
     "wordForms": [
       {
@@ -23547,6 +26842,20 @@
           ]
         }
       ]
+    }
+  },
+  "lizzie": {
+    "syllables": {
+      "spelling": "Lizzie",
+      "uk": "ˈlɪzi",
+      "us": "ˈlɪzi"
+    }
+  },
+  "ll": {
+    "syllables": {
+      "spelling": "Ll",
+      "uk": "el",
+      "us": "el"
     }
   },
   "load": {
@@ -23688,6 +26997,13 @@
           ]
         }
       ]
+    }
+  },
+  "loaded": {
+    "syllables": {
+      "spelling": "loa-ded",
+      "uk": "ˈləʊ-dɪd",
+      "us": "ˈloʊ-dɪd"
     }
   },
   "loaf": {
@@ -23906,6 +27222,13 @@
       ]
     }
   },
+  "loanword": {
+    "syllables": {
+      "spelling": "loan-word",
+      "uk": "ˈləʊn-wɜːd",
+      "us": "ˈloʊn-wɜːrd"
+    }
+  },
   "loath": {
     "syllables": {
       "spelling": "loath",
@@ -24003,6 +27326,21 @@
           ]
         }
       ]
+    }
+  },
+  "loaves": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "loaf"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "loaves",
+      "uk": "ləʊvz",
+      "us": "loʊvz"
     }
   },
   "lob": {
@@ -24117,6 +27455,13 @@
   "lobbyist": {
     "pronunciation": {
       "wordAudio": "word/lobbyist.mp3"
+    }
+  },
+  "lobes": {
+    "syllables": {
+      "spelling": "lobes",
+      "uk": "ləʊbz",
+      "us": "loʊbz"
     }
   },
   "lobster": {
@@ -24335,6 +27680,20 @@
       ]
     }
   },
+  "locale": {
+    "syllables": {
+      "spelling": "lo-cale",
+      "uk": "loʊ-ˈkæl",
+      "us": "loʊ-ˈkæl"
+    }
+  },
+  "localise": {
+    "syllables": {
+      "spelling": "lo-ca-lise",
+      "uk": "ˈləʊ-kə-laɪz",
+      "us": "ˈloʊ-kə-laɪz"
+    }
+  },
   "locality": {
     "wordForms": [
       {
@@ -24422,6 +27781,60 @@
           ]
         }
       ]
+    }
+  },
+  "localize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "localizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "localizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "localized"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "localized"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "localization"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-ca-lize",
+      "uk": "ˈləʊ-kə-laɪz",
+      "us": "ˈloʊ-kə-laɪz"
+    }
+  },
+  "locally": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "local"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-ca-lly",
+      "uk": "ˈləʊ-kə-li",
+      "us": "ˈloʊ-kə-li"
     }
   },
   "locate": {
@@ -24691,6 +28104,21 @@
       ]
     }
   },
+  "loch": {
+    "phrases": [
+      {
+        "text": "Loch Ness Monster",
+        "meanings": [
+          "尼斯湖水怪（相传在尼斯湖出现的一种巨型怪兽）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "loch",
+      "uk": "lɒk",
+      "us": "lɑːk"
+    }
+  },
   "lock": {
     "wordForms": [
       {
@@ -24832,6 +28260,27 @@
       ]
     }
   },
+  "locked": {
+    "phrases": [
+      {
+        "text": "be locked in",
+        "meanings": [
+          "被困在……；被锁在……"
+        ]
+      },
+      {
+        "text": "be locked into",
+        "meanings": [
+          "被困在……；被锁在……"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "locked",
+      "uk": "lɒkt",
+      "us": "lɑːkt"
+    }
+  },
   "locker": {
     "wordForms": [
       {
@@ -24899,6 +28348,27 @@
           ]
         }
       ]
+    }
+  },
+  "lockout": {
+    "syllables": {
+      "spelling": "lock-out",
+      "uk": "ˈlɒk-aʊt",
+      "us": "ˈlɑːk-aʊt"
+    }
+  },
+  "locks": {
+    "syllables": {
+      "spelling": "locks",
+      "uk": "lɒks",
+      "us": "lɑːks"
+    }
+  },
+  "locksmith": {
+    "syllables": {
+      "spelling": "lock-smith",
+      "uk": "ˈlɒk-smɪθ",
+      "us": "ˈlɑːk-smɪθ"
     }
   },
   "locomotive": {
@@ -25227,6 +28697,13 @@
       ]
     }
   },
+  "lodestone": {
+    "syllables": {
+      "spelling": "lodestone",
+      "uk": "ˈləʊdstəʊn",
+      "us": "ˈloʊdstoʊn"
+    }
+  },
   "lodge": {
     "wordForms": [
       {
@@ -25454,6 +28931,13 @@
           ]
         }
       ]
+    }
+  },
+  "lodybird": {
+    "syllables": {
+      "spelling": "lodybird",
+      "uk": "ˈləʊdiːbɜːd",
+      "us": "ˈloʊdiːbɜːrd"
     }
   },
   "loft": {
@@ -25741,6 +29225,101 @@
       ]
     }
   },
+  "logan": {
+    "syllables": {
+      "spelling": "Lo-gan",
+      "uk": "ˈləʊ-ɡən",
+      "us": "ˈloʊ-ɡən"
+    }
+  },
+  "logarithmic": {
+    "syllables": {
+      "spelling": "lo-ga-rith-mic",
+      "uk": "ˌlɒ-ɡə-ˈrɪð-mɪk",
+      "us": "ˌlɔː-ɡə-ˈrɪð-mɪk"
+    }
+  },
+  "logging": {
+    "phrases": [
+      {
+        "text": "well logging",
+        "meanings": [
+          "[石油]测井"
+        ]
+      },
+      {
+        "text": "logging data",
+        "meanings": [
+          "记录数据，登录数据；存入数据"
+        ]
+      },
+      {
+        "text": "logging in",
+        "meanings": [
+          "登录；请求联机"
+        ]
+      },
+      {
+        "text": "mud logging",
+        "meanings": [
+          "泥浆录井；气测井"
+        ]
+      },
+      {
+        "text": "logging on",
+        "meanings": [
+          "登录，注册"
+        ]
+      },
+      {
+        "text": "logging instrument",
+        "meanings": [
+          "测井仪"
+        ]
+      },
+      {
+        "text": "water logging",
+        "meanings": [
+          "水浸，水渗；浸透"
+        ]
+      },
+      {
+        "text": "data logging",
+        "meanings": [
+          "数据记录"
+        ]
+      },
+      {
+        "text": "electrical logging",
+        "meanings": [
+          "电测井；电法测井；电气检层法"
+        ]
+      },
+      {
+        "text": "activation logging",
+        "meanings": [
+          "活化测井"
+        ]
+      },
+      {
+        "text": "logging cable",
+        "meanings": [
+          "测井电缆"
+        ]
+      },
+      {
+        "text": "logging out",
+        "meanings": [
+          "退出系统，注销"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-gging",
+      "uk": "ˈlɒ-ɡɪŋ",
+      "us": "ˈlɔː-ɡɪŋ"
+    }
+  },
   "logic": {
     "wordForms": [
       {
@@ -25991,6 +29570,13 @@
       ]
     }
   },
+  "logicality": {
+    "syllables": {
+      "spelling": "lo-gi-ca-lity",
+      "uk": "ˌlɒ-dʒɪ-ˈkæ-lɪti",
+      "us": "ˌlɑː-dʒɪ-ˈkæ-ləti"
+    }
+  },
   "logically": {
     "wordForms": [
       {
@@ -26077,6 +29663,20 @@
       ]
     }
   },
+  "login": {
+    "syllables": {
+      "spelling": "lo-gin",
+      "uk": "ˈlɒ-gɪn",
+      "us": "ˈlɔ:-ɡɪn"
+    }
+  },
+  "logistical": {
+    "syllables": {
+      "spelling": "lo-gi-sti-cal",
+      "uk": "lə-ˈdʒɪ-stɪ-k(ə)l",
+      "us": "lə-ˈdʒɪ-stɪ-k(ə)l"
+    }
+  },
   "logistics": {
     "pronunciation": {
       "wordAudio": "word/logistics.mp3"
@@ -26149,9 +29749,67 @@
       ]
     }
   },
+  "logogram": {
+    "syllables": {
+      "spelling": "lo-go-gram",
+      "uk": "ˈlɒ-ɡə-ɡræm",
+      "us": "ˈlɔː-ɡə-ɡræm"
+    }
+  },
+  "logograms": {
+    "syllables": {
+      "spelling": "logograms",
+      "uk": "ˈlɒɡəɡræmz",
+      "us": "ˈlɑːɡəɡræmz"
+    }
+  },
+  "lol": {
+    "syllables": {
+      "spelling": "lol",
+      "uk": "ˌel əʊ ˈel",
+      "us": "ˌel oʊ ˈel"
+    }
+  },
+  "lola": {
+    "syllables": {
+      "spelling": "Lola",
+      "uk": "ˈləʊlə",
+      "us": "ˈloʊlə"
+    }
+  },
   "loll": {
     "pronunciation": {
       "wordAudio": "word/loll.mp3"
+    }
+  },
+  "lollipop": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lollipops"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-lli-pop",
+      "uk": "ˈlɒ-li-pɒp",
+      "us": "ˈlɑː-li-pɑːp"
+    }
+  },
+  "lolly": {
+    "phrases": [
+      {
+        "text": "ice lolly",
+        "meanings": [
+          "冰棍；棒冰"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-lly",
+      "uk": "ˈlɒ-li",
+      "us": "ˈlɑː-li"
     }
   },
   "london": {
@@ -26291,6 +29949,20 @@
           ]
         }
       ]
+    }
+  },
+  "londoner": {
+    "syllables": {
+      "spelling": "Lon-do-ner",
+      "uk": "ˈlʌn-də-nə(r)",
+      "us": "ˈlʌn-də-nər"
+    }
+  },
+  "lone": {
+    "syllables": {
+      "spelling": "lone",
+      "uk": "ləʊn",
+      "us": "loʊn"
     }
   },
   "loneliness": {
@@ -26483,6 +30155,21 @@
           ]
         }
       ]
+    }
+  },
+  "loner": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "loners"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-ner",
+      "uk": "ˈləʊ-nə(r)",
+      "us": "ˈloʊ-nər"
     }
   },
   "lonesome": {
@@ -26705,6 +30392,56 @@
       "slowAudio": "split/long jump.mp3"
     }
   },
+  "long-distance": {
+    "syllables": {
+      "spelling": "long-dis-tance",
+      "uk": "ˌlɒŋ-ˈdɪ-stəns",
+      "us": "ˌlɔːŋ-ˈdɪ-stəns"
+    }
+  },
+  "long-eared": {
+    "syllables": {
+      "spelling": "long-eared",
+      "uk": "lɒŋ-ɪəd",
+      "us": "lɔːŋ-ɪrd"
+    }
+  },
+  "long-fished": {
+    "syllables": {
+      "spelling": "long-fished",
+      "uk": "ˈlɒŋ-fɪʃt",
+      "us": "ˈlɔːŋ-fɪʃt"
+    }
+  },
+  "long-lasting": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "longer-lasting"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "long-la-sting",
+      "uk": "ˌlɒŋ-ˈlɑː-stɪŋ",
+      "us": "ˌlɔːŋ-ˈlæ-stɪŋ"
+    }
+  },
+  "long-nosed": {
+    "syllables": {
+      "spelling": "long-nosed",
+      "uk": "lɒŋ-nəʊzd",
+      "us": "lɔːŋ-noʊzd"
+    }
+  },
+  "long-standing": {
+    "syllables": {
+      "spelling": "long-stand-ing",
+      "uk": "ˈlɒŋ-ˈstænd-ɪŋ",
+      "us": "ˈlɔːŋ-ˈstænd-ɪŋ"
+    }
+  },
   "long-term": {
     "wordForms": [
       {
@@ -26803,6 +30540,20 @@
       ]
     }
   },
+  "longans": {
+    "syllables": {
+      "spelling": "longans",
+      "uk": "ˈlɒŋɡənz",
+      "us": "ˈlɔːŋɡənz"
+    }
+  },
+  "longboats": {
+    "syllables": {
+      "spelling": "longboats",
+      "uk": "ˈlɒŋbəʊts",
+      "us": "ˈlɔːŋboʊts"
+    }
+  },
   "longer": {
     "syllables": {
       "spelling": "lon-ger",
@@ -26854,6 +30605,13 @@
           ]
         }
       ]
+    }
+  },
+  "longest": {
+    "syllables": {
+      "spelling": "lon-gest",
+      "uk": "ˈlɒŋ-ɡɪst",
+      "us": "ˈlɔːŋ-ɡɪst"
     }
   },
   "longevity": {
@@ -26960,6 +30718,20 @@
       ]
     }
   },
+  "longhouse": {
+    "syllables": {
+      "spelling": "longhouse",
+      "uk": "ˈlɒŋhaʊs",
+      "us": "ˈlɔːŋhaʊs"
+    }
+  },
+  "longhouses": {
+    "syllables": {
+      "spelling": "longhouses",
+      "uk": "ˈlɒŋhaʊzɪz",
+      "us": "ˈlɔːŋhaʊzɪz"
+    }
+  },
   "longing": {
     "wordForms": [
       {
@@ -27034,6 +30806,13 @@
           ]
         }
       ]
+    }
+  },
+  "longish": {
+    "syllables": {
+      "spelling": "long-ish",
+      "uk": "ˈlɒŋ-ɪʃ",
+      "us": "ˈlɔːŋ-ɪʃ"
     }
   },
   "longitude": {
@@ -27140,6 +30919,115 @@
           ]
         }
       ]
+    }
+  },
+  "longitudinal": {
+    "phrases": [
+      {
+        "text": "longitudinal direction",
+        "meanings": [
+          "纵向流变；轴向"
+        ]
+      },
+      {
+        "text": "longitudinal vibration",
+        "meanings": [
+          "纵向振动"
+        ]
+      },
+      {
+        "text": "longitudinal wave",
+        "meanings": [
+          "纵波"
+        ]
+      },
+      {
+        "text": "longitudinal study",
+        "meanings": [
+          "纵向研究"
+        ]
+      },
+      {
+        "text": "longitudinal axis",
+        "meanings": [
+          "纵轴"
+        ]
+      },
+      {
+        "text": "longitudinal section",
+        "meanings": [
+          "纵切面；纵切片"
+        ]
+      },
+      {
+        "text": "longitudinal strength",
+        "meanings": [
+          "纵向强度，经向强度"
+        ]
+      },
+      {
+        "text": "longitudinal reinforcement",
+        "meanings": [
+          "纵向钢筋"
+        ]
+      },
+      {
+        "text": "longitudinal slope",
+        "meanings": [
+          "纵坡；纵向坡度"
+        ]
+      },
+      {
+        "text": "longitudinal seam",
+        "meanings": [
+          "纵接缝；纵向焊缝；纵向缝"
+        ]
+      },
+      {
+        "text": "longitudinal beam",
+        "meanings": [
+          "纵梁；甲板纵骨"
+        ]
+      },
+      {
+        "text": "longitudinal displacement",
+        "meanings": [
+          "纵向位移"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lon-gi-tu-di-nal",
+      "uk": "lɒn-dʒɪ-ˈtjuː-dɪ-n(ə)l",
+      "us": "ˌlɑːn-dʒə-ˈtuː-də-n(ə)l"
+    }
+  },
+  "longline": {
+    "syllables": {
+      "spelling": "long-line",
+      "uk": "ˈlɒŋ-laɪn",
+      "us": "ˈlɔːŋ-laɪn"
+    }
+  },
+  "longship": {
+    "syllables": {
+      "spelling": "longship",
+      "uk": "ˈlɒŋʃɪp",
+      "us": "ˈlɔːŋʃɪp"
+    }
+  },
+  "longstanding": {
+    "syllables": {
+      "spelling": "long-stand-ing",
+      "uk": "ˌlɒŋ-ˈstænd-ɪŋ",
+      "us": "ˌlɔːŋ-ˈstænd-ɪŋ"
+    }
+  },
+  "longtime": {
+    "syllables": {
+      "spelling": "long-time",
+      "uk": "ˈlɒŋ-taɪm",
+      "us": "ˈlɒŋ-taɪm"
     }
   },
   "look": {
@@ -27325,6 +31213,108 @@
       "slowAudio": "split/look up.mp3"
     }
   },
+  "look-see": {
+    "syllables": {
+      "spelling": "look-see",
+      "uk": "ˈlʊk-siː",
+      "us": "ˈlʊk-siː"
+    }
+  },
+  "looked": {
+    "phrases": [
+      {
+        "text": "look at",
+        "meanings": [
+          "看；考虑；着眼于"
+        ]
+      },
+      {
+        "text": "look for",
+        "meanings": [
+          "寻找"
+        ]
+      },
+      {
+        "text": "look forward",
+        "meanings": [
+          "期待；盼望"
+        ]
+      },
+      {
+        "text": "take a look",
+        "meanings": [
+          "看一下"
+        ]
+      },
+      {
+        "text": "have a look",
+        "meanings": [
+          "看一眼；看一看"
+        ]
+      },
+      {
+        "text": "look into",
+        "meanings": [
+          "观察；窥视；浏览"
+        ]
+      },
+      {
+        "text": "look up",
+        "meanings": [
+          "仰望；查阅；尊敬；拜访"
+        ]
+      },
+      {
+        "text": "look after",
+        "meanings": [
+          "照顾；关心；目送"
+        ]
+      },
+      {
+        "text": "look back",
+        "meanings": [
+          "回顾；回头看"
+        ]
+      },
+      {
+        "text": "look in",
+        "meanings": [
+          "看望；顺道访问"
+        ]
+      },
+      {
+        "text": "take a look at",
+        "meanings": [
+          "看一看；检查"
+        ]
+      },
+      {
+        "text": "look on",
+        "meanings": [
+          "观看；旁观；看待"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "looked",
+      "uk": "lʊkt",
+      "us": "lʊkt"
+    }
+  },
+  "looking": {
+    "syllables": {
+      "spelling": "look-ing",
+      "uk": "ˈlʊk-ɪŋ",
+      "us": "ˈlʊk-ɪŋ"
+    }
+  },
+  "looking-glass": {
+    "syllables": {
+      "spelling": "looking-glass",
+      "uk": "ˈlʊkɪŋ ɡlɑːs",
+      "us": "ˈlʊkɪŋ ɡlæs"
+    }
+  },
   "lookout": {
     "wordForms": [
       {
@@ -27417,6 +31407,28 @@
           ]
         }
       ]
+    }
+  },
+  "looks": {
+    "phrases": [
+      {
+        "text": "good looks",
+        "meanings": [
+          "好看的相貌"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "looks",
+      "uk": "lʊks",
+      "us": "lʊks"
+    }
+  },
+  "look！": {
+    "syllables": {
+      "spelling": "Look！",
+      "uk": "lʊk",
+      "us": "lʊk"
     }
   },
   "loom": {
@@ -27528,6 +31540,20 @@
           ]
         }
       ]
+    }
+  },
+  "loon": {
+    "syllables": {
+      "spelling": "loon",
+      "uk": "luːn",
+      "us": "lun"
+    }
+  },
+  "loong": {
+    "syllables": {
+      "spelling": "loong",
+      "uk": "luːŋ",
+      "us": "luːŋ"
     }
   },
   "loop": {
@@ -27669,6 +31695,11 @@
           ]
         }
       ]
+    }
+  },
+  "loop-the-loop": {
+    "syllables": {
+      "spelling": "loop-the-loop"
     }
   },
   "loophole": {
@@ -28042,6 +32073,35 @@
       "wordAudio": "word/loot.mp3"
     }
   },
+  "lopez": {
+    "syllables": {
+      "spelling": "Lopez",
+      "uk": "ˈləʊpez",
+      "us": "ˈloʊpez"
+    }
+  },
+  "lopsided": {
+    "syllables": {
+      "spelling": "lop-si-ded",
+      "uk": "ˌlɒp-ˈsaɪ-dɪd",
+      "us": "ˌlɑːp-ˈsaɪ-dɪd"
+    }
+  },
+  "loquacious": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "loquacity"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-qua-cious",
+      "uk": "lə-ˈkweɪ-ʃəs",
+      "us": "lə-ˈkweɪ-ʃəs"
+    }
+  },
   "lord": {
     "wordForms": [
       {
@@ -28171,6 +32231,21 @@
       ]
     }
   },
+  "lordship": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lordships"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lord-ship",
+      "uk": "ˈlɔːd-ʃɪp",
+      "us": "ˈlɔːrd-ʃɪp"
+    }
+  },
   "lore": {
     "syllables": {
       "spelling": "lore",
@@ -28204,6 +32279,13 @@
           ]
         }
       ]
+    }
+  },
+  "lori": {
+    "syllables": {
+      "spelling": "Lori",
+      "uk": "ˈlɒri",
+      "us": "ˈlɑːri"
     }
   },
   "lorry": {
@@ -28413,6 +32495,48 @@
           ]
         }
       ]
+    }
+  },
+  "loser": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "losers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "good loser",
+        "meanings": [
+          "输得起的人"
+        ]
+      },
+      {
+        "text": "bad loser",
+        "meanings": [
+          "输不起的人"
+        ]
+      },
+      {
+        "text": "born loser",
+        "meanings": [
+          "天生的失败者"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-ser",
+      "uk": "ˈluː-zə(r)",
+      "us": "ˈluː-zər"
+    }
+  },
+  "losing": {
+    "syllables": {
+      "spelling": "lo-sing",
+      "uk": "ˈluː-zɪŋ",
+      "us": "ˈluː-zɪŋ"
     }
   },
   "loss": {
@@ -28762,6 +32886,53 @@
       "wordAudio": "word/loth.mp3"
     }
   },
+  "lotion": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lotions"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "body lotion",
+        "meanings": [
+          "润肤露；身体乳液；润肤液"
+        ]
+      },
+      {
+        "text": "moisturizing lotion",
+        "meanings": [
+          "保湿营养乳液"
+        ]
+      },
+      {
+        "text": "hand lotion",
+        "meanings": [
+          "护手乳液"
+        ]
+      },
+      {
+        "text": "calamine lotion",
+        "meanings": [
+          "炉甘石液"
+        ]
+      },
+      {
+        "text": "skin lotion",
+        "meanings": [
+          "化妆水；爽肤水"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lo-tion",
+      "uk": "ˈləʊ-ʃ(ə)n",
+      "us": "ˈloʊ-ʃ(ə)n"
+    }
+  },
   "lots": {
     "wordForms": [
       {
@@ -28933,6 +33104,21 @@
           ]
         }
       ]
+    }
+  },
+  "lotto": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lottos"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lot-to",
+      "uk": "ˈlɒ-təʊ",
+      "us": "ˈlɑː-toʊ"
     }
   },
   "lotus": {
@@ -29319,6 +33505,27 @@
       ]
     }
   },
+  "louisiana": {
+    "phrases": [
+      {
+        "text": "louisiana state university",
+        "meanings": [
+          "路易斯安那州立大学"
+        ]
+      },
+      {
+        "text": "louisiana purchase",
+        "meanings": [
+          "路易斯安那购置地；路易斯安纳购买案"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Louisiana",
+      "uk": "luˌiːziˈænə",
+      "us": "luˌiːziˈænə"
+    }
+  },
   "lounge": {
     "wordForms": [
       {
@@ -29420,9 +33627,70 @@
       ]
     }
   },
+  "louse": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "lousing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "louses"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "loused"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "loused"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "lice"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "louse",
+      "uk": "laʊs",
+      "us": "laʊs"
+    }
+  },
   "lousy": {
     "pronunciation": {
       "wordAudio": "word/lousy.mp3"
+    }
+  },
+  "loutish": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "lout"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lou-tish",
+      "uk": "ˈlaʊ-tɪʃ",
+      "us": "ˈlaʊ-tɪʃ"
+    }
+  },
+  "lovable": {
+    "syllables": {
+      "spelling": "lo-va-ble",
+      "uk": "ˈlʌ-və-b(ə)l",
+      "us": "ˈlʌ-və-b(ə)l"
     }
   },
   "love": {
@@ -29564,6 +33832,13 @@
           ]
         }
       ]
+    }
+  },
+  "loveliness": {
+    "syllables": {
+      "spelling": "love-li-ness",
+      "uk": "ˈlʌv-li-nəs",
+      "us": "ˈlʌv-li-nəs"
     }
   },
   "lovely": {
@@ -29948,6 +34223,91 @@
       ]
     }
   },
+  "low-carbon": {
+    "syllables": {
+      "spelling": "low-carbon",
+      "uk": "ˌləʊ -ˈkɑːbən",
+      "us": "ˌloʊ -ˈkɑːrbən"
+    }
+  },
+  "low-cost": {
+    "syllables": {
+      "spelling": "low-cost",
+      "uk": "ˌləʊ ˈkɒst",
+      "us": "ˌloʊ ˈkɔːst"
+    }
+  },
+  "low-density": {
+    "syllables": {
+      "spelling": "low-density",
+      "uk": "ˌləʊˈdɛnsɪti",
+      "us": "ˌloʊˈdɛnsɪti"
+    }
+  },
+  "low-energy": {
+    "syllables": {
+      "spelling": "low-energy",
+      "uk": "ləʊ ˈenədʒi",
+      "us": "loʊ ˈenərdʒi"
+    }
+  },
+  "low-fat": {
+    "syllables": {
+      "spelling": "low-fat",
+      "uk": "ləʊ fæt",
+      "us": "loʊ fæt"
+    }
+  },
+  "low-hanging": {
+    "syllables": {
+      "spelling": "low-hanging",
+      "uk": "ləʊ ˈhæŋɪŋ",
+      "us": "loʊ ˈhæŋɪŋ"
+    }
+  },
+  "low-level": {
+    "syllables": {
+      "spelling": "low-level",
+      "uk": "ˌləʊˈlɛvəl",
+      "us": "ˌloʊˈlɛvəl"
+    }
+  },
+  "low-lying": {
+    "phrases": [
+      {
+        "text": "low-lying land",
+        "meanings": [
+          "低洼地"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "low-lying",
+      "uk": "ˌləʊ-ˈlaɪɪŋ",
+      "us": "ˌloʊ-ˈlaɪɪŋ"
+    }
+  },
+  "low-stress": {
+    "syllables": {
+      "spelling": "low-stress",
+      "uk": "ˌloʊ-ˈstrɛs",
+      "us": "ˌloʊ-ˈstrɛs"
+    }
+  },
+  "low-wage": {
+    "syllables": {
+      "spelling": "low-wage",
+      "uk": "ˌloʊ-ˈweɪʤ",
+      "us": "ˌloʊ-ˈweɪʤ"
+    }
+  },
+  "lowdown": {
+    "syllables": {
+      "spelling": "low-down",
+      "uk": "ˈləʊ-ˌdaʊn",
+      "us": "ˈloʊ-ˌdaʊn"
+    }
+  },
   "lower": {
     "wordForms": [
       {
@@ -30092,6 +34452,21 @@
           ]
         }
       ]
+    }
+  },
+  "lowland": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lowlands"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "low-land",
+      "uk": "ˈləʊ-lənd",
+      "us": "ˈloʊ-lənd"
     }
   },
   "loyal": {
@@ -30244,6 +34619,35 @@
           ]
         }
       ]
+    }
+  },
+  "lqbal": {
+    "syllables": {
+      "spelling": "Lqbal",
+      "uk": "ˈlɪk.bəl",
+      "us": "ˈlɪk.bəl"
+    }
+  },
+  "lsd": {
+    "syllables": {
+      "spelling": "LSD",
+      "uk": "ˌel es ˈdiː",
+      "us": "ˌel es ˈdiː"
+    }
+  },
+  "ltd": {
+    "phrases": [
+      {
+        "text": "co ltd",
+        "meanings": [
+          "abbr. 有限公司（Company limited）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ltd",
+      "uk": "ˈlɪmɪtɪd",
+      "us": "ˈlɪmɪtɪd"
     }
   },
   "lubricate": {
@@ -30507,6 +34911,47 @@
       "spelling": "Lu-ca",
       "uk": "ˈluː-kə",
       "us": "ˈluː-kə"
+    }
+  },
+  "lucas": {
+    "syllables": {
+      "spelling": "Lu-cas",
+      "uk": "ˈluː-kəs",
+      "us": "ˈluː-kəs"
+    }
+  },
+  "lucid": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "lucidity"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "lucidly"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "lucid dream",
+        "meanings": [
+          "n. 清醒梦；清明梦；清晰梦境"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lu-cid",
+      "uk": "ˈluː-sɪd",
+      "us": "ˈluː-sɪd"
+    }
+  },
+  "luciferin": {
+    "syllables": {
+      "spelling": "luciferin"
     }
   },
   "luck": {
@@ -31003,6 +35448,13 @@
       ]
     }
   },
+  "luftwaffe": {
+    "syllables": {
+      "spelling": "Luftwaffe",
+      "uk": "ˈlʊftvɑːfə",
+      "us": "ˈlʊftvɑːfə"
+    }
+  },
   "luggage": {
     "phrases": [
       {
@@ -31125,9 +35577,30 @@
       ]
     }
   },
+  "luke": {
+    "syllables": {
+      "spelling": "Luke",
+      "uk": "luːk",
+      "us": "luːk"
+    }
+  },
   "lukewarm": {
     "pronunciation": {
       "wordAudio": "word/lukewarm.mp3"
+    }
+  },
+  "lula": {
+    "syllables": {
+      "spelling": "Lula",
+      "uk": "ˈluːlə",
+      "us": "ˈluːlə"
+    }
+  },
+  "lulay": {
+    "syllables": {
+      "spelling": "lulay",
+      "uk": "ˈluːleɪ",
+      "us": "ˈluːleɪ"
     }
   },
   "lull": {
@@ -31195,6 +35668,21 @@
           ]
         }
       ]
+    }
+  },
+  "lullaby": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lullabies"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lu-lla-by",
+      "uk": "ˈlʌ-lə-baɪ",
+      "us": "ˈlʌ-lə-baɪ"
     }
   },
   "lumber": {
@@ -31274,6 +35762,35 @@
           ]
         }
       ]
+    }
+  },
+  "lumbering": {
+    "syllables": {
+      "spelling": "lum-ber-ing",
+      "uk": "ˈlʌm-bər-ɪŋ",
+      "us": "ˈlʌm-bər-ɪŋ"
+    }
+  },
+  "lumen": {
+    "syllables": {
+      "spelling": "lumen",
+      "uk": "ˈluːmən",
+      "us": "ˈluːmən"
+    }
+  },
+  "luminary": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "luminaries"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lu-mi-na-ry",
+      "uk": "ˈluː-mɪ-nə-ri",
+      "us": "ˈluː-mɪ-ne-ri"
     }
   },
   "luminous": {
@@ -31862,6 +36379,13 @@
       ]
     }
   },
+  "lunchbox": {
+    "syllables": {
+      "spelling": "lunch-box",
+      "uk": "lʌntʃ-ˈbɔks",
+      "us": "lʌntʃ-ˈbɑːks"
+    }
+  },
   "luncheon": {
     "wordForms": [
       {
@@ -32128,6 +36652,54 @@
       ]
     }
   },
+  "lunge": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "lunging"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "lunges"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "lunged"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lunge",
+      "uk": "lʌndʒ",
+      "us": "lʌndʒ"
+    }
+  },
+  "lungfish": {
+    "syllables": {
+      "spelling": "lungfish",
+      "uk": "ˈlʌŋfɪʃ",
+      "us": "ˈlʌŋfɪʃ"
+    }
+  },
+  "lungs": {
+    "syllables": {
+      "spelling": "lungs",
+      "uk": "lʌŋz",
+      "us": "lʌŋz"
+    }
+  },
+  "lunyu": {
+    "syllables": {
+      "spelling": "Lunyu",
+      "uk": "'luːn'juː",
+      "us": "'luːn'juː"
+    }
+  },
   "lurch": {
     "wordForms": [
       {
@@ -32251,6 +36823,21 @@
       ]
     }
   },
+  "lurid": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "luridly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lu-rid",
+      "uk": "ˈlʊə-rɪd",
+      "us": "ˈlʊ-rɪd"
+    }
+  },
   "lurk": {
     "wordForms": [
       {
@@ -32316,6 +36903,13 @@
           ]
         }
       ]
+    }
+  },
+  "luscious": {
+    "syllables": {
+      "spelling": "lu-scious",
+      "uk": "ˈlʌ-ʃəs",
+      "us": "ˈlʌ-ʃəs"
     }
   },
   "lush": {
@@ -32397,6 +36991,13 @@
       ]
     }
   },
+  "lusitano": {
+    "syllables": {
+      "spelling": "Lusitano",
+      "uk": "ˈluːsɪtanəʊ",
+      "us": "ˈluːsɪtanoʊ"
+    }
+  },
   "lust": {
     "wordForms": [
       {
@@ -32464,6 +37065,35 @@
           ]
         }
       ]
+    }
+  },
+  "lustrous": {
+    "syllables": {
+      "spelling": "lu-strous",
+      "uk": "ˈlʌ-strəs",
+      "us": "ˈlʌ-strəs"
+    }
+  },
+  "lute": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "lutes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lute",
+      "uk": "luːt",
+      "us": "luːt"
+    }
+  },
+  "luxembourg": {
+    "syllables": {
+      "spelling": "Luxembourg",
+      "uk": "ˈlʌksəmbɜːɡ",
+      "us": "ˈlʌksəmbɜːrɡ"
     }
   },
   "luxurious": {
@@ -32673,6 +37303,95 @@
       ]
     }
   },
+  "lycra": {
+    "syllables": {
+      "spelling": "ly-cra",
+      "uk": "ˈlaɪ-krə",
+      "us": "ˈlaɪ-krə"
+    }
+  },
+  "lydia": {
+    "syllables": {
+      "spelling": "Lydia",
+      "uk": "ˈlɪdiə",
+      "us": "ˈlɪdiə"
+    }
+  },
+  "lymphocyte": {
+    "syllables": {
+      "spelling": "lymphocyte",
+      "uk": "ˈlɪmfəsaɪt",
+      "us": "ˈlɪmfəsaɪt"
+    }
+  },
+  "lyn": {
+    "syllables": {
+      "spelling": "Lyn",
+      "uk": "lɪn",
+      "us": "lɪn"
+    }
+  },
+  "lynch": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "lynching"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "lynches"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "lynched"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "lynching"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "merrill lynch",
+        "meanings": [
+          "美林证券公司（财富500强公司之一，总部所在地美国，主要经营证券经纪）"
+        ]
+      },
+      {
+        "text": "david lynch",
+        "meanings": [
+          "大卫·林奇（美国导演）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "lynch",
+      "uk": "lɪntʃ",
+      "us": "lɪntʃ"
+    }
+  },
+  "lynn": {
+    "syllables": {
+      "spelling": "Lynn",
+      "uk": "lɪn",
+      "us": "lɪn"
+    }
+  },
+  "lynx": {
+    "syllables": {
+      "spelling": "lynx",
+      "uk": "lɪŋks",
+      "us": "lɪŋks"
+    }
+  },
   "lyric": {
     "wordForms": [
       {
@@ -32745,6 +37464,20 @@
           ]
         }
       ]
+    }
+  },
+  "lyrical": {
+    "syllables": {
+      "spelling": "ly-ri-cal",
+      "uk": "ˈlɪ-rɪ-kl",
+      "us": "ˈlɪ-rɪ-kl"
+    }
+  },
+  "lyrics": {
+    "syllables": {
+      "spelling": "ly-rics",
+      "uk": "ˈlɪ-rɪks",
+      "us": "ˈlɪ-rɪks"
     }
   }
 }

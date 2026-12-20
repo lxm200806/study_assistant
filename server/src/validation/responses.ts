@@ -173,6 +173,7 @@ export const dailyStatsResponseSchema = z.object({
   data: z.object({
     date: z.string(),
     wordCount: z.number().int(),
+    phraseCount: z.number().int(),
     goal: z.number().int(),
     streak: z.number().int(),
     progress: z.number().int()
@@ -183,6 +184,7 @@ export const weeklyReportResponseSchema = z.object({
   success: z.literal(true),
   data: z.object({
     totalWords: z.number().int(),
+    totalPhrases: z.number().int(),
     activeDays: z.number().int(),
     streak: z.number().int(),
     accuracy: z.number().int(),
@@ -231,6 +233,7 @@ export const bookWordSchema = z
   .object({
     id: z.string(),
     word: z.string(),
+    kind: z.enum(['word', 'phrase']).optional(),
     meaning: z.string(),
     phonetic: z.string().optional(),
     phoneticUk: z.string().optional(),
@@ -333,9 +336,12 @@ export const practiceResponseSchema = z.object({
 
 export const completeSessionDataSchema = z.object({
   newlyCovered: z.number(),
+  newlyCoveredWords: z.number().optional(),
+  newlyCoveredPhrases: z.number().optional(),
   newWordIds: z.array(z.string()),
   cycleReset: z.boolean(),
   dailyWordCount: z.number().nullable(),
+  dailyPhraseCount: z.number().nullable().optional(),
   streak: z.number().nullable()
 })
 
@@ -442,7 +448,10 @@ export const bookSummarySchema = z
     code: z.string(),
     description: z.string().nullable().optional(),
     level: z.string(),
+    /** 总条目数（单词 + 短语）。 */
     wordCount: z.number(),
+    singleWordCount: z.number().int(),
+    phraseCount: z.number().int(),
     isFree: z.boolean(),
     createdAt: z.string().optional()
   })
@@ -461,6 +470,8 @@ export const bookDetailDataSchema = z
     description: z.string().nullable().optional(),
     level: z.string(),
     wordCount: z.number(),
+    singleWordCount: z.number().int(),
+    phraseCount: z.number().int(),
     words: z.array(bookWordSchema)
   })
   .passthrough()
@@ -475,7 +486,9 @@ export const bookUnitSummarySchema = z
     id: z.string(),
     title: z.string(),
     theme: z.string().optional(),
-    wordCount: z.number()
+    wordCount: z.number(),
+    singleWordCount: z.number().int(),
+    phraseCount: z.number().int()
   })
   .passthrough()
 

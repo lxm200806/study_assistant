@@ -1,0 +1,134 @@
+{
+  "code": "jj-s3a",
+  "name": "冀教版 三起 三上（新课标）",
+  "description": "冀教版三年级起点《英语》三年级上册（新课标）。单元词表供词汇练习；课文练习需另配。词表整理自 zhiyuwords.sqlite。",
+  "level": "小学三上",
+  "targetWordCount": 87,
+  "source": "zhiyuwords-sqlite:superword_book30",
+  "listSource": "zhiyuwords-sqlite",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "words": [
+        "hello",
+        "hi",
+        "i",
+        "name",
+        "fine",
+        "goodbye",
+        "bye",
+        "morning",
+        "thank",
+        "nice",
+        "meet"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2",
+      "words": [
+        "school",
+        "playground",
+        "library",
+        "classroom",
+        "tidy",
+        "letter",
+        "yes"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3",
+      "words": [
+        "colour",
+        "red",
+        "yellow",
+        "blue",
+        "orange",
+        "green"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4",
+      "words": [
+        "friend",
+        "her",
+        "his",
+        "one",
+        "pencil box",
+        "two",
+        "pen",
+        "three",
+        "ruler",
+        "four",
+        "pencil",
+        "five",
+        "book",
+        "black",
+        "in",
+        "under",
+        "on",
+        "chair",
+        "she",
+        "he",
+        "we"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5",
+      "words": [
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "head",
+        "body",
+        "leg",
+        "foot",
+        "arm",
+        "hand",
+        "face",
+        "eye",
+        "nose",
+        "have",
+        "ear",
+        "mouth",
+        "hair",
+        "ok",
+        "big",
+        "tail",
+        "short",
+        "small",
+        "long"
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6",
+      "words": [
+        "family",
+        "father",
+        "teacher",
+        "mother",
+        "doctor",
+        "sister",
+        "happy",
+        "student",
+        "brother",
+        "bus driver",
+        "worker",
+        "love",
+        "cook",
+        "work",
+        "play",
+        "look",
+        "tall",
+        "farmer"
+      ]
+    }
+  ]
+}

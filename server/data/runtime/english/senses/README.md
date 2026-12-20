@@ -12,6 +12,15 @@ senses/
 日常通过 `loadGlobalSenses` / 校验脚本读写即可，不必手改多个文件。  
 LLM 校验落盘只会重写变更过的字母分片。
 
+所有词条都带 `kind` 字段：`word`（单词）或 `phrase`（含空白的短语）。
+从 SQLite 词典全量补录：
+
+```bash
+cd server
+npm run cidian:daoru-sqlite            # 导入 words 表全部词条并补齐 kind
+npm run cidian:daoru-sqlite -- --dry-run
+```
+
 ## 补录词书独有词
 
 全局图鉴直接读取本词典；所有词书里的有效词条都应补录到这里，词书独有的 OCR 碎片、标题和残句不收录。

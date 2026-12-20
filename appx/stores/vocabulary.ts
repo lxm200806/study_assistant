@@ -14,6 +14,7 @@ import type {
   ServerStats,
   SessionMode,
   SessionUnitMeta,
+  SkillStat,
   SkillType,
   StudySettings,
   Vocabulary
@@ -30,10 +31,10 @@ const BOOK_PREFS_DIRTY_KEY = 'bookPrefsDirty'
 
 function emptyServerStats(): ServerStats {
   return {
-    listening: { total: 0, mastered: 0, avgMastery: 0 },
-    speaking: { total: 0, mastered: 0, avgMastery: 0 },
-    reading: { total: 0, mastered: 0, avgMastery: 0 },
-    writing: { total: 0, mastered: 0, avgMastery: 0 }
+    listening: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    speaking: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    reading: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
+    writing: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 }
   }
 }
 
@@ -75,7 +76,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const dueCount = ref<DueCount>({ dueCount: 0, overdueCount: 0 })
   const serverStats = ref<ServerStats>(emptyServerStats())
   const serverStatsLoaded = ref(false)
-  const dailyStats = ref<DailyStats>({ date: '', wordCount: 0, goal: 30, streak: 0, progress: 0 })
+  const dailyStats = ref<DailyStats>({ date: '', wordCount: 0, phraseCount: 0, goal: 30, streak: 0, progress: 0 })
   const vocabularyList = ref<Vocabulary[]>([])
   const sessionTokens = ref<string[]>([])
   const lastSessionUnit = ref<SessionUnitMeta | null>(null)
@@ -477,6 +478,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
       dailyStats.value = {
         date: data.date,
         wordCount: data.wordCount,
+        phraseCount: data.phraseCount ?? 0,
         goal: nextGoal,
         streak: data.streak,
         progress: nextGoal > 0 ? Math.min(100, Math.round((data.wordCount / nextGoal) * 100)) : 0
@@ -486,7 +488,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     }
   }
 
-  function getTypeStats(type: SkillType): { total: number; mastered: number; avgMastery: number } {
+  function getTypeStats(type: SkillType): SkillStat {
     return serverStats.value[type]
   }
 
@@ -495,7 +497,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     dueCount.value = { dueCount: 0, overdueCount: 0 }
     serverStats.value = emptyServerStats()
     serverStatsLoaded.value = false
-    dailyStats.value = { date: '', wordCount: 0, goal: 30, streak: 0, progress: 0 }
+    dailyStats.value = { date: '', wordCount: 0, phraseCount: 0, goal: 30, streak: 0, progress: 0 }
     vocabularyList.value = []
     sessionTokens.value = []
     lastSessionUnit.value = null

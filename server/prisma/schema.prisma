@@ -315,13 +315,16 @@ model SpeechUsageLog {
 }
 
 model DailyStudyLog {
-  learnerId  String   @map("learner_id")
-  date       String
-  wordCount  Int      @default(0) @map("word_count")
-  streak     Int      @default(0)
-  durationMs Int      @default(0) @map("duration_ms")
-  zhiyuScore Int      @default(0) @map("zhiyu_score")
-  createdAt  DateTime @default(now()) @map("created_at")
+  learnerId   String   @map("learner_id")
+  date        String
+  /// 新学单词数（不含短语）
+  wordCount   Int      @default(0) @map("word_count")
+  /// 新学短语数
+  phraseCount Int      @default(0) @map("phrase_count")
+  streak      Int      @default(0)
+  durationMs  Int      @default(0) @map("duration_ms")
+  zhiyuScore  Int      @default(0) @map("zhiyu_score")
+  createdAt   DateTime @default(now()) @map("created_at")
 
   learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 

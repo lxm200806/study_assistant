@@ -1,5 +1,8 @@
 export type ContentType = 'fiction' | 'non-fiction' | 'function'
 
+/** 词条类型：单词 / 短语（按拼写是否含空白区分）。 */
+export type EntryKind = 'word' | 'phrase'
+
 /** 词光对齐的主主题；legacy id 经 normalizeTopic 映射到此。 */
 export type TopicCategory =
   | 'daily'
@@ -64,6 +67,8 @@ export interface WordSources {
  */
 export interface WordData {
   word: string
+  /** 单词 / 短语 */
+  kind?: EntryKind
   /** 可缺：瘦身后由总表 hydrate */
   meaning?: string
   phonetic?: string

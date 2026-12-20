@@ -1,5 +1,7 @@
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
+import { countWordKinds } from '../utils/word-kind'
+import { loadBook } from '../data/vocabulary'
 
 export const BOOK_MAP_PAGE_SIZE = 50
 
@@ -174,8 +176,18 @@ export async function getBookMapPage(
       }
     })
   }
+  const meta = loadBook(book.code)
+  const counts = meta
+    ? countWordKinds(meta.words.map(item => item.word))
+    : { singleWordCount: book.wordCount, phraseCount: 0 }
   return {
-    book: { code: book.code, name: book.name, wordCount: book.wordCount },
+    book: {
+      code: book.code,
+      name: book.name,
+      wordCount: book.wordCount,
+      singleWordCount: counts.singleWordCount,
+      phraseCount: counts.phraseCount
+    },
     summary: page.summary,
     matchCount: page.matchCount,
     page: page.page,

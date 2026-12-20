@@ -50,6 +50,30 @@ describe('sqlite reference word normalization', () => {
     expect(units[0].words.map(word => word.raw)).toEqual(['January'])
   })
 
+  it('falls back to A-Z letter units when a book has no Unit N units', () => {
+    const units = extractReferenceUnits([
+      { title: 'A', list: [{ w: 'apple', def: 'n. 苹果' }] },
+      { title: 'B', list: [{ w: 'book', def: 'n. 书' }] }
+    ])
+    expect(units.map(unit => unit.title)).toEqual(['A', 'B'])
+    expect(units[1].words.map(word => word.raw)).toEqual(['book'])
+  })
+
+  it('accepts themed Unit titles and keeps leading intro units', () => {
+    const units = extractReferenceUnits([
+      { title: 'Say Hello', list: [{ w: 'hello', def: 'int. 你好' }] },
+      { title: 'Unit1', list: [{ w: 'book', def: 'n. 书' }] },
+      { title: 'Unit 2 All about us', list: [{ w: 'family', def: 'n. 家庭' }] },
+      { title: 'Collocations', list: [{ w: 'take part', def: '参加' }] }
+    ])
+    expect(units.map(unit => unit.title)).toEqual(['Say Hello', 'Unit 1', 'Unit 2 All about us'])
+    expect(units.map(unit => unit.words.map(word => word.raw))).toEqual([
+      ['hello'],
+      ['book'],
+      ['family']
+    ])
+  })
+
   it('expands slash shorthand into individual words', () => {
     expect(splitReferenceWord('turn right/left')).toEqual(['turn right', 'turn left'])
     expect(splitReferenceWord('on the right/left')).toEqual(['on the right', 'on the left'])

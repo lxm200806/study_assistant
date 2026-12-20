@@ -14,7 +14,7 @@ import type {
 } from '../../src/data/vocabulary/senses'
 import { normalizeSenseEntry } from '../../src/data/vocabulary/senses'
 
-/** 当前仓库 PEP / 人教精通 词书 → SQLite books.id。 */
+/** 当前仓库 PEP / 人教精通 / 冀教 词书 → SQLite books.id。 */
 export const SQLITE_BOOK_REFS: Record<string, string> = {
   'pep-g1a-2024': 'superword_book121',
   'pep-g1b-2025': 'superword_book307',
@@ -49,10 +49,75 @@ export const SQLITE_BOOK_REFS: Record<string, string> = {
   'jt-g4a-2025': 'superword_book873',
   'jt-g4b-2026': 'superword_book721',
   'jt-g5a-2026': 'superword_book817',
-  'jt-g6a-2027': 'superword_book818'
+  'jt-g6a-2027': 'superword_book818',
+  // 冀教版：小学（一年级起点“一起”）
+  'jj-y1a': '616a8bf8f8f3e34ab0d1e5c7',
+  'jj-y1b': '61725fb7bf8781dc4ce2837a',
+  'jj-y2a': '61729285f5d6a4eddbf7f7b2',
+  'jj-y2b': '61b466c9b68d951a921335eb',
+  'jj-y3a': '61b4679fef8d3279bfb56365',
+  'jj-y3b': '61b46990b982216c4296f830',
+  'jj-y4a': '61b468b6562374fd172e3b05',
+  'jj-y4b': '61b46a2eb84bc22ca5826dff',
+  'jj-y5a': '61b46ad8cabb12176699ecee',
+  'jj-y5b': '61b46ae5cabb1272e199ed03',
+  'jj-y6a': '61b46af0b9363f8601bf35a4',
+  'jj-y6b': '61b46afbb3d89c7a615532c6',
+  // 冀教版：小学（三年级起点“三起”）
+  'jj-s3a': 'superword_book30',
+  'jj-s3b': 'superword_book304',
+  'jj-s4a': 'superword_book871',
+  'jj-s4b': 'superword_book702',
+  'jj-s5a': 'superword_book805',
+  'jj-s5b': '61b45fb83ad7c074f3d6ff5b',
+  'jj-s6a': 'superword_book806',
+  'jj-s6b': '61b4649d427e583315fffca3',
+  // 冀教版：初中
+  'jj-j7a': 'superword_book7',
+  'jj-j7b': 'superword_book311',
+  'jj-j8a': 'superword_book549',
+  'jj-j8b': 'superword_book722',
+  'jj-j9a': 'superword_book795',
+  // 冀教版：高中
+  'jj-s-b1': '1655',
+  'jj-s-b2': '1656',
+  'jj-s-b3': '1657',
+  'jj-s-x1': '1658',
+  'jj-s-x2': '1659',
+  'jj-s-x3': '1660',
+  'jj-s-x4': '1661',
+  // 外研新思维英语 少儿版
+  'xsw-0': 'superword_book480',
+  'xsw-1': 'superword_book481',
+  'xsw-2': 'superword_book482',
+  'xsw-3': 'superword_book483',
+  'xsw-4': 'superword_book484',
+  'xsw-5': 'superword_book485',
+  'xsw-6': 'superword_book486',
+  // Reading Explorer
+  're-f': 'superword_book203',
+  're-1': 'superword_book198',
+  're-2': 'superword_book199',
+  're-3': 'superword_book200',
+  're-4': 'superword_book201',
+  're-5': 'superword_book202',
+  // Oxford Discover
+  'od-f': 'superword_book860',
+  'od-1': 'superword_book135',
+  'od-2': 'superword_book136',
+  'od-3': 'superword_book137',
+  'od-4': 'superword_book138',
+  'od-5': 'superword_book139',
+  'od-6': 'superword_book140',
+  // Power Up（采用词表更全的“参考二”1–3 级）
+  'pu-0': 'superword_book49',
+  'pu-1': 'superword_book50',
+  'pu-2': 'superword_book51',
+  'pu-3': 'superword_book52',
+  'pu-4': 'superword_book205'
 }
 
-/** 某书在 SQLite 中哪些分类算人教 PEP / 精通（含旧教材回收站）。 */
+/** 某书在 SQLite 中哪些分类算人教 PEP / 精通 / 冀教及分级阅读系列（PEP/精通含旧教材回收站）。 */
 export const REFERENCE_CATEGORIES = [
   '人教PEP版',
   '人教精通版',
@@ -61,11 +126,18 @@ export const REFERENCE_CATEGORIES = [
   '小学-人教PEP版',
   '小学-人教精通版',
   '初中-人教版',
-  '高中-人教版'
+  '高中-人教版',
+  '冀教版一起',
+  '冀教版三起',
+  '冀教版',
+  '外研新思维英语 少儿版',
+  'Reading Explorer',
+  'Oxford Discover',
+  'Power Up（参考版）'
 ]
 
-/** 主单元标题：Unit N / Starter Unit N / Welcome Unit；排除字母表、Primary School 复习、数词等附录。 */
-export const MAIN_UNIT_TITLE_RE = /^(?:Starter\s*Unit\s*\d+|Welcome\s*Unit|Unit\s*\d+)$/i
+/** 主单元标题：Unit N（可带主题后缀）/ Starter Unit N / Welcome Unit；排除字母表、Primary School 复习、数词等附录。 */
+export const MAIN_UNIT_TITLE_RE = /^(?:Starter\s*Unit\s*\d+|Welcome\s*Unit|Unit\s*\d+(?:\s+.+)?)$/i
 
 /** 参考库里混有描述性短语（如 the first month of the year），不是词表词头，不能进单元/词典。 */
 export const NON_HEADWORD_PHRASE_RE = /^the\s+.+\s+month\s+of\s+the\s+year$/i
@@ -84,6 +156,8 @@ export interface SqliteWordRow {
 export interface RefWordItem {
   raw: string
   def: string
+  /** SQLite words.wid；用于词形带省略号等文本查不到的短语兜底。 */
+  wid?: number
 }
 
 export interface RefUnit {
@@ -466,6 +540,9 @@ export function pickHeteronymSenseKey(
 export function extractReferenceUnits(rawUnits: unknown): RefUnit[] {
   if (!Array.isArray(rawUnits)) return []
   const out: RefUnit[] = []
+  const letterUnits: RefUnit[] = []
+  const introUnits: RefUnit[] = []
+  let seenMain = false
   for (const item of rawUnits) {
     if (!item || typeof item !== 'object') continue
     const unit = item as Record<string, unknown>
@@ -473,20 +550,47 @@ export function extractReferenceUnits(rawUnits: unknown): RefUnit[] {
       .trim()
       .replace(/\s+/g, ' ')
       .replace(/^Starter\s*Unit\s*(\d+)$/i, 'Starter Unit $1')
-    if (!MAIN_UNIT_TITLE_RE.test(title)) continue
-    const list = Array.isArray(unit.list) ? unit.list : []
-    const words: RefWordItem[] = []
-    for (const word of list) {
-      if (!word || typeof word !== 'object') continue
-      const entry = word as Record<string, unknown>
-      const raw = String(entry.w ?? '').trim()
-      if (!raw) continue
-      if (NON_HEADWORD_PHRASE_RE.test(raw)) continue
-      words.push({ raw, def: String(entry.def ?? '').trim() })
+      .replace(/^Unit\s*(\d+)(?=\s|$)/i, 'Unit $1')
+    const isMain = MAIN_UNIT_TITLE_RE.test(title)
+    // 部分低年级词书按字母 A–Z 分单元（如冀教版一起一年级下），没有 Unit N 时回退到字母单元。
+    const isLetter = /^[A-Z]$/.test(title)
+    if (!isMain && !isLetter) {
+      // 主单元之前的导入/热身单元（如 Unit hello / Unit starter / Say Hello）也纳入词表。
+      if (!seenMain && title) {
+        const list = Array.isArray(unit.list) ? unit.list : []
+        if (list.length > 0) introUnits.push({ title, words: parseReferenceWords(list) })
+      }
+      continue
     }
-    out.push({ title, words })
+    const list = Array.isArray(unit.list) ? unit.list : []
+    const refUnit = { title, words: parseReferenceWords(list) }
+    if (isMain) {
+      out.push(refUnit)
+      seenMain = true
+    } else {
+      letterUnits.push(refUnit)
+    }
   }
-  return out
+  if (out.length) return [...introUnits, ...out]
+  return letterUnits
+}
+
+function parseReferenceWords(list: unknown[]): RefWordItem[] {
+  const words: RefWordItem[] = []
+  for (const word of list) {
+    if (!word || typeof word !== 'object') continue
+    const entry = word as Record<string, unknown>
+    const raw = String(entry.w ?? '').trim()
+    if (!raw) continue
+    if (NON_HEADWORD_PHRASE_RE.test(raw)) continue
+    const wid = typeof entry.id === 'number' ? entry.id : undefined
+    words.push({
+      raw,
+      def: String(entry.def ?? '').trim(),
+      ...(wid !== undefined ? { wid } : {})
+    })
+  }
+  return words
 }
 
 function referenceUnitKeys(unit: RefUnit): Array<{ key: string; canonical: string }> {

@@ -35,7 +35,7 @@
       <view class="daily-card">
         <view class="daily-top">
           <text class="card-title">今日进度</text>
-          <text class="daily-meta">{{ vocabStore.dailyStats.wordCount }}/{{ vocabStore.dailyStats.goal }} 词 · 🔥 {{ vocabStore.dailyStats.streak }} 天</text>
+          <text class="daily-meta">{{ dailyMeta }}</text>
         </view>
         <view class="progress-bar">
           <view class="progress-fill" :style="{ width: vocabStore.dailyStats.progress + '%' }" />
@@ -48,6 +48,7 @@
           <text class="skill-name">{{ skill.label }}</text>
           <text class="skill-total">{{ statsOf(skill.key).total }} 词</text>
           <text class="skill-mastered">已掌握 {{ statsOf(skill.key).mastered }}</text>
+          <text v-if="(statsOf(skill.key).phraseTotal ?? 0) > 0" class="skill-mastered">短语 {{ statsOf(skill.key).phraseTotal }}（掌握 {{ statsOf(skill.key).phraseMastered ?? 0 }}）</text>
           <view class="stars">
             <text
               v-for="i in 5"
@@ -61,9 +62,7 @@
       <view class="book-card">
         <text class="card-title">{{ vocabStore.getCurrentBook ? vocabStore.getCurrentBook.name : '当前词书' }}</text>
         <text class="card-desc">
-          {{ vocabStore.bookProgress
-            ? '已学 ' + vocabStore.bookProgress.practicedCount + '/' + vocabStore.bookProgress.wordCount
-            : '还没有学习进度' }}
+          {{ bookProgressText }}
           <text v-if="vocabStore.dueCount.dueCount > 0"> · 到期 {{ vocabStore.dueCount.dueCount }}</text>
         </text>
       </view>
@@ -95,6 +94,24 @@ const chineseKindRows = computed(() =>
 function number(value: unknown): number {
   return Number(value) || 0
 }
+
+const dailyMeta = computed(() => {
+  const stats = vocabStore.dailyStats
+  const phraseCount = stats.phraseCount ?? 0
+  const phraseText = phraseCount > 0 ? ` · 短语 ${phraseCount}` : ''
+  return `${stats.wordCount}/${stats.goal} 词${phraseText} · 🔥 ${stats.streak} 天`
+})
+
+const bookProgressText = computed(() => {
+  const progress = vocabStore.bookProgress
+  if (progress == null) return '还没有学习进度'
+  const wordTotal = progress.singleWordCount ?? progress.wordCount
+  const wordPracticed = progress.practicedSingleWordCount ?? progress.practicedCount
+  const phraseTotal = progress.phraseCount ?? 0
+  const phrasePracticed = progress.practicedPhraseCount ?? 0
+  const phraseText = phraseTotal > 0 ? ` · 短语 ${phrasePracticed}/${phraseTotal}` : ''
+  return `已学 ${wordPracticed}/${wordTotal} 词${phraseText}`
+})
 
 const skills: Array<{ key: SkillType; label: string; icon: string }> = [
   { key: 'listening', label: '听力词汇', icon: '🎧' },

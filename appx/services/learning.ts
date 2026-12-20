@@ -121,6 +121,7 @@ export const trainingAPI = {
 export interface StudyHistoryDay {
   date: string
   wordCount: number
+  phraseCount?: number
   practiceScore: number
   minutes: number
   zhiyuScore: number

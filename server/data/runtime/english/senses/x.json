@@ -1,4 +1,212 @@
 {
+  "x": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母X"
+        },
+        "sentences": [
+          {
+            "en": "I don't know what x stands for.",
+            "role": "basic",
+            "zh": "我不知道x代表什么。"
+          },
+          {
+            "en": "Can you find the x in this equation?",
+            "role": "ext",
+            "zh": "你能在这个方程式里找到x吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɛks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x chromosome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "x染色体；X 染色体（性染色体的一种）"
+        },
+        "sentences": [
+          {
+            "en": "Some genetic diseases are related to the X chromosome.",
+            "role": "basic",
+            "zh": "一些遗传病与X染色体有关。"
+          },
+          {
+            "en": "The X chromosome plays an important role in gender determination.",
+            "role": "ext",
+            "zh": "X染色体在性别决定中起着重要作用。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈeks krəʊməsəʊm/",
+      "us": "/ˈeks kroʊməsoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x chromosomes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X染色体（一组决定性别等特征的染色体）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈeks ˈkrəʊməsəʊmz/",
+      "us": "/ˈeks ˈkroʊməsoʊmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x miles per hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每小时…英里；每小时X英里"
+        },
+        "sentences": [
+          {
+            "en": "The car is going at x miles per hour.",
+            "role": "basic",
+            "zh": "汽车正在以x英里每小时的速度行驶。"
+          },
+          {
+            "en": "He drives at x miles per hour on this road.",
+            "role": "ext",
+            "zh": "他在这条路上以x英里每小时的速度开车。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/eks maɪlz pə ˈaʊə(r)/",
+      "us": "/eks maɪlz pər ˈaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x ray": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X光；X射线"
+        },
+        "sentences": [
+          {
+            "en": "I need to have an X ray to see if my bone is okay.",
+            "role": "basic",
+            "zh": "我需要做一个X射线检查，看看我的骨头是否正常。"
+          },
+          {
+            "en": "The doctor ordered an X ray for the patient.",
+            "role": "ext",
+            "zh": "医生为病人开了一个X射线检查的单子。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈeks reɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x ray dept": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放射科"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/eks reɪ dɪˈpɑːtmənt/",
+      "us": "/eks reɪ dɪˈpɑːrtmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X的复数所有格形式，表示属于X的东西"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeksɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x, x": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未知（注意：X作为一个字母，在单词中发音依据其所在单词的发音规则，这里给出的是字母X单独发音的通用音标，中文释义因X单独不成义而标注为'未知'）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/eks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-axis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X轴；X 轴"
+        },
+        "sentences": [
+          {
+            "en": "The X - axis represents the horizontal direction on the graph.",
+            "role": "basic",
+            "zh": "X轴代表图表上的水平方向。"
+          },
+          {
+            "en": "We need to mark the values on the X - axis.",
+            "role": "ext",
+            "zh": "我们需要在X轴上标记数值。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/eksˈæksɪs/",
+      "us": "/ˈeksˌæksɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "x-ray": {
     "meanings": [
       {
@@ -22,6 +230,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈeksreɪ/",
       "us": "/ˈeksˌreɪ/"
@@ -30,6 +239,218 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "x-ray image": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X射线照片；X光图像：一种通过X射线照射物体并记录其穿透情况所产生的图像"
+        },
+        "sentences": [
+          {
+            "en": "The doctor looked at the X - ray image carefully.",
+            "role": "basic",
+            "zh": "医生仔细地查看了X光影像。"
+          },
+          {
+            "en": "I can't understand this X - ray image.",
+            "role": "ext",
+            "zh": "我看不懂这张X光影像。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈeks reɪ ˈɪmɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-ray machine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱克斯光机；X 光机"
+        },
+        "sentences": [
+          {
+            "en": "The X - ray machine is very useful in the hospital.",
+            "role": "basic",
+            "zh": "X射线机在医院里非常有用。"
+          },
+          {
+            "en": "We need to check the X - ray machine before using it.",
+            "role": "ext",
+            "zh": "我们在使用X射线机之前需要检查它。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈeks ˌreɪ ˈmiːʃɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-ray technician": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X光技术员；放射技师"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is a X - ray technician.",
+            "role": "basic",
+            "zh": "我的邻居是一名X射线技师。"
+          },
+          {
+            "en": "The X - ray technician is very professional.",
+            "role": "ext",
+            "zh": "这位X射线技师非常专业。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/eks reɪ tekˈnɪʃ(ə)n/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-rayed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过X射线照射的；被X射线检查的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeks ˌreɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-raying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X射线照射"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeksreɪɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-rays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X射线"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈeksreɪz/",
+      "us": "/eksreɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xchromosome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X染色体"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈekskrəʊməsəʊm/",
+      "us": "/ˈekskroʊməsoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xenophobe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "憎恨或恐惧外国人或陌生人者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'zenəfəʊb/",
+      "us": "/ˈzenəˌfob, ˈzinə-/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xenophobia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仇外；惧外"
+        },
+        "sentences": [
+          {
+            "en": "We should oppose xenophobia and embrace different cultures.",
+            "role": "basic",
+            "zh": "我们应该反对仇外心理并接纳不同的文化。"
+          },
+          {
+            "en": "Xenophobia can cause harm to international relations.",
+            "role": "ext",
+            "zh": "仇外心理会对国际关系造成损害。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˌzenəˈfəʊbiə/",
+      "us": "/ˌzenəˈfoʊbiə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xenophobic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仇外的；惧外的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˌzenə'fəʊbɪk/",
+      "us": "/ˌzenə'foʊbɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "xerox": {
     "meanings": [
@@ -68,6 +489,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈzɪərɒks/",
       "us": "/ˈzɪrɑːks/"
@@ -75,6 +497,56 @@
     "topic": "technology",
     "level": "B1",
     "origin": "book:cet6"
+  },
+  "xeroxed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复印的（尤指用施乐复印机复印的）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈzɪərɒksɪd/",
+      "us": "/ˈzɪrɒksɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xeroxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施乐复印机（的复数形式）；（用静电复印法）复印"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈzɪərɒksɪz/",
+      "us": "/ˈzɪərɑːksɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xeroxing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复印"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'zɪərɒksɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "xi'an": {
     "meanings": [
@@ -86,6 +558,7 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈʃiːˈæn/",
       "us": "/ˈʃiˈæn/"
@@ -93,5 +566,503 @@
     "topic": "uncategorized",
     "level": "B1",
     "origin": "seed:jt-g6b"
+  },
+  "xi'an bell tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西安钟楼"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌʃiːˈæn bel ˈtaʊə/",
+      "us": "/ˌʃiːˈæn bel ˈtaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xia jun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏俊"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃjɑː dʒuːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xia wei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏微（人名）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈʃiːˈɑː ˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiamen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厦门（中国福建省的一个城市）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈʃaɪˈæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiamen horticulture expo garden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厦门园林博览苑"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌʃjɑːˈmɛn ˈhɔːtɪˌkʌltʃər ˈɛkspəʊ ˈɡɑːdən/",
+      "us": "/ˌʃjɑːˈmɛn ˈhɔːrtɪˌkʌltʃər ˈɛkspoʊ ˈɡɑːrdən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xian xinghai": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冼星海(中国音乐家)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃjɛn ʃɪŋ'haɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xianghu lake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湘湖"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃjɑːŋˈhuː leɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao chen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肖辰"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃaʊ tʃɛn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao min": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肖敏"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃaʊ mɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao wei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肖薇"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃaʊ weɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiaoshan chicken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萧山鸡"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˌʃaʊˈʃæn ˈtʃɪkɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xie ling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谢灵"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃeɪ lɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xinjiang chess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新疆方棋"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈʃɪnˈdʒɑːŋ tʃɛs/",
+      "us": "/ˈʃɪnˌdʒɑŋ tʃɛs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xintiandi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新天地"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ʃɪnˈtjɑːndi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xishuangbanna rainforest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（云南）西双版纳热带雨林"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈʃɪˈʃwæŋˈbænə ˈreɪnfɒrɪst/",
+      "us": "/ˈʃɪˈʃwæŋˈbænə ˈreɪnfɔːrɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xizang autonomous region": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西藏自治区(中国自治区名)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌʃiːˈzæŋ ɔːˈtɒnəməs ˈriːdʒən/",
+      "us": "/ˌʃiːˈzæŋ ɔːˈtɑːnəməs ˈriːdʒən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xmas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于非正式笔语中）圣诞节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkrɪsməs/",
+      "us": "/'krɪsməs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu beihong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐悲鸿(中国画家)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ʃuː beɪˈhɒŋ/",
+      "us": "/ʃuː beɪˈhɑːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu haifeng": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许海峰(中国射击运动员)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃuː haɪˈfɛŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu xiake's travel notes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《徐霞客游记》"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Xu Xiake's Travel Notes is very interesting.",
+            "role": "basic",
+            "zh": "我听说《徐霞客游记》非常有趣。"
+          },
+          {
+            "en": "Have you read Xu Xiake's Travel Notes?",
+            "role": "ext",
+            "zh": "你读过《徐霞客游记》吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈʃuː ˈʃjɑːkəʊz ˈtrævəl nəʊts/",
+      "us": "/ˈʃu ˈʃɑːkoʊz ˈtrævəl noʊts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu xiujuan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐秀娟"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ʃuː ʃjuːdʒæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu yuanchong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许渊冲(中国翻译家)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ʃuː jʊənˈtʃɒŋ/",
+      "us": "/ʃuː jʊənˈtʃɑːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xuhui district": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐汇区"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈʃuːˈhwɪː ˈdɪstrɪkt/",
+      "us": "/ˈʃuːˈhwɪ ˈdɪstrɪkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xunzi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "荀子"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ʃuːnziː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xx": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母Xx"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/eks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xylophone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "木琴"
+        },
+        "sentences": [
+          {
+            "en": "I can play the xylophone.",
+            "role": "basic",
+            "zh": "我会演奏木琴。"
+          },
+          {
+            "en": "The xylophone makes a beautiful sound.",
+            "role": "ext",
+            "zh": "木琴发出美妙的声音。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈzaɪləfəʊn/",
+      "us": "/ˈzaɪləfoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xylophones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "木琴"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈzaɪləfəʊnz/",
+      "us": "/ˈzaɪləfoʊnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x’s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "所有格形式，表示某物属于X"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeksɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   }
 }

@@ -8,6 +8,7 @@ import { resolveSense } from '../data/vocabulary/senses'
 import { isWeakTopic, normalizeTopic } from '../data/taxonomy'
 import { resolveWordTaxonomy } from '../data/taxonomy/word-tags'
 import { formatBookWord, isPlaceholderExample, wordExamplesEqual } from '../utils/wordFormat'
+import { countWordKinds } from '../utils/word-kind'
 import { TtlCache } from '../utils/ttl-cache'
 import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
@@ -327,13 +328,15 @@ export async function syncBookByCode(code: string, opts?: { force?: boolean }) {
   }
 
   const entries = collectBookWordEntries(bookData.words)
+  // kind 是由拼写推导出的展示标记，不进入内容指纹，避免只为补标记触发全书重写。
+  const hashEntries = entries.map(entry => ({ ...entry, kind: undefined }))
   const contentHash = createHash('sha256')
     .update(
       JSON.stringify({
         name: bookData.name,
         description: bookData.description || '',
         level: bookData.level,
-        entries
+        entries: hashEntries
       })
     )
     .digest('hex')
@@ -407,9 +410,18 @@ interface BookListRow {
   code: string
   description: string | null
   level: string
+  /** 总条目数（单词 + 短语）；学习与进度分母沿用这个总数。 */
   wordCount: number
+  singleWordCount: number
+  phraseCount: number
   isFree: boolean
   createdAt: Date
+}
+
+function bookKindCounts(code: string, fallbackTotal: number): { singleWordCount: number; phraseCount: number } {
+  const meta = loadBook(code)
+  if (!meta) return { singleWordCount: fallbackTotal, phraseCount: 0 }
+  return countWordKinds(meta.words.map(item => item.word))
 }
 
 type BooksResult = BookListRow[]
@@ -468,10 +480,15 @@ export async function getBooks(): Promise<BooksResult> {
 
   const result = books.map(book => {
     const meta = loadBook(book.code)
+    const counts = meta
+      ? countWordKinds(meta.words.map(item => item.word))
+      : { singleWordCount: book.wordCount, phraseCount: 0 }
     return {
       ...book,
       name: meta?.name || book.name,
       wordCount: book.wordCount,
+      singleWordCount: counts.singleWordCount,
+      phraseCount: counts.phraseCount,
       description: meta?.description || book.description
     }
   })
@@ -480,7 +497,7 @@ export async function getBooks(): Promise<BooksResult> {
 }
 
 export async function getBookMetaByCode(code: string) {
-  return prisma.book.findUnique({
+  const book = await prisma.book.findUnique({
     where: { code },
     select: {
       id: true,
@@ -492,6 +509,11 @@ export async function getBookMetaByCode(code: string) {
       isFree: true
     }
   })
+  if (!book) return null
+  return {
+    ...book,
+    ...bookKindCounts(book.code, book.wordCount)
+  }
 }
 
 export async function getBookByCode(code: string) {

@@ -13,6 +13,7 @@ import {
 import type { WordData } from '../../src/data/vocabulary/types'
 import { UNITS_DIR, unitsPath } from '../../src/data/vocabulary/curriculum-units'
 import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
+import { entryKindOf } from '../../src/utils/word-kind'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
 
 export { UNITS_DIR, unitsPath }
@@ -34,6 +35,7 @@ export function bookJsonPath(code: string): string {
 }
 
 export function defaultListSource(code: string): string {
+  if (/^(jj|xsw|re|od|pu)-/.test(code)) return 'zhiyuwords-sqlite'
   const map: Record<string, string> = {
     kew1200: 'kew-toc',
     kew4500: 'kew4500-word-lists',
@@ -132,7 +134,7 @@ export function curriculumToSlimWords(book: CurriculumBook): WordData[] {
     const heteronym = lookupHeteronymSense(w.word, senseKey)
     const tags = [...w.tags.filter(t => !t.startsWith('src:list=') && !t.startsWith('sense:')), `src:list=${list}`]
     if (senseKey) tags.push(`sense:${senseKey}`)
-    const row: WordData = { word: w.word, tags }
+    const row: WordData = { word: w.word, kind: entryKindOf(w.word), tags }
     if (senseKey) row.senseKey = senseKey
     if (senseLabel) row.senseLabel = senseLabel
     if (heteronym) {

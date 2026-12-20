@@ -74,6 +74,8 @@ export interface VocabularyExampleItem {
 export interface Vocabulary {
   id: string
   word: string
+  /** 单词 / 短语 */
+  kind?: 'word' | 'phrase'
   meaning: string
   phonetic: string
   phoneticUk?: string

@@ -6,7 +6,7 @@
         <text v-if="vocabStore.getCurrentBook" class="book-name">{{ vocabStore.getCurrentBook.name }}</text>
         <text v-else class="book-name placeholder">请选择词汇书</text>
         <text v-if="vocabStore.getCurrentBook && !dense" class="book-meta">
-          {{ vocabStore.getCurrentBook.level }} · {{ vocabStore.getCurrentBook.wordCount }} 词
+          {{ vocabStore.getCurrentBook.level }} · {{ countLabel(vocabStore.getCurrentBook) }}
           <text v-if="showDue && vocabStore.dueCount.dueCount > 0"> · 待复习 {{ vocabStore.dueCount.dueCount }}</text>
         </text>
       </view>
@@ -19,6 +19,7 @@
 import { computed, onMounted, watch } from 'vue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isBookAccessible } from '@/utils/book-access'
+import { countLabel } from '@/utils/wordKind'
 import type { Book } from '@/types/learning'
 
 const props = withDefaults(

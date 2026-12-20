@@ -9,6 +9,7 @@ import { getBookPreferences, updateBookPreferences } from '../services/book-pref
 import { assertCanPlay } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { formatBookWord } from '../utils/wordFormat'
+import { countWordKinds } from '../utils/word-kind'
 import { internalError } from '../utils/http-errors'
 import { validatedQuery } from '../validation/validate'
 import type {
@@ -84,6 +85,7 @@ export async function getBookDetailHandler(req: Request, res: Response) {
     }
 
     const formattedWords = book.vocabulary.map(bv => formatBookWord(bv))
+    const counts = countWordKinds(formattedWords.map(word => word.word))
 
     res.status(200).json({
       success: true,
@@ -94,6 +96,8 @@ export async function getBookDetailHandler(req: Request, res: Response) {
         description: book.description,
         level: book.level,
         wordCount: book.wordCount,
+        singleWordCount: counts.singleWordCount,
+        phraseCount: counts.phraseCount,
         words: formattedWords
       }
     })

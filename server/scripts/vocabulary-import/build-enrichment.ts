@@ -425,22 +425,44 @@ function main(): void {
     }
 
     const audioManifest = loadAudioManifest()
+    // 音频 manifest / SQLite 字段缺失时保留已有扩展数据（例如已有发音片段），避免重建时丢失。
+    const previousEnrichment = new Map<string, WordEnrichment>()
+    if (fs.existsSync(OUT_DIR)) {
+      for (const name of fs.readdirSync(OUT_DIR).filter(item => item.endsWith('.json'))) {
+        try {
+          const data = JSON.parse(fs.readFileSync(path.join(OUT_DIR, name), 'utf-8')) as Record<
+            string,
+            WordEnrichment
+          >
+          for (const [word, entry] of Object.entries(data)) {
+            if (entry && typeof entry === 'object') previousEnrichment.set(word, entry)
+          }
+        } catch {
+          // ignore broken previous shard
+        }
+      }
+    }
     const buckets = new Map<string, Record<string, WordEnrichment>>()
     const stats = { entries: 0, forms: 0, phrases: 0, syllables: 0, pronunciation: 0 }
     for (const word of senseWords) {
       const row = lookupSource(word)
       const manifestEntry = audioManifest.get(word.toLowerCase())
-      if (!row && !manifestEntry) continue
-      const wordForms = parseForms(row?.forms)
-      const phrases = parsePhrases(row?.phrases)
-      const syllables = parseSyllables(row?.syllables)
-      const pronunciation = buildPronunciation(
+      const prev = previousEnrichment.get(word)
+      if (!row && !manifestEntry && !prev) continue
+      const freshForms = parseForms(row?.forms)
+      const freshPhrases = parsePhrases(row?.phrases)
+      const freshSyllables = parseSyllables(row?.syllables)
+      const freshPronunciation = buildPronunciation(
         manifestEntry,
         row?.timing,
         row?.phonics,
         word,
-        syllables?.spelling || ''
+        freshSyllables?.spelling || prev?.syllables?.spelling || ''
       )
+      const wordForms = freshForms.length ? freshForms : prev?.wordForms ?? []
+      const phrases = freshPhrases.length ? freshPhrases : prev?.phrases ?? []
+      const syllables = freshSyllables ?? prev?.syllables
+      const pronunciation = freshPronunciation ?? prev?.pronunciation
       if (!wordForms.length && !phrases.length && !syllables && !pronunciation) continue
       const entry: WordEnrichment = {}
       if (wordForms.length) {

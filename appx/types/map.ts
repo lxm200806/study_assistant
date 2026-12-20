@@ -89,7 +89,13 @@ export interface MapScoreSummary {
 }
 
 export interface VocabularyMapData {
-  book?: { code: string; name: string; wordCount: number }
+  book?: {
+    code: string
+    name: string
+    wordCount: number
+    singleWordCount?: number
+    phraseCount?: number
+  }
   summary: MapSummary
   scoreSummary?: MapScoreSummary
   themes?: Array<{ id: string; label: string }>

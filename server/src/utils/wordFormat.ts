@@ -2,6 +2,7 @@ import type { Vocabulary } from '../types'
 import type { WordExample } from '../data/vocabulary/types'
 import { lookupWordEnrichment } from '../data/vocabulary/enrichment'
 import { normalizeTopic } from '../data/taxonomy'
+import { entryKindOf } from './word-kind'
 
 export type MeaningType = 'chinese' | 'english'
 
@@ -130,6 +131,7 @@ export function formatWordForClient(word: {
   return {
     id: word.id,
     word: word.word,
+    kind: entryKindOf(word.word),
     meaning: word.meaning,
     phonetic: word.phonetic || '',
     phoneticUk: word.phoneticUk || undefined,

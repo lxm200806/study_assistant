@@ -1,6 +1,7 @@
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { formatBookWord } from '../utils/wordFormat'
+import { isPhraseWord } from '../utils/word-kind'
 import {
   aggregateBookWordStats,
   getPriorityScore,
@@ -33,8 +34,13 @@ export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit'
 
 export interface BookProgressInfo {
   bookCode: string
+  /** 总条目数（单词 + 短语）。 */
   wordCount: number
+  singleWordCount: number
+  phraseCount: number
   practicedCount: number
+  practicedSingleWordCount: number
+  practicedPhraseCount: number
   coverageRate: number
   cycleRemaining: number
   cyclePracticedCount: number
@@ -50,6 +56,19 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
   const stats = await loadUserWordStats(userId, wordIds)
   const aggregated = aggregateBookWordStats(wordIds, stats)
 
+  let singleWordCount = 0
+  let phraseCount = 0
+  let practicedSingleWordCount = 0
+  let practicedPhraseCount = 0
+  for (const bv of book.vocabulary) {
+    const phrase = isPhraseWord(bv.word.word)
+    if (phrase) phraseCount += 1
+    else singleWordCount += 1
+    if (aggregated.get(bv.wordId)?.practiced) {
+      if (phrase) practicedPhraseCount += 1
+      else practicedSingleWordCount += 1
+    }
+  }
   const practicedCount = [...aggregated.values()].filter(m => m.practiced).length
   const progress = await prisma.bookStudyProgress.findUnique({
     where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
@@ -64,7 +83,11 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
   return {
     bookCode,
     wordCount: wordIds.length,
+    singleWordCount,
+    phraseCount,
     practicedCount,
+    practicedSingleWordCount,
+    practicedPhraseCount,
     coverageRate: wordIds.length > 0 ? Math.round((practicedCount / wordIds.length) * 100) : 0,
     cycleRemaining: Math.max(0, wordIds.length - cyclePracticed),
     cyclePracticedCount: cyclePracticed
@@ -622,15 +645,37 @@ export async function completeBookSession(userId: string, bookCode: string, word
     )
 
     if (newlyCovered === 0) {
-      return { newlyCovered, newWordIds, cycleReset, dailyWordCount: null, streak: null }
+      return {
+        newlyCovered,
+        newlyCoveredWords: 0,
+        newlyCoveredPhrases: 0,
+        newWordIds,
+        cycleReset,
+        dailyWordCount: null,
+        dailyPhraseCount: null,
+        streak: null
+      }
     }
 
-    const log = await recordDailyStudyInTx(tx, userId, newlyCovered)
+    const newRows = newWordIds.length
+      ? await tx.vocabulary.findMany({
+          where: { id: { in: newWordIds } },
+          select: { id: true, word: true }
+        })
+      : []
+    const phraseIds = new Set(newRows.filter(row => isPhraseWord(row.word)).map(row => row.id))
+    const newlyCoveredPhrases = newWordIds.filter(id => phraseIds.has(id)).length
+    const newlyCoveredWords = newlyCovered - newlyCoveredPhrases
+
+    const log = await recordDailyStudyInTx(tx, userId, newlyCoveredWords, newlyCoveredPhrases)
     return {
       newlyCovered,
+      newlyCoveredWords,
+      newlyCoveredPhrases,
       newWordIds,
       cycleReset,
       dailyWordCount: log.wordCount,
+      dailyPhraseCount: log.phraseCount,
       streak: log.streak
     }
   })

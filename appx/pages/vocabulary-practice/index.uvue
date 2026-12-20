@@ -20,7 +20,7 @@
           </view>
         </view>
         <text class="book-name">{{ book ? book.name : '当前词汇书' }}</text>
-        <text class="book-meta">{{ book ? book.level + ' · ' + book.wordCount + ' 词' : '' }}</text>
+        <text class="book-meta">{{ book ? book.level + ' · ' + countLabel(book) : '' }}</text>
         <text class="book-progress">{{ progressText }}</text>
 
         <view class="group-divider"></view>
@@ -61,7 +61,7 @@
           </view>
         </view>
         <text class="book-name">{{ unitBook ? unitBook.name : '请选择课本词书' }}</text>
-        <text class="book-meta">{{ unitBook ? unitBook.level + ' · ' + unitBook.wordCount + ' 词' : '按学校课本选择，用于按单元学习' }}</text>
+        <text class="book-meta">{{ unitBook ? unitBook.level + ' · ' + countLabel(unitBook) : '按学校课本选择，用于按单元学习' }}</text>
 
         <view class="group-divider"></view>
 
@@ -86,6 +86,7 @@ import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
+import { countLabel } from '@/utils/wordKind'
 import { ensureCanPlay, zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import type { Book } from '@/types/learning'
 
@@ -117,10 +118,15 @@ const unitBook = computed<Book | null>(() => {
 const progressText = computed(() => {
   const progress = vocabStore.bookProgress
   if (progress == null || progress.wordCount === 0) return '还没有学习进度'
-  const pct = Math.round((progress.practicedCount / progress.wordCount) * 100)
+  const wordTotal = progress.singleWordCount ?? progress.wordCount
+  const wordPracticed = progress.practicedSingleWordCount ?? progress.practicedCount
+  const phraseTotal = progress.phraseCount ?? 0
+  const phrasePracticed = progress.practicedPhraseCount ?? 0
+  const pct = wordTotal > 0 ? Math.round((wordPracticed / wordTotal) * 100) : 0
+  const phraseText = phraseTotal > 0 ? ` · 短语 ${phrasePracticed}/${phraseTotal}` : ''
   const due = vocabStore.dueCount.dueCount
   const dueText = due > 0 ? ` · 到期 ${due}` : ''
-  return `已学 ${progress.practicedCount}/${progress.wordCount}（${pct}%）${dueText}`
+  return `已学 ${wordPracticed}/${wordTotal} 词（${pct}%）${phraseText}${dueText}`
 })
 
 onShow(async () => {

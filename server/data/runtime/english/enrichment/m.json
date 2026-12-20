@@ -1,4 +1,53 @@
 {
+  "m.a": {
+    "syllables": {
+      "spelling": "M.A.",
+      "uk": "ˌem ˈeɪ",
+      "us": "ˌem ˈeɪ"
+    }
+  },
+  "m.d": {
+    "syllables": {
+      "spelling": "M.-D.",
+      "uk": "em-diː",
+      "us": "em-diː"
+    }
+  },
+  "m.p.h": {
+    "syllables": {
+      "spelling": "m.p.h.",
+      "uk": "em piː eɪtʃ",
+      "us": "em piː eɪtʃ"
+    }
+  },
+  "ma": {
+    "syllables": {
+      "spelling": "ma",
+      "uk": "mɑː",
+      "us": "mɑː"
+    }
+  },
+  "maasai": {
+    "syllables": {
+      "spelling": "Maasai",
+      "uk": "maːˈsaɪ",
+      "us": "maːˈsaɪ"
+    }
+  },
+  "maastricht": {
+    "syllables": {
+      "spelling": "Maas-tricht",
+      "uk": "ˈmɑːs-trɪkt",
+      "us": "ˈmɑːs-trɪkt"
+    }
+  },
+  "mabel": {
+    "syllables": {
+      "spelling": "Ma-bel",
+      "uk": "ˈmeɪ-bəl",
+      "us": "ˈmeɪ-bəl"
+    }
+  },
   "macabre": {
     "syllables": {
       "spelling": "ma-ca-bre",
@@ -67,6 +116,64 @@
           ]
         }
       ]
+    }
+  },
+  "macao": {
+    "syllables": {
+      "spelling": "Ma-cao",
+      "uk": "mə-ˈkaʊ",
+      "us": "mə-ˈkaʊ"
+    }
+  },
+  "macaque": {
+    "syllables": {
+      "spelling": "macaque",
+      "uk": "məˈkɑːk",
+      "us": "məˈkæk"
+    }
+  },
+  "macaroni": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "macaronis",
+          "macaronies"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ca-ro-ni",
+      "uk": "ˌmæ-kə-ˈrəʊ-ni",
+      "us": "ˌmæ-kə-ˈroʊ-ni"
+    }
+  },
+  "macau": {
+    "syllables": {
+      "spelling": "Ma-cau",
+      "uk": "mə-ˈkaʊ",
+      "us": "mə-ˈkaʊ"
+    }
+  },
+  "macbeth": {
+    "syllables": {
+      "spelling": "Mac-beth",
+      "uk": "mək-ˈbeθ",
+      "us": "mək-ˈbeθ"
+    }
+  },
+  "macgregor": {
+    "syllables": {
+      "spelling": "Mac-Gre-gor",
+      "uk": "ˈmæk-ɡre-gə",
+      "us": "ˈmæk-ɡre-gər"
+    }
+  },
+  "machination": {
+    "syllables": {
+      "spelling": "ma-chi-na-tion",
+      "uk": "ˌmæ-ʃɪ-ˈneɪ-ʃ(ə)n",
+      "us": "ˌmæ-ʃɪ-ˈneɪ-ʃ(ə)n"
     }
   },
   "machine": {
@@ -397,6 +504,28 @@
       ]
     }
   },
+  "machines": {
+    "syllables": {
+      "spelling": "ma-chines",
+      "uk": "mə-ˈʃiːnz",
+      "us": "mə-ˈʃiːnz"
+    }
+  },
+  "machinist": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "machinists"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-chi-nist",
+      "uk": "mə-ˈʃiː-nɪst",
+      "us": "mə-ˈʃiː-nɪst"
+    }
+  },
   "mackintosh": {
     "pronunciation": {
       "wordAudio": "word/mackintosh.mp3"
@@ -547,6 +676,13 @@
       ]
     }
   },
+  "madagascar": {
+    "syllables": {
+      "spelling": "Ma-da-ga-scar",
+      "uk": "ˌmæ-də-ˈɡæ-skə(r)",
+      "us": "ˌmæ-də-ˈɡæ-skɑːr"
+    }
+  },
   "madam": {
     "wordForms": [
       {
@@ -619,6 +755,29 @@
           ]
         }
       ]
+    }
+  },
+  "madame": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mesdames"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "madame curie",
+        "meanings": [
+          "居里夫人（波兰科学家）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-dame",
+      "uk": "ˈmæ-dəm",
+      "us": "ˈmæ-dəm"
     }
   },
   "madden": {
@@ -700,10 +859,154 @@
       ]
     }
   },
+  "maddie": {
+    "syllables": {
+      "spelling": "Maddie",
+      "uk": "ˈmædi",
+      "us": "ˈmædi"
+    }
+  },
+  "maddy": {
+    "syllables": {
+      "spelling": "Ma-ddy",
+      "uk": "ˈmæ-di",
+      "us": "ˈmæ-di"
+    }
+  },
+  "made": {
+    "phrases": [
+      {
+        "text": "made of",
+        "meanings": [
+          "由……组成，由……构成"
+        ]
+      },
+      {
+        "text": "made by",
+        "meanings": [
+          "由……制造"
+        ]
+      },
+      {
+        "text": "made from",
+        "meanings": [
+          "由……做成（看不出原材料）；由……制造"
+        ]
+      },
+      {
+        "text": "made up",
+        "meanings": [
+          "编造；化妆的；作成的"
+        ]
+      },
+      {
+        "text": "made for",
+        "meanings": [
+          "[口语]完全适于……的"
+        ]
+      },
+      {
+        "text": "made up of",
+        "meanings": [
+          "由……组成，由……构成"
+        ]
+      },
+      {
+        "text": "made in China",
+        "meanings": [
+          "中国制造"
+        ]
+      },
+      {
+        "text": "be made in",
+        "meanings": [
+          "在……地方制造；在……生产或制造"
+        ]
+      },
+      {
+        "text": "be made into",
+        "meanings": [
+          "被制成；被做成"
+        ]
+      },
+      {
+        "text": "made good",
+        "meanings": [
+          "补偿；证明……是正确的"
+        ]
+      },
+      {
+        "text": "made progress",
+        "meanings": [
+          "大有长进"
+        ]
+      },
+      {
+        "text": "be made with",
+        "meanings": [
+          "用……制成；用……制作"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "made",
+      "uk": "meɪd",
+      "us": "meɪd"
+    }
+  },
   "made of": {
     "pronunciation": {
       "wordAudio": "word/made of.mp3",
       "slowAudio": "split/made of.mp3"
+    }
+  },
+  "mademoiselle": {
+    "syllables": {
+      "spelling": "madem-oi-selle",
+      "uk": "ˌmædəm-wə-ˈzel",
+      "us": "ˌmædəm-wə-ˈzel"
+    }
+  },
+  "madison": {
+    "phrases": [
+      {
+        "text": "madison avenue",
+        "meanings": [
+          "美国广告业；美国广告业作风；麦德逊大道（美国广告业中心）"
+        ]
+      },
+      {
+        "text": "james madison",
+        "meanings": [
+          "詹姆斯·麦迪逊（美国前总统）"
+        ]
+      },
+      {
+        "text": "madison square garden",
+        "meanings": [
+          "麦迪逊广场花园（美国纽约曼哈顿的一个大型室内运动场）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-di-son",
+      "uk": "ˈmæ-dɪ-s(ə)n",
+      "us": "ˈmæ-dɪ-s(ə)n"
+    }
+  },
+  "madly": {
+    "phrases": [
+      {
+        "text": "truly madly deeply",
+        "meanings": [
+          "真诚地，疯狂地，深刻地（野人花园乐队的走红单曲）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mad-ly",
+      "uk": "ˈmæd-li",
+      "us": "ˈmæd-li"
     }
   },
   "madness": {
@@ -764,6 +1067,36 @@
           ]
         }
       ]
+    }
+  },
+  "madrid": {
+    "phrases": [
+      {
+        "text": "Real Madrid",
+        "meanings": [
+          "皇家马德里（西班牙足球俱乐部名称）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-drid",
+      "uk": "mə-ˈdrɪd",
+      "us": "mə-ˈdrɪd"
+    }
+  },
+  "maelstrom": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "maelstroms"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mael-strom",
+      "uk": "ˈmeɪl-strɒm",
+      "us": "ˈmeɪl-strəm"
     }
   },
   "magazine": {
@@ -895,9 +1228,23 @@
       ]
     }
   },
+  "maggie": {
+    "syllables": {
+      "spelling": "Maggie",
+      "uk": "ˈmæɡi",
+      "us": "ˈmæɡi"
+    }
+  },
   "maggot": {
     "pronunciation": {
       "wordAudio": "word/maggot.mp3"
+    }
+  },
+  "magi": {
+    "syllables": {
+      "spelling": "Magi",
+      "uk": "ˈmeɪdʒaɪ",
+      "us": "ˈmeɪdʒaɪ"
     }
   },
   "magic": {
@@ -1227,6 +1574,37 @@
       ]
     }
   },
+  "maglev": {
+    "phrases": [
+      {
+        "text": "maglev train",
+        "meanings": [
+          "磁悬浮列车"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mag-lev",
+      "uk": "ˈmæɡ-lev",
+      "us": "ˈmæɡ-lev"
+    }
+  },
+  "magma": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "magmata",
+          "magmas"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mag-ma",
+      "uk": "ˈmæɡ-mə",
+      "us": "ˈmæɡ-mə"
+    }
+  },
   "magnanimous": {
     "pronunciation": {
       "wordAudio": "word/magnanimous.mp3"
@@ -1235,6 +1613,87 @@
   "magnate": {
     "pronunciation": {
       "wordAudio": "word/magnate.mp3"
+    }
+  },
+  "magnesium": {
+    "phrases": [
+      {
+        "text": "magnesium alloy",
+        "meanings": [
+          "镁合金"
+        ]
+      },
+      {
+        "text": "magnesium hydroxide",
+        "meanings": [
+          "[化]氢氧化镁"
+        ]
+      },
+      {
+        "text": "magnesium oxide",
+        "meanings": [
+          "[化]氧化镁"
+        ]
+      },
+      {
+        "text": "magnesium sulfate",
+        "meanings": [
+          "[化]硫酸镁"
+        ]
+      },
+      {
+        "text": "magnesium stearate",
+        "meanings": [
+          "硬脂酸镁"
+        ]
+      },
+      {
+        "text": "magnesium chloride",
+        "meanings": [
+          "氯化镁"
+        ]
+      },
+      {
+        "text": "magnesium carbonate",
+        "meanings": [
+          "碳酸镁"
+        ]
+      },
+      {
+        "text": "magnesium salt",
+        "meanings": [
+          "镁盐"
+        ]
+      },
+      {
+        "text": "magnesium phosphate",
+        "meanings": [
+          "磷酸镁"
+        ]
+      },
+      {
+        "text": "magnesium silicate",
+        "meanings": [
+          "硅酸镁"
+        ]
+      },
+      {
+        "text": "magnesium powder",
+        "meanings": [
+          "镁细粉，镁粉"
+        ]
+      },
+      {
+        "text": "magnesium acetate",
+        "meanings": [
+          "醋酸镁"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mag-ne-sium",
+      "uk": "mæɡ-ˈniː-ziəm",
+      "us": "mæɡ-ˈniː-ziəm"
     }
   },
   "magnet": {
@@ -1346,6 +1805,13 @@
           ]
         }
       ]
+    }
+  },
+  "magnetars": {
+    "syllables": {
+      "spelling": "Mag-ne-tars",
+      "uk": "ˈmæɡ-nɪ-tɑːz",
+      "us": "ˈmæɡ-nɪ-tɑːrz"
     }
   },
   "magnetic": {
@@ -1465,6 +1931,13 @@
       ]
     }
   },
+  "magnetise": {
+    "syllables": {
+      "spelling": "mag-ne-tise",
+      "uk": "ˈmæɡ-nə-taɪz",
+      "us": "ˈmæɡ-nə-taɪz"
+    }
+  },
   "magnetism": {
     "phrases": [
       {
@@ -1549,6 +2022,61 @@
           ]
         }
       ]
+    }
+  },
+  "magnetize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "magnetizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "magnetizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "magnetized"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mag-ne-tize",
+      "uk": "ˈmæɡ-nə-taɪz",
+      "us": "ˈmæɡ-nə-taɪz"
+    }
+  },
+  "magnetizism": {
+    "syllables": {
+      "spelling": "magnetizism",
+      "uk": "ˈmæɡnətɪzəm",
+      "us": "ˈmæɡnətɪzəm"
+    }
+  },
+  "magnificence": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "magnificent"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "magnificently"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mag-ni-fi-cence",
+      "uk": "mæɡ-ˈnɪ-fɪ-s(ə)ns",
+      "us": "mæɡ-ˈnɪ-fɪ-s(ə)ns"
     }
   },
   "magnificent": {
@@ -1659,6 +2187,13 @@
           ]
         }
       ]
+    }
+  },
+  "magnifier": {
+    "syllables": {
+      "spelling": "mag-ni-fier",
+      "uk": "ˈmæɡ-nɪ-faɪə(r)",
+      "us": "ˈmæɡ-nɪ-faɪər"
     }
   },
   "magnify": {
@@ -1942,6 +2477,36 @@
       ]
     }
   },
+  "mahatma": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mahatmas"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mahatma gandhi",
+        "meanings": [
+          "n. 圣雄甘地"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-hat-ma",
+      "uk": "mə-ˈhæt-mə",
+      "us": "mə-ˈhæt-mə"
+    }
+  },
+  "mahout": {
+    "syllables": {
+      "spelling": "ma-hout",
+      "uk": "mə-ˈhaʊt",
+      "us": "mə-ˈhaʊt"
+    }
+  },
   "maid": {
     "wordForms": [
       {
@@ -2078,6 +2643,13 @@
           ]
         }
       ]
+    }
+  },
+  "maidservant": {
+    "syllables": {
+      "spelling": "maid-ser-vant",
+      "uk": "ˈmeɪd-sɜː-vənt",
+      "us": "ˈmeɪd-sɜːr-vənt"
     }
   },
   "mail": {
@@ -2301,6 +2873,28 @@
           ]
         }
       ]
+    }
+  },
+  "mailman": {
+    "syllables": {
+      "spelling": "mail-man",
+      "uk": "ˈmeɪl-mæn",
+      "us": "ˈmeɪl-mæn"
+    }
+  },
+  "mailshot": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mailshots"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mail-shot",
+      "uk": "ˈmeɪl-ʃɒt",
+      "us": "ˈmeɪl-ʃɑːt"
     }
   },
   "maim": {
@@ -2663,6 +3257,13 @@
       ]
     }
   },
+  "mainmast": {
+    "syllables": {
+      "spelling": "main-mast",
+      "uk": "ˈmeɪn-mæst",
+      "us": "ˈmeɪn-mæst"
+    }
+  },
   "mainstream": {
     "wordForms": [
       {
@@ -3023,6 +3624,46 @@
           ]
         }
       ]
+    }
+  },
+  "maisy": {
+    "syllables": {
+      "spelling": "Maisy",
+      "uk": "ˈmeɪzi",
+      "us": "ˈmeɪzi"
+    }
+  },
+  "maize": {
+    "phrases": [
+      {
+        "text": "maize starch",
+        "meanings": [
+          "玉米淀粉；玉蜀黍淀粉"
+        ]
+      },
+      {
+        "text": "maize straw",
+        "meanings": [
+          "玉米秸秆；玉米秆"
+        ]
+      },
+      {
+        "text": "maize yellow",
+        "meanings": [
+          "玉米黄"
+        ]
+      },
+      {
+        "text": "maize meal",
+        "meanings": [
+          "玉米粉，玉米面"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "maize",
+      "uk": "meɪz",
+      "us": "meɪz"
     }
   },
   "majestic": {
@@ -3503,6 +4144,13 @@
       ]
     }
   },
+  "makaziwe": {
+    "syllables": {
+      "spelling": "Makaziwe",
+      "uk": "məˈkæzɪwi",
+      "us": "məˈkæzɪwi"
+    }
+  },
   "make": {
     "wordForms": [
       {
@@ -3638,6 +4286,13 @@
       ]
     }
   },
+  "make ... with ...": {
+    "syllables": {
+      "spelling": "make...with...",
+      "uk": "meɪk wɪð",
+      "us": "meɪk wɪð"
+    }
+  },
   "make a call": {
     "pronunciation": {
       "wordAudio": "word/make a call.mp3",
@@ -3680,6 +4335,27 @@
       "slowAudio": "split/make the bed.mp3"
     }
   },
+  "make-believe": {
+    "syllables": {
+      "spelling": "make-be-lieve",
+      "uk": "ˈmeɪk-bɪ-liːv",
+      "us": "ˈmeɪk-bɪ-liːv"
+    }
+  },
+  "make-to-order": {
+    "syllables": {
+      "spelling": "make-to-order",
+      "uk": "ˌmeɪk tə ˈɔːdə r",
+      "us": "ˌmeɪk tə ˈɔːrdər"
+    }
+  },
+  "make-to-stock": {
+    "syllables": {
+      "spelling": "make-to-stock",
+      "uk": "ˌmeɪk tə ˈstɒk",
+      "us": "ˌmeɪk tə ˈstɑːk"
+    }
+  },
   "make-up": {
     "wordForms": [
       {
@@ -3707,6 +4383,21 @@
           "durationMs": 421
         }
       ]
+    }
+  },
+  "makeover": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "makeovers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "make-over",
+      "uk": "ˈmeɪk-əʊvə(r)",
+      "us": "ˈmeɪk-oʊvər"
     }
   },
   "maker": {
@@ -3783,6 +4474,21 @@
       ]
     }
   },
+  "makeshift": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "makeshifts"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "make-shift",
+      "uk": "ˈmeɪk-ʃɪft",
+      "us": "ˈmeɪk-ʃɪft"
+    }
+  },
   "makeup": {
     "wordForms": [
       {
@@ -3856,6 +4562,13 @@
           ]
         }
       ]
+    }
+  },
+  "makgatho": {
+    "syllables": {
+      "spelling": "Makgatho",
+      "uk": "məˈkɑːθəʊ",
+      "us": "məˈkæθoʊ"
     }
   },
   "making": {
@@ -3991,6 +4704,34 @@
           ]
         }
       ]
+    }
+  },
+  "mako": {
+    "syllables": {
+      "spelling": "Mako",
+      "uk": "ˈmɑːkəʊ",
+      "us": "ˈmɑːkoʊ"
+    }
+  },
+  "maladapted": {
+    "syllables": {
+      "spelling": "maladapted",
+      "uk": "ˌmæləˈdæptɪd",
+      "us": "ˌmæləˈdæptɪd"
+    }
+  },
+  "maladroit": {
+    "syllables": {
+      "spelling": "ma-la-droit",
+      "uk": "ˌmæ-lə-ˈdrɔɪt",
+      "us": "ˌmæ-lə-ˈdrɔɪt"
+    }
+  },
+  "malaga": {
+    "syllables": {
+      "spelling": "Ma-la-ga",
+      "uk": "ˈmæ-lə-ɡə",
+      "us": "ˈmæ-lə-ɡə"
     }
   },
   "malaise": {
@@ -4129,6 +4870,20 @@
       ]
     }
   },
+  "malarial": {
+    "syllables": {
+      "spelling": "ma-la-ri-al",
+      "uk": "mə-ˈleə-ri-əl",
+      "us": "mə-ˈle-ri-əl"
+    }
+  },
+  "malawi": {
+    "syllables": {
+      "spelling": "Ma-la-wi",
+      "uk": "mə-ˈlɑː-wi",
+      "us": "mə-ˈlɑː-wi"
+    }
+  },
   "malaysia": {
     "syllables": {
       "spelling": "Ma-lay-sia",
@@ -4198,6 +4953,43 @@
           ]
         }
       ]
+    }
+  },
+  "malaysian": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Malaysians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-lay-sian",
+      "uk": "mə-ˈleɪ-ʒ(ə)n",
+      "us": "mə-ˈleɪ-ʒ(ə)n"
+    }
+  },
+  "malcolm": {
+    "syllables": {
+      "spelling": "Malcolm",
+      "uk": "ˈmælkəm",
+      "us": "ˈmælkəm"
+    }
+  },
+  "malcontent": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "malcontents"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mal-con-tent",
+      "uk": "ˈmæl-kən-tent",
+      "us": "ˌmæl-kən-ˈtent"
     }
   },
   "male": {
@@ -4317,11 +5109,25 @@
       ]
     }
   },
+  "male-dominated": {
+    "syllables": {
+      "spelling": "male-do-mi-na-ted",
+      "uk": "ˌmeɪl-ˈdɒ-mɪ-neɪ-tɪd",
+      "us": "ˌmeɪl-ˈdɑː-mɪ-neɪ-tɪd"
+    }
+  },
   "malee": {
     "syllables": {
       "spelling": "Malee",
       "uk": "məˈli",
       "us": "məˈli"
+    }
+  },
+  "males": {
+    "syllables": {
+      "spelling": "males",
+      "uk": "meɪlz",
+      "us": "meɪlz"
     }
   },
   "malevolent": {
@@ -4525,6 +5331,13 @@
           ]
         }
       ]
+    }
+  },
+  "mali": {
+    "syllables": {
+      "spelling": "Ma-li",
+      "uk": "ˈmɑː-li",
+      "us": "ˈmɑː-li"
     }
   },
   "malice": {
@@ -4741,6 +5554,79 @@
       ]
     }
   },
+  "malignant": {
+    "phrases": [
+      {
+        "text": "malignant tumor",
+        "meanings": [
+          "[医]恶性肿瘤；[医]恶瘤"
+        ]
+      },
+      {
+        "text": "malignant lymphoma",
+        "meanings": [
+          "恶性淋巴瘤"
+        ]
+      },
+      {
+        "text": "malignant melanoma",
+        "meanings": [
+          "[医]恶性黑色素瘤"
+        ]
+      },
+      {
+        "text": "malignant hypertension",
+        "meanings": [
+          "恶性高血压"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-lig-nant",
+      "uk": "mə-ˈlɪɡ-nənt",
+      "us": "mə-ˈlɪɡ-nənt"
+    }
+  },
+  "malinger": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "malingering"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "malingers"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "malingered"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "malingerer"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-lin-ger",
+      "uk": "mə-ˈlɪŋ-ɡə(r)",
+      "us": "mə-ˈlɪŋ-ɡər"
+    }
+  },
+  "malingerer": {
+    "syllables": {
+      "spelling": "malingerer",
+      "uk": "məˈlɪŋɡərə",
+      "us": "məˈlɪŋɡərər"
+    }
+  },
   "mall": {
     "wordForms": [
       {
@@ -4808,6 +5694,13 @@
           ]
         }
       ]
+    }
+  },
+  "mallard": {
+    "syllables": {
+      "spelling": "ma-llard",
+      "uk": "ˈmæ-lɑːd",
+      "us": "ˈmæ-lərd"
     }
   },
   "malleable": {
@@ -4975,6 +5868,13 @@
       ]
     }
   },
+  "malodorous": {
+    "syllables": {
+      "spelling": "mal-o-do-rous",
+      "uk": "ˌmæl-ˈəʊ-də-rəs",
+      "us": "ˌmæl-ˈoʊ-də-rəs"
+    }
+  },
   "malpractice": {
     "wordForms": [
       {
@@ -5076,6 +5976,75 @@
       "wordAudio": "word/malt.mp3"
     }
   },
+  "malta": {
+    "syllables": {
+      "spelling": "Malta",
+      "uk": "ˈmɔːltə",
+      "us": "ˈmɑːltə"
+    }
+  },
+  "maltreat": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "maltreating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "maltreats"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "maltreated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "maltreatment"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mal-treat",
+      "uk": "ˌmæl-ˈtriːt",
+      "us": "ˌmæl-ˈtriːt"
+    }
+  },
+  "malware": {
+    "syllables": {
+      "spelling": "mal-ware",
+      "uk": "ˈmæl-eə(r)",
+      "us": "ˈmæl-wer"
+    }
+  },
+  "mama": {
+    "syllables": {
+      "spelling": "mama",
+      "uk": "ˈmɑːmə",
+      "us": "ˈmæmə"
+    }
+  },
+  "mamba": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mambas"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mam-ba",
+      "uk": "ˈmæm-bə",
+      "us": "ˈmæm-bə"
+    }
+  },
   "mammal": {
     "wordForms": [
       {
@@ -5149,6 +6118,42 @@
           ]
         }
       ]
+    }
+  },
+  "mammals": {
+    "syllables": {
+      "spelling": "mammals",
+      "uk": "ˈmæmlz",
+      "us": "ˈmæmlz"
+    }
+  },
+  "mammoth": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mammoths"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mammoth task",
+        "meanings": [
+          "巨大的任务"
+        ]
+      },
+      {
+        "text": "mammoth corporation",
+        "meanings": [
+          "庞大的企业"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-mmoth",
+      "uk": "ˈmæ-məθ",
+      "us": "ˈmæ-məθ"
     }
   },
   "man": {
@@ -5841,6 +6846,207 @@
       ]
     }
   },
+  "managerial": {
+    "phrases": [
+      {
+        "text": "managerial system",
+        "meanings": [
+          "管理系统"
+        ]
+      },
+      {
+        "text": "managerial personnel",
+        "meanings": [
+          "管理人员"
+        ]
+      },
+      {
+        "text": "managerial staff",
+        "meanings": [
+          "管理人员"
+        ]
+      },
+      {
+        "text": "managerial position",
+        "meanings": [
+          "管理职位；治理职位；经理职位会"
+        ]
+      },
+      {
+        "text": "managerial accounting",
+        "meanings": [
+          "管理会计"
+        ]
+      },
+      {
+        "text": "managerial skills",
+        "meanings": [
+          "管理技能"
+        ]
+      },
+      {
+        "text": "managerial authority",
+        "meanings": [
+          "管理权威；治理权威"
+        ]
+      },
+      {
+        "text": "managerial experiences",
+        "meanings": [
+          "管理经验"
+        ]
+      },
+      {
+        "text": "managerial approach",
+        "meanings": [
+          "管理研究法；管理方法"
+        ]
+      },
+      {
+        "text": "managerial economics",
+        "meanings": [
+          "[经]管理经济学"
+        ]
+      },
+      {
+        "text": "managerial psychology",
+        "meanings": [
+          "管理心理学；治理心理学"
+        ]
+      },
+      {
+        "text": "managerial decision",
+        "meanings": [
+          "行政决定；领导决定"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-na-ge-rial",
+      "uk": "ˌmæ-nə-ˈdʒɪə-riəl",
+      "us": "ˌmæ-nə-ˈdʒɪ-riəl"
+    }
+  },
+  "managing": {
+    "phrases": [
+      {
+        "text": "managing director",
+        "meanings": [
+          "n. 总经理，常务董事"
+        ]
+      },
+      {
+        "text": "managing editor",
+        "meanings": [
+          "总编辑"
+        ]
+      },
+      {
+        "text": "managing partner",
+        "meanings": [
+          "办事员；任事股东"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-na-ging",
+      "uk": "ˈmæ-nɪ-dʒɪŋ",
+      "us": "ˈmæ-nɪ-dʒɪŋ"
+    }
+  },
+  "manatee": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "manatees"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-na-tee",
+      "uk": "ˈmæ-nə-tiː",
+      "us": "ˈmæ-nə-tiː"
+    }
+  },
+  "manchester": {
+    "phrases": [
+      {
+        "text": "manchester united",
+        "meanings": [
+          "曼彻斯特联队（简称曼联）"
+        ]
+      },
+      {
+        "text": "university of manchester",
+        "meanings": [
+          "曼彻斯特大学"
+        ]
+      },
+      {
+        "text": "greater manchester",
+        "meanings": [
+          "大曼彻斯特（英格兰西北部的都市郡）"
+        ]
+      },
+      {
+        "text": "manchester school",
+        "meanings": [
+          "[经济]曼彻斯特学派"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Man-che-ster",
+      "uk": "ˈmæn-tʃe-stə(r)",
+      "us": "ˈmæn-tʃe-stər"
+    }
+  },
+  "manchu": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Manchu"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Man-chu",
+      "uk": "ˈmæn-tʃuː",
+      "us": "ˈmæn-tʃuː"
+    }
+  },
+  "mancunian": {
+    "syllables": {
+      "spelling": "Man-cu-nian",
+      "uk": "mæn-ˈkjuː-niən",
+      "us": "mæn-ˈkjuː-niən"
+    }
+  },
+  "mandarin": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mandarins"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mandarin orange",
+        "meanings": [
+          "柑橘"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "man-da-rin",
+      "uk": "ˈmæn-də-rɪn",
+      "us": "ˈmæn-də-rɪn"
+    }
+  },
   "mandate": {
     "syllables": {
       "spelling": "man-date",
@@ -6152,6 +7358,65 @@
       ]
     }
   },
+  "maneuvered": {
+    "syllables": {
+      "spelling": "ma-neu-vered",
+      "uk": "mə-ˈnuː-vəd",
+      "us": "mə-ˈnuː-vərd"
+    }
+  },
+  "maneuvering": {
+    "syllables": {
+      "spelling": "maneuvering",
+      "uk": "məˈnuːvərɪŋ",
+      "us": "məˈnuvərɪŋ"
+    }
+  },
+  "mangle": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mangling"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mangles"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mangled"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mangled"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "mangles"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "mangled"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "man-gle",
+      "uk": "ˈmæŋ-ɡ(ə)l",
+      "us": "ˈmæŋ-ɡ(ə)l"
+    }
+  },
   "mango": {
     "wordForms": [
       {
@@ -6225,6 +7490,13 @@
           ]
         }
       ]
+    }
+  },
+  "mangosteen": {
+    "syllables": {
+      "spelling": "mangosteen",
+      "uk": "ˈmæŋ.ɡəˌstiːn",
+      "us": "ˈmæŋ.ɡoʊˌstiːn"
     }
   },
   "mangrove": {
@@ -6302,9 +7574,58 @@
       ]
     }
   },
+  "mangy": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "mangier"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "mangiest"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "man-gy",
+      "uk": "ˈmeɪn-dʒi",
+      "us": "ˈmeɪn-dʒi"
+    }
+  },
+  "manhattan": {
+    "phrases": [
+      {
+        "text": "manhattan project",
+        "meanings": [
+          "曼哈顿计划（第二次世界大战期间美国陆军自1942年起开发核武器计划的代号）"
+        ]
+      },
+      {
+        "text": "downtown manhattan",
+        "meanings": [
+          "曼哈顿闹市区（纽约市中心商业地带）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Man-ha-ttan",
+      "uk": "ˌmæn-ˈhæ-t(ə)n",
+      "us": "ˌmæn-ˈhæ-t(ə)n"
+    }
+  },
   "manhole": {
     "pronunciation": {
       "wordAudio": "word/manhole.mp3"
+    }
+  },
+  "manhood": {
+    "syllables": {
+      "spelling": "man-hood",
+      "uk": "ˈmæn-hʊd",
+      "us": "ˈmæn-hʊd"
     }
   },
   "mania": {
@@ -6370,6 +7691,47 @@
   "maniac": {
     "pronunciation": {
       "wordAudio": "word/maniac.mp3"
+    }
+  },
+  "manicure": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "manicuring"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "manicures"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "manicured"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "manicured"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "manicure set",
+        "meanings": [
+          "美甲套装；修指甲具"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ni-cure",
+      "uk": "ˈmæ-nɪ-kjʊə(r)",
+      "us": "ˈmæ-nɪ-kjʊr"
     }
   },
   "manifest": {
@@ -6495,6 +7857,29 @@
       ]
     }
   },
+  "manifestation": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "manifestations"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "clinical manifestation",
+        "meanings": [
+          "临床表现"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ni-fe-sta-tion",
+      "uk": "ˌmæ-nɪ-fe-ˈsteɪ-ʃn",
+      "us": "ˌmæ-nɪ-fe-ˈsteɪ-ʃn"
+    }
+  },
   "manifesto": {
     "wordForms": [
       {
@@ -6590,6 +7975,13 @@
   "manila": {
     "pronunciation": {
       "wordAudio": "word/manila.mp3"
+    }
+  },
+  "manioc": {
+    "syllables": {
+      "spelling": "manioc",
+      "uk": "ˈmæniɒk",
+      "us": "ˈmæniɑːk"
     }
   },
   "manipulate": {
@@ -7008,6 +8400,13 @@
       ]
     }
   },
+  "manmade": {
+    "syllables": {
+      "spelling": "man-made",
+      "uk": "ˌmæn-ˈmeɪd",
+      "us": "ˌmæn-ˈmeɪd"
+    }
+  },
   "manned": {
     "phrases": [
       {
@@ -7164,6 +8563,61 @@
       ]
     }
   },
+  "manners": {
+    "phrases": [
+      {
+        "text": "bad manners",
+        "meanings": [
+          "无礼貌；坏习惯"
+        ]
+      },
+      {
+        "text": "table manners",
+        "meanings": [
+          "饭桌礼仪"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-nners",
+      "uk": "ˈmæ-nəz",
+      "us": "ˈmæ-nərz"
+    }
+  },
+  "manoeuvre": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "manoeuvring"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "manoeuvres"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "manoeuvred"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-noeu-vre",
+      "uk": "mə-ˈnuː-və(r)",
+      "us": "mə-ˈnuː-vər"
+    }
+  },
+  "manolin": {
+    "syllables": {
+      "spelling": "Manolin",
+      "uk": "məˈnəʊlɪn",
+      "us": "məˈnoʊlɪn"
+    }
+  },
   "manor": {
     "wordForms": [
       {
@@ -7302,6 +8756,13 @@
   "mantelpiece": {
     "pronunciation": {
       "wordAudio": "word/mantelpiece.mp3"
+    }
+  },
+  "mantis": {
+    "syllables": {
+      "spelling": "man-tis",
+      "uk": "ˈmæn-tɪs",
+      "us": "ˈmæn-tɪs"
     }
   },
   "mantle": {
@@ -7841,6 +9302,94 @@
       ]
     }
   },
+  "manufacturing": {
+    "phrases": [
+      {
+        "text": "manufacturing industry",
+        "meanings": [
+          "制造业，制造工业"
+        ]
+      },
+      {
+        "text": "manufacturing process",
+        "meanings": [
+          "制造过程；制造工艺；生产过程"
+        ]
+      },
+      {
+        "text": "manufacturing technology",
+        "meanings": [
+          "制造技术；制造工艺"
+        ]
+      },
+      {
+        "text": "manufacturing company",
+        "meanings": [
+          "制造企业，制造公司"
+        ]
+      },
+      {
+        "text": "manufacturing cost",
+        "meanings": [
+          "制造成本"
+        ]
+      },
+      {
+        "text": "manufacturing system",
+        "meanings": [
+          "制造系统；生产系统"
+        ]
+      },
+      {
+        "text": "manufacturing equipment",
+        "meanings": [
+          "制造设备；工艺设备"
+        ]
+      },
+      {
+        "text": "manufacturing plant",
+        "meanings": [
+          "生产厂；制造工厂"
+        ]
+      },
+      {
+        "text": "manufacturing technique",
+        "meanings": [
+          "生产工艺；生产技术"
+        ]
+      },
+      {
+        "text": "manufacturing method",
+        "meanings": [
+          "制造方法"
+        ]
+      },
+      {
+        "text": "manufacturing sector",
+        "meanings": [
+          "制造业；制造部门"
+        ]
+      },
+      {
+        "text": "manufacturing capacity",
+        "meanings": [
+          "制造能力"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-nu-fac-tur-ing",
+      "uk": "ˌmæ-nju-ˈfæk-tʃər-ɪŋ",
+      "us": "ˌmæ-nju-ˈfæk-tʃər-ɪŋ"
+    }
+  },
+  "manumission": {
+    "syllables": {
+      "spelling": "manumission",
+      "uk": "ˌmænjʊˈmɪʃən",
+      "us": "ˌmænjʊˈmɪʃən"
+    }
+  },
   "manure": {
     "wordForms": [
       {
@@ -8005,6 +9554,13 @@
       ]
     }
   },
+  "manuscripts": {
+    "syllables": {
+      "spelling": "ma-nu-scripts",
+      "uk": "ˈmæ-njʊ-skrɪpts",
+      "us": "ˈmæ-njʊ-skrɪpts"
+    }
+  },
   "many": {
     "wordForms": [
       {
@@ -8142,6 +9698,21 @@
           ]
         }
       ]
+    }
+  },
+  "maori": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Maoris"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mao-ri",
+      "uk": "ˈmaʊ-ri",
+      "us": "ˈmaʊ-ri"
     }
   },
   "map": {
@@ -8382,6 +9953,13 @@
       ]
     }
   },
+  "maqbool": {
+    "syllables": {
+      "spelling": "Maqbool",
+      "uk": "mækˈbuːl",
+      "us": "mækˈbuːl"
+    }
+  },
   "mar": {
     "wordForms": [
       {
@@ -8440,6 +10018,34 @@
           ]
         }
       ]
+    }
+  },
+  "mar.": {
+    "syllables": {
+      "spelling": "Mar.",
+      "uk": "mɑːtʃ",
+      "us": "mɑːtʃ"
+    }
+  },
+  "mar.8": {
+    "syllables": {
+      "spelling": "Mar.8",
+      "uk": "mɑːtʃ 'eɪtθ",
+      "us": "mɑːrtʃ 'eɪtθ"
+    }
+  },
+  "maraca": {
+    "syllables": {
+      "spelling": "ma-ra-ca",
+      "uk": "mə-ˈrɑː-kə",
+      "us": "mə-ˈrɑː-kə"
+    }
+  },
+  "maracas": {
+    "syllables": {
+      "spelling": "ma-ra-cas",
+      "uk": "mə-ˈræ-kəz",
+      "us": "mə-ˈrɑː-kəz"
     }
   },
   "marathon": {
@@ -8533,6 +10139,13 @@
           ]
         }
       ]
+    }
+  },
+  "maraud": {
+    "syllables": {
+      "spelling": "maraud",
+      "uk": "məˈrɔːd",
+      "us": "məˈrɔːd"
     }
   },
   "marble": {
@@ -8650,6 +10263,20 @@
           ]
         }
       ]
+    }
+  },
+  "marbles": {
+    "syllables": {
+      "spelling": "marbles",
+      "uk": "ˈmɑːblz",
+      "us": "ˈmɑːrblz"
+    }
+  },
+  "marc": {
+    "syllables": {
+      "spelling": "Marc",
+      "uk": "mɑː(r)k",
+      "us": "mɑrk"
     }
   },
   "march": {
@@ -8782,6 +10409,43 @@
       ]
     }
   },
+  "marcher": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "marchers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-cher",
+      "uk": "ˈmɑː-tʃə(r)",
+      "us": "ˈmɑːr-tʃər"
+    }
+  },
+  "marconi": {
+    "syllables": {
+      "spelling": "Marconi",
+      "uk": "mɑːˈkəʊni",
+      "us": "mɑːrˈkoʊni"
+    }
+  },
+  "marcus": {
+    "phrases": [
+      {
+        "text": "marcus aurelius",
+        "meanings": [
+          "马可·奥里利乌斯（西方哲学家）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mar-cus",
+      "uk": "ˈmɑː-kəs",
+      "us": "ˈmɑːr-kəs"
+    }
+  },
   "mare": {
     "wordForms": [
       {
@@ -8817,6 +10481,42 @@
           ]
         }
       ]
+    }
+  },
+  "margaret": {
+    "syllables": {
+      "spelling": "Margaret",
+      "uk": "ˈmɑːɡərɪt",
+      "us": "ˈmɑːrɡərɪt"
+    }
+  },
+  "margarine": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "margarines"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-ga-rine",
+      "uk": "ˌmɑː-dʒə-ˈriːn",
+      "us": "ˈmɑːr-dʒə-rən"
+    }
+  },
+  "margay": {
+    "syllables": {
+      "spelling": "margay",
+      "uk": "ˈmɑː.ɡeɪ",
+      "us": "ˈmɑːr.ɡeɪ"
+    }
+  },
+  "margie": {
+    "syllables": {
+      "spelling": "Margie",
+      "uk": "ˈmɑːdʒi",
+      "us": "ˈmɑːrdʒi"
     }
   },
   "margin": {
@@ -9107,6 +10807,13 @@
       ]
     }
   },
+  "marginalise": {
+    "syllables": {
+      "spelling": "mar-gi-na-lise",
+      "uk": "ˈmɑː-ʤɪ-nə-laɪz",
+      "us": "ˈmɑːr-ʤɪ-nə-laɪz"
+    }
+  },
   "marginalize": {
     "syllables": {
       "spelling": "mar-gi-na-lize",
@@ -9191,6 +10898,42 @@
       ]
     }
   },
+  "margot": {
+    "syllables": {
+      "spelling": "Margot",
+      "uk": "ˈmaːɡəʊ",
+      "us": "ˈmaːrɡoʊ"
+    }
+  },
+  "maria": {
+    "syllables": {
+      "spelling": "Ma-ri-a",
+      "uk": "ˈmæ-rɪ-ə",
+      "us": "mə-ˈriː-ə"
+    }
+  },
+  "mariachi": {
+    "syllables": {
+      "spelling": "mariachi",
+      "uk": "ˌmæriˈɑːtʃi",
+      "us": "ˌmɑːriˈɑːtʃi"
+    }
+  },
+  "mariana": {
+    "phrases": [
+      {
+        "text": "mariana islands",
+        "meanings": [
+          "马里亚纳群岛"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-ri-a-na",
+      "uk": "ˈmeə-ri-ˈæ-nə",
+      "us": "ˌmæ-ri-ˈæ-nə"
+    }
+  },
   "marie": {
     "phrases": [
       {
@@ -9204,6 +10947,27 @@
       "spelling": "Ma-rie",
       "uk": "mə-ˈriː",
       "us": "mə-ˈriː"
+    }
+  },
+  "marigold": {
+    "syllables": {
+      "spelling": "ma-ri-gold",
+      "uk": "ˈmæ-rɪ-ɡəʊld",
+      "us": "ˈme-rɪ-ɡoʊld"
+    }
+  },
+  "marigolds": {
+    "syllables": {
+      "spelling": "ma-ri-golds",
+      "uk": "ˈmæ-rɪ-ɡəʊldz",
+      "us": "ˈmæ-rɪ-goʊldz"
+    }
+  },
+  "marilla": {
+    "syllables": {
+      "spelling": "Marilla",
+      "uk": "məˈrɪlə",
+      "us": "məˈrɪlə"
     }
   },
   "marine": {
@@ -9375,6 +11139,48 @@
           ]
         }
       ]
+    }
+  },
+  "mario": {
+    "syllables": {
+      "spelling": "Ma-ri-o",
+      "uk": "ˈmɑː-rɪ-əʊ",
+      "us": "ˈmɑː-rɪ-oʊ"
+    }
+  },
+  "marion": {
+    "syllables": {
+      "spelling": "Ma-rion",
+      "uk": "ˈmæ-rɪən",
+      "us": "ˈmæ-rɪən"
+    }
+  },
+  "marisa": {
+    "syllables": {
+      "spelling": "Ma-ri-sa",
+      "uk": "mə-ˈrɪ-sə",
+      "us": "mə-ˈrɪ-sə"
+    }
+  },
+  "marital": {
+    "phrases": [
+      {
+        "text": "marital status",
+        "meanings": [
+          "婚姻状况"
+        ]
+      },
+      {
+        "text": "marital violence",
+        "meanings": [
+          "婚姻暴力；婚后暴力"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ri-tal",
+      "uk": "ˈmæ-rɪ-t(ə)l",
+      "us": "ˈmæ-rɪ-t(ə)l"
     }
   },
   "maritime": {
@@ -9719,6 +11525,47 @@
       ]
     }
   },
+  "marker": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "markers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "genetic marker",
+        "meanings": [
+          "遗传标记"
+        ]
+      },
+      {
+        "text": "marker gene",
+        "meanings": [
+          "标志基因"
+        ]
+      },
+      {
+        "text": "permanent marker",
+        "meanings": [
+          "永久性标记"
+        ]
+      },
+      {
+        "text": "marker pen",
+        "meanings": [
+          "标记笔"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-ker",
+      "uk": "ˈmɑː-kə(r)",
+      "us": "ˈmɑːr-kər"
+    }
+  },
   "market": {
     "wordForms": [
       {
@@ -9884,6 +11731,21 @@
       ]
     }
   },
+  "marketable": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "marketability"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-ke-ta-ble",
+      "uk": "ˈmɑː-kɪ-tə-b(ə)l",
+      "us": "ˈmɑːr-kɪ-tə-b(ə)l"
+    }
+  },
   "marketing": {
     "phrases": [
       {
@@ -10030,6 +11892,21 @@
       ]
     }
   },
+  "marketplace": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "marketplaces"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-ket-place",
+      "uk": "ˈmɑː-kɪt-pleɪs",
+      "us": "ˈmɑːr-kɪt-pleɪs"
+    }
+  },
   "marking": {
     "phrases": [
       {
@@ -10144,6 +12021,101 @@
           ]
         }
       ]
+    }
+  },
+  "markka": {
+    "syllables": {
+      "spelling": "markka",
+      "uk": "ˈmɑːkə ˈfɪnlənd",
+      "us": "ˈmɑːrkə ˈfɪnlənd"
+    }
+  },
+  "marlin": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "marlins"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-lin",
+      "uk": "ˈmɑː-lɪn",
+      "us": "ˈmɑːr-lɪn"
+    }
+  },
+  "marmalade": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "marmalades"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "orange marmalade",
+        "meanings": [
+          "桔子酱；苦橙；橙皮马末兰果酱"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-ma-lade",
+      "uk": "ˈmɑː-mə-leɪd",
+      "us": "ˈmɑːr-mə-leɪd"
+    }
+  },
+  "marmara": {
+    "syllables": {
+      "spelling": "Marmara",
+      "uk": "ˈmaːmərə",
+      "us": "ˈmaːmərə"
+    }
+  },
+  "marquess": {
+    "syllables": {
+      "spelling": "mar-quess",
+      "uk": "ˈmɑː-kwɪs",
+      "us": "ˈmɑːr-kwɪs"
+    }
+  },
+  "marquetry": {
+    "syllables": {
+      "spelling": "marquetry",
+      "uk": "ˈmɑːkɪtri",
+      "us": "ˈmɑːrkətri"
+    }
+  },
+  "marquis": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "marquises"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mar-quis",
+      "uk": "ˈmɑː-kwɪs",
+      "us": "ˈmɑːr-kwɪs"
+    }
+  },
+  "marquise": {
+    "syllables": {
+      "spelling": "mar-quise",
+      "uk": "mɑː-ˈkiːz",
+      "us": "mɑːr-ˈkiːz"
+    }
+  },
+  "marrakesh": {
+    "syllables": {
+      "spelling": "Marrakesh",
+      "uk": "ˌmærəˈkɛʃ",
+      "us": "ˌmærəˈkɛʃ"
     }
   },
   "marriage": {
@@ -10770,6 +12742,69 @@
       ]
     }
   },
+  "marshall": {
+    "phrases": [
+      {
+        "text": "marshall plan",
+        "meanings": [
+          "马歇尔计划"
+        ]
+      },
+      {
+        "text": "marshall islands",
+        "meanings": [
+          "马绍尔群岛（位于西太平洋）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mar-shall",
+      "uk": "ˈmɑː-ʃl",
+      "us": "ˈmɑːr-ʃl"
+    }
+  },
+  "marshalling": {
+    "syllables": {
+      "spelling": "marsha-lling",
+      "uk": "ˈmɑːʃ-lɪŋ",
+      "us": "ˈmɑːrʃ-lɪŋ"
+    }
+  },
+  "marshmallow": {
+    "syllables": {
+      "spelling": "marsh-mal-low",
+      "uk": "ˌmɑːʃ-ˈmæ-ləʊ'",
+      "us": "ˈmɑːrʃ-me-loʊ"
+    }
+  },
+  "marsupial": {
+    "syllables": {
+      "spelling": "mar-su-pial",
+      "uk": "mɑː-ˈsuː-piəl",
+      "us": "mɑːr-ˈsuː-piəl"
+    }
+  },
+  "marta": {
+    "syllables": {
+      "spelling": "Marta",
+      "uk": "ˈmɑːtə",
+      "us": "ˈmɑːrtə"
+    }
+  },
+  "marten": {
+    "syllables": {
+      "spelling": "marten",
+      "uk": "ˈmɑːtɪn",
+      "us": "ˈmɑːrtən"
+    }
+  },
+  "martha": {
+    "syllables": {
+      "spelling": "Martha",
+      "uk": "ˈmɑːθə",
+      "us": "ˈmɑːrθə"
+    }
+  },
   "martial": {
     "phrases": [
       {
@@ -10848,6 +12883,56 @@
           ]
         }
       ]
+    }
+  },
+  "martian": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Martians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mar-tian",
+      "uk": "ˈmɑː-ʃn",
+      "us": "ˈmɑːr-ʃ(ə)n"
+    }
+  },
+  "martin": {
+    "syllables": {
+      "spelling": "mar-tin",
+      "uk": "ˈmaː-tɪn",
+      "us": "ˈmɑːr-t(ə)n"
+    }
+  },
+  "martina": {
+    "syllables": {
+      "spelling": "Martina",
+      "uk": "mɑːˈtiːnə",
+      "us": "mɑːrˈtiːnə"
+    }
+  },
+  "martinez": {
+    "syllables": {
+      "spelling": "Martinez",
+      "uk": "ˈmɑːˈtiːnez",
+      "us": "ˈmɑːˈtiːnez"
+    }
+  },
+  "martini": {
+    "syllables": {
+      "spelling": "Mar-ti-ni",
+      "uk": "mɑː-ˈtiː-ni",
+      "us": "mɑːr-ˈtiː-ni"
+    }
+  },
+  "marty": {
+    "syllables": {
+      "spelling": "Marty",
+      "uk": "'ˈmɑːti",
+      "us": "'ˈmɑːrti"
     }
   },
   "martyr": {
@@ -11187,6 +13272,13 @@
       ]
     }
   },
+  "marvin": {
+    "syllables": {
+      "spelling": "Mar-vin",
+      "uk": "ˈmɑː-vɪn",
+      "us": "ˈmɑːr-vɪn"
+    }
+  },
   "marxism": {
     "wordForms": [
       {
@@ -11392,6 +13484,20 @@
       "spelling": "Ma-ry",
       "uk": "ˈmeə-ri",
       "us": "ˈme-ri"
+    }
+  },
+  "maryland": {
+    "syllables": {
+      "spelling": "Mary-land",
+      "uk": "ˈmeəri-lənd",
+      "us": "ˈmeri-lənd"
+    }
+  },
+  "maryse": {
+    "syllables": {
+      "spelling": "Maryse",
+      "uk": "ˈmeəriːs",
+      "us": "ˈmeriːs"
     }
   },
   "masaccio": {
@@ -11601,6 +13707,29 @@
       ]
     }
   },
+  "mashed": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mash"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mashed potato",
+        "meanings": [
+          "马铃薯泥，土豆泥"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mashed",
+      "uk": "mæʃt",
+      "us": "mæʃt"
+    }
+  },
   "mask": {
     "wordForms": [
       {
@@ -11716,6 +13845,98 @@
           ]
         }
       ]
+    }
+  },
+  "maskman": {
+    "syllables": {
+      "spelling": "Mask-man",
+      "uk": "ˈmɑːsk-mæn",
+      "us": "ˈmæsk-mæn"
+    }
+  },
+  "masks": {
+    "syllables": {
+      "spelling": "masks",
+      "uk": "mɑːsks",
+      "us": "mæsks"
+    }
+  },
+  "mason": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "masoning"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "masons"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "masoned"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "masoned"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "masons"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-son",
+      "uk": "ˈmeɪ-s(ə)n",
+      "us": "ˈmeɪ-s(ə)n"
+    }
+  },
+  "masquerade": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "masquerading"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "masquerades"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "masqueraded"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "masqueraded"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "masquerades"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-sque-rade",
+      "uk": "mɑː-skə-ˈreɪd",
+      "us": "ˌmæ-skə-ˈreɪd"
     }
   },
   "mass": {
@@ -11869,6 +14090,42 @@
     "pronunciation": {
       "wordAudio": "word/mass media.mp3",
       "slowAudio": "split/mass media.mp3"
+    }
+  },
+  "mass-market": {
+    "syllables": {
+      "spelling": "mass-mar-ket",
+      "uk": "mæs-ˈmɑː-kɪt",
+      "us": "mæs-ˈmɑːr-kɪt"
+    }
+  },
+  "mass-marketing": {
+    "syllables": {
+      "spelling": "mass-marketing",
+      "uk": "ˌmæs ˈmɑːkɪtɪŋ",
+      "us": "ˌmæs ˈmɑːrkɪtɪŋ"
+    }
+  },
+  "massachusettes": {
+    "syllables": {
+      "spelling": "Massachusettes",
+      "uk": "ˌmæsəˈtʃuːsɪts",
+      "us": "ˌmæsəˈtʃuːsɪts"
+    }
+  },
+  "massachusetts": {
+    "phrases": [
+      {
+        "text": "massachusetts institute of technology",
+        "meanings": [
+          "麻省理工学院"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Ma-ssa-chu-setts",
+      "uk": "ˌmæ-sə-ˈtʃuː-sɪts",
+      "us": "ˌmæ-sə-ˈtʃuː-sɪts"
     }
   },
   "massacre": {
@@ -12168,6 +14425,21 @@
       ]
     }
   },
+  "massively": {
+    "phrases": [
+      {
+        "text": "massively parallel",
+        "meanings": [
+          "巨大的并行"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ssive-ly",
+      "uk": "ˈmæ-sɪv-li",
+      "us": "ˈmæ-sɪv-li"
+    }
+  },
   "mast": {
     "wordForms": [
       {
@@ -12259,6 +14531,13 @@
           ]
         }
       ]
+    }
+  },
+  "mastaba": {
+    "syllables": {
+      "spelling": "mastaba",
+      "uk": "ˈmæstəbə",
+      "us": "ˈmæstəbə"
     }
   },
   "master": {
@@ -12418,6 +14697,60 @@
           ]
         }
       ]
+    }
+  },
+  "masterful": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "masterfully"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ster-ful",
+      "uk": "ˈmɑː-stə-f(ə)l",
+      "us": "ˈmæ-stər-f(ə)l"
+    }
+  },
+  "mastermind": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "masterminding"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "masterminds"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "masterminded"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "masterminded"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "masterminds"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-ster-mind",
+      "uk": "ˈmɑː-stə-maɪnd",
+      "us": "ˈmæ-stər-maɪnd"
     }
   },
   "masterpiece": {
@@ -12588,6 +14921,20 @@
       ]
     }
   },
+  "mastodon": {
+    "syllables": {
+      "spelling": "ma-sto-don",
+      "uk": "ˈmæ-stə-dɒn",
+      "us": "ˈmæ-stə-ˌdɑːn"
+    }
+  },
+  "mastodons": {
+    "syllables": {
+      "spelling": "mastodons",
+      "uk": "ˈmæstədɒnz",
+      "us": "ˈmæstədɑːnz"
+    }
+  },
   "mat": {
     "wordForms": [
       {
@@ -12702,6 +15049,13 @@
           ]
         }
       ]
+    }
+  },
+  "matador": {
+    "syllables": {
+      "spelling": "ma-ta-dor",
+      "uk": "ˈmæ-tə-dɔː(r)",
+      "us": "ˈmæ-tə-dɔːr"
     }
   },
   "match": {
@@ -12851,6 +15205,46 @@
       "spelling": "match-box",
       "uk": "ˈmætʃ-bɒks",
       "us": "ˈmætʃ-bɑːks"
+    }
+  },
+  "matches": {
+    "syllables": {
+      "spelling": "ma-tches",
+      "uk": "ˈmæ-tʃɪz",
+      "us": "ˈmæ-tʃɪz"
+    }
+  },
+  "matching": {
+    "syllables": {
+      "spelling": "match-ing",
+      "uk": "ˈmætʃ-ɪŋ",
+      "us": "ˈmætʃ-ɪŋ"
+    }
+  },
+  "matchless": {
+    "syllables": {
+      "spelling": "match-less",
+      "uk": "ˈmætʃ-ləs",
+      "us": "ˈmætʃ-ləs"
+    }
+  },
+  "matchmaker": {
+    "syllables": {
+      "spelling": "match-ma-ker",
+      "uk": "ˈmætʃ-meɪ-kə(r)",
+      "us": "ˈmætʃ-meɪ-kər"
+    }
+  },
+  "matchstick": {
+    "syllables": {
+      "spelling": "match-stick",
+      "uk": "ˈmætʃ-stɪk",
+      "us": "ˈmætʃ-stɪk"
+    }
+  },
+  "matchup": {
+    "syllables": {
+      "spelling": "matchup"
     }
   },
   "mate": {
@@ -13213,9 +15607,38 @@
       ]
     }
   },
+  "materialistic": {
+    "syllables": {
+      "spelling": "ma-te-ria-lis-tic",
+      "uk": "mə-ˌtɪə-riə-ˈlɪs-tɪk",
+      "us": "mə-ˌtɪ-riə-ˈlɪs-tɪk"
+    }
+  },
   "materialize": {
     "pronunciation": {
       "wordAudio": "word/materialize.mp3"
+    }
+  },
+  "materially": {
+    "syllables": {
+      "spelling": "ma-te-ria-lly",
+      "uk": "mə-ˈtɪə-riə-li",
+      "us": "mə-ˈtɪ-riə-li"
+    }
+  },
+  "materials": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "material"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-te-rials",
+      "uk": "mə-ˈtɪə-rɪəlz",
+      "us": "mə-ˈtɪə-rɪəlz"
     }
   },
   "maternal": {
@@ -13427,6 +15850,13 @@
           ]
         }
       ]
+    }
+  },
+  "mates": {
+    "syllables": {
+      "spelling": "mates",
+      "uk": "meɪts",
+      "us": "meɪts"
     }
   },
   "math": {
@@ -13673,6 +16103,28 @@
       ]
     }
   },
+  "mathematician": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mathematicians"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-the-ma-ti-cian",
+      "uk": "ˌmæ-θə-mə-ˈtɪ-ʃ(ə)n",
+      "us": "ˌmæ-θə-mə-ˈtɪ-ʃ(ə)n"
+    }
+  },
+  "mathematicians": {
+    "syllables": {
+      "spelling": "ma-the-ma-ti-cians",
+      "uk": "ˌmæ-θə-mə-ˈtɪ-ʃənz",
+      "us": "ˌmæ-θə-mə-ˈtɪ-ʃənz"
+    }
+  },
   "mathematics": {
     "wordForms": [
       {
@@ -13913,6 +16365,66 @@
       ]
     }
   },
+  "matilda": {
+    "syllables": {
+      "spelling": "Matilda",
+      "uk": "məˈtɪldə",
+      "us": "məˈtɪldə"
+    }
+  },
+  "matisse": {
+    "syllables": {
+      "spelling": "Ma-tisse",
+      "uk": "mə-ˈtiːs",
+      "us": "mə-ˈtiːs"
+    }
+  },
+  "matriarch": {
+    "syllables": {
+      "spelling": "ma-tri-arch",
+      "uk": "ˈmeɪ-tri-ɑːk",
+      "us": "ˈmeɪ-tri-ɑːrk"
+    }
+  },
+  "matriculate": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "matriculating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "matriculates"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "matriculated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "matriculated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "matriculation"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-tri-cu-late",
+      "uk": "mə-ˈtrɪ-kju-leɪt",
+      "us": "mə-ˈtrɪ-kju-leɪt"
+    }
+  },
   "matrimony": {
     "pronunciation": {
       "wordAudio": "word/matrimony.mp3"
@@ -13921,6 +16433,35 @@
   "matrix": {
     "pronunciation": {
       "wordAudio": "word/matrix.mp3"
+    }
+  },
+  "matron": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "matrons"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "ma-tron",
+      "uk": "ˈmeɪ-trən",
+      "us": "ˈmeɪ-trən"
+    }
+  },
+  "matryoshka": {
+    "syllables": {
+      "spelling": "matryoshka",
+      "uk": "ˌmætriˈɒʃkə",
+      "us": "ˌmætriˈɑːʃkə"
+    }
+  },
+  "matte": {
+    "syllables": {
+      "spelling": "matte",
+      "uk": "mæt",
+      "us": "mæt"
     }
   },
   "matter": {
@@ -14082,6 +16623,20 @@
       ]
     }
   },
+  "matter-of-fact": {
+    "syllables": {
+      "spelling": "mat-ter-of-fact",
+      "uk": "ˌmæ-tər-əv-ˈfækt",
+      "us": "ˌmæ-tər-əv-ˈfækt"
+    }
+  },
+  "matterhorn": {
+    "syllables": {
+      "spelling": "Ma-tter-horn",
+      "uk": "ˈmæ-tɜː-ˌhɔːn",
+      "us": "ˈmæ-tɜːr-ˌhɔːrn"
+    }
+  },
   "mattress": {
     "wordForms": [
       {
@@ -14175,6 +16730,20 @@
           ]
         }
       ]
+    }
+  },
+  "mattresses": {
+    "syllables": {
+      "spelling": "ma-ttre-sses",
+      "uk": "ˈmæ-trə-sɪz",
+      "us": "ˈmæ-trə-sɪz"
+    }
+  },
+  "maturation": {
+    "syllables": {
+      "spelling": "ma-tu-ra-tion",
+      "uk": "ˌmæ-tʃu-ˈreɪ-ʃ(ə)n",
+      "us": "ˌmæ-tʃu-ˈreɪ-ʃ(ə)n"
     }
   },
   "mature": {
@@ -14435,6 +17004,64 @@
       ]
     }
   },
+  "mauchly": {
+    "syllables": {
+      "spelling": "Mauchly",
+      "uk": "ˈmɒtʃli",
+      "us": "ˈmɔːtʃli"
+    }
+  },
+  "maudlin": {
+    "syllables": {
+      "spelling": "maud-lin",
+      "uk": "ˈmɔːd-lɪn",
+      "us": "ˈmɔːd-lɪn"
+    }
+  },
+  "mauritania": {
+    "syllables": {
+      "spelling": "Mauritania",
+      "uk": "ˌmɒrɪˈteɪniə",
+      "us": "ˌmɔːrɪˈteɪniə"
+    }
+  },
+  "mauritius": {
+    "syllables": {
+      "spelling": "Mau-ri-tius",
+      "uk": "mə-ˈrɪ-ʃəs",
+      "us": "mɔː-ˈrɪ-ʃəs"
+    }
+  },
+  "mausoleum": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mausoleums"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mau-so-le-um",
+      "uk": "ˌmɔː-zə-ˈliː-əm",
+      "us": "ˌmɔː-zə-ˈliː-əm"
+    }
+  },
+  "mauve": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mauves"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mauve",
+      "uk": "məʊv",
+      "us": "moʊv"
+    }
+  },
   "maverick": {
     "wordForms": [
       {
@@ -14514,6 +17141,33 @@
       ]
     }
   },
+  "max": {
+    "phrases": [
+      {
+        "text": "Glycine max",
+        "meanings": [
+          "橹豆，大豆"
+        ]
+      },
+      {
+        "text": "Max Payne",
+        "meanings": [
+          "《英雄本色》（游戏名称）"
+        ]
+      },
+      {
+        "text": "max out",
+        "meanings": [
+          "达到极限；（钱）花光；（信用卡）刷爆；得最高分；累惨了"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "max",
+      "uk": "mæks",
+      "us": "mæks"
+    }
+  },
   "maxim": {
     "wordForms": [
       {
@@ -14568,6 +17222,20 @@
           ]
         }
       ]
+    }
+  },
+  "maximal": {
+    "syllables": {
+      "spelling": "maxi-mal",
+      "uk": "ˈmæksɪ-m(ə)l",
+      "us": "ˈmæksɪ-m(ə)l"
+    }
+  },
+  "maximise": {
+    "syllables": {
+      "spelling": "maxi-mise",
+      "uk": "ˈmæksɪ-maɪz",
+      "us": "ˈmæksɪ-maɪz"
     }
   },
   "maximize": {
@@ -14829,6 +17497,13 @@
       ]
     }
   },
+  "maxwell": {
+    "syllables": {
+      "spelling": "Maxwell",
+      "uk": "mackswl",
+      "us": "mackswl"
+    }
+  },
   "may": {
     "wordForms": [
       {
@@ -15005,6 +17680,41 @@
       ]
     }
   },
+  "mayella": {
+    "syllables": {
+      "spelling": "Mayella",
+      "uk": "meɪˈjelə",
+      "us": "meɪˈjeɪlə"
+    }
+  },
+  "mayfair": {
+    "syllables": {
+      "spelling": "May-fair",
+      "uk": "ˈmeɪ-feə(r)",
+      "us": "ˈmeɪ-fer"
+    }
+  },
+  "mayflower": {
+    "syllables": {
+      "spelling": "May-flower",
+      "uk": "ˈmeɪ-flaʊər",
+      "us": "ˈmeɪ-flaʊər"
+    }
+  },
+  "mayhem": {
+    "syllables": {
+      "spelling": "may-hem",
+      "uk": "ˈmeɪ-hem",
+      "us": "ˈmeɪ-hem"
+    }
+  },
+  "mayonnaise": {
+    "syllables": {
+      "spelling": "may-o-nnaise",
+      "uk": "ˌmeɪ-ə-ˈneɪz",
+      "us": "ˈmeɪ-ə-neɪz"
+    }
+  },
   "mayor": {
     "wordForms": [
       {
@@ -15077,6 +17787,87 @@
           ]
         }
       ]
+    }
+  },
+  "mayoral": {
+    "syllables": {
+      "spelling": "mayoral",
+      "uk": "ˈmeɪərəl",
+      "us": "ˈmeɪərəl"
+    }
+  },
+  "mayoress": {
+    "syllables": {
+      "spelling": "may-o-ress",
+      "uk": "me-ə-ˈres",
+      "us": "ˈmeɪ-ə-rəs"
+    }
+  },
+  "maze": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mazing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mazes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mazed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mazed"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "mazes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "maze",
+      "uk": "meɪz",
+      "us": "meɪz"
+    }
+  },
+  "mc": {
+    "syllables": {
+      "spelling": "M-C",
+      "uk": "ˌem-ˈsiː",
+      "us": "ˌem-ˈsiː"
+    }
+  },
+  "mc-ing": {
+    "syllables": {
+      "spelling": "MC-ing",
+      "uk": "ˌem-ˈsiː-ɪŋ",
+      "us": "ˌem-ˈsiː-ɪŋ"
+    }
+  },
+  "mcdonald's": {
+    "syllables": {
+      "spelling": "McDonald's",
+      "uk": "məkˈdɒn(ə)lz",
+      "us": "məkˈdɑːn(ə)lz"
+    }
+  },
+  "md": {
+    "syllables": {
+      "spelling": "M-D",
+      "uk": "ˌem-ˈdiː",
+      "us": "ˌem-ˈdiː"
     }
   },
   "me": {
@@ -15359,6 +18150,21 @@
       ]
     }
   },
+  "mealtime": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mealtimes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "meal-time",
+      "uk": "ˈmiːl-taɪm",
+      "us": "ˈmiːl-taɪm"
+    }
+  },
   "mean": {
     "wordForms": [
       {
@@ -15480,6 +18286,45 @@
           ]
         }
       ]
+    }
+  },
+  "meander": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "meandering"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "meanders"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "meandered"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "meandered"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "meanders"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-an-der",
+      "uk": "mi-ˈæn-də(r)",
+      "us": "mi-ˈæn-dər"
     }
   },
   "meaning": {
@@ -15671,6 +18516,28 @@
       "us": "ˈmiː-nɪŋ-f(ə)l"
     }
   },
+  "meaningfully": {
+    "syllables": {
+      "spelling": "mea-ning-fully",
+      "uk": "ˈmiː-nɪŋ-fəli",
+      "us": "ˈmiː-nɪŋ-fəli"
+    }
+  },
+  "meaningless": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "meaninglessly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mea-ning-less",
+      "uk": "ˈmiː-nɪŋ-ləs",
+      "us": "ˈmiː-nɪŋ-ləs"
+    }
+  },
   "means": {
     "phrases": [
       {
@@ -15785,6 +18652,27 @@
           ]
         }
       ]
+    }
+  },
+  "meant": {
+    "phrases": [
+      {
+        "text": "meant to be",
+        "meanings": [
+          "命中注定"
+        ]
+      },
+      {
+        "text": "meant well",
+        "meanings": [
+          "用意善良；本意是好的"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "meant",
+      "uk": "ment",
+      "us": "ment"
     }
   },
   "meantime": {
@@ -15930,6 +18818,40 @@
           ]
         }
       ]
+    }
+  },
+  "measles": {
+    "phrases": [
+      {
+        "text": "measles vaccine",
+        "meanings": [
+          "[免疫学]麻疹疫苗；麻疹"
+        ]
+      },
+      {
+        "text": "measles virus",
+        "meanings": [
+          "[医]麻疹病毒"
+        ]
+      },
+      {
+        "text": "German measles",
+        "meanings": [
+          "[医]风疹（又称德国麻疹）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mea-sles",
+      "uk": "ˈmiː-z(ə)lz",
+      "us": "ˈmiː-z(ə)lz"
+    }
+  },
+  "meast": {
+    "syllables": {
+      "spelling": "meast",
+      "uk": "meəst",
+      "us": "merst"
     }
   },
   "measurable": {
@@ -16341,6 +19263,13 @@
       ]
     }
   },
+  "measures": {
+    "syllables": {
+      "spelling": "mea-sures",
+      "uk": "ˈme-ʒəz",
+      "us": "ˈme-ʒərz"
+    }
+  },
   "meat": {
     "wordForms": [
       {
@@ -16456,6 +19385,49 @@
           ]
         }
       ]
+    }
+  },
+  "meat-eater": {
+    "syllables": {
+      "spelling": "meat-eater",
+      "uk": "ˈmiːt-ˌiːtə(r)",
+      "us": "ˈmiːt-ˌiːtər"
+    }
+  },
+  "meat-eating": {
+    "syllables": {
+      "spelling": "meat-eating",
+      "uk": "ˈmiːt-ˈiːtɪŋ",
+      "us": "ˈmiːt-ˈiːtɪŋ"
+    }
+  },
+  "meatball": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "meatballs"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "meat-ball",
+      "uk": "ˈmiːt-bɔːl",
+      "us": "ˈmiːt-bɔːl"
+    }
+  },
+  "meatballs": {
+    "syllables": {
+      "spelling": "meat-balls",
+      "uk": "ˈmiːt-bɔːlz",
+      "us": "ˈmiːt-bɔːlz"
+    }
+  },
+  "meatless": {
+    "syllables": {
+      "spelling": "meat-less",
+      "uk": "ˈmiːt-lɪs",
+      "us": "ˈmiːt-ləs"
     }
   },
   "mechanic": {
@@ -16825,6 +19797,13 @@
       ]
     }
   },
+  "mechanise": {
+    "syllables": {
+      "spelling": "me-cha-nise",
+      "uk": "ˈme-kə-naɪz",
+      "us": "ˈme-kə-naɪz"
+    }
+  },
   "mechanism": {
     "wordForms": [
       {
@@ -16979,6 +19958,52 @@
       ]
     }
   },
+  "mechanistic": {
+    "syllables": {
+      "spelling": "me-cha-ni-stic",
+      "uk": "ˌme-kə-ˈnɪ-stɪk",
+      "us": "ˌme-kə-ˈnɪ-stɪk"
+    }
+  },
+  "mechanize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mechanizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mechanizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mechanized"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mechanized"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "mechanization"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-cha-nize",
+      "uk": "ˈme-kə-naɪz",
+      "us": "ˈme-kə-naɪz"
+    }
+  },
   "medal": {
     "wordForms": [
       {
@@ -17111,6 +20136,40 @@
           ]
         }
       ]
+    }
+  },
+  "medalist": {
+    "phrases": [
+      {
+        "text": "gold medalist",
+        "meanings": [
+          "金牌获得者；冠军"
+        ]
+      },
+      {
+        "text": "silver medalist",
+        "meanings": [
+          "银牌获得者；亚军"
+        ]
+      },
+      {
+        "text": "bronze medalist",
+        "meanings": [
+          "第三名；铜牌获得者"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-da-list",
+      "uk": "ˈme-də-lɪst",
+      "us": "ˈme-də-lɪst"
+    }
+  },
+  "medallist": {
+    "syllables": {
+      "spelling": "me-da-llist",
+      "uk": "ˈme-də-lɪst",
+      "us": "ˈme-də-lɪst"
     }
   },
   "meddle": {
@@ -17288,6 +20347,13 @@
           ]
         }
       ]
+    }
+  },
+  "mediaeval": {
+    "syllables": {
+      "spelling": "me-di-aeval",
+      "uk": "ˌme-di-ˈiːv(ə)l",
+      "us": "ˌmiː-diː-ˈiːvəl"
     }
   },
   "median": {
@@ -17708,6 +20774,20 @@
       ]
     }
   },
+  "medicalize": {
+    "syllables": {
+      "spelling": "me-di-ca-lize",
+      "uk": "ˈme-dɪ-kə-laɪz",
+      "us": "ˈme-dɪ-kə-laɪz"
+    }
+  },
+  "medicare": {
+    "syllables": {
+      "spelling": "me-di-care",
+      "uk": "ˈme-dɪ-keə",
+      "us": "ˈme-dɪ-ker"
+    }
+  },
   "medication": {
     "wordForms": [
       {
@@ -18096,6 +21176,13 @@
           ]
         }
       ]
+    }
+  },
+  "mediocrity": {
+    "syllables": {
+      "spelling": "me-di-o-cri-ty",
+      "uk": "ˌmiː-di-ˈɒ-krə-ti",
+      "us": "ˌmiː-di-ˈɑː-krə-ti"
     }
   },
   "meditate": {
@@ -18566,9 +21653,59 @@
       ]
     }
   },
+  "medium-rare": {
+    "syllables": {
+      "spelling": "medium-rare",
+      "uk": "ˈmiːdiəm-ˈreər",
+      "us": "ˈmiːdiəm-ˈreər"
+    }
+  },
   "medium-sized": {
     "pronunciation": {
       "wordAudio": "word/medium-sized.mp3"
+    }
+  },
+  "medley": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "medleys"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "individual medley",
+        "meanings": [
+          "个人混合泳，个人混和式"
+        ]
+      },
+      {
+        "text": "medley relay",
+        "meanings": [
+          "混合泳；混合泳接力"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "med-ley",
+      "uk": "ˈmed-li",
+      "us": "ˈmed-li"
+    }
+  },
+  "medusa": {
+    "syllables": {
+      "spelling": "Me-du-sa",
+      "uk": "mɪ-ˈdjuː-zə",
+      "us": "mə-ˈdjuː-sə"
+    }
+  },
+  "medusas": {
+    "syllables": {
+      "spelling": "medusas",
+      "uk": "mɪˈdjuːzəz",
+      "us": "məˈduːzəz"
     }
   },
   "meek": {
@@ -18630,6 +21767,48 @@
           ]
         }
       ]
+    }
+  },
+  "meekly": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "meekness"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "meek"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "meek-ly",
+      "uk": "ˈmiːk-li",
+      "us": "ˈmiːk-li"
+    }
+  },
+  "meera": {
+    "syllables": {
+      "spelling": "Mee-ra",
+      "uk": "ˈmɪə-rə",
+      "us": "ˈmɪ-rə"
+    }
+  },
+  "meerkat": {
+    "syllables": {
+      "spelling": "meerkat",
+      "uk": "ˈmɪəkæt",
+      "us": "ˈmɪrkæt"
+    }
+  },
+  "mees": {
+    "syllables": {
+      "spelling": "mees",
+      "uk": "miːz",
+      "us": "miːz"
     }
   },
   "meet": {
@@ -18909,10 +22088,147 @@
       ]
     }
   },
+  "meeting place": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "meeting places"
+        ]
+      }
+    ]
+  },
   "meeting room": {
     "pronunciation": {
       "wordAudio": "word/meeting room.mp3",
       "slowAudio": "split/meeting room.mp3"
+    }
+  },
+  "meetings": {
+    "syllables": {
+      "spelling": "mee-tings",
+      "uk": "ˈmiː-tɪŋz",
+      "us": "ˈmiː-tɪŋz"
+    }
+  },
+  "meg": {
+    "syllables": {
+      "spelling": "Meg",
+      "uk": "meg",
+      "us": "meg"
+    }
+  },
+  "megabats": {
+    "syllables": {
+      "spelling": "megabats",
+      "uk": "ˈmeɡəbæts",
+      "us": "ˈmeɡəbæts"
+    }
+  },
+  "megabit": {
+    "syllables": {
+      "spelling": "megabit",
+      "uk": "ˈmeɡəbɪt",
+      "us": "ˈmeɡəbɪt"
+    }
+  },
+  "megacity": {
+    "syllables": {
+      "spelling": "me-ga-ci-ty",
+      "uk": "ˈme-ɡə-sɪ-ti",
+      "us": "ˈme-ɡə-sɪ-ti"
+    }
+  },
+  "megacycle": {
+    "syllables": {
+      "spelling": "me-ga-cy-cle",
+      "uk": "ˈme-ɡə-ˌsaɪ-k(ə)l",
+      "us": "ˈme-ɡə-ˌsaɪ-kəl"
+    }
+  },
+  "megadrought": {
+    "syllables": {
+      "spelling": "me-ga-drought",
+      "uk": "ˈme-ɡə-draʊt",
+      "us": "ˈme-ɡə-draʊt"
+    }
+  },
+  "megalith": {
+    "syllables": {
+      "spelling": "me-ga-lith",
+      "uk": "ˈme-ɡə-lɪθ",
+      "us": "ˈme-ɡə-lɪθ"
+    }
+  },
+  "megaliths": {
+    "syllables": {
+      "spelling": "megaliths",
+      "uk": "'meɡə.lɪθ",
+      "us": "ˈmeɡəˌlɪθ"
+    }
+  },
+  "meganeura": {
+    "syllables": {
+      "spelling": "Meganeura",
+      "uk": "ˌmeɡəˈnjʊərə",
+      "us": "ˌmeɡəˈnʊrə"
+    }
+  },
+  "megastick": {
+    "syllables": {
+      "spelling": "megastick",
+      "uk": "ˈmeɡəstɪk",
+      "us": "ˈmeɡəstɪk"
+    }
+  },
+  "meghalaya": {
+    "syllables": {
+      "spelling": "Meghalaya",
+      "uk": "ˌmeɡəˈlɑːjə",
+      "us": "ˌmeɡəˈlɑːjə"
+    }
+  },
+  "meiosis": {
+    "syllables": {
+      "spelling": "meiosis",
+      "uk": "maɪˈəʊsɪs",
+      "us": "maɪˈoʊsɪs"
+    }
+  },
+  "mekong": {
+    "phrases": [
+      {
+        "text": "mekong river",
+        "meanings": [
+          "湄公河（东南亚最大河流发源于中国唐古拉山的东北）"
+        ]
+      },
+      {
+        "text": "mekong delta",
+        "meanings": [
+          "n. 湄公河三角洲；湄公河口（东南亚）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Me-kong",
+      "uk": "ˈmeɪ-ˈkɔŋ",
+      "us": "ˈmeɪ-ˈkɔːŋ"
+    }
+  },
+  "mel": {
+    "phrases": [
+      {
+        "text": "mel gibson",
+        "meanings": [
+          "梅尔·吉布森（好莱坞演员、制片人和导演）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mel",
+      "uk": "mel",
+      "us": "mel"
     }
   },
   "melancholy": {
@@ -18998,6 +22314,13 @@
       ]
     }
   },
+  "melatonin": {
+    "syllables": {
+      "spelling": "me-la-to-nin",
+      "uk": "ˌme-lə-ˈtəʊ-nɪn",
+      "us": "ˌme-lə-ˈtoʊ-nɪn"
+    }
+  },
   "melbourne": {
     "phrases": [
       {
@@ -19011,6 +22334,34 @@
       "spelling": "Mel-bourne",
       "uk": "ˈmel-bən",
       "us": "ˈmel-bərn"
+    }
+  },
+  "melding": {
+    "syllables": {
+      "spelling": "mel-ding",
+      "uk": "ˈmel-dɪŋ",
+      "us": "ˈmel-dɪŋ"
+    }
+  },
+  "melissa": {
+    "syllables": {
+      "spelling": "Melissa",
+      "uk": "məˈlɪsə",
+      "us": "məˈlɪsə"
+    }
+  },
+  "melksham": {
+    "syllables": {
+      "spelling": "Melksham",
+      "uk": "ˈmelkʃəm",
+      "us": "ˈmelkʃæm"
+    }
+  },
+  "mellifluous": {
+    "syllables": {
+      "spelling": "me-lli-flu-ous",
+      "uk": "me-ˈlɪ-flu-əs",
+      "us": "me-ˈlɪ-flu-əs"
     }
   },
   "mellow": {
@@ -19098,9 +22449,38 @@
       ]
     }
   },
+  "melodic": {
+    "syllables": {
+      "spelling": "me-lo-dic",
+      "uk": "mə-ˈlɒ-dɪk",
+      "us": "mə-ˈlɑː-dɪk"
+    }
+  },
+  "melodie": {
+    "syllables": {
+      "spelling": "me-lo-die",
+      "uk": "meɪ-lɒ-ˈdiː",
+      "us": "meɪ-lɒ-ˈdiː"
+    }
+  },
   "melodious": {
     "pronunciation": {
       "wordAudio": "word/melodious.mp3"
+    }
+  },
+  "melodramatic": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "melodramatically"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-lo-dra-ma-tic",
+      "uk": "ˌme-lə-drə-ˈmæ-tɪk",
+      "us": "ˌme-lə-drə-ˈmæ-tɪk"
     }
   },
   "melody": {
@@ -19419,6 +22799,41 @@
       ]
     }
   },
+  "melted": {
+    "syllables": {
+      "spelling": "melt-ed",
+      "uk": "ˈmelt-ɪd",
+      "us": "ˈmelt-ɪd"
+    }
+  },
+  "melting": {
+    "phrases": [
+      {
+        "text": "melting point",
+        "meanings": [
+          "熔点"
+        ]
+      },
+      {
+        "text": "melting pot",
+        "meanings": [
+          "熔炉（亦指不同民族、思想等融合的地方）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mel-ting",
+      "uk": "ˈmel-tɪŋ",
+      "us": "ˈmel-tɪŋ"
+    }
+  },
+  "melting-pot": {
+    "syllables": {
+      "spelling": "melting-pot",
+      "uk": "ˈmeltɪŋ pɒt",
+      "us": "ˈmeltɪŋ pɑːt"
+    }
+  },
   "member": {
     "wordForms": [
       {
@@ -19558,6 +22973,13 @@
           ]
         }
       ]
+    }
+  },
+  "members": {
+    "syllables": {
+      "spelling": "mem-bers",
+      "uk": "ˈmem-bəz",
+      "us": "ˈmem-bərz"
     }
   },
   "membership": {
@@ -20123,6 +23545,35 @@
       ]
     }
   },
+  "memorisation": {
+    "syllables": {
+      "spelling": "me-mo-ri-sa-tion",
+      "uk": "ˌme-mə-ri-ˈzeɪ-ʃən",
+      "us": "ˌme-mə-ri-ˈzeɪ-ʃən"
+    }
+  },
+  "memorise": {
+    "syllables": {
+      "spelling": "me-mo-rise",
+      "uk": "ˈme-mə-raɪz",
+      "us": "ˈme-mə-raɪz"
+    }
+  },
+  "memorization": {
+    "phrases": [
+      {
+        "text": "rote memorization",
+        "meanings": [
+          "死记硬背；机械背诵"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-mo-ri-za-tion",
+      "uk": "ˌme-mə-raɪ-ˈzeɪ-ʃən",
+      "us": "me-mə-rə-ˈzeɪ-ʃən"
+    }
+  },
   "memorize": {
     "wordForms": [
       {
@@ -20365,11 +23816,39 @@
       ]
     }
   },
+  "memory-chip": {
+    "syllables": {
+      "spelling": "memory-chip",
+      "uk": "ˈmemərɪtʃɪp",
+      "us": "ˈmemərɪtʃɪp"
+    }
+  },
   "memphis": {
     "syllables": {
       "spelling": "Mem-phis",
       "uk": "ˈmem-fɪs",
       "us": "ˈmem-fɪs"
+    }
+  },
+  "men": {
+    "phrases": [
+      {
+        "text": "Three Wise Men",
+        "meanings": [
+          "三圣人；东方三博士；东方三贤士"
+        ]
+      },
+      {
+        "text": "All Men Are Mortal",
+        "meanings": [
+          "《前世今生》（电影名称）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "men",
+      "uk": "men",
+      "us": "men"
     }
   },
   "menace": {
@@ -20451,6 +23930,13 @@
       ]
     }
   },
+  "mencius": {
+    "syllables": {
+      "spelling": "Men-cius",
+      "uk": "men-ʃɪəs",
+      "us": "men-ʃɪrs"
+    }
+  },
   "mend": {
     "wordForms": [
       {
@@ -20530,6 +24016,50 @@
           ]
         }
       ]
+    }
+  },
+  "mendacious": {
+    "syllables": {
+      "spelling": "men-da-cious",
+      "uk": "men-ˈdeɪ-ʃəs",
+      "us": "men-ˈdeɪ-ʃəs"
+    }
+  },
+  "mendacity": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mendacities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "men-da-ci-ty",
+      "uk": "men-ˈdæ-sə-ti",
+      "us": "men-ˈdæ-sə-ti"
+    }
+  },
+  "menial": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "menials"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-nial",
+      "uk": "ˈmiː-niəl",
+      "us": "ˈmiː-niəl"
+    }
+  },
+  "menorah": {
+    "syllables": {
+      "spelling": "menorah",
+      "uk": "məˈnɔːrə",
+      "us": "məˈnɔːrə"
     }
   },
   "mental": {
@@ -20663,6 +24193,29 @@
           ]
         }
       ]
+    }
+  },
+  "mentality": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mentalities"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "negative mentality",
+        "meanings": [
+          "逆反心理；消极心态"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "men-ta-li-ty",
+      "uk": "men-ˈtæ-lə-ti",
+      "us": "men-ˈtæ-lə-ti"
     }
   },
   "mentally": {
@@ -21104,6 +24657,68 @@
       ]
     }
   },
+  "meow": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "meowing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "meows"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "meowed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "meowed"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-ow",
+      "uk": "mi-ˈaʊ",
+      "us": "mi-ˈaʊ"
+    }
+  },
+  "meowing": {
+    "syllables": {
+      "spelling": "meowing",
+      "uk": "miˈaʊɪŋ",
+      "us": "miˈaʊɪŋ"
+    }
+  },
+  "mercedes": {
+    "phrases": [
+      {
+        "text": "Mercedes-Benz",
+        "meanings": [
+          "梅赛德斯-奔驰（德国汽车品牌）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mercedes",
+      "uk": "məˈsɪdiːz",
+      "us": "mərˈsɪdiz"
+    }
+  },
+  "mercenaries": {
+    "syllables": {
+      "spelling": "mercenaries",
+      "uk": "ˈmɜːsənəriz",
+      "us": "ˈmɜːrsəneriz"
+    }
+  },
   "mercenary": {
     "wordForms": [
       {
@@ -21285,6 +24900,44 @@
       ]
     }
   },
+  "merchandiser": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "merchandisers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "senior merchandiser",
+        "meanings": [
+          "高级业务跟单"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "merchandiser",
+      "uk": "ˈmɜː-tʃən-ˌdaɪ-zə(r)",
+      "us": "ˈmɜːr-tʃən-ˌdaɪ-zər"
+    }
+  },
+  "merchandising": {
+    "phrases": [
+      {
+        "text": "visual merchandising",
+        "meanings": [
+          "视觉营销"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mer-chan-di-sing",
+      "uk": "ˈmɜː-tʃən-daɪ-zɪŋ",
+      "us": "ˈmɜːr-tʃən-daɪ-zɪŋ"
+    }
+  },
   "merchant": {
     "wordForms": [
       {
@@ -21460,6 +25113,35 @@
           "audio": "phonemes/121.mp3"
         }
       ]
+    }
+  },
+  "merciless": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "mercilessly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mer-ci-less",
+      "uk": "ˈmɜː-sɪ-ləs",
+      "us": "ˈmɜːr-sɪ-ləs"
+    }
+  },
+  "mercilessly": {
+    "syllables": {
+      "spelling": "mer-ci-less-ly",
+      "uk": "ˈmɜː-sɪ-lɪs-li",
+      "us": "ˈmɜːr-sɪ-lɪs-li"
+    }
+  },
+  "mercurial": {
+    "syllables": {
+      "spelling": "mer-cu-rial",
+      "uk": "mɜː-ˈkjʊə-riəl",
+      "us": "mɜːr-ˈkjʊ-riəl"
     }
   },
   "mercury": {
@@ -21892,6 +25574,66 @@
       ]
     }
   },
+  "merger": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mergers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "merger and acquisition",
+        "meanings": [
+          "收购兼并；兼并与收购"
+        ]
+      },
+      {
+        "text": "acquisition and merger",
+        "meanings": [
+          "兼并"
+        ]
+      },
+      {
+        "text": "reverse merger",
+        "meanings": [
+          "反向合并"
+        ]
+      },
+      {
+        "text": "horizontal merger",
+        "meanings": [
+          "横向兼并；同业合并"
+        ]
+      },
+      {
+        "text": "merger agreement",
+        "meanings": [
+          "合并协议"
+        ]
+      },
+      {
+        "text": "business merger",
+        "meanings": [
+          "企业合并，企业并购"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mer-ger",
+      "uk": "ˈmɜː-dʒə(r)",
+      "us": "ˈmɜːr-dʒər"
+    }
+  },
+  "meri": {
+    "syllables": {
+      "spelling": "Meri",
+      "uk": "merɪ",
+      "us": "merɪ"
+    }
+  },
   "merit": {
     "wordForms": [
       {
@@ -22008,6 +25750,20 @@
       ]
     }
   },
+  "meritorious": {
+    "syllables": {
+      "spelling": "me-ri-to-rious",
+      "uk": "ˌme-rɪ-ˈtɔː-riəs",
+      "us": "ˌme-rɪ-ˈtɔː-riəs"
+    }
+  },
+  "merlin": {
+    "syllables": {
+      "spelling": "Mer-lin",
+      "uk": "ˈmɜː-lɪn",
+      "us": "ˈmɜːr-lɪn"
+    }
+  },
   "mermaid": {
     "wordForms": [
       {
@@ -22082,6 +25838,13 @@
           ]
         }
       ]
+    }
+  },
+  "merrily": {
+    "syllables": {
+      "spelling": "me-rri-ly",
+      "uk": "ˈme-rə-li",
+      "us": "ˈme-rə-li"
     }
   },
   "merry": {
@@ -22162,6 +25925,20 @@
           ]
         }
       ]
+    }
+  },
+  "merry-go-round": {
+    "syllables": {
+      "spelling": "merry-go-round",
+      "uk": "ˈmeri-ɡəʊ-raʊnd",
+      "us": "ˈmeri-ɡoʊ-raʊnd"
+    }
+  },
+  "merzouga": {
+    "syllables": {
+      "spelling": "Merzouga",
+      "uk": "mərˈzuːɡə",
+      "us": "mərˈzuːɡə"
     }
   },
   "mesh": {
@@ -22297,6 +26074,66 @@
           ]
         }
       ]
+    }
+  },
+  "mesmerize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mesmerizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mesmerizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mesmerized"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mesmerized"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "mesmerizing"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mes-me-rize",
+      "uk": "ˈmez-mə-raɪz",
+      "us": "ˈmez-mə-raɪz"
+    }
+  },
+  "mesoamerica": {
+    "syllables": {
+      "spelling": "Mesoamerica",
+      "uk": "ˌmesəʊəˈmerɪkə",
+      "us": "ˌmesoʊəˈmerɪkə"
+    }
+  },
+  "mesopotamia": {
+    "syllables": {
+      "spelling": "Mesopotamia",
+      "uk": "ˌmesəpəˈteɪmiə",
+      "us": "ˌmesəpəˈteɪmiə"
+    }
+  },
+  "mesquite": {
+    "syllables": {
+      "spelling": "mesquite",
+      "uk": "meˈskiːt",
+      "us": "meˈskiːt"
     }
   },
   "mess": {
@@ -22600,6 +26437,13 @@
       ]
     }
   },
+  "messages": {
+    "syllables": {
+      "spelling": "me-ssa-ges",
+      "uk": "ˈme-sɪ-dʒɪz",
+      "us": "ˈme-sɪ-dʒɪz"
+    }
+  },
   "messenger": {
     "wordForms": [
       {
@@ -22706,6 +26550,13 @@
       ]
     }
   },
+  "messi": {
+    "syllables": {
+      "spelling": "Me-ssi",
+      "uk": "me-si",
+      "us": "me-si"
+    }
+  },
   "messy": {
     "wordForms": [
       {
@@ -22770,6 +26621,20 @@
           ]
         }
       ]
+    }
+  },
+  "mestizos": {
+    "syllables": {
+      "spelling": "mestizos",
+      "uk": "mes'ti:zouz",
+      "us": "mes'ti:zouz"
+    }
+  },
+  "met": {
+    "syllables": {
+      "spelling": "met",
+      "uk": "met",
+      "us": "met"
     }
   },
   "metabolic": {
@@ -23521,6 +27386,39 @@
       ]
     }
   },
+  "metamorphose": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "metamorphosing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "metamorphoses"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "metamorphosed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "metamorphosed"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-ta-mor-phose",
+      "uk": "ˌme-tə-ˈmɔː-fəʊz",
+      "us": "ˌme-tə-ˈmɔːr-foʊz"
+    }
+  },
   "metaphor": {
     "wordForms": [
       {
@@ -23598,6 +27496,43 @@
           ]
         }
       ]
+    }
+  },
+  "metaphorical": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "metaphorically"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-ta-pho-ri-cal",
+      "uk": "ˌme-tə-ˈfɒ-rɪ-k(ə)l",
+      "us": "ˌme-tə-ˈfɔː-rɪ-k(ə)l"
+    }
+  },
+  "metaphorically": {
+    "syllables": {
+      "spelling": "me-ta-pho-ri-cally",
+      "uk": "ˌme-tə-ˈfɒ-rɪ-kli",
+      "us": "ˌme-tə-ˈfɔː-rɪ-kli"
+    }
+  },
+  "metaphysical": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "metaphysics"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-ta-phy-si-cal",
+      "uk": "ˌme-tə-ˈfɪ-zɪ-k(ə)l",
+      "us": "ˌme-tə-ˈfɪ-zɪ-k(ə)l"
     }
   },
   "metaphysics": {
@@ -23759,6 +27694,35 @@
           ]
         }
       ]
+    }
+  },
+  "meteorite": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "meteorites"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-teo-rite",
+      "uk": "ˈmiː-tiə-raɪt",
+      "us": "ˈmiː-tiə-raɪt"
+    }
+  },
+  "meteoroids": {
+    "syllables": {
+      "spelling": "meteoroids",
+      "uk": "ˈmiːtiərɔɪdz",
+      "us": "ˈmiːtiərɔɪdz"
+    }
+  },
+  "meteorological": {
+    "syllables": {
+      "spelling": "me-teo-ro-lo-gi-cal",
+      "uk": "ˌmiː-tiə-rə-ˈlɒ-dʒɪ-k(ə)l",
+      "us": "ˌmiː-tiə-rə-ˈlɑː-dʒɪ-k(ə)l"
     }
   },
   "meteorologist": {
@@ -24132,6 +28096,13 @@
       "us": "ˈme-θeɪn"
     }
   },
+  "methionine": {
+    "syllables": {
+      "spelling": "me-thio-nine",
+      "uk": "me-ˈθaɪə-niːn",
+      "us": "mə-ˈθaɪə-ˌniːn"
+    }
+  },
   "method": {
     "wordForms": [
       {
@@ -24271,6 +28242,21 @@
           ]
         }
       ]
+    }
+  },
+  "methodical": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "methodically"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-tho-di-cal",
+      "uk": "mə-ˈθɒ-dɪ-k(ə)l",
+      "us": "mə-ˈθɑː-dɪ-k(ə)l"
     }
   },
   "methodology": {
@@ -24413,6 +28399,28 @@
       ]
     }
   },
+  "methods": {
+    "syllables": {
+      "spelling": "me-thods",
+      "uk": "ˈme-θədz",
+      "us": "ˈme-θədz"
+    }
+  },
+  "methylated": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "methylate"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-thy-la-ted",
+      "uk": "ˈme-θɪ-leɪ-tɪd",
+      "us": "ˈme-θɪ-leɪ-tɪd"
+    }
+  },
   "meticulous": {
     "wordForms": [
       {
@@ -24477,6 +28485,13 @@
   "meticulously": {
     "pronunciation": {
       "wordAudio": "word/meticulously.mp3"
+    }
+  },
+  "metis": {
+    "syllables": {
+      "spelling": "Metis",
+      "uk": "meɪˈtiː",
+      "us": "meɪˈtiː"
     }
   },
   "metre": {
@@ -24720,6 +28735,21 @@
       ]
     }
   },
+  "metropolis": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "metropolises"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "me-tro-po-lis",
+      "uk": "mə-ˈtrɒ-pə-lɪs",
+      "us": "mə-ˈtrɑː-pə-lɪs"
+    }
+  },
   "metropolitan": {
     "wordForms": [
       {
@@ -24859,6 +28889,20 @@
           ]
         }
       ]
+    }
+  },
+  "mettle": {
+    "syllables": {
+      "spelling": "me-ttle",
+      "uk": "ˈme-t(ə)l",
+      "us": "ˈme-t(ə)l"
+    }
+  },
+  "mew": {
+    "syllables": {
+      "spelling": "mew",
+      "uk": "mjuː",
+      "us": "mjuː"
     }
   },
   "mexican": {
@@ -25040,6 +29084,74 @@
       ]
     }
   },
+  "mia": {
+    "syllables": {
+      "spelling": "Mia",
+      "uk": "ˈmiːə",
+      "us": "ˈmiːə"
+    }
+  },
+  "miami": {
+    "phrases": [
+      {
+        "text": "miami beach",
+        "meanings": [
+          "迈阿密海滩（位于美国佛罗里达州）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-ami",
+      "uk": "maɪ-ˈæmi",
+      "us": "maɪ-ˈæmi"
+    }
+  },
+  "miaow": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "miaowing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "miaows"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "miaowed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "miaowed"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "miaows"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "miaow",
+      "uk": "miˈaʊ",
+      "us": "miˈaʊ"
+    }
+  },
+  "mic": {
+    "syllables": {
+      "spelling": "mic",
+      "uk": "maɪk",
+      "us": "maɪk"
+    }
+  },
   "mice": {
     "phrases": [
       {
@@ -25149,11 +29261,89 @@
       ]
     }
   },
+  "michael": {
+    "phrases": [
+      {
+        "text": "Michael Jordan",
+        "meanings": [
+          "迈克尔·乔丹（美国篮球明星）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-chael",
+      "uk": "ˈmaɪ-k(ə)l",
+      "us": "ˈmaɪ-k(ə)l"
+    }
+  },
   "michelangelo": {
     "syllables": {
       "spelling": "Mi-chel-an-ge-lo",
       "uk": "ˌmaɪ-kəl-ˈæn-dʒɪ-ˌləʊ",
       "us": "ˌmaɪ-kəl-ˈæn-dʒɪ-ˌloʊ"
+    }
+  },
+  "michelle": {
+    "phrases": [
+      {
+        "text": "michelle yeoh",
+        "meanings": [
+          "杨紫琼"
+        ]
+      },
+      {
+        "text": "michelle bachelet",
+        "meanings": [
+          "米歇尔·巴奇莱特（智利总统）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-chelle",
+      "uk": "mɪ-ˈʃel",
+      "us": "mɪ-ˈʃel"
+    }
+  },
+  "michigan": {
+    "phrases": [
+      {
+        "text": "university of michigan",
+        "meanings": [
+          "密歇根大学"
+        ]
+      },
+      {
+        "text": "michigan state university",
+        "meanings": [
+          "密歇根州立大学"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-chi-gan",
+      "uk": "ˈmɪ-ʃɪ-ɡən",
+      "us": "ˈmɪ-ʃɪ-ɡən"
+    }
+  },
+  "micro-blogging": {
+    "syllables": {
+      "spelling": "mi-cro-blog-ging",
+      "uk": "ˈmaɪk-rəʊ-blɒ-ɡɪŋ",
+      "us": "ˈmaɪk-roʊ-blɑː-ɡɪŋ"
+    }
+  },
+  "micro-film": {
+    "syllables": {
+      "spelling": "micro-film",
+      "uk": "ˈmaɪkrəʊ fɪlm",
+      "us": "ˈmaɪkroʊ fɪlm"
+    }
+  },
+  "microbats": {
+    "syllables": {
+      "spelling": "microbats",
+      "uk": "ˈmaɪkrəʊbæts",
+      "us": "ˈmaɪkroʊbæts"
     }
   },
   "microbe": {
@@ -25228,6 +29418,41 @@
           ]
         }
       ]
+    }
+  },
+  "microbiologist": {
+    "syllables": {
+      "spelling": "mi-cro-bi-olo-gist",
+      "uk": "ˌmaɪ-krəʊ-baɪ-ˈɒlə-dʒɪst",
+      "us": "ˌmaɪ-kroʊ-baɪ-ˈɑːlə-dʒɪst"
+    }
+  },
+  "microbiome": {
+    "syllables": {
+      "spelling": "mi-cro-bi-ome",
+      "uk": "ˌmaɪ-krəʊ-ˈbaɪ-əʊm",
+      "us": "ˌmaɪ-kroʊ-ˈbaɪ-oʊm"
+    }
+  },
+  "microblogging": {
+    "syllables": {
+      "spelling": "mic-rob-lo-gging",
+      "uk": "ˈmaɪk-rəʊb-lɒ-ɡɪŋ",
+      "us": "ˈmaɪk-roʊb-lɑː-ɡɪŋ"
+    }
+  },
+  "microbot": {
+    "syllables": {
+      "spelling": "microbot",
+      "uk": "ˈmaɪkrəʊbɒt",
+      "us": "ˈmaɪkroʊbɑːt"
+    }
+  },
+  "microchip": {
+    "syllables": {
+      "spelling": "mi-cro-chip",
+      "uk": "ˈmaɪ-kroʊ-ˌtʃɪp",
+      "us": "ˈmaɪ-kroʊ-ˌtʃɪp"
     }
   },
   "microcomputer": {
@@ -25432,6 +29657,13 @@
       ]
     }
   },
+  "microfibre": {
+    "syllables": {
+      "spelling": "mi-cro-fibre",
+      "uk": "ˈmaɪ-krəʊ-faɪbə(r)",
+      "us": "ˈmaɪ-kroʊ-faɪbər"
+    }
+  },
   "microfilm": {
     "wordForms": [
       {
@@ -25516,6 +29748,42 @@
           ]
         }
       ]
+    }
+  },
+  "microgram": {
+    "syllables": {
+      "spelling": "mi-cro-gram",
+      "uk": "ˈmaɪ-krəʊ-ɡræm",
+      "us": "ˈmaɪ-kroʊ-ɡræm"
+    }
+  },
+  "microlight": {
+    "syllables": {
+      "spelling": "mi-cro-light",
+      "uk": "ˈmaɪ-krəʊ-laɪt",
+      "us": "ˈmaɪ-kroʊ-laɪt"
+    }
+  },
+  "microorganism": {
+    "phrases": [
+      {
+        "text": "pathogenic microorganism",
+        "meanings": [
+          "病原微生物；致病微生物"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-cro-orga-nism",
+      "uk": "ˌmaɪ-krəʊ-ˈɔːɡə-nɪzəm",
+      "us": "ˌmaɪ-kroʊ-ˈɔːrɡə-nɪzəm"
+    }
+  },
+  "microorganisms": {
+    "syllables": {
+      "spelling": "microorganisms",
+      "uk": "ˌmaɪkrəʊˈɔːɡənɪzəmz",
+      "us": "ˌmaɪkroʊˈɔːrɡənɪzəmz"
     }
   },
   "microphone": {
@@ -25617,6 +29885,20 @@
           ]
         }
       ]
+    }
+  },
+  "microplastic": {
+    "syllables": {
+      "spelling": "microplastic",
+      "uk": "ˈmaɪkrəʊplæstɪk",
+      "us": "ˈmaɪkroʊplæstɪk"
+    }
+  },
+  "microplastics": {
+    "syllables": {
+      "spelling": "microplastics",
+      "uk": "ˌmaɪkrəʊˈplæstɪks",
+      "us": "ˌmaɪkroʊˈplæstɪks"
     }
   },
   "microprocessor": {
@@ -25736,6 +30018,13 @@
           ]
         }
       ]
+    }
+  },
+  "microraptor": {
+    "syllables": {
+      "spelling": "Mi-cro-rap-tor",
+      "uk": "ˌmaɪ-krəʊ-ˈræp-tə",
+      "us": "ˌmaɪ-kroʊ-ˈræp-tər"
     }
   },
   "microscope": {
@@ -25978,6 +30267,78 @@
       ]
     }
   },
+  "microsecond": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "microseconds"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-cro-se-cond",
+      "uk": "ˈmaɪ-krəʊ-se-kənd",
+      "us": "ˈmaɪ-kroʊ-se-kənd"
+    }
+  },
+  "microsoft": {
+    "phrases": [
+      {
+        "text": "microsoft office",
+        "meanings": [
+          "微软办公软件"
+        ]
+      },
+      {
+        "text": "microsoft corp",
+        "meanings": [
+          "微软公司"
+        ]
+      },
+      {
+        "text": "microsoft windows",
+        "meanings": [
+          "微软视窗软件"
+        ]
+      },
+      {
+        "text": "microsoft word",
+        "meanings": [
+          "微软文字处理软件"
+        ]
+      },
+      {
+        "text": "microsoft research",
+        "meanings": [
+          "微软研究院"
+        ]
+      },
+      {
+        "text": "microsoft access",
+        "meanings": [
+          "微机数据库管理系统"
+        ]
+      },
+      {
+        "text": "microsoft outlook",
+        "meanings": [
+          "个人邮件及资讯管理软件"
+        ]
+      },
+      {
+        "text": "microsoft internet explorer",
+        "meanings": [
+          "用来游览Internet上web站的程式"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-cro-soft",
+      "uk": "ˈmaɪ-krə-sɒft",
+      "us": "ˈmaɪ-krə-sɔːft"
+    }
+  },
   "microwave": {
     "wordForms": [
       {
@@ -26144,10 +30505,81 @@
       ]
     }
   },
+  "mid": {
+    "syllables": {
+      "spelling": "mid",
+      "uk": "mɪd",
+      "us": "mɪd"
+    }
+  },
+  "mid-": {
+    "phrases": [
+      {
+        "text": "mid frequency",
+        "meanings": [
+          "中频"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mid-",
+      "uk": "mɪd",
+      "us": "mɪd"
+    }
+  },
+  "mid-autumn": {
+    "phrases": [
+      {
+        "text": "mid-autumn festival",
+        "meanings": [
+          "中秋节"
+        ]
+      },
+      {
+        "text": "mid-autumn day",
+        "meanings": [
+          "中秋节"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mid-au-tumn",
+      "uk": "ˈmɪd-ˈɔː-təm",
+      "us": "mɪd-ˈɔː-təm"
+    }
+  },
   "mid-autumn festival": {
     "pronunciation": {
       "wordAudio": "word/mid-autumn festival.mp3",
       "slowAudio": "split/mid-autumn festival.mp3"
+    }
+  },
+  "mid-summer": {
+    "syllables": {
+      "spelling": "mid-summer",
+      "uk": "ˌmɪdˈsʌmə r",
+      "us": "ˌmɪdˈsʌmər"
+    }
+  },
+  "midair": {
+    "syllables": {
+      "spelling": "midair",
+      "uk": "ˌmɪdˈeə r",
+      "us": "ˌmɪdˈer"
+    }
+  },
+  "midas": {
+    "syllables": {
+      "spelling": "Midas",
+      "uk": "ˈmaɪdəs",
+      "us": "ˈmaɪdəs"
+    }
+  },
+  "midautumn": {
+    "syllables": {
+      "spelling": "mi-dau-tumn",
+      "uk": "mɪ-ˈdɔː-təm",
+      "us": "mɪ-ˈdɔː-təm"
     }
   },
   "midday": {
@@ -26383,9 +30815,31 @@
       ]
     }
   },
+  "middle-class": {
+    "syllables": {
+      "spelling": "middle-class",
+      "uk": "ˌmɪ-d(ə)l-ˈklɑːs",
+      "us": "ˌmɪ-d(ə)l-ˈklæs"
+    }
+  },
   "middleman": {
     "pronunciation": {
       "wordAudio": "word/middleman.mp3"
+    }
+  },
+  "midlands": {
+    "wordForms": [
+      {
+        "kind": "adjective",
+        "values": [
+          "Midland"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mid-lands",
+      "uk": "ˈmɪd-ləndz",
+      "us": "ˈmɪd-ləndz"
     }
   },
   "midnight": {
@@ -26481,6 +30935,20 @@
       ]
     }
   },
+  "midori": {
+    "syllables": {
+      "spelling": "Mi-do-ri",
+      "uk": "mɪ-dɒ-ri",
+      "us": "mɪ-dɔː-ri"
+    }
+  },
+  "midpoint": {
+    "syllables": {
+      "spelling": "mid-point",
+      "uk": "ˈmɪd-pɔɪnt",
+      "us": "ˈmɪd-pɔɪnt"
+    }
+  },
   "midst": {
     "phrases": [
       {
@@ -26541,6 +31009,70 @@
           ]
         }
       ]
+    }
+  },
+  "midsummer": {
+    "phrases": [
+      {
+        "text": "a midsummer night's dream",
+        "meanings": [
+          "仲夏夜之梦（威廉·莎士比亚的喜剧作品）"
+        ]
+      },
+      {
+        "text": "midsummer day",
+        "meanings": [
+          "施洗约翰节（每年6月24日）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mid-su-mmer",
+      "uk": "ˌmɪd-ˈsʌ-mə(r)",
+      "us": "ˌmɪd-ˈsʌ-mər"
+    }
+  },
+  "midterm": {
+    "syllables": {
+      "spelling": "mid-term",
+      "uk": "ˌmɪd-ˈtɜːm",
+      "us": "ˈmɪd-tɜːrm"
+    }
+  },
+  "midway": {
+    "syllables": {
+      "spelling": "mid-way",
+      "uk": "ˌmɪd-ˈweɪ",
+      "us": "ˌmɪd-ˈweɪ"
+    }
+  },
+  "midweek": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "midweeks"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mid-week",
+      "uk": "ˌmɪd-ˈwiːk",
+      "us": "ˌmɪd-ˈwiːk"
+    }
+  },
+  "midwest": {
+    "syllables": {
+      "spelling": "mid-west",
+      "uk": "ˌmɪd-ˈwest",
+      "us": "ˌmɪd-ˈwest"
+    }
+  },
+  "midwestern": {
+    "syllables": {
+      "spelling": "mid-western",
+      "uk": "ˌmɪd-ˈwestən",
+      "us": "ˌmɪd-ˈwestərn"
     }
   },
   "midwife": {
@@ -26628,6 +31160,39 @@
       "wordAudio": "word/mien.mp3"
     }
   },
+  "miff": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "miffing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "miffs"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "miffed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "miffed"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "miff",
+      "uk": "mɪf",
+      "us": "mɪf"
+    }
+  },
   "might": {
     "phrases": [
       {
@@ -26688,6 +31253,13 @@
           ]
         }
       ]
+    }
+  },
+  "mightily": {
+    "syllables": {
+      "spelling": "migh-ti-ly",
+      "uk": "ˈmaɪ-tɪ-li",
+      "us": "ˈmaɪ-tɪ-li"
     }
   },
   "mighty": {
@@ -27147,6 +31719,13 @@
       ]
     }
   },
+  "mika": {
+    "syllables": {
+      "spelling": "Mika",
+      "uk": "ˈmiːkə",
+      "us": "ˈmiːkə"
+    }
+  },
   "mike": {
     "wordForms": [
       {
@@ -27192,6 +31771,20 @@
       "spelling": "mike",
       "uk": "maɪk",
       "us": "maɪk"
+    }
+  },
+  "mila": {
+    "syllables": {
+      "spelling": "Mila",
+      "uk": "ˈmiːlə",
+      "us": "ˈmiːlə"
+    }
+  },
+  "milan": {
+    "syllables": {
+      "spelling": "Milan",
+      "uk": "mɪˈlæn",
+      "us": "mɪˈlæn"
     }
   },
   "mild": {
@@ -27278,6 +31871,30 @@
   "mildew": {
     "pronunciation": {
       "wordAudio": "word/mildew.mp3"
+    }
+  },
+  "mildly": {
+    "phrases": [
+      {
+        "text": "put it mildly",
+        "meanings": [
+          "◎[常作插入语]说得婉转些",
+          "◎用委婉语表示；往轻处说；不夸张地说",
+          "说得婉转些；毫不夸张地说；往小处说；往轻处说 [常作插入语]"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mild-ly",
+      "uk": "ˈmaɪld-li",
+      "us": "ˈmaɪld-li"
+    }
+  },
+  "mildness": {
+    "syllables": {
+      "spelling": "mild-ness",
+      "uk": "ˈmaɪld-nəs",
+      "us": "ˈmaɪld-nəs"
     }
   },
   "mile": {
@@ -27460,6 +32077,29 @@
       ]
     }
   },
+  "miliary": {
+    "syllables": {
+      "spelling": "miliary",
+      "uk": "ˈmɪliəri",
+      "us": "ˈmɪliəri"
+    }
+  },
+  "milieu": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "milieus",
+          "milieux"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mil-ieu",
+      "uk": "mɪl-ˈjɜː",
+      "us": "mɪl-ˈjuː"
+    }
+  },
   "militant": {
     "wordForms": [
       {
@@ -27555,6 +32195,13 @@
           ]
         }
       ]
+    }
+  },
+  "militantly": {
+    "syllables": {
+      "spelling": "mi-li-tant-ly",
+      "uk": "ˈmɪ-lɪ-tənt-li",
+      "us": "ˈmɪ-lɪ-tənt-li"
     }
   },
   "military": {
@@ -28078,6 +32725,13 @@
       ]
     }
   },
+  "milkweed": {
+    "syllables": {
+      "spelling": "milk-weed",
+      "uk": "ˈmɪlk-wiːd",
+      "us": "ˈmɪlk-wiːd"
+    }
+  },
   "milky": {
     "wordForms": [
       {
@@ -28285,6 +32939,13 @@
       ]
     }
   },
+  "millennial": {
+    "syllables": {
+      "spelling": "mi-lle-nnial",
+      "uk": "mɪ-ˈle-niəl",
+      "us": "mɪ-ˈle-niəl"
+    }
+  },
   "millennium": {
     "wordForms": [
       {
@@ -28416,6 +33077,58 @@
       "spelling": "mi-ller",
       "uk": "ˈmɪ-lə(r)",
       "us": "ˈmɪ-lər"
+    }
+  },
+  "millet": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "millets"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-llet",
+      "uk": "ˈmɪ-lɪt",
+      "us": "ˈmɪ-lɪt"
+    }
+  },
+  "milligram": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "milligrams"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-lli-gram",
+      "uk": "ˈmɪ-li-ɡræm",
+      "us": "ˈmɪ-li-ɡræm"
+    }
+  },
+  "milligramme": {
+    "syllables": {
+      "spelling": "mi-lli-gramme",
+      "uk": "ˈmɪ-li-ɡræm",
+      "us": "ˈmɪ-li-ɡræm"
+    }
+  },
+  "millilitre": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "millilitres"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-lli-li-tre",
+      "uk": "ˈmɪ-li-liː-tə(r)",
+      "us": "ˈmɪ-li-liː-tər"
     }
   },
   "millimeter": {
@@ -28738,6 +33451,104 @@
       ]
     }
   },
+  "millionth": {
+    "syllables": {
+      "spelling": "millionth",
+      "uk": "ˈmɪljənθ",
+      "us": "ˈmɪljənθ"
+    }
+  },
+  "millipede": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "millipedes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-lli-pede",
+      "uk": "ˈmɪ-lɪ-piːd",
+      "us": "ˈmɪ-lɪ-piːd"
+    }
+  },
+  "millisecond": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "milliseconds"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "millisecond blasting",
+        "meanings": [
+          "毫秒爆破"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-lli-se-cond",
+      "uk": "ˈmɪ-li-se-kənd",
+      "us": "ˈmɪ-li-se-kənd"
+    }
+  },
+  "mills": {
+    "syllables": {
+      "spelling": "mills",
+      "uk": "mɪlz",
+      "us": "mɪlz"
+    }
+  },
+  "milometer": {
+    "syllables": {
+      "spelling": "mi-lo-me-ter",
+      "uk": "maɪ-ˈlɒ-mɪ-tə(r)",
+      "us": "maɪ-ˈlɑː-mɪ-tər"
+    }
+  },
+  "mime": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "miming"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mimes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mimed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mimed"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "mimes"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mime",
+      "uk": "maɪm",
+      "us": "maɪm"
+    }
+  },
   "mimic": {
     "wordForms": [
       {
@@ -29058,6 +33869,79 @@
       ]
     }
   },
+  "mind-numbing": {
+    "syllables": {
+      "spelling": "mind-nu-mbing",
+      "uk": "ˈmaɪnd-nʌ-mɪŋ",
+      "us": "ˈmaɪnd-nʌ-mɪŋ"
+    }
+  },
+  "minded": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mind"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "open minded",
+        "meanings": [
+          "adj. 思想开放的"
+        ]
+      },
+      {
+        "text": "absent minded",
+        "meanings": [
+          "健忘的"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "min-ded",
+      "uk": "ˈmaɪn-dɪd",
+      "us": "ˈmaɪn-dɪd"
+    }
+  },
+  "mindful": {
+    "phrases": [
+      {
+        "text": "mindful of",
+        "meanings": [
+          "注意的；想着的"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mind-ful",
+      "uk": "ˈmaɪnd-f(ə)l",
+      "us": "ˈmaɪnd-f(ə)l"
+    }
+  },
+  "mindless": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "mindlessly"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mind-less",
+      "uk": "ˈmaɪnd-ləs",
+      "us": "ˈmaɪnd-ləs"
+    }
+  },
+  "mindlessly": {
+    "syllables": {
+      "spelling": "mind-less-ly",
+      "uk": "ˈmaɪnd-ləs-li",
+      "us": "ˈmaɪnd-ləs-li"
+    }
+  },
   "mindset": {
     "syllables": {
       "spelling": "mind-set",
@@ -29204,6 +34088,21 @@
           ]
         }
       ]
+    }
+  },
+  "minefield": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "minefields"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mine-field",
+      "uk": "ˈmaɪn-fiːld",
+      "us": "ˈmaɪn-fiːld"
     }
   },
   "miner": {
@@ -29525,11 +34424,76 @@
       ]
     }
   },
+  "mini": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "minis"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mini bus",
+        "meanings": [
+          "小型公共汽车"
+        ]
+      },
+      {
+        "text": "mini camera",
+        "meanings": [
+          "微型照像机"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-ni",
+      "uk": "ˈmɪ-ni",
+      "us": "ˈmɪ-ni"
+    }
+  },
+  "mini-": {
+    "syllables": {
+      "spelling": "mi-ni-",
+      "uk": "mɪ-ni",
+      "us": "mɪ-ni"
+    }
+  },
   "mini-goal": {
     "syllables": {
       "spelling": "mini-goal",
       "uk": "ˈmɪni ɡəʊl",
       "us": "ˈmɪni ɡoʊl"
+    }
+  },
+  "mini-lecture": {
+    "syllables": {
+      "spelling": "mini-lecture",
+      "uk": "ˌmɪni ˈlektʃə",
+      "us": "ˌmɪni ˈlektʃər"
+    }
+  },
+  "mini-skirt": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mini-skirts"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-ni-skirt",
+      "uk": "ˈmɪ-ni-skɜːt",
+      "us": "ˈmɪ-ni-skɜːrt"
+    }
+  },
+  "mini-website": {
+    "syllables": {
+      "spelling": "mini-website",
+      "uk": "ˈmɪni ˈwebsaɪt",
+      "us": "ˈmɪni ˈwebsaɪt"
     }
   },
   "miniature": {
@@ -29619,6 +34583,20 @@
           "audio": "phonemes/119.mp3"
         }
       ]
+    }
+  },
+  "miniaturization": {
+    "syllables": {
+      "spelling": "minia-tu-ri-za-tion",
+      "uk": "ˌmɪnɪə-tʃə-raɪ-ˈzeɪ-ʃən",
+      "us": "ˌmɪnə-tʃə-rə-ˈzeɪ-ʃən"
+    }
+  },
+  "minibeast": {
+    "syllables": {
+      "spelling": "minibeast",
+      "uk": "ˈmɪnibiːst",
+      "us": "ˈmɪnibiːst"
     }
   },
   "minibus": {
@@ -29781,6 +34759,13 @@
           ]
         }
       ]
+    }
+  },
+  "minimise": {
+    "syllables": {
+      "spelling": "mi-ni-mise",
+      "uk": "ˈmɪ-nɪ-maɪz",
+      "us": "ˈmɪ-nɪ-maɪz"
     }
   },
   "minimize": {
@@ -30358,6 +35343,13 @@
       ]
     }
   },
+  "ministerial": {
+    "syllables": {
+      "spelling": "mi-ni-ste-rial",
+      "uk": "ˌmɪ-nɪ-ˈstɪə-riəl",
+      "us": "ˌmɪ-nɪ-ˈstɪ-riəl"
+    }
+  },
   "ministry": {
     "wordForms": [
       {
@@ -30455,6 +35447,28 @@
           ]
         }
       ]
+    }
+  },
+  "minnesota": {
+    "phrases": [
+      {
+        "text": "university of minnesota",
+        "meanings": [
+          "明尼苏达大学（美国）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-nne-so-ta",
+      "uk": "ˌmɪ-nɪ-ˈsəʊ-tə",
+      "us": "ˌmɪ-nɪ-ˈsoʊ-tə"
+    }
+  },
+  "minnie": {
+    "syllables": {
+      "spelling": "Mi-nnie",
+      "uk": "ˈmɪ-ni",
+      "us": "ˈmɪ-ni"
     }
   },
   "minor": {
@@ -30615,6 +35629,83 @@
       ]
     }
   },
+  "minorities": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "minority"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ethnic minority",
+        "meanings": [
+          "少数民族"
+        ]
+      },
+      {
+        "text": "minority nationality",
+        "meanings": [
+          "少数民族"
+        ]
+      },
+      {
+        "text": "national minority",
+        "meanings": [
+          "少数民族"
+        ]
+      },
+      {
+        "text": "minority group",
+        "meanings": [
+          "少数群体，少数群"
+        ]
+      },
+      {
+        "text": "minority language",
+        "meanings": [
+          "少数民族语言；少数人的语言；小语种"
+        ]
+      },
+      {
+        "text": "minority shareholder",
+        "meanings": [
+          "小股东；少数股东"
+        ]
+      },
+      {
+        "text": "minority leader",
+        "meanings": [
+          "少数党领袖"
+        ]
+      },
+      {
+        "text": "minority carrier",
+        "meanings": [
+          "[电子学]少数载流子"
+        ]
+      },
+      {
+        "text": "ethnic minority group",
+        "meanings": [
+          "少数人种群体"
+        ]
+      },
+      {
+        "text": "minority share",
+        "meanings": [
+          "少数股份"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-nori-ties",
+      "uk": "maɪ-ˈnɒrə-tɪz",
+      "us": "maɪ-ˈnɔːrə-tiz"
+    }
+  },
   "minority": {
     "wordForms": [
       {
@@ -30742,6 +35833,35 @@
       ]
     }
   },
+  "minos": {
+    "syllables": {
+      "spelling": "Mi-nos",
+      "uk": "ˈmaɪ-nɒs",
+      "us": "ˈmaɪ-nɑːs"
+    }
+  },
+  "minotaur": {
+    "syllables": {
+      "spelling": "mi-no-taur",
+      "uk": "ˈmaɪ-nə-tɔː",
+      "us": "ˈmaɪ-nə-tɔːr"
+    }
+  },
+  "minstrel": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "minstrels"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "min-strel",
+      "uk": "ˈmɪn-strəl",
+      "us": "ˈmɪn-strəl"
+    }
+  },
   "mint": {
     "wordForms": [
       {
@@ -30821,6 +35941,13 @@
           ]
         }
       ]
+    }
+  },
+  "minty": {
+    "syllables": {
+      "spelling": "minty",
+      "uk": "ˈmɪnti",
+      "us": "ˈmɪnti"
     }
   },
   "minus": {
@@ -31068,6 +36195,28 @@
       ]
     }
   },
+  "minutes": {
+    "syllables": {
+      "spelling": "mi-nutes",
+      "uk": "ˈmɪ-nɪts",
+      "us": "ˈmɪ-nɪts"
+    }
+  },
+  "minutia": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "minutiae"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-nu-tia",
+      "uk": "maɪ-ˈnjuː-ʃiə",
+      "us": "mɪ-ˈnu-ʃiə"
+    }
+  },
   "miracle": {
     "wordForms": [
       {
@@ -31257,6 +36406,13 @@
       ]
     }
   },
+  "miraculously": {
+    "syllables": {
+      "spelling": "mi-ra-cu-lous-ly",
+      "uk": "mɪ-ˈræ-kjə-ləs-li",
+      "us": "mɪ-ˈræ-kjə-ləs-li"
+    }
+  },
   "mirage": {
     "wordForms": [
       {
@@ -31322,6 +36478,45 @@
           ]
         }
       ]
+    }
+  },
+  "mire": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "miring"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mires"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mired"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mired"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "mires"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mire",
+      "uk": "ˈmaɪə(r)",
+      "us": "ˈmaɪər"
     }
   },
   "mirror": {
@@ -31483,6 +36678,27 @@
       ]
     }
   },
+  "mirror-like": {
+    "syllables": {
+      "spelling": "mirror-like",
+      "uk": "ˈmɪrə-laɪk",
+      "us": "ˈmɪrər-laɪk"
+    }
+  },
+  "mirrorball": {
+    "syllables": {
+      "spelling": "mirrorball",
+      "uk": "ˈmɪrəbɔːl",
+      "us": "ˈmɪrərbɔːl"
+    }
+  },
+  "mirrors": {
+    "syllables": {
+      "spelling": "mi-rrors",
+      "uk": "ˈmɪ-rəz",
+      "us": "ˈmɪ-rərz"
+    }
+  },
   "mirth": {
     "syllables": {
       "spelling": "mirth",
@@ -31519,9 +36735,121 @@
       ]
     }
   },
+  "miry": {
+    "syllables": {
+      "spelling": "miry",
+      "uk": "ˈmaɪəri",
+      "us": "ˈmaɪri"
+    }
+  },
+  "misadjusted": {
+    "syllables": {
+      "spelling": "misadjusted",
+      "uk": "ˌmɪsəˈdʒʌstɪd",
+      "us": "ˌmɪsəˈdʒʌstɪd"
+    }
+  },
+  "misadventure": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "misadventures"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-ad-ven-ture",
+      "uk": "ˌmɪs-əd-ˈven-tʃə(r)",
+      "us": "ˌmɪs-əd-ˈven-tʃər"
+    }
+  },
+  "misanthropic": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "misanthropy"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-san-thro-pic",
+      "uk": "ˌmɪ-sən-ˈθrɒ-pɪk",
+      "us": "ˌmɪ-sən-ˈθrɑː-pɪk"
+    }
+  },
+  "misapprehend": {
+    "syllables": {
+      "spelling": "misapprehend",
+      "uk": "ˌmɪsæprɪˈhɛnd",
+      "us": "ˌmɪsæprɪˈhɛnd"
+    }
+  },
+  "misapprehension": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "misapprehensions"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-a-ppre-hen-sion",
+      "uk": "ˌmɪs-æ-prɪ-ˈhen-ʃ(ə)n",
+      "us": "ˌmɪs-æ-prɪ-ˈhen-ʃ(ə)n"
+    }
+  },
   "misappropriate": {
     "pronunciation": {
       "wordAudio": "word/misappropriate.mp3"
+    }
+  },
+  "misbehaving": {
+    "syllables": {
+      "spelling": "mis-be-ha-ving",
+      "uk": "ˌmɪs-bɪ-ˈheɪ-vɪŋ",
+      "us": "ˌmɪs-bɪ-ˈheɪ-vɪŋ"
+    }
+  },
+  "miscalculate": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "miscalculating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "miscalculates"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "miscalculated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "miscalculated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "miscalculation"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-cal-cu-late",
+      "uk": "ˌmɪs-ˈkæl-kju-leɪt",
+      "us": "ˌmɪs-ˈkæl-kju-leɪt"
     }
   },
   "miscalculation": {
@@ -31626,6 +36954,21 @@
           ]
         }
       ]
+    }
+  },
+  "mischievous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "mischievously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-chie-vous",
+      "uk": "ˈmɪs-tʃɪ-vəs",
+      "us": "ˈmɪs-tʃɪ-vəs"
     }
   },
   "misconception": {
@@ -31737,6 +37080,53 @@
   "misconduct": {
     "pronunciation": {
       "wordAudio": "word/misconduct.mp3"
+    }
+  },
+  "misconstrue": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "misconstruing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "misconstrues"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "misconstrued"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "misconstrued"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-con-strue",
+      "uk": "ˌmɪs-kən-ˈstruː",
+      "us": "ˌmɪs-kən-ˈstruː"
+    }
+  },
+  "misdeed": {
+    "syllables": {
+      "spelling": "mis-deed",
+      "uk": "ˌmɪs-ˈdiːd",
+      "us": "ˌmɪs-ˈdiːd"
+    }
+  },
+  "misdemeanors": {
+    "syllables": {
+      "spelling": "misdemeanors",
+      "uk": "ˌmɪsdɪˈmiːnəz",
+      "us": "ˌmɪsdɪˈmiːnərz"
     }
   },
   "misdiagnose": {
@@ -31962,6 +37352,20 @@
           ]
         }
       ]
+    }
+  },
+  "miserably": {
+    "syllables": {
+      "spelling": "mise-ra-bly",
+      "uk": "ˈmɪz-rə-bli",
+      "us": "ˈmɪz-rə-bli"
+    }
+  },
+  "miserly": {
+    "syllables": {
+      "spelling": "mi-ser-ly",
+      "uk": "ˈmaɪ-zə-li",
+      "us": "ˈmaɪ-zər-li"
     }
   },
   "misery": {
@@ -32421,6 +37825,36 @@
       ]
     }
   },
+  "mishap": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mishaps"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-hap",
+      "uk": "ˈmɪs-hæp",
+      "us": "ˈmɪs-hæp"
+    }
+  },
+  "misinformation": {
+    "wordForms": [
+      {
+        "kind": "verb",
+        "values": [
+          "misinform"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-in-for-ma-tion",
+      "uk": "ˌmɪs-ɪn-fə-ˈmeɪ-ʃ(ə)n",
+      "us": "ˌmɪs-ɪn-fər-ˈmeɪ-ʃ(ə)n"
+    }
+  },
   "misinterpret": {
     "wordForms": [
       {
@@ -32536,6 +37970,59 @@
           ]
         }
       ]
+    }
+  },
+  "misinterpretation": {
+    "syllables": {
+      "spelling": "mis-in-ter-pre-tation",
+      "uk": "ˌmɪs-ɪn-ˌtɜː-prə-ˈteɪʃən",
+      "us": "ˌmɪs-ɪn-ˌtɜːr-prə-ˈteɪʃən"
+    }
+  },
+  "misinterpreted": {
+    "syllables": {
+      "spelling": "mis-in-ter-pre-ted",
+      "uk": "ˌmɪs-ɪn-ˈtɜː-prə-tɪd",
+      "us": "ˌmɪs-ɪn-ˈtɜːr-prə-tɪd"
+    }
+  },
+  "misjudge": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "misjudging"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "misjudges"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "misjudged"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "misjudged"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "misjudgement"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-judge",
+      "uk": "ˌmɪs-ˈdʒʌdʒ",
+      "us": "ˌmɪs-ˈdʒʌdʒ"
     }
   },
   "mislead": {
@@ -32715,6 +38202,21 @@
       "wordAudio": "word/mismanagement.mp3"
     }
   },
+  "misnomer": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "misnomers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-no-mer",
+      "uk": "ˌmɪs-ˈnəʊ-mə(r)",
+      "us": "ˌmɪs-ˈnoʊ-mər"
+    }
+  },
   "misplace": {
     "wordForms": [
       {
@@ -32802,9 +38304,78 @@
       ]
     }
   },
+  "misplaced": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "misplace"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-placed",
+      "uk": "ˌmɪs-ˈpleɪst",
+      "us": "ˌmɪs-ˈpleɪst"
+    }
+  },
+  "mispredict": {
+    "syllables": {
+      "spelling": "mispredict",
+      "uk": "ˌmɪsprɪˈdɪkt",
+      "us": "ˌmɪsprɪˈdɪkt"
+    }
+  },
+  "misprint": {
+    "syllables": {
+      "spelling": "mis-print",
+      "uk": "ˈmɪs-prɪnt",
+      "us": "ˈmɪs-prɪnt"
+    }
+  },
   "mispronounce": {
     "pronunciation": {
       "wordAudio": "word/mispronounce.mp3"
+    }
+  },
+  "misquote": {
+    "syllables": {
+      "spelling": "mis-quote",
+      "uk": "ˌmɪs-ˈkwəʊt",
+      "us": "ˌmɪs-ˈkwoʊt"
+    }
+  },
+  "misread": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "misreading"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "misreads"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "misread"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "misread"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-read",
+      "uk": "ˌmɪs-ˈriːd",
+      "us": "ˌmɪs-ˈriːd"
     }
   },
   "misrepresent": {
@@ -33533,6 +39104,90 @@
       ]
     }
   },
+  "mississippi": {
+    "phrases": [
+      {
+        "text": "mississippi river",
+        "meanings": [
+          "密西西比河"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-ssi-ssi-ppi",
+      "uk": "ˌmɪ-sɪ-ˈsɪ-pi",
+      "us": "ˌmɪ-sɪ-ˈsɪ-pi"
+    }
+  },
+  "missouri": {
+    "phrases": [
+      {
+        "text": "missouri river",
+        "meanings": [
+          "n. 密苏里河"
+        ]
+      },
+      {
+        "text": "missouri compromise",
+        "meanings": [
+          "密苏里妥协案"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-ssou-ri",
+      "uk": "mɪ-ˈzʊə-ri",
+      "us": "mɪ-ˈzʊ-ri"
+    }
+  },
+  "misspell": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "misspelling"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "misspells"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "misspelt",
+          "misspelled"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "misspelled",
+          "misspelt"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "misspells"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-spell",
+      "uk": "ˌmɪs-ˈspel",
+      "us": "ˌmɪs-ˈspel"
+    }
+  },
+  "misspelled": {
+    "syllables": {
+      "spelling": "mis-spelled",
+      "uk": "ˌmɪs-ˈspeld",
+      "us": "ˌmɪs-ˈspeld"
+    }
+  },
   "mist": {
     "wordForms": [
       {
@@ -33946,6 +39601,116 @@
       ]
     }
   },
+  "mistook": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mistake"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "make a mistake",
+        "meanings": [
+          "犯错误"
+        ]
+      },
+      {
+        "text": "by mistake",
+        "meanings": [
+          "错误地；由于差错"
+        ]
+      },
+      {
+        "text": "make mistake",
+        "meanings": [
+          "犯错"
+        ]
+      },
+      {
+        "text": "make no mistake",
+        "meanings": [
+          "别搞错"
+        ]
+      },
+      {
+        "text": "mistake for",
+        "meanings": [
+          "v. 把…错认为"
+        ]
+      },
+      {
+        "text": "common mistake",
+        "meanings": [
+          "共同错误；普通错误"
+        ]
+      },
+      {
+        "text": "and no mistake",
+        "meanings": [
+          "无疑地；的确地"
+        ]
+      },
+      {
+        "text": "careless mistake",
+        "meanings": [
+          "粗心错误，疏忽"
+        ]
+      },
+      {
+        "text": "spelling mistake",
+        "meanings": [
+          "拼写错误"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-stook",
+      "uk": "mɪ-ˈstʊk",
+      "us": "mɪ-ˈstʊk"
+    }
+  },
+  "mistreat": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mistreating"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mistreats"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mistreated"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mistreated"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "mistreatment"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mis-treat",
+      "uk": "ˌmɪs-ˈtriːt",
+      "us": "ˌmɪs-ˈtriːt"
+    }
+  },
   "mistress": {
     "wordForms": [
       {
@@ -34276,6 +40041,13 @@
       "us": "ˌmɪs-ʌn-dər-ˈstæn-dɪŋ"
     }
   },
+  "misunderstood": {
+    "syllables": {
+      "spelling": "mi-sun-der-stood",
+      "uk": "ˌmɪ-sʌn-də-ˈstʊd",
+      "us": "ˌmɪ-sʌn-dər-ˈstʊd"
+    }
+  },
   "misuse": {
     "wordForms": [
       {
@@ -34367,6 +40139,21 @@
           ]
         }
       ]
+    }
+  },
+  "mite": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mites"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mite",
+      "uk": "maɪt",
+      "us": "maɪt"
     }
   },
   "mitigate": {
@@ -34466,6 +40253,20 @@
       ]
     }
   },
+  "mitochondrial": {
+    "syllables": {
+      "spelling": "mi-to-chon-drial",
+      "uk": "ˌmaɪ-təʊ-ˈkɒn-drɪəl",
+      "us": "ˌmaɪ-toʊ-ˈkɑːn-drɪəl"
+    }
+  },
+  "mitra": {
+    "syllables": {
+      "spelling": "Mitra",
+      "uk": "mltra",
+      "us": "mltra"
+    }
+  },
   "mitt": {
     "syllables": {
       "spelling": "mitt",
@@ -34562,6 +40363,29 @@
           ]
         }
       ]
+    }
+  },
+  "mittens": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mitten"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mitten crab",
+        "meanings": [
+          "中华绒蝥蟹（例如河蟹等）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mi-ttens",
+      "uk": "ˈmɪ-t(ə)nz",
+      "us": "ˈmɪ-t(ə)nz"
     }
   },
   "mix": {
@@ -34790,6 +40614,13 @@
       ]
     }
   },
+  "mixedbreed": {
+    "syllables": {
+      "spelling": "mixedbreed",
+      "uk": "mɪkst briːd",
+      "us": "mɪkst briːd"
+    }
+  },
   "mixer": {
     "wordForms": [
       {
@@ -34966,6 +40797,21 @@
       ]
     }
   },
+  "miyazaki": {
+    "phrases": [
+      {
+        "text": "hayao miyazaki",
+        "meanings": [
+          "宫崎骏（日本著名动画片导演）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mi-ya-za-ki",
+      "uk": "ˌmiː-jɑː-ˈzɑː-ki",
+      "us": "ˌmiː-jɑː-ˈzɑː-ki"
+    }
+  },
   "mm": {
     "syllables": {
       "spelling": "m-m",
@@ -34985,6 +40831,20 @@
           ]
         }
       ]
+    }
+  },
+  "mmm": {
+    "syllables": {
+      "spelling": "mmm",
+      "uk": "m",
+      "us": "m"
+    }
+  },
+  "moai": {
+    "syllables": {
+      "spelling": "moai",
+      "uk": "ˈmoʊ.aɪ",
+      "us": "ˈmoʊ.aɪ"
     }
   },
   "moan": {
@@ -35058,6 +40918,41 @@
           ]
         }
       ]
+    }
+  },
+  "moaned": {
+    "syllables": {
+      "spelling": "moaned",
+      "uk": "məʊnd",
+      "us": "moʊnd"
+    }
+  },
+  "moaning": {
+    "syllables": {
+      "spelling": "moan-ing",
+      "uk": "ˈməʊn-ɪŋ",
+      "us": "ˈmoʊn-ɪŋ"
+    }
+  },
+  "moat": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "moats"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "moated"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moat",
+      "uk": "məʊt",
+      "us": "moʊt"
     }
   },
   "mob": {
@@ -35276,6 +41171,13 @@
         ]
       }
     ]
+  },
+  "mobilise": {
+    "syllables": {
+      "spelling": "mo-bi-lise",
+      "uk": "ˈməʊ-bə-laɪz",
+      "us": "ˈmoʊ-bəl-aɪz"
+    }
   },
   "mobility": {
     "phrases": [
@@ -35703,6 +41605,61 @@
       "spelling": "mo-cking-bird",
       "uk": "ˈmɒ-kɪŋ-bɜːd",
       "us": "ˈmɑː-kɪŋ-bɜːrd"
+    }
+  },
+  "mocky": {
+    "syllables": {
+      "spelling": "Mo-cky",
+      "uk": "ˈmɒ-ki",
+      "us": "ˈmɒ-ki"
+    }
+  },
+  "modal": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "modals"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "modal analysis",
+        "meanings": [
+          "模态分析；众数分析；实际分析"
+        ]
+      },
+      {
+        "text": "modal frequency",
+        "meanings": [
+          "模态频率；众数频率"
+        ]
+      },
+      {
+        "text": "modal logic",
+        "meanings": [
+          "模态逻辑；情态逻辑"
+        ]
+      },
+      {
+        "text": "modal verb",
+        "meanings": [
+          "情态动词"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-dal",
+      "uk": "ˈməʊ-d(ə)l",
+      "us": "ˈmoʊ-d(ə)l"
+    }
+  },
+  "modality": {
+    "syllables": {
+      "spelling": "mo-da-li-ty",
+      "uk": "moʊ-ˈdæ-lə-ti",
+      "us": "moʊ-ˈdæ-lə-ti"
     }
   },
   "mode": {
@@ -36341,6 +42298,21 @@
       ]
     }
   },
+  "moderator": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "moderators"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-de-ra-tor",
+      "uk": "ˈmɒ-də-reɪ-tə(r)",
+      "us": "ˈmɑː-də-reɪ-tər"
+    }
+  },
   "modern": {
     "wordForms": [
       {
@@ -36480,6 +42452,70 @@
           ]
         }
       ]
+    }
+  },
+  "modern-day": {
+    "syllables": {
+      "spelling": "mo-dern-day",
+      "uk": "ˌmɒ-d(ə)n ˈdeɪ",
+      "us": "ˌmɑː-dərn ˈdeɪ"
+    }
+  },
+  "modern-looking": {
+    "syllables": {
+      "spelling": "modern-looking",
+      "uk": "ˈmɒdən lʊkɪŋ",
+      "us": "ˈmɑːdərn ˈlʊkɪŋ"
+    }
+  },
+  "modernisation": {
+    "syllables": {
+      "spelling": "mo-der-ni-sa-tion",
+      "uk": "ˌmɒ-də-naɪ-ˈzeɪ-ʃən",
+      "us": "ˌmɒ-də-nə-ˈzeɪ-ʃən"
+    }
+  },
+  "modernise": {
+    "syllables": {
+      "spelling": "mo-der-nise",
+      "uk": "ˈmɒ-də-naɪz",
+      "us": "ˈmɑː-dər-naɪz"
+    }
+  },
+  "modernism": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "modernisms"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "modernist"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-der-ni-sm",
+      "uk": "ˈmɒ-də-nɪ-zəm",
+      "us": "ˈmɑː-dər-nɪ-zəm"
+    }
+  },
+  "modernity": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "modernities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-der-ni-ty",
+      "uk": "mə-ˈdɜː-nə-ti",
+      "us": "mə-ˈdɜːr-nə-ti"
     }
   },
   "modernization": {
@@ -36796,6 +42832,13 @@
           ]
         }
       ]
+    }
+  },
+  "modestly": {
+    "syllables": {
+      "spelling": "mo-dest-ly",
+      "uk": "ˈmɒ-dɪst-li",
+      "us": "ˈmɑː-dɪst-li"
     }
   },
   "modesty": {
@@ -37262,6 +43305,39 @@
       "wordAudio": "word/modish.mp3"
     }
   },
+  "modular": {
+    "phrases": [
+      {
+        "text": "modular design",
+        "meanings": [
+          "积木化设计；标准设计"
+        ]
+      },
+      {
+        "text": "modular structure",
+        "meanings": [
+          "模块结构"
+        ]
+      },
+      {
+        "text": "modular system",
+        "meanings": [
+          "模块化系统；积木式系统"
+        ]
+      },
+      {
+        "text": "modular construction",
+        "meanings": [
+          "部件结构；积木式结构"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-du-lar",
+      "uk": "ˈmɒ-djə-lə(r)",
+      "us": "ˈmɑːdʒə-lər"
+    }
+  },
   "modulate": {
     "wordForms": [
       {
@@ -37723,6 +43799,21 @@
       ]
     }
   },
+  "molasses": {
+    "phrases": [
+      {
+        "text": "cane molasses",
+        "meanings": [
+          "蔗糖蜜；甘蔗糖蜜"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-la-sses",
+      "uk": "mə-ˈlæ-sɪz",
+      "us": "mə-ˈlæ-sɪz"
+    }
+  },
   "mold": {
     "wordForms": [
       {
@@ -37804,9 +43895,23 @@
       ]
     }
   },
+  "molded": {
+    "syllables": {
+      "spelling": "molded",
+      "uk": "ˈməʊldɪd",
+      "us": "ˈmoʊldɪd"
+    }
+  },
   "molding": {
     "pronunciation": {
       "wordAudio": "word/molding.mp3"
+    }
+  },
+  "molds": {
+    "syllables": {
+      "spelling": "molds",
+      "uk": "məʊldz",
+      "us": "moʊldz"
     }
   },
   "mole": {
@@ -38176,6 +44281,164 @@
       "wordAudio": "word/molest.mp3"
     }
   },
+  "moliere": {
+    "syllables": {
+      "spelling": "Moliere",
+      "uk": "ˈmɒliɛə",
+      "us": "moʊlˈjɛr"
+    }
+  },
+  "mollify": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mollifying"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mollifies"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mollified"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mollified"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-lli-fy",
+      "uk": "ˈmɒ-lɪ-faɪ",
+      "us": "ˈmɑː-lɪ-faɪ"
+    }
+  },
+  "mollusk": {
+    "syllables": {
+      "spelling": "mollusk",
+      "uk": "ˈmɒləsk",
+      "us": "ˈmɑːləsk"
+    }
+  },
+  "mollusks": {
+    "syllables": {
+      "spelling": "mo-llusks",
+      "uk": "ˈmɒ-ləsks",
+      "us": "ˈmɑː-ləsks"
+    }
+  },
+  "molly": {
+    "syllables": {
+      "spelling": "Mo-lly",
+      "uk": "ˈmɒ-li",
+      "us": "ˈmɑː-li"
+    }
+  },
+  "molt": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "molting"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "molts"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "molted"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "molted"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "molt",
+      "uk": "məʊlt",
+      "us": "moʊlt"
+    }
+  },
+  "molten": {
+    "phrases": [
+      {
+        "text": "molten steel",
+        "meanings": [
+          "钢水"
+        ]
+      },
+      {
+        "text": "molten iron",
+        "meanings": [
+          "铁水；熔铁"
+        ]
+      },
+      {
+        "text": "molten metal",
+        "meanings": [
+          "熔融金属；熔态金属；金属熔液"
+        ]
+      },
+      {
+        "text": "molten salt",
+        "meanings": [
+          "熔盐"
+        ]
+      },
+      {
+        "text": "molten pool",
+        "meanings": [
+          "熔池"
+        ]
+      },
+      {
+        "text": "molten slag",
+        "meanings": [
+          "熔渣；熔化熔渣"
+        ]
+      },
+      {
+        "text": "molten rock",
+        "meanings": [
+          "n. 熔岩；熔融岩石"
+        ]
+      },
+      {
+        "text": "molten glass",
+        "meanings": [
+          "玻璃液；熔化玻璃；熔融态玻璃"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mol-ten",
+      "uk": "ˈməʊl-tən",
+      "us": "ˈmoʊl-tən"
+    }
+  },
+  "molting": {
+    "syllables": {
+      "spelling": "molting",
+      "uk": "ˈməʊltɪŋ",
+      "us": "ˈmoʊltɪŋ"
+    }
+  },
   "mom": {
     "wordForms": [
       {
@@ -38372,6 +44635,13 @@
           ]
         }
       ]
+    }
+  },
+  "momentarily": {
+    "syllables": {
+      "spelling": "mo-men-tari-ly",
+      "uk": "ˈməʊ-mən-trə-li",
+      "us": "ˌmoʊ-mən-ˈterə-li"
     }
   },
   "momentary": {
@@ -38726,6 +44996,27 @@
       ]
     }
   },
+  "momo": {
+    "syllables": {
+      "spelling": "Momo",
+      "uk": "ˈməʊməʊ",
+      "us": "ˈmoʊmoʊ"
+    }
+  },
+  "mon": {
+    "syllables": {
+      "spelling": "Mon",
+      "uk": "ˈmʌndeɪ",
+      "us": "ˈmʌndeɪ"
+    }
+  },
+  "monaco": {
+    "syllables": {
+      "spelling": "Mo-na-co",
+      "uk": "mə-ˈnæ-kəʊ",
+      "us": "mə-ˈnæ-koʊ"
+    }
+  },
   "monarch": {
     "wordForms": [
       {
@@ -38792,6 +45083,20 @@
           ]
         }
       ]
+    }
+  },
+  "monarchy": {
+    "syllables": {
+      "spelling": "mo-nar-chy",
+      "uk": "ˈmɒ-nə-ki",
+      "us": "ˈmɑː-nər-ki"
+    }
+  },
+  "monasteries": {
+    "syllables": {
+      "spelling": "monasteries",
+      "uk": "ˈmɒnəstrɪz",
+      "us": "ˈmɑːnəˌsteriz"
     }
   },
   "monastery": {
@@ -38979,6 +45284,13 @@
       ]
     }
   },
+  "monet": {
+    "syllables": {
+      "spelling": "Mo-net",
+      "uk": "mɔː-ˈneɪ",
+      "us": "mɔː-ˈneɪ"
+    }
+  },
   "monetary": {
     "phrases": [
       {
@@ -39124,6 +45436,39 @@
       ]
     }
   },
+  "monetize": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "monetizing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "monetizes"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "monetized"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "monetized"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-ne-tize",
+      "uk": "ˈmʌ-nɪ-taɪz",
+      "us": "ˈmɑː-nɪ-taɪz"
+    }
+  },
   "money": {
     "wordForms": [
       {
@@ -39259,11 +45604,61 @@
       ]
     }
   },
+  "moneybox": {
+    "syllables": {
+      "spelling": "moneybox",
+      "uk": "ˈmʌnibɒks",
+      "us": "ˈmʌnibɑːks"
+    }
+  },
+  "mongolia": {
+    "syllables": {
+      "spelling": "Mongolia",
+      "uk": "mɒŋˈɡəʊliə",
+      "us": "mɑːŋˈɡoʊliə"
+    }
+  },
   "mongolian": {
     "syllables": {
       "spelling": "Mon-go-lian",
       "uk": "mɒŋ-ˈɡəʊ-liən",
       "us": "mɑːŋ-ˈɡoʊ-liən"
+    }
+  },
+  "mongrel": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mongrels"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mon-grel",
+      "uk": "ˈmʌŋ-ɡrəl",
+      "us": "ˈmʌŋ-ɡrəl"
+    }
+  },
+  "monica": {
+    "phrases": [
+      {
+        "text": "santa monica",
+        "meanings": [
+          "圣塔莫尼卡（美国城市）"
+        ]
+      },
+      {
+        "text": "monica bellucci",
+        "meanings": [
+          "莫妮卡·贝鲁奇（意大利著名女演员）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mo-ni-ca",
+      "uk": "ˈmɒ-nɪ-kə",
+      "us": "ˈmɑː-nɪ-kə"
     }
   },
   "monitor": {
@@ -39638,6 +46033,76 @@
       ]
     }
   },
+  "monkey-pox": {
+    "syllables": {
+      "spelling": "monkey-pox",
+      "uk": "ˈmʌŋ-ki-pɒks",
+      "us": "ˈmʌŋ-ki-pɑːks"
+    }
+  },
+  "mono": {
+    "syllables": {
+      "spelling": "mo-no",
+      "uk": "ˈmɒ-nəʊ",
+      "us": "ˈmɑː-noʊ"
+    }
+  },
+  "monochromatic": {
+    "phrases": [
+      {
+        "text": "monochromatic light",
+        "meanings": [
+          "单色光"
+        ]
+      },
+      {
+        "text": "monochromatic radiation",
+        "meanings": [
+          "单色辐射"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-no-chro-ma-tic",
+      "uk": "ˌmɒ-nə-krə-ˈmæ-tɪk",
+      "us": "ˌmɑː-nə-kroʊ-ˈmæ-tɪk"
+    }
+  },
+  "monocle": {
+    "syllables": {
+      "spelling": "mo-no-cle",
+      "uk": "ˈmɒ-nə-k(ə)l",
+      "us": "ˈmɑː-nə-kl"
+    }
+  },
+  "monoculture": {
+    "syllables": {
+      "spelling": "monoculture",
+      "uk": "ˈmɒ-nə-kʌl-tʃə(r)",
+      "us": "ˈmɑː-nə-kʌl-tʃər"
+    }
+  },
+  "monocyte": {
+    "syllables": {
+      "spelling": "monocyte",
+      "uk": "ˈmɒnəsaɪt",
+      "us": "ˈmɑːnəsaɪt"
+    }
+  },
+  "monoglot": {
+    "syllables": {
+      "spelling": "monoglot",
+      "uk": "ˈmɒnəɡlɒt",
+      "us": "ˈmɑːnəɡlɑːt"
+    }
+  },
+  "monolingual": {
+    "syllables": {
+      "spelling": "mo-no-lin-gual",
+      "uk": "ˌmɒ-nə-ˈlɪŋ-ɡwəl",
+      "us": "ˌmɑː-nə-ˈlɪŋ-ɡwəl"
+    }
+  },
   "monologue": {
     "wordForms": [
       {
@@ -39724,6 +46189,13 @@
           ]
         }
       ]
+    }
+  },
+  "monopolise": {
+    "syllables": {
+      "spelling": "mo-no-po-lise",
+      "uk": "mə-ˈnɒ-pə-laɪz",
+      "us": "mə-ˈnɑː-pə-laɪz"
     }
   },
   "monopolize": {
@@ -40004,9 +46476,148 @@
       ]
     }
   },
+  "monorail": {
+    "phrases": [
+      {
+        "text": "monorail system",
+        "meanings": [
+          "[机]单轨系统，单轨运输系统"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-no-rail",
+      "uk": "ˈmɒ-nəʊ-reɪl",
+      "us": "ˈmɑː-noʊ-reɪl"
+    }
+  },
+  "monotheist": {
+    "syllables": {
+      "spelling": "monotheist",
+      "uk": "ˈmɒnəθiːɪst",
+      "us": "ˈmɑːnəθiːɪst"
+    }
+  },
+  "monotheistic": {
+    "syllables": {
+      "spelling": "monotheistic",
+      "uk": "ˌmɒnəʊθiːˈɪstɪk",
+      "us": "ˌmɑːnoʊθiːˈɪstɪk"
+    }
+  },
+  "monotonous": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "more monotonous"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "most monotonous"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "monotonously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-no-to-nous",
+      "uk": "mə-ˈnɒ-tə-nəs",
+      "us": "mə-ˈnɑː-tə-nəs"
+    }
+  },
   "monotony": {
     "pronunciation": {
       "wordAudio": "word/monotony.mp3"
+    }
+  },
+  "monoxide": {
+    "phrases": [
+      {
+        "text": "carbon monoxide",
+        "meanings": [
+          "一氧化碳"
+        ]
+      },
+      {
+        "text": "carbon monoxide poisoning",
+        "meanings": [
+          "一氧化碳中毒"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-nox-ide",
+      "uk": "mə-ˈnɒk-saɪd",
+      "us": "mə-ˈnɑːk-saɪd"
+    }
+  },
+  "monsieur": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "messieurs"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mon-sieur",
+      "uk": "mə-ˈsjəː",
+      "us": "mə-ˈsjər"
+    }
+  },
+  "monsoon": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "monsoons"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "monsoon climate",
+        "meanings": [
+          "季风气候"
+        ]
+      },
+      {
+        "text": "monsoon season",
+        "meanings": [
+          "季风季节"
+        ]
+      },
+      {
+        "text": "subtropical monsoon climate",
+        "meanings": [
+          "亚热带季风性气候"
+        ]
+      },
+      {
+        "text": "monsoon rainfall",
+        "meanings": [
+          "季风降雨；季风降水；季风雨量"
+        ]
+      },
+      {
+        "text": "monsoon rain",
+        "meanings": [
+          "季风雨"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mon-soon",
+      "uk": "ˌmɒn-ˈsuːn",
+      "us": "ˌmɑːn-ˈsuːn"
     }
   },
   "monster": {
@@ -40097,6 +46708,13 @@
       ]
     }
   },
+  "monsters": {
+    "syllables": {
+      "spelling": "mon-sters",
+      "uk": "ˈmɒn-stəz",
+      "us": "ˈmɑːn-stərz"
+    }
+  },
   "monstrous": {
     "wordForms": [
       {
@@ -40165,6 +46783,35 @@
           ]
         }
       ]
+    }
+  },
+  "montage": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "montages"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mon-tage",
+      "uk": "mɒn-ˈtɑːʒ",
+      "us": "ˌmɑːn-ˈtɑːʒ"
+    }
+  },
+  "montaigne": {
+    "syllables": {
+      "spelling": "Montaigne",
+      "uk": "mon'tern",
+      "us": "mon'tern"
+    }
+  },
+  "montgomery": {
+    "syllables": {
+      "spelling": "Mont-gome-ry",
+      "uk": "mɒnt-ˈɡɒmə-ri",
+      "us": "mənt-ˈɡʌmə-ri"
     }
   },
   "month": {
@@ -40406,6 +47053,13 @@
       "us": "ˌmɑːn-tri-ˈɔːl"
     }
   },
+  "monty": {
+    "syllables": {
+      "spelling": "Mon-ty",
+      "uk": "ˈmɒn-ti",
+      "us": "ˈmɑːn-ti"
+    }
+  },
   "monument": {
     "wordForms": [
       {
@@ -40606,6 +47260,45 @@
       ]
     }
   },
+  "moo": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mooing"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "moos"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mooed"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mooed"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "moos"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moo",
+      "uk": "muː",
+      "us": "muː"
+    }
+  },
   "mood": {
     "wordForms": [
       {
@@ -40721,6 +47414,52 @@
           ]
         }
       ]
+    }
+  },
+  "moody": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "moodier"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "moodiest"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "moodyies"
+        ]
+      },
+      {
+        "kind": "noun",
+        "values": [
+          "moodiness"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "moodily"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moo-dy",
+      "uk": "ˈmuː-di",
+      "us": "ˈmuː-di"
+    }
+  },
+  "moola": {
+    "syllables": {
+      "spelling": "moola",
+      "uk": "ˈmuːlə",
+      "us": "ˈmuːlə"
     }
   },
   "moon": {
@@ -40864,6 +47603,13 @@
       ]
     }
   },
+  "moonbow": {
+    "syllables": {
+      "spelling": "moonbow",
+      "uk": "ˈmuːnboʊ",
+      "us": "ˈmuːnboʊ"
+    }
+  },
   "mooncake": {
     "wordForms": [
       {
@@ -40937,6 +47683,13 @@
           ]
         }
       ]
+    }
+  },
+  "mooncakes": {
+    "syllables": {
+      "spelling": "moon-cakes",
+      "uk": "ˈmuːn-keɪks",
+      "us": "ˈmuːn-keɪks"
     }
   },
   "moonlight": {
@@ -41053,6 +47806,13 @@
       ]
     }
   },
+  "moonwalk": {
+    "syllables": {
+      "spelling": "moon-walk",
+      "uk": "ˈmuːn-wɔːk",
+      "us": "ˈmuːn-wɔːk"
+    }
+  },
   "moor": {
     "wordForms": [
       {
@@ -41114,6 +47874,13 @@
       ]
     }
   },
+  "moore": {
+    "syllables": {
+      "spelling": "Moore",
+      "uk": "mʊə",
+      "us": "mʊr"
+    }
+  },
   "moose": {
     "wordForms": [
       {
@@ -41156,6 +47923,53 @@
           ]
         }
       ]
+    }
+  },
+  "moot": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mooting"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "moots"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mooted"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mooted"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "moots"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "moot court",
+        "meanings": [
+          "（法学院学生实习的）模拟法庭"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moot",
+      "uk": "muːt",
+      "us": "muːt"
     }
   },
   "mop": {
@@ -41240,6 +48054,34 @@
   "moped": {
     "pronunciation": {
       "wordAudio": "word/moped.mp3"
+    }
+  },
+  "mopp": {
+    "syllables": {
+      "spelling": "Mopp",
+      "uk": "ˈmɒp",
+      "us": "ˈmɑːp"
+    }
+  },
+  "mora": {
+    "syllables": {
+      "spelling": "Mora",
+      "uk": "ˈmɔːrə",
+      "us": "ˈmɔːrə"
+    }
+  },
+  "moraine": {
+    "syllables": {
+      "spelling": "moraine",
+      "uk": "məˈreɪn",
+      "us": "məˈreɪn"
+    }
+  },
+  "moraines": {
+    "syllables": {
+      "spelling": "moraines",
+      "uk": "məˈreɪnz",
+      "us": "məˈreɪnz"
     }
   },
   "moral": {
@@ -41443,6 +48285,13 @@
       ]
     }
   },
+  "moralistic": {
+    "syllables": {
+      "spelling": "mo-ra-lis-tic",
+      "uk": "ˌmɒ-rə-ˈlɪs-tɪk",
+      "us": "ˌmɔː-rə-ˈlɪs-tɪk"
+    }
+  },
   "morality": {
     "wordForms": [
       {
@@ -41568,6 +48417,29 @@
           ]
         }
       ]
+    }
+  },
+  "morally": {
+    "syllables": {
+      "spelling": "mo-ra-lly",
+      "uk": "ˈmɒ-rə-li",
+      "us": "ˈmɔː-rə-li"
+    }
+  },
+  "moratorium": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "moratoriums",
+          "moratoria"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-ra-to-ri-um",
+      "uk": "ˌmɒ-rə-ˈtɔː-ri-əm",
+      "us": "ˌmɔː-rə-ˈtɔː-ri-əm"
     }
   },
   "morbid": {
@@ -41754,6 +48626,13 @@
       ]
     }
   },
+  "more ... than": {
+    "syllables": {
+      "spelling": "more...than",
+      "uk": "mɔː ðæn",
+      "us": "mɔːr ðæn"
+    }
+  },
   "moreover": {
     "syllables": {
       "spelling": "more-over",
@@ -41819,6 +48698,20 @@
           ]
         }
       ]
+    }
+  },
+  "morgan": {
+    "syllables": {
+      "spelling": "Morgan",
+      "uk": "ˈmɔːɡən",
+      "us": "ˈmɔːrɡən"
+    }
+  },
+  "moribund": {
+    "syllables": {
+      "spelling": "mo-ri-bund",
+      "uk": "ˈmɒ-rɪ-bʌnd",
+      "us": "ˈmɔː-rɪ-bʌnd"
     }
   },
   "morning": {
@@ -41955,6 +48848,57 @@
           ]
         }
       ]
+    }
+  },
+  "moroccan": {
+    "syllables": {
+      "spelling": "Mo-ro-ccan",
+      "uk": "mə-ˈrɒ-kən",
+      "us": "mə-ˈrɑː-kən"
+    }
+  },
+  "morocco": {
+    "syllables": {
+      "spelling": "morocco",
+      "uk": "məˈrɒkəʊ",
+      "us": "məˈrɑːkoʊ"
+    }
+  },
+  "morose": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "morosely"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-rose",
+      "uk": "mə-ˈrəʊs",
+      "us": "mə-ˈroʊs"
+    }
+  },
+  "morphine": {
+    "syllables": {
+      "spelling": "mor-phine",
+      "uk": "ˈmɔː-fiːn",
+      "us": "ˈmɔːr-fiːn"
+    }
+  },
+  "morsel": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "morsels"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mor-sel",
+      "uk": "ˈmɔː-s(ə)l",
+      "us": "ˈmɔːr-s(ə)l"
     }
   },
   "mortal": {
@@ -42144,6 +49088,13 @@
           ]
         }
       ]
+    }
+  },
+  "mortally": {
+    "syllables": {
+      "spelling": "mor-ta-lly",
+      "uk": "ˈmɔː-tə-li",
+      "us": "ˈmɔːr-tə-li"
     }
   },
   "mortar": {
@@ -42456,6 +49407,13 @@
       ]
     }
   },
+  "mosasaur": {
+    "syllables": {
+      "spelling": "mo-sa-saur",
+      "uk": "ˈməʊ-zə-sɒːr",
+      "us": "ˈmoʊ-zə-sɑːr"
+    }
+  },
   "moscow": {
     "syllables": {
       "spelling": "Mos-cow",
@@ -42725,6 +49683,36 @@
       ]
     }
   },
+  "mosquitoes": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mosquito"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-squi-toes",
+      "uk": "mə-sˈkiː-təʊz",
+      "us": "mə-ˈskiː-toʊz"
+    }
+  },
+  "mosquitos": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mosquito"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-squi-tos",
+      "uk": "mə-sˈkiː-təʊz",
+      "us": "mə-ˈskiː-toʊz"
+    }
+  },
   "moss": {
     "wordForms": [
       {
@@ -42786,6 +49774,13 @@
           ]
         }
       ]
+    }
+  },
+  "mossy": {
+    "syllables": {
+      "spelling": "mo-ssy",
+      "uk": "ˈmɒ-si",
+      "us": "ˈmɔː-si"
     }
   },
   "most": {
@@ -42895,6 +49890,13 @@
           ]
         }
       ]
+    }
+  },
+  "most-watched": {
+    "syllables": {
+      "spelling": "most-watched",
+      "uk": "məʊst wɒtʃt",
+      "us": "moʊst wɑtʃt"
     }
   },
   "mostly": {
@@ -43014,6 +50016,47 @@
           ]
         }
       ]
+    }
+  },
+  "moth": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "moths"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "diamondback moth",
+        "meanings": [
+          "小菜蛾"
+        ]
+      },
+      {
+        "text": "silkworm moth",
+        "meanings": [
+          "蚕蛾"
+        ]
+      },
+      {
+        "text": "gypsy moth",
+        "meanings": [
+          "舞毒蛾（等于 Porthetria dispar）"
+        ]
+      },
+      {
+        "text": "silk moth",
+        "meanings": [
+          "蚕蛾"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moth",
+      "uk": "mɒθ",
+      "us": "mɔːθ"
     }
   },
   "mother": {
@@ -43186,6 +50229,13 @@
       "slowAudio": "split/mother-in-law.mp3"
     }
   },
+  "motherhood": {
+    "syllables": {
+      "spelling": "mo-ther-hood",
+      "uk": "ˈmʌ-ðə-hʊd",
+      "us": "ˈmʌ-ðər-hʊd"
+    }
+  },
   "motherland": {
     "wordForms": [
       {
@@ -43265,6 +50315,27 @@
           ]
         }
       ]
+    }
+  },
+  "motherly": {
+    "syllables": {
+      "spelling": "mo-ther-ly",
+      "uk": "ˈmʌ-ðə-li",
+      "us": "ˈmʌ-ðər-li"
+    }
+  },
+  "motif": {
+    "syllables": {
+      "spelling": "mo-tif",
+      "uk": "məʊ-ˈtiːf",
+      "us": "moʊ-ˈtiːf"
+    }
+  },
+  "motile": {
+    "syllables": {
+      "spelling": "mo-tile",
+      "uk": "ˈməʊ-taɪl",
+      "us": "ˈmoʊ-t(ə)l"
     }
   },
   "motion": {
@@ -43388,6 +50459,20 @@
           ]
         }
       ]
+    }
+  },
+  "motion-capture": {
+    "syllables": {
+      "spelling": "motion-capture",
+      "uk": "ˈməʊʃ(ə)n ˈkæptʃə(r)",
+      "us": "ˈmoʊʃ(ə)n ˈkæptʃər"
+    }
+  },
+  "motionless": {
+    "syllables": {
+      "spelling": "mo-tion-less",
+      "uk": "ˈməʊ-ʃ(ə)n-ləs",
+      "us": "ˈmoʊ-ʃ(ə)n-ləs"
     }
   },
   "motivate": {
@@ -43621,6 +50706,29 @@
       ]
     }
   },
+  "motivating": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "motivate"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "motivating factor",
+        "meanings": [
+          "激发因子；激发因素"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-ti-va-ting",
+      "uk": "ˈməʊ-tɪ-veɪ-tɪŋ",
+      "us": "ˈmoʊ-tɪ-veɪ-tɪŋ"
+    }
+  },
   "motivation": {
     "wordForms": [
       {
@@ -43750,6 +50858,48 @@
       ]
     }
   },
+  "motivational": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "motivation, motivator"
+        ]
+      },
+      {
+        "kind": "verb",
+        "values": [
+          "motivate"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "motivated"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "motivational techniques",
+        "meanings": [
+          "激励技能；激励方法（motivational technique的复数）"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-ti-va-tio-nal",
+      "uk": "ˌməʊ-tɪ-ˈveɪ-ʃə-n(ə)l",
+      "us": "ˌmoʊ-tɪ-ˈveɪ-ʃə-n(ə)l"
+    }
+  },
+  "motivator": {
+    "syllables": {
+      "spelling": "mo-ti-va-tor",
+      "uk": "ˈməʊ-tɪ-veɪ-tə",
+      "us": "ˈmoʊ-tɪ-veɪ-tər"
+    }
+  },
   "motive": {
     "wordForms": [
       {
@@ -43847,6 +50997,33 @@
           ]
         }
       ]
+    }
+  },
+  "motley": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "motlier"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "motliest"
+        ]
+      },
+      {
+        "kind": "plural",
+        "values": [
+          "motleys"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mot-ley",
+      "uk": "ˈmɒt-li",
+      "us": "ˈmɑːt-li"
     }
   },
   "motor": {
@@ -44005,6 +51182,13 @@
           ]
         }
       ]
+    }
+  },
+  "motor-powered": {
+    "syllables": {
+      "spelling": "motor-powered",
+      "uk": "ˈməʊtə ˌpaʊəd",
+      "us": "ˈmoʊtər ˌpaʊərd"
     }
   },
   "motor-racing": {
@@ -44257,6 +51441,50 @@
       ]
     }
   },
+  "motorcyclist": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "motorcyclists"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-tor-cy-clist",
+      "uk": "ˈməʊ-tə-saɪ-klɪst",
+      "us": "ˈmoʊ-tər-saɪ-klɪst"
+    }
+  },
+  "motorist": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "motorists"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-to-rist",
+      "uk": "ˈməʊ-tə-rɪst",
+      "us": "ˈmoʊ-tə-rɪst"
+    }
+  },
+  "motorists": {
+    "syllables": {
+      "spelling": "mo-to-rists",
+      "uk": "ˈməʊ-tə-rɪsts",
+      "us": "ˈmoʊ-tə-rɪsts"
+    }
+  },
+  "motorize": {
+    "syllables": {
+      "spelling": "mo-to-rize",
+      "uk": "ˈməʊ-tə-raɪz",
+      "us": "ˈmoʊ-tə-raɪz"
+    }
+  },
   "motorway": {
     "wordForms": [
       {
@@ -44336,6 +51564,39 @@
       ]
     }
   },
+  "mottle": {
+    "wordForms": [
+      {
+        "kind": "presentParticiple",
+        "values": [
+          "mottling"
+        ]
+      },
+      {
+        "kind": "thirdPerson",
+        "values": [
+          "mottles"
+        ]
+      },
+      {
+        "kind": "past",
+        "values": [
+          "mottled"
+        ]
+      },
+      {
+        "kind": "pastParticiple",
+        "values": [
+          "mottled"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-ttle",
+      "uk": "ˈmɒ-t(ə)l",
+      "us": "ˈmɑː-t(ə)l"
+    }
+  },
   "motto": {
     "wordForms": [
       {
@@ -44395,6 +51656,34 @@
           ]
         }
       ]
+    }
+  },
+  "mottoes": {
+    "phrases": [
+      {
+        "text": "olympic motto",
+        "meanings": [
+          "奥林匹克格言"
+        ]
+      },
+      {
+        "text": "school motto",
+        "meanings": [
+          "校训"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mot-toes",
+      "uk": "ˈmɒ-təʊz",
+      "us": "ˈmɑː-toʊz"
+    }
+  },
+  "mottos": {
+    "syllables": {
+      "spelling": "mot-tos",
+      "uk": "ˈmɒ-təʊz",
+      "us": "ˈmɑː-toʊz"
     }
   },
   "mould": {
@@ -44715,6 +52004,13 @@
       ]
     }
   },
+  "mountable": {
+    "syllables": {
+      "spelling": "mount-able",
+      "uk": "ˈmaʊnt-əbl",
+      "us": "ˈmaʊnt-əbl"
+    }
+  },
   "mountain": {
     "wordForms": [
       {
@@ -44946,6 +52242,13 @@
       ]
     }
   },
+  "mountaineering": {
+    "syllables": {
+      "spelling": "moun-tai-nee-ring",
+      "uk": "ˌmaʊn-tə-ˈnɪə-rɪŋ",
+      "us": "ˌmaʊn-t(ə)n-ˈɪ-rɪŋ"
+    }
+  },
   "mountainous": {
     "phrases": [
       {
@@ -45026,6 +52329,96 @@
           ]
         }
       ]
+    }
+  },
+  "mountains": {
+    "syllables": {
+      "spelling": "moun-tains",
+      "uk": "ˈmaʊn-tənz",
+      "us": "ˈmaʊn-tɪnz"
+    }
+  },
+  "mountainside": {
+    "syllables": {
+      "spelling": "moun-tain-side",
+      "uk": "ˈmaʊn-tən-saɪd",
+      "us": "ˈmaʊn-t(ə)n-saɪd"
+    }
+  },
+  "mountaintop": {
+    "syllables": {
+      "spelling": "moun-tain-top",
+      "uk": "ˈmaʊn-tən-tɒp",
+      "us": "ˈmaʊn-t(ə)n-tɑːp"
+    }
+  },
+  "mounting": {
+    "phrases": [
+      {
+        "text": "surface mounting",
+        "meanings": [
+          "表面安装；盘面安装；表面装配"
+        ]
+      },
+      {
+        "text": "mounting bracket",
+        "meanings": [
+          "安装支架；固定架"
+        ]
+      },
+      {
+        "text": "mounting machine",
+        "meanings": [
+          "卷绕针布机；包针布机"
+        ]
+      },
+      {
+        "text": "engine mounting",
+        "meanings": [
+          "发动机悬置；引擎支撑，发动机支承"
+        ]
+      },
+      {
+        "text": "mounting surface",
+        "meanings": [
+          "安装面"
+        ]
+      },
+      {
+        "text": "mounting height",
+        "meanings": [
+          "安装高度"
+        ]
+      },
+      {
+        "text": "wall mounting",
+        "meanings": [
+          "壁上安装；墙式安装"
+        ]
+      },
+      {
+        "text": "mounting hole",
+        "meanings": [
+          "安装孔；固定孔"
+        ]
+      },
+      {
+        "text": "mounting plate",
+        "meanings": [
+          "安装板；装配平台；固定台"
+        ]
+      },
+      {
+        "text": "panel mounting",
+        "meanings": [
+          "配电盘装配；面板装配；盘装"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moun-ting",
+      "uk": "ˈmaʊn-tɪŋ",
+      "us": "ˈmaʊn-tɪŋ"
     }
   },
   "mourn": {
@@ -45322,6 +52715,94 @@
       ]
     }
   },
+  "mouses": {
+    "phrases": [
+      {
+        "text": "mouse button",
+        "meanings": [
+          "鼠标按钮"
+        ]
+      },
+      {
+        "text": "Mickey Mouse",
+        "meanings": [
+          "米老鼠"
+        ]
+      },
+      {
+        "text": "mouse pointer",
+        "meanings": [
+          "[计]鼠标指针"
+        ]
+      },
+      {
+        "text": "cat and mouse",
+        "meanings": [
+          "猫戏老鼠；恣意玩弄折磨（像猫对老鼠般）"
+        ]
+      },
+      {
+        "text": "mouse pad",
+        "meanings": [
+          "滑鼠垫"
+        ]
+      },
+      {
+        "text": "optical mouse",
+        "meanings": [
+          "光电鼠标"
+        ]
+      },
+      {
+        "text": "nude mouse",
+        "meanings": [
+          "[医]裸鼠；裸小鼠；无毛鼠（指实验室中饲养的老鼠）"
+        ]
+      },
+      {
+        "text": "like a drowned mouse",
+        "meanings": [
+          "狼狈不堪"
+        ]
+      },
+      {
+        "text": "mouse mat",
+        "meanings": [
+          "鼠标垫"
+        ]
+      },
+      {
+        "text": "field mouse",
+        "meanings": [
+          "田鼠"
+        ]
+      },
+      {
+        "text": "mechanical mouse",
+        "meanings": [
+          "机械鼠标"
+        ]
+      },
+      {
+        "text": "house mouse",
+        "meanings": [
+          "家鼠"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mou-ses",
+      "uk": "ˈmaʊ-sɪz",
+      "us": "ˈmaʊ-sɪz"
+    }
+  },
+  "mousetrap": {
+    "syllables": {
+      "spelling": "mouse-trap",
+      "uk": "ˈmaʊs-træp",
+      "us": "ˈmaʊs-træp"
+    }
+  },
   "moustache": {
     "wordForms": [
       {
@@ -45390,6 +52871,13 @@
           ]
         }
       ]
+    }
+  },
+  "moustached": {
+    "syllables": {
+      "spelling": "mou-stached",
+      "uk": "mə-ˈstɑːʃt",
+      "us": "ˈmʌ-stæʃt"
     }
   },
   "mouth": {
@@ -45534,6 +53022,20 @@
       ]
     }
   },
+  "mouth-to-mouth": {
+    "syllables": {
+      "spelling": "mouth-to-mouth",
+      "uk": "maʊθ-tuː-maʊθ",
+      "us": "maʊθ-tuː-maʊθ"
+    }
+  },
+  "mouth-watering": {
+    "syllables": {
+      "spelling": "mouth-water-ing",
+      "uk": "ˈmaʊθ -wɔːtə-rɪŋ",
+      "us": "ˈmaʊθ-wɔːtə-rɪŋ"
+    }
+  },
   "mouthful": {
     "wordForms": [
       {
@@ -45575,6 +53077,70 @@
           "audio": "phonemes/125.mp3"
         }
       ]
+    }
+  },
+  "mouthguard": {
+    "syllables": {
+      "spelling": "mouth-guard",
+      "uk": "ˈmaʊθ-ɡɑːd",
+      "us": "ˈmaʊθ-ɡɑːrd"
+    }
+  },
+  "mouthpiece": {
+    "syllables": {
+      "spelling": "mouth-piece",
+      "uk": "ˈmaʊθ-piːs",
+      "us": "ˈmaʊθ-ˌpiːs"
+    }
+  },
+  "mouths": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "mouth"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mouths",
+      "uk": "maʊðz",
+      "us": "maʊðz"
+    }
+  },
+  "movable": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "movables"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "movable property",
+        "meanings": [
+          "动产"
+        ]
+      },
+      {
+        "text": "movable type",
+        "meanings": [
+          "[印刷]活字"
+        ]
+      },
+      {
+        "text": "movable platform",
+        "meanings": [
+          "可移动平台，活动平台"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mo-va-ble",
+      "uk": "ˈmuː-və-b(ə)l",
+      "us": "ˈmuː-və-b(ə)l"
     }
   },
   "move": {
@@ -45716,6 +53282,109 @@
           ]
         }
       ]
+    }
+  },
+  "move-and-freeze": {
+    "syllables": {
+      "spelling": "move-and-freeze",
+      "uk": "muːv ənd friːz",
+      "us": "muːv ənd friz"
+    }
+  },
+  "moveable": {
+    "syllables": {
+      "spelling": "mo-vea-ble",
+      "uk": "ˈmuː-və-b(ə)l",
+      "us": "ˈmuː-və-b(ə)l"
+    }
+  },
+  "moved": {
+    "wordForms": [
+      {
+        "kind": "base",
+        "values": [
+          "move"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "on the move",
+        "meanings": [
+          "在活动中，在进行中；四处奔波"
+        ]
+      },
+      {
+        "text": "move on",
+        "meanings": [
+          "往前走，前进；出发，离开"
+        ]
+      },
+      {
+        "text": "move in",
+        "meanings": [
+          "生活于；周旋于；向内投"
+        ]
+      },
+      {
+        "text": "move forward",
+        "meanings": [
+          "向前移动，提步向前；向前发展"
+        ]
+      },
+      {
+        "text": "move into",
+        "meanings": [
+          "移入；迁入"
+        ]
+      },
+      {
+        "text": "move from",
+        "meanings": [
+          "从……搬走；离开……"
+        ]
+      },
+      {
+        "text": "make a move",
+        "meanings": [
+          "走一步；开始行动；搬家"
+        ]
+      },
+      {
+        "text": "move up",
+        "meanings": [
+          "提升，上升；向前移动"
+        ]
+      },
+      {
+        "text": "move towards",
+        "meanings": [
+          "走向；接近"
+        ]
+      },
+      {
+        "text": "move out",
+        "meanings": [
+          "搬出；开始行动"
+        ]
+      },
+      {
+        "text": "move away",
+        "meanings": [
+          "离开；搬走，移开"
+        ]
+      },
+      {
+        "text": "move around",
+        "meanings": [
+          "走来走去；绕着……来回转"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "moved",
+      "uk": "muːvd",
+      "us": "muːvd"
     }
   },
   "movement": {
@@ -46081,6 +53750,109 @@
       "slowAudio": "split/movie theater.mp3"
     }
   },
+  "moviegoer": {
+    "syllables": {
+      "spelling": "mo-vie-goer",
+      "uk": "ˈmuː-vi-ɡəʊə(r)",
+      "us": "ˈmuː-vi-ɡoʊər"
+    }
+  },
+  "movies": {
+    "syllables": {
+      "spelling": "mo-vies",
+      "uk": "ˈmuː-viz",
+      "us": "ˈmuː-viz"
+    }
+  },
+  "moving": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "movingly"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "moving in",
+        "meanings": [
+          "进入；要求；搬家"
+        ]
+      },
+      {
+        "text": "moving forward",
+        "meanings": [
+          "进步；往前行"
+        ]
+      },
+      {
+        "text": "moving average",
+        "meanings": [
+          "移动平均数"
+        ]
+      },
+      {
+        "text": "moving target",
+        "meanings": [
+          "活动目标"
+        ]
+      },
+      {
+        "text": "moving on",
+        "meanings": [
+          "继续前进；勇往直前"
+        ]
+      },
+      {
+        "text": "keep moving",
+        "meanings": [
+          "继续前进"
+        ]
+      },
+      {
+        "text": "moving bed",
+        "meanings": [
+          "移动床"
+        ]
+      },
+      {
+        "text": "fast moving",
+        "meanings": [
+          "快速移动的"
+        ]
+      },
+      {
+        "text": "moving boundary",
+        "meanings": [
+          "移动边界；移动界面"
+        ]
+      },
+      {
+        "text": "moving company",
+        "meanings": [
+          "搬家公司"
+        ]
+      },
+      {
+        "text": "slow moving",
+        "meanings": [
+          "动作缓慢的"
+        ]
+      },
+      {
+        "text": "moving system",
+        "meanings": [
+          "运动系统"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mov-ing",
+      "uk": "ˈmuːv-ɪŋ",
+      "us": "ˈmuːv-ɪŋ"
+    }
+  },
   "mow": {
     "wordForms": [
       {
@@ -46136,6 +53908,20 @@
       ]
     }
   },
+  "mowgli": {
+    "syllables": {
+      "spelling": "Mowgli",
+      "uk": "ˈmaʊɡli",
+      "us": "ˈmaʊɡli"
+    }
+  },
+  "mozambique": {
+    "syllables": {
+      "spelling": "Mo-zam-bique",
+      "uk": "ˌməʊ-zæm-ˈbiːk",
+      "us": "ˌmoʊ-zæm-ˈbiːk"
+    }
+  },
   "mozart": {
     "phrases": [
       {
@@ -46151,6 +53937,13 @@
       "us": "ˈmoʊ-zɑːrt"
     }
   },
+  "mp3": {
+    "syllables": {
+      "spelling": "MP3",
+      "uk": "ˌem piː ˈθriː",
+      "us": "ˌem piː ˈθriː"
+    }
+  },
   "mr": {
     "syllables": {
       "spelling": "Mr.",
@@ -46160,6 +53953,48 @@
     "pronunciation": {
       "wordAudio": "word/mr.mp3",
       "slowAudio": "split/mr.mp3"
+    }
+  },
+  "mr x": {
+    "syllables": {
+      "spelling": "Mr.X",
+      "uk": "ˈmɪstər ɛks",
+      "us": "ˈmɪstər ɛks"
+    }
+  },
+  "mr.": {
+    "syllables": {
+      "spelling": "Mr.",
+      "uk": "ˈmɪstə",
+      "us": "ˈmɪstər"
+    }
+  },
+  "mr. / mrs.": {
+    "syllables": {
+      "spelling": "Mr./Mrs.",
+      "uk": "ˈmɪstə r ˈmɪsɪz",
+      "us": "ˈmɪstər ˈmɪsɪz"
+    }
+  },
+  "mr.white": {
+    "syllables": {
+      "spelling": "Mr.White",
+      "uk": "ˈmɪstə(r).waɪt",
+      "us": "ˈmɪstər.waɪt"
+    }
+  },
+  "mri": {
+    "syllables": {
+      "spelling": "MRI",
+      "uk": "ˌem ɑː(r) ˈaɪ",
+      "us": "ˌem ɑːr ˈaɪ"
+    }
+  },
+  "mris": {
+    "syllables": {
+      "spelling": "MRIs",
+      "uk": "ˌem ɑː r ˈaɪz",
+      "us": "ˌem ɑːr ˈaɪz"
     }
   },
   "mrs": {
@@ -46173,6 +54008,13 @@
       "slowAudio": "split/mrs.mp3"
     }
   },
+  "mrs.": {
+    "syllables": {
+      "spelling": "Mrs.",
+      "uk": "'mɪsɪz",
+      "us": "'mɪsɪz"
+    }
+  },
   "ms": {
     "syllables": {
       "spelling": "Ms.",
@@ -46182,6 +54024,27 @@
     "pronunciation": {
       "wordAudio": "word/ms.mp3",
       "slowAudio": "split/ms.mp3"
+    }
+  },
+  "msc": {
+    "syllables": {
+      "spelling": "MSc",
+      "uk": "ˌem es ˈsiː",
+      "us": "ˌem es ˈsiː"
+    }
+  },
+  "mt": {
+    "syllables": {
+      "spelling": "Mt.",
+      "uk": "maʊnt",
+      "us": "maʊnt"
+    }
+  },
+  "mtv": {
+    "syllables": {
+      "spelling": "MTV",
+      "uk": "ˌem tiː ˈviː",
+      "us": "ˌem tiː ˈviː"
     }
   },
   "much": {
@@ -46310,6 +54173,27 @@
   "muck": {
     "pronunciation": {
       "wordAudio": "word/muck.mp3"
+    }
+  },
+  "mucky": {
+    "wordForms": [
+      {
+        "kind": "comparative",
+        "values": [
+          "muckier"
+        ]
+      },
+      {
+        "kind": "superlative",
+        "values": [
+          "muckiest"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-cky",
+      "uk": "ˈmʌ-ki",
+      "us": "ˈmʌ-ki"
     }
   },
   "mud": {
@@ -46625,6 +54509,42 @@
       ]
     }
   },
+  "mudskipper": {
+    "syllables": {
+      "spelling": "mudskipper",
+      "uk": "ˈmʌdskɪpə",
+      "us": "ˈmʌdskɪpər"
+    }
+  },
+  "mudslide": {
+    "syllables": {
+      "spelling": "muds-lide",
+      "uk": "ˈmʌds-laɪd",
+      "us": "ˈmʌds-laɪd"
+    }
+  },
+  "mufasa": {
+    "syllables": {
+      "spelling": "Mufasa",
+      "uk": "ˈmuːfæsə",
+      "us": "ˈmuːfæsə"
+    }
+  },
+  "muffin": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "muffins"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-ffin",
+      "uk": "ˈmʌ-fɪn",
+      "us": "ˈmʌ-fɪn"
+    }
+  },
   "muffle": {
     "wordForms": [
       {
@@ -46712,6 +54632,44 @@
       ]
     }
   },
+  "muffled": {
+    "phrases": [
+      {
+        "text": "muffle furnace",
+        "meanings": [
+          "马弗炉；隔焰炉；回热炉"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "muffled",
+      "uk": "ˈmʌfld",
+      "us": "ˈmʌfld"
+    }
+  },
+  "muffler": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mufflers"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "exhaust muffler",
+        "meanings": [
+          "排气消声器"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "muff-ler",
+      "uk": "ˈmʌf-lə(r)",
+      "us": "ˈmʌf-lər"
+    }
+  },
   "mug": {
     "wordForms": [
       {
@@ -46786,6 +54744,61 @@
       ]
     }
   },
+  "muisca": {
+    "syllables": {
+      "spelling": "Muisca",
+      "uk": "ˈmuːɪskə",
+      "us": "ˈmuːɪskə"
+    }
+  },
+  "mulan": {
+    "syllables": {
+      "spelling": "Mulan",
+      "uk": "ˈmuːlɑːn",
+      "us": "ˈmuːlɑːn"
+    }
+  },
+  "mulberry": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mulberries"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mulberry silk",
+        "meanings": [
+          "桑蚕丝"
+        ]
+      },
+      {
+        "text": "mulberry leaf",
+        "meanings": [
+          "桑叶"
+        ]
+      },
+      {
+        "text": "mulberry fruit",
+        "meanings": [
+          "桑椹；桑椹粉末"
+        ]
+      },
+      {
+        "text": "mulberry field",
+        "meanings": [
+          "桑园"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mul-be-rry",
+      "uk": "ˈmʌl-bə-ri",
+      "us": "ˈmʌl-be-ri"
+    }
+  },
   "mule": {
     "wordForms": [
       {
@@ -46835,6 +54848,48 @@
           ]
         }
       ]
+    }
+  },
+  "multi-cultural": {
+    "syllables": {
+      "spelling": "mul-ti-cul-tural",
+      "uk": "mʌl-ˈtɪ-kˈʌl-tʃərəl",
+      "us": "mʌl-ˈtɪ-kˈʌl-tʃərəl"
+    }
+  },
+  "multi-ethnic": {
+    "syllables": {
+      "spelling": "mul-ti-eth-nic",
+      "uk": "ˌmʌl-ti ˈeθ-nɪk",
+      "us": "ˈmʌl-tɪˈeθ-nɪk"
+    }
+  },
+  "multi-storey": {
+    "syllables": {
+      "spelling": "mul-ti-storey",
+      "uk": "ˌmʌl-tiˈ-ˈstɔːri",
+      "us": "ˌmʌl-tiˈ-ˈstɔːri"
+    }
+  },
+  "multibillion": {
+    "syllables": {
+      "spelling": "mul-ti-bi-llion",
+      "uk": "ˌmʌl-tɪ-ˈbɪ-ljən",
+      "us": "ˌmʌl-tɪ-ˈbɪ-ljən"
+    }
+  },
+  "multicolored": {
+    "syllables": {
+      "spelling": "multicolored",
+      "uk": "ˌmʌltiˈkʌləd",
+      "us": "ˌmʌltiˈkʌlərd"
+    }
+  },
+  "multicoloured": {
+    "syllables": {
+      "spelling": "multi-coloured",
+      "uk": "ˌmʌlti-ˈkʌləd",
+      "us": "ˌmʌlti-ˈkʌləd"
     }
   },
   "multicultural": {
@@ -46941,6 +54996,27 @@
       ]
     }
   },
+  "multiculturalism": {
+    "syllables": {
+      "spelling": "mul-ti-cultu-ra-lism",
+      "uk": "ˌmʌl-ti-ˈkʌltʃə-rə-lɪzəm",
+      "us": "ˌmʌl-ti-ˌkʌltʃə-rə-lɪzəm"
+    }
+  },
+  "multidimensional": {
+    "syllables": {
+      "spelling": "multidimensional",
+      "uk": "ˌmʌltɪdaɪˈmɛnʃənl",
+      "us": "ˌmʌltɪdaɪˈmɛnʃənl"
+    }
+  },
+  "multifaceted": {
+    "syllables": {
+      "spelling": "mul-ti-fa-ce-ted",
+      "uk": "ˌmʌl-ti-ˈfæ-sɪ-tɪd",
+      "us": "ˌmʌl-ti-ˈfæ-sɪ-tɪd"
+    }
+  },
   "multifarious": {
     "pronunciation": {
       "wordAudio": "word/multifarious.mp3"
@@ -47036,6 +55112,78 @@
           ]
         }
       ]
+    }
+  },
+  "multifunctional": {
+    "syllables": {
+      "spelling": "mul-ti-func-tio-nal",
+      "uk": "ˌmʌl-ti-ˈfʌŋk-ʃə-n(ə)l",
+      "us": "ˌmʌl-ti-ˈfʌŋk-ʃə-n(ə)l"
+    }
+  },
+  "multilateral": {
+    "phrases": [
+      {
+        "text": "multilateral trade",
+        "meanings": [
+          "多边贸易"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mul-ti-la-te-ral",
+      "uk": "ˌmʌl-ti-ˈlæ-tə-rəl",
+      "us": "ˌmʌl-tɪ-ˈlæ-tə-rəl"
+    }
+  },
+  "multimedia": {
+    "phrases": [
+      {
+        "text": "multimedia message",
+        "meanings": [
+          "彩信，多媒体消息"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mul-ti-me-dia",
+      "uk": "ˌmʌl-ti-ˈmiː-diə",
+      "us": "ˌmʌl-ti-ˈmiː-diə"
+    }
+  },
+  "multinational": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "multinationals"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "multinational company",
+        "meanings": [
+          "多国公司"
+        ]
+      },
+      {
+        "text": "multinational corporation",
+        "meanings": [
+          "跨国公司"
+        ]
+      },
+      {
+        "text": "multinational enterprise",
+        "meanings": [
+          "跨国公司"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mul-ti-na-tio-nal",
+      "uk": "ˌmʌl-ti-ˈnæ-ʃ(ə)-nəl",
+      "us": "ˌmʌl-ti-ˈnæ-ʃ(ə)-nəl"
     }
   },
   "multiple": {
@@ -47433,6 +55581,27 @@
       ]
     }
   },
+  "multipurpose": {
+    "syllables": {
+      "spelling": "multipurpose",
+      "uk": "ˌmʌltɪˈpɜːpəs",
+      "us": "ˌmʌltiˈpɜrpəs"
+    }
+  },
+  "multitask": {
+    "syllables": {
+      "spelling": "mul-ti-task",
+      "uk": "ˌmʌl-ti-ˈtɑːsk",
+      "us": "ˌmʌl-ti-ˈtæsk"
+    }
+  },
+  "multitasking": {
+    "syllables": {
+      "spelling": "mul-ti-tas-king",
+      "uk": "ˌmʌl-ti-ˈtɑːs-kɪŋ",
+      "us": "ˌmʌl-ti-ˈtæs-kɪŋ"
+    }
+  },
   "multitude": {
     "wordForms": [
       {
@@ -47527,6 +55696,13 @@
       ]
     }
   },
+  "multitudinous": {
+    "syllables": {
+      "spelling": "multitudinous",
+      "uk": "ˌmʌltɪˈtjuːdɪnəs",
+      "us": "ˌmʌltɪˈtuːdɪnəs"
+    }
+  },
   "mum": {
     "wordForms": [
       {
@@ -47581,6 +55757,13 @@
           ]
         }
       ]
+    }
+  },
+  "mumbai": {
+    "syllables": {
+      "spelling": "Mum-bai",
+      "uk": "mʊm-ˈbaɪ",
+      "us": "mʌm-ˈbaɪ"
     }
   },
   "mumble": {
@@ -47666,6 +55849,13 @@
           ]
         }
       ]
+    }
+  },
+  "mummification": {
+    "syllables": {
+      "spelling": "mummification",
+      "uk": "ˌmʌmɪfɪˈkeɪʃən",
+      "us": "ˌmʌmɪfɪˈkeɪʃən"
     }
   },
   "mummy": {
@@ -48064,6 +56254,73 @@
       ]
     }
   },
+  "municipality": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "municipalities"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-nici-pa-lity",
+      "uk": "mjuː-ˌnɪsɪ-ˈpæ-ləti",
+      "us": "mjuː-ˌnɪsɪ-ˈpæ-ləti"
+    }
+  },
+  "munificence": {
+    "syllables": {
+      "spelling": "munificence",
+      "uk": "mjuːˈnɪfɪsns",
+      "us": "mjuːˈnɪfɪsns"
+    }
+  },
+  "munificent": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "munificence"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-ni-fi-cent",
+      "uk": "mjuː-ˈnɪ-fɪ-s(ə)nt",
+      "us": "mjuː-ˈnɪ-fɪ-s(ə)nt"
+    }
+  },
+  "mural": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "murals"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "mural painting",
+        "meanings": [
+          "壁画"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-ral",
+      "uk": "ˈmjʊə-rəl",
+      "us": "ˈmjʊ-rəl"
+    }
+  },
+  "muralist": {
+    "syllables": {
+      "spelling": "mu-ra-list",
+      "uk": "ˈmjʊ-rə-lɪst",
+      "us": "ˈmjʊ-rə-lɪst"
+    }
+  },
   "murder": {
     "wordForms": [
       {
@@ -48260,6 +56517,21 @@
       ]
     }
   },
+  "murderous": {
+    "wordForms": [
+      {
+        "kind": "adverb",
+        "values": [
+          "murderously"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mur-de-rous",
+      "uk": "ˈmɜː-də-rəs",
+      "us": "ˈmɜːr-də-rəs"
+    }
+  },
   "murky": {
     "wordForms": [
       {
@@ -48411,6 +56683,20 @@
           ]
         }
       ]
+    }
+  },
+  "murres": {
+    "syllables": {
+      "spelling": "murres",
+      "uk": "mɜːz",
+      "us": "mɜːrz"
+    }
+  },
+  "murwillumbah": {
+    "syllables": {
+      "spelling": "Mur-wi-llum-bah",
+      "uk": "ˌmɜː-wɪ-ˈləm-bə",
+      "us": "ˌmɜ:r-wɪ-ˈləm-bə"
     }
   },
   "muscle": {
@@ -48578,6 +56864,13 @@
       ]
     }
   },
+  "muscles": {
+    "syllables": {
+      "spelling": "mu-scles",
+      "uk": "ˈmʌ-s(ə)lz",
+      "us": "ˈmʌ-slz"
+    }
+  },
   "muscular": {
     "phrases": [
       {
@@ -48698,6 +56991,13 @@
           ]
         }
       ]
+    }
+  },
+  "museology": {
+    "syllables": {
+      "spelling": "mu-se-o-lo-gy",
+      "uk": "mjuː-zi-ˈɒ-lə-dʒi",
+      "us": "mjuː-zi-ˈɑː-lə-dʒi"
     }
   },
   "museum": {
@@ -48851,6 +57151,27 @@
       ]
     }
   },
+  "museums": {
+    "syllables": {
+      "spelling": "mu-seums",
+      "uk": "mju-ˈziːəmz",
+      "us": "mju-ˈziːəmz"
+    }
+  },
+  "musher": {
+    "syllables": {
+      "spelling": "mu-sher",
+      "uk": "ˈmʌ-ʃə(r)",
+      "us": "ˈmʌ-ʃər"
+    }
+  },
+  "mushers": {
+    "syllables": {
+      "spelling": "mushers",
+      "uk": "ˈmʌʃəz",
+      "us": "ˈmʌʃərz"
+    }
+  },
   "mushroom": {
     "wordForms": [
       {
@@ -48998,6 +57319,20 @@
           ]
         }
       ]
+    }
+  },
+  "mushrooms": {
+    "syllables": {
+      "spelling": "mush-rooms",
+      "uk": "ˈmʌʃ-rʊmz",
+      "us": "ˈmʌʃ-rʊmz"
+    }
+  },
+  "mushy": {
+    "syllables": {
+      "spelling": "mu-shy",
+      "uk": "ˈmʌ-ʃi",
+      "us": "ˈmʌ-ʃi"
     }
   },
   "music": {
@@ -49377,9 +57712,81 @@
       ]
     }
   },
+  "musicians": {
+    "syllables": {
+      "spelling": "mu-si-cians",
+      "uk": "mjuː-ˈzɪ-ʃənz",
+      "us": "mjuː-ˈzɪ-ʃənz"
+    }
+  },
+  "musk": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "musks"
+        ]
+      },
+      {
+        "kind": "adjective",
+        "values": [
+          "musky"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "musk deer",
+        "meanings": [
+          "[动]麝香鹿，麝"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "musk",
+      "uk": "mʌsk",
+      "us": "mʌsk"
+    }
+  },
   "musket": {
     "pronunciation": {
       "wordAudio": "word/musket.mp3"
+    }
+  },
+  "muslim": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "Muslims"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "text": "Muslim Brotherhood",
+        "meanings": [
+          "穆斯林兄弟会；穆斯林联盟；回教兄弟会"
+        ]
+      },
+      {
+        "text": "Black Muslim",
+        "meanings": [
+          "黑人穆斯林"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "Mus-lim",
+      "uk": "ˈmuz-lɪm",
+      "us": "ˈmʌz-ləm"
+    }
+  },
+  "mussel": {
+    "syllables": {
+      "spelling": "mu-ssel",
+      "uk": "ˈmʌ-səl",
+      "us": "ˈmʌ-səl"
     }
   },
   "must": {
@@ -49497,6 +57904,20 @@
           ]
         }
       ]
+    }
+  },
+  "must-read": {
+    "syllables": {
+      "spelling": "must-read",
+      "uk": "ˈmʌst riːd",
+      "us": "ˈmʌst riːd"
+    }
+  },
+  "must-see": {
+    "syllables": {
+      "spelling": "must-see",
+      "uk": "ˈmʌst siː",
+      "us": "ˈmʌst siː"
     }
   },
   "mustache": {
@@ -49771,6 +58192,27 @@
           ]
         }
       ]
+    }
+  },
+  "mustn't": {
+    "syllables": {
+      "spelling": "mustn't",
+      "uk": "ˈmʌsnt",
+      "us": "ˈmʌsnt"
+    }
+  },
+  "musty": {
+    "syllables": {
+      "spelling": "mu-sty",
+      "uk": "ˈmʌ-sti",
+      "us": "ˈmʌ-sti"
+    }
+  },
+  "mutability": {
+    "syllables": {
+      "spelling": "mu-ta-bi-li-ty",
+      "uk": "ˌmjuː-tə-ˈbɪ-lə-ti",
+      "us": "ˌmjuː-tə-ˈbɪ-lə-ti"
     }
   },
   "mutant": {
@@ -50182,9 +58624,38 @@
       ]
     }
   },
+  "mutineer": {
+    "wordForms": [
+      {
+        "kind": "plural",
+        "values": [
+          "mutineers"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "mu-ti-neer",
+      "uk": "ˌmjuː-tə-ˈnɪə(r)",
+      "us": "ˌmjuː-tə-ˈnɪr"
+    }
+  },
+  "mutinously": {
+    "syllables": {
+      "spelling": "mutinously",
+      "uk": "ˈmjuːtɪnəsli",
+      "us": "ˈmjuːtɪnəsli"
+    }
+  },
   "mutiny": {
     "pronunciation": {
       "wordAudio": "word/mutiny.mp3"
+    }
+  },
+  "mutt": {
+    "syllables": {
+      "spelling": "mutt",
+      "uk": "mʌt",
+      "us": "mʌt"
     }
   },
   "mutter": {
@@ -50436,6 +58907,13 @@
       ]
     }
   },
+  "mutualism": {
+    "syllables": {
+      "spelling": "mu-tua-lism",
+      "uk": "ˈmjuː-tʃʊə-ˌlɪzəm",
+      "us": "ˈmjuː-tʃʊə-lɪzəm"
+    }
+  },
   "mutually": {
     "phrases": [
       {
@@ -50525,6 +59003,13 @@
           ]
         }
       ]
+    }
+  },
+  "muzak": {
+    "syllables": {
+      "spelling": "mu-zak",
+      "uk": "ˈmjuː-zæk",
+      "us": "ˈmjuː-zæk"
     }
   },
   "muzzle": {
@@ -50626,6 +59111,13 @@
       ]
     }
   },
+  "mv": {
+    "syllables": {
+      "spelling": "MV",
+      "uk": "ˌem ˈviː",
+      "us": "ˌem ˈviː"
+    }
+  },
   "my": {
     "phrases": [
       {
@@ -50671,6 +59163,41 @@
           ]
         }
       ]
+    }
+  },
+  "myanmar": {
+    "syllables": {
+      "spelling": "Myan-mar",
+      "uk": "ˈmjæn-mɑː(r)",
+      "us": "ˈmjɑːn-mɑːr"
+    }
+  },
+  "mycelium": {
+    "syllables": {
+      "spelling": "mycelium",
+      "uk": "maɪˈsiːliəm",
+      "us": "maɪˈsiːliəm"
+    }
+  },
+  "myopic": {
+    "wordForms": [
+      {
+        "kind": "noun",
+        "values": [
+          "myopia"
+        ]
+      },
+      {
+        "kind": "adverb",
+        "values": [
+          "myopically"
+        ]
+      }
+    ],
+    "syllables": {
+      "spelling": "my-o-pic",
+      "uk": "maɪ-ˈɒ-pɪk",
+      "us": "maɪ-ˈɑː-pɪk"
     }
   },
   "myriad": {
@@ -50754,6 +59281,13 @@
       ]
     }
   },
+  "myriapod": {
+    "syllables": {
+      "spelling": "myriapod",
+      "uk": "ˈmɪriəpɒd",
+      "us": "ˈmɪriəpɑːd"
+    }
+  },
   "myself": {
     "phrases": [
       {
@@ -50819,6 +59353,13 @@
           ]
         }
       ]
+    }
+  },
+  "mysteries": {
+    "syllables": {
+      "spelling": "my-ste-ries",
+      "uk": "ˈmɪ-stə-riːz",
+      "us": "ˈmɪ-stə-riːz"
     }
   },
   "mysterious": {
@@ -51069,6 +59610,13 @@
       "wordAudio": "word/mystic.mp3"
     }
   },
+  "mystified": {
+    "syllables": {
+      "spelling": "my-sti-fied",
+      "uk": "ˈmɪ-stɪ-faɪd",
+      "us": "ˈmɪ-stɪ-faɪd"
+    }
+  },
   "myth": {
     "wordForms": [
       {
@@ -51110,6 +59658,13 @@
           ]
         }
       ]
+    }
+  },
+  "mythbusters": {
+    "syllables": {
+      "spelling": "MythBusters",
+      "uk": "ˈmɪθˌbʌstəz",
+      "us": "ˈmɪθˌbʌstərz"
     }
   },
   "mythical": {
@@ -51181,6 +59736,13 @@
           ]
         }
       ]
+    }
+  },
+  "mythological": {
+    "syllables": {
+      "spelling": "my-tho-lo-gi-cal",
+      "uk": "ˌmɪ-θə-ˈlɒ-dʒɪ-k(ə)l",
+      "us": "ˌmɪ-θə-ˈlɑː-dʒɪ-k(ə)l"
     }
   },
   "mythology": {
@@ -51271,6 +59833,41 @@
           ]
         }
       ]
+    }
+  },
+  "mytyl": {
+    "syllables": {
+      "spelling": "Mytyl",
+      "uk": "'ˈmɪtɪl",
+      "us": "'ˈmɪtɪl"
+    }
+  },
+  "myxomatosis": {
+    "syllables": {
+      "spelling": "myxo-ma-to-sis",
+      "uk": "ˌmɪksə-mə-ˈtəʊ-sɪs",
+      "us": "ˌmɪksə-mə-ˈtoʊ-sɪs"
+    }
+  },
+  "mzee": {
+    "syllables": {
+      "spelling": "m-zee",
+      "uk": "əm-ˈzeɪ",
+      "us": "əm-ˈzeɪ"
+    }
+  },
+  "mélange": {
+    "syllables": {
+      "spelling": "mélange",
+      "uk": "meɪˈlɑ̃ːʒ",
+      "us": "meɪˈlɑ̃ːʒ"
+    }
+  },
+  "métier": {
+    "syllables": {
+      "spelling": "métier",
+      "uk": "ˈmɛtjɛ",
+      "us": "ˈmɛtjɛ"
     }
   }
 }

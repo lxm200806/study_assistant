@@ -53,6 +53,10 @@
               <text class="summary-value">{{ bookTotal }}</text>
               <text class="summary-label">词数</text>
             </view>
+            <view v-if="bookPhraseCount > 0" class="summary-item">
+              <text class="summary-value">{{ bookPhraseCount }}</text>
+              <text class="summary-label">短语</text>
+            </view>
             <view class="summary-item">
               <text class="summary-value">{{ tally.coverage }}%</text>
               <text class="summary-label">覆盖</text>
@@ -259,10 +263,23 @@ function isMastered(word: MapWordEntry): boolean {
 
 const bookTotal = computed(() => {
   if (scope.value === 'book') {
+    const serverBook = mapData.value?.book
+    if (serverBook?.singleWordCount != null) return serverBook.singleWordCount
     const book = vocabStore.getCurrentBook
-    if (book != null && book.wordCount > 0) return book.wordCount
+    if (book != null) {
+      if (book.singleWordCount != null) return book.singleWordCount
+      if (book.wordCount > 0) return Math.max(0, book.wordCount - (book.phraseCount ?? 0))
+    }
+    if (serverBook != null && serverBook.wordCount > 0) {
+      return Math.max(0, serverBook.wordCount - (serverBook.phraseCount ?? 0))
+    }
   }
   return mapData.value?.words.length ?? 0
+})
+
+const bookPhraseCount = computed(() => {
+  if (scope.value !== 'book') return 0
+  return mapData.value?.book?.phraseCount ?? vocabStore.getCurrentBook?.phraseCount ?? 0
 })
 
 const tally = computed(() => {
@@ -325,7 +342,7 @@ const resultLabel = computed(() => {
   if (total === 0) return '0 个结果'
   const start = (page.value - 1) * PAGE_SIZE + 1
   const end = Math.min(page.value * PAGE_SIZE, total)
-  return `${start}–${end} / 共 ${total} 词`
+  return `${start}–${end} / 共 ${total} 个词条`
 })
 
 function thumbOf(wordId: string): string {

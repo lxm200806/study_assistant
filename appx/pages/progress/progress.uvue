@@ -177,7 +177,9 @@ const zhiyuReadout = computed(() => {
 const wordReadout = computed(() => {
   const day = selected.value
   if (day == null) return '点一根柱子看当天数量'
-  return `${shortDate(day.date)}　${day.wordCount} 词`
+  const phraseCount = day.phraseCount ?? 0
+  const phraseText = phraseCount > 0 ? ` · 短语 ${phraseCount}` : ''
+  return `${shortDate(day.date)}　${day.wordCount} 词${phraseText}`
 })
 const scoreReadout = computed(() => {
   const day = selected.value

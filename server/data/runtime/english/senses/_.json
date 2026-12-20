@@ -1,4 +1,5870 @@
 {
+  "168": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "168"
+        },
+        "sentences": [
+          {
+            "en": "I live at 168 Main Street.",
+            "role": "basic",
+            "zh": "我住在主街168号。"
+          },
+          {
+            "en": "The bus number 168 goes to the city center.",
+            "role": "ext",
+            "zh": "168路公交车开往市中心。"
+          }
+        ],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/wʌn ˈhʌndrəd ənd ˈsɪksti eɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "911": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美国报警电话（相当于中国的110）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈnaɪn wʌn wʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "999": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "九百九十九"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/naɪnˈhʌndrəd ənd θɜːtiːˈnaɪn ˈnaɪn ˈnaɪn ˈnaɪn/",
+      "us": "/naɪnˈhʌndrəd ənd θrity-naɪn ˈnaɪn ˈnaɪn ˈnaɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'at' symbol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "@ 符号"
+        },
+        "sentences": [
+          {
+            "en": "I saw the at' symbol on the keyboard.",
+            "role": "basic",
+            "zh": "我看到键盘上有@符号。"
+          },
+          {
+            "en": "The at' symbol is often used in emails.",
+            "role": "ext",
+            "zh": "@符号经常用于电子邮件中。"
+          }
+        ],
+        "pos": "phr"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/æt ˈsɪmbəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d better": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最好"
+        },
+        "sentences": [
+          {
+            "en": "You had better wear a coat. It's cold outside.",
+            "role": "basic",
+            "zh": "你最好穿件外套。外面很冷。"
+          },
+          {
+            "en": "He had better go to bed early if he wants to get up early.",
+            "role": "ext",
+            "zh": "如果他想早起的话，他最好早点睡觉。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/d ˈbetə(r)/",
+      "us": "/d ˈbetər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想要；“想"
+        },
+        "sentences": [
+          {
+            "en": "I d like a cup of coffee.",
+            "role": "basic",
+            "zh": "我想要一杯咖啡。"
+          },
+          {
+            "en": "He d like to go for a walk.",
+            "role": "ext",
+            "zh": "他想要去散步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/d laɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d like to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想要；愿意"
+        },
+        "sentences": [
+          {
+            "en": "I d like to go for a walk.",
+            "role": "basic",
+            "zh": "我想去散步。"
+          },
+          {
+            "en": "He d like to have some coffee.",
+            "role": "ext",
+            "zh": "他想喝点咖啡。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/d laɪk tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d rather": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宁愿；“would rather”的缩写"
+        },
+        "sentences": [
+          {
+            "en": "I 'd rather stay at home than go out in such a cold day.",
+            "role": "basic",
+            "zh": "在这么冷的天，我宁愿呆在家里也不愿出去。"
+          },
+          {
+            "en": "He 'd rather have coffee than tea.",
+            "role": "ext",
+            "zh": "他宁愿喝咖啡也不愿喝茶。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/d ˈræðər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'to-do' list": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "待办事项清单；“待办事项”名单"
+        },
+        "sentences": [
+          {
+            "en": "I have a lot of things on my to - do list today.",
+            "role": "basic",
+            "zh": "我今天的待办事项清单上有很多事情。"
+          },
+          {
+            "en": "She always writes her to - do list in the morning.",
+            "role": "ext",
+            "zh": "她总是在早上写她的待办事项清单。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/təˈduː lɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "( be) made of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由. .....组成"
+        },
+        "sentences": [
+          {
+            "en": "The table is made of wood.",
+            "role": "basic",
+            "zh": "这张桌子是由木头制成的。"
+          },
+          {
+            "en": "My necklace is made of silver.",
+            "role": "ext",
+            "zh": "我的项链是银制的。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/biː ˈmeɪd əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) covered with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被…覆盖"
+        },
+        "sentences": [
+          {
+            "en": "The table is covered with books.",
+            "role": "basic",
+            "zh": "桌子上堆满了书。"
+          },
+          {
+            "en": "The ground is covered with snow in winter.",
+            "role": "ext",
+            "zh": "冬天地面被雪覆盖着。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː ˈkʌvəd wɪð/",
+      "us": "/bɪ ˈkʌvərd wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) deep in thought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "他在沉思"
+        },
+        "sentences": [
+          {
+            "en": "I often be deep in thought when I'm alone.",
+            "role": "basic",
+            "zh": "当我独自一人时，我经常陷入沉思。"
+          },
+          {
+            "en": "He be deep in thought before answering the question.",
+            "role": "ext",
+            "zh": "在回答问题之前，他陷入沉思。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/biː ˈdiːp ɪn θɔːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) excited about sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到兴奋"
+        },
+        "sentences": [
+          {
+            "en": "I am excited about the party tonight.",
+            "role": "basic",
+            "zh": "我对今晚的派对感到兴奋。"
+          },
+          {
+            "en": "He is excited about his new job.",
+            "role": "ext",
+            "zh": "他对他的新工作感到兴奋。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/bɪˈɪksaɪtɪd əˈbaʊt sʌmθɪŋ/",
+      "us": "/bɪˈɪksaɪtɪd əˈbaʊt sʰemθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) given to something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心于某事"
+        },
+        "sentences": [
+          {
+            "en": "He is given to daydreaming.",
+            "role": "basic",
+            "zh": "他爱做白日梦。"
+          },
+          {
+            "en": "She is given to reading novels all day.",
+            "role": "ext",
+            "zh": "她整天爱读小说。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː ˈɡɪvn tuː ˈsʌmθɪŋ/",
+      "us": "/bɪ ˈɡɪvən tuː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) known as sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被称为……"
+        },
+        "sentences": [
+          {
+            "en": "He is known as a great singer in our town.",
+            "role": "basic",
+            "zh": "他在我们镇上被称为一位伟大的歌手。"
+          },
+          {
+            "en": "This place is known as a tourist attraction.",
+            "role": "ext",
+            "zh": "这个地方被称为一个旅游景点。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː ˈnəʊn əz ˌesˈθɪ/",
+      "us": "/biː ˈnoʊn əz ˌesˈθiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由. .....组成"
+        },
+        "sentences": [
+          {
+            "en": "The committee is made up of five members.",
+            "role": "basic",
+            "zh": "这个委员会由五名成员组成。"
+          },
+          {
+            "en": "This book is made up of several short stories.",
+            "role": "ext",
+            "zh": "这本书由几个短篇故事组成。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː ˈmeɪd ʌp ɒv/",
+      "us": "/biː ˈmeɪd ʌp əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(comic) strip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(漫画)带"
+        },
+        "sentences": [
+          {
+            "en": "I like to read comic strip in my free time.",
+            "role": "basic",
+            "zh": "我喜欢在空闲时间阅读漫画。"
+          },
+          {
+            "en": "He drew a comic strip for the school magazine.",
+            "role": "ext",
+            "zh": "他为校刊画了一个漫画栏。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈkɒmɪk strɪp/",
+      "us": "/ˈkɑːmɪk strɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(every) now and then": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(每)偶尔"
+        },
+        "sentences": [
+          {
+            "en": "I like to go for a walk in the park every now and then.",
+            "role": "basic",
+            "zh": "我喜欢偶尔在公园散步。"
+          },
+          {
+            "en": "He visits his grandparents every now and then.",
+            "role": "ext",
+            "zh": "他偶尔去看望他的祖父母。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈevri naʊ ən ðen/",
+      "us": "/ˈevri noʊ ən ðen/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(one) hundred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（一）百"
+        },
+        "sentences": [
+          {
+            "en": "I have one hundred dollars in my wallet.",
+            "role": "basic",
+            "zh": "我钱包里有一百美元。"
+          },
+          {
+            "en": "There are one hundred students in this school.",
+            "role": "ext",
+            "zh": "这所学校有一百个学生。"
+          }
+        ],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/wʌn ˈhʌndrɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(stand) in one's way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挡在某人的路上"
+        },
+        "sentences": [
+          {
+            "en": "If you want to go for it, I won't stand in your way.",
+            "role": "basic",
+            "zh": "如果你想做这件事，我不会妨碍你。"
+          },
+          {
+            "en": "Don't let anyone stand in your way to success.",
+            "role": "ext",
+            "zh": "不要让任何人阻碍你走向成功。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/stænd ɪn wʌnz ˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(the) great wall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长城"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ɡreɪt wɔːl/",
+      "us": "/ɡreɪt wɔl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(the) moon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "月亮；月球"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ðə muːn/",
+      "us": "/ðə mun/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-abilities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能力；本领；才能；技能"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ə'bɪlətɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ability": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能力；本领；技能"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/əˈbɪlɪti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-able": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有能力的；能够的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkeɪpəb(ə)l/",
+      "us": "/ˈkeɪpəbəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-aided": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辅助的；借助的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeɪdɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-an": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个（不定冠词，用于元音音素开头的单数可数名词前）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常不单独作为一个单词出现，可能是'answer'的简写或误写形式，意为'回答'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ænz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-appointed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被指定的，被任命的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈpɔɪntɪd/",
+      "us": "/əˈpoɪntɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-armed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "武装的；有武器的；有装备的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɑːmd/",
+      "us": "/ˈɑːrmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示行为、过程、状态或结果的名词后缀"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈeɪʃ(ə)n/",
+      "us": "/ˈeɪʃən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行为、动作、状态（的复数形式，常用于构成名词，表示某种行为、动作或状态）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈʃeɪnˌeɪʃnz/",
+      "us": "/əˈʃənˌeɪʃnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-backed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支持的，有后盾的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/bækt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-baiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挑衅；诱饵引诱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbeɪtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-banded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有条纹的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbændɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-barrelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多管的；有数管的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbærəld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-based": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；样本；范例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-basher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "攻击者；抨击者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbæʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bashers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诋毁者；抨击者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbæʃərz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bashing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈抨击；猛烈批评"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbæʃɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bearing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "承受；支撑；带有；方位"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbeərɪŋ/",
+      "us": "/ˈberɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bedded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有……张床的（尤指用于描述房间或建筑可提供的床位数量）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbedɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bedroomed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带卧室的（用于描述房间数量，如'three-bedroomed house'意为'三卧室的房子'）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbedruːmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-behaved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有礼貌的；行为得体的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/bɪˈheɪvd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bellied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大肚子的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbelɪd/",
+      "us": "/ˈbeliːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-billed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有喙的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbɪld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-blooming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛开的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'bluːmɪŋ/",
+      "us": "/'blumɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-boned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有骨头的；多骨的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbəʊnd/",
+      "us": "/ˈboʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钻孔；使厌烦；挖洞"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/bɔː(r)/",
+      "us": "/bɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-born": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出生；天生的；由…所生的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/bɔːn/",
+      "us": "/bɔːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-borne": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由…带来的，由…产生的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbɔːn/",
+      "us": "/ˈbɔːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bottomed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有. ..底的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbɒtəmd/",
+      "us": "/ˈbɑːtəmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-bound": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有界的；受约束的；有义务的；装订的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/baʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-brained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "头脑简单的，单细胞的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪŋɡlˌbreɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-breasted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有胸的（此单词可能是虚构的或特定语境下的用法，因为'breasted'不是一个常见的英语单词，可能指的是具有胸部的特征，但通常在标准英语中不使用此形式来描述人或动物的胸部特征在特定领域或俚语中可能有不同含义）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbrestɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-brimmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带边的，边缘满满的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/brɪmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-budget": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预算"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈbʌdʒɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-buster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破坏者；难词挑战者（尤指游戏中用于消除或破坏一排单词的单词）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbʌstə(r)/",
+      "us": "/ˈbʌstər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-busters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单词粉碎机"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/bʌstəz/",
+      "us": "/bʌstɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-calorie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡路里（热量单位）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈkæləri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-centred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；榜样"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-cheeked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脸颊的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/tʃiːkt/",
+      "us": "/tʃikt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-chested": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胸脯的，有胸的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'tʃestɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-cies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复数形式后缀，通常用于某些以-cy结尾的名词，表示'状态、性质、学科'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-coated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂有……的；覆盖着……的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkəʊtɪd/",
+      "us": "/ˈkoʊtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-commissioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受委托的；定制的；委任的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/kə'mɪʃnd/",
+      "us": "/kə'mɪʃənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-conscious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有意识的；自觉的；神志清醒的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkɒnʃəs/",
+      "us": "/ˈkɑːnʃəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-consuming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耗时的，消耗性的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/kən'sjuːmɪŋ/",
+      "us": "/kən'sumɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-controlled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受控制的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/kən'trəʊld/",
+      "us": "/kən'trold/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-covered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/kʌvəd/",
+      "us": "/'kʌvɚd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-crazed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疯狂的；狂热的；有裂纹的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/kreɪzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-cum-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与. ..一起；总共；累积的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈkʌm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-cy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民主制；民主国家"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈdeməkrəsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常在单词结尾表示过去式或过去分词形式（如walked, finished），但在不同语境下可能有其他含义或作为缩写形式"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/-diːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天；日间；一天里的某个时间段；工作日；一天的活动时间"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-decker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "双层的（尤指双层巴士或双层货车）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈdekər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-drenched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湿透的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/drentʃd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使兴奋；刺激"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪkˈsaɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-edged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有边的；锋利的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈedʒd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-educated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受过教育的；有教养的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈedʒʊkeɪtɪd/",
+      "us": "/ˈedʒəˌkeɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "影响；效果；势力；感染力"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɪnˈfluəns/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ency": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后缀，表示‘…的性质’、‘…学’、‘…术’等"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈensɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-engined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装有引擎的；单引擎的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈendʒɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-enriched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丰富的，加富的，增强的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪn'rɪtʃd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-er": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwɜːkər/",
+      "us": "/ˈwɜːrkər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-est": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美丽的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbjuːtɪfəl/",
+      "us": "/ˈbjuːtɪfl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-eyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独眼的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈweɪ.aɪd/",
+      "us": "/ˈwaɪ.aɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-faced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有…面的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/feɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-figure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(通常与 five,six,seven 等数词连用构成形容词)表示“…位数的”"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/fɪgə/",
+      "us": "/fɪɡjɚ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-filled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满的，填满的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/fɪld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-fired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇的；开除的；射出的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfaɪəd/",
+      "us": "/ˈfaɪərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-first": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第一；首先"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/fɜːst/",
+      "us": "/fɜːrst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-fitting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合的；装配的；试穿的；安装"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈfɪtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-flavoured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加有. ..风味的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfleɪvəd/",
+      "us": "/ˈfleɪvərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-fold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折叠；倍数；层"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/fəʊld/",
+      "us": "/foʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-footed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有. ..足的（尤指单数）；...足的（指动物）；单足站立的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈfʊtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；榜样"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-friendly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "友好的；亲切的；支持的；和睦的；有利的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈfrendli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美丽的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈbjuːtɪfʊl/",
+      "us": "/ˈbjuːtɪfl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-fuls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示'充满... 的'，常用于构成形容词，如'hopefuls'（充满希望的）；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-funded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "资助的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/fʌndɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-goer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "常去某处的人；爱好某种活动的人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɡəʊər/",
+      "us": "/ˈɡoʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-goers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观众；参加者；常去者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/gəʊəz/",
+      "us": "/ɡoɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-going": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正在进行的；要去的；前往的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɡəʊɪŋ/",
+      "us": "/ˈɡoʊɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-grader": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评分者；平地机；成绩评定者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɡreɪdər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-graders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小学生"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/greɪdəz/",
+      "us": "/ɡredɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-grained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "细粒度的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɡreɪnd/",
+      "us": "/ɡrend/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-gram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用以构成复合名词）表示“为搞恶作剧而乔装打扮去给他人送信的人”"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɡ'ræm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-grams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单词-grams的中文释义：词元"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɡræmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-guzzling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂饮的；贪婪地吞咽的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɡʌzlɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-haired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灰白头发的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɡreɪ.heəd/",
+      "us": "/ˈɡreɪ.heərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-hander": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单手球员（尤指棒球或网球中的）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈhændər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-handers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "左撇子（的）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈhændəz/",
+      "us": "/ˈhændərz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-hearted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有心的；热心的；真诚的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈhɑːtɪd/",
+      "us": "/ˈhɑːrtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-high": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高的；高级的；高尚的；高亢的；高难度的；高水平的；高价的；高兴的；上瘾的；高度的；崇高的；高尚的；高的程度；最强烈的；高尚的品德；高水平；高气压区；兴奋剂；高脚杯；高处；高价地；奢侈地；高声地；赞扬地；在高处；向高处；高；由高到低地；至高潮；向高处；高兴；过得快活；奢侈地生活；把……调高；把……升高；高声吟唱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/haɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-hipped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有屋脊的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/hɪpt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-hugging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拥抱的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈhʌɡɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-hulled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去壳的，无壳的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈhʌld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐家"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/mjuːˈzɪʃ(ə)n/",
+      "us": "/mjuːˈzɪʃn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ibilities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能力，性能（的复数形式），可能性"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˌɪləˈbɪlətiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ibility": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能力；性质；可... 性；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪˈbɪlɪti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-icities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "城市性（的）；城市状况（的）；复数形式"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪˈsɪtɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-icity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性质；状态；程度"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪˈsɪtɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简化的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪmplɪfaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更…的；使…；…的人或物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复数后缀，表示'…的复数'或'…的集合'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈiːz/",
+      "us": "/ˈɪiz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-iest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最典型的（假设词，基于'example'）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒmplɪst/",
+      "us": "/ɪɡˈzɑːmplɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简化的；使简化"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪmplɪfaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使. ..化；使...具有某种性质；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɪfaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使…化；使…成；使…具有…性质或状态"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɪfaɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使. ..化；使...成为；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈɪfaɪɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-impaired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受损的；有缺陷的；减弱的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪmˈpeəd/",
+      "us": "/ɪmˈpeərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-impregnated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浸透的；使怀孕的；使充满的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪmpregneɪtɪd/",
+      "us": "/ɪm'preɡnetɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-induced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引起的；感应的；诱发的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪnˈdjuːst/",
+      "us": "/ɪnˈduːst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-infested": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满寄生虫的；被寄生的；瘟疫般的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪn'festɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-inflected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词形变化的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪnˈflektɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱歌"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪŋɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-inspired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受启发的；有灵感的；由…引起的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪn'spaɪəd/",
+      "us": "/ɪn'spaɪɚd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-intensive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密集的；加强的；彻底的；详尽的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪnˈtensɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离子化"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/aɪən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动词后缀）使……化；使……成为；使……具有（某种性质或状态）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孩子气的，幼稚的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈtʃaɪldɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐观主义"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɒptɪmɪzəm/",
+      "us": "/ˈɑːptɪmɪzəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-isms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示. ..主义、...制度、...论等抽象名词后缀；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艺术家"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɑːtɪst/",
+      "us": "/ˈɑːrtɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主义者；... 的人；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪsts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示集合或特性的后缀，如多样性（diversities）、可能性（possibilities）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪˈtiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示性质、状态、程度等后缀，常构成抽象名词"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使…化；使…变成"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认识到的；意识到的；实现的；成为事实的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈriːəlaɪzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-izes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使. ..化；使...变成...；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈaɪzɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-izing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使……化；……化"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈaɪzɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-laden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满载的；充满的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈleɪdn/",
+      "us": "/ˈleɪdᵊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-leaved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有叶的（用于描述植物叶片的数量或特征）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈliːvd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-led": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "领导的；有导向的；由... 带领的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/led/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-legged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单腿的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwʌnˈledɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-length": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "示例；榜样；例子"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-less": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无色的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkʌləlɪs/",
+      "us": "/ˈkʌlərləs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-lier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说谎者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈlaɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-liest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说谎的（lie的最高级形式，形容词）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈlaɪɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；榜样；实例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-limbed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）多肢的，多臂的，多足的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈlɪmbɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-lined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有线条的；有条理的；有界限的；排列成行的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/laɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-lipped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄唇的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈlɪpt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后缀，用于构成形容词或副词，表示'小的'、'稍微的'或'在…之后'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/əl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-load": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装载；负荷；工作量；加载"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ləʊd/",
+      "us": "/loʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-loads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装载量；大量；极多的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ləʊdz/",
+      "us": "/lodz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-lobed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有裂片的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ləʊbd/",
+      "us": "/lobd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-logical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合乎逻辑的，合理的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/lɒdʒɪkl/",
+      "us": "/'lɑdʒɪkl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-logist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物流的；后勤的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ləˈdʒɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-logy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生物学"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/baɪˈɒlədʒi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-looking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看起来的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'lʊkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-loved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被爱的；心爱的；受人喜爱的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/lʌvɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快速地；迅速地"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈkwɪkli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常作为单词的一部分出现，无独立发音和释义（示例中假设为某种语法标记或缩写的一部分，实际发音和释义根据完整单词而定）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈem/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-made": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；榜样；例证"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男人；人类；男子汉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/mæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-mannered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有礼貌的；有风度的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'mænəd/",
+      "us": "/'mænɚd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-meister": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能手；大师"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈmaɪstə(r)/",
+      "us": "/ˈmaɪstər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-meisters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大师们（复数形式，非正式，尤指在某领域有卓越技能或知识的人）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈmaɪstəz/",
+      "us": "/ˈmaɪstərz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发展；开发；研制；成长；进化；开发阶段"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/dɪˈveləpmənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-minded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心的；一心一意的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪŋɡəlˈmaɪndɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-most": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最多的；大多数的；最；极；非常"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/məʊst/",
+      "us": "/moʊst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-mounted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装载的；装上的；固定的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'maʊntɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-mouthed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多嘴的，多言的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈmaʊðɪd/",
+      "us": "/ˈmaʊθɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-nd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；榜样；实例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性质；状态；程度"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈnesnɪs/",
+      "us": "/ˈnesnəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-nourished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得到滋养的；营养充足的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈnʌrɪʃt/",
+      "us": "/ˈnɜːrɪʃt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-nt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当前的；出席的；礼物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpreznt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-n’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/nɒt/",
+      "us": "/nɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示…学的，…论的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈlɒdʒɪkəl/",
+      "us": "/əˈlɑːdʒɪkəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ologist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专家"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əʊˈlɒdʒɪst/",
+      "us": "/oʊˈlɑːdʒɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示学科或学问的后缀"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈlɒdʒi/",
+      "us": "/əˈlɑːdʒi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ophiles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱好. ..的人（常用于构成名词，表示对某事物的极度爱好或热衷，如bibliophiles为书虫，爱书者）；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈfaɪlz/",
+      "us": "/əˈfaɪls/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-or": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颜色"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkʌlə(r)/",
+      "us": "/ˈkʌlər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-organized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有组织的；有条理的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzd/",
+      "us": "/ˈɔːrɡənaɪzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-orientated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面向的；以…为方向的；有…倾向的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɔːriːenteɪtɪd/",
+      "us": "/ˈɔːriənteɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-oriented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-owned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拥有的；所属的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈəʊnd/",
+      "us": "/ˈoʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-people": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人们；人民；人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/piːpl/",
+      "us": "/'pipl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-person": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人；个人；身体；容貌，外表；人称"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈpɜːsn/",
+      "us": "/ˈpɜːrsn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-persons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人们，人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/pɜːsnz/",
+      "us": "/pɝsnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-phile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜爱者；爱好者（常用于构成名词，表示对某事物的喜爱或热衷，如bibliophile为书虫、爱书者）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-philes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱好者；癖好者（尤指对某种特定事物有特别爱好或癖好的人）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈfaɪlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-phobe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛恐惧症患者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/əˈræknəʊfəʊb/",
+      "us": "/əˈræknoʊfoʊb/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-phobes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐惧症患者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfəʊbɪz/",
+      "us": "/ˈfoʊbɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-phobia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐惧症；对某事物的极端或过分的惧怕"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfəʊbiə/",
+      "us": "/ˈfoʊbiə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-phobic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐惧的，恐惧症的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfəʊbɪk/",
+      "us": "/ˈfoʊbɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-piece": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子，样本"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-placed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放置的；已安排的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpleɪst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-plated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镀. ..的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpleɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ply": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动词后缀）表示‘折叠’、‘重叠’或‘使……成倍’；表示‘应用’、‘执行’或‘从事于’"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈplaɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-populated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人口稠密的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/pɒpjʊleɪtɪd/",
+      "us": "/pɑpjuletɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-pounder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炮手；炮兵；大炮"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpaʊndər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-pounders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大炮手；炮手"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/paʊndəz/",
+      "us": "/paʊndɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-powered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "供电的；驱动的；强大的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈpaʊəd/",
+      "us": "/ˈpaʊərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-pronged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三叉的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈprɒŋdɪd/",
+      "us": "/ˈprɑːŋdɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-proof": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防. ..的；耐...的；经得起...的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/pruːf/",
+      "us": "/ˈpruːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-proofed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动词过去分词形式）证明…是可靠的；检验…无错的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpruːfd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-proofing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校对；校订；校样"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈpruːfɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-proofs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防. ..的；耐...的；...不入的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/pruːfs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-proportioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比例匀称的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/prəˈpɔːʃənd/",
+      "us": "/prəˈpɔːrʃənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ranked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排名的，分等级的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ræŋkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ranking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排名"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈræŋkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-rd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/bɜːd/",
+      "us": "/bɜːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-related": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相关的；有联系的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/rɪˈleɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-resistant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抵抗的；有抵抗力的；耐... 的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/rɪˈzɪstənt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-rich": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "富有的；丰富的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrɪtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ridden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满的；被... 所困扰的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrɪdən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-riddled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满的；满是... 的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrɪdld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-rimmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有边的；镶边的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrɪmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-robed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿长袍的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈrəʊbd/",
+      "us": "/ˈroʊbd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-roofed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有屋顶的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈruːft/",
+      "us": "/ˈruːfd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-roomed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有…房间的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈruːmd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-running": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跑步的；流动的；连续的；正在进行的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrʌnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子，样本"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɪɡzɑːmpl/",
+      "us": "/ˈɪɡˌzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-saver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "储蓄者；节省者；救星"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈseɪvə(r)/",
+      "us": "/ˈseɪvər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-savers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节省者；省钱的人；储蓄者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/seɪvəz/",
+      "us": "/sevɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-saving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节省的；节约的；救人的；挽救生命的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'seɪvɪŋ/",
+      "us": "/'sevɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-scarred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有疤痕的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/skɑːd/",
+      "us": "/skɑrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-seater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有座位的（通常指交通工具中的座位数，如汽车、飞机等）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈsiːtə(r)/",
+      "us": "/ˈsiːtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-seaters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "座位数（尤指汽车等交通工具的座位数）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsiːtərz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sexed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有性别的，性别的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsekst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-shaded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有阴影的，遮蔽的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈʃeɪdɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-shaped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；样本；范例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ˈɪɡˈzæmpəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-shirted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿着衬衫的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈʃɜːtɪd/",
+      "us": "/ˈʃɝːtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-shy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "害羞的，腼腆的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ʃaɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sided": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "片面的；单方面的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwʌnˈsaɪdɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-size": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大小；尺寸；规模；尺码"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/saɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大小的；尺寸的；已量尺寸的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/saɪzd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-skinned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皮薄的；无皮的；皮肤裸露的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈskɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sleeved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有袖子的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/sliːvd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-smelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有……气味的；嗅觉的；有嗅觉的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsmelɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-soaked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湿透的；浸透的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/səʊkt/",
+      "us": "/soʊkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sodden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湿透的；浸透的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈsɒdn/",
+      "us": "/ˈsɑːdn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-soled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单底的（如鞋）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈsəʊld/",
+      "us": "/ˈsoʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事；某物；重要的事物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-somethings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一些事情"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/sʌmθɪŋz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-sounding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子，样本"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-spattered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溅有污点的；溅上的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈspætəd/",
+      "us": "/ˈspætərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-speak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说话；发言；演讲"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/spiːk/",
+      "us": "/spik/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-speaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说话的；演讲的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈspiːkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-speed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "速度；速率；快"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/spiːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-spirited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有精神的；生气勃勃的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈspaɪrɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-spoken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口头的；口说的；发音的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈspəʊkən/",
+      "us": "/ˈspoʊkən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-spotting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "识别（词语、声音等）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈspɒtɪŋ/",
+      "us": "/ˈspɑːtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-st": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示状态或状况的后缀，常见于形容词中，如'strongest'中的'-st'表示最高级状态"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-stained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "污染的；有污点的；着色的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/steɪnd/",
+      "us": "/stend/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-stemmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跑；运行；流动"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈrʌnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-storey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "楼层（尤指建筑物中除底层外的楼层）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈstɔːri/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-storeyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "层高的；有…层的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈstɔːrɪd/",
+      "us": "/ˈstɔːrid/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-streaked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有条纹的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/striːkt/",
+      "us": "/'strikɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-style": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子，样本，实例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒmpl/",
+      "us": "/ˈɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tailed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单尾的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/teɪld/",
+      "us": "/teld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-taker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "索取者；接受者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈteɪkər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-takers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接受者，索取者，要价者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/teɪkəz/",
+      "us": "/tekɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗澡；浴室"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/bɑːθ/",
+      "us": "/bæθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拼贴的，镶嵌的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/taɪld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tinted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "着色的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/tɪntɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "信息；资料；情报"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˌɪnfəˈmeɪʃn/",
+      "us": "/ˌɪnfərˈmeɪʃn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示动作、状态或结果的名词后缀，常用于构成抽象名词"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈtɪʒənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-tipped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖端的；有尖端的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈtɪpt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-titled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有标题的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/taɪtld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-toned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单调的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈtəʊnd/",
+      "us": "/ˈtoʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-topped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带顶的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/tɒpt/",
+      "us": "/tɑpt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-torn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撕破的；扯破的；撕裂的；疲惫的；心力交瘁的；挣扎的；激烈的；猛烈的；分裂的；脱粒的；拉掉的；伤透心的；蹂躏的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/tɔːn/",
+      "us": "/tɔrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-toting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "携带；背负；拿着"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/təʊtɪŋ/",
+      "us": "/totɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-trained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过训练的；训练过的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/treɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-trimmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修剪过的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/trimd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-trousered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿裤子的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈtraʊzəd/",
+      "us": "/ˈtraʊzərd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-unfriendly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不友好的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ʌnˈfrendli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "负的；消极的；否定的；阴性的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈneɡətɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-waisted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有腰身的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈweɪstɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-walled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有墙的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwɔːldɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ware": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用于构成表示“器皿”、“货物”等的名词"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/weə(r)/",
+      "us": "/wer/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-watcher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观察者；守望者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwɒtʃər/",
+      "us": "/ˈwɑːtʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-watchers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观察者，观看者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/wɒtʃəz/",
+      "us": "/wɔtʃɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-watching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观看；注视；注意；监视"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwɒtʃɪŋ/",
+      "us": "/ˈwɑːtʃɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-waving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挥手的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈweɪvɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方式；方法；道路；路线；方向；方面"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/weɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-wide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全世界的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwɜːldwaɪd/",
+      "us": "/ˈwɜːrldwaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-winged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有翼的，带翅膀的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/wɪŋd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-wise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子，样本"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɑːmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-woman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女人；成年女子"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwʊmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-word": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子；样本；范例"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-worded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多词的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/wɜːdid/",
+      "us": "/wɝdid/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-words": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单词-words的中文释义：单词-词"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/wɜːdz/",
+      "us": "/wɝdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-worthy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得的；应受... 的；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwɜːði/",
+      "us": "/ˈwɜːrði/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-y": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "例子"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒmpl/",
+      "us": "/ɪɡˈzæmpl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-year-old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…岁的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪər əʊld/",
+      "us": "/ˈjɪər ˌoʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-year-olds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…岁的人（复数形式，用于指一群特定年龄的人）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪə(r)ˌəʊldz/",
+      "us": "/ˈjɪrˌoʊldz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ʼre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩写形式，代表 'are' 的发音"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-ʼs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是（动词be的第三人称单数现在时形式，缩写自is或has）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈɪz/",
+      "us": "/ˈz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有（have的过去式和过去分词形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/hæd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’ll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "will的缩写形式，用于表示将来时态，意为'将，会'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我（的宾格形式，用在动词后）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈem/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’re": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩写，用于表示'are'（是）、'their'（他们的）或'there'（在那里）等单词的简写形式，常见于非正式书写或口语中"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/rɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "所有格标记（表示所属关系）或缩写形式（如is、has、has not等）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "-’ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "助动词have的缩写形式，表示现在完成时态或缩写为'have'的其他时态和语态"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈvɪv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  ".": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "标点符号；表示一句话的结束"
+        },
+        "sentences": [
+          {
+            "en": "I saw a . on the paper.",
+            "role": "basic",
+            "zh": "我在纸上看到一个点。"
+          },
+          {
+            "en": "There is a . at the end of this sentence.",
+            "role": "ext",
+            "zh": "这个句子的末尾有一个点。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/./"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is better than ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "...比...好"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ɪz ˈbetə ðæn/",
+      "us": "/ɪz ˈbetər ðæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is ready.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……准备好了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/... ɪz ˈrɛdi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is too much": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事太过分了；某人受不了某事"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ɪz tuː mʌtʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... plus / minus ... is": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…加/减…等于…"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/plʌs ˈmaɪnəs ɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... times as long as ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…是……的两倍"
+        },
+        "sentences": [
+          {
+            "en": "This rope is three times as long as that one.",
+            "role": "basic",
+            "zh": "这根绳子是那根绳子的三倍长。"
+          },
+          {
+            "en": "My hair is two times as long as yours.",
+            "role": "ext",
+            "zh": "我的头发是你的两倍长。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈtaɪmz æz lɒŋ æz/",
+      "us": "/ˈtaɪmz æz lɔŋ æz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... wants to ... so ... would also be a nice choice.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "...想要...所以...也是一个不错的选择."
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/wɒnts tuː/",
+      "us": "/wɑːnts tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……岁"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪəz əʊld/",
+      "us": "/jɪrz oʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "..for you.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给你……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/fɔː(r) juː/",
+      "us": "/fɔːr juː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10 pieces to the box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每盒装有10件商品"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ten ˈpiːsɪz tu ðə bɒks/",
+      "us": "/ten ˈpiːsɪz tu ðə bɑːks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10 things you need to know about losing weight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《关于减肥你应该知道的十件事》(纪录片名)"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ten θɪŋz juː niːd tə nəʊ əˈbaʊt luːzɪŋ weɪt/",
+      "us": "/ten θɪŋz juː niːd tu noʊ əˈbaʊt luːzɪŋ weɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "100-meter race": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "100米赛跑"
+        },
+        "sentences": [
+          {
+            "en": "I'm going to participate in the 100 - meter race.",
+            "role": "basic",
+            "zh": "我打算参加100米赛跑。"
+          },
+          {
+            "en": "The 100 - meter race is very exciting.",
+            "role": "ext",
+            "zh": "100米赛跑非常令人兴奋。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/wʌn ˈhʌndrəd ˈmiːtə(r) reɪs/",
+      "us": "/wʌn ˈhʌndrəd ˈmiːtər reɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "100-metre hurdles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "100米跨栏"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/wʌn ˈhʌndrəd ˈmiːtə ˈhɜːdlz/",
+      "us": "/wʌn ˈhʌndrəd ˈmiːtər ˈhɝːdlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "100th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第一百"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈhʌndrədθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10:00 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上十点"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/tɛn əˈɛm/",
+      "us": "/tɛn eɪˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第十"
+        },
+        "sentences": [
+          {
+            "en": "I will go there on the 10th.",
+            "role": "basic",
+            "zh": "我将在10号去那里。"
+          },
+          {
+            "en": "The party is on the 10th of this month.",
+            "role": "ext",
+            "zh": "聚会在这个月的10号。"
+          }
+        ],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/tenθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "11:30 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上十一点半"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ɪˈlɛv(ə)n ˈθɜːti əˈɛm/",
+      "us": "/ɪˈlɛv(ə)n ˈθɝːti eɪˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "11:45 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "11:45点"
+        },
+        "sentences": [
+          {
+            "en": "I usually have a break at 11:45 a.m.",
+            "role": "basic",
+            "zh": "我通常在上午11点45分休息。"
+          },
+          {
+            "en": "The meeting will start at 11:45 a.m.",
+            "role": "ext",
+            "zh": "会议将在上午11点45分开始。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈɪləv(ə)nˌfɔː(r)tɪˈfiːv ˈeɪˈem/",
+      "us": "/ˈɪləvənˌfɔːrtɪˈfiːv ˈeɪˈem/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "11th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第十一"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ɪˈlevnθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "12 lines to the page": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每页印有12行内容"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/twelv laɪnz tu ðə peɪdʒ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "12 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "12点"
+        },
+        "sentences": [
+          {
+            "en": "I have lunch at 12 o'clock.",
+            "role": "basic",
+            "zh": "我12点吃午饭。"
+          },
+          {
+            "en": "The meeting starts at 12 o'clock.",
+            "role": "ext",
+            "zh": "会议在12点开始。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈtwelv ˈəʊˈklɒk/",
+      "us": "/ˈtwelv ˈoʊˈklɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "12th": {
     "meanings": [
       {
@@ -20,8 +5886,111 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/twelfθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "15th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第十五"
+        },
+        "sentences": [
+          {
+            "en": "I will go to the concert on the 15th.",
+            "role": "basic",
+            "zh": "我将在15日去音乐会。"
+          },
+          {
+            "en": "She has an appointment on the 15th of this month.",
+            "role": "ext",
+            "zh": "她这个月15日有个约会。"
+          }
+        ],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˌfɪfˈtiːnθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "16000-volt power line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "16000伏电力线"
+        },
+        "sentences": [
+          {
+            "en": "I saw a 16000 - volt power line on my way home.",
+            "role": "basic",
+            "zh": "我在回家的路上看到了一条16000伏特的输电线。"
+          },
+          {
+            "en": "The 16000 - volt power line is very dangerous.",
+            "role": "ext",
+            "zh": "这条16000伏特的输电线非常危险。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌsɪksˈtiːn ˈθaʊz(ə)nd vəʊlt ˈpaʊə(r) laɪn/",
+      "us": "/ˌsɪksˈtiːn ˈθaʊz(ə)nd voʊlt ˈpaʊər laɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1950s electric guitar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "1950年代的电吉他"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈnaɪnˈtiːn-fɪftiːz ɪˈlɛktrɪk ɡɪˈtɑː/",
+      "us": "/ˈnaɪnˈtiːn-fɪftiːz ɪˈlɛktrɪk ɡɪˈtɑr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1:20 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "1:20点"
+        },
+        "sentences": [
+          {
+            "en": "I finally finished my work at 1:20 a.m.",
+            "role": "basic",
+            "zh": "我终于在凌晨1点20分完成了我的工作。"
+          },
+          {
+            "en": "He woke up suddenly at 1:20 a.m.",
+            "role": "ext",
+            "zh": "他在凌晨1点20分突然醒来。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈwʌnˈtuː ˈeɪˈem/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -46,9 +6015,131 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/fɜːst/",
       "us": "/fɜːrst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1st floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一楼；1楼"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the 1st floor.",
+            "role": "basic",
+            "zh": "图书馆在一楼。"
+          },
+          {
+            "en": "I live on the 1st floor.",
+            "role": "ext",
+            "zh": "我住在一楼。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/fɜːst flɔː(r)/",
+      "us": "/fɜːrst flɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2-dimensional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二维的；平面的"
+        },
+        "sentences": [
+          {
+            "en": "We can represent this data in a 2 - dimensional graph.",
+            "role": "basic",
+            "zh": "我们可以在一个二维图表中表示这个数据。"
+          },
+          {
+            "en": "The 2 - dimensional shape looks like a square.",
+            "role": "ext",
+            "zh": "这个二维形状看起来像一个正方形。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/tuː dɪˈmenʃənəl/",
+      "us": "/tuː dɪˈmenʃən(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "200 grams salt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "200 克盐"
+        },
+        "sentences": [
+          {
+            "en": "I need 200 grams salt for this recipe.",
+            "role": "basic",
+            "zh": "我做这个食谱需要200克盐。"
+          },
+          {
+            "en": "Add 200 grams salt to the water.",
+            "role": "ext",
+            "zh": "往水里加200克盐。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈtuːhʌndrəd ɡræmz sɔːlt/",
+      "us": "/ˈtuːhʌndrəd ɡræmz sɔlt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2001: a space odyssey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《2001太空漫游》(科幻小说名)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌtuː θaʊz ə nd ən 'wʌn ə speɪs 'ɒdəsi/",
+      "us": "/ˌtuː 'θaʊz ə nd ən 'wʌn ə speɪs 'ɑːdəsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2022 beijing winter olympics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "2022 年北京冬奥会"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈtwenˈtiːˈtwenˈtiːˈtuː ˈbeɪˈdʒɪŋ ˈwɪntə(r) ˈəʊlɪmps/",
+      "us": "/ˈtwenˈtiːˈtwenˈtiːˈtuː ˈbeɪˈdʒɪŋ ˈwɪntər ˈoʊlɪmps/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -73,6 +6164,7 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/ˈtwentiəθ/"
     },
@@ -99,9 +6191,38 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈtwenti fɜːst/",
       "us": "/ˈtwenti fɜːrst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "22nd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二十二号"
+        },
+        "sentences": [
+          {
+            "en": "I will go to the party on the 22nd.",
+            "role": "basic",
+            "zh": "我将在22日去参加聚会。"
+          },
+          {
+            "en": "The meeting is scheduled for the 22nd of this month.",
+            "role": "ext",
+            "zh": "会议安排在这个月的22日。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈtwenti ˈsekənd/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -126,8 +6247,128 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/ˌtwenti'θəːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "24-7": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全天候的，连续不断的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈtuː fɔː(r) siːvən/",
+      "us": "/ˈtuː fɔːr siːvən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2500-horsepower engine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二千五百匹马力的引擎；2500马力的发动机"
+        },
+        "sentences": [
+          {
+            "en": "The 2500 - horsepower engine is very powerful.",
+            "role": "basic",
+            "zh": "2500马力的发动机非常强劲。"
+          },
+          {
+            "en": "I heard that the new car is equipped with a 2500 - horsepower engine.",
+            "role": "ext",
+            "zh": "我听说这辆新车配备了一个2500马力的发动机。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈtwenti faɪv ˈhɔːspaʊə(r) ˈendʒɪn/",
+      "us": "/ˈtwenti faɪv ˈhɔːrspaʊər ˈendʒɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "25th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第二十五"
+        },
+        "sentences": [
+          {
+            "en": "I'm going to a party on the 25th.",
+            "role": "basic",
+            "zh": "我打算在25日去参加一个聚会。"
+          },
+          {
+            "en": "The event will be held on the 25th of this month.",
+            "role": "ext",
+            "zh": "这个活动将在本月25日举行。"
+          }
+        ],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈtwenti fɪfθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2:30 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午两点半"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/tuː ˈθɜːti əˈpiːˈɛm/",
+      "us": "/tuː ˈθɝːti əˈpiːˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二维的；平面的（=2-dimensional）"
+        },
+        "sentences": [
+          {
+            "en": "I like 2D animations better than 3D ones.",
+            "role": "basic",
+            "zh": "比起3D动画，我更喜欢2D动画。"
+          },
+          {
+            "en": "This game has a cool 2D art style.",
+            "role": "ext",
+            "zh": "这个游戏有很酷的2D美术风格。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/tuː diː/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -152,8 +6393,152 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/ˈsekənd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2nd floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二楼"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈsekənd flɔː(r)/",
+      "us": "/ˈsekənd flɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3-d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三维的；立体的"
+        },
+        "sentences": [
+          {
+            "en": "I watched a 3 - D movie yesterday. It was so cool.",
+            "role": "basic",
+            "zh": "我昨天看了一部3D电影。太酷了。"
+          },
+          {
+            "en": "The 3 - D printing technology is amazing.",
+            "role": "ext",
+            "zh": "3D打印技术令人惊叹。"
+          }
+        ],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "三维（读作 three D)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/θriː diː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3-d printed food": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3D 打印食物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌθriː ˈdiː ˈprɪntɪd fuːd/",
+      "us": "/ˌθriː ˈdiː ˈprɪntəd fuːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3-d printing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3-D打印"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in 3 - D printing.",
+            "role": "basic",
+            "zh": "我对3D打印感兴趣。"
+          },
+          {
+            "en": "3 - D printing can create amazing things.",
+            "role": "ext",
+            "zh": "3D打印可以创造令人惊叹的东西。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/θriː-diː ˈprɪntɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "30 minutes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "30分钟"
+        },
+        "sentences": [
+          {
+            "en": "I usually exercise for 30 minutes every day.",
+            "role": "basic",
+            "zh": "我通常每天锻炼30分钟。"
+          },
+          {
+            "en": "It takes me 30 minutes to get to school.",
+            "role": "ext",
+            "zh": "我到达学校需要30分钟。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈθɜːti ˈmɪnɪts/",
+      "us": "/ˈθɜːrti ˈmɪnɪts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "30% off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打七折"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈθɜːti pəˈsent ɒf/",
+      "us": "/ˈθɝːti pɚˈsɛnt ɔːf/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -178,9 +6563,55 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈθɜːtiəθ/",
       "us": "/ˈθɜːrtiəθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "31st": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三十一号"
+        },
+        "sentences": [
+          {
+            "en": "I will go to the party on 31st of this month.",
+            "role": "basic",
+            "zh": "我将在这个月的31日去参加聚会。"
+          },
+          {
+            "en": "The event is scheduled for 31st December.",
+            "role": "ext",
+            "zh": "这个活动定在12月31日。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈθɜːti fɜːst/",
+      "us": "/ˈθɜːrti fɜːrst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3:00 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午三点"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/θriː əˈpiːˈɛm/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -206,8 +6637,70 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/θriː diː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d film": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立体电影"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/θriː diː fɪlm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d printer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3D打印机"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/θriː diː ˈprɪntə/",
+      "us": "/θriː diː ˈprɪntər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d simulation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三维仿真"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in 3D simulation.",
+            "role": "basic",
+            "zh": "我对3D模拟感兴趣。"
+          },
+          {
+            "en": "The 3D simulation looks so cool.",
+            "role": "ext",
+            "zh": "这个3D模拟看起来很酷。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈsɪmjəˈleɪʃn/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -232,9 +6725,153 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/θɜːd/",
       "us": "/θɜːrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3rd floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三楼"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/θɜːd flɔː(r)/",
+      "us": "/θɜːd flɔːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4 hours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4小时"
+        },
+        "sentences": [
+          {
+            "en": "I need to study for 4 hours today.",
+            "role": "basic",
+            "zh": "我今天需要学习四个小时。"
+          },
+          {
+            "en": "He sleeps for 4 hours every night.",
+            "role": "ext",
+            "zh": "他每晚睡四个小时。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/fɔːr ˈaʊəz/",
+      "us": "/fɔːr ˈaʊɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4-h million trees project": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "400万棵树计划"
+        },
+        "sentences": [
+          {
+            "en": "I heard about the 4 - H Million Trees Project.",
+            "role": "basic",
+            "zh": "我听说过4 - H百万树木项目。"
+          },
+          {
+            "en": "The 4 - H Million Trees Project is really great.",
+            "role": "ext",
+            "zh": "4 - H百万树木项目真的很棒。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈfɔː ˈeɪtʃ ˈmɪljən ˈtriːz ˈprɒdʒekt/",
+      "us": "/ˈfoʊr ˈeɪtʃ ˈmɪljən ˈtriːz ˈprɑːdʒekt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "40 hq container": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "40英尺加高柜"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈfɔːti ˌeɪtʃ ˈkjuː kənˈteɪnə r/",
+      "us": "/ˈfɔːrti ˌeɪtʃ ˈkjuː kənˈteɪnər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "40 minutes away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有40分钟的距离"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈfɔːti ˈmɪnɪts əˈweɪ/",
+      "us": "/ˈfɔːrti ˈmɪnɪts əˈweɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "40th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第四十"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈfɔːtiəθ/",
+      "us": "/ˈfɔːrtiəθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4g mobile coverage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4G移动网络覆盖"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈˈˈfɔːˈdʒiː ˈˈməʊbaɪl ˈˈkʌvərɪdʒ/",
+      "us": "/ˈˈˈfɔːˈdʒiː ˈˈmoʊbaɪl ˈˈkʌvərɪdʒ/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -259,9 +6896,79 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "uk": "/fɔːθ/",
       "us": "/fɔːrθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4x100-metre relay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4x100米接力"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/fɔː taɪmz wʌn ˈhʌndrəd ˈmiːtə ˈriːleɪ/",
+      "us": "/fɔr taɪmz wʌn ˈhʌndrəd ˈmiːtər ˈriːleɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5 layer cardboard box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "五层纸板盒"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈfaɪv ˈleɪə(r) ˈkɑːdbɔːd ˈbɒks/",
+      "us": "/ˈfaɪv ˈleɪər ˈkɑːrdbɔːrd ˈbɑːks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "5点钟"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/faɪv əˈklɒk/",
+      "us": "/faɪv əˈklɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5:30 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午五点半"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/faɪv ˈθɜːti əˈpiːˈɛm/",
+      "us": "/faɪv ˈθɝːti əˈpiːˈɛm/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -286,8 +6993,615 @@
       }
     ],
     "status": "pending",
+    "kind": "word",
     "phonetic": {
       "g": "/fɪfθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "6点钟"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/sɪks əˈklɒk/",
+      "us": "/sɪks əˈklɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "60-metre race": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "60米赛跑"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈsɪksti ˈmiːtə reɪs/",
+      "us": "/ˈsɪksti ˈmiːtər reɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6:00 p.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午6点"
+        },
+        "sentences": [
+          {
+            "en": "I usually have dinner at 6:00 p.m.",
+            "role": "basic",
+            "zh": "我通常在下午6点吃晚饭。"
+          },
+          {
+            "en": "The movie starts at 6:00 p.m.",
+            "role": "ext",
+            "zh": "电影在下午6点开始。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈsɪks ˈpiː.em/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6:15 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午6:15"
+        },
+        "sentences": [
+          {
+            "en": "I usually wake up at 6:15 a.m.",
+            "role": "basic",
+            "zh": "我通常在早上6点15分醒来。"
+          },
+          {
+            "en": "The bus leaves at 6:15 a.m.",
+            "role": "ext",
+            "zh": "公交车在早上6点15分出发。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈsɪksˌtɪf ˈeɪ.em/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第六"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsɪksθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "七点钟"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌsevn əˈklɒk/",
+      "us": "/ˌsevn əˈklɑːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "798 art zone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（北京）798 艺术区"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈsevənˈnaɪntiˈeɪt ˈɑːt ˈzəʊn/",
+      "us": "/ˈsevənˈnaɪntiˈeɪt ˈɑːrt ˈzoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7:00 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上七点"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈsɛv(ə)n əˈɛm/",
+      "us": "/ˈsɛv(ə)n eɪˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7:30 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上7:30"
+        },
+        "sentences": [
+          {
+            "en": "I usually have breakfast at 7:30 a.m.",
+            "role": "basic",
+            "zh": "我通常在早上7点30分吃早饭。"
+          },
+          {
+            "en": "The meeting starts at 7:30 a.m.",
+            "role": "ext",
+            "zh": "会议在早上7点30分开始。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈsevntɪːti ˈeɪ.em/",
+      "us": "/ˈsevnˌtɪrti ˈeɪ.em/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第七"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈsevnθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "8 items or less": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "8件物品以下"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/eɪt ˈaɪtəmz ɔː lɛs/",
+      "us": "/eɪt ˈaɪtəmz ɔːr lɛs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "8:00 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晚上八点"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/eɪt əˈpiːˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "8th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第八"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeɪtθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "9:30 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上九点半"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/naɪn ˈθɜːti əˈɛm/",
+      "us": "/naɪn ˈθɝːti eɪˈɛm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "9th": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第九"
+        },
+        "sentences": [],
+        "pos": "num"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈnaɪnθ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "à la": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按照……的方式；以……的风格"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ɑːlə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "à la carte": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随点随做的；菜单上单独定价的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ɑː lɑː ˈkɑːt/",
+      "us": "/ə ˈlɑː kɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "éclair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "法式奶油泡芙"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/eɪˈkleər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "éclairs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泡芙"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/eɪˈkleəz/",
+      "us": "/eɪˈkleər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "éclat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辉煌；显赫；声誉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/eɪˈklɑː/",
+      "us": "/eˈklɑː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "élan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "活力；热忱；干劲"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈeɪlæn/",
+      "us": "/ˈeɪlɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "émigré": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流亡者；移居国外者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeɪmɪˈɡreɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "émigrés": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移民者（尤指因政治或宗教原因离开本国的人）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈeɪmɪˈɡreɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "épée": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长剑"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/eɪˈpiː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "épées": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长剑（复数形式，尤指旧时用于决斗或战斗的剑）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/eɪˈpiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "‘n’": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母n（代表鼻音）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/en/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "’cause": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "因为（非正式缩写，等同于'because'）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈkɒz/",
+      "us": "/ˈkɔːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "’cos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非正式缩写，用于表示'because'"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈkɒz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“i can't dreamer within”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《点亮心中奇梦》（歌曲名）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/aɪ kɑːnt driːmə(r) wɪˈðɪn/",
+      "us": "/aɪ kænt ˈdriːmər wɪˈðɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“march of the volunteers”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《义勇军进行曲》（歌曲名）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/mɑːtʃ əv ðə ˌvɒlənˈtɪəz/",
+      "us": "/mɑːrtʃ əv ðə ˌvɑːlənˈtɪrz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“one earth one family”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《和光同春》（歌曲名）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/wʌn ɜːθ wʌn ˈfæməli/",
+      "us": "/wʌn ɜːrθ wʌn ˈfæməli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ﬂag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旗帜"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/flæɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ﬂamenco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗拉门戈舞（西班牙的一种舞蹈）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/fləˈmɛŋkəʊ/",
+      "us": "/fləˈmɛŋkoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ﬂower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈflaʊə/",
+      "us": "/ˈflaʊər/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -301,9 +7615,108 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "uk": "/ˌfɜːst ˈhænd/",
       "us": "/ˌfɜːrst ˈhænd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（beijing opera）facial make-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(京剧)脸谱"
+        },
+        "sentences": [
+          {
+            "en": "I'm interested in Beijing opera facial make - up.",
+            "role": "basic",
+            "zh": "我对京剧脸谱感兴趣。"
+          },
+          {
+            "en": "He is learning about Beijing opera facial make - up.",
+            "role": "ext",
+            "zh": "他正在了解京剧脸谱。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈbeɪdʒɪŋ ˈɒpərə ˈfeɪʃəl ˈmeɪkʌp/",
+      "us": "/ˈbeɪdʒɪŋ ˈɑːpərə feɪʃəl ˈmeɪkʌp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（be） covered with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖着"
+        },
+        "sentences": [],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː ˈkʌvəd wɪð/",
+      "us": "/biː ˈkʌvərd wɪð/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（be） made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……组成"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/biː meɪd ʌp ɒv/",
+      "us": "/biː meɪd ʌp əv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（the）moon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "月亮，月球"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ðə muːn/",
+      "us": "/ðə mun/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（the）sun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ðə sʌn/"
     },
     "origin": "zhiyuwords-sqlite"
   }

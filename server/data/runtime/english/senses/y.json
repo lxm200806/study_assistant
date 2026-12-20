@@ -1,4 +1,170 @@
 {
+  "y": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母Y"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/waɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y chromosome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Y染色体；Y 染色体"
+        },
+        "sentences": [
+          {
+            "en": "The Y chromosome determines male characteristics.",
+            "role": "basic",
+            "zh": "Y染色体决定男性特征。"
+          },
+          {
+            "en": "Only males have a Y chromosome.",
+            "role": "ext",
+            "zh": "只有男性有Y染色体。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈwaɪ krəʊməsəʊm/",
+      "us": "/ˈwaɪ kroʊməsoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y chromosomes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Y染色体（男性特有的性染色体）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈwaɪ ˈkrəʊməsəʊmz/",
+      "us": "/ˈwaɪ ˈkroʊməsoʊmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Y的（所有格形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y, y": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第二十五个英文字母；表示胜利或成功的手势；某些情况下的缩写或首字母缩写"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/waɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y-axis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵坐标轴；Y轴"
+        },
+        "sentences": [
+          {
+            "en": "The point moves along the Y - axis.",
+            "role": "basic",
+            "zh": "这个点沿着Y轴移动。"
+          },
+          {
+            "en": "We need to consider the value on the Y - axis.",
+            "role": "ext",
+            "zh": "我们需要考虑Y轴上的值。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪˌæksɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y-fronts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（男士）紧身内裤，三角裤"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪˌfrʌnts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yaba market": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Yaba的兴奋剂市场"
+        },
+        "sentences": [
+          {
+            "en": "I went to the Yaba market yesterday.",
+            "role": "basic",
+            "zh": "我昨天去了亚巴市场。"
+          },
+          {
+            "en": "The Yaba market is very crowded on weekends.",
+            "role": "ext",
+            "zh": "亚巴市场在周末非常拥挤。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɑːbə ˈmɑːkɪt/",
+      "us": "/ˈjɑːbə ˈmɑːrkɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
   "yacht": {
     "meanings": [
       {
@@ -22,6 +188,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɒt/",
       "us": "/jɑːt/"
@@ -30,6 +197,504 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yachting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驾驶游艇；帆船运动"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒtɪŋ/",
+      "us": "/ˈjɑtɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yachts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游艇"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒts/",
+      "us": "/ˈjɑːts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yachtsman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驾驶游艇（或快艇）的人；帆船比赛选手"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒtsmən/",
+      "us": "/ˈjɑtsmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yachtsmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游艇驾驶员"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɒtsmən/",
+      "us": "/jɑtsmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yachtswoman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驾驶游艇（或快艇）的女子；帆船比赛女选手"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒtsmən/",
+      "us": "/ˈjɑtsˌwʊmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yachtswomen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女游艇驾驶员（或拥有者）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒtswɪmɪn/",
+      "us": "/ˈjɑːtswɪmɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yahoo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于表示极度高兴或兴奋）哇，啊,招摇的年轻人；富家公子"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɑ:hu:/",
+      "us": "/'jɑhu/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yahoos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅虎的复数形式（非正式用法）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɑ:hʊz:/",
+      "us": "/jɑhʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牦牛"
+        },
+        "sentences": [
+          {
+            "en": "I saw a yak on the mountain.",
+            "role": "basic",
+            "zh": "我在山上看到一头牦牛。"
+          },
+          {
+            "en": "The yak is a big animal.",
+            "role": "ext",
+            "zh": "牦牛是一种大型动物。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yaks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牦牛"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jæks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yakutsk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅库茨克"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɑːˈkʊtsk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耶鲁；耶鲁（男子名）"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yale is a very famous university.",
+            "role": "basic",
+            "zh": "我听说耶鲁是一所非常著名的大学。"
+          },
+          {
+            "en": "He wants to study at Yale.",
+            "role": "ext",
+            "zh": "他想要在耶鲁学习。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jeɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薯蓣；山药"
+        },
+        "sentences": [
+          {
+            "en": "I bought a yam at the market.",
+            "role": "basic",
+            "zh": "我在市场买了一个山药。"
+          },
+          {
+            "en": "The yam looks very big.",
+            "role": "ext",
+            "zh": "这个山药看起来很大。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "<爱尔兰；苏格兰>猫叫"
+        },
+        "sentences": [],
+        "pos": "vi"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山药"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jæmz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yan zhenqing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颜真卿（709—784，唐代书法家）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˌjæn dʒenˈtʃɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yan'an": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延安"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæn ˈæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yan'an revolutionary memorial hall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(延安)延安革命纪念馆"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjænˈæn ˌrevəˈluːʃənəri məˈmɔːriəl hɔːl/",
+      "us": "/ˈjænˈæn ˌrevəˈluːʃəneri məˈmɔːriəl hɔːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yancheng nature reserve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（江苏）盐城自然保护区"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjænˈtʃeŋ ˈneɪtʃə(r) rɪˈzɜːv/",
+      "us": "/ˈjænˈtʃeŋ ˈneɪtʃər rɪˈzɜːrv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yancheng wetland rare birds national nature reserve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盐城湿地珍禽国家级自然保护区"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjæn.tʃeŋ ˈwet.lænd reə bɜːdz ˈnæʃ.nəl ˈneɪ.tʃə rɪˈzɜːv/",
+      "us": "/ˈjæn.tʃeŋ ˈwet.lænd rer bɜːrdz ˈnæʃ.nəl ˈneɪ.tʃər rɪˈzɜːrv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扬西"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjænsi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yandang mountain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雁荡山"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɑːnˈdɑːŋ ˈmaʊntən/",
+      "us": "/jɑnˈdɑŋ ˈmaʊntən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yang": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳（中国阴阳学中积极的、阳性的宇宙要素）；（中）杨（姓氏）"
+        },
+        "sentences": [
+          {
+            "en": "My friend Yang is a very nice person.",
+            "role": "basic",
+            "zh": "我的朋友杨是一个非常好的人。"
+          },
+          {
+            "en": "I saw Yang at the supermarket yesterday.",
+            "role": "ext",
+            "zh": "我昨天在超市看到杨了。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yang liwei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杨利伟：杨利伟（1965年6月21日—）；辽宁绥中人；中华人民共和国首位进入太空的航天员；2003年10月15日乘神舟五号飞船首次、也是唯一一次进入太空"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yang Liwei is a great astronaut.",
+            "role": "basic",
+            "zh": "我听说杨利伟是一位伟大的宇航员。"
+          },
+          {
+            "en": "Yang Liwei has made China proud.",
+            "role": "ext",
+            "zh": "杨利伟让中国感到骄傲。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjæŋ liˈwaɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yangguang junior high school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光初级中学"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjæŋˌgwɑːŋ ˈdʒuːniə(r) haɪ skuːl/",
+      "us": "/ˈjæŋˌgwɑŋ ˈdʒuːniər haɪ skuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yangtze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扬子江（长江）；长江"
+        },
+        "sentences": [
+          {
+            "en": "The Yangtze River is very long.",
+            "role": "basic",
+            "zh": "长江非常长。"
+          },
+          {
+            "en": "I live near the Yangtze.",
+            "role": "ext",
+            "zh": "我住在长江附近。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæŋzi/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yangtze river": {
     "meanings": [
@@ -53,6 +718,7 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "uk": "/ˈjæŋtsi ˈrɪvər/",
       "us": "/ˈjæŋtsi ˈrɪvɚ/"
@@ -81,9 +747,216 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "uk": "/ˈjæŋzi ˈrɪvə ˈdɒlfɪn/",
       "us": "/ˈjæŋzi ˈrɪvər ˈdɑːlfɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛拉；猛拽"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæŋk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yanked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛然拉脱（或拉出、扯掉等）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæŋkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yanked off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛拉下来，扯掉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jæŋkt ɒf/",
+      "us": "/jæŋkt ɔːf/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yankee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美国佬；（美国人中的）北方佬"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yankee is a term often used in the United States.",
+            "role": "basic",
+            "zh": "我听说‘Yankee’是在美国经常被使用的一个术语。"
+          },
+          {
+            "en": "The Yankee has a unique cultural identity.",
+            "role": "ext",
+            "zh": "‘Yankee’有独特的文化身份。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæŋki/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yankees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洋基队（美国职业棒球大联盟中的纽约洋基队）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæŋkiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yanking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）用力地拉拽，猛拉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæŋkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yanks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国俚语）对北方佬的亲切称呼，尤指对来自美国东北部的人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæŋks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yao yuan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姚源"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jaʊ juˈɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（小狗）狂吠，汪汪乱叫,哇啦哇啦地说个不停；瞎扯"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yapped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喋喋不休地说"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jæpt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yapping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喋喋不休地说；吠叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæpɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yaps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）快速的谈话或闲聊声"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jæps/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -110,6 +983,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɑːd/",
       "us": "/jɑːrd/"
@@ -118,6 +992,155 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yard sale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "庭院拍卖会；庭院旧货出售"
+        },
+        "sentences": [
+          {
+            "en": "I found a great old book at the yard sale.",
+            "role": "basic",
+            "zh": "我在庭院旧货出售中发现了一本很棒的旧书。"
+          },
+          {
+            "en": "We are going to have a yard sale this weekend.",
+            "role": "ext",
+            "zh": "我们这个周末打算举办一场庭院旧货出售。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɑːd seɪl/",
+      "us": "/ˈjɑːrd seɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yard sales": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "庭院甩卖（指在自家院子或门前进行的二手物品售卖活动）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɑːd seɪlz/",
+      "us": "/ˈjɑːrd seɪlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yardarm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桁端"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɑːdɑːm/",
+      "us": "/ˈjɑːrdɑːm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yardie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指涉及毒品交易的）牙买加犯罪集团成员"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɑ:di/",
+      "us": "/ˈjɑrdi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yardies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帮派成员（尤指牙买加裔英国人的犯罪组织中的成员）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɑːdiːz/",
+      "us": "/ˈjɑːrdiːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "码（长度单位）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɑ:dz/",
+      "us": "/jɑdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yardstick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "衡量标准；评判尺度；准绳"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɑ:dstɪk/",
+      "us": "/ˈjɑrdstɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yardsticks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "量尺"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jɑ:dstɪks/",
+      "us": "/'jɑdstɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yarn": {
     "meanings": [
@@ -142,6 +1165,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɑːn/",
       "us": "/jɑːrn/"
@@ -149,6 +1173,89 @@
     "topic": "daily",
     "level": "B1",
     "origin": "word-atlas"
+  },
+  "yarns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纱线；长篇大论地说；毛线"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɑːnz/",
+      "us": "/jɑːrnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yasmin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(人名)亚丝敏"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjæzmɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yaw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（飞机或船）偏航，偏离航线"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɔ:/",
+      "us": "/jɔ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yawed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偏航的，偏离航线的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɒd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yawing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偏航"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jɔ:ɪŋ/",
+      "us": "/'jɔɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yawn": {
     "meanings": [
@@ -173,6 +1280,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jɔːn/"
     },
@@ -180,6 +1288,207 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yawned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打哈欠"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɔːnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yawning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打哈欠的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jɔ:nɪŋ/",
+      "us": "/'jɔnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yawns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打哈欠"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɔːnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yaws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅司病"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɔ:z/",
+      "us": "/jɔz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耶；哇（因高兴而欢呼）"
+        },
+        "sentences": [
+          {
+            "en": "I got a new dress today, yay!",
+            "role": "basic",
+            "zh": "我今天得到了一条新裙子，耶！"
+          },
+          {
+            "en": "We are going to the park tomorrow, yay.",
+            "role": "ext",
+            "zh": "我们明天要去公园，好呀。"
+          }
+        ],
+        "pos": "int"
+      },
+      {
+        "meaning": {
+          "zh": "这么；非常"
+        },
+        "sentences": [],
+        "pos": "adv"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yay!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耶！好哇！（感叹词）"
+        },
+        "sentences": [],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ychromosome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Y染色体"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈwaɪkrəʊməsəʊm/",
+      "us": "/ˈwaɪkroʊməsoʊm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宽的；广泛的；远离目标的；宽阔的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/waɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "码（长度单位，等于3英尺或0. 9144米）；"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你们，汝等，尔辈（you的过时用法，诗歌或宗教用语）,（模仿the的旧时书面形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ji:/",
+      "us": "/ji/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（yes的过时用法，用于诗歌或宗教语言）是，对,（用于口头表决或表示同意）对，是"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jeɪ/",
+      "us": "/je/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yeah": {
     "meanings": [
@@ -204,6 +1513,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jeə/"
     },
@@ -235,6 +1545,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɪə/",
       "us": "/jɪr/"
@@ -243,6 +1554,295 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "year after year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年年；每年"
+        },
+        "sentences": [
+          {
+            "en": "I see the same people year after year at this event.",
+            "role": "basic",
+            "zh": "我每年在这个活动上都看到同样的人。"
+          },
+          {
+            "en": "The flowers bloom year after year in this garden.",
+            "role": "ext",
+            "zh": "这些花在这个花园里年复一年地盛开。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə ˈɑːftə jɪə(r)/",
+      "us": "/jɪr ˈæftər jɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年鉴，年历"
+        },
+        "sentences": [
+          {
+            "en": "I found my year book from high school.",
+            "role": "basic",
+            "zh": "我找到了我高中时的年鉴。"
+          },
+          {
+            "en": "The year book has a lot of pictures.",
+            "role": "ext",
+            "zh": "这本年鉴有很多照片。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə bʊk/",
+      "us": "/jɪr bʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year by year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年又一年地；逐年"
+        },
+        "sentences": [
+          {
+            "en": "The price of the house is increasing year by year.",
+            "role": "basic",
+            "zh": "房子的价格逐年上涨。"
+          },
+          {
+            "en": "The trees in this forest are growing taller year by year.",
+            "role": "ext",
+            "zh": "这片森林里的树木逐年长高。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə baɪ jɪə(r)/",
+      "us": "/jɪr baɪ jɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year in and year out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年复一年地；一年到头"
+        },
+        "sentences": [
+          {
+            "en": "He works hard year in and year out.",
+            "role": "basic",
+            "zh": "他年复一年地努力工作。"
+          },
+          {
+            "en": "She practices the piano year in and year out.",
+            "role": "ext",
+            "zh": "她年复一年地练习钢琴。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə ɪn ænd jɪə aʊt/",
+      "us": "/jɪr ɪn ænd jɪr aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year in year out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连续多年；年年"
+        },
+        "sentences": [
+          {
+            "en": "I do the same job year in year out.",
+            "role": "basic",
+            "zh": "我年复一年地做着同样的工作。"
+          },
+          {
+            "en": "He goes fishing year in year out.",
+            "role": "ext",
+            "zh": "他年复一年地去钓鱼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə ɪn jɪə aʊt/",
+      "us": "/jɪr ɪn jɪr aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year in, year out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年复一年"
+        },
+        "sentences": [
+          {
+            "en": "I do the same job year in, year out.",
+            "role": "basic",
+            "zh": "我年复一年地做着同样的工作。"
+          },
+          {
+            "en": "He goes fishing at the same place year in, year out.",
+            "role": "ext",
+            "zh": "他年复一年地在同一个地方钓鱼。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə ɪn jɪə aʊt/",
+      "us": "/jɪr ɪn jɪr aʊt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year round": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全年"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪə raʊnd/",
+      "us": "/jɪr raʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year-long": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一整年的；持续一年的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jə: lɔŋ/",
+      "us": "/jɪr lɔŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "year-round": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全年的；整整一年的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjə:ˈraund/",
+      "us": "/ˈjɪrˈraʊnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearbook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年鉴；年刊"
+        },
+        "sentences": [
+          {
+            "en": "I found my yearbook from high school yesterday.",
+            "role": "basic",
+            "zh": "我昨天找到了我高中时的年鉴。"
+          },
+          {
+            "en": "The yearbook has a lot of pictures of our classmates.",
+            "role": "ext",
+            "zh": "年鉴上有很多我们同学的照片。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪəbʊk/",
+      "us": "/ˈjɪrbʊk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearbooks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年鉴集"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jɜ:bʊks/",
+      "us": "/'jɜbʊks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearlong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一年间的(持续一年的)"
+        },
+        "sentences": [],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪəlɒŋ/",
+      "us": "/ˈjɪrlɔːŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yearly": {
     "meanings": [
@@ -286,6 +1886,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjɪəli/",
       "us": "/ˈjɪrli/"
@@ -317,6 +1918,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɜːn/",
       "us": "/jɜːrn/"
@@ -325,6 +1927,173 @@
     "level": "C1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yearned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望，向往"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɪːnd/",
+      "us": "/jɪrnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；向往"
+        },
+        "sentences": [
+          {
+            "en": "I have a yearning for my hometown.",
+            "role": "basic",
+            "zh": "我思念我的家乡。"
+          },
+          {
+            "en": "She has a yearning to see the ocean.",
+            "role": "ext",
+            "zh": "她渴望看到大海。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "渴望的；向往的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "渴望；渴求"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɜːnɪŋ/",
+      "us": "/ˈjɜːrnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearnings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望，向往"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪərnɪŋz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yearns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；向往"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪərnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "years": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年 ( year的名词复数 )"
+        },
+        "sentences": [
+          {
+            "en": "I have lived here for years.",
+            "role": "basic",
+            "zh": "我已经在这里住了很多年了。"
+          },
+          {
+            "en": "It takes years to master a new language.",
+            "role": "ext",
+            "zh": "掌握一门新语言需要很多年时间。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪəz/",
+      "us": "/ˈjɪrz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "years ago": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很多年前"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɪərz əˈɡəʊ/",
+      "us": "/jɪərz əˈɡoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…岁"
+        },
+        "sentences": [
+          {
+            "en": "My little sister is five years old.",
+            "role": "basic",
+            "zh": "我的小妹妹五岁了。"
+          },
+          {
+            "en": "He is ten years old and very naughty.",
+            "role": "ext",
+            "zh": "他十岁了，非常淘气。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɪəz ˈəʊld/",
+      "us": "/ˈjɪrz ˈoʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yeast": {
     "meanings": [
@@ -349,6 +2118,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jiːst/"
     },
@@ -356,6 +2126,108 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yeast extract": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酵母膏；酵母精"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ji:st iksˈtrækt/",
+      "us": "/jist ɪkˈstrækt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeast extracts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酵母提取物"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ji:st iksˈtrækts/",
+      "us": "/jist ɪkˈstrækts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeasts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酵母"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjiːsts/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeasty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发酵的；酵母味的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈji:sti/",
+      "us": "/ˈjisti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yee-ha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈哈!"
+        },
+        "sentences": [],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jiː hɑː/",
+      "us": "/ji hɑ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelena isinbayeva": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "叶莲娜·伊辛巴耶娃"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jəˈlɛnə ˌɪsɪnˈbaɪəvə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yell": {
     "meanings": [
@@ -380,6 +2252,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jel/"
     },
@@ -387,6 +2260,146 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yell and cry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "边哭边喊"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jel ænd kraɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yell at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对...大喊大叫；大声责骂"
+        },
+        "sentences": [
+          {
+            "en": "My mom will yell at me if I don't clean my room.",
+            "role": "basic",
+            "zh": "如果我不打扫我的房间，我妈妈会冲我大喊大叫的。"
+          },
+          {
+            "en": "Don't yell at the dog. It's just a puppy.",
+            "role": "ext",
+            "zh": "不要对狗大喊大叫。它只是一只小狗。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jel æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yell loudly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大声喊叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jel ˈlaʊdli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yell out loud": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大声喊叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jel aʊt laʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yell pull": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大喊拉"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jɛl pʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呼喊；大声叫嚷"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjeld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelled at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冲着……大喊"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjel d æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大叫，喊叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjelɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yellow": {
     "meanings": [
@@ -425,6 +2438,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjeləʊ/",
       "us": "/ˈjeloʊ/"
@@ -433,6 +2447,588 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yellow card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（足球或橄榄球比赛中警告犯规球员的）黄牌,（足球或橄榄球比赛中）对…出示黄牌"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu kɑ:d/",
+      "us": "/ˈjelo kɑrd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow carded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出示黄牌警告"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu kɑ:did/",
+      "us": "/ˈjelo kɑrdid/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow carding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄牌警告"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu kɑ:dzɪŋ/",
+      "us": "/ˈjelo kɑrdzɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄牌"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu kɑ:dz/",
+      "us": "/ˈjelo kɑrdz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow cold weather warning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寒潮黄色预警"
+        },
+        "sentences": [
+          {
+            "en": "The yellow cold weather warning was issued yesterday.",
+            "role": "basic",
+            "zh": "黄色寒冷天气预警昨天发布了。"
+          },
+          {
+            "en": "I saw the yellow cold weather warning on the news.",
+            "role": "ext",
+            "zh": "我在新闻上看到了黄色寒冷天气预警。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləʊ kəʊld ˈweðə(r) ˈwɔːnɪŋ/",
+      "us": "/ˈjeloʊ koʊld ˈweðər ˈwɔːrnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow crane tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黃鹤楼"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɛləʊ kreɪn ˈtaʊər/",
+      "us": "/ˈjɛloʊ kreɪn ˈtaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow fever": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄热病（一种严重的热带传染病）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu ˈfi:və/",
+      "us": "/ˈjelo ˈfivɚ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow lightning warning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雷电黄色预警"
+        },
+        "sentences": [
+          {
+            "en": "I just received a yellow lightning warning.",
+            "role": "basic",
+            "zh": "我刚刚收到一个黄色闪电预警。"
+          },
+          {
+            "en": "The yellow lightning warning makes me a bit worried.",
+            "role": "ext",
+            "zh": "黄色闪电预警让我有点担心。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləʊ ˈlaɪtnɪŋ ˈwɔːnɪŋ/",
+      "us": "/ˈjeloʊ ˈlaɪtnɪŋ ˈwɔːrnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（路边禁止或限制停车的）黄线"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu lain/",
+      "us": "/ˈjelo laɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow lines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄色线条"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu lainz/",
+      "us": "/ˈjelo laɪnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellow pages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄页；电话号码簿"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləu peidʒz/",
+      "us": "/ˈjelo pedʒz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变黄的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjeləʊd/",
+      "us": "/ˈjeloʊd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变黄，发黄"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jeləʊɪŋ/",
+      "us": "/'jeloʊɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微黄的；发黄的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjeləʊɪʃ/",
+      "us": "/ˈjeloʊɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄色的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jeləʊz/",
+      "us": "/'jeloʊz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowstone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄石国家公园；黄石河"
+        },
+        "sentences": [
+          {
+            "en": "I really want to visit Yellowstone.",
+            "role": "basic",
+            "zh": "我真的很想去参观黄石公园。"
+          },
+          {
+            "en": "Have you been to Yellowstone before?",
+            "role": "ext",
+            "zh": "你之前去过黄石公园吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjeləʊstəʊn/",
+      "us": "/ˈjeloʊstoʊn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowstone national park": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄石国家公园"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjeləʊstəʊn ˈnæʃnəl pɑːk/",
+      "us": "/ˈjeloʊˌstoʊn ˈnæʃnəl pɑːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yellowy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淡黄的；微黄的；略带黄色的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jeləʊɪ/",
+      "us": "/ˈjeloi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yells": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呼喊；叫喊"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jels/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yells at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……大喊"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jɛlz æt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狗吠声；短促、尖利的叫喊声"
+        },
+        "sentences": [
+          {
+            "en": "I heard a dog yelp in pain.",
+            "role": "basic",
+            "zh": "我听到一只狗痛苦地吠叫。"
+          },
+          {
+            "en": "The puppy will yelp when it's hungry.",
+            "role": "ext",
+            "zh": "小狗饿的时候会叫。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "吠；（因疼痛等）尖叫"
+        },
+        "sentences": [],
+        "pos": "v"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jelp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因疼痛、惊恐等）尖叫；叫喊"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjelp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗥叫；狂吠"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjelpɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yelps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狗等）吠叫，叫嚷"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jelps/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yemeni": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "也门的；也门人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jeɪˈməni/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yemenis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "也门人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjemənɪs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(pl.yen)日元（日本货币单位）"
+        },
+        "sentences": [
+          {
+            "en": "I have a strong yen for pizza.",
+            "role": "basic",
+            "zh": "我非常渴望吃披萨。"
+          },
+          {
+            "en": "He has a yen to travel around the world.",
+            "role": "ext",
+            "zh": "他有环游世界的渴望。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jen/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeoman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧时的）自耕农，自由民"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊmən/",
+      "us": "/ˈjoʊmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeomen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "士兵；勇士"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jəʊmən/",
+      "us": "/'joʊmən/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的；对"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jep/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俚语中表示“你”的口语化表达"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jər/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yes": {
     "meanings": [
@@ -471,6 +3067,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jes/"
     },
@@ -478,6 +3075,524 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yes let's do that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，我们就那样做吧。"
+        },
+        "sentences": [
+          {
+            "en": "I think going to the park is a great idea. Yes let's do that.",
+            "role": "basic",
+            "zh": "我认为去公园是个很棒的主意。是的，咱们就这么做吧。"
+          },
+          {
+            "en": "We have two options, but the first one seems better. Yes let's do that.",
+            "role": "ext",
+            "zh": "我们有两个选择，但第一个看起来更好。是的，咱们就这么做吧。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjes lets du ðɑːt/",
+      "us": "/ˈjes lets du ðæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes please": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好哇"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɛs plɪːz/",
+      "us": "/jɛs pliz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我要去"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes aɪ æm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i can": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我会。"
+        },
+        "sentences": [
+          {
+            "en": "I'm not sure if I can finish this task, but Yes, I can give it a try.",
+            "role": "basic",
+            "zh": "我不确定我是否能完成这项任务，但是的，我可以试一试。"
+          },
+          {
+            "en": "You think I can't reach that high? Yes, I can.",
+            "role": "ext",
+            "zh": "你认为我够不到那么高？是的，我可以。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes, aɪ kæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i can.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我会。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jɛs, aɪ kæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我有。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes aɪ duː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i do / no, i don't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我有。/不，我没有。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes aɪ duː / nəʊ aɪ dəʊnt/",
+      "us": "/jes aɪ duː / noʊ aɪ doʊnt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i do. i like maths because i'm good at doing maths questions.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我喜欢。我喜欢数学是因为我擅长做数学题。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes aɪ duː aɪ laɪk mæθs bɪˈkɒz aɪm ɡʊd ət ˈduːɪŋ mæθs ˈkwestʃənz/",
+      "us": "/jes aɪ duː aɪ laɪk mæθ bɪˈkəz aɪm ɡʊd ət ˈduːɪŋ mæθ ˈkwestʃənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i will.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我会。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes aɪ wɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, i'd like to. / no, thanks.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，我想喝。/ 不用了，谢谢。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes aɪd laɪk tuː nəʊ θæŋks/",
+      "us": "/jes aɪd laɪk tuː noʊ θæŋks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, it can": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，它会。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jɛs, ɪt kæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, let's do that.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，我们就那样做吧。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes lets duː ðæt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, please": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，请给我。"
+        },
+        "sentences": [
+          {
+            "en": "Would you like a cup of coffee? Yes, please.",
+            "role": "basic",
+            "zh": "你想要一杯咖啡吗？是的，请给我一杯。"
+          },
+          {
+            "en": "Do you want some more cake? Yes, please.",
+            "role": "ext",
+            "zh": "你想要更多的蛋糕吗？是的，请给我一些。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes pliːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, please.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，来一杯吧。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes pliːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, she is": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，她是。"
+        },
+        "sentences": [
+          {
+            "en": "Is she your sister? Yes, she is.",
+            "role": "basic",
+            "zh": "她是你的姐姐（妹妹）吗？是的，她是。"
+          },
+          {
+            "en": "Is she a good student? Yes, she is.",
+            "role": "ext",
+            "zh": "她是一个好学生吗？是的，她是。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes, ʃiː ɪz/",
+      "us": "/ˈjes, ʃiː ɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, there is": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，这里有。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes ðeə ɪz/",
+      "us": "/jes ðer ɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, there is / no, there is not": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "句子：是的，这里有。/ 不，这里没有。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes ðeə ɪz / nəʊ ðeə ɪz nɒt/",
+      "us": "/jes ðer ɪz / noʊ ðer ɪz nɑːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, there is some juice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，有一些果汁。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes ðeər ɪz sʌm dʒuːs/",
+      "us": "/jes ðer ɪz sʌm dʒuːs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, there is.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是,那里有"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes ðeə ɪz/",
+      "us": "/jes ðer ɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, you are right": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，你说对了"
+        },
+        "sentences": [
+          {
+            "en": "I think we should go this way. Yes, you are right.",
+            "role": "basic",
+            "zh": "我认为我们应该走这边。是的，你是对的。"
+          },
+          {
+            "en": "The movie is really interesting. Yes, you are right.",
+            "role": "ext",
+            "zh": "这个电影真的很有趣。是的，你是对的。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjes, juː ɑː ˈraɪt/",
+      "us": "/ˈjes, ju ɑːr ˈraɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, you are right.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的,你说对了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes, juː ɑː(r) raɪt/",
+      "us": "/jes, juː ɑːr raɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, you will": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的,你需要"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jes juː wɪl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes, you're right": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是的，你是对的。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɛs, jɔːr raɪt/",
+      "us": "/jɛs, jʊr raɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes,please.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的,请给我。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjes ˈpliːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes-man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应声虫；唯唯诺诺的人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jes‑men/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes-men": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唯唯诺诺的人；应声虫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjesˌmen/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yes. / no, i'm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是。/ 不,我正在……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jes nəʊ aɪm/",
+      "us": "/jes noʊ aɪm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yeses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）是的，是的（表示多次肯定或强调）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjezɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yesterday": {
     "meanings": [
@@ -502,6 +3617,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjestədeɪ/",
       "us": "/ˈjestərdeɪ/"
@@ -510,6 +3626,127 @@
     "level": "A1",
     "contentType": "function",
     "origin": "word-atlas"
+  },
+  "yesterday afternoon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昨天下午；昨天下午：指过去的一天中的下午时段"
+        },
+        "sentences": [
+          {
+            "en": "I went shopping yesterday afternoon.",
+            "role": "basic",
+            "zh": "我昨天下午去购物了。"
+          },
+          {
+            "en": "He played football yesterday afternoon.",
+            "role": "ext",
+            "zh": "他昨天下午踢足球了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjestədeɪ ˌɑːftəˈnuːn/",
+      "us": "/ˈjestərdeɪ ˌæftərˈnuːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yesterday evening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昨天晚上；昨晚：指过去的昨天晚上"
+        },
+        "sentences": [
+          {
+            "en": "I went for a walk yesterday evening.",
+            "role": "basic",
+            "zh": "我昨天晚上去散步了。"
+          },
+          {
+            "en": "She called me yesterday evening.",
+            "role": "ext",
+            "zh": "她昨天晚上给我打电话了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjestədeɪ ˈiːvnɪŋ/",
+      "us": "/ˈjestərdeɪ ˈiːvnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yesterday morning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昨天早上；昨天早上：指过去的某个时间点"
+        },
+        "sentences": [
+          {
+            "en": "I went for a walk yesterday morning.",
+            "role": "basic",
+            "zh": "我昨天早上去散步了。"
+          },
+          {
+            "en": "She called me yesterday morning.",
+            "role": "ext",
+            "zh": "她昨天早上给我打电话了。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjestədeɪ ˈmɔːnɪŋ/",
+      "us": "/ˈjestərdeɪ ˈmɔːrnɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yesterdays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昨天的（复数形式，非正式用法，通常不用于正式语境）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjesədeɪz/",
+      "us": "/ˈjesərdeɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yesteryear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（经常指价值观或生活方式有别于当今的）旧时，往昔，过去"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjestəjɪə(r)/",
+      "us": "/ˈjestərjɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yet": {
     "meanings": [
@@ -534,6 +3771,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jet/"
     },
@@ -541,6 +3779,112 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yeti": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雪人；喜马拉雅雪人"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yeti lives in the mountains.",
+            "role": "basic",
+            "zh": "我听说雪怪生活在山里。"
+          },
+          {
+            "en": "Some people are looking for Yeti.",
+            "role": "ext",
+            "zh": "一些人正在寻找雪怪。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjeti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yew": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紫杉；紫杉木"
+        },
+        "sentences": [
+          {
+            "en": "I saw a yew in the forest.",
+            "role": "basic",
+            "zh": "我在森林里看到一棵紫杉。"
+          },
+          {
+            "en": "The yew is a kind of evergreen tree.",
+            "role": "ext",
+            "zh": "紫杉是一种常绿树。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yews": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紫杉（一种常绿针叶树，木材坚硬，常用于制作弓）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yi peng lantern festival": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "义蓬灯节"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jiː peŋ ˈlæntən ˈfestɪvəl/",
+      "us": "/jiː peŋ ˈlæntərn ˈfestɪvəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yiddish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意第绪语，依地语（主要为欧洲犹太人使用的一种语言）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪdɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yield": {
     "meanings": [
@@ -565,6 +3909,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jiːld/"
     },
@@ -572,6 +3917,640 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yield sth. to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…让给某人；把某物让给某人"
+        },
+        "sentences": [
+          {
+            "en": "He yielded his seat to the old lady on the bus.",
+            "role": "basic",
+            "zh": "他在公交车上把座位让给了那位老妇人。"
+          },
+          {
+            "en": "You should yield the right of way to the ambulance.",
+            "role": "ext",
+            "zh": "你应该给救护车让道。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jiːld ˈsʌmθɪŋ tuː ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yield to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "屈服；让步"
+        },
+        "sentences": [
+          {
+            "en": "You should yield to the elderly on the bus.",
+            "role": "basic",
+            "zh": "在公交车上你应该给老年人让座。"
+          },
+          {
+            "en": "We should yield to pedestrians at the crosswalk.",
+            "role": "ext",
+            "zh": "在人行横道处我们应该礼让行人。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jiːld tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yield to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向某人让步；向某人屈服"
+        },
+        "sentences": [
+          {
+            "en": "You should yield to him when he is right.",
+            "role": "basic",
+            "zh": "当他正确的时候，你应该向他让步。"
+          },
+          {
+            "en": "We need to yield to the elders sometimes.",
+            "role": "ext",
+            "zh": "有时候我们需要向长辈让步。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jiːld tuː ˈsʌmbədi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yielded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "产生"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jiːldid/",
+      "us": "/jildid/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yielding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "屈服的；柔顺的；有弹性的；生产的；出产的；给予的；让出的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈji:ldɪŋ/",
+      "us": "/ˈjildɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yields": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "产生；出产；提供；产量"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɪldz/",
+      "us": "/ˈyɪldz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yikes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哎呀"
+        },
+        "sentences": [
+          {
+            "en": "I saw a huge spider on my bed. Yikes!",
+            "role": "basic",
+            "zh": "我看到床上有一只大蜘蛛。呀！"
+          },
+          {
+            "en": "The exam was really difficult. Yikes, I'm not sure if I passed.",
+            "role": "ext",
+            "zh": "考试真的很难。呀，我不确定我是否能通过。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jaɪks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yimeng mountains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沂蒙山"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjiːmʌŋ ˈmaʊntənz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴（中国阴阳学中的被动、阴性的宇宙要素）；中国思想里的“阴”（与“阳”相对）"
+        },
+        "sentences": [
+          {
+            "en": "I know a person named Yin.",
+            "role": "basic",
+            "zh": "我认识一个叫尹（Yin）的人。"
+          },
+          {
+            "en": "Look, Yin is over there.",
+            "role": "ext",
+            "zh": "看，尹（Yin）在那边。"
+          }
+        ],
+        "pos": "n"
+      },
+      {
+        "meaning": {
+          "zh": "（苏格兰）一个的"
+        },
+        "sentences": [],
+        "pos": "adj"
+      },
+      {
+        "meaning": {
+          "zh": "（苏格兰）一个"
+        },
+        "sentences": [],
+        "pos": "pron"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yingtian academy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "n: 应天书院"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yingtian Academy has a long history.",
+            "role": "basic",
+            "zh": "我听说应天书院有着悠久的历史。"
+          },
+          {
+            "en": "My friend once studied at Yingtian Academy.",
+            "role": "ext",
+            "zh": "我的朋友曾经在应天书院学习过。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjiŋtiˈæn əˈkædəmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狗等因害怕、痛苦等）吠叫，尖叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jɪp/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yipped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，尤指狗发出的）短而尖的叫声"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪpɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yippee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好啊；耶"
+        },
+        "sentences": [
+          {
+            "en": "I got a new bike. Yippee!",
+            "role": "basic",
+            "zh": "我得到了一辆新自行车。耶！"
+          },
+          {
+            "en": "We're going to the amusement park tomorrow. Yippee!",
+            "role": "ext",
+            "zh": "我们明天要去游乐园。好耶！"
+          }
+        ],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɪˈpiː/",
+      "us": "/ˈjɪpi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yipping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吠叫，尤指小狗兴奋地叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪpɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yips": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耶普斯（高尔夫球中一种突然失去控制的现象，通常指挥杆失误）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjɪps/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yixing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宜兴(江苏省县级市)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jiːˈʃɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ymca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "YMCA可能是一个拼写错误或者是不常见的缩写，但类似地，'YMCA'可能试图表示'YMCA'（Young Men's Christian Association，基督教青年会）的变体或误写，其是一个国际性组织，旨在促进青少年和年轻人的身心健康、社交技能和道德价值观的发展然而，由于'YMCA'不是标准缩写，其发音可能与'YMCA'相同，即按照每个字母的发音来念，但在实际语境中，这样的缩写可能不会引起直接的理解，除非有上下文提示"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪmkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ymcas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基督教青年会（Young Men's Christian Association）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪ em siː eɪz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于打招呼或引起他人注意）唷，哟"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jəʊ/",
+      "us": "/joʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yo yo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溜溜球"
+        },
+        "sentences": [
+          {
+            "en": "I like to play with my yo yo.",
+            "role": "basic",
+            "zh": "我喜欢玩我的悠悠球。"
+          },
+          {
+            "en": "He showed me his new yo yo.",
+            "role": "ext",
+            "zh": "他向我展示了他的新悠悠球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjəʊ jəʊ/",
+      "us": "/ˈjoʊ joʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yo-yo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溜溜球"
+        },
+        "sentences": [
+          {
+            "en": "I can play with a yo-yo.",
+            "role": "basic",
+            "zh": "我会玩溜溜球。"
+          },
+          {
+            "en": "He has a yo-yo.",
+            "role": "ext",
+            "zh": "他有一个溜溜球。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊ jəʊ/",
+      "us": "/ˈjoʊ joʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yo-yos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溜溜球"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊˌjəʊs/",
+      "us": "/ˈjoʊˌjoʊs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yob": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野小子；粗鲁的男子；小无赖"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɒb/",
+      "us": "/jɑb/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yobbish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗俗的，无赖的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒbɪʃ/",
+      "us": "/ˈjoʊbɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yobbo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同yob"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jɒbəʊ/",
+      "us": "/ˈjɑbo/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yobbos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式俚语）粗鲁的年轻人；流氓；无赖"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒbəʊs/",
+      "us": "/ˈjoʊboʊs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yobs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小流氓；无赖青年；小混混"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɒbz/",
+      "us": "/jɑbz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yodel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用约德尔调歌唱；用真假嗓音交替歌唱"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊdl/",
+      "us": "/ˈjoʊdl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yodelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用约德尔调唱（或喊）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊdld/",
+      "us": "/ˈjoʊdld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yodelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约德尔唱法（一种源自瑞士阿尔卑斯山区的传统音乐及歌唱方式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊdlɪŋ/",
+      "us": "/ˈjoʊdlɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yodels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约德尔调（一种源自瑞士阿尔卑斯山区的传统音乐及歌唱方式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊdlz/",
+      "us": "/ˈjoʊdlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yog": {
     "meanings": [
@@ -596,6 +4575,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jɒɡ/"
     },
@@ -626,6 +4606,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjəʊɡə/",
       "us": "/ˈjoʊɡə/"
@@ -634,6 +4615,35 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yoghourt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酸奶；酵母乳"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat yoghourt for breakfast.",
+            "role": "basic",
+            "zh": "我喜欢早餐吃酸奶。"
+          },
+          {
+            "en": "Yoghourt is very delicious.",
+            "role": "ext",
+            "zh": "酸奶非常美味。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊɡət/",
+      "us": "/ˈjoʊɡərt/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yoghurt": {
     "meanings": [
@@ -658,6 +4668,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjɒɡət/",
       "us": "/ˈjoʊɡərt/"
@@ -666,6 +4677,40 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yogi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瑜伽师；瑜伽修行者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊgi/",
+      "us": "/ˈjoʊgi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yogis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瑜伽修行者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jəʊgɪz/",
+      "us": "/joɡiz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yogurt": {
     "meanings": [
@@ -690,6 +4735,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjɒɡət/",
       "us": "/ˈjoʊɡərt/"
@@ -698,6 +4744,41 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yogurt with fruit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水果酸奶"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjəʊɡət wɪð fruːt/",
+      "us": "/ˈjoʊɡərt wɪð fruːt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yogurts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酸奶（尤指凝固型酸奶的复数形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒɡəts/",
+      "us": "/ˈjoʊɡɜːrts/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yoke": {
     "meanings": [
@@ -722,6 +4803,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jəʊk/",
       "us": "/joʊk/"
@@ -730,6 +4812,109 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "yoked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "束缚，套住，联结"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jəʊkt/",
+      "us": "/'joʊkt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yokel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乡巴佬；乡下人"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊk(ə)l/",
+      "us": "/ˈjoʊk(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yokels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乡巴佬；乡下人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊkəlz/",
+      "us": "/ˈjoʊkəlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yokes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jəʊks/",
+      "us": "/'joʊks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yoking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接，系住"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jəʊkɪŋ/",
+      "us": "/'joʊkɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yolanda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤兰达（人名）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jəʊˈlændə/",
+      "us": "/joʊˈlændə/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yolk": {
     "meanings": [
@@ -754,6 +4939,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jəʊk/",
       "us": "/joʊk/"
@@ -762,6 +4948,195 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yolks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛋黄（的复数形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jəʊks/",
+      "us": "/joks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yolo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你只活一次（You Only Live Once）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊləʊ/",
+      "us": "/ˈjoʊloʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yom kippur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赎罪日（犹太教节日，在九月或十月，人们禁食并忏悔祈祷）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌjɒm ˈkɪpə(r)/",
+      "us": "/ˌjɑm kɪˈpʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（that 或 those 的过时或方言用语）那，那个，那些"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɒn/",
+      "us": "/jɑn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yonder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（over there的过时或方言用语）那里，那边"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɒndə(r)/",
+      "us": "/ˈjɑndə(r)/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yonks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好久；很长时间"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɒŋks/",
+      "us": "/jɑŋks/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以前；往昔；过去"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɔ:(r)/",
+      "us": "/jɔr, jor/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "york": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约克"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɔːk/",
+      "us": "/jɔːrk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yorkshire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约克郡(英国郡名)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjɔːkʃə/",
+      "us": "/ˈjɔːrkʃər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yorkshire pudding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约克郡布丁（英国食品，常与烤牛肉同食）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌjɔ:kʃə ˈpʊdɪŋ/",
+      "us": "/ˌjɔrkʃər ˈpʊdɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yorkshire puddings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "约克郡布丁"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˌjɔ:kʃə ˈpʊdɪŋz/",
+      "us": "/ˌjɔrkʃər ˈpʊdɪŋz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "you": {
     "meanings": [
@@ -786,6 +5161,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/juː/"
     },
@@ -793,6 +5169,966 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "you are": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你是；你们是"
+        },
+        "sentences": [
+          {
+            "en": "I think you are a great person.",
+            "role": "basic",
+            "zh": "我认为你是一个很棒的人。"
+          },
+          {
+            "en": "Mom says you are so smart.",
+            "role": "ext",
+            "zh": "妈妈说你很聪明。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ɑː(r)/",
+      "us": "/juː ɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you are here": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你坐这里。"
+        },
+        "sentences": [
+          {
+            "en": "I'm so glad that You are here.",
+            "role": "basic",
+            "zh": "我很高兴你在这里。"
+          },
+          {
+            "en": "Look! You are here at last.",
+            "role": "ext",
+            "zh": "看！你终于到这里了。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː ɑːr hɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you are here.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你坐这里。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ɑː(r) hɪə(r)/",
+      "us": "/juː ɑːr hɪr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you are so kind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你真好"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ɑː(r) səʊ kaɪnd/",
+      "us": "/juː ɑːr soʊ kaɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you are welcome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不客气"
+        },
+        "sentences": [
+          {
+            "en": "A: Thank you for your help. B: You are welcome.",
+            "role": "basic",
+            "zh": "A：感谢你的帮助。B：不客气。"
+          },
+          {
+            "en": "A: Thanks a lot. B: You are welcome.",
+            "role": "ext",
+            "zh": "A：非常感谢。B：不客气。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ə wɛlkəm/",
+      "us": "/ju ər ˈwɛlkəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you are…": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你是；你们是"
+        },
+        "sentences": [
+          {
+            "en": "I think You are so kind.",
+            "role": "basic",
+            "zh": "我认为你很善良。"
+          },
+          {
+            "en": "Mom said You are a good boy.",
+            "role": "ext",
+            "zh": "妈妈说你是个好男孩。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ɑː/",
+      "us": "/juː ɑːr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you bet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当然；的确（表同意）"
+        },
+        "sentences": [
+          {
+            "en": "A: Are you coming to the party tonight? B: You bet.",
+            "role": "basic",
+            "zh": "A：你今晚来参加聚会吗？B：当然了。"
+          },
+          {
+            "en": "A: Do you like pizza? B: You bet. It's delicious.",
+            "role": "ext",
+            "zh": "A：你喜欢披萨吗？B：当然。它很美味。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː bet/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you can ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你可以……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː kæn/",
+      "us": "/jʊ kæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you can get money from the cash machine by the entrance to the supermarket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你可以在超市入口旁的取款机取款"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː kæn ɡet ˈmʌni frɒm ðə kæʃ məˈʃiːn baɪ ði ˈentrəns tuː ðə ˈsuːpəmɑːkɪt/",
+      "us": "/juː kæn ɡet ˈmʌni frɑːm ðə kæʃ məˈʃiːn baɪ ði ˈentrəns tuː ðə ˈsuːpərmɑːrkɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you can go first": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你先来。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː kæn ɡəʊ fɜːst/",
+      "us": "/juː kæn ɡoʊ fɜːrst/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you can't talk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(用以表示自己同样不对时不要批评别人)亏你还有脸说别人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuː kɑːnt ˈtɔːk/",
+      "us": "/ˈjuː kænt ˈtɔːk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you did great today.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你今天干得真棒。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː dɪd ɡreɪt təˈdeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you got me": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你难住我了."
+        },
+        "sentences": [
+          {
+            "en": "I don't know the answer. You got me.",
+            "role": "basic",
+            "zh": "我不知道答案。你把我难住了。"
+          },
+          {
+            "en": "The question is so tricky. You got me there.",
+            "role": "ext",
+            "zh": "这个问题太棘手了。你可把我难住了。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ɡɒt miː/",
+      "us": "/ju ɡɑt mi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you had better ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你最好…；你最好……"
+        },
+        "sentences": [
+          {
+            "en": "You had better go to bed early if you want to get up early tomorrow.",
+            "role": "basic",
+            "zh": "如果你明天想早起，你最好早点睡觉。"
+          },
+          {
+            "en": "You had better take an umbrella with you. It might rain today.",
+            "role": "ext",
+            "zh": "你最好带把伞。今天可能会下雨。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː hæd ˈbetə(r)/",
+      "us": "/juː hæd ˈbetər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you have a point here, but ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你说得有理，但是……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː hæv ə pɔɪnt hɪə(r) ˈbʌt/",
+      "us": "/juː hæv ə pɔɪnt ˈhiːr ˈbʌt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you look great": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你看起来很棒!"
+        },
+        "sentences": [
+          {
+            "en": "Hey, You look great today.",
+            "role": "basic",
+            "zh": "嘿，你今天看起来很棒。"
+          },
+          {
+            "en": "You look great in that new dress.",
+            "role": "ext",
+            "zh": "你穿那件新裙子看起来很棒。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː lʊk ɡreɪt/",
+      "us": "/juː luk ɡreɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you look great!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你看起来很棒！"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː lʊk ɡreɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you name it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随便你说"
+        },
+        "sentences": [
+          {
+            "en": "We have all kinds of fruits here, you name it, we've got it.",
+            "role": "basic",
+            "zh": "我们这儿有各种各样的水果，凡是你能说出名字的，我们都有。"
+          },
+          {
+            "en": "There are so many activities in this club, you name it, they offer it.",
+            "role": "ext",
+            "zh": "这个俱乐部有很多活动，只要你能说出名字的，他们都有提供。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː neɪm ɪt/",
+      "us": "/ju neɪm ɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you see, ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你看；…"
+        },
+        "sentences": [
+          {
+            "en": "Well, You see, I'm really tired today.",
+            "role": "basic",
+            "zh": "嗯，你知道的，我今天真的很累。"
+          },
+          {
+            "en": "I can't go with you. You see, I have a lot of work to do.",
+            "role": "ext",
+            "zh": "我不能和你一起去。你知道的，我有很多工作要做。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː siː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you start": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你开始"
+        },
+        "sentences": [
+          {
+            "en": "You start first, and I'll follow you.",
+            "role": "basic",
+            "zh": "你先开始，我会跟着你。"
+          },
+          {
+            "en": "I'm not sure how to do this. You start, okay?",
+            "role": "ext",
+            "zh": "我不确定怎么做这个。你先开始，好吗？"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ju stɑːt/",
+      "us": "/ju stɑːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you will be better soon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你很快就会好起来"
+        },
+        "sentences": [
+          {
+            "en": "I believe You will be better soon.",
+            "role": "basic",
+            "zh": "我相信你很快就会好起来的。"
+          },
+          {
+            "en": "Just relax, You will be better soon.",
+            "role": "ext",
+            "zh": "放松就好，你很快就会好起来的。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juː wɪl bi ˈbetər suːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you will be better soon.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你很快就会好起来。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː wɪl biː ˈbetə(r) suːn/",
+      "us": "/juː wɪl biː ˈbetər suːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你已经（you had）；你会"
+        },
+        "sentences": [
+          {
+            "en": "If you'd like, we can go for a walk.",
+            "role": "basic",
+            "zh": "如果你愿意的话，我们可以去散步。"
+          },
+          {
+            "en": "I thought you'd enjoy this movie.",
+            "role": "ext",
+            "zh": "我以为你会喜欢这部电影。"
+          }
+        ],
+        "pos": "abbr"
+      },
+      {
+        "meaning": {
+          "zh": "contr. 你已经（you had）；你将（you would）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'd better": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你们最好"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːd ˈbɛtə/",
+      "us": "/juːd ˈbɛtər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'd better ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你最好（还是）..."
+        },
+        "sentences": [
+          {
+            "en": "If you are tired, you'd better take a rest.",
+            "role": "basic",
+            "zh": "如果你累了，你最好休息一下。"
+          },
+          {
+            "en": "The weather is cold, you'd better wear a coat.",
+            "role": "ext",
+            "zh": "天气很冷，你最好穿件外套。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːd ˈbetə(r)/",
+      "us": "/juːd ˈbetər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'd better do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你最好做…；你最好做某事"
+        },
+        "sentences": [
+          {
+            "en": "If you want to pass the exam, you'd better study hard.",
+            "role": "basic",
+            "zh": "如果你想通过考试，你最好努力学习。"
+          },
+          {
+            "en": "It's cold outside. You'd better wear a coat.",
+            "role": "ext",
+            "zh": "外面很冷。你最好穿件外套。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːd ˈbetə duː ˈsʌmθɪŋ/",
+      "us": "/juːd ˈbetər duː ˈsʌmθɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'd better take ... with you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你最好带上..."
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːd ˈbetə teɪk wɪð juː/",
+      "us": "/juːd ˈbetər teɪk wɪð juː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将"
+        },
+        "sentences": [
+          {
+            "en": "If you will come with me, we can have a great time.",
+            "role": "basic",
+            "zh": "如果你愿意和我一起去，我们会度过一段美好的时光。"
+          },
+          {
+            "en": "Tell me when you will be ready.",
+            "role": "ext",
+            "zh": "告诉我你什么时候准备好。"
+          }
+        ],
+        "pos": "abbr"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/juːl/",
+      "us": "/jʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'll get to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将可以……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːl get tuː/",
+      "us": "/jʊl get tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'll need to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将需要"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juːl niːd tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'll see ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将看到……"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːl siː/",
+      "us": "/jʊl siː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you'll want to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将想要"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːl wɒnt tuː/",
+      "us": "/juːl wɑːnt tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你是"
+        },
+        "sentences": [
+          {
+            "en": "I know you are a good person.",
+            "role": "basic",
+            "zh": "我知道你是一个好人。"
+          },
+          {
+            "en": "If you are tired, you can have a rest.",
+            "role": "ext",
+            "zh": "如果你累了，你可以休息一下。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jʊə(r)/",
+      "us": "/jʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你的座位是……（座位号）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊə r/",
+      "us": "/jʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're great": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你太棒了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːr ɡreɪt/",
+      "us": "/jʊr ɡreɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're joking, aren't you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你们在开玩笑；是吧？"
+        },
+        "sentences": [
+          {
+            "en": "I heard you won a million dollars in the lottery. You're joking, aren't you?",
+            "role": "basic",
+            "zh": "我听说你中了一百万美元的彩票。你在开玩笑，不是吗？"
+          },
+          {
+            "en": "He said he could run 100 meters in 9 seconds. You're joking, aren't you?",
+            "role": "ext",
+            "zh": "他说他能在9秒内跑完100米。你在开玩笑，不是吗？"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊə ˈdʒəʊkɪŋ ɑːnt juː/",
+      "us": "/jʊr ˈdʒoʊkɪŋ ɑːrnt juː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're kidding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "excl. 你在开玩笑吧！"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː(r) ˈkɪdɪŋ/",
+      "us": "/jʊr ˈkɪdɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're kidding me": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你在开玩笑吧。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː ˈkɪd.ɪŋ mi/",
+      "us": "/jʊr ˈkɪd.ɪŋ mi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're my good helper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "sentence. 你是我的好帮手。"
+        },
+        "sentences": [
+          {
+            "en": "I really appreciate it, You're my good helper.",
+            "role": "basic",
+            "zh": "我真的很感激，你是我的好帮手。"
+          },
+          {
+            "en": "You're my good helper, always there when I need you.",
+            "role": "ext",
+            "zh": "你是我的好帮手，当我需要你的时候你总是在。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊə maɪ ɡʊd ˈhelpə(r)/",
+      "us": "/jʊr maɪ ɡʊd ˈhelpər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're right": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你说得对。"
+        },
+        "sentences": [
+          {
+            "en": "I think You're right.",
+            "role": "basic",
+            "zh": "我认为你是对的。"
+          },
+          {
+            "en": "Well, You're right. I should have listened to you.",
+            "role": "ext",
+            "zh": "嗯，你是对的。我本应该听你的。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjʊər ˈraɪt/",
+      "us": "/ˈjʊr ˈraɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're right.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你说对了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː(r) raɪt/",
+      "us": "/jʊr raɪt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're so kind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你真是太好了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːr səʊ kaɪnd/",
+      "us": "/jʊr soʊ kaɪnd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're up next": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下一个该你了"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊə ʌp nɛkst/",
+      "us": "/jʊr ʌp nɛkst/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "you're welcome": {
     "meanings": [
@@ -804,6 +6140,7 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "uk": "/jʊə ˈwelkəm/",
       "us": "/jʊr ˈwelkəm/"
@@ -811,6 +6148,114 @@
     "topic": "uncategorized",
     "level": "A1",
     "origin": "seed:jt-g3a-2024"
+  },
+  "you're welcome.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不用谢。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊər ˈwɛlkəm/",
+      "us": "/jʊr ˈwɛlkəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you're…": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "contr. 你是；你们是（you are 的缩略形式）"
+        },
+        "sentences": [
+          {
+            "en": "I think You're right.",
+            "role": "basic",
+            "zh": "我认为你是对的。"
+          },
+          {
+            "en": "Look! You're so beautiful today.",
+            "role": "ext",
+            "zh": "看！你今天真漂亮。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jʊə(r)/",
+      "us": "/jʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you've": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你已经；你们已经（you have）"
+        },
+        "sentences": [
+          {
+            "en": "If you have time, come to my party.",
+            "role": "basic",
+            "zh": "如果你有时间，来参加我的聚会。"
+          },
+          {
+            "en": "When you have finished your work, you can relax.",
+            "role": "ext",
+            "zh": "当你完成你的工作后，你可以放松。"
+          }
+        ],
+        "pos": "abbr"
+      },
+      {
+        "meaning": {
+          "zh": "contr. 你已；你有（you have）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you've got a point there": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你说的有道理"
+        },
+        "sentences": [
+          {
+            "en": "I think we should choose this one. You've got a point there.",
+            "role": "basic",
+            "zh": "我认为我们应该选择这个。你说得有道理。"
+          },
+          {
+            "en": "He said it's too dangerous, and You've got a point there.",
+            "role": "ext",
+            "zh": "他说这太危险了，你说得有道理。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːv ɡɒt ə pɔɪnt ðeə(r)/",
+      "us": "/juːv ɡɑːt ə pɔɪnt ðer/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "young": {
     "meanings": [
@@ -835,6 +6280,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jʌŋ/"
     },
@@ -853,9 +6299,70 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "uk": "/jʌŋ ənd əʊld/",
       "us": "/jʌŋ ənd oʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "young gun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指男性）青年才俊，年轻精英"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jʌŋ ɡʌn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "young guns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年轻枪手"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jʌŋ ɡʌnz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "young pioneer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "少先队员"
+        },
+        "sentences": [
+          {
+            "en": "I was a Young Pioneer when I was in primary school.",
+            "role": "basic",
+            "zh": "我在小学的时候是一名少先队员。"
+          },
+          {
+            "en": "The Young Pioneer helped the old lady cross the road.",
+            "role": "ext",
+            "zh": "这名少先队员帮助老妇人过马路。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjʌŋ paɪˈnɪə(r)/",
+      "us": "/ˈjʌŋ paɪˈnɪər/"
     },
     "origin": "zhiyuwords-sqlite"
   },
@@ -882,6 +6389,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjʌŋɡə/",
       "us": "/ˈjʌŋɡər/"
@@ -889,6 +6397,51 @@
     "topic": "daily",
     "level": "A2",
     "origin": "seed:pep-g6b-legacy"
+  },
+  "youngest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年轻的；年幼的"
+        },
+        "sentences": [
+          {
+            "en": "He is the youngest in his family.",
+            "role": "basic",
+            "zh": "他是他家里最年轻的。"
+          },
+          {
+            "en": "The youngest boy is very cute.",
+            "role": "ext",
+            "zh": "最年轻的那个男孩非常可爱。"
+          }
+        ],
+        "pos": "adj"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjʌŋɡɪst/",
+      "us": "/ˈjʌŋɡist/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youngish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": ". 颇年轻的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjʌŋɪʃ/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "youngster": {
     "meanings": [
@@ -913,6 +6466,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/ˈjʌŋstə/",
       "us": "/ˈjʌŋstər/"
@@ -921,6 +6475,22 @@
     "level": "B2",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "youngsters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年轻人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jʌŋstəz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "your": {
     "meanings": [
@@ -945,6 +6515,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɔː(r)/",
       "us": "/jʊr/"
@@ -953,6 +6524,171 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "your fellow man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你的同胞；同类人；人类；同伴"
+        },
+        "sentences": [
+          {
+            "en": "You should always be kind to your fellow man.",
+            "role": "basic",
+            "zh": "你应该总是善待你的同胞。"
+          },
+          {
+            "en": "Helping your fellow man is a noble thing.",
+            "role": "ext",
+            "zh": "帮助你的同胞是一件高尚的事情。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː ˈfeləʊ mæn/",
+      "us": "/jʊr ˈfeloʊ mæn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your kind early reply will be appreciated.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早回复为盼。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː kaɪnd ˈɜːli rɪˈplaɪ wɪl biː əˈpriːʃieɪtɪd/",
+      "us": "/jʊr kaɪnd ˈɜːrli rɪˈplaɪ wɪl biː əˈpriːʃieɪtɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your majesty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陛下(对国王或女王的称呼)"
+        },
+        "sentences": [
+          {
+            "en": "I'm here to serve Your Majesty.",
+            "role": "basic",
+            "zh": "我在此为陛下效劳。"
+          },
+          {
+            "en": "Your Majesty, may I have a word with you?",
+            "role": "ext",
+            "zh": "陛下，我能和您说句话吗？"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː ˈmædʒɪsti/",
+      "us": "/jʊr ˈmædʒəsti/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your plans fall through": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你的计划失败"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry to hear that your plans fall through.",
+            "role": "basic",
+            "zh": "听说你的计划落空了，我很遗憾。"
+          },
+          {
+            "en": "If your plans fall through, don't be too disappointed.",
+            "role": "ext",
+            "zh": "如果你的计划落空了，不要太失望。"
+          }
+        ],
+        "pos": "phr"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːr plænz fɔːl θruː/",
+      "us": "/jʊr plænz fɔl θru/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your turn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "该你了"
+        },
+        "sentences": [
+          {
+            "en": "We have made our statements. Your turn now.",
+            "role": "basic",
+            "zh": "我们已经发表了我们的声明。现在轮到你了。"
+          },
+          {
+            "en": "I've told my story. Your turn.",
+            "role": "ext",
+            "zh": "我已经讲了我的故事。轮到你了。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjʊə tɜːn/",
+      "us": "/ˈjʊr tɜːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your turn.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮到你了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjɔː tɜːn/",
+      "us": "/ˈjʊr tɜːrn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "your turn，please.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮到你了。"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔː tɜːn pliːz/",
+      "us": "/jʊr tɜːrn pliːz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yours": {
     "meanings": [
@@ -977,6 +6713,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɔːz/",
       "us": "/jʊrz/"
@@ -985,6 +6722,93 @@
     "level": "A1",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yours faithfully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你忠实的（用于正式信函的末尾；署名之前）"
+        },
+        "sentences": [
+          {
+            "en": "I will always be there for you, yours faithfully.",
+            "role": "basic",
+            "zh": "我会永远在你身边，你忠实的（朋友等）。"
+          },
+          {
+            "en": "Thank you for your trust, yours faithfully.",
+            "role": "ext",
+            "zh": "感谢你的信任，你忠实的（人）。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːz ˈfeɪθfəli/",
+      "us": "/jɔːrz ˈfeɪθfəli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yours sincerely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谨上；谨启（用于英文信件署名前）"
+        },
+        "sentences": [
+          {
+            "en": "I hope to hear from you soon, yours sincerely, Tom.",
+            "role": "basic",
+            "zh": "我希望很快收到你的来信，你的真诚的，汤姆。"
+          },
+          {
+            "en": "Thank you for your help, yours sincerely, Mary.",
+            "role": "ext",
+            "zh": "感谢你的帮助，你的真诚的，玛丽。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːz sɪnˈsɪəli/",
+      "us": "/jɔːrz sɪnˈsɪrli/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yours truly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "您真诚的（用于书信结尾的签名前）"
+        },
+        "sentences": [
+          {
+            "en": "I'm here to help, yours truly.",
+            "role": "basic",
+            "zh": "我是来帮忙的，真诚的我。"
+          },
+          {
+            "en": "Goodbye for now, yours truly.",
+            "role": "ext",
+            "zh": "暂时再见了，真诚的我。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jɔːz ˈtruːli/",
+      "us": "/jɔːrz ˈtruːli/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yourself": {
     "meanings": [
@@ -1009,6 +6833,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɔːˈself/",
       "us": "/jʊrˈself/"
@@ -1035,6 +6860,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "uk": "/jɔːˈselvz/",
       "us": "/jʊrˈselvz/"
@@ -1043,6 +6869,22 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非标准或罕见用法）你们（的）的变体"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːs/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "youth": {
     "meanings": [
@@ -1067,6 +6909,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/juːθ/"
     },
@@ -1074,6 +6917,187 @@
     "level": "B1",
     "contentType": "non-fiction",
     "origin": "word-atlas"
+  },
+  "youth club": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年俱乐部"
+        },
+        "sentences": [
+          {
+            "en": "I often go to the youth club on weekends.",
+            "role": "basic",
+            "zh": "我经常在周末去青年俱乐部。"
+          },
+          {
+            "en": "The youth club is a great place to make friends.",
+            "role": "ext",
+            "zh": "青年俱乐部是一个交朋友的好地方。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːθ klʌb/",
+      "us": "/juθ klʌb/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth clubs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年俱乐部"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ju:θ klʌbz/",
+      "us": "/juθ klʌbz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juːθ deɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth hostel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年旅舍；青年旅社：指人们在旅行时可以以较低的价格短期居住的地方"
+        },
+        "sentences": [
+          {
+            "en": "I'm staying at a youth hostel tonight.",
+            "role": "basic",
+            "zh": "我今晚住在一家青年旅社。"
+          },
+          {
+            "en": "The youth hostel is not far from the train station.",
+            "role": "ext",
+            "zh": "青年旅社离火车站不远。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuːθ hɒst(ə)l/",
+      "us": "/ˈjuːθ hɑːst(ə)l/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth hostels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年旅社"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ju:θ ˈhɔstəl/",
+      "us": "/juθ ˈhɑstəl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth league": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年团"
+        },
+        "sentences": [
+          {
+            "en": "I joined the Youth League last year.",
+            "role": "basic",
+            "zh": "我去年加入了青年团。"
+          },
+          {
+            "en": "The Youth League often organizes volunteer activities.",
+            "role": "ext",
+            "zh": "青年团经常组织志愿者活动。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/juːθ liːɡ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth worker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年工作者；青年工作者：一位与年轻人一起工作"
+        },
+        "sentences": [
+          {
+            "en": "I want to be a youth worker.",
+            "role": "basic",
+            "zh": "我想要成为一名青少年工作者。"
+          },
+          {
+            "en": "The youth worker is very kind.",
+            "role": "ext",
+            "zh": "这位青少年工作者非常友善。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juːθ ˈwɜːkə(r)/",
+      "us": "/juːθ ˈwɜːrkər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youth workers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青少年工作者"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ju:θ ˈwə:kəz/",
+      "us": "/juθ ˈwɚkɚz/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "youthful": {
     "meanings": [
@@ -1098,12 +7122,423 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/ˈjuːθfəl/"
     },
     "topic": "emotion",
     "level": "B2",
     "origin": "word-atlas"
+  },
+  "youthfulness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年轻；朝气蓬勃"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'ju:θflnəs/",
+      "us": "/'juθflnəs/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青年们；年轻人"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ju:ðz/",
+      "us": "/juðz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youʼd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将会（would的简写形式，用于缩写句子中）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youʼll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将会（you will 的缩写形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/juːl/",
+      "us": "/jʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youʼre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你是（you are的缩略形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjʊər/",
+      "us": "/ˈjʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "youʼve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你已经（you have 的缩写形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you’d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将会（you would 的缩写形式）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you’ll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你将会（you will 的缩写）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you’re": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你是（you are的缩写）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjʊər/",
+      "us": "/ˈjʊr/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you’re welcome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "别客气。不用谢。"
+        },
+        "sentences": [
+          {
+            "en": "A: Thank you for your help. B: You’re welcome.",
+            "role": "basic",
+            "zh": "A：感谢你的帮助。B：不客气。"
+          },
+          {
+            "en": "A: Thanks for the book. B: You’re welcome. It's my pleasure.",
+            "role": "ext",
+            "zh": "A：感谢这本书。B：不客气。这是我的荣幸。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/jʊr ˈwelkəm/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "you’ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你已经（you have的缩写）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juːv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yowl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因悲伤或痛楚）嚎叫，惨叫，哀号"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jaʊl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yowled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嚎叫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jaʊld/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yowling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嚎叫，嚎哭"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'jaʊlɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yowls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（猫）发出凄厉的叫声"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jaʊlz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yoyo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溜溜球；摇摇乐"
+        },
+        "sentences": [
+          {
+            "en": "I like to play with yoyo.",
+            "role": "basic",
+            "zh": "我喜欢玩悠悠球。"
+          },
+          {
+            "en": "Yoyo is a very interesting toy.",
+            "role": "ext",
+            "zh": "悠悠球是一个非常有趣的玩具。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjəʊjəʊ/",
+      "us": "/ˈjoʊjoʊ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年（常用于缩写中，如yr代表year）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ɪə(r)/",
+      "us": "/ɪər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yrs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "年"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/'əz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yu garden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豫园"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juː ˈɡɑːdn/",
+      "us": "/juː ˈɡɑːrdn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "元"
+        },
+        "sentences": [
+          {
+            "en": "I have yuan in my pocket.",
+            "role": "basic",
+            "zh": "我口袋里有元（钱）。"
+          },
+          {
+            "en": "He gave me ten yuan.",
+            "role": "ext",
+            "zh": "他给了我十元。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/juˈɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuan longping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "袁隆平"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/juˈɑːn ˈlɒŋpɪŋ/",
+      "us": "/juˈɑːn ˈlɔːŋpɪŋ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨厌"
+        },
+        "sentences": [
+          {
+            "en": "I tasted the durian and said, yuck.",
+            "role": "basic",
+            "zh": "我尝了榴莲然后说，真难吃。"
+          },
+          {
+            "en": "Look at this moldy bread. yuck.",
+            "role": "ext",
+            "zh": "看看这个发霉的面包。真恶心。"
+          }
+        ],
+        "pos": "int"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jʌk/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yucky": {
     "meanings": [
@@ -1128,6 +7563,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/ˈjʌki/"
     },
@@ -1135,6 +7571,294 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yue fei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岳飞（南宋抗金名将）"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjuːeɪ ˈfeɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yue opera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "越剧"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/jʊe ˈɒpərə/",
+      "us": "/jʊe ˈɑpərə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuelu academy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（湖南长沙）岳麓书院"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "g": "/ˈjuːˈluː ˈækədəmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuewang temple": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岳庙"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuːˌwɒŋ ˈtempl/",
+      "us": "/ˈjuːˌwɑːŋ ˈtempl/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yueyang tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岳阳楼"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuːeɪjæŋ ˈtaʊə(r)/",
+      "us": "/ˈjuːeɪjæŋ ˈtaʊər/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yugoslav": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南斯拉夫的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjuːɡəslɑːv/",
+      "us": "/ˈjuːɡəslæv/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yugoslavia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南斯拉夫"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˌjuːɡəʊˈslɑːviə/",
+      "us": "/ˌjuːɡoʊˈslɑːviə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yugoslavian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南斯拉夫的；南斯拉夫人的；南斯拉夫语的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˌjuːɡəˈsleɪʒən/",
+      "us": "/ˌjuːɡəˈsleɪʒn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yugoslavs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南斯拉夫人（尤指前南斯拉夫的公民）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːɡəslɑːvz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示不快或厌恶）呸；啐"
+        },
+        "sentences": [
+          {
+            "en": "I tasted the strange food and said, 'yuk.'",
+            "role": "basic",
+            "zh": "我尝了这个奇怪的食物然后说：‘呸。’"
+          },
+          {
+            "en": "He showed me a bug and I said 'yuk, take it away.'",
+            "role": "ext",
+            "zh": "他给我看一只虫子，然后我说‘呸，把它拿走。’"
+          }
+        ],
+        "pos": "int"
+      },
+      {
+        "meaning": {
+          "zh": "引起大笑的趣事；（因有趣而发出的）咯咯大笑"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/jʌk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yukon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "育空(加拿大地区名)"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjuːkɒn/",
+      "us": "/ˈjuːkɑːn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yulan magnolia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉兰；玉兰：一种原产于中国中部山野的花卉"
+        },
+        "sentences": [
+          {
+            "en": "I saw a Yulan magnolia in the park today.",
+            "role": "basic",
+            "zh": "我今天在公园里看到了一棵玉兰。"
+          },
+          {
+            "en": "The Yulan magnolia is very beautiful.",
+            "role": "ext",
+            "zh": "玉兰非常美丽。"
+          }
+        ],
+        "pos": "phrase"
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuːlæn mæɡˈnəʊliə/",
+      "us": "/ˈjuːlæn mæɡˈnoʊliə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yule": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣诞节（过时用法）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ju:l/",
+      "us": "/jul/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuletide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣诞节期间；圣诞季节"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'ju:ltaɪd/",
+      "us": "/'jultaɪd/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yulong snow mountain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉龙雪山"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "phrase",
+    "phonetic": {
+      "uk": "/ˈjuːˈlɒŋ ˈsnəʊ ˈmaʊntən/",
+      "us": "/ˈjuːˈlɔːŋ ˈsnoʊ ˈmaʊntn/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yum": {
     "meanings": [
@@ -1159,6 +7883,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/jʌm/"
     },
@@ -1189,6 +7914,7 @@
       }
     ],
     "status": "llm",
+    "kind": "word",
     "phonetic": {
       "g": "/ˈjʌmi/"
     },
@@ -1196,6 +7922,101 @@
     "level": "A2",
     "contentType": "non-fiction",
     "origin": "llm-verify"
+  },
+  "yummy!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很好吃！"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjʌmi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yupik": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤皮克人；尤皮克语"
+        },
+        "sentences": [
+          {
+            "en": "I met a Yupik person yesterday.",
+            "role": "basic",
+            "zh": "我昨天遇到了一个尤皮克人。"
+          },
+          {
+            "en": "The Yupik culture is very interesting.",
+            "role": "ext",
+            "zh": "尤皮克文化非常有趣。"
+          }
+        ],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːpɪk/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuppie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅皮士（指收入高、生活奢侈的年轻人）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jʌpɪ/",
+      "us": "/ˈjʌpi/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuppies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅皮士"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/'jʌpi:z/",
+      "us": "/'jʌpiz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yuri": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤里"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjʊəri/",
+      "us": "/ˈjʊri/"
+    },
+    "origin": "zhiyuwords-sqlite"
   },
   "yuri gagarin": {
     "meanings": [
@@ -1219,8 +8040,136 @@
       }
     ],
     "status": "pending",
+    "kind": "phrase",
     "phonetic": {
       "g": "/ˈjuːri ɡəˈɡɑːrɪn/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yurt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游牧民的圆顶帐篷"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/jɜːt/",
+      "us": "/jɜːrt/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yutu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉兔号月球车"
+        },
+        "sentences": [
+          {
+            "en": "I heard that Yutu is a very famous lunar probe.",
+            "role": "basic",
+            "zh": "我听说玉兔是一个非常著名的月球探测器。"
+          },
+          {
+            "en": "The story of Yutu is really amazing.",
+            "role": "ext",
+            "zh": "玉兔的故事真的很令人惊叹。"
+          }
+        ]
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "uk": "/ˈjuːtuː/",
+      "us": "/ˈjuːtu/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yutu-2": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉兔二号"
+        },
+        "sentences": [],
+        "pos": "n"
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈjuːtuː tuː/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ywca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基督教女青年会（Young Women's Christian Association）"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪkə/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ywcas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基督教女青年会"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/ˈwaɪ.siː.kəz/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "yy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母Yy"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/waɪ/"
+    },
+    "origin": "zhiyuwords-sqlite"
+  },
+  "y’s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Y的"
+        },
+        "sentences": []
+      }
+    ],
+    "status": "pending",
+    "kind": "word",
+    "phonetic": {
+      "g": "/waiz/"
     },
     "origin": "zhiyuwords-sqlite"
   }

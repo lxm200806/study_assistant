@@ -6072,6 +6072,7 @@ export interface components {
             data: {
                 date: string;
                 wordCount: number;
+                phraseCount: number;
                 goal: number;
                 streak: number;
                 progress: number;
@@ -6082,6 +6083,7 @@ export interface components {
             success: true;
             data: {
                 totalWords: number;
+                totalPhrases: number;
                 activeDays: number;
                 streak: number;
                 accuracy: number;
@@ -6292,6 +6294,8 @@ export interface components {
             data: {
                 id: string;
                 word: string;
+                /** @enum {string} */
+                kind?: "word" | "phrase";
                 meaning: string;
                 phonetic?: string;
                 phoneticUk?: string;
@@ -6313,6 +6317,8 @@ export interface components {
             data: {
                 id: string;
                 word: string;
+                /** @enum {string} */
+                kind?: "word" | "phrase";
                 meaning: string;
                 phonetic?: string;
                 phoneticUk?: string;
@@ -6401,6 +6407,8 @@ export interface components {
             data: {
                 id: string;
                 word: string;
+                /** @enum {string} */
+                kind?: "word" | "phrase";
                 meaning: string;
                 phonetic?: string;
                 phoneticUk?: string;
@@ -6423,6 +6431,8 @@ export interface components {
                 words: {
                     id: string;
                     word: string;
+                    /** @enum {string} */
+                    kind?: "word" | "phrase";
                     meaning: string;
                     phonetic?: string;
                     phoneticUk?: string;
@@ -6497,9 +6507,12 @@ export interface components {
             success: true;
             data: {
                 newlyCovered: number;
+                newlyCoveredWords?: number;
+                newlyCoveredPhrases?: number;
                 newWordIds: string[];
                 cycleReset: boolean;
                 dailyWordCount: number | null;
+                dailyPhraseCount?: number | null;
                 streak: number | null;
             };
             newlyCovered: number;
@@ -6570,6 +6583,8 @@ export interface components {
                 words: {
                     id: string;
                     word: string;
+                    /** @enum {string} */
+                    kind?: "word" | "phrase";
                     meaning: string;
                     phonetic?: string;
                     phoneticUk?: string;
@@ -6639,6 +6654,8 @@ export interface components {
                 description?: string | null;
                 level: string;
                 wordCount: number;
+                singleWordCount: number;
+                phraseCount: number;
                 isFree: boolean;
                 createdAt?: string;
             }[];
@@ -6653,9 +6670,13 @@ export interface components {
                 description?: string | null;
                 level: string;
                 wordCount: number;
+                singleWordCount: number;
+                phraseCount: number;
                 words: {
                     id: string;
                     word: string;
+                    /** @enum {string} */
+                    kind?: "word" | "phrase";
                     meaning: string;
                     phonetic?: string;
                     phoneticUk?: string;
@@ -6683,6 +6704,8 @@ export interface components {
                     description?: string | null;
                     level: string;
                     wordCount: number;
+                    singleWordCount: number;
+                    phraseCount: number;
                     isFree: boolean;
                     createdAt?: string;
                 };
@@ -6692,6 +6715,8 @@ export interface components {
                     title: string;
                     theme?: string;
                     wordCount: number;
+                    singleWordCount: number;
+                    phraseCount: number;
                 }[];
             };
         };
@@ -6706,6 +6731,8 @@ export interface components {
                     description?: string | null;
                     level: string;
                     wordCount: number;
+                    singleWordCount: number;
+                    phraseCount: number;
                     isFree: boolean;
                     createdAt?: string;
                 };
@@ -6714,10 +6741,14 @@ export interface components {
                     title: string;
                     theme?: string;
                     wordCount: number;
+                    singleWordCount: number;
+                    phraseCount: number;
                 };
                 words: {
                     id: string;
                     word: string;
+                    /** @enum {string} */
+                    kind?: "word" | "phrase";
                     meaning: string;
                     phonetic?: string;
                     phoneticUk?: string;

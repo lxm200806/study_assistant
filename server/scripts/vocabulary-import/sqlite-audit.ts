@@ -5,7 +5,7 @@
  * 用法（在 server/ 下）：
  *   npm run sqlite:check                         # 只审计，写报告
  *   npm run sqlite:check -- pep-g5a-2026         # 只审计指定词书
- *   npm run sqlite:check -- --list-books         # 看 SQLite 里有哪些人教 PEP / 精通词书
+ *   npm run sqlite:check -- --list-books         # 看 SQLite 里有哪些人教 PEP / 精通 / 冀教词书
  *   npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    # 按参考书修正单元、gloss 种子、全局音标/缺失义项
  *   npm run sqlite:fix -- --all-senses           # 另外补全整个全局词典的英美音标
  *   npm run sqlite:check -- --import <sqliteId>:<code>   # 从 SQLite 导入一本新词书
@@ -18,7 +18,7 @@
  *   --force-phonetic     强制用参考音标覆盖已有英美音标
  *   --all-senses         把音标补全范围扩大到整个全局词典
  *   --name / --level / --description  配合 --import 指定新书中文名 / 级别 / 描述
- *   --list-books         列出 SQLite 中的人教 PEP / 精通词书及映射状态
+ *   --list-books         列出 SQLite 中的人教 PEP / 精通 / 冀教词书及映射状态
  *
  * 执行 --fix 后请同步数据库：
  *   npm run tongbu:cishu -- --force <codes>
@@ -133,6 +133,7 @@ interface SqliteDatabase {
 class ReferenceDb {
   private db: SqliteDatabase
   private wordsByLower = new Map<string, SqliteWordRow[]>()
+  private wordsByWid = new Map<number, SqliteWordRow>()
   private sentences = new Map<number, string | null>()
   private books = new Map<string, SqliteBook | null>()
 
@@ -159,6 +160,7 @@ class ReferenceDb {
       const list = this.wordsByLower.get(lower)
       if (list) list.push(entry)
       else this.wordsByLower.set(lower, [entry])
+      if (typeof entry.wid === 'number') this.wordsByWid.set(entry.wid, entry)
     }
   }
 
@@ -169,13 +171,25 @@ class ReferenceDb {
   lookupWord(word: string): SqliteWordRow | undefined {
     const text = String(word ?? '').trim()
     if (!text) return undefined
-    const rows = this.wordsByLower.get(text.toLowerCase())
-    if (!rows || !rows.length) return undefined
-    return (
-      rows.find(row => row.word === text) ||
-      rows.find(row => row.word === text.toLowerCase()) ||
-      rows[0]
-    )
+    const find = (value: string): SqliteWordRow | undefined => {
+      const rows = this.wordsByLower.get(value.toLowerCase())
+      if (!rows || !rows.length) return undefined
+      return (
+        rows.find(row => row.word === value) ||
+        rows.find(row => row.word === value.toLowerCase()) ||
+        rows[0]
+      )
+    }
+    const direct = find(text)
+    if (direct) return direct
+    // 参考库把缩写存成无尾点的形式（如 U.K / U.S），词书里可能带尾点。
+    const trimmed = text.replace(/\.+$/, '')
+    return trimmed && trimmed !== text ? find(trimmed) : undefined
+  }
+
+  lookupWordByWid(wid: number | undefined): SqliteWordRow | undefined {
+    if (typeof wid !== 'number') return undefined
+    return this.wordsByWid.get(wid)
   }
 
   ySentences(row: SqliteWordRow | undefined): string | null {
@@ -469,7 +483,10 @@ function collectRefWords(
         }
         const existingBase = ourIndex.baseByKey.get(key)
         const displayWord = (existingBase || canonical).toLowerCase()
-        const row = db.lookupWord(displayWord) || db.lookupWord(canonical)
+        const row =
+          db.lookupWord(displayWord) ||
+          db.lookupWord(canonical) ||
+          db.lookupWordByWid(refWord.wid)
         let heteronymKey = ''
         const existingParsed = existingRef ? parseUnitRefSafe(existingRef) : null
         if (existingParsed?.senseKey && lookupHeteronymSense(displayWord, existingParsed.senseKey)) {
@@ -514,7 +531,10 @@ function resolveRefMeaning(
   db: ReferenceDb
 ): string {
   const fromUnit = cleanPhraseMeaning(cleanDefinition(refWord.def))
-  const row = db.lookupWord(displayWord) || db.lookupWord(canonical)
+  const row =
+    db.lookupWord(displayWord) ||
+    db.lookupWord(canonical) ||
+    db.lookupWordByWid(refWord.wid)
   const fromDict = dictionaryMeaning(row)
   if (fromUnit && !fromUnit.includes('/')) return fromUnit
   if (fromDict) return fromDict
@@ -991,7 +1011,7 @@ function printHelp(): void {
     '用法（在 server/ 下）:',
     '  npm run sqlite:check                         审计（默认全部映射词书）',
     '  npm run sqlite:check -- pep-g5a-2026 jt-g6a-2027  只审计指定词书',
-    '  npm run sqlite:check -- --list-books         查看 SQLite 人教 PEP/精通词书清单',
+    '  npm run sqlite:check -- --list-books         查看 SQLite 人教 PEP/精通/冀教词书清单',
     '  npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    修正单元、gloss 种子、全局音标/缺词',
     '  npm run sqlite:fix -- --all-senses           同时补全整个全局词典的英美音标',
     '  npm run sqlite:check -- --import <sqliteId>:<code> [--name 名称] [--level 级别] [--description 描述]',
@@ -1153,7 +1173,7 @@ function resolveSqlitePath(opts: CliOptions): string {
 function printCandidates(candidates: CandidateBook[]): void {
   const mapped = candidates.filter(item => item.mappedCode)
   const unmapped = candidates.filter(item => !item.mappedCode)
-  console.log(`SQLite 人教 PEP / 精通相关词书：已映射 ${mapped.length} 本，未映射 ${unmapped.length} 本`)
+  console.log(`SQLite 人教 PEP / 精通 / 冀教相关词书：已映射 ${mapped.length} 本，未映射 ${unmapped.length} 本`)
   console.log('\n未映射（可导入）：')
   for (const item of unmapped) {
     console.log(
@@ -1386,7 +1406,7 @@ function main(): void {
       )
     }
     const unmapped = report.candidates.filter(item => !item.mappedCode)
-    console.log(`\n未映射的 SQLite 人教 PEP/精通参考书: ${unmapped.length} 本（可用 --list-books 查看）`)
+    console.log(`\n未映射的 SQLite 人教 PEP/精通/冀教参考书: ${unmapped.length} 本（可用 --list-books 查看）`)
     console.log(`报告: ${files.md}`)
     console.log(`      ${files.json}`)
     if (opts.fix && fixedCodes.length) {

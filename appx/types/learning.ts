@@ -10,14 +10,22 @@ export interface Book {
   name: string
   description: string
   level: string
+  /** 总条目数（单词 + 短语）。 */
   wordCount: number
+  singleWordCount?: number
+  phraseCount?: number
   isFree?: boolean
 }
 
 export interface BookProgress {
   bookCode: string
+  /** 总条目数（单词 + 短语）。 */
   wordCount: number
+  singleWordCount?: number
+  phraseCount?: number
   practicedCount: number
+  practicedSingleWordCount?: number
+  practicedPhraseCount?: number
   coverageRate: number
   cycleRemaining: number
   cyclePracticedCount: number
@@ -38,6 +46,8 @@ export interface SkillStat {
   total: number
   mastered: number
   avgMastery: number
+  phraseTotal?: number
+  phraseMastered?: number
 }
 
 export interface ServerStats {
@@ -50,6 +60,7 @@ export interface ServerStats {
 export interface DailyStats {
   date: string
   wordCount: number
+  phraseCount?: number
   goal: number
   streak: number
   progress: number
@@ -71,6 +82,8 @@ export interface WordExampleItem {
 export interface Vocabulary {
   id: string
   word: string
+  /** 单词 / 短语 */
+  kind?: 'word' | 'phrase'
   meaning: string
   phonetic?: string
   phoneticUk?: string
@@ -111,7 +124,10 @@ export interface BookSessionData {
 export interface BookUnitMeta {
   id: string
   title: string
+  /** 总条目数（单词 + 短语）。 */
   wordCount: number
+  singleWordCount?: number
+  phraseCount?: number
 }
 
 export interface BookUnitsData {

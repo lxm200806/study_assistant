@@ -1,5 +1,6 @@
 import prisma from '../prisma/client'
 import { formatBookWord } from '../utils/wordFormat'
+import { countWordKinds } from '../utils/word-kind'
 import { splitWordRef } from '../data/vocabulary/heteronyms'
 import { loadCurriculumUnits, type CurriculumUnit } from '../data/vocabulary/curriculum-units'
 import { getBookMetaByCode } from './book.service'
@@ -8,7 +9,10 @@ export interface BookUnitSummary {
   id: string
   title: string
   theme?: string
+  /** 总条目数（单词 + 短语）。 */
   wordCount: number
+  singleWordCount: number
+  phraseCount: number
 }
 
 function normalizeWord(word: string): string {
@@ -40,12 +44,19 @@ export async function getBookUnits(code: string) {
   return {
     book,
     unitCount: units.length,
-    units: units.map(unit => ({
-      id: unit.id,
-      title: unit.title,
-      ...(unit.theme ? { theme: unit.theme } : {}),
-      wordCount: unit.words.length
-    }))
+    units: units.map(unit => {
+      const counts = countWordKinds(
+        (unit.words || []).map(raw => splitWordRef(String(raw)).word)
+      )
+      return {
+        id: unit.id,
+        title: unit.title,
+        ...(unit.theme ? { theme: unit.theme } : {}),
+        wordCount: unit.words.length,
+        singleWordCount: counts.singleWordCount,
+        phraseCount: counts.phraseCount
+      }
+    })
   }
 }
 
@@ -85,13 +96,16 @@ export async function getBookUnit(code: string, unitId: string) {
     .filter((row): row is (typeof rows)[number] => !!row)
     .map(row => formatBookWord(row))
 
+  const counts = countWordKinds(words.map(word => word.word))
   return {
     book,
     unit: {
       id: unit.id,
       title: unit.title,
       ...(unit.theme ? { theme: unit.theme } : {}),
-      wordCount: words.length
+      wordCount: words.length,
+      singleWordCount: counts.singleWordCount,
+      phraseCount: counts.phraseCount
     },
     words
   }
