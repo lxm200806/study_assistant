@@ -174,7 +174,52 @@ npm run gen:api   # 根目录执行：导出 OpenAPI，生成 src/types/api-gene
 cp .env.prod.example .env.prod
 ```
 
-开发机发布到服务器：先 `cli publish web --project appx`，再 `./publish_remote.sh`（默认 `192.168.31.42`）。API、网页、Postgres、Redis 镜像在开发机打好/备齐后传到服务器启动，服务器不需要源码，也不依赖外网拉镜像。
+### 资源打包（人工上传到 NAS 并解压）
+
+音频/图鉴文件很碎（3.4 万+ 小文件），不要直接逐个拷到 NAS 共享盘（SMB 小文件极慢）。先本地打成单个归档，再手工上传、在 NAS 上解压：
+
+| 内容 | 打包命令 | 产物 | NAS 解压目标（`Z:\static` = 容器 `/srv/static`） |
+|------|----------|------|------------------------------|
+| 音频 `assets/audio/us-female` | `npm run compress:audio` | `assets/audio-<时间戳>.tar`（约 2.9GB，包内顶层直接是 `us-female/...`） | `static/audio/`（覆盖 `us-female/`） |
+| 图鉴 `assets/atlas` | `npm run compress:atlas` | `assets/atlas-<时间戳>.tar.gz`（包内顶层直接是 `64/128/256/512/word-to-id.json`） | `static/atlas/`（覆盖原文件） |
+
+```bash
+npm run compress:audio          # 生成 assets/audio-<时间戳>.tar（MP3 不再 gzip）
+npm run compress:atlas          # 生成 assets/atlas-<时间戳>.tar.gz
+```
+
+压缩包内**不含**外层 `audio/` 或 `atlas/` 目录，直接解压到对应原目录即可覆盖。手工上传：把产物复制到 `Z:\static\`（NAS 映射盘）或通过极空间文件管理上传，然后在 NAS 上解压（`/vol1/1000/docker/study-assets` 对应映射盘 `Z:\static`）：
+
+```bash
+cd /vol1/1000/docker/study-assets
+tar -xf ../audio-<时间戳>.tar -C audio      # 直接覆盖 audio/us-female/{word,split,phonemes,examples,examples-index,word-index.json,manifest.json}
+tar -xzf ../atlas-<时间戳>.tar.gz -C atlas  # 直接覆盖 atlas/{64,128,256,512,word-to-id.json}
+```
+
+用极空间文件管理解压时，也选择解压到 `audio` / `atlas` 原目录（不要让它按压缩包名新建一层文件夹）。
+
+访问地址（NAS 映射盘 `Z:\static` → nginx `/static`）：
+- 音频：`http://192.168.31.184:18090/static/audio/us-female/...`（目录根由 `appx/config/env.ts` 的 `AUDIO_ROOT`（当前 `us-female`，可被 `/config.json` 的 `audioRoot` 覆盖）和 `server/src/services/audio-assets.ts` 的 `DEFAULT_AUDIO_SUBDIR`（可用 `TTS_AUDIO_SUBDIR` 覆盖）决定）
+- 图鉴：`http://192.168.31.184:18090/static/atlas/...`
+- 解压后验证：`curl -I http://192.168.31.184:18090/static/audio/us-female/word/a.mp3` 应为 200
+
+### 发布代码到服务器（如 192.168.31.42）
+
+API、网页等镜像在开发机打好/备齐后传到服务器启动，服务器不需要源码，也不依赖外网拉镜像。开发机需运行 Docker Desktop；服务器已有 `/home/lixm/zhiyu/.env.prod`；SSH 需免密（可先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<你的key>`）。
+
+```bash
+./publish_appx_web.sh                     # HBuilderX 打 APPX Web 包 → 学员网页 + 学员接口
+./publish_admin.sh                        # 客户端后台网页 + 管理接口
+./publish_app.sh                          # 网页包已打好时，只发学员网页 + 学员接口
+./publish_remote.sh                       # 首次 / 全量：所有镜像和容器（db、redis、网关、官网等）
+REMOTE_HOST=192.168.31.99 ./publish_app.sh  # 发布到其他服务器（所有 publish_*.sh 都支持）
+```
+
+- 只改学员端/接口：`publish_app.sh`（需先有 Web 产物）或 `publish_appx_web.sh`（重新打 Web 包）
+- 只改后台/管理接口：`publish_admin.sh`
+- 服务器容器都停着、或首次部署：直接 `./publish_remote.sh`（分组脚本带 `--no-deps`，不会拉起没点名的 db/redis）
+- 可用环境变量覆盖目标：`REMOTE_HOST`（默认 `192.168.31.42`）、`REMOTE_USER`（`lixm`）、`REMOTE_DIR`（`/home/lixm/zhiyu`）、`SSH_PORT`（`22`）
+
 详见 [deploy/README.md](deploy/README.md)。
 
 测试/本地环境使用 `docker-compose.test.yml`（独立 project `zhiyu_test`、数据库 5433）；生产环境使用 `docker-compose.prod.yml`（project `zhiyu_prod`、Web 80），两套容器、volume 和端口互不共享。

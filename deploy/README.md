@@ -23,33 +23,64 @@ cli publish web --project appx
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
 > 否则 Prisma 会把连接串解析错。
 
+## 资源打包（人工上传 NAS 并解压）
+
+音频/图鉴文件碎（3.4 万+ 小文件），不要直接逐个拷到 `Z:` 共享盘（SMB 小文件很慢）。只提供打包脚本：本地打成一个归档 → 手工上传 → NAS 上解压。NAS 映射盘 `Z:\static` 对应容器内 `/srv/static`（nginx `/static/...`）。
+
+| 内容 | 打包命令 | 产物 | 解压目标 |
+|------|----------|------|----------|
+| 音频 `assets/audio/us-female` | `npm run compress:audio` | `assets/audio-<时间戳>.tar`（约 2.9GB，包内顶层 `us-female/...`） | `static/audio/`（`Z:\static\audio` / `/vol1/1000/docker/study-assets/audio`） |
+| 图鉴 `assets/atlas` | `npm run compress:atlas` | `assets/atlas-<时间戳>.tar.gz`（包内顶层 `64/128/256/512/word-to-id.json`） | `static/atlas/`（`/vol1/1000/docker/study-assets/atlas`） |
+
+```bash
+npm run compress:audio        # 打包 assets/audio 的内容 → assets/audio-<时间戳>.tar（顶层 us-female/...，无外层 audio）
+npm run compress:atlas        # 打包 assets/atlas 的内容 → assets/atlas-<时间戳>.tar.gz（顶层 64/128/256/512/word-to-id.json）
+```
+
+手工上传：复制 tar 到 `Z:\static\`（或极空间文件管理上传），在 NAS 上解压到对应原目录直接覆盖（压缩包本身不含外层 `audio/`、`atlas/` 目录）：
+
+```bash
+cd /vol1/1000/docker/study-assets
+tar -xf ../audio-<时间戳>.tar -C audio      # 覆盖 audio/us-female/...
+tar -xzf ../atlas-<时间戳>.tar.gz -C atlas  # 覆盖 atlas/...
+```
+
+用极空间文件管理解压时，选择解压到 `audio` / `atlas` 原目录，不要按压缩包名新建一层文件夹。
+
+- 音频根 `assets/audio/us-female` 内含 `word/`、`split/`、`phonemes/`、`examples/`、`examples-index/`、`word-index.json`、`manifest.json`
+- 前端访问地址 = `assetBase` + `/static/audio/us-female/...`；`AUDIO_ROOT`（`appx/config/env.ts`）与 `DEFAULT_AUDIO_SUBDIR`（`server/src/services/audio-assets.ts`）控制目录根，`/config.json` 的 `audioRoot` / 环境变量 `TTS_AUDIO_SUBDIR` 可覆盖
+- 上传后验证：`curl -I http://192.168.31.184:18090/static/audio/us-female/word/a.mp3` 应为 200；NAS 的 nginx 配置在 `Z:\static\nginx.conf`
+- 生产服务器 `config.json` 的 `assetBase` 需指向 NAS（当前 `http://192.168.31.184:18090`）
+
 ## 发布
 
 在开发机执行，服务器不拉代码、不编译、不访问外网拉镜像。分组发布只换这一组容器。
 
 ```bash
-./publish_appx_web.sh      # 打学员网页包，并发布学员网页 + 学员接口
+./publish_appx_web.sh      # HBuilderX 打学员网页包，并发布学员网页 + 学员接口
 ./publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
 ./publish_admin.sh         # 客户端后台 + 管理接口
 ./publish_ops.sh           # 运维后台
 ./publish_www.sh           # 官网
 ./publish_gateway.sh       # 入口
 ./publish_data.sh          # 数据库 + Redis（很少需要）
-./publish_remote.sh        # 以上全部
+./publish_remote.sh        # 以上全部（首次 / 全量用这个）
 ```
 
-第一次部署用 `./publish_remote.sh`。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
+第一次部署、或服务器容器全部处于停止状态时用 `./publish_remote.sh`（全量会按依赖拉起 db/redis 等）。分组脚本带 `--no-deps`，只重启点名的容器，不会启动没运行的 db/redis；如果只用分组脚本发布过，可能 API 因连不上数据库反复重启。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
 
-可用环境变量覆盖目标：
+可用环境变量覆盖目标（发布到其他服务器同理）：
 
 ```bash
 REMOTE_HOST=192.168.31.42
 REMOTE_USER=lixm
 REMOTE_DIR=/home/lixm/zhiyu
 SSH_PORT=22
+# 例：发布学员端到另一台服务器
+REMOTE_HOST=192.168.31.99 ./publish_app.sh
 ```
 
-- `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密。
+- `scp`/`ssh` 会提示输入密码，脚本不保存密码；配置 SSH key 后可免密（或先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<key>`）
 - 分组脚本只上传这一组的镜像，并只重启对应容器。`./publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。TTS 仍为可选 profile，不随这次打包。
 - 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
 - 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。

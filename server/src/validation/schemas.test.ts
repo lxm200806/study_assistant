@@ -67,9 +67,10 @@ describe('validation schemas', () => {
   it('validates class group payloads and admin patches', () => {
     expect(createClassGroupBodySchema.safeParse({ name: '三年级一班' }).success).toBe(true)
     expect(createClassGroupBodySchema.safeParse({ name: '   ' }).success).toBe(false)
-    const vip = classVipCodeCreateBodySchema.parse({ memberId: 'm1' })
-    expect(vip.days).toBe(30)
-    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1', days: 0 }).success).toBe(false)
+    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1', type: 'month' }).success).toBe(true)
+    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1', type: 'year' }).success).toBe(true)
+    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1' }).success).toBe(false)
+    expect(classVipCodeCreateBodySchema.safeParse({ memberId: 'm1', type: 'week' }).success).toBe(false)
     expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: 200 }).success).toBe(true)
     expect(adminSettingsPutBodySchema.safeParse({ classDailyZhidou: -1 }).success).toBe(false)
     expect(adminSettingsPutBodySchema.safeParse({ classDefaultCapacity: 50 }).success).toBe(true)
@@ -78,6 +79,16 @@ describe('validation schemas', () => {
         classCapacityPrices: [{ members: 100, priceCents: 150 }]
       }).success
     ).toBe(true)
+    expect(
+      adminSettingsPutBodySchema.safeParse({
+        classVipCodePrices: { month: 990, year: 9900 }
+      }).success
+    ).toBe(true)
+    expect(
+      adminSettingsPutBodySchema.safeParse({
+        classVipCodePrices: { month: 0, year: 9900 }
+      }).success
+    ).toBe(false)
     expect(adminSettingsPutBodySchema.safeParse({}).success).toBe(false)
     expect(adminClassPatchBodySchema.safeParse({ capacity: 50 }).success).toBe(true)
     expect(adminClassPatchBodySchema.safeParse({}).success).toBe(false)

@@ -45,7 +45,14 @@ export async function createOrderHandler(req: Request, res: Response) {
   try {
     const groupId =
       req.body != null && req.body.groupId != null ? String(req.body.groupId) : undefined
-    const order = await createPaymentOrder(req.userId!, String(req.body?.planCode || ''), groupId)
+    const quantity =
+      req.body != null && req.body.quantity != null ? Number(req.body.quantity) : undefined
+    const order = await createPaymentOrder(
+      req.userId!,
+      String(req.body?.planCode || ''),
+      groupId,
+      quantity
+    )
     res.status(201).json({ success: true, data: order })
   } catch (error) {
     const message = (error as Error).message

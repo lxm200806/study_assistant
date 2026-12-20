@@ -76,9 +76,11 @@ export async function patchClassGroupAdminHandler(req: Request, res: Response) {
       target: id,
       detail: {
         capacity: body.capacity,
-        vipCodeQuota: body.vipCodeQuota,
+        vipMonthQuota: body.vipMonthQuota,
+        vipYearQuota: body.vipYearQuota,
         capacityAfter: data.capacity,
-        vipCodeQuotaAfter: data.vipCodeQuota
+        vipMonthQuotaAfter: data.vipMonthQuota,
+        vipYearQuotaAfter: data.vipYearQuota
       },
       ip: req.ip
     })

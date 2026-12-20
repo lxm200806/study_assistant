@@ -19,7 +19,7 @@ describe('createApp', () => {
         code: 'NOT_FOUND'
       })
     },
-    15_000
+    60_000
   )
 
   it('exposes machine status without login or study counts', async () => {

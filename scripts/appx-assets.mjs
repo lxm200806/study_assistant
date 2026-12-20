@@ -1,11 +1,10 @@
 #!/usr/bin/env node
 /**
  * APPX 静态资源服务（本地开发）。
- * 只读提供：
- *   /static/atlas/*            ← assets/atlas
- *   /static/audio/audio_new/*  ← assets/audio_new
- *   /static/audio/*            ← assets/audio
- * 供 APPX Web / 微信小程序 / App 加载图鉴与新音频。
+ * 只读提供（与线上 COS <assetBase> 下的相对路径一致）：
+ *   /atlas/*                   ← assets/atlas（兼容 /static/atlas/*）
+ *   /audio/<目录>/*            ← assets/audio/<目录> 或 assets/<目录>（兼容 /static/audio/...）
+ * 供 APPX Web / 微信小程序 / App 加载图鉴与音频。
  */
 import http from 'node:http'
 import fs from 'node:fs'
@@ -17,9 +16,8 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 const port = Number(process.env.APPX_ASSET_PORT || 5174)
 
 const ROOTS = [
-  { prefix: '/static/atlas/', root: path.join(repoRoot, 'assets', 'atlas') },
-  { prefix: '/static/audio/audio_new/', root: path.join(repoRoot, 'assets', 'audio_new') },
-  { prefix: '/static/audio/', root: path.join(repoRoot, 'assets', 'audio') }
+  { prefix: '/atlas/', root: path.join(repoRoot, 'assets', 'atlas') },
+  { prefix: '/static/atlas/', root: path.join(repoRoot, 'assets', 'atlas') }
 ]
 
 const MIME = {
@@ -50,6 +48,34 @@ function resolveStatic(pathname) {
       return { forbidden: true }
     }
     return { root: entry.root, filePath }
+  }
+  // 音频目录映射：/audio/<目录>/...（兼容旧 /static/audio/<目录>/...）
+  //   优先 assets/audio/<目录>/...（如 us-female），其次 assets/<目录>/...（如 audio_v2/us-female）
+  const audioPrefix = pathname.startsWith('/audio/')
+    ? '/audio/'
+    : pathname.startsWith('/static/audio/')
+      ? '/static/audio/'
+      : ''
+  if (audioPrefix.length > 0) {
+    const rest = pathname.slice(audioPrefix.length)
+    const slash = rest.indexOf('/')
+    if (slash <= 0) return null
+    const roots = [
+      path.join(repoRoot, 'assets', 'audio'),
+      path.join(repoRoot, 'assets')
+    ]
+    for (const root of roots) {
+      const filePath = path.resolve(root, rest)
+      if (filePath !== root && !filePath.startsWith(root + path.sep)) {
+        return { forbidden: true }
+      }
+      try {
+        if (fs.statSync(filePath).isFile()) return { root, filePath }
+      } catch {
+        // 尝试下一个候选根目录
+      }
+    }
+    return { root: roots[0], filePath: path.resolve(roots[0], rest) }
   }
   return null
 }

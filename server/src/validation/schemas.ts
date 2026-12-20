@@ -17,8 +17,10 @@ export const twoFactorCodeBodySchema = z.object({
 
 export const createPaymentOrderBodySchema = z.object({
   planCode: z.string().trim().min(1, '请选择套餐').max(64),
-  /** 班级扩容套餐必填：目标班级群 id */
-  groupId: z.string().trim().min(1).max(64).optional()
+  /** 班级扩容/激活码额度套餐必填：目标班级群 id */
+  groupId: z.string().trim().min(1).max(64).optional(),
+  /** 班级 VIP 激活码额度套餐购买数量（默认 1） */
+  quantity: z.number().int().min(1).max(1000).optional()
 })
 
 export const payOrderBodySchema = z.object({
@@ -189,7 +191,7 @@ export const classGroupMemberParamsSchema = z.object({
 
 export const classVipCodeCreateBodySchema = z.object({
   memberId: z.string().trim().min(1, '缺少成员 ID').max(64),
-  days: z.number().int().min(1, '有效天数至少 1 天').max(3650, '有效天数过长').default(30)
+  type: z.enum(['month', 'year'])
 })
 
 export const classVipCodeRedeemBodySchema = z.object({
@@ -201,29 +203,40 @@ export const classCapacityPriceBodySchema = z.object({
   priceCents: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
 })
 
+export const classVipCodePriceBodySchema = z.object({
+  month: z.number().int().min(1, '价格必须大于 0').max(10_000_000),
+  year: z.number().int().min(1, '价格必须大于 0').max(10_000_000)
+})
+
 export const adminSettingsPutBodySchema = z
   .object({
     classDailyZhidou: z.number().int().min(0).max(100_000).optional(),
     classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
-    classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional()
+    classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional(),
+    classVipCodePrices: classVipCodePriceBodySchema.optional()
   })
   .refine(
     value =>
       value.classDailyZhidou !== undefined ||
       value.classDefaultCapacity !== undefined ||
-      value.classCapacityPrices !== undefined,
+      value.classCapacityPrices !== undefined ||
+      value.classVipCodePrices !== undefined,
     { message: 'at least one setting is required', path: ['classDailyZhidou'] }
   )
 
 export const adminClassPatchBodySchema = z
   .object({
     capacity: z.number().int().min(0).max(1_000_000).optional(),
-    vipCodeQuota: z.number().int().min(0).max(1_000_000).optional()
+    vipMonthQuota: z.number().int().min(0).max(1_000_000).optional(),
+    vipYearQuota: z.number().int().min(0).max(1_000_000).optional()
   })
-  .refine(value => value.capacity !== undefined || value.vipCodeQuota !== undefined, {
-    message: 'capacity or vipCodeQuota is required',
-    path: ['capacity']
-  })
+  .refine(
+    value =>
+      value.capacity !== undefined ||
+      value.vipMonthQuota !== undefined ||
+      value.vipYearQuota !== undefined,
+    { message: 'no class field to update', path: ['capacity'] }
+  )
 
 export const adminZhidouAdjustBodySchema = z.object({
   amount: z.number().int().min(1, '数量必须是正整数').max(100_000),

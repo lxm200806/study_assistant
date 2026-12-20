@@ -95,7 +95,9 @@ type BookTarget = 'practice' | 'unit'
 const MODE_KEY = 'vocabPracticeMode'
 const userStore = useUserStore()
 const vocabStore = useVocabularyStore()
-const hasChosen = ref(false)
+// 先用本地存储同步初始化，避免每次进页面都先闪一下「第一次使用，先选一本词汇书」
+vocabStore.loadSettings()
+const hasChosen = ref(readChosenBook().length > 0)
 const zhidou = ref<ZhiDouStatus | null>(null)
 const zhidouText = computed(() => {
   const data = zhidou.value
@@ -103,7 +105,7 @@ const zhidouText = computed(() => {
   if (data.member) return '会员 · 不消耗知豆'
   return `知豆 ${data.balance}`
 })
-const lastMode = ref<PracticeMode | ''>('')
+const lastMode = ref<PracticeMode | ''>(readLastMode())
 
 const book = computed<Book | null>(() => vocabStore.getCurrentBook)
 /** 课本词书未单独选择时，默认跟刷词词书一致 */

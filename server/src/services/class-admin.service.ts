@@ -1,13 +1,14 @@
 import prisma from '../prisma/client'
 import { isVipActive } from './class-logic'
-import { listClassCapacityOrders } from './class.service'
+import { listClassCapacityOrders, listClassVipCodeOrders } from './class.service'
 
 export interface AdminClassGroupRow {
   id: string
   name: string
   inviteCode: string
   capacity: number
-  vipCodeQuota: number
+  vipMonthQuota: number
+  vipYearQuota: number
   memberCount: number
   ownerId: string
   ownerUsername: string
@@ -55,7 +56,8 @@ export async function searchClassGroups(q: string): Promise<AdminClassGroupRow[]
     name: group.name,
     inviteCode: group.inviteCode,
     capacity: group.capacity,
-    vipCodeQuota: group.vipCodeQuota,
+    vipMonthQuota: group.vipMonthQuota,
+    vipYearQuota: group.vipYearQuota,
     memberCount: counts.get(group.id) ?? 0,
     ownerId: group.owner.id,
     ownerUsername: group.owner.username,
@@ -75,7 +77,7 @@ export async function getClassGroupAdmin(id: string) {
     }
   })
   if (!group) throw new Error('GROUP_NOT_FOUND')
-  const [members, codes, capacityOrders] = await Promise.all([
+  const [members, codes, capacityOrders, vipCodeOrders] = await Promise.all([
     prisma.classMember.findMany({
       where: { groupId: id, removedAt: null },
       orderBy: { joinedAt: 'asc' },
@@ -86,7 +88,8 @@ export async function getClassGroupAdmin(id: string) {
       orderBy: { createdAt: 'desc' },
       include: { member: { include: { account: { select: { username: true } } } } }
     }),
-    listClassCapacityOrders(id)
+    listClassCapacityOrders(id),
+    listClassVipCodeOrders(id)
   ])
   const now = new Date()
   return {
@@ -95,7 +98,8 @@ export async function getClassGroupAdmin(id: string) {
       name: group.name,
       inviteCode: group.inviteCode,
       capacity: group.capacity,
-      vipCodeQuota: group.vipCodeQuota,
+      vipMonthQuota: group.vipMonthQuota,
+      vipYearQuota: group.vipYearQuota,
       memberCount: members.length
     },
     owner: {
@@ -124,19 +128,21 @@ export async function getClassGroupAdmin(id: string) {
       redeemedAt: code.redeemedAt
     })),
     capacityOrders,
+    vipCodeOrders,
     createdAt: group.createdAt
   }
 }
 
 export async function updateClassGroupAdmin(
   id: string,
-  patch: { capacity?: number; vipCodeQuota?: number }
+  patch: { capacity?: number; vipMonthQuota?: number; vipYearQuota?: number }
 ) {
   const existing = await prisma.classGroup.findUnique({ where: { id }, select: { id: true } })
   if (!existing) throw new Error('GROUP_NOT_FOUND')
-  const data: { capacity?: number; vipCodeQuota?: number } = {}
+  const data: { capacity?: number; vipMonthQuota?: number; vipYearQuota?: number } = {}
   if (patch.capacity !== undefined) data.capacity = patch.capacity
-  if (patch.vipCodeQuota !== undefined) data.vipCodeQuota = patch.vipCodeQuota
+  if (patch.vipMonthQuota !== undefined) data.vipMonthQuota = patch.vipMonthQuota
+  if (patch.vipYearQuota !== undefined) data.vipYearQuota = patch.vipYearQuota
   const group = await prisma.classGroup.update({ where: { id }, data })
   const counts = await activeMemberCounts([id])
   return {
@@ -144,7 +150,8 @@ export async function updateClassGroupAdmin(
     name: group.name,
     inviteCode: group.inviteCode,
     capacity: group.capacity,
-    vipCodeQuota: group.vipCodeQuota,
+    vipMonthQuota: group.vipMonthQuota,
+    vipYearQuota: group.vipYearQuota,
     memberCount: counts.get(id) ?? 0
   }
 }

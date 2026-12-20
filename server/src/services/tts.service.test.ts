@@ -12,24 +12,23 @@ vi.mock('./tts-local', async importOriginal => {
 })
 
 import { getWordAudioPath, resolveWordAudioTarget } from './tts.service'
-import {
-  buildExampleAssetRelativePath,
-  buildWordAssetRelativePath,
-  prepareAssetText
-} from './audio-assets'
+import { buildExampleAssetRelativePath, prepareAssetText } from './audio-assets'
 import { synthesizeLocalAudio } from './tts-local'
 import { sanitizeForTts } from '../utils/tts-text'
 
 let cacheDir = ''
 let assetDir = ''
+let v1Dir = ''
 
 beforeEach(async () => {
   vi.unstubAllEnvs()
   vi.mocked(synthesizeLocalAudio).mockClear()
   cacheDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'sa-tts-'))
   assetDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'sa-assets-'))
+  v1Dir = path.join(assetDir, 'audio', 'us-female')
   vi.stubEnv('TTS_PROVIDER', 'local')
   vi.stubEnv('TTS_ASSET_DIR', assetDir)
+  vi.stubEnv('TTS_ASSET_V1_DIR', v1Dir)
   vi.stubEnv('TTS_ASSET_LIBRARY', 'on')
   vi.stubEnv('TTS_LOCAL_BACKEND', 'kokoro')
   vi.stubEnv('TTS_LOCAL_VOICE', '')
@@ -85,11 +84,7 @@ describe('local word cache', () => {
   })
 
   it('prefers a pre-rendered word asset over synthesis', async () => {
-    const filePath = path.join(
-      assetDir,
-      'kokoro-us-female-af_heart',
-      buildWordAssetRelativePath('apple')
-    )
+    const filePath = path.join(v1Dir, 'word', 'apple.mp3')
     await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
     await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
 
@@ -105,11 +100,7 @@ describe('local word cache', () => {
     const prepared = prepareAssetText(sentence, 'example')
     expect(prepared).not.toBeNull()
 
-    const filePath = path.join(
-      assetDir,
-      'kokoro-us-female-af_heart',
-      buildExampleAssetRelativePath(prepared!.key)
-    )
+    const filePath = path.join(v1Dir, buildExampleAssetRelativePath(prepared!.key))
     await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
     await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
 
@@ -121,11 +112,7 @@ describe('local word cache', () => {
 
   it('ignores assets when the library is disabled', async () => {
     vi.stubEnv('TTS_ASSET_LIBRARY', 'off')
-    const filePath = path.join(
-      assetDir,
-      'kokoro-us-female-af_heart',
-      buildWordAssetRelativePath('apple')
-    )
+    const filePath = path.join(v1Dir, 'word', 'apple.mp3')
     await fs.promises.mkdir(path.dirname(filePath), { recursive: true })
     await fs.promises.writeFile(filePath, Buffer.alloc(400, 1))
 

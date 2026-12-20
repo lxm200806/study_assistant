@@ -2,6 +2,10 @@
 /**
  * 一键打包图鉴：assets/atlas → assets/atlas-<时间戳>.tar.gz
  *
+ * 压缩包内是 assets/atlas 的「内容」（顶层为 64/128/256/512/word-to-id.json），
+ * 不带外层 atlas/ 目录，在 NAS 上直接解压到原目录即可覆盖：
+ *   tar -xzf atlas-<时间戳>.tar.gz -C <NAS>/static/atlas
+ *
  * 用法：
  *   node assets/compress-atlas.mjs
  *   node assets/compress-atlas.mjs --out assets/atlas-upload.tar.gz
@@ -127,18 +131,19 @@ function main() {
   }
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
 
-  const outName = path.relative(ASSETS_DIR, outPath) || path.basename(outPath)
+  const entries = fs.readdirSync(SOURCE_DIR).sort()
   const args = options.gzip
-    ? ['-czf', outName, SOURCE_NAME]
-    : ['-cf', outName, SOURCE_NAME]
+    ? ['-czf', outPath, ...entries]
+    : ['-cf', outPath, ...entries]
 
   console.log(`源：${SOURCE_DIR}`)
   console.log(`文件：${stats.files} 个，${formatBytes(stats.bytes)}`)
   console.log(`输出：${outPath}${options.gzip ? '（gzip）' : '（仅打包）'}`)
+  console.log('解压：直接解压到 static/atlas/（包内顶层为 64/128/256/512/word-to-id.json）')
 
   const started = Date.now()
   const result = spawnSync(tarCommand(), args, {
-    cwd: ASSETS_DIR,
+    cwd: SOURCE_DIR,
     stdio: ['ignore', 'inherit', 'inherit']
   })
   if (result.error) throw result.error

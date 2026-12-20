@@ -1,8 +1,8 @@
 import { loadJsonAsset, tryAssetUrl } from '@/platform/assets'
 import { isMiniProgram } from '@/platform/runtime'
 
-const ATLAS_INDEX_PATH = 'static/atlas/word-to-id.json'
-const ATLAS_ROOT = 'static/atlas'
+const ATLAS_INDEX_PATH = 'atlas/word-to-id.json'
+const ATLAS_ROOT = 'atlas'
 
 export type AtlasSize = 64 | 128 | 256 | 512
 

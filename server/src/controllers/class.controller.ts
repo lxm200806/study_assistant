@@ -9,7 +9,7 @@ import {
   redeemClassVipCode,
   removeClassMember
 } from '../services/class.service'
-import { listClassCapacityPackages } from '../services/settings.service'
+import { listClassCapacityPackages, listClassVipCodePackages } from '../services/settings.service'
 import { internalError } from '../utils/http-errors'
 import { validatedParams } from '../validation/validate'
 import type {
@@ -38,6 +38,7 @@ const CLASS_ERRORS: Record<string, { status: number; error: string }> = {
   VIP_CODE_INVALID: { status: 400, error: '激活码无效' },
   VIP_CODE_USED: { status: 409, error: '激活码已使用' },
   VIP_CODE_FORBIDDEN: { status: 403, error: '该激活码不属于当前账号' },
+  INVALID_VIP_CODE_TYPE: { status: 400, error: 'VIP 激活码类型只能是月卡或年卡' },
   VIP_PLAN_NOT_READY: { status: 500, error: '会员权益未初始化，请稍后再试' },
   INVALID_NAME: { status: 400, error: '请填写班级名称' },
   CODE_GENERATION_FAILED: { status: 500, error: '生成编码失败，请重试' }
@@ -54,6 +55,15 @@ export function sendClassError(res: Response, error: unknown): boolean {
 export async function getClassCapacityPlansHandler(_req: Request, res: Response) {
   try {
     const data = await listClassCapacityPackages()
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function getClassVipCodePlansHandler(_req: Request, res: Response) {
+  try {
+    const data = await listClassVipCodePackages()
     res.status(200).json({ success: true, data })
   } catch (error) {
     internalError(res, error)
@@ -139,7 +149,7 @@ export async function createClassVipCodeHandler(req: Request, res: Response) {
     const body = req.body as ClassVipCodeCreateBody
     const data = await createClassVipCode(accountId, id, {
       memberId: body.memberId,
-      days: body.days
+      type: body.type
     })
     res.status(201).json({ success: true, data })
   } catch (error) {

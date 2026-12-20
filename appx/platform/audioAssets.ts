@@ -1,11 +1,5 @@
-import { getAssetBaseUrl } from '@/config/env'
+import { getAssetBaseUrl, getAudioRoot } from '@/config/env'
 import { loadJsonAsset } from '@/platform/assets'
-
-interface AudioProfileEntry {
-  id: string
-  accent: 'us' | 'uk'
-  gender: 'female' | 'male'
-}
 
 interface WordAudioIndex {
   version: number
@@ -20,28 +14,23 @@ interface ExampleAudioIndex {
   entries: Record<string, string>
 }
 
-let profilesPromise: Promise<AudioProfileEntry[] | null> | null = null
-const wordIndexPromises: Record<string, Promise<WordAudioIndex | null>> = {}
+let wordIndexPromise: Promise<WordAudioIndex | null> | null = null
 const exampleIndexPromises: Record<string, Promise<ExampleAudioIndex | null>> = {}
 
-function loadProfiles(): Promise<AudioProfileEntry[] | null> {
-  if (profilesPromise != null) return profilesPromise
-  profilesPromise = loadJsonAsset<AudioProfileEntry[]>('static/audio/profiles.json')
-    .then(value => (Array.isArray(value) ? value : null))
-    .catch(error => {
-      console.warn('[audio-assets] profiles.json 加载失败，回退 API', error)
-      return null
-    })
-  return profilesPromise
+function encodeRelativePath(relative: string): string {
+  return relative
+    .split('/')
+    .map(part => encodeURIComponent(part))
+    .join('/')
 }
 
-function loadWordIndex(profileId: string): Promise<WordAudioIndex | null> {
-  const existing = wordIndexPromises[profileId]
-  if (existing != null) return existing
+function audioAssetPath(relative: string): string {
+  return `audio/${getAudioRoot()}/${relative}`
+}
 
-  const promise = loadJsonAsset<WordAudioIndex>(
-    `static/audio/${profileId}/word-index.json`
-  )
+function loadWordIndex(): Promise<WordAudioIndex | null> {
+  if (wordIndexPromise != null) return wordIndexPromise
+  wordIndexPromise = loadJsonAsset<WordAudioIndex>(audioAssetPath('word-index.json'))
     .then(value =>
       value != null && typeof value === 'object' && value.words != null ? value : null
     )
@@ -49,20 +38,15 @@ function loadWordIndex(profileId: string): Promise<WordAudioIndex | null> {
       console.warn('[audio-assets] word-index.json 加载失败，回退 API', error)
       return null
     })
-  wordIndexPromises[profileId] = promise
-  return promise
+  return wordIndexPromise
 }
 
-function loadExampleIndex(
-  profileId: string,
-  shard: string
-): Promise<ExampleAudioIndex | null> {
-  const cacheKey = `${profileId}:${shard}`
-  const existing = exampleIndexPromises[cacheKey]
+function loadExampleIndex(shard: string): Promise<ExampleAudioIndex | null> {
+  const existing = exampleIndexPromises[shard]
   if (existing != null) return existing
 
   const promise = loadJsonAsset<ExampleAudioIndex>(
-    `static/audio/${profileId}/examples-index/${shard}.json`
+    audioAssetPath(`examples-index/${shard}.json`)
   )
     .then(value =>
       value != null && typeof value === 'object' && value.entries != null ? value : null
@@ -71,7 +55,7 @@ function loadExampleIndex(
       console.warn('[audio-assets] examples-index 加载失败，回退 API', error)
       return null
     })
-  exampleIndexPromises[cacheKey] = promise
+  exampleIndexPromises[shard] = promise
   return promise
 }
 
@@ -134,21 +118,15 @@ export async function resolveWordAudioUrl(
   text: string,
   accent: 'us' | 'uk' = 'us'
 ): Promise<string | null> {
+  if (accent !== 'us') return null
   if (!isWordAudioCandidate(text)) return null
 
-  const profiles = await loadProfiles()
-  if (profiles == null) return null
-  const profile = profiles.find(item => item.accent === accent && item.gender === 'female')
-  if (profile == null || typeof profile.id !== 'string' || profile.id.length === 0) {
-    return null
-  }
-
-  const index = await loadWordIndex(profile.id)
+  const index = await loadWordIndex()
   if (index == null || typeof index.words !== 'object') return null
   const relative = index.words[normalizeWordKey(text)] ?? index.words[text.trim()]
   if (typeof relative !== 'string' || relative.length === 0) return null
 
-  return `${getAssetBaseUrl()}/static/audio/${profile.id}/${relative}`
+  return `${getAssetBaseUrl()}/${audioAssetPath(encodeRelativePath(relative))}`
 }
 
 /** 解析例句直连 NAS 的 URL；未命中返回 null，由调用方回退 API。 */
@@ -156,30 +134,19 @@ export async function resolveExampleAudioUrl(
   text: string,
   accent: 'us' | 'uk' = 'us'
 ): Promise<string | null> {
+  if (accent !== 'us') return null
   const key = normalizeExampleKey(text)
   if (key == null) return null
 
-  const profiles = await loadProfiles()
-  if (profiles == null) return null
-  const profile = profiles.find(item => item.accent === accent && item.gender === 'female')
-  if (profile == null || typeof profile.id !== 'string' || profile.id.length === 0) {
-    return null
-  }
-
-  const index = await loadExampleIndex(profile.id, exampleAudioBucket(key))
+  const index = await loadExampleIndex(exampleAudioBucket(key))
   if (index == null || typeof index.entries !== 'object') return null
   const relative = index.entries[key]
   if (typeof relative !== 'string' || relative.length === 0) return null
 
-  return `${getAssetBaseUrl()}/static/audio/${profile.id}/${relative}`
+  return `${getAssetBaseUrl()}/${audioAssetPath(encodeRelativePath(relative))}`
 }
 
-/** App 启动时后台加载音色索引；失败无副作用，播放时自然回退 API。 */
+/** App 启动时后台加载单词索引；失败无副作用，播放时自然回退 API。 */
 export function preloadWordAudioIndex(): void {
-  void (async () => {
-    const profiles = await loadProfiles()
-    if (profiles == null) return
-    const profile = profiles.find(item => item.accent === 'us' && item.gender === 'female')
-    if (profile != null) await loadWordIndex(profile.id)
-  })()
+  void loadWordIndex()
 }

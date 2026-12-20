@@ -1,5 +1,7 @@
 # 词光图鉴 / 词典音频自托管（极空间 / NAS Docker）
 
+> **日常更新用打包脚本**：`npm run compress:audio` / `npm run compress:atlas` 在 `assets/` 下生成 `audio-<时间戳>.tar` / `atlas-<时间戳>.tar.gz`，手工上传到 NAS 的 `Z:\static\`（对应 `/vol1/1000/docker/study-assets`）后解压即可。当前音频目录为 `assets/audio/us-female/`，访问路径 `/static/audio/us-female/...`。详见根目录 `README.md`「资源打包」与 `deploy/README.md`。下面的手工 tar/scp 方式同样可用。
+
 把 `assets/atlas`（4 档 WebP + 索引）和 `assets/audio`（预渲染单词/例句 MP3）
 放到极空间，用同一个 Nginx 容器做只读静态分发，再通过路由器端口转发对外提供。
 图鉴由前端 `VITE_ASSET_BASE` 直接加载；音频由 API 命中后 302 到

@@ -11,7 +11,13 @@ import {
 } from '../entitlements/entitlement.service'
 import { TtlCache } from '../utils/ttl-cache'
 import { ensureClassCapacityPlans } from './class-capacity-plans.service'
-import { CLASS_CAPACITY_KIND, parseClassCapacityMembers } from './class-packages'
+import {
+  CLASS_CAPACITY_KIND,
+  CLASS_VIP_CODE_KIND,
+  classVipCodeTypeFromPlan,
+  parseClassCapacityMembers
+} from './class-packages'
+
 import {
   WechatPayError,
   getWechatPayClient,
@@ -83,8 +89,11 @@ export async function listBillingPlans() {
   const cached = billingPlansCache.get('active')
   if (cached) return cached
   const plans = await prisma.membershipPlan.findMany({
-    // 班级扩容套餐走 /api/class/capacity-plans，不混在会员套餐列表里
-    where: { active: true, kind: { notIn: ['free', CLASS_CAPACITY_KIND] } },
+    // 班级扩容/激活码额度套餐走 /api/class/*，不混在会员套餐列表里
+    where: {
+      active: true,
+      kind: { notIn: ['free', CLASS_CAPACITY_KIND, CLASS_VIP_CODE_KIND] }
+    },
     orderBy: [{ subject: 'asc' }, { sortOrder: 'asc' }, { priceCents: 'asc' }],
     include: { permissions: { orderBy: { permissionKey: 'asc' } } }
   })
@@ -114,7 +123,12 @@ export function resolvePaymentProvider(): string {
   return provider
 }
 
-export async function createPaymentOrder(userId: string, planCode: string, groupId?: string) {
+export async function createPaymentOrder(
+  userId: string,
+  planCode: string,
+  groupId?: string,
+  quantity?: number
+) {
   const provider = resolvePaymentProvider()
   const plan = await prisma.membershipPlan.findFirst({
     where: { code: planCode, active: true },
@@ -125,11 +139,14 @@ export async function createPaymentOrder(userId: string, planCode: string, group
     throw new Error('PLAN_NOT_PURCHASABLE')
   }
 
-  // 班级容量扩容套餐必须指定自己的班级群；普通会员套餐不带 groupId。
+  // 班级扩容/激活码额度套餐必须指定自己的班级群；普通会员套餐不带 groupId。
   let classGroupId: string | null = null
-  const isCapacityPlan =
-    plan.kind === CLASS_CAPACITY_KIND || parseClassCapacityMembers(plan.code) != null
-  if (isCapacityPlan) {
+  let classVipQuantity: number | null = null
+  const capacityMembers = parseClassCapacityMembers(plan.code)
+  const isCapacityPlan = plan.kind === CLASS_CAPACITY_KIND || capacityMembers != null
+  const vipCodeType = classVipCodeTypeFromPlan(plan.code)
+  const isVipCodePlan = plan.kind === CLASS_VIP_CODE_KIND || vipCodeType != null
+  if (isCapacityPlan || isVipCodePlan) {
     const targetId = (groupId || '').trim()
     if (targetId.length === 0) throw new Error('CLASS_GROUP_REQUIRED')
     const group = await prisma.classGroup.findUnique({
@@ -139,13 +156,20 @@ export async function createPaymentOrder(userId: string, planCode: string, group
     if (!group) throw new Error('CLASS_GROUP_NOT_FOUND')
     if (group.ownerId !== userId) throw new Error('CLASS_GROUP_FORBIDDEN')
     classGroupId = group.id
-    // 每个班级每个档位只能购买一次（全额退款后可再次购买）
-    const purchased = await prisma.paymentOrder.findMany({
-      where: { classGroupId, planCode: plan.code, status: 'paid' },
-      select: { amountCents: true, refundedCents: true }
-    })
-    if (purchased.some(order => order.refundedCents < order.amountCents)) {
-      throw new Error('CLASS_CAPACITY_ALREADY_PURCHASED')
+    if (isVipCodePlan) {
+      const qty = quantity == null ? 1 : Math.trunc(quantity)
+      if (!Number.isInteger(qty) || qty < 1 || qty > 1000) throw new Error('INVALID_QUANTITY')
+      classVipQuantity = qty
+    } else {
+      if (quantity != null && quantity !== 1) throw new Error('INVALID_QUANTITY')
+      // 每个班级每个档位只能购买一次（全额退款后可再次购买）
+      const purchased = await prisma.paymentOrder.findMany({
+        where: { classGroupId, planCode: plan.code, status: 'paid' },
+        select: { amountCents: true, refundedCents: true }
+      })
+      if (purchased.some(order => order.refundedCents < order.amountCents)) {
+        throw new Error('CLASS_CAPACITY_ALREADY_PURCHASED')
+      }
     }
   }
 
@@ -157,6 +181,7 @@ export async function createPaymentOrder(userId: string, planCode: string, group
       planCode: plan.code,
       provider,
       classGroupId,
+      classVipQuantity,
       status: 'pending',
       payExpiresAt: { not: null, lte: now }
     },
@@ -169,6 +194,7 @@ export async function createPaymentOrder(userId: string, planCode: string, group
       planCode: plan.code,
       provider,
       classGroupId,
+      classVipQuantity,
       status: 'pending',
       OR: [{ payExpiresAt: null }, { payExpiresAt: { gt: now } }]
     },
@@ -181,7 +207,8 @@ export async function createPaymentOrder(userId: string, planCode: string, group
       userId,
       planCode: plan.code,
       classGroupId,
-      amountCents: plan.priceCents,
+      classVipQuantity,
+      amountCents: plan.priceCents * (classVipQuantity ?? 1),
       provider,
       outTradeNo: provider === 'wechat' ? randomWechatNo() : null,
       payExpiresAt: new Date(now.getTime() + PAY_TTL_MS),
@@ -476,28 +503,62 @@ async function markRefundFailed(refundId: string, reason: string): Promise<void>
  */
 async function revokeOrderEntitlementsInTx(
   tx: Prisma.TransactionClient,
-  order: { id: string; userId: string; planCode?: string; classGroupId?: string | null },
+  order: {
+    id: string
+    userId: string
+    planCode?: string
+    classGroupId?: string | null
+    classVipQuantity?: number | null
+  },
   refundId: string
 ): Promise<void> {
   const now = new Date()
-  // 班级扩容订单整单退款：回收对应名额，但不让容量低于当前在班成员数。
+  // 班级扩容/激活码额度订单整单退款：回收对应名额或额度。
   if (order.planCode && order.classGroupId) {
-    const members = parseClassCapacityMembers(order.planCode)
-    if (members != null) {
+    const vipCodeType = classVipCodeTypeFromPlan(order.planCode)
+    if (vipCodeType != null) {
       const group = await tx.classGroup.findUnique({
         where: { id: order.classGroupId },
-        select: { id: true, capacity: true }
+        select: { id: true, vipMonthQuota: true, vipYearQuota: true }
       })
       if (group) {
-        const activeCount = await tx.classMember.count({
-          where: { groupId: group.id, removedAt: null }
+        const quantity = order.classVipQuantity ?? 1
+        if (vipCodeType === 'month') {
+          const next = Math.max(0, group.vipMonthQuota - quantity)
+          if (next !== group.vipMonthQuota) {
+            await tx.classGroup.update({
+              where: { id: group.id },
+              data: { vipMonthQuota: next }
+            })
+          }
+        } else {
+          const next = Math.max(0, group.vipYearQuota - quantity)
+          if (next !== group.vipYearQuota) {
+            await tx.classGroup.update({
+              where: { id: group.id },
+              data: { vipYearQuota: next }
+            })
+          }
+        }
+      }
+    } else {
+      const members = parseClassCapacityMembers(order.planCode)
+      if (members != null) {
+        const group = await tx.classGroup.findUnique({
+          where: { id: order.classGroupId },
+          select: { id: true, capacity: true }
         })
-        const nextCapacity = Math.max(activeCount, group.capacity - members)
-        if (nextCapacity !== group.capacity) {
-          await tx.classGroup.update({
-            where: { id: group.id },
-            data: { capacity: nextCapacity }
+        if (group) {
+          const activeCount = await tx.classMember.count({
+            where: { groupId: group.id, removedAt: null }
           })
+          const nextCapacity = Math.max(activeCount, group.capacity - members)
+          if (nextCapacity !== group.capacity) {
+            await tx.classGroup.update({
+              where: { id: group.id },
+              data: { capacity: nextCapacity }
+            })
+          }
         }
       }
     }
@@ -607,6 +668,7 @@ export async function fulfillPaymentOrder(
     }
 
     const activation = activationForOrder(order)
+    const vipCodeType = classVipCodeTypeFromPlan(activation.code)
     if (activation.kind === CLASS_CAPACITY_KIND) {
       const members = parseClassCapacityMembers(activation.code)
       if (members == null || !order.classGroupId) throw new Error('CLASS_GROUP_REQUIRED')
@@ -630,6 +692,21 @@ export async function fulfillPaymentOrder(
       await tx.classGroup.update({
         where: { id: group.id },
         data: { capacity: { increment: members } }
+      })
+    } else if (vipCodeType != null) {
+      const quantity = order.classVipQuantity ?? 1
+      if (!order.classGroupId) throw new Error('CLASS_GROUP_REQUIRED')
+      const group = await tx.classGroup.findUnique({
+        where: { id: order.classGroupId },
+        select: { id: true, ownerId: true }
+      })
+      if (!group || group.ownerId !== order.userId) throw new Error('CLASS_GROUP_FORBIDDEN')
+      await tx.classGroup.update({
+        where: { id: group.id },
+        data:
+          vipCodeType === 'month'
+            ? { vipMonthQuota: { increment: quantity } }
+            : { vipYearQuota: { increment: quantity } }
       })
     } else {
       await activatePlanInTx(tx, order.userId, activation, {

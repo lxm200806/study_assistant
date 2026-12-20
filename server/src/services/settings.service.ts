@@ -6,9 +6,14 @@ import {
   CLASS_CAPACITY_KIND,
   CLASS_CAPACITY_SUBJECT,
   CLASS_CAPACITY_TIERS,
+  CLASS_VIP_CODE_DAYS,
+  CLASS_VIP_CODE_PLAN_CODES,
+  CLASS_VIP_CODE_TYPES,
   DEFAULT_CLASS_CAPACITY_PRICES,
+  DEFAULT_CLASS_VIP_CODE_PRICES,
   classCapacityPlanCode,
-  isClassCapacityTier
+  isClassCapacityTier,
+  type ClassVipCodeType
 } from './class-packages'
 
 export const CLASS_DAILY_ZHIDOU_KEY = 'class.daily_zhidou'
@@ -72,10 +77,57 @@ export async function getClassCapacityPrices(): Promise<ClassCapacityPrice[]> {
   }))
 }
 
+export interface ClassVipCodePrice {
+  month: number
+  year: number
+}
+
+export async function getClassVipCodePrices(): Promise<ClassVipCodePrice> {
+  await ensureClassCapacityPlans()
+  const codes = CLASS_VIP_CODE_TYPES.map(type => CLASS_VIP_CODE_PLAN_CODES[type])
+  const rows = await prisma.membershipPlan.findMany({
+    where: { code: { in: codes } },
+    select: { code: true, priceCents: true }
+  })
+  const priceMap = new Map(rows.map(row => [row.code, row.priceCents]))
+  return {
+    month:
+      priceMap.get(CLASS_VIP_CODE_PLAN_CODES.month) ?? DEFAULT_CLASS_VIP_CODE_PRICES.month,
+    year: priceMap.get(CLASS_VIP_CODE_PLAN_CODES.year) ?? DEFAULT_CLASS_VIP_CODE_PRICES.year
+  }
+}
+
+export interface ClassVipCodePackage {
+  type: ClassVipCodeType
+  code: string
+  name: string
+  description: string
+  days: number
+  priceCents: number
+}
+
+/** 班级 VIP 激活码额度套餐（给 App 购买页展示）。 */
+export async function listClassVipCodePackages(): Promise<ClassVipCodePackage[]> {
+  const prices = await getClassVipCodePrices()
+  return CLASS_VIP_CODE_TYPES.map(type => {
+    const days = CLASS_VIP_CODE_DAYS[type]
+    const label = type === 'month' ? '月卡' : '年卡'
+    return {
+      type,
+      code: CLASS_VIP_CODE_PLAN_CODES[type],
+      name: `班级VIP${label}激活码`,
+      description: `${days} 天 VIP，可绑定 1 名成员`,
+      days,
+      priceCents: prices[type]
+    }
+  })
+}
+
 export interface AppSettings {
   classDailyZhidou: number
   classDefaultCapacity: number
   classCapacityPrices: ClassCapacityPrice[]
+  classVipCodePrices: ClassVipCodePrice
 }
 
 export interface ClassCapacityPackage {
@@ -103,18 +155,25 @@ export async function listClassCapacityPackages(): Promise<ClassCapacityPackage[
 }
 
 export async function getAppSettings(): Promise<AppSettings> {
-  const [classDailyZhidou, classDefaultCapacity, classCapacityPrices] = await Promise.all([
+  const [
+    classDailyZhidou,
+    classDefaultCapacity,
+    classCapacityPrices,
+    classVipCodePrices
+  ] = await Promise.all([
     getClassDailyZhidou(),
     getClassDefaultCapacity(),
-    getClassCapacityPrices()
+    getClassCapacityPrices(),
+    getClassVipCodePrices()
   ])
-  return { classDailyZhidou, classDefaultCapacity, classCapacityPrices }
+  return { classDailyZhidou, classDefaultCapacity, classCapacityPrices, classVipCodePrices }
 }
 
 export interface AppSettingsPatch {
   classDailyZhidou?: number
   classDefaultCapacity?: number
   classCapacityPrices?: ClassCapacityPrice[]
+  classVipCodePrices?: Partial<ClassVipCodePrice>
 }
 
 export async function updateAppSettings(patch: AppSettingsPatch): Promise<AppSettings> {
@@ -138,6 +197,18 @@ export async function updateAppSettings(patch: AppSettingsPatch): Promise<AppSet
       await prisma.membershipPlan.update({
         where: { code: classCapacityPlanCode(item.members) },
         data: { priceCents: Math.trunc(item.priceCents) }
+      })
+    }
+    clearBillingPlansCache()
+  }
+  if (patch.classVipCodePrices != null) {
+    await ensureClassCapacityPlans()
+    for (const type of CLASS_VIP_CODE_TYPES) {
+      const price = patch.classVipCodePrices[type]
+      if (price == null) continue
+      await prisma.membershipPlan.update({
+        where: { code: CLASS_VIP_CODE_PLAN_CODES[type] },
+        data: { priceCents: Math.trunc(price) }
       })
     }
     clearBillingPlansCache()

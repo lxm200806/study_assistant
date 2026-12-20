@@ -12,6 +12,7 @@ import {
 
 const PROFILE = 'kokoro-us-female-af_heart'
 const BASE = 'http://nas.local:18090'
+const AUDIO_ROOT = `${BASE}/audio/us-female`
 
 beforeEach(() => {
   vi.stubGlobal('uni', {
@@ -19,16 +20,13 @@ beforeEach(() => {
   })
   vi.mocked(loadJsonAsset).mockReset()
   vi.mocked(loadJsonAsset).mockImplementation(async (path: string) => {
-    if (path === 'static/audio/profiles.json') {
-      return [{ id: PROFILE, accent: 'us', gender: 'female' }] as never
-    }
-    if (path.endsWith('/word-index.json')) {
+    if (path === 'audio/us-female/word-index.json') {
       return {
         version: 1,
-        profile: PROFILE,
+        profile: 'audio-us-female',
         words: {
-          they: 'words/t/they.mp3',
-          'table tennis': 'words/t/table_tennis.mp3'
+          they: 'word/they.mp3',
+          'table tennis': 'word/table tennis.mp3'
         }
       } as never
     }
@@ -68,16 +66,16 @@ describe('word audio candidate', () => {
 describe('resolveWordAudioUrl', () => {
   it('maps a word to the NAS URL', async () => {
     await expect(resolveWordAudioUrl('they', 'us')).resolves.toBe(
-      `${BASE}/static/audio/${PROFILE}/words/t/they.mp3`
+      `${AUDIO_ROOT}/word/they.mp3`
     )
   })
 
   it('normalizes case and whitespace', async () => {
     await expect(resolveWordAudioUrl('  They  ', 'us')).resolves.toBe(
-      `${BASE}/static/audio/${PROFILE}/words/t/they.mp3`
+      `${AUDIO_ROOT}/word/they.mp3`
     )
     await expect(resolveWordAudioUrl('table   tennis', 'us')).resolves.toBe(
-      `${BASE}/static/audio/${PROFILE}/words/t/table_tennis.mp3`
+      `${AUDIO_ROOT}/word/table%20tennis.mp3`
     )
   })
 
@@ -97,7 +95,7 @@ describe('resolveExampleAudioUrl', () => {
 
   it('maps a sentence to the NAS URL', async () => {
     await expect(resolveExampleAudioUrl('The kingdom has a kind queen.', 'us')).resolves.toBe(
-      `${BASE}/static/audio/${PROFILE}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
+      `${AUDIO_ROOT}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
     )
   })
 
@@ -105,7 +103,7 @@ describe('resolveExampleAudioUrl', () => {
     await expect(
       resolveExampleAudioUrl('  THE   kingdom has a kind queen. ', 'us')
     ).resolves.toBe(
-      `${BASE}/static/audio/${PROFILE}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
+      `${AUDIO_ROOT}/examples/ef/efc229be01f1d5145e071e70f5dc745d.mp3`
     )
   })
 

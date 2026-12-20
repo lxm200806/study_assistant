@@ -128,6 +128,42 @@ export function audioProfileDir(profile: AudioProfile): string {
   return path.join(audioAssetRoot(), profile.id)
 }
 
+/**
+ * 音频目录根（相对 /static/audio）。
+ * 换目录只改这里或环境变量 TTS_AUDIO_SUBDIR：
+ *   us-female → audio_v2/us-female 等。
+ */
+const DEFAULT_AUDIO_SUBDIR = 'us-female'
+
+function audioSubdir(): string {
+  const configured = process.env.TTS_AUDIO_SUBDIR?.trim()
+  const clean = configured ? configured.replace(/^\/+|\/+$/g, '') : ''
+  return clean.length > 0 ? clean : DEFAULT_AUDIO_SUBDIR
+}
+
+function defaultAudioV1Root(): string {
+  const subdir = audioSubdir()
+  const candidates = [
+    path.join(__dirname, '../../../assets/audio', subdir),
+    path.join(__dirname, '../../../assets', subdir),
+    path.join(__dirname, '../../data/audio', subdir),
+    path.join(__dirname, '../../data', subdir),
+    path.join(audioAssetRoot(), subdir)
+  ]
+  return candidates.find(candidate => fs.existsSync(candidate)) ?? candidates[0]
+}
+
+export function audioV1Root(): string {
+  const configured = process.env.TTS_ASSET_V1_DIR?.trim()
+  return configured ? path.resolve(configured) : defaultAudioV1Root()
+}
+
+/** 新目录的单词文件名就是规范化后的短语（如 word/a box of.mp3）。 */
+function buildV1WordRelativePath(key: string): string {
+  const canonical = key.trim().toLowerCase().replace(/\s+/g, ' ')
+  return `word/${canonical}.mp3`
+}
+
 function hasNonAsciiLetter(text: string): boolean {
   for (const char of text) {
     const code = char.codePointAt(0) ?? 0
@@ -202,14 +238,14 @@ interface AssetManifestIndex {
   files: Set<string>
 }
 
-const manifestIndexes = new Map<string, AssetManifestIndex>()
+const v1ManifestIndexes = new Map<string, AssetManifestIndex>()
 
 /**
- * manifest.json 是“有哪些预渲染文件”的紧凑索引（约 7–8MB），
- * 在 API 不持有 2GB 音频时也能判断是否该把请求重定向到 NAS/CDN。
+ * audio/us-female 目录下 manifest.json 的 files 列表（word/split）与 examples-index 作为可用性索引；
+ * 在 API 不持有音频文件时也能判断是否该把请求重定向到 NAS/CDN。
  */
-function loadManifestIndex(profile: AudioProfile): Set<string> | null {
-  const manifestPath = path.join(audioProfileDir(profile), 'manifest.json')
+function loadV1ManifestIndex(root: string): Set<string> | null {
+  const manifestPath = path.join(root, 'manifest.json')
   let stat: fs.Stats
   try {
     stat = fs.statSync(manifestPath)
@@ -217,30 +253,57 @@ function loadManifestIndex(profile: AudioProfile): Set<string> | null {
     return null
   }
 
-  const cached = manifestIndexes.get(manifestPath)
+  const cached = v1ManifestIndexes.get(root)
   if (cached && cached.mtimeMs === stat.mtimeMs) return cached.files
 
   try {
     const raw = JSON.parse(fs.readFileSync(manifestPath, 'utf8')) as {
+      files?: Array<{ file?: string }>
       words?: Record<string, { file?: string }>
       examples?: Record<string, { file?: string }>
     }
     const files = new Set<string>()
+    for (const item of raw.files || []) {
+      if (item?.file) files.add(item.file)
+    }
     for (const item of Object.values(raw.words || {})) {
       if (item?.file) files.add(item.file)
     }
     for (const item of Object.values(raw.examples || {})) {
       if (item?.file) files.add(item.file)
     }
-    manifestIndexes.set(manifestPath, { mtimeMs: stat.mtimeMs, files })
+    const indexDir = path.join(root, 'examples-index')
+    if (fs.existsSync(indexDir)) {
+      for (const name of fs.readdirSync(indexDir)) {
+        if (!name.endsWith('.json')) continue
+        try {
+          const shard = JSON.parse(
+            fs.readFileSync(path.join(indexDir, name), 'utf8')
+          ) as { entries?: Record<string, unknown> }
+          for (const value of Object.values(shard.entries || {})) {
+            if (typeof value === 'string' && value.length > 0) files.add(value)
+          }
+        } catch {
+          // 忽略损坏的分桶索引
+        }
+      }
+    }
+    v1ManifestIndexes.set(root, { mtimeMs: stat.mtimeMs, files })
     return files
   } catch {
     return cached?.files ?? null
   }
 }
 
-function joinAssetUrl(base: string, profileId: string, relative: string): string {
-  return `${base.replace(/\/+$/, '')}/${profileId}/${relative}`
+function encodeRelativePath(relative: string): string {
+  return relative
+    .split('/')
+    .map(part => encodeURIComponent(part))
+    .join('/')
+}
+
+function joinV1AssetUrl(base: string, relative: string): string {
+  return `${base.replace(/\/+$/, '')}/${encodeRelativePath(audioSubdir())}/${encodeRelativePath(relative)}`
 }
 
 /**
@@ -259,21 +322,21 @@ export function getExternalAudioUrl(
   const profile = profileForAccentGender(accent, gender)
   if (!profile) return null
 
-  const profileDir = audioProfileDir(profile)
-  const files = loadManifestIndex(profile)
+  const root = audioV1Root()
+  const files = loadV1ManifestIndex(root)
   const exists = (relative: string) =>
-    files?.has(relative) || existsNonEmpty(path.join(profileDir, relative))
+    files?.has(relative) || existsNonEmpty(path.join(root, relative))
 
   const word = prepareAssetText(text, 'word')
   if (word) {
-    const relative = buildWordAssetRelativePath(word.key)
-    if (exists(relative)) return joinAssetUrl(base, profile.id, relative)
+    const relative = buildV1WordRelativePath(word.key)
+    if (exists(relative)) return joinV1AssetUrl(base, relative)
   }
 
   const example = prepareAssetText(text, 'example')
   if (example) {
     const relative = buildExampleAssetRelativePath(example.key)
-    if (exists(relative)) return joinAssetUrl(base, profile.id, relative)
+    if (exists(relative)) return joinV1AssetUrl(base, relative)
   }
 
   return null
@@ -292,11 +355,11 @@ export function findPreRenderedAudio(
   if (!audioAssetsEnabled()) return null
   const profile = profileForAccentGender(accent, gender)
   if (!profile) return null
-  const dir = audioProfileDir(profile)
+  const dir = audioV1Root()
 
   const word = prepareAssetText(text, 'word')
   if (word) {
-    const filePath = path.join(dir, buildWordAssetRelativePath(word.key))
+    const filePath = path.join(dir, buildV1WordRelativePath(word.key))
     if (existsNonEmpty(filePath)) return filePath
   }
 

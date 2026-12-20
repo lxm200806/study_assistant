@@ -7,7 +7,8 @@ export interface ClassGroupSummary {
   inviteCode: string
   capacity: number
   memberCount: number
-  vipCodeQuota: number
+  vipMonthQuota: number
+  vipYearQuota: number
 }
 
 export interface ClassMembershipSummary {
@@ -58,13 +59,34 @@ export interface ClassCapacityOrder {
   paidAt: string | null
 }
 
+export interface ClassVipCodeOrder {
+  id: string
+  planCode: string
+  type: 'month' | 'year'
+  quantity: number
+  amountCents: number
+  status: string
+  createdAt: string
+  paidAt: string | null
+}
+
 export interface OwnedClassGroupData {
   group: ClassGroupSummary
   ownerEnabled: boolean
   members: ClassMemberView[]
   codes: ClassVipCodeView[]
   capacityOrders: ClassCapacityOrder[]
+  vipCodeOrders: ClassVipCodeOrder[]
   purchasedCapacityMembers: number[]
+}
+
+export interface ClassVipCodePackage {
+  type: 'month' | 'year'
+  code: string
+  name: string
+  description: string
+  days: number
+  priceCents: number
 }
 
 export interface ClassRedeemResult {
@@ -90,6 +112,10 @@ export const classAPI = {
     return request<ClassCapacityPackage[]>('/class/capacity-plans', 'GET')
   },
 
+  vipCodePlans(): Promise<ApiResponse<ClassVipCodePackage[]>> {
+    return request<ClassVipCodePackage[]>('/class/vip-code-plans', 'GET')
+  },
+
   me(): Promise<ApiResponse<ClassMeData>> {
     return request<ClassMeData>('/class/me', 'GET')
   },
@@ -105,12 +131,12 @@ export const classAPI = {
   createVipCode(
     groupId: string,
     memberId: string,
-    days: number
+    type: 'month' | 'year'
   ): Promise<ApiResponse<ClassVipCodeView>> {
     return request<ClassVipCodeView>(
       `/class/groups/${encodeURIComponent(groupId)}/vip-codes`,
       'POST',
-      { memberId, days }
+      { memberId, type }
     )
   },
 

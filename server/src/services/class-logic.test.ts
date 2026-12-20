@@ -3,6 +3,7 @@ import { generateClassCode, extendVipExpiry, isVipActive, normalizeClassCode } f
 import {
   CLASS_CAPACITY_TIERS,
   classCapacityPlanCode,
+  classVipCodeTypeFromPlan,
   parseClassCapacityMembers
 } from './class-packages'
 
@@ -35,5 +36,8 @@ describe('class logic', () => {
     expect(parseClassCapacityMembers('class_capacity_2000')).toBe(2000)
     expect(parseClassCapacityMembers('english_core_month')).toBeNull()
     expect(parseClassCapacityMembers('class_capacity_abc')).toBeNull()
+    expect(classVipCodeTypeFromPlan('class_vip_code_month')).toBe('month')
+    expect(classVipCodeTypeFromPlan('class_vip_code_year')).toBe('year')
+    expect(classVipCodeTypeFromPlan('class_capacity_100')).toBeNull()
   })
 })

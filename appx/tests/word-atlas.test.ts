@@ -9,14 +9,14 @@ import {
 describe('appx word atlas', () => {
   it('keeps the remote image url outside the mini program', async () => {
     expect(await displayAtlasUrl(null)).toBe('')
-    expect(await displayAtlasUrl('http://192.168.31.184:18090/static/atlas/256/abandon.webp')).toBe(
-      'http://192.168.31.184:18090/static/atlas/256/abandon.webp'
+    expect(await displayAtlasUrl('https://cdn.example.com/zhiyu/atlas/256/abandon.webp')).toBe(
+      'https://cdn.example.com/zhiyu/atlas/256/abandon.webp'
     )
   })
 
   it('builds size-scoped image paths', () => {
-    expect(atlasImagePath('a_box_of', 64)).toBe('static/atlas/64/a_box_of.webp')
-    expect(atlasImagePath('abandon', 512)).toBe('static/atlas/512/abandon.webp')
+    expect(atlasImagePath('a_box_of', 64)).toBe('atlas/64/a_box_of.webp')
+    expect(atlasImagePath('abandon', 512)).toBe('atlas/512/abandon.webp')
   })
 
   it('picks the smallest tier covering css px * dpr', () => {

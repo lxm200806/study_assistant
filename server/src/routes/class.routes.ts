@@ -5,6 +5,7 @@ import {
   createClassVipCodeHandler,
   getClassCapacityPlansHandler,
   getClassMeHandler,
+  getClassVipCodePlansHandler,
   getOwnedClassGroupHandler,
   joinClassHandler,
   leaveClassHandler,
@@ -27,6 +28,7 @@ const router = express.Router()
 router.use(authMiddleware)
 
 router.get('/capacity-plans', getClassCapacityPlansHandler)
+router.get('/vip-code-plans', getClassVipCodePlansHandler)
 router.get('/me', getClassMeHandler)
 router.post('/groups', validateBody(createClassGroupBodySchema), createClassGroupHandler)
 router.get('/groups/:id', validateParams(classGroupParamsSchema), getOwnedClassGroupHandler)

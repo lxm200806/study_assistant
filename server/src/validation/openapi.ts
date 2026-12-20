@@ -1551,6 +1551,15 @@ registry.registerPath({
 
 registry.registerPath({
   method: 'get',
+  path: '/api/class/vip-code-plans',
+  tags: ['class'],
+  summary: '班级VIP激活码额度套餐列表',
+  security: [{ bearerAuth: [] }],
+  responses: { 200: success(anyDataResponse) }
+})
+
+registry.registerPath({
+  method: 'get',
   path: '/api/class/me',
   tags: ['class'],
   summary: '我的班级信息',

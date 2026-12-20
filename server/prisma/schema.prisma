@@ -868,8 +868,10 @@ model PaymentOrder {
   id              String    @id @default(uuid())
   userId          String    @map("user_id")
   planCode        String    @map("plan_code")
-  /// 班级容量扩容订单目标班级群；普通套餐为空
-  classGroupId    String?   @map("class_group_id")
+  /// 班级容量扩容/激活码额度订单目标班级群；普通套餐为空
+  classGroupId     String?   @map("class_group_id")
+  /// 班级 VIP 激活码额度订单购买数量；其它订单为空
+  classVipQuantity Int?      @map("class_vip_quantity")
   amountCents     Int       @map("amount_cents")
   status          String    @default("pending")
   provider        String    @default("mock")
@@ -958,10 +960,12 @@ model ClassGroup {
   name         String
   inviteCode   String   @unique @map("invite_code")
   /// 成员容量上限（活跃成员数，不含群主），由运维后台调整
-  capacity     Int      @default(0)
-  /// 剩余可生成的 VIP 激活码数量，由运维后台调整
-  vipCodeQuota Int      @default(0) @map("vip_code_quota")
-  createdAt    DateTime @default(now()) @map("created_at")
+  capacity      Int      @default(0)
+  /// 剩余可生成的月卡（30天）VIP 激活码额度
+  vipMonthQuota Int      @default(0) @map("vip_month_quota")
+  /// 剩余可生成的年卡（365天）VIP 激活码额度
+  vipYearQuota  Int      @default(0) @map("vip_year_quota")
+  createdAt     DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
 
   owner   User          @relation("ClassGroupOwner", fields: [ownerId], references: [id], onDelete: Cascade)

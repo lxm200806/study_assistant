@@ -38,9 +38,10 @@ export const billingAPI = {
     return request<BillingPlan[]>('/billing/plans', 'GET')
   },
 
-  createOrder(planCode: string, groupId?: string): Promise<ApiResponse<PaymentOrder>> {
-    const body: { planCode: string; groupId?: string } = { planCode }
+  createOrder(planCode: string, groupId?: string, quantity?: number): Promise<ApiResponse<PaymentOrder>> {
+    const body: { planCode: string; groupId?: string; quantity?: number } = { planCode }
     if (groupId != null && groupId.length > 0) body.groupId = groupId
+    if (quantity != null && quantity > 0) body.quantity = quantity
     return request<PaymentOrder>('/billing/orders', 'POST', body)
   },
 

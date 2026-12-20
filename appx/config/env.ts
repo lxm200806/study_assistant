@@ -6,33 +6,68 @@
  */
 const LAN_API_BASE = 'http://192.168.31.245:3005/api'
 // 内置默认（/config.json 缺失或字段为空时使用）
-const LAN_ASSET_BASE = 'http://192.168.31.184:18090'
+// 资源根：COS 上的 /zhiyu 前缀（图鉴 atlas/...、音频 audio/us-female/...）
+const LAN_ASSET_BASE = 'https://zhiyuguanji-1558810284.cos.ap-beijing.myqcloud.com/zhiyu'
+/**
+ * 本地 H5 开发（5273 端口）资源开关：
+ *   false = 直接访问 LAN_ASSET_BASE（当前 COS，需 COS 配好 CORS）
+ *   true  = 走本机 5174 资源服务（读取本地 assets/）
+ */
+const DEV_USE_LOCAL_ASSET_SERVER = false
 const API_BASE_STORAGE_KEY = 'appxApiBase'
 const ASSET_BASE_STORAGE_KEY = 'appxAssetBase'
 const RUNTIME_CONFIG_URL = '/config.json'
+
+/**
+ * 音频目录根（相对资源根下的 audio/，即 <assetBase>/audio/<AUDIO_ROOT>/...）。
+ * 切换音频目录只改这一处（或服务器 /config.json 的 audioRoot）：
+ *   us-female → audio_v2/us-female 等。
+ */
+export const AUDIO_ROOT = 'us-female'
 
 export const REQUEST_TIMEOUT = 30000
 
 export interface RuntimeConfig {
   assetBase?: string
+  audioRoot?: string
 }
 
 let runtimeAssetBase = ''
+let runtimeAudioRoot = ''
+
+function trimAudioRoot(value: string): string {
+  return value.replace(/^\/+|\/+$/g, '')
+}
 
 export function parseRuntimeConfig(raw: unknown): RuntimeConfig {
   if (raw == null || typeof raw !== 'object' || Array.isArray(raw)) return {}
+  const result: RuntimeConfig = {}
   const assetBase = (raw as { assetBase?: unknown }).assetBase
-  if (typeof assetBase !== 'string') return {}
-  const normalized = trimTrailingSlash(assetBase.trim())
-  return normalized.length > 0 ? { assetBase: normalized } : {}
+  if (typeof assetBase === 'string') {
+    const normalized = trimTrailingSlash(assetBase.trim())
+    if (normalized.length > 0) result.assetBase = normalized
+  }
+  const audioRoot = (raw as { audioRoot?: unknown }).audioRoot
+  if (typeof audioRoot === 'string') {
+    const normalized = trimAudioRoot(audioRoot.trim())
+    if (normalized.length > 0) result.audioRoot = normalized
+  }
+  return result
 }
 
 export function applyRuntimeConfig(config: RuntimeConfig): void {
   runtimeAssetBase = typeof config.assetBase === 'string' ? trimTrailingSlash(config.assetBase) : ''
+  runtimeAudioRoot = typeof config.audioRoot === 'string' ? trimAudioRoot(config.audioRoot) : ''
 }
 
 export function resetRuntimeConfigForTests(): void {
   runtimeAssetBase = ''
+  runtimeAudioRoot = ''
+}
+
+/** 当前音频目录根，如 us-female。 */
+export function getAudioRoot(): string {
+  return runtimeAudioRoot.length > 0 ? runtimeAudioRoot : AUDIO_ROOT
 }
 
 /** 拉取同源 /config.json；失败时保持内置默认，不抛错。 */
@@ -91,8 +126,12 @@ export function getAssetBaseUrl(): string {
   }
   let base = LAN_ASSET_BASE
   // #ifdef H5
-  // 本地 HBuilderX 开发端口 5273 使用本机资源服务 5174（appx-assets），不依赖 NAS。
-  if (typeof location !== 'undefined' && location.port === '5273') {
+  // 本地 HBuilderX 开发端口 5273：由 DEV_USE_LOCAL_ASSET_SERVER 决定走 COS 还是本机 5174。
+  if (
+    DEV_USE_LOCAL_ASSET_SERVER &&
+    typeof location !== 'undefined' &&
+    location.port === '5273'
+  ) {
     base = `${location.protocol}//${location.hostname}:5174`
   }
   // #endif

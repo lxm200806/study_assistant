@@ -28,3 +28,28 @@ export function parseClassCapacityMembers(code: string): number | null {
   const members = Number(raw)
   return Number.isInteger(members) && members > 0 ? members : null
 }
+
+/** 班级 VIP 激活码额度：月卡 30 天 / 年卡 365 天 */
+export const CLASS_VIP_CODE_KIND = 'class_vip_code'
+export type ClassVipCodeType = 'month' | 'year'
+export const CLASS_VIP_CODE_TYPES: ClassVipCodeType[] = ['month', 'year']
+export const CLASS_VIP_CODE_DAYS: Record<ClassVipCodeType, number> = {
+  month: 30,
+  year: 365
+}
+export const CLASS_VIP_CODE_PLAN_CODES: Record<ClassVipCodeType, string> = {
+  month: 'class_vip_code_month',
+  year: 'class_vip_code_year'
+}
+/** 默认单价（分）：月卡 9.9 元 / 年卡 99 元 */
+export const DEFAULT_CLASS_VIP_CODE_PRICES: Record<ClassVipCodeType, number> = {
+  month: 990,
+  year: 9900
+}
+
+export function classVipCodeTypeFromPlan(code: string): ClassVipCodeType | null {
+  for (const type of CLASS_VIP_CODE_TYPES) {
+    if (CLASS_VIP_CODE_PLAN_CODES[type] === code) return type
+  }
+  return null
+}

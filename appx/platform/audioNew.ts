@@ -1,6 +1,4 @@
-import { getAssetBaseUrl } from '@/config/env'
-
-const AUDIO_NEW_ROOT = 'static/audio/audio_new'
+import { getAssetBaseUrl, getAudioRoot } from '@/config/env'
 
 export interface AudioClipRange {
   startMs?: number
@@ -12,11 +10,17 @@ let activeAudio: any = null
 let activeCancel: (() => void) | null = null
 let generation = 0
 
+function encodeRelativePath(relative: string): string {
+  return relative
+    .split('/')
+    .map(part => encodeURIComponent(part))
+    .join('/')
+}
+
 export function resolveNewAudioUrl(relativePath: string): string {
   const clean = String(relativePath ?? '').trim().replace(/^\/+/, '')
   if (!clean) return ''
-  const encoded = clean.split('/').map(part => encodeURIComponent(part)).join('/')
-  return `${getAssetBaseUrl()}/${AUDIO_NEW_ROOT}/${encoded}`
+  return `${getAssetBaseUrl()}/audio/${encodeRelativePath(getAudioRoot())}/${encodeRelativePath(clean)}`
 }
 
 export function isNewAudioSupported(): boolean {

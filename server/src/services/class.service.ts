@@ -1,6 +1,13 @@
 import prisma from '../prisma/client'
 import { invalidatePermissionCache } from '../entitlements/entitlement.service'
-import { CLASS_CAPACITY_PLAN_PREFIX, parseClassCapacityMembers } from './class-packages'
+import {
+  CLASS_CAPACITY_PLAN_PREFIX,
+  CLASS_VIP_CODE_DAYS,
+  CLASS_VIP_CODE_PLAN_CODES,
+  classVipCodeTypeFromPlan,
+  parseClassCapacityMembers,
+  type ClassVipCodeType
+} from './class-packages'
 import {
   extendVipExpiry,
   generateInviteCode,
@@ -21,7 +28,8 @@ export interface ClassGroupSummary {
   inviteCode: string
   capacity: number
   memberCount: number
-  vipCodeQuota: number
+  vipMonthQuota: number
+  vipYearQuota: number
 }
 
 export interface ClassMembershipSummary {
@@ -72,13 +80,53 @@ export interface ClassCapacityOrderView {
   paidAt: Date | null
 }
 
+export interface ClassVipCodeOrderView {
+  id: string
+  planCode: string
+  type: ClassVipCodeType
+  quantity: number
+  amountCents: number
+  status: string
+  createdAt: Date
+  paidAt: Date | null
+}
+
 export interface OwnedClassGroupData {
   group: ClassGroupSummary
   ownerEnabled: boolean
   members: ClassMemberView[]
   codes: ClassVipCodeView[]
   capacityOrders: ClassCapacityOrderView[]
+  vipCodeOrders: ClassVipCodeOrderView[]
   purchasedCapacityMembers: number[]
+}
+
+export async function listClassVipCodeOrders(groupId: string): Promise<ClassVipCodeOrderView[]> {
+  const codes = Object.values(CLASS_VIP_CODE_PLAN_CODES)
+  const orders = await prisma.paymentOrder.findMany({
+    where: { classGroupId: groupId, planCode: { in: codes } },
+    orderBy: { createdAt: 'desc' },
+    take: 20,
+    select: {
+      id: true,
+      planCode: true,
+      classVipQuantity: true,
+      amountCents: true,
+      status: true,
+      createdAt: true,
+      paidAt: true
+    }
+  })
+  return orders.map(order => ({
+    id: order.id,
+    planCode: order.planCode,
+    type: classVipCodeTypeFromPlan(order.planCode) ?? 'month',
+    quantity: order.classVipQuantity ?? 1,
+    amountCents: order.amountCents,
+    status: order.status,
+    createdAt: order.createdAt,
+    paidAt: order.paidAt
+  }))
 }
 
 export async function listClassCapacityOrders(groupId: string): Promise<ClassCapacityOrderView[]> {
@@ -126,7 +174,14 @@ export async function listPurchasedCapacityMembers(groupId: string): Promise<num
 }
 
 function toGroupSummary(
-  group: { id: string; name: string; inviteCode: string; capacity: number; vipCodeQuota: number },
+  group: {
+    id: string
+    name: string
+    inviteCode: string
+    capacity: number
+    vipMonthQuota: number
+    vipYearQuota: number
+  },
   memberCount: number
 ): ClassGroupSummary {
   return {
@@ -135,7 +190,8 @@ function toGroupSummary(
     inviteCode: group.inviteCode,
     capacity: group.capacity,
     memberCount,
-    vipCodeQuota: group.vipCodeQuota
+    vipMonthQuota: group.vipMonthQuota,
+    vipYearQuota: group.vipYearQuota
   }
 }
 
@@ -298,26 +354,28 @@ export async function getOwnedClassGroup(
   if (!group) throw new Error('GROUP_NOT_FOUND')
   if (group.ownerId !== ownerId) throw new Error('GROUP_FORBIDDEN')
 
-  const [owner, members, codes, capacityOrders, purchasedCapacityMembers] = await Promise.all([
-    prisma.user.findUnique({
-      where: { id: ownerId },
-      select: { classOwnerEnabled: true }
-    }),
-    prisma.classMember.findMany({
-      where: { groupId, removedAt: null },
-      orderBy: { joinedAt: 'asc' },
-      include: { account: { select: { username: true, displayName: true } } }
-    }),
-    prisma.classVipCode.findMany({
-      where: { groupId },
-      orderBy: { createdAt: 'desc' },
-      include: {
-        member: { include: { account: { select: { username: true } } } }
-      }
-    }),
-    listClassCapacityOrders(groupId),
-    listPurchasedCapacityMembers(groupId)
-  ])
+  const [owner, members, codes, capacityOrders, vipCodeOrders, purchasedCapacityMembers] =
+    await Promise.all([
+      prisma.user.findUnique({
+        where: { id: ownerId },
+        select: { classOwnerEnabled: true }
+      }),
+      prisma.classMember.findMany({
+        where: { groupId, removedAt: null },
+        orderBy: { joinedAt: 'asc' },
+        include: { account: { select: { username: true, displayName: true } } }
+      }),
+      prisma.classVipCode.findMany({
+        where: { groupId },
+        orderBy: { createdAt: 'desc' },
+        include: {
+          member: { include: { account: { select: { username: true } } } }
+        }
+      }),
+      listClassCapacityOrders(groupId),
+      listClassVipCodeOrders(groupId),
+      listPurchasedCapacityMembers(groupId)
+    ])
   const now = new Date()
   return {
     group: toGroupSummary(group, members.length),
@@ -342,6 +400,7 @@ export async function getOwnedClassGroup(
       redeemedAt: code.redeemedAt
     })),
     capacityOrders,
+    vipCodeOrders,
     purchasedCapacityMembers
   }
 }
@@ -361,8 +420,10 @@ async function buildUniqueVipCode(): Promise<string> {
 export async function createClassVipCode(
   ownerId: string,
   groupId: string,
-  input: { memberId: string; days: number }
+  input: { memberId: string; type: ClassVipCodeType }
 ) {
+  const days = CLASS_VIP_CODE_DAYS[input.type]
+  if (days == null) throw new Error('INVALID_VIP_CODE_TYPE')
   const group = await prisma.classGroup.findUnique({ where: { id: groupId } })
   if (!group) throw new Error('GROUP_NOT_FOUND')
   if (group.ownerId !== ownerId) throw new Error('GROUP_FORBIDDEN')
@@ -376,8 +437,14 @@ export async function createClassVipCode(
   const code = await buildUniqueVipCode()
   const created = await prisma.$transaction(async tx => {
     const updated = await tx.classGroup.updateMany({
-      where: { id: groupId, vipCodeQuota: { gt: 0 } },
-      data: { vipCodeQuota: { decrement: 1 } }
+      where:
+        input.type === 'month'
+          ? { id: groupId, vipMonthQuota: { gt: 0 } }
+          : { id: groupId, vipYearQuota: { gt: 0 } },
+      data:
+        input.type === 'month'
+          ? { vipMonthQuota: { decrement: 1 } }
+          : { vipYearQuota: { decrement: 1 } }
     })
     if (updated.count !== 1) throw new Error('NO_VIP_CODE_QUOTA')
     return tx.classVipCode.create({
@@ -386,7 +453,7 @@ export async function createClassVipCode(
         groupId,
         memberId: member.id,
         accountId: member.accountId,
-        days: input.days,
+        days,
         createdBy: ownerId
       }
     })

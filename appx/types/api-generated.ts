@@ -4762,6 +4762,42 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/class/vip-code-plans": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 班级VIP激活码额度套餐列表 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["AnyDataResponse"];
+                    };
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/class/me": {
         parameters: {
             query?: never;
@@ -5411,8 +5447,8 @@ export interface components {
         };
         ClassVipCodeCreateBody: {
             memberId: string;
-            /** @default 30 */
-            days: number;
+            /** @enum {string} */
+            type: "month" | "year";
         };
         ClassVipCodeRedeemBody: {
             code: string;
@@ -5424,10 +5460,15 @@ export interface components {
                 members: number;
                 priceCents: number;
             }[];
+            classVipCodePrices?: {
+                month: number;
+                year: number;
+            };
         };
         AdminClassPatchBody: {
             capacity?: number;
-            vipCodeQuota?: number;
+            vipMonthQuota?: number;
+            vipYearQuota?: number;
         };
         AdminClassQuery: {
             /** @default  */
@@ -5708,6 +5749,7 @@ export interface components {
         CreatePaymentOrderBody: {
             planCode: string;
             groupId?: string;
+            quantity?: number;
         };
         PayOrderBody: {
             provider?: string;

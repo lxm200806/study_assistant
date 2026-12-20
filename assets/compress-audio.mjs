@@ -2,6 +2,9 @@
 /**
  * 一键打包音频：assets/audio → assets/audio-<时间戳>.tar
  *
+ * 压缩包内是 assets/audio 的「内容」（顶层为 us-female/...），不带外层 audio/ 目录，
+ * 在 NAS 上直接解压到原目录即可覆盖：tar -xf audio-<时间戳>.tar -C <NAS>/static/audio
+ *
  * 用法：
  *   node assets/compress-audio.mjs
  *   node assets/compress-audio.mjs --out assets/audio-upload.tar
@@ -128,20 +131,21 @@ function main() {
   }
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
 
-  const outName = path.relative(ASSETS_DIR, outPath) || path.basename(outPath)
+  const entries = fs.readdirSync(SOURCE_DIR).sort()
   const args = options.gzip
-    ? ['-czf', outName, SOURCE_NAME]
-    : ['-cf', outName, SOURCE_NAME]
+    ? ['-czf', outPath, ...entries]
+    : ['-cf', outPath, ...entries]
 
   console.log(`源：${SOURCE_DIR}`)
   console.log(`文件：${stats.files} 个，${formatBytes(stats.bytes)}`)
   console.log(
     `输出：${outPath}${options.gzip ? '（gzip）' : '（仅打包，MP3 通常无需再压缩）'}`
   )
+  console.log('解压：直接解压到 static/audio/（包内顶层为 us-female/...，无外层 audio 目录）')
 
   const started = Date.now()
   const result = spawnSync(tarCommand(), args, {
-    cwd: ASSETS_DIR,
+    cwd: SOURCE_DIR,
     stdio: ['ignore', 'inherit', 'inherit']
   })
   if (result.error) throw result.error
