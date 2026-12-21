@@ -12,6 +12,8 @@
  *   npm run cidian:jiaoyan -- --llm --flush 30
  *   npm run cidian:jiaoyan -- --llm --batch 5
  *   npm run cidian:jiaoyan -- --llm --limit 20
+ *   npm run cidian:jiaoyan -- --llm --origin zhiyuwords-sqlite --limit 20
+ *   npm run cidian:jiaoyan -- --llm --words apple,break\ down
  *   npm run cidian:jiaoyan -- --mark-verified apple ball
  */
 import fs from 'fs'
@@ -73,6 +75,8 @@ async function runLlmVerify(opts: {
   delayMs: number
   concurrency: number
   flushEvery: number
+  origin?: string
+  words?: string[]
 }) {
   const cfg = assertLlmConfigured()
   const usePool = opts.concurrency > 1
@@ -90,11 +94,20 @@ async function runLlmVerify(opts: {
 
   clearSensesCache()
   const lexicon = loadGlobalSenses()
-  const pendingWords = Object.keys(lexicon)
+  let pendingWords = Object.keys(lexicon)
     .sort()
     .filter(w => !isLexiconSettled(lexicon[w]))
+  if (opts.origin) {
+    pendingWords = pendingWords.filter(w => lexicon[w].origin === opts.origin)
+  }
 
-  const target = opts.limit > 0 ? pendingWords.slice(0, opts.limit) : pendingWords
+  const target = opts.words && opts.words.length
+    ? opts.words
+        .map(w => w.trim().toLowerCase())
+        .filter(w => lexicon[w] && !isLexiconSettled(lexicon[w]))
+    : opts.limit > 0
+      ? pendingWords.slice(0, opts.limit)
+      : pendingWords
   log(`待校验 ${pendingWords.length} 条，本次处理 ${target.length} 条`)
   log('进度会实时打印在终端（同时写入 tmp/kew/lexicon-llm-verify.jsonl）')
 
@@ -384,6 +397,19 @@ async function main() {
     args.indexOf('--flush') >= 0 ? args[args.indexOf('--flush') + 1] : undefined,
     25
   )
+  const originIdx = args.indexOf('--origin')
+  const origin =
+    originIdx >= 0 && args[originIdx + 1] && !args[originIdx + 1].startsWith('-')
+      ? args[originIdx + 1].trim()
+      : undefined
+  const wordsIdx = args.indexOf('--words')
+  const words =
+    wordsIdx >= 0 && args[wordsIdx + 1] && !args[wordsIdx + 1].startsWith('-')
+      ? args[wordsIdx + 1]
+          .split(',')
+          .map(w => w.trim())
+          .filter(Boolean)
+      : undefined
   const markIdx = args.indexOf('--mark-verified')
   const markWords =
     markIdx >= 0
@@ -396,7 +422,7 @@ async function main() {
   }
 
   if (llm) {
-    await runLlmVerify({ limit, batch, delayMs, concurrency, flushEvery })
+    await runLlmVerify({ limit, batch, delayMs, concurrency, flushEvery, origin, words })
     return
   }
 

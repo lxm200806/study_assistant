@@ -7,6 +7,7 @@ import {
   normalizeSenseEntry,
   type GlobalSense
 } from '../../src/data/vocabulary/senses'
+import { entryKindOf } from '../../src/utils/word-kind'
 import { TOPIC_CATEGORIES, normalizeTopic } from '../../src/data/taxonomy'
 import { getLlmApiKey, getLlmBaseUrl, getLlmModel } from '../../src/services/llm-config.service'
 
@@ -44,17 +45,18 @@ function extractJson(text: string): unknown {
 
 function buildSystemPrompt(): string {
   return [
-    '你是英语学习词典编辑。请校验并必要时修正一个英文词条，面向中国学习者。',
+    '你是英语学习词典编辑。请校验并必要时修正一个英文词条（可能是单词或短语），面向中国学习者。',
     '规则：',
     '1. 先看字段是否齐全；缺则补上。有则判断是否正确、合适；不对则改成合适内容。',
     '2. 必须有中文释义 meaning.zh、英文释义 meaning.en，简洁准确。',
-    '3. 至少一条 role=basic 的例句（en+zh），例句必须包含该单词（或常见变形），且贴合该义项。',
-    '4. 尽量再给一条 role=ext 的稍难/应用例句（en+zh）。',
-    '5. 音标用 IPA，放在 phonetic.uk / phonetic.us；若英美相同可只填 phonetic.g，两侧也可同时填相同值。',
-    '6. topic 只能从给定列表选一个最贴切的 id。',
-    '7. level 只能是 A1 A2 B1 B2 C1 C2 之一。',
-    '8. pos 可选（如 n. / v. / adj.）。',
-    '9. 不要编造与单词无关的内容；不要输出除 JSON 外的文字。',
+    '3. 例句必须全部重新编写，不要复用或照抄任何旧例句；至少一条 role=basic 的简单例句（en+zh），必须实际包含该单词或短语（允许常见词形变化），长度和难度贴合该词水平。',
+    '4. 如果是 A2 及以上、不是极简单基础词的词条，再写一条 role=ext 的稍复杂例句（en+zh），难度高于 basic、语境更自然；A1 或非常简单的词只保留 basic，不要生成 ext。',
+    '5. 短语的例句必须完整包含该短语，不要把短语拆开或只用一个单词。',
+    '6. 音标用 IPA，放在 phonetic.uk / phonetic.us；若英美相同可只填 phonetic.g，两侧也可同时填相同值。',
+    '7. topic 只能从给定列表选一个最贴切的 id。',
+    '8. level 只能是 A1 A2 B1 B2 C1 C2 之一。',
+    '9. pos 可选（如 n. / v. / adj.）。',
+    '10. 不要编造与单词无关的内容；不要输出除 JSON 外的文字。',
     '',
     `可选 topic：${TOPIC_IDS.join(', ')}`,
     `可选 level：${LEVELS.join(', ')}`,
@@ -75,6 +77,25 @@ function buildSystemPrompt(): string {
 
 const LLM_TIMEOUT_MS = 30_000
 const LLM_RETRIES = 2 // 共 3 次（1 次首次 + 2 次重试）
+
+function normalizeForMatch(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+/** 例句必须实际包含原词/短语（允许常见词形变化，至少命中一个实词片段）。 */
+function sentenceMentionsWord(sentence: string, word: string): boolean {
+  const s = normalizeForMatch(sentence)
+  const w = normalizeForMatch(word)
+  if (!w) return true
+  if (s.includes(w)) return true
+  const tokens = w.split(' ').filter(token => token.length >= 3)
+  if (!tokens.length) return s.includes(w)
+  return tokens.some(token => s.includes(token))
+}
 
 function isAbortError(err: unknown): boolean {
   if (!err || typeof err !== 'object') return false
@@ -168,13 +189,13 @@ function finalizeEntry(word: string, rawEntry: unknown, prev: GlobalSense): Glob
   if (!m0.sentences.some(s => s.role === 'basic' && s.en.trim()) && m0.sentences[0]?.en?.trim()) {
     m0.sentences[0] = { ...m0.sentences[0], role: 'basic' }
   }
-  // 仍无例句时：沿用旧 basic（避免因模型漏句整条失败）
-  if (!m0.sentences.some(s => s.role === 'basic' && s.en.trim())) {
-    const prevBasic = prev.meanings?.[0]?.sentences?.find(s => s.role === 'basic' && s.en.trim())
-    if (prevBasic) m0.sentences.unshift({ ...prevBasic, role: 'basic' })
+  // 例句必须由模型重新生成，不再回退沿用旧例句。
+  const basic = m0.sentences.find(s => s.role === 'basic' && s.en.trim() && s.zh?.trim())
+  if (!basic) {
+    throw new Error(`${word}: 缺少新生成的 basic 例句`)
   }
-  if (!m0.sentences.some(s => s.role === 'basic' && s.en.trim())) {
-    throw new Error(`${word}: 缺少 basic 例句`)
+  if (!sentenceMentionsWord(basic.en, word)) {
+    throw new Error(`${word}: basic 例句未包含原词（疑似被模型替换成别的词）`)
   }
   if (!normalized.phonetic || !(normalized.phonetic.g || normalized.phonetic.uk || normalized.phonetic.us)) {
     const prevPh = prev.phonetic
@@ -190,6 +211,13 @@ function finalizeEntry(word: string, rawEntry: unknown, prev: GlobalSense): Glob
   }
   normalized.level = level
   normalized.status = 'llm'
+  normalized.kind = prev.kind || entryKindOf(word)
+  // 很简单的词（A1）只保留简单例句，去掉多余的复杂例句。
+  if (level === 'A1') {
+    for (const meaning of normalized.meanings) {
+      meaning.sentences = meaning.sentences.filter(s => s.role === 'basic')
+    }
+  }
   return normalized
 }
 
@@ -198,8 +226,13 @@ export async function verifyOneWordWithLlm(word: string, entry: GlobalSense): Pr
   try {
     const payload = {
       word,
+      kind: entry.kind || entryKindOf(word),
       current: {
-        meanings: entry.meanings,
+        // 不把旧例句发给模型，强制模型重新编写例句。
+        meanings: entry.meanings.map(m => ({
+          ...(m.pos ? { pos: m.pos } : {}),
+          meaning: m.meaning
+        })),
         phonetic: entry.phonetic,
         topic: entry.topic,
         level: entry.level,
@@ -207,7 +240,7 @@ export async function verifyOneWordWithLlm(word: string, entry: GlobalSense): Pr
       }
     }
     const parsed = await chatJson(
-      `请校验并修正下列词条（必要时补全/改正）。单词：${word}\n${JSON.stringify(payload, null, 2)}`
+      `请校验并修正下列词条（必要时补全/改正），并重新编写全新例句（不要复用旧例句）。单词/短语：${word}\n${JSON.stringify(payload, null, 2)}`
     )
     const next = finalizeEntry(word, parsed?.entry ?? parsed, entry)
     const changed =
@@ -246,8 +279,12 @@ export async function verifyBatchWithLlm(
     const payload = {
       words: items.map(({ word, entry }) => ({
         word,
+        kind: entry.kind || entryKindOf(word),
         current: {
-          meanings: entry.meanings,
+          meanings: entry.meanings.map(m => ({
+            ...(m.pos ? { pos: m.pos } : {}),
+            meaning: m.meaning
+          })),
           phonetic: entry.phonetic,
           topic: entry.topic,
           level: entry.level
@@ -256,7 +293,7 @@ export async function verifyBatchWithLlm(
     }
     const parsed = await chatJson(
       [
-        `请校验并修正下列 ${items.length} 个词条。`,
+        `请校验并修正下列 ${items.length} 个词条，并为每个词条重新编写全新例句（不要复用旧例句）。`,
         '只输出 JSON：{"results":[{"word":"...","changed":true,"notes":"...","entry":{...}}]}',
         '每个 word 都必须有对应结果。',
         JSON.stringify(payload)
